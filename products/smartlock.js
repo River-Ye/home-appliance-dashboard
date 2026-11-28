@@ -648,8 +648,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-11-28",
-      "note": "2026-11-28 同一PChome SKU記錄仍顯示較低NT$15,200；該低價原日單件公開價與配送條件完整證據未取得，維持找不到可靠史低。"
+      "checkedAt": "2026-11-29",
+      "note": "2026-11-29 同一PChome SKU記錄最低NT$15,200；低價原日單件公開價與配送條件完整證據未取得，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -844,8 +844,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-11-28",
-      "note": "2026-11-28 同一PChome SKU記錄仍顯示較低NT$22,325；該低價原日單件公開價與配送條件完整證據未取得，維持找不到可靠史低。"
+      "checkedAt": "2026-11-29",
+      "note": "2026-11-29 同一PChome SKU記錄最低NT$22,325；低價原日單件公開價與配送條件完整證據未取得，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2022,9 +2022,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40519,
+      "converted": 40599,
       "basis": "retailer_current",
-      "confidence": "EasyLock 香港 2026-08-28 exact-model 公開促銷價；ExchangeRate-API 2026-11-27 匯率換算",
+      "confidence": "EasyLock 香港 2026-08-28 exact-model 公開促銷價；ExchangeRate-API 2026-11-28 匯率換算",
       "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
     },
     "installation": {
@@ -5146,8 +5146,8 @@
       "amount": 33180,
       "converted": 33180,
       "basis": "retailer_current",
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 台灣總代理同DDL902-MFVP-11HWS曜石黑公開NT$33,180，原頁已改現貨陸續寄出，可下單；安裝安排與交期請先確認，未扣輸碼、個人券、點數或信用卡回饋。"
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 Philips DDL902-MFVP-11HWS 原購買頁公開NT$33,180，可下單；未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",

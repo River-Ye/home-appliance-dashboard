@@ -818,8 +818,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-11-28 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-28 原商品頁仍為預購，預計出貨日 2026/12/05 - 2026/12/08；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-29 原商品頁仍為預購，預計出貨日 2026/12/06 - 2026/12/08；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
@@ -1218,8 +1218,8 @@
       "currency": "TWD",
       "amount": 13491,
       "converted": 13491,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "PChome DQCBEM-A900GJUOI 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$13,491。 公開活動至 2026-11-30T23:59:59+08:00。",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 PChome同LUMI白色DQCBEM-A900GJUOI公開NT$13,491，已含公開單件9折；未扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCBEMA900GJUOI/000001_1691116279.png",
@@ -1263,8 +1263,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-11-28",
-      "note": "2026-11-28 同SKU最低NT$13,491及11/21公開價/供貨可互證，但原日與當日原頁文字均未明示白色版本；不憑照片或名冊名稱推定，維持找不到可靠史低。"
+      "checkedAt": "2026-11-29",
+      "note": "2026-11-29 同SKU最低NT$13,491及11/21公開價/供貨可互證，但原日留存主區與API摘要未明示白色版本；當日HTML內雖有同SKU白色Name，不可回推原日版本，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2109,8 +2109,8 @@
       "currency": "TWD",
       "amount": 5489,
       "converted": 5489,
-      "confidence": "2026-11-28 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-28 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/h61/386020263100446.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015",

@@ -2090,11 +2090,12 @@
       "currency": "TWD",
       "amount": 27999,
       "converted": 27999,
-      "confidence": "Costco 好市多 2026-09-04 exact-model 公開結構化價格"
+      "confidence": "2026-11-29 原商品主區需登入顯示價格，保留先前參考價",
+      "note": "2026-11-29 Costco同一SKU原商品主區需登入顯示價格，當日沒有可重現的公開單品價；本卡金額保留為先前參考價，實際會員可購金額與供貨請登入原頁確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h6d/h02/208447528140830.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Samsung-16-kg-Smart-Dial-Gas-Dryer-DVG16CG8600WTW/p/144425",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（登入確認價格／先前參考價）",
     "specs": [
       "16 公斤乾衣容量",
       "瓦斯型",

@@ -17,12 +17,12 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-11-28 原頁瀏覽器403，金額保留先前參考價",
-      "note": "2026-11-28 LG台灣原頁瀏覽器兩次回傳HTTP403，當日主商品價格與供貨未能重現；本卡金額保留為先前參考價，實際價格、安裝與交期請向官方確認。",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 LG WD-S90VDW 原購買頁公開NT$20,900，可下單；未扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
+    "buyLabel": "LG 台灣官方",
     "buyUrl": "https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s90vdw/",
     "specs": [
       "洗烘衣機：LG樂金 9公斤WiFi蒸洗脫烘滾筒洗衣機 WD-S90VDW 贈基本安裝 (獨家送好禮)",
@@ -2029,9 +2029,9 @@
       "currency": "TWD",
       "amount": 25599,
       "converted": 25599,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-28 Costco好市多同EWW1243R7WC公開單品價NT$25,599（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。 原主區明示2026/11/27–2026/11/29限購期間，每帳號每3天限購1組；此處保守以期間結束為參考價截止，下單前請重查。"
+      "note": "2026-11-29 Costco好市多同EWW1243R7WC公開單品價NT$25,599（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。 原主區明示2026/11/27–2026/11/29限購期間，每帳號每3天限購1組；此處保守以期間結束為參考價截止，下單前請重查。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h7b/h3c/346620867051550.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-12-kg-9-kg-UltimateCare-700-Washer-Dryer-EWW1243R7WC/p/152411",
@@ -2227,9 +2227,9 @@
       "currency": "TWD",
       "amount": 18999,
       "converted": 18999,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-28 Costco好市多同EWW1123P5WC公開單品價NT$18,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。 原主區明示2026/11/25–2026/11/29限購期間，每帳號每5天限購1組；此處保守以期間結束為參考價截止，下單前請重查。"
+      "note": "2026-11-29 Costco好市多同EWW1123P5WC公開單品價NT$18,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。 原主區明示2026/11/25–2026/11/29限購期間，每帳號每5天限購1組；此處保守以期間結束為參考價截止，下單前請重查。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h62/h7f/332442479263774.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-11-kg-7-kg-Ultimate-Care-500-Washer-Dryer-EWW1123P5WC/p/151339",
@@ -2325,10 +2325,10 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900KAQP8/000007_1794412889.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 80910,
-      "converted": 80910,
-      "confidence": "2026-11-27 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-27 PChome 同WD-S1818PB公開價NT$80,910，未另扣個人券、點數與信用卡回饋。",
+      "amount": 81111,
+      "converted": 81111,
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 PChome 同WD-S1818PB公開價NT$81,111，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2757,12 +2757,12 @@
       "currency": "TWD",
       "amount": 85111,
       "converted": 85111,
-      "confidence": "2026-11-28 原頁瀏覽器403，金額保留先前參考價",
+      "confidence": "2026-11-29 原商品版本與供貨條件已核對，金額保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-28 LG台灣原頁瀏覽器兩次回傳HTTP403，當日主商品價格與供貨未能重現；本卡金額保留為先前參考價，實際價格、安裝與交期請向官方確認。"
+      "note": "2026-11-29 LG台灣WD-S22FHDB原主區明示預購，將於2026年12月9日按購買次序發貨；86900為預購價，保留先前85111參考價。頁尾其他立即購買不是本機現貨。"
     },
     "channel": "tw",
-    "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
+    "buyLabel": "LG 台灣官方（預購／12月9日按序發貨）",
     "buyUrl": "https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s22fhdb/",
     "specs": [
       "洗/乾容量：22kg / 15kg",

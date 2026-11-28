@@ -1876,9 +1876,9 @@
       "currency": "TWD",
       "amount": 6511,
       "converted": 6511,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-28 PChome 同AS601HWG0公開價NT$6,511，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-28T08:59:59+08:00。"
+      "note": "2026-11-29 PChome 同AS601HWG0公開價NT$6,511，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-29T09:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0BA900GI0Q1/000001_1763349087.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU0B-A900GI0Q1",

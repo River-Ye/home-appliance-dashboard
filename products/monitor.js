@@ -308,9 +308,9 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-11-28 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-28 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABONA900JZ7RG/000001_1777952241.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900JCGXY",
@@ -409,8 +409,8 @@
       "currency": "TWD",
       "amount": 2840,
       "converted": 2840,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome同G275L E14公開單件95折價NT$2,840，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 PChome同G275L E14公開單件95折價NT$2,840，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPDA900JTLEG/000001_1773715062.jpg",
@@ -710,8 +710,8 @@
       "currency": "TWD",
       "amount": 4073,
       "converted": 4073,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome同Q27G42ZE公開單件95折價NT$4,073，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 PChome同Q27G42ZE公開單件95折價NT$4,073，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900JJPCW/000001_1765505711.jpg",
@@ -811,8 +811,8 @@
       "currency": "TWD",
       "amount": 3693,
       "converted": 3693,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome同27M2N2500NF公開單件95折價NT$3,693，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 PChome同27M2N2500NF公開單件95折價NT$3,693，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQQA900K2OE1/000001_1780474188.jpg",
@@ -1920,8 +1920,8 @@
       "currency": "TWD",
       "amount": 11958,
       "converted": 11958,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome同U2724D-4Y公開單件95折價NT$11,958，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 PChome同U2724D-4Y公開單件95折價NT$11,958，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOMA900GS1DN/000001_1699955230.jpg",
@@ -2021,8 +2021,8 @@
       "currency": "TWD",
       "amount": 23643,
       "converted": 23643,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome同U2725QE-4Y公開單件95折價NT$23,643，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 PChome同U2725QE-4Y公開單件95折價NT$23,643，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOLA900IIFQG/000001_1744702043.jpg",
@@ -2998,8 +2998,8 @@
       "currency": "TWD",
       "amount": 32193,
       "converted": 32193,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome同Alienware AW3225QF公開單件95折價NT$32,193，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 PChome同Alienware AW3225QF公開單件95折價NT$32,193，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOKA900HB1B5/000001_1710325731.jpg",
@@ -3044,8 +3044,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-11-28",
-      "note": "2026-11-28 同SKU68天記錄最低仍NT$32,888；圖表未收錄已存證的11/26公開單件95折NT$32,193與11/27公開價NT$32,777，11/24低價原日條件亦不全，保留來源差異並維持找不到可靠史低。"
+      "checkedAt": "2026-11-29",
+      "note": "2026-11-29 同SKU69天記錄最低仍NT$32,888；圖表未收錄已存證的11/26公開單件95折NT$32,193與11/27公開價NT$32,777，11/24低價原日條件亦不全，保留來源差異並維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3187,8 +3187,8 @@
       "currency": "TWD",
       "amount": 7115,
       "converted": 7115,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome同GS34WQCA公開單件95折價NT$7,115，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 PChome同GS34WQCA公開單件95折價NT$7,115，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABSZA900JOMA1/000001_1769572714.jpg",
@@ -3593,8 +3593,8 @@
       "currency": "TWD",
       "amount": 25543,
       "converted": 25543,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome同ROG Strix XG34WCDMS公開單件95折價NT$25,543，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "note": "2026-11-29 PChome同ROG Strix XG34WCDMS公開單件95折價NT$25,543，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABKBA900K0YA0/000001_1779246107.jpg",
@@ -3997,11 +3997,11 @@
     "name": "49 型 Odyssey OLED G9 Dual QHD 240Hz 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 36900,
-      "converted": 36900,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 34800,
+      "converted": 34800,
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-28 PChome 同S49DG932SCXZW公開價NT$36,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-11-29 PChome 同S49DG932SCXZW公開價NT$34,800，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900HZCPE/000001_1781766568.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900HZCPE",
@@ -4301,9 +4301,9 @@
       "currency": "TWD",
       "amount": 63990,
       "converted": 63990,
-      "confidence": "2026-11-28 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-28 原商品頁仍為預購，預計出貨日 2027/01/15 - 2027/01/19；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "note": "2026-11-29 原商品頁仍為預購，預計出貨日 2027/01/15 - 2027/01/19；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900GQLSE/000001_1783054239.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900GQLSE",
@@ -4403,9 +4403,9 @@
       "currency": "TWD",
       "amount": 37893,
       "converted": 37893,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-28 PChome同U3425WE-5Y公開單件95折價NT$37,893，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。"
+      "note": "2026-11-29 PChome同U3425WE-5Y公開單件95折價NT$37,893，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOMA900HIJN3/000001_1716881117.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABOM-A900HIJN3",
@@ -4505,13 +4505,13 @@
       "currency": "TWD",
       "amount": 31255,
       "converted": 31255,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome 同MPG 491CQP公開價NT$31,255，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。",
+      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPDA900H9PEB/000001_1709257135.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABPD-A900H9PEB",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（原刊登已售完，查看供貨）",
     "specs": [
       "49 吋",
       "5120x1440 / 32:9",
@@ -5949,9 +5949,9 @@
       "currency": "TWD",
       "amount": 16993,
       "converted": 16993,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-28 PChome同ROG Strix 5K XG27JCG公開單件95折價NT$16,993，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。"
+      "note": "2026-11-29 PChome同ROG Strix 5K XG27JCG公開單件95折價NT$16,993，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/8A87687D-B574-4D77-A9E2-D14D960EBE84",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900JO7QP",
@@ -6040,12 +6040,12 @@
       "amount": 5688,
       "converted": 5688,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 人工讀取exact-model官方／可信通路原商品主價與選定版本供貨，不採schema、原價或加購品價。",
-      "note": "欣亞227313主標XG27ACSR，規格完整型號ROGStrixXG27ACSGen2；網路售價5688，購買數量1–3，兩個主按鈕data-pid227313加車／立即結帳未hidden或disabled。 不採24期會員分期額或其他加價購。"
+      "confidence": "2026-11-29 原購買頁逾時，金額保留先前參考價",
+      "note": "2026-11-29 欣亞原商品227313當日來源無法重現，價格／供貨待確認；本卡NT$5,688保留為先前參考價，實際金額、交期與保固請向通路確認。"
     },
-    "image": "https://www.sinya.com.tw/upload/prod_hb/prod_227313_1786928447.png",
+    "image": "https://dlcdnwebimgs.asus.com/gain/9DAD1A48-800C-48CF-B561-968F56200CAC/w717/h525/fwebp",
     "buyUrl": "https://www.sinya.com.tw/prod/227313",
-    "buyLabel": "欣亞",
+    "buyLabel": "欣亞（當日價格／供貨待確認）",
     "installation": {
       "status": "excluded",
       "note": "價格為完整螢幕及隨附底座；自行組裝底座，壁掛／懸臂支架與到府施工另計。"
@@ -7228,8 +7228,8 @@
     "amount": 14143,
     "converted": 14143,
     "basis": "retailer_current",
-    "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-    "note": "2026-11-28 PChome同XG27UCMG公開單件95折價NT$14,143，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。"
+    "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+    "note": "2026-11-29 PChome同XG27UCMG公開單件95折價NT$14,143，同SKU當日API已公布此折後價；未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:00:59+08:00。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DSABKBA900KGP0K/000001_1790136338.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KGP0K",

@@ -799,9 +799,9 @@
       "currency": "TWD",
       "amount": 13410,
       "converted": 13410,
-      "confidence": "2026-11-28 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-28 原商品頁仍為預購，預計出貨日 2026/11/30 - 2026/12/02；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "note": "2026-11-29 原商品頁仍為預購，預計出貨日 2026/12/01 - 2026/12/03；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
@@ -1086,8 +1086,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-11-28 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-28 原商品頁仍為預購，預計出貨日 2026/12/09 - 2026/12/11；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-29 原商品頁仍為預購，預計出貨日 2026/12/10 - 2026/12/14；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
@@ -1130,8 +1130,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-11-28",
-      "note": "2026-11-28 同SKU11/15最低NT$7,590與當日公開價/可用購買動作一致，但原日存證缺完整配送或預購條件，不能用API Qty或今天交期回推，維持找不到可靠史低。"
+      "checkedAt": "2026-11-29",
+      "note": "2026-11-29 同SKU11/15最低NT$7,590與當日公開價/可用購買動作一致，但原日存證缺完整配送或預購條件，不能用API Qty或今天交期回推，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1964,13 +1964,15 @@
     "name": "網布人體工學椅 171 S Plus系列",
     "price": {
       "currency": "TWD",
-      "amount": 8899,
-      "converted": 8899,
-      "confidence": "Costco 好市多 2026-07-11 頁面查核價"
+      "amount": 6899,
+      "converted": 6899,
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-11-29 Costco好市多同Ergoking 171 S Plus公開單品價NT$6,899（原NT$8,899、公開折扣NT$2,000，含運），黑色132324-BLK與灰色132324-GRY均已核對可下單；原父頁需先選色。需具好市多會員資格，未扣聯名卡好多金、黑鑽會員回饋、個人券或11/27已過期輸碼活動。未見此折扣明確結束日，價格及庫存以下單時為準。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h31/haa/69411991388190.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Ergoking-Mesh-Chair-171-S-Plus/p/132324",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（選擇黑／灰色）",
     "specs": [
       "網布人體工學椅",
       "頭枕/腰靠取向",
@@ -1999,16 +2001,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 7099,
+      "amount": 6899,
       "currency": "TWD",
-      "converted": 7099,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1141217481&cgp=8899",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【Costco好市多】Ergoking 網布人體工學椅 171 S Plus系列 Ergoking Mesh Chair 171 S Plus",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Costco好市多 / 【Costco好市多】Ergoking 網布人體工學椅 171 S Plus系列 Ergoking Mesh Chair 171 S Plus」最低價為 NT$7,099，最低點日期 2025-10-27。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "converted": 6899,
+      "sourceUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Ergoking-Mesh-Chair-171-S-Plus/p/132324",
+      "sourceTitle": "Ergoking 171 S Plus 原商品頁",
+      "evidenceSnippet": "2026-11-29 2026-11-29 Costco #132324父頁中英文主標明示Ergoking Mesh Chair 171 S Plus與6899含運，父頁未選色時的type=button不是可購證據；另逐一回到原頁直接連結的黑色132324-BLK、灰色132324-GRY，兩款主區均為8899減公開2000=6899含運。同一子SKU各自Offer URL／price6899／InStock、productCodePost同子SKU、可操作數量欄與主form type=submit加入購物車皆已核對，不採頁尾推薦按鈕或未選色父頁CTA。未點擊加入購物車。schema priceValidUntil為2026-12-05，僅保留為結構化報價欄位；頁面未明示公開折扣截止，未擅推12/05為促銷結束。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-11-29",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

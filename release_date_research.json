@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-11-26T00:00:00+08:00",
-    "total": 1290,
-    "researchedThisRun": 1,
+    "checkedAt": "2026-11-29T00:00:00+08:00",
+    "total": 1292,
+    "researchedThisRun": 2,
     "found": 378,
-    "missing": 912,
+    "missing": 914,
     "byConfidence": {
       "official": 190,
-      "not_found": 909,
+      "not_found": 911,
       "retailer_explicit": 26,
       "credible_article": 52,
       "high": 86,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增/身份更正商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-11-26 新增65C7L上市查核；基準1289筆逐筆證據及日期保留。"
+    "scopeNote": "2026-11-29 新增兩款 ZOWIE EW 預購滑鼠上市查核；基準1290筆逐筆證據及日期保留。"
   },
   "results": [
     {
@@ -39770,6 +39770,84 @@
           "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-C7L-Premium-SQD-Mini-LED-Smart-Monitor-without-Tuner-Box-65C7L/p/161712",
           "title": "Costco台灣161712",
           "outcome": "現售不等於首次上市日期"
+        }
+      ]
+    },
+    {
+      "id": "mouse-zowie-fk2-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "FK2-EW",
+      "name": "FK2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "原廠歐洲2026-11-24新聞稿為國際EW發表並列歐洲12月供應；台灣原頁未明示實際上市日，硬派只列預計2026年12月中到貨，不把發表／預購交期或手冊日期冒作台灣實際發售。",
+      "query": "\"FK2-EW\" 台灣 上市 發售",
+      "auditQueries": [
+        "\"FK2-EW\" 台灣 上市 發售",
+        "\"FK2-EW\" site:zowie.benq.com/zh-tw/news"
+      ],
+      "checkedAt": "2026-11-29",
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://zowie.benq.com/zh-tw/mouse/fk2-ew.html",
+          "title": "ZOWIE台灣 FK2-EW官方產品頁",
+          "outcome": "台灣完整規格，未列實際上市日。"
+        },
+        {
+          "url": "https://zowie.benq.eu/en-uk/news/2026/New-EW-Version-Gaming-Mice-Introduce-Rhythm-Click-Advancing-ZOWIEs-King-of-Shape-Brand-Promise.html",
+          "title": "ZOWIE官方EW系列國際發表",
+          "outcome": "2026-11-24為國際發表；歐洲預計12月，非台灣實際發售證據。"
+        },
+        {
+          "url": "https://www.inpad.com.tw/product.php?act=view&id=14728",
+          "title": "硬派精璽 FK2-EW預購",
+          "outcome": "只明示預計2026年12月中到貨，保留預購標示。"
+        }
+      ]
+    },
+    {
+      "id": "mouse-zowie-u2-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "U2-EW",
+      "name": "U2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "原廠歐洲2026-11-24新聞稿為國際EW發表並列歐洲12月供應；台灣原頁未明示實際上市日，硬派只列預計2026年12月到貨，不把發表／預購交期或手冊日期冒作台灣實際發售。",
+      "query": "\"U2-EW\" 台灣 上市 發售",
+      "auditQueries": [
+        "\"U2-EW\" 台灣 上市 發售",
+        "\"U2-EW\" site:zowie.benq.com/zh-tw/news"
+      ],
+      "checkedAt": "2026-11-29",
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://zowie.benq.com/zh-tw/mouse/u2-ew.html",
+          "title": "ZOWIE台灣 U2-EW官方產品頁",
+          "outcome": "台灣完整規格，未列實際上市日。"
+        },
+        {
+          "url": "https://zowie.benq.eu/en-uk/news/2026/New-EW-Version-Gaming-Mice-Introduce-Rhythm-Click-Advancing-ZOWIEs-King-of-Shape-Brand-Promise.html",
+          "title": "ZOWIE官方EW系列國際發表",
+          "outcome": "2026-11-24為國際發表；歐洲預計12月，非台灣實際發售證據。"
+        },
+        {
+          "url": "https://www.inpad.com.tw/zh-tw/product.php?act=view&id=14731",
+          "title": "硬派精璽 U2-EW預購",
+          "outcome": "只明示預計2026年12月到貨，保留預購標示。"
         }
       ]
     }

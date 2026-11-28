@@ -1801,9 +1801,9 @@
       "currency": "TWD",
       "amount": 23310,
       "converted": 23310,
-      "confidence": "2026-11-28 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-28 原商品頁仍為預購，預購12/7出貨；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "note": "2026-11-29 原商品頁仍為預購，預購12/7出貨；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（預購）",
@@ -2117,13 +2117,13 @@
       "currency": "TWD",
       "amount": 13999,
       "converted": 13999,
-      "confidence": "2026-11-28 原商品主區需登入顯示價格，保留先前參考價",
+      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-28 Costco同一SKU原商品主區需登入顯示價格，當日沒有可重現的公開單品價；本卡金額保留為先前參考價，實際會員可購金額與供貨請登入原頁確認。"
+      "note": "2026-11-29 Costco好市多同SJ-H25Y-WH公開單品價NT$13,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h3f/h56/115073136033822.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/SHARP-253-L-Top-Mount-Inverter-Fridge-SJ-H25Y-WH/p/137098",
-    "buyLabel": "Costco 好市多（登入確認價格／先前參考價）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "253 公升",
       "雙門上冷凍",
@@ -2323,8 +2323,8 @@
       "currency": "TWD",
       "amount": 27899,
       "converted": 27899,
-      "confidence": "2026-11-28 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-28 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h27/h0a/121680122413086.jpg",

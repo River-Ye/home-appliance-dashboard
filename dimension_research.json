@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26",
+  "generatedAt": "2026-11-29",
   "sourcePolicy": "本站共 21 類尺寸、13 類重量研究，尺寸涵蓋 電視、Soundbar、冷氣、洗衣機、烘衣機、洗烘衣機(多功能型)、電子衣櫥（衣物護理機）、床包、棉被、枕頭、冰箱、咖啡機、多功能氣炸烤箱／微波爐、洗碗機、熱水器、免治馬桶、網路交換器、螢幕燈、滑鼠、鍵盤、滑鼠墊。優先採 exact-model／相同版本的官方產品頁、官方規格表或官方 PDF，其次為可信新品通路。只採本體／機身／明確組件的尺寸與淨重，排除包裝、外箱尺寸與毛重；來源沒有明示軸序時不自行推定。既有家電與床包、棉被、枕頭維持 cm／kg，滑鼠、鍵盤與滑鼠墊使用 mm／g 並保留來源軸序。滑鼠墊厚度、床包可包覆高度另列；棉被的填充重量與整件淨重分開記錄。冷氣分列室內機與室外機，熱泵複合熱水器分列主機與儲槽。generatedAt 為最新證據批次日期，既有逐筆 checkedAt 與 weightCheckedAt 保留原查核日期，不表示重新查核。",
   "results": [
     {
@@ -11592,6 +11592,48 @@
         "https://drive.google.com/file/d/1hLcx89BlBQ7WlJuOgUl323cOpiiL9sYw/view",
         "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-C7L-Premium-SQD-Mini-LED-Smart-Monitor-without-Tuner-Box-65C7L/p/161712"
       ]
+    },
+    {
+      "id": "mouse-zowie-fk2-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "FK2-EW",
+      "name": "FK2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "dimension": "尺寸：長 125.1 x 寬 64.9 x 高 36.4 mm（原廠本體標尺）；前高 29.2 mm",
+      "sourceUrl": "https://image.benq.com/is/image/benqco/07-fk2-ew-measurement?wid=1400&fmt=png-alpha",
+      "sourceTitle": "ZOWIE台灣 FK2-EW本體標尺圖",
+      "evidenceSnippet": "人工讀取原廠俯視圖：前寬60.4、腰寬58.8、後段最大寬64.9mm；側視全長125.1、最高36.4、前高29.2mm，本體Weight50g。",
+      "checkedAt": "2026-11-29",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "weight": "重量：本體 50 g",
+      "weightSourceUrl": "https://zowie.benq.com/zh-tw/mouse/fk2-ew.html",
+      "weightSourceTitle": "ZOWIE台灣 FK2-EW規格",
+      "weightEvidenceSnippet": "官方台灣規格重量(g)與本體標尺圖均明示50g，不採包裝重。",
+      "weightCheckedAt": "2026-11-29",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true
+    },
+    {
+      "id": "mouse-zowie-u2-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "U2-EW",
+      "name": "U2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "dimension": "尺寸：長 123.3 x 寬 64.3 x 高 38.1 mm（原廠本體標尺）；前高 31.8 mm",
+      "sourceUrl": "https://image.benq.com/is/image/benqco/07-u2-ew-measurement?wid=1400&fmt=png-alpha",
+      "sourceTitle": "ZOWIE台灣 U2-EW本體標尺圖",
+      "evidenceSnippet": "人工讀取原廠俯視圖：前寬60、腰寬58.4、後段最大寬64.3mm；側視全長123.3、最高38.1、前高31.8mm，本體Weight52g。",
+      "checkedAt": "2026-11-29",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "weight": "重量：本體 52 g",
+      "weightSourceUrl": "https://zowie.benq.com/zh-tw/mouse/u2-ew.html",
+      "weightSourceTitle": "ZOWIE台灣 U2-EW規格",
+      "weightEvidenceSnippet": "官方台灣規格重量(g)與本體標尺圖均明示52g，不採包裝重。",
+      "weightCheckedAt": "2026-11-29",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true
     }
   ]
 }

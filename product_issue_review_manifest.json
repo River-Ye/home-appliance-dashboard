@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-11-29",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -103077,6 +103077,302 @@
       ],
       "attestation": "manual_original_pages_reviewed",
       "reviewerNote": "65C7L：本輪原生Chrome逐讀PTT三篇前次403候選並補四篇業代原文；Mobile01六組選購候選及必要分頁逐項核對，Costco同SKU一筆五星無文。所見負面症狀為Sony X90J、三星、C8K或未指型號的Mini LED泛論，不能轉用本65C7L；未達同一問題六位可辨識獨立使用者且跨兩原始網站。Bing RSS曾回無關TCL廣泛結果、Google有CAPTCHA，另以實際web搜尋完整型號發現上述原頁；不把阻擋或空搜尋當零負評。 本次人工逐頁判讀；不宣稱完全沒有負評。"
+    },
+    {
+      "id": "mouse-zowie-fk2-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "FK2-EW",
+      "name": "FK2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "reviewedAt": "2026-11-29",
+      "reviewBatch": "mouse",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Reddit",
+        "Mobile01",
+        "DCInside"
+      ],
+      "queries": [
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"FK2-EW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22FK2-EW%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"FK2-EW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22FK2-EW%22"
+        }
+      ],
+      "candidateDisposition": "FK2-EW：Reddit新品公告與韓國DCInside三原貼皆為消息、規格轉述或待購，不是第一人稱故障；Mobile01 exact查詢無候選，不借U2／DW問題。",
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice"
+        },
+        {
+          "platform": "DCInside",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=mouse&no=1007061&page=1",
+          "title": "fk2 ew 후기 기다리겠다 - 마우스 마이너 갤러리"
+        },
+        {
+          "platform": "DCInside",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=mouse&no=1006606&page=1",
+          "title": "그래서 fk2 ew는 언제 나온다는겨 - 마우스 마이너 갤러리"
+        },
+        {
+          "platform": "DCInside",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=mouse&no=1006455&page=1",
+          "title": "조위 EC1 EC2 EC3 FK2? U2 ZA13 - EW 출시 예정?"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "FK2-EW供應名單與評論區",
+          "sourceExcerpt": "原頁分列FK2-EW海外預計供貨；評論多為系列價格、S2缺席及等待新款，U2-EW下單心得另型分開。",
+          "specificReason": "未核得FK2-EW第一人稱同故障，消息與影音聲音評論不作使用者。原頁U2、FK1-DW、EC等型號與本款分開，不跨形狀套研究。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-11-29",
+          "reviewBasis": "manual_original_page_web_and_browser",
+          "reason": "未核得FK2-EW第一人稱同故障，消息與影音聲音評論不作使用者。原頁U2、FK1-DW、EC等型號與本款分開，不跨形狀套研究。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "官方供應期列表",
+          "sourceExcerpt": "官方在EW新品名單明列FK2-EW及歐美預計交付時段，尚非台灣實際交付紀錄。",
+          "specificReason": "原廠消息與供應詢問不能當獨立負評作者；沒有在原頁核得六名FK2-EW消費者的同一問題，供貨等待與整機故障分開。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-11-29",
+          "reviewBasis": "manual_original_page_web_and_browser",
+          "reason": "原廠消息與供應詢問不能當獨立負評作者；沒有在原頁核得六名FK2-EW消費者的同一問題，供貨等待與整機故障分開。"
+        },
+        {
+          "platform": "DCInside",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=mouse&no=1007061&page=1",
+          "title": "fk2 ew 후기 기다리겠다 - 마우스 마이너 갤러리",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "hzp，2026.11.26 17:01:44，正文",
+          "sourceExcerpt": "hzp標題表示等待FK2 EW心得，正文再次表示會等待；原頁沒有自述已持有或故障。",
+          "specificReason": "已回到韓國原始論壇並核對作者與正文，這是待購／等評測，不是第一人稱使用問題。網站可讀不等於存在負評，也不增加故障人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-11-29",
+          "reviewBasis": "manual_original_page_web_and_browser",
+          "reason": "已回到韓國原始論壇並核對作者與正文，這是待購／等評測，不是第一人稱使用問題。網站可讀不等於存在負評，也不增加故障人數。"
+        },
+        {
+          "platform": "DCInside",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=mouse&no=1006606&page=1",
+          "title": "그래서 fk2 ew는 언제 나온다는겨 - 마우스 마이너 갤러리",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "ㅇㅇ，2026.11.24 19:30:37，正文",
+          "sourceExcerpt": "作者詢問FK2 EW究竟何時推出，提到美國預計12月底，未聲稱已拿到產品。",
+          "specificReason": "上市時間提問與未交付資訊不能作故障或耐用性回報；未具可識別第一人稱同問題作者，不以訪問或回覆數湊門檻。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-11-29",
+          "reviewBasis": "manual_original_page_web_and_browser",
+          "reason": "上市時間提問與未交付資訊不能作故障或耐用性回報；未具可識別第一人稱同問題作者，不以訪問或回覆數湊門檻。"
+        },
+        {
+          "platform": "DCInside",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=mouse&no=1006455&page=1",
+          "title": "조위 EC1 EC2 EC3 FK2? U2 ZA13 - EW 출시 예정?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "ㅇㅇ(1.253)，2026.11.24 03:21:53，圖文列表",
+          "sourceExcerpt": "原作者列新品圖順序EC1/EC2/EC3/FK2/U2/ZA13，質疑刊登尺寸像FK1，並說其餘資料轉自下方連結。",
+          "specificReason": "這是未發售新品規格／宣傳圖轉貼，沒有自述用FK2-EW的故障。尺寸疑義回到台灣原廠FK2-EW標尺圖已確認，不移轉為消費者災情。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-11-29",
+          "reviewBasis": "manual_original_page_web_and_browser",
+          "reason": "這是未發售新品規格／宣傳圖轉貼，沒有自述用FK2-EW的故障。尺寸疑義回到台灣原廠FK2-EW標尺圖已確認，不移轉為消費者災情。"
+        }
+      ],
+      "reviewerNote": "FK2-EW：逐頁人工覆核原始作者、版本及第一人稱；新上市／預購的長期使用證據仍少，不等於沒有個別負評或日後風險。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "mouse-zowie-u2-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "U2-EW",
+      "name": "U2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "reviewedAt": "2026-11-29",
+      "reviewBatch": "mouse",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Reddit",
+        "PTT",
+        "ProSettings"
+      ],
+      "queries": [
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"U2-EW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22U2-EW%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"U2-EW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22U2-EW%22"
+        }
+      ],
+      "candidateDisposition": "U2-EW：一名Reddit實際收貨者無故障，另一站原廠贈樣評測提指紋／硬響滾輪，沒有六位獨立使用者跨兩站同問題；轉載、下單與舊DW去重排除。",
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y6bfai/zowie_u2ew_mini_review/",
+          "title": "Zowie U2-EW mini review"
+        },
+        {
+          "platform": "ProSettings",
+          "url": "https://prosettings.net/reviews/zowie-u2-ew/",
+          "title": "ZOWIE U2-EW Review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y488gn/zowie_u2ew_unboxing/",
+          "title": "zowie u2-ew unboxing"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y47zaw/zowie_u2ew_relase_china/",
+          "title": "zowie u2-ew relase (china)"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y6bfai/zowie_u2ew_mini_review/",
+          "title": "Zowie U2-EW mini review",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "xKatt007"
+          ],
+          "locator": "原貼 Build Quality、Coating、Sensor 與文末側鍵回覆",
+          "sourceExcerpt": "作者收到自己的U2-EW，外殼無擠壓異音、玻璃墊使用無故障；側鍵較接近拇指但作者明說並未造成問題。",
+          "specificReason": "同型第一人稱短期心得，沒有回報同一個故障。手型相關側鍵接近只是風險討論，不能推成誤觸災情；其他帳號提問與舊ZA12-DW均不加人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-11-29",
+          "reviewBasis": "manual_original_page_web_and_browser",
+          "reason": "同型第一人稱短期心得，沒有回報同一個故障。手型相關側鍵接近只是風險討論，不能推成誤觸災情；其他帳號提問與舊ZA12-DW均不加人數。"
+        },
+        {
+          "platform": "ProSettings",
+          "url": "https://prosettings.net/reviews/zowie-u2-ew/",
+          "title": "ZOWIE U2-EW Review",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "Lars"
+          ],
+          "locator": "Coating、Scroll Wheel、Build Quality、文末樣品揭露",
+          "sourceExcerpt": "Lars實測U2-EW仍容易留下指紋油痕、滾輪偏響硬，並表示測試中無意外滾動／點擊或追蹤錯誤；文末揭露原廠免費提供測試品。",
+          "specificReason": "一名評測者的外觀及操作偏好，且為原廠提供樣品，單獨記錄不冒稱六名消費者。Reddit作者反稱較不沾指紋；未形成跨站六人同問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-11-29",
+          "reviewBasis": "manual_original_page_web_and_browser",
+          "reason": "一名評測者的外觀及操作偏好，且為原廠提供樣品，單獨記錄不冒稱六名消費者。Reddit作者反稱較不沾指紋；未形成跨站六人同問題。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y488gn/zowie_u2ew_unboxing/",
+          "title": "zowie u2-ew unboxing",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "原貼devilung前兩段與bulgogeta翻譯回覆",
+          "sourceExcerpt": "devilung明示影片不是自己拍攝，後文是轉載影片的翻譯，提到新按鍵與接收器。",
+          "specificReason": "原貼與翻譯不是該帳號第一人稱實測，同一影片跨站轉貼不可增加使用者，沒有核得獨立同故障回報；不把按讚或翻譯句數當作者數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-11-29",
+          "reviewBasis": "manual_original_page_web_and_browser",
+          "reason": "原貼與翻譯不是該帳號第一人稱實測，同一影片跨站轉貼不可增加使用者，沒有核得獨立同故障回報；不把按讚或翻譯句數當作者數。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y47zaw/zowie_u2ew_relase_china/",
+          "title": "zowie u2-ew relase (china)",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "原貼宣傳圖與DW點擊／價格評論",
+          "sourceExcerpt": "頁面討論分離式按鍵、價格與上市，DW系列點擊抱怨明指舊款，未自述U2-EW故障。",
+          "specificReason": "這是新品消息討論，價格及外觀批評不等故障；DW、S2與EC等不同型號排除，不把轉述影片與未收貨期待當U2-EW第一人稱案例。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-11-29",
+          "reviewBasis": "manual_original_page_web_and_browser",
+          "reason": "這是新品消息討論，價格及外觀批評不等故障；DW、S2與EC等不同型號排除，不把轉述影片與未收貨期待當U2-EW第一人稱案例。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "xKatt007下單回覆與bblnx聲音評論",
+          "sourceExcerpt": "xKatt007回覆已下單U2-EW；其他人引用網上聲音測試評論點擊與滾輪，沒有自述收到同型後故障。",
+          "specificReason": "下單者與mini review同帳號去重，引用聲音影片不是新增第一人稱使用者；系列消息不能把FK1/EC/S2抱怨移到U2-EW。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-11-29",
+          "reviewBasis": "manual_original_page_web_and_browser",
+          "reason": "下單者與mini review同帳號去重，引用聲音影片不是新增第一人稱使用者；系列消息不能把FK1/EC/S2抱怨移到U2-EW。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "ZOWIESupport原貼及分地域供應時間",
+          "sourceExcerpt": "官方介紹EW系列並列U2-EW各地域預計供應時間，屬新品與供貨公告。",
+          "specificReason": "官方公告與期待上市的留言不是消費者故障；尚無台灣實際交付日期，不能由海外時程或原廠回覆創建問題作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-11-29",
+          "reviewBasis": "manual_original_page_web_and_browser",
+          "reason": "官方公告與期待上市的留言不是消費者故障；尚無台灣實際交付日期，不能由海外時程或原廠回覆創建問題作者。"
+        }
+      ],
+      "reviewerNote": "U2-EW：逐頁人工覆核原始作者、版本及第一人稱；新上市／預購的長期使用證據仍少，不等於沒有個別負評或日後風險。",
+      "attestation": "manual_original_pages_reviewed"
     }
   ]
 }

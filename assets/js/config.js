@@ -3,24 +3,24 @@
   const dashboard = root.applianceDashboard || {};
 
   const meta = {
-    dataDate: "2026-11-28",
-    costcoDate: "2026-11-28",
+    dataDate: "2026-11-29",
+    costcoDate: "2026-11-29",
     expectedCategoryCount: 37,
-    expectedProductCount: 1290,
-    cacheVersion: "20261128-234437-catalog",
-    exchangeSummary: "USD 1 = TWD 32.948",
+    expectedProductCount: 1292,
+    cacheVersion: "20261129-234641-catalog",
+    exchangeSummary: "USD 1 = TWD 32.979",
   };
 
   const exchange = {
     source: "ExchangeRate-API",
-    date: "2026-11-27 00:02 UTC",
-    USD_TWD: 32.948403,
-    GBP_TWD: 43.180949397861944,
-    EUR_TWD: 36.15486995137785,
-    JPY_TWD: 0.20686197765454623,
-    CNY_TWD: 4.936117698330313,
-    HKD_TWD: 4.204052392559882,
-    KRW_TWD: 0.02451806479567084,
+    date: "2026-11-28 00:02 UTC",
+    USD_TWD: 32.97857,
+    GBP_TWD: 43.21997536171104,
+    EUR_TWD: 36.096909847944204,
+    JPY_TWD: 0.206734281988949,
+    CNY_TWD: 4.94362553455831,
+    HKD_TWD: 4.212357764492422,
+    KRW_TWD: 0.024701356784970475,
   };
 
   const categories = [

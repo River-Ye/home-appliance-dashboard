@@ -4157,6 +4157,200 @@
     "三裝置",
     "可換AA電池"
   ]
+},
+{
+  "id": "mouse-zowie-fk2-ew",
+  "category": "mouse",
+  "brand": "ZOWIE",
+  "model": "FK2-EW",
+  "name": "FK2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+  "type": "standard",
+  "rank": 42,
+  "budget": "premium",
+  "channel": "tw",
+  "topPick": false,
+  "price": {
+    "currency": "TWD",
+    "amount": 5490,
+    "converted": 5490,
+    "basis": "retailer_current",
+    "confidence": "2026-11-29 原始瀏覽器核對硬派所選黑色FK2-EW公開預購主區與預購控制",
+    "note": "台灣預購價NT$5,490，硬派預計2026年12月中到貨；交期可能調整，非現貨，不另扣會員券／點數／信用卡回饋。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "USB接收器與隨附線材可自行連接；通路未提供到府安裝服務。"
+  },
+  "image": "https://image.benq.com/is/image/benqco/04-fk2-ew-front-left45?wid=1000&hei=1000&fmt=png-alpha",
+  "buyUrl": "https://www.inpad.com.tw/product.php?act=view&id=14728",
+  "buyLabel": "硬派精璽｜台灣預購（2026年12月中）",
+  "specs": [
+    "類型：標準型無線電競滑鼠，黑色 FK2-EW（台灣預購）",
+    "握型／慣用手：中型對稱機身、右手側鍵；低鼠背，留較多指尖微調空間；原廠腰寬 58.8 mm",
+    "連線：2.4 GHz 無線；USB 2.0／3.0 隨插即用，未列藍牙",
+    "感測器／解析度：光學；官方台灣頁未列感測器料號，DPI 400／800／1000／1200／1600／3200，另可調100–42000",
+    "回報率：125／500／1000／2000／4000／8000 Hz，隨附8K增強型接收器",
+    "按鍵／滾輪：7個按鈕、24段滾輪、分離式Rhythm Click按鍵，Fast／Normal點擊回應",
+    "供電／續航：USB線或接收器充電座；Performance off於1／2／4／8K約143／93／48／29小時，Performance on約29／28／25／22小時",
+    "系統／軟體：免驅動，硬體調整DPI、回報率、工作高度、點擊回應與Motion Sync；官方未列完整OS版本表",
+    "尺寸：長 125.1 x 寬 64.9 x 高 36.4 mm（原廠本體標尺）；前高 29.2 mm",
+    "重量：本體 50 g",
+    "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m傳輸線及替換鼠貼；原廠與通路腳貼Type H／Type E標示不一，依實際到貨確認"
+  ],
+  "description": "FK2-EW把ZOWIE熟悉握型更新至8K、約50g與分離式按鍵，與舊DW並行比較。台灣目前為NT$5,490預購，硬派預計2026年12月中，不能當立即可交付現貨。",
+  "pros": [
+    "約50g機身，與同系列另一款有實際握型差異",
+    "8K接收器隨附並兼作充電座",
+    "免驅動硬體設定，支援Motion Sync與效能模式"
+  ],
+  "cons": [
+    "目前台灣預購，交期及最終配件需依通路到貨確認",
+    "8K效能模式官方續航約22小時，明顯短於1K省電設定",
+    "新款長期第一人稱回報仍少，不借舊DW耐用性或U2-EW個案推定"
+  ],
+  "bestFor": "可等待預購、偏好低背中型握感與微調空間的右手FPS玩家。",
+  "recommendation": "先試握再決定；FK2-EW與現售DW及另一EW握型比較，8K需評估CPU負載和續航。預購交付前不列台灣Top Pick。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-11-29",
+    "note": "2026-11-29 核對硬派與PCParty公開預購價5490，BigGo僅同款PCParty蝦皮5490及已下架狀態、FindPrice exact查詢無相符商品；未取得同版、帶日期及原交易條件可重現的過往低價，不把預購現價當史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-11-29",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"FK2-EW\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22FK2-EW%22"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"FK2-EW\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22FK2-EW%22"
+      }
+    ]
+  },
+  "score": 85,
+  "voltage": "USB 2.0／3.0接收器與USB線供電／充電；本次台灣官方產品頁未列額定V/A，下載搜尋未提供本款EW手冊，不由USB外型、NCC或BSMI推算；未列隨附市電變壓器。",
+  "warranty": "硬派精璽台灣新品預購，同商品頁明列滑鼠原廠保固一年；保固依發票與原廠條款，鼠貼等耗材另依規定。",
+  "tags": [
+    "電競推薦",
+    "台灣預購",
+    "8K",
+    "50g",
+    "低背"
+  ]
+},
+{
+  "id": "mouse-zowie-u2-ew",
+  "category": "mouse",
+  "brand": "ZOWIE",
+  "model": "U2-EW",
+  "name": "U2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+  "type": "standard",
+  "rank": 41,
+  "budget": "premium",
+  "channel": "tw",
+  "topPick": false,
+  "price": {
+    "currency": "TWD",
+    "amount": 5490,
+    "converted": 5490,
+    "basis": "retailer_current",
+    "confidence": "2026-11-29 原始瀏覽器核對硬派所選黑色U2-EW公開預購主區與預購控制",
+    "note": "台灣預購價NT$5,490，硬派預計2026年12月到貨；交期可能調整，非現貨，不另扣會員券／點數／信用卡回饋。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "USB接收器與隨附線材可自行連接；通路未提供到府安裝服務。"
+  },
+  "image": "https://image.benq.com/is/image/benqco/04-u2-ew-front-left45?wid=1000&hei=1000&fmt=png-alpha",
+  "buyUrl": "https://www.inpad.com.tw/zh-tw/product.php?act=view&id=14731",
+  "buyLabel": "硬派精璽｜台灣預購（2026年12月）",
+  "specs": [
+    "類型：標準型無線電競滑鼠，黑色 U2-EW（台灣預購）",
+    "握型／慣用手：中型對稱機身、右手側鍵；左右側內縮腰身，偏抓握與多角度移動；原廠腰寬 58.4 mm",
+    "連線：2.4 GHz 無線；USB 2.0／3.0 隨插即用，未列藍牙",
+    "感測器／解析度：光學；官方台灣頁未列感測器料號，DPI 400／800／1000／1200／1600／3200，另可調100–42000",
+    "回報率：125／500／1000／2000／4000／8000 Hz，隨附8K增強型接收器",
+    "按鍵／滾輪：7個按鈕、24段滾輪、分離式Rhythm Click按鍵，Fast／Normal點擊回應",
+    "供電／續航：USB線或接收器充電座；Performance off於1／2／4／8K約143／93／48／29小時，Performance on約29／28／25／22小時",
+    "系統／軟體：免驅動，硬體調整DPI、回報率、工作高度、點擊回應與Motion Sync；官方未列完整OS版本表",
+    "尺寸：長 123.3 x 寬 64.3 x 高 38.1 mm（原廠本體標尺）；前高 31.8 mm",
+    "重量：本體 52 g",
+    "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m傳輸線及替換鼠貼；原廠與通路腳貼Type H／Type E標示不一，依實際到貨確認"
+  ],
+  "description": "U2-EW把ZOWIE熟悉握型更新至8K、約52g與分離式按鍵，與舊DW並行比較。台灣目前為NT$5,490預購，硬派預計2026年12月，不能當立即可交付現貨。",
+  "pros": [
+    "約52g機身，與同系列另一款有實際握型差異",
+    "8K接收器隨附並兼作充電座",
+    "免驅動硬體設定，支援Motion Sync與效能模式"
+  ],
+  "cons": [
+    "目前台灣預購，交期及最終配件需依通路到貨確認",
+    "8K效能模式官方續航約22小時，明顯短於1K省電設定",
+    "早期贈樣評測仍提指紋油痕與偏響滾輪，未達集中災情門檻"
+  ],
+  "bestFor": "可等待預購、偏好內縮腰身與右手抓握的FPS玩家。",
+  "recommendation": "先試握再決定；U2-EW與現售DW及另一EW握型比較，8K需評估CPU負載和續航。預購交付前不列台灣Top Pick。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-11-29",
+    "note": "2026-11-29 核對硬派與PCParty公開預購價5490，BigGo僅同款PCParty蝦皮5490及已下架狀態、FindPrice exact查詢無相符商品；未取得同版、帶日期及原交易條件可重現的過往低價，不把預購現價當史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-11-29",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"U2-EW\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22U2-EW%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"U2-EW\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22U2-EW%22"
+      }
+    ]
+  },
+  "score": 86,
+  "voltage": "USB 2.0／3.0接收器與USB線供電／充電；本次台灣官方產品頁未列額定V/A，下載搜尋未提供本款EW手冊，不由USB外型、NCC或BSMI推算；未列隨附市電變壓器。",
+  "warranty": "硬派精璽台灣新品預購，同商品頁明列滑鼠原廠保固一年；保固依發票與原廠條款，鼠貼等耗材另依規定。",
+  "tags": [
+    "電競推薦",
+    "台灣預購",
+    "8K",
+    "52g",
+    "抓握"
+  ]
 }
 ]);
 })();
