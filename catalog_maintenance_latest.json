@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "dataDate": "2026-11-29",
-  "checkedAt": "2026-11-28T23:46:41.284Z",
+  "checkedAt": "2026-11-28T23:57:17.102Z",
   "baselineRef": "42c016957fac838701b1f7317f631b062f408aae",
   "policy": {
     "exactModelOrReviewedSourceBindingOnly": true,
@@ -36,7 +36,7 @@
     "priceDrops": 5,
     "priceRises": 1,
     "linkChanges": 25,
-    "imageChanges": 1,
+    "imageChanges": 2,
     "historicalLowChanges": 13,
     "historicalLowPriceChanges": 1,
     "historicalFound": 663,
@@ -37248,6 +37248,11 @@
         "id": "monitor-asus-xg27acsr",
         "before": "https://www.sinya.com.tw/upload/prod_hb/prod_227313_1786928447.png",
         "after": "https://dlcdnwebimgs.asus.com/gain/9DAD1A48-800C-48CF-B561-968F56200CAC/w717/h525/fwebp"
+      },
+      {
+        "id": "vacuum-hitachi-pv-xh4p",
+        "before": "https://www.jarvis.com.tw/images/detailed/15/pvxh4p-main.jpg",
+        "after": "https://www.hitachi-homeappliances.com.tw/upload/products/pgroup23542504032531.jpg"
       }
     ],
     "historicalLows": [
@@ -50578,7 +50583,7 @@
     "carriedEvidence": true
   },
   "manualPriceReview": {
-    "checkedAt": "2026-11-28T23:46:41.284Z",
+    "checkedAt": "2026-11-28T23:57:17.102Z",
     "scope": "original_product_page_and_exact_sku_api",
     "approvedSourceCount": 571,
     "rows": [
@@ -51585,7 +51590,7 @@
     ]
   },
   "reviewScope": {
-    "checkedAt": "2026-11-28T23:46:41.284Z",
+    "checkedAt": "2026-11-28T23:57:17.102Z",
     "completePerExistingModelSuccessorMapping": false,
     "fullGenerationResearchComplete": false,
     "japaneseBrandBoundaryCells": 333,
@@ -51632,13 +51637,13 @@
     "officialLifeCycleSourcesRequested": 9,
     "limitations": "全目錄重取購買來源、圖片及已知史低來源。來源可讀與同型號可復核不代表歷史成交價每筆重新成立。限流、區域差異及原廠未披露換代關係，逐型台灣後繼對照仍未完成。短期活動保留實際截止時間；即將到期者排除優惠，發佈前另重查原頁。原頁與API無法交叉驗證者保留例外。",
     "nativeImageReview": {
-      "checkedAt": "2026-11-28T23:44:33.059Z",
-      "productionOriginEmbeddingChecks": 134,
+      "checkedAt": "2026-11-28T23:56:45.320Z",
+      "productionOriginEmbeddingChecks": 136,
       "viewports": [
         1440,
         390
       ],
-      "changedImageUrls": 1,
+      "changedImageUrls": 2,
       "newProductImageIds": [
         "mouse-zowie-fk2-ew",
         "mouse-zowie-u2-ew"
@@ -52775,6 +52780,34 @@
       "tracking_out_of_stock": 30,
       "unconfirmed": 98,
       "model_unverified": 50
+    },
+    "ciImageRepair": {
+      "failedRunId": 46203659669,
+      "failedHeadSha": "1cab41395b4c0008eccc8f1cb49f0450f558fcab",
+      "failedStatus": 415,
+      "productId": "vacuum-hitachi-pv-xh4p",
+      "officialSource": "https://www.hitachi-homeappliances.com.tw/products/products_03.php?pid=PVXH4P",
+      "sameOldImageHostProducts": 1,
+      "nativeVerification": [
+        {
+          "id": "vacuum-hitachi-pv-xh4p",
+          "url": "https://www.hitachi-homeappliances.com.tw/upload/products/pgroup23542504032531.jpg",
+          "ok": true,
+          "naturalWidth": 200,
+          "naturalHeight": 300,
+          "checkedAt": "2026-11-28T23:56:45.220Z",
+          "width": 1440
+        },
+        {
+          "id": "vacuum-hitachi-pv-xh4p",
+          "url": "https://www.hitachi-homeappliances.com.tw/upload/products/pgroup23542504032531.jpg",
+          "ok": true,
+          "naturalWidth": 200,
+          "naturalHeight": 300,
+          "checkedAt": "2026-11-28T23:56:45.320Z",
+          "width": 390
+        }
+      ]
     }
   }
 }

@@ -2567,7 +2567,7 @@
       "confidence": "Jarvis 家電 2026-08-14 exact-model 台灣新品頁公開售價",
       "basis": "retailer_current"
     },
-    "image": "https://www.jarvis.com.tw/images/detailed/15/pvxh4p-main.jpg",
+    "image": "https://www.hitachi-homeappliances.com.tw/upload/products/pgroup23542504032531.jpg",
     "buyUrl": "https://www.jarvis.com.tw/appliances/hitachi/vacuum-hitachi/hitachi-pvxh4p/",
     "buyLabel": "Jarvis 家電",
     "installation": {
