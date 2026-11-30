@@ -209,11 +209,11 @@
     "name": "免清洗多功能破壁調理機",
     "price": {
       "currency": "TWD",
-      "amount": 9440,
-      "converted": 9440,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "amount": 11800,
+      "converted": 11800,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome 新商品編號 DMAY51-A900JD9LY 原頁明示「1200mL 大容量 破壁調理機 DJ12M-K8S 免清洗」，折扣價 9440元，可加入購物車，API 庫存 20。金額未扣會員券、點數或信用卡回饋。 PChome 新商品編號 DMAY51-A900JD9LY 原頁明示「1200mL 大容量 破壁調理機 DJ12M-K8S 免清洗」，折扣價 9440元，可加入購物車，API 庫存 20。金額未扣會員券、點數或信用卡回饋。公開折扣 NT$9,440，網路價 NT$11,800，主商品 directPromotions 截至 2026-11-30 23:59:59（台灣）。"
+      "note": "2026-12-01 PChome 同DJ12M-K8S公開價NT$11,800，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900HB8CN/000001_1780309793.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY51-A900JD9LY",
@@ -404,10 +404,10 @@
     "price": {
       "currency": "USD",
       "amount": 99.99,
-      "converted": 3297,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-11-29 匯率換算",
+      "converted": 3296,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-11-30 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-11-30 Ninja BN701 原購買頁公開US$99.99，可下單；未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險，美國配送條件不等於台灣可送。公開廠商折扣至2026-12-05（美國通路日期）。"
+      "note": "2026-12-01 Ninja BN701 原購買頁公開US$99.99，可下單；未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險，美國配送條件不等於台灣可送。公開廠商折扣至2026-12-05（美國通路日期）。"
     },
     "image": "https://ak1.ostkcdn.com/images/products/is/images/direct/d1c25153baa2aa99eae7831be826d2a51d87c485/Ninja-BN701-Professional-Plus-Blender-with-Auto-iQ.jpg",
     "buyUrl": "https://www.abt.com/Ninja-Professional-Plus-Blender-with-Auto-iQ-in-Gray-BN701/p/230106.html",
@@ -442,14 +442,14 @@
       "status": "found",
       "amount": 79.99,
       "currency": "USD",
-      "converted": 2638,
+      "converted": 2637,
       "sourceUrl": "https://deal.ai/p/ninja-bn701-professional-plus-blender-6aef3cebb87d9ffb97235f94",
       "sourceTitle": "Deal.ai – Ninja BN701 Professional Plus Blender price history (Abt Electronics)",
       "evidenceSnippet": "Deal.ai 的 BN701 72 oz 逐店紀錄於 2026-11-15 20:34 UTC 擷取 Abt Electronics 新品有貨 US$79.99。Abt 美國原商品頁同型 BN701、UPC 622356561884，11/18 仍為公開售價 US$79.99（原廠即時折讓至 11/21）。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-11-29 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-11-30 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -492,11 +492,11 @@
     "name": "VITA PREP 2.3 匹馬力生機調理機",
     "price": {
       "currency": "TWD",
-      "amount": 22300,
-      "converted": 22300,
-      "confidence": "2026-11-04 Chrome人工核對原商品主價格與可購狀態。",
+      "amount": 23980,
+      "converted": 23980,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-04 晚間原生Chrome覆核：VITA PREP主商品公開顯示NT$22300，加入購物車可用；如頁面有活動折後/折扣價，僅採已顯示金額，不另扣會員券、點數、信用卡或登錄回饋。限時活動及出貨條件依原頁。"
+      "note": "2026-12-01 PChome 同VITA PREP公開價NT$23,980，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/QBAO0FA9008QMG3/000001_1782719707.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAO0F-A9008QMG3",
@@ -892,12 +892,12 @@
       "currency": "TWD",
       "amount": 49500,
       "converted": 49500,
-      "confidence": "PChome 2026-07-21 API 公開價",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$49,500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY0HA9009QNF5/000001_1782873831.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY0H-A9009QNF5",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "高效能馬達",
       "隔音罩",
@@ -989,12 +989,12 @@
       "currency": "TWD",
       "amount": 28200,
       "converted": 28200,
-      "confidence": "2026-11-04 Chrome逐筆核對同型號／所選版本的主商品公開價；折價券、信用卡、點數與未反映於主價的結帳優惠另計。",
-      "note": "原刊登目前無可購主區，金額保留為先前參考價。其他 825 SpaceSaver 通路的程式或容杯組合不同，未代入。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$28,200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/QBAO0GA900A6DWK/000001_1782719457.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAO0G-A900A6DWK",
-    "buyLabel": "PChome（原刊登供貨未確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "3.8 匹",
       "數位控制",
@@ -1084,11 +1084,11 @@
     "name": "Designer 650 高效能食物調理機寶石紅",
     "price": {
       "currency": "TWD",
-      "amount": 22780,
-      "converted": 22780,
-      "confidence": "2026-11-23 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 26800,
+      "converted": 26800,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-23 PChome 同Designer 650公開價NT$22,780，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同Designer 650公開價NT$26,800，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYBBA900K6VSY/000001_1783390508.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYBB-A900K6VSY",
@@ -1378,12 +1378,12 @@
       "currency": "TWD",
       "amount": 3793,
       "converted": 3793,
-      "confidence": "可信通路查核價",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$3,793保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900J7NYF/000001_1757141350.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY4Y-A900J7NYF",
-    "buyLabel": "PChome（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "加熱豆漿",
       "破壁料理",
@@ -1667,11 +1667,11 @@
     "name": "超高速全營養調理機",
     "price": {
       "currency": "TWD",
-      "amount": 11911,
-      "converted": 11911,
-      "confidence": "PChome 2026-11-12 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "amount": 12900,
+      "converted": 12900,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-12 PChome 原 SKU 公開價 NT$11911，API Qty 1；個人券、點數、信用卡回饋及配送安裝費另計。"
+      "note": "2026-12-01 PChome 同MMBH6P6BTW公開價NT$12,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYDLA900IH6GZ/000001_1782875037.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYDL-A900IH6GZ",
@@ -1963,12 +1963,12 @@
       "currency": "TWD",
       "amount": 1899,
       "converted": 1899,
-      "confidence": "2026-11-04 Chrome逐筆核對同型號／所選版本的主商品公開價；折價券、信用卡、點數與未反映於主價的結帳優惠另計。",
-      "note": "主商品網路價1899，產品規格圖明示MJPBJ01DEMTW；不採API1775或結帳下單再折。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYFGA900IXDP8/000001_1749698286.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",
-    "buyLabel": "PChome 小米官方旗艦館",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "1.75L 冷飲 / 1.4L 熱飲",
       "混拌 500W / 加熱 800W",
@@ -2062,9 +2062,9 @@
       "currency": "TWD",
       "amount": 1599,
       "converted": 1599,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-30 Costco好市多同TECO XYFYS007W白色公開單品價NT$1,599（含運）；已核對原父頁連結的149225-WHITE子商品可下單，父頁需先選色。需具好市多會員資格，未扣黑鑽輸碼、聯名卡回饋、黑鑽會員回饋或個人券。未見公開折扣明確結束日，價格及庫存以下單時為準。"
+      "note": "2026-12-01 Costco好市多同TECO XYFYS007W白色公開單品價NT$1,599（含運），已核對原父頁連結的149225-WHITE子商品主區、數量1與type=submit加入購物車可用；父頁需先選色。需具好市多會員資格，未扣個人券、黑鑽輸碼或聯名卡回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hcd/he8/292858303643678.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/TECO-Blender-With-Variable-Speeds-XYFYS007W/p/149225",
@@ -2160,13 +2160,13 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-11-26 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-26 Costco好市多同TB401TW公開單品價NT$9,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡NT$9,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/he0/hb8/400499548815390.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Ninja-Detect-Food-Processor-TB401TW/p/156889",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "2.1L 調理壺 / 1.9L 調理碗 / 700ml 隨行杯",
       "1200W",

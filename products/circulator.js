@@ -202,13 +202,13 @@
       "currency": "TWD",
       "amount": 4200,
       "converted": 4200,
-      "confidence": "PChome 2026-11-12 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-12 PChome 原 SKU 公開價 NT$4200，API Qty 6；個人券、點數、信用卡回饋及配送安裝費另計。"
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$4,200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLYA900EV5DV/000001_1649666306.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMABLY-A900EV5DV",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "10 吋",
       "DC 馬達",
@@ -394,11 +394,11 @@
     "name": "62-TW 黑色渦流空氣循環扇",
     "price": {
       "currency": "TWD",
-      "amount": 3686,
-      "converted": 3686,
-      "confidence": "2026-11-20 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 3880,
+      "converted": 3880,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DMAB3X-A900IIGO1 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$3,686。"
+      "note": "2026-12-01 PChome 同62-TW公開價NT$3,880，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB3XA900IIGO1/000001_1765272569.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAB3X-A900IIGO1",
@@ -1066,12 +1066,13 @@
       "currency": "TWD",
       "amount": 1890,
       "converted": 1890,
-      "confidence": "Yahoo購物中心 2026-08-25 exact-model 公開結構化價格",
-      "basis": "retailer_current"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "basis": "retailer_current",
+      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$1,890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE18A900K5EJK/000001_1782367256.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/TECO%E6%9D%B1%E5%85%83-11%E5%90%8B%E6%99%BA%E8%83%BD%E8%81%B2%E6%8E%A7DC%E9%A6%AC%E9%81%943D%E5%BE%AA%E7%92%B0%E6%89%87-XYFXA1101CB-12063164.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "11 吋",
       "DC 馬達",

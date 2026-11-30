@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-01",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -103418,6 +103418,453 @@
       "candidateReviews": [],
       "reviewerNote": "SJ-PX43-SS：web搜尋四組完整型號跨兩個目標網站均無結果，並人工檢視短型號／空格別名發現查詢，未見exact-model候選，因此使用no-candidate attestation；這不是完全沒有負評的宣稱。Yahoo直取補充查詢皆HTTP500，明列失敗且未當作無結果證據；Google連結是同字串可重現查詢入口。",
       "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "mouse-zowie-ec1-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "EC1-EW",
+      "name": "EC1-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "status": "completed",
+      "reviewedAt": "2026-12-01",
+      "reviewBatch": "mouse",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"EC1-EW\" site:ptt.cc",
+          "queryUrl": "https://www.google.com/search?q=%22EC1-EW%22%20site%3Aptt.cc"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"EC1-EW\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22EC1-EW%22%20site%3Amobile01.com"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"EC1-EW\" site:reddit.com/r/MouseReview",
+          "queryUrl": "https://www.google.com/search?q=%22EC1-EW%22%20site%3Areddit.com%2Fr%2FMouseReview"
+        }
+      ],
+      "candidateDisposition": "EC1-EW：PTT與Mobile01完整型號搜尋未得候選，另回到Reddit原頁逐作者辨別新EW、舊DW、未交付待購與影片轉載；未核得六名跨兩站同一問題。",
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xv4hg1/zowie_ec3ew_coming_soon/",
+          "title": "Zowie EC3-EW coming soon?"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1x9b8h3/am_i_tripping_or_did_zowie_change_plans_fallen/",
+          "title": "Am I tripping, or did Zowie change plans?"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Suitedbadge401",
+            "bulgogeta",
+            "bblnx"
+          ],
+          "locator": "原貼、bulgogeta供應時間表、bblnx聲音評論、EC2-EW待購提問",
+          "sourceExcerpt": "EC1-EW明列新品與海外供應名單；bblnx根據網上影片批評聲音，並未自述收到這個型號。EC2-EW留言是詢問下一隻要買哪款。",
+          "specificReason": "系列宣傳／價格評論、網上影片轉述和未交付待購不算EC1-EW第一人稱同故障；U2下單或舊DW不能移到本型。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "系列宣傳／價格評論、網上影片轉述和未交付待購不算EC1-EW第一人稱同故障；U2下單或舊DW不能移到本型。",
+          "modelBoundaryEvidence": "bulgogeta USA/Canada/PAN-EU supply list"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "ZOWIESupport"
+          ],
+          "locator": "原廠帳號原貼Expected Product Availability分地域表",
+          "sourceExcerpt": "ZOWIESupport列EC1-EW在USA、Canada、PAN-EU的預定時間，並請其他地區追蹤本地資訊。",
+          "specificReason": "原廠公告不是消費者故障，海外預計供貨不等台灣實際上市，也不增加獨立負評人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "原廠公告不是消費者故障，海外預計供貨不等台灣實際上市，也不增加獨立負評人數。",
+          "modelBoundaryEvidence": "ZOWIESupport supply list"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xv4hg1/zowie_ec3ew_coming_soon/",
+          "title": "Zowie EC3-EW coming soon?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "No-Royal-1783",
+            "Sallos_Vallat"
+          ],
+          "locator": "No-Royal-1783原貼與Sallos_Vallat EC1-EW留言",
+          "sourceExcerpt": "原貼在EloShapes見EC2-EW／EC3-EW coming soon，作者談舊EC3-DW較重，並期待新款；留言詢問EC1-EW在哪裡。",
+          "specificReason": "作者明說候選尚未正式確認、自己等新款，沒有EC1-EW持有後故障；舊EC3-DW重量偏好與等待EC1不能作本型故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "作者明說候選尚未正式確認、自己等新款，沒有EC1-EW持有後故障；舊EC3-DW重量偏好與等待EC1不能作本型故障。",
+          "modelBoundaryEvidence": "Sallos_Vallat Where is the EC1-EW comment"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1x9b8h3/am_i_tripping_or_did_zowie_change_plans_fallen/",
+          "title": "Am I tripping, or did Zowie change plans?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "SSudios",
+            "Sallos_Vallat",
+            "Affectionate-Fly-390"
+          ],
+          "locator": "原貼、SSudios影片來源說明、Sallos_Vallat DW猜測、Affectionate-Fly-390 estimated/unofficial列表",
+          "sourceExcerpt": "SSudios貼職業選手影片，Sallos_Vallat討論灰色EC1-DW；Affectionate-Fly-390自行估計EW規格與時間，明示unofficial。",
+          "specificReason": "影片轉貼、原型外觀及非官方估計不是EC1-EW第一人稱耐用性／故障；不得以FCC日期推上市或計算負評作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "影片轉貼、原型外觀及非官方估計不是EC1-EW第一人稱耐用性／故障；不得以FCC日期推上市或計算負評作者。",
+          "modelBoundaryEvidence": "Affectionate-Fly-390 explicitly unofficial EC1-EW list"
+        }
+      ],
+      "reviewerNote": "EC1-EW：人工讀取原頁及具名作者，不把搜尋摘要或按讚計入人數；目前為預購，長期使用資料稀少，不等於沒有個別負評或往後風險。直接HTTP Reddit為空殼，採web原頁可讀正文人工覆核，已留來源查核限制。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "mouse-zowie-ec2-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "EC2-EW",
+      "name": "EC2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "status": "completed",
+      "reviewedAt": "2026-12-01",
+      "reviewBatch": "mouse",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"EC2-EW\" site:ptt.cc",
+          "queryUrl": "https://www.google.com/search?q=%22EC2-EW%22%20site%3Aptt.cc"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"EC2-EW\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22EC2-EW%22%20site%3Amobile01.com"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"EC2-EW\" site:reddit.com/r/MouseReview",
+          "queryUrl": "https://www.google.com/search?q=%22EC2-EW%22%20site%3Areddit.com%2Fr%2FMouseReview"
+        }
+      ],
+      "candidateDisposition": "EC2-EW：PTT與Mobile01完整型號搜尋未得候選，另回到Reddit原頁逐作者辨別新EW、舊DW、未交付待購與影片轉載；未核得六名跨兩站同一問題。",
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xv4hg1/zowie_ec3ew_coming_soon/",
+          "title": "Zowie EC3-EW coming soon?"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xpgi39/zowie_ec2_ew/",
+          "title": "Zowie ec2 EW"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1x9b8h3/am_i_tripping_or_did_zowie_change_plans_fallen/",
+          "title": "Am I tripping, or did Zowie change plans?"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Suitedbadge401",
+            "bulgogeta",
+            "bblnx"
+          ],
+          "locator": "原貼、bulgogeta供應時間表、bblnx聲音評論、EC2-EW待購提問",
+          "sourceExcerpt": "EC2-EW明列新品與海外供應名單；bblnx根據網上影片批評聲音，並未自述收到這個型號。EC2-EW留言是詢問下一隻要買哪款。",
+          "specificReason": "系列宣傳／價格評論、網上影片轉述和未交付待購不算EC2-EW第一人稱同故障；U2下單或舊DW不能移到本型。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "系列宣傳／價格評論、網上影片轉述和未交付待購不算EC2-EW第一人稱同故障；U2下單或舊DW不能移到本型。",
+          "modelBoundaryEvidence": "bulgogeta supply list and 待購選型提問"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "ZOWIESupport"
+          ],
+          "locator": "原廠帳號原貼Expected Product Availability分地域表",
+          "sourceExcerpt": "ZOWIESupport列EC2-EW在USA、Canada、PAN-EU的預定時間，並請其他地區追蹤本地資訊。",
+          "specificReason": "原廠公告不是消費者故障，海外預計供貨不等台灣實際上市，也不增加獨立負評人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "原廠公告不是消費者故障，海外預計供貨不等台灣實際上市，也不增加獨立負評人數。",
+          "modelBoundaryEvidence": "ZOWIESupport supply list"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xv4hg1/zowie_ec3ew_coming_soon/",
+          "title": "Zowie EC3-EW coming soon?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "No-Royal-1783",
+            "Sallos_Vallat"
+          ],
+          "locator": "No-Royal-1783原貼與Sallos_Vallat EC1-EW留言",
+          "sourceExcerpt": "原貼在EloShapes見EC2-EW／EC3-EW coming soon，作者談舊EC3-DW較重，並期待新款；留言詢問EC1-EW在哪裡。",
+          "specificReason": "作者明說候選尚未正式確認、自己等新款，沒有EC2-EW持有後故障；舊EC3-DW重量偏好與等待EC1不能作本型故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "作者明說候選尚未正式確認、自己等新款，沒有EC2-EW持有後故障；舊EC3-DW重量偏好與等待EC1不能作本型故障。",
+          "modelBoundaryEvidence": "No-Royal-1783 original EloShapes coming soon sentence"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xpgi39/zowie_ec2_ew/",
+          "title": "Zowie ec2 EW",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "zneelix1337",
+            "OkTank3258",
+            "No_Tonight_5278",
+            "Repulsive_Letter2183"
+          ],
+          "locator": "zneelix1337原貼；OkTank3258充電座回覆；No_Tonight_5278及Repulsive_Letter2183後文",
+          "sourceExcerpt": "原貼來自apex影片截圖。OkTank3258明指EC2-DW充電座敏感並出售舊款；No_Tonight_5278提EC1-DW清潔接點，Repulsive_Letter2183抱怨自己EC2 DW按鍵及電池。",
+          "specificReason": "這三個第一人稱抱怨都明指舊DW而非EC2-EW；截圖轉載與尚待購的新EW不得套用舊款故障。保留個別風險但不計入本型集中問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "這三個第一人稱抱怨都明指舊DW而非EC2-EW；截圖轉載與尚待購的新EW不得套用舊款故障。保留個別風險但不計入本型集中問題。",
+          "modelBoundaryEvidence": "zneelix1337 original post and OkTank3258 future EW sentence"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1x9b8h3/am_i_tripping_or_did_zowie_change_plans_fallen/",
+          "title": "Am I tripping, or did Zowie change plans?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "SSudios",
+            "Sallos_Vallat",
+            "Affectionate-Fly-390"
+          ],
+          "locator": "原貼、SSudios影片來源說明、Sallos_Vallat DW猜測、Affectionate-Fly-390 estimated/unofficial列表",
+          "sourceExcerpt": "SSudios貼職業選手影片，Sallos_Vallat討論灰色EC1-DW；Affectionate-Fly-390自行估計EW規格與時間，明示unofficial。",
+          "specificReason": "影片轉貼、原型外觀及非官方估計不是EC2-EW第一人稱耐用性／故障；不得以FCC日期推上市或計算負評作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "影片轉貼、原型外觀及非官方估計不是EC2-EW第一人稱耐用性／故障；不得以FCC日期推上市或計算負評作者。",
+          "modelBoundaryEvidence": "xtM2 ec2-ew comment and Affectionate-Fly-390 list"
+        }
+      ],
+      "reviewerNote": "EC2-EW：人工讀取原頁及具名作者，不把搜尋摘要或按讚計入人數；目前為預購，長期使用資料稀少，不等於沒有個別負評或往後風險。直接HTTP Reddit為空殼，採web原頁可讀正文人工覆核，已留來源查核限制。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "mouse-zowie-ec3-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "EC3-EW",
+      "name": "EC3-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "status": "completed",
+      "reviewedAt": "2026-12-01",
+      "reviewBatch": "mouse",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"EC3-EW\" site:ptt.cc",
+          "queryUrl": "https://www.google.com/search?q=%22EC3-EW%22%20site%3Aptt.cc"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"EC3-EW\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22EC3-EW%22%20site%3Amobile01.com"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"EC3-EW\" site:reddit.com/r/MouseReview",
+          "queryUrl": "https://www.google.com/search?q=%22EC3-EW%22%20site%3Areddit.com%2Fr%2FMouseReview"
+        }
+      ],
+      "candidateDisposition": "EC3-EW：PTT與Mobile01完整型號搜尋未得候選，另回到Reddit原頁逐作者辨別新EW、舊DW、未交付待購與影片轉載；未核得六名跨兩站同一問題。",
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xv4hg1/zowie_ec3ew_coming_soon/",
+          "title": "Zowie EC3-EW coming soon?"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xpgi39/zowie_ec2_ew/",
+          "title": "Zowie ec2 EW"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Suitedbadge401",
+            "bulgogeta",
+            "bblnx"
+          ],
+          "locator": "原貼、bulgogeta供應時間表、bblnx聲音評論、EC2-EW待購提問",
+          "sourceExcerpt": "EC3-EW明列新品與海外供應名單；bblnx根據網上影片批評聲音，並未自述收到這個型號。EC2-EW留言是詢問下一隻要買哪款。",
+          "specificReason": "系列宣傳／價格評論、網上影片轉述和未交付待購不算EC3-EW第一人稱同故障；U2下單或舊DW不能移到本型。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "系列宣傳／價格評論、網上影片轉述和未交付待購不算EC3-EW第一人稱同故障；U2下單或舊DW不能移到本型。",
+          "modelBoundaryEvidence": "bulgogeta supply list"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "ZOWIESupport"
+          ],
+          "locator": "原廠帳號原貼Expected Product Availability分地域表",
+          "sourceExcerpt": "ZOWIESupport列EC3-EW在USA、Canada、PAN-EU的預定時間，並請其他地區追蹤本地資訊。",
+          "specificReason": "原廠公告不是消費者故障，海外預計供貨不等台灣實際上市，也不增加獨立負評人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "原廠公告不是消費者故障，海外預計供貨不等台灣實際上市，也不增加獨立負評人數。",
+          "modelBoundaryEvidence": "ZOWIESupport supply list"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xv4hg1/zowie_ec3ew_coming_soon/",
+          "title": "Zowie EC3-EW coming soon?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "No-Royal-1783",
+            "Sallos_Vallat"
+          ],
+          "locator": "No-Royal-1783原貼與Sallos_Vallat EC1-EW留言",
+          "sourceExcerpt": "原貼在EloShapes見EC2-EW／EC3-EW coming soon，作者談舊EC3-DW較重，並期待新款；留言詢問EC1-EW在哪裡。",
+          "specificReason": "作者明說候選尚未正式確認、自己等新款，沒有EC3-EW持有後故障；舊EC3-DW重量偏好與等待EC1不能作本型故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "作者明說候選尚未正式確認、自己等新款，沒有EC3-EW持有後故障；舊EC3-DW重量偏好與等待EC1不能作本型故障。",
+          "modelBoundaryEvidence": "No-Royal-1783 original title and post"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xpgi39/zowie_ec2_ew/",
+          "title": "Zowie ec2 EW",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "zneelix1337",
+            "OkTank3258",
+            "No_Tonight_5278",
+            "Repulsive_Letter2183"
+          ],
+          "locator": "paulvincent07留言及OkTank3258／Repulsive_Letter2183舊DW抱怨",
+          "sourceExcerpt": "paulvincent07只表示期待ec3-ew在Q1推出，沒有自述用過；OkTank3258與Repulsive_Letter2183抱怨的是EC2-DW，No_Tonight_5278是EC1-DW。",
+          "specificReason": "EC3-EW只有未交付期待；相鄰的充電座、按鍵和電池抱怨逐人明指EC2-DW／EC1-DW，不轉作EC3-EW問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-01",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "EC3-EW只有未交付期待；相鄰的充電座、按鍵和電池抱怨逐人明指EC2-DW／EC1-DW，不轉作EC3-EW問題。",
+          "modelBoundaryEvidence": "paulvincent07 Q1 release maybe comment"
+        }
+      ],
+      "reviewerNote": "EC3-EW：人工讀取原頁及具名作者，不把搜尋摘要或按讚計入人數；目前為預購，長期使用資料稀少，不等於沒有個別負評或往後風險。直接HTTP Reddit為空殼，採web原頁可讀正文人工覆核，已留來源查核限制。",
+      "attestation": "manual_original_pages_reviewed"
     }
   ]
 }

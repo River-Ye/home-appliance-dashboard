@@ -1107,31 +1107,47 @@
   // 2026-11-04 exact-SKU price and source-status updates.
   {
     const product = products.find(({ id }) => id === "comforter-hiyori-thin-deat3aa900bfnyl");
-    Object.assign(product.price, {
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 750,
+        "converted": 750,
+        "basis": "retailer_current",
+        "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$750保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（同版本待確認／先前參考價）"
     });
-    product.buyLabel = "PChome 24h（原通路缺貨，查看供貨）";
   }
 
   {
     const product = products.find(({ id }) => id === "comforter-best-tencel-qfav6za9009hy1d");
-    Object.assign(product.price, {
-      "currency": "TWD",
-      "amount": 1112,
-      "converted": 1112,
-      "basis": "retailer_current",
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-25 PChome 同QFAV6Z-A9009HY1D公開價NT$1,112，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1056,
+        "converted": 1056,
+        "basis": "retailer_current",
+        "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-01 PChome 同QFAV6Z-A9009HY1D公開價NT$1,056，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
+      },
+      "buyLabel": "PChome 24h"
     });
-    product.buyLabel = "PChome 24h";
   }
 
   {
     const product = products.find(({ id }) => id === "comforter-shikoku-washable-debclla900jcc6a");
-    Object.assign(product.price, {
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 5856,
+        "converted": 5856,
+        "basis": "retailer_current",
+        "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$5,856保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（同版本待確認／先前參考價）"
     });
-    product.buyLabel = "PChome（原商品已售完，查看供貨）";
   }
 
   {
@@ -1144,54 +1160,76 @@
 
   {
     const product = products.find(({ id }) => id === "comforter-tanaka-silk-deatiwa900ayfmu");
-    Object.assign(product.price, {
-      "currency": "TWD",
-      "amount": 4428,
-      "converted": 4428,
-      "basis": "retailer_current",
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-24 PChome 同DEATIW-A900AYFMU公開價NT$4,428，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 4428,
+        "converted": 4428,
+        "basis": "retailer_current",
+        "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-01 PChome 同DEATIW-A900AYFMU公開價NT$4,428，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
+      },
+      "buyLabel": "PChome 24h"
     });
-    product.buyLabel = "PChome 24h";
   }
 
   {
     const product = products.find(({ id }) => id === "comforter-shikoku-sofair-deatgma900hqsfg");
-    Object.assign(product.price, {
-      "amount": 9231,
-      "converted": 9231,
-      "confidence": "2026-11-04 Chrome逐筆核對同型號／所選版本的主商品公開價；折價券、信用卡、點數與未反映於主價的結帳優惠另計。",
-      "note": "Chrome原頁主商品DEATGM-A900HQSFG／SOFAIR WARM 無重力空氣暖被雙人 190×210 cm（DEATGM-A900HQSFG）可核對，公開主區售價9231元，購買按鈕可用；不扣個人券、信用卡、點數或贈品。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 9231,
+        "converted": 9231,
+        "basis": "retailer_current",
+        "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-01 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$9,231保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（原商品已售完，查看供貨）"
     });
   }
 
   {
     const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900c15jx");
-    Object.assign(product.price, {
-      "amount": 1415,
-      "converted": 1415,
-      "confidence": "2026-11-04 Chrome逐筆核對同型號／所選版本的主商品公開價；折價券、信用卡、點數與未反映於主價的結帳優惠另計。",
-      "note": "Chrome原頁主商品DEATIB-A900C15JX／澳洲純羊毛被單人 135×195 cm（DEATIB-A900C15JX）可核對，公開主區售價1415元，購買按鈕可用；不扣個人券、信用卡、點數或贈品。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1415,
+        "converted": 1415,
+        "basis": "retailer_current",
+        "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,415保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（同版本待確認／先前參考價）"
     });
   }
 
   {
     const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900c15xv");
-    Object.assign(product.price, {
-      "amount": 1510,
-      "converted": 1510,
-      "confidence": "2026-11-04 Chrome逐筆核對同型號／所選版本的主商品公開價；折價券、信用卡、點數與未反映於主價的結帳優惠另計。",
-      "note": "Chrome原頁主商品DEATIB-A900C15XV／澳洲純羊毛被雙人 180×210 cm（DEATIB-A900C15XV）可核對，公開主區售價1510元，購買按鈕可用；不扣個人券、信用卡、點數或贈品。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1510,
+        "converted": 1510,
+        "basis": "retailer_current",
+        "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,510保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（同版本待確認／先前參考價）"
     });
   }
 
   {
     const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900aytrq");
-    Object.assign(product.price, {
-      "amount": 2650,
-      "converted": 2650,
-      "confidence": "2026-11-04 Chrome逐筆核對同型號／所選版本的主商品公開價；折價券、信用卡、點數與未反映於主價的結帳優惠另計。",
-      "note": "Chrome原頁主商品DEATIB-A900AYTRQ／澳洲純羊毛被歐式加大 240×210 cm（DEATIB-A900AYTRQ）可核對，公開主區售價2650元，購買按鈕可用；不扣個人券、信用卡、點數或贈品。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2650,
+        "converted": 2650,
+        "basis": "retailer_current",
+        "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,650保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（同版本待確認／先前參考價）"
     });
   }
 
@@ -1271,6 +1309,21 @@
     });
     product.buyUrl = "https://www.hola.com.tw/p/014408625";
     product.buyLabel = "HOLA 台灣官方商城";
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-tonia-graphene-debcb6a900gropd");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 4980,
+        "converted": 4980,
+        "basis": "retailer_current",
+        "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$4,980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（同版本待確認／先前參考價）"
+    });
   }
 
   dashboard.registerProducts("comforter", [

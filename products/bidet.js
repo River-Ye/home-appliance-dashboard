@@ -19,13 +19,13 @@
       "currency": "TWD",
       "amount": 9900,
       "converted": 9900,
-      "confidence": "2026-11-30 原商品頁的實際下單折扣未完整確認，保留先前參考價",
-      "note": "2026-11-30 原商品頁網路價NT$9,900；另顯示「下單再折」，公開單件折扣的完整條件尚未確認，卡片保留先前NT$9,900參考價。下單前請確認實際折扣；未扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡NT$9,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAL2NA900HYYVV/000001_1732173829.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAL2N-A900HYYVV",
-    "buyLabel": "PChome（下單折扣待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "溫水洗淨",
       "溫熱無縫便座",
@@ -414,13 +414,13 @@
       "currency": "TWD",
       "amount": 23900,
       "converted": 23900,
-      "confidence": "2026-11-30 原商品頁的實際下單折扣未完整確認，保留先前參考價",
-      "note": "2026-11-30 原商品頁網路價NT$23,900；另顯示「下單再折」，公開單件折扣的完整條件尚未確認，卡片保留先前NT$23,900參考價。下單前請確認實際折扣；未扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡NT$23,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JNQF2/000001_1783412715.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JNQF2",
-    "buyLabel": "PChome（下單折扣待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "WASHLET",
       "電解除菌水",
@@ -513,12 +513,12 @@
       "currency": "TWD",
       "amount": 14300,
       "converted": 14300,
-      "confidence": "PChome 2026-07-11 API 查核價",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$14,300保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6IA900JEWPS/000001_1765348841.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6I-A900JEWPS",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "WASHLET",
       "噴嘴自潔",
@@ -710,13 +710,13 @@
       "currency": "TWD",
       "amount": 11300,
       "converted": 11300,
-      "confidence": "2026-11-12 人工核對原商品主區公開報價及供貨條件。",
-      "note": "PChome 原 SKU DMAL6W-A900JW0LW 的 Name 與 Nick 和前次人工獨立確認紀錄逐字一致，本次重查 Qty 4、公開價 NT$11300。原選定規格不變。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$11,300保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JW0LW/000001_1775705407.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JW0LW",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "電解除菌水",
       "智慧洗淨",
@@ -809,13 +809,13 @@
       "currency": "TWD",
       "amount": 34900,
       "converted": 34900,
-      "confidence": "PChome 2026-07-11 API 查核價",
-      "note": "2026-11-05 人工核對PChome原SKU/API型號、套組與公開價格；不含個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$34,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6IA900JEKAD/000001_1783410655.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6I-A900JEKAD",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "WASHLET",
       "噴嘴自潔",
@@ -1104,13 +1104,13 @@
       "currency": "TWD",
       "amount": 15752,
       "converted": 15752,
-      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$15,752保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900I0L73/000001_1729761324.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900JB2RC",
-    "buyLabel": "PChome（原刊登已售完，查看供貨）",
+    "buyLabel": "PChome（原商品已售完，查看供貨）",
     "specs": [
       "瞬熱式",
       "纖薄設計",
@@ -1207,8 +1207,8 @@
       "currency": "TWD",
       "amount": 13900,
       "converted": 13900,
-      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-30 原商品頁仍為預購，預計出貨日 2026/12/25 - 2026/12/29；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/26 - 2026/12/29；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$13,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JEEZE/000001_1776140283.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JEEZE",
@@ -1402,13 +1402,13 @@
       "currency": "TWD",
       "amount": 7088,
       "converted": 7088,
-      "confidence": "PChome 2026-07-11 API 查核價",
-      "note": "2026-11-05 人工核對PChome原SKU/API型號、套組與公開價格；不含個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$7,088保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0MA900G29JM/000001_1676948545.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM0M-A900G29JM",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "儲熱式",
       "標準版型",
@@ -1888,8 +1888,8 @@
     "price": {
       "currency": "USD",
       "amount": 479.99,
-      "converted": 15829,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。；ExchangeRate-API 2026-11-29 匯率換算",
+      "converted": 15823,
+      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。；ExchangeRate-API 2026-11-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-11-01 Brondell美國官方新品CL1700主商品Current Price USD479.99，主商品BCData為instock:true/purchasable:true；未由首頁20%banner推定此SKU另享折扣，排除Open-Box299.99。 海外參考；未含國際運費、進口稅、電壓／插頭與台灣保固風險。"
     },
@@ -1928,14 +1928,14 @@
       "status": "found",
       "amount": 383.99,
       "currency": "USD",
-      "converted": 12663,
+      "converted": 12658,
       "sourceUrl": "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/",
       "sourceTitle": "Brondell US：Swash CL1700 Advanced Bidet Seat",
       "evidenceSnippet": "Brondell US 官方 exact-model 頁於 2026-08-28 顯示 Swash CL1700 sale price US$383.99。",
       "sourceKind": "official_sale",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-11-29 USD/TWD 匯率換算。"
+      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-11-30 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",

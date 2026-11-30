@@ -1789,8 +1789,8 @@
       "amount": 888,
       "converted": 888,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome重新開啟獨立單品DSAR0S-1900HRWXS，主商品網路价888/1990，數量1、加入購物車與立即購買可用，PChome倉出24小時；主商品沒有加購條件，相關鍵盤套裝1880/2380/4580另列。不扣滿2000折200或銀行回饋。舊搜尋摘要1790不是目前原頁價。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1798,7 +1798,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DSAR0S1900HRWXS/000001_1787591611.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSAR0S-1900HRWXS",
-    "buyLabel": "PChome 24h 台灣新品（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：一般平置多工辦公無線滑鼠，M720 Triathlon黑色910-004793單品",
       "握型／慣用手：右手全尺寸掌心支撐、橡膠塗層；不據此保證消除手腕不適",
@@ -3573,8 +3573,8 @@
     "amount": 2190,
     "converted": 2190,
     "basis": "retailer_current",
-    "confidence": "2026-11-23 核對原商品主區及同一商品公開價和供貨條件",
-    "note": "2026-11-23 PChome 同RZ01-05230100-R3M1公開價NT$2,190，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+    "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-01 PChome 同RZ01-05230100-R3M1公開價NT$2,190，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
   },
   "installation": {
     "status": "not_stated",
@@ -3669,11 +3669,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 4990,
-    "converted": 4990,
+    "amount": 3912,
+    "converted": 3912,
     "basis": "retailer_current",
-    "confidence": "2026-11-23 核對原商品主區及同一商品公開價和供貨條件",
-    "note": "2026-11-23 三井3C同ROG Harpe II Ace黑色MAAS051公開NT$4,990，可下單；未另扣會員券、點數或信用卡回饋。"
+    "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-01 三井MAAS051黑色原主價3912，12/1–12/14公開活動；可見數量1、IMG立即購買與加入購物車onclick均綁定MAAS051/黑色/3912。未點擊控制，未扣個人券。"
   },
   "installation": {
     "status": "not_stated",
@@ -3776,8 +3776,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
-    "note": "2026-11-24 PChome 同ZA12-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+    "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+    "note": "2026-12-01 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡NT$4,750保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -3785,7 +3785,7 @@
   },
   "image": "https://image.benq.com/is/image/benqco/za12-dw-front-left-45?wid=1000&hei=1000&fmt=png-alpha",
   "buyUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900K2FUA",
-  "buyLabel": "PChome 24h 購物",
+  "buyLabel": "PChome（當日價格／供貨待確認）",
   "specs": [
     "類型：標準型無線電競滑鼠，淺灰 ZA12-DW",
     "握型／慣用手：中型對稱機身，右手側鍵，後段高背適合抓握",
@@ -3874,8 +3874,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
-    "note": "2026-11-24 PChome 同FK1-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+    "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+    "note": "2026-12-01 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡NT$4,750保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -3883,7 +3883,7 @@
   },
   "image": "https://image.benq.com/is/image/benqco/fk1-dw-front-left-45?wid=1000&hei=1000&fmt=png-alpha",
   "buyUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900K2FU6",
-  "buyLabel": "PChome 24h 購物",
+  "buyLabel": "PChome（當日價格／供貨待確認）",
   "specs": [
     "類型：標準型無線電競滑鼠，淺灰 FK1-DW",
     "握型／慣用手：大型對稱機身，右手側鍵，低鼠背適合趴握或抓握微調",
@@ -3972,8 +3972,8 @@
     "amount": 2690,
     "converted": 2690,
     "basis": "retailer_current",
-    "confidence": "2026-11-22 核對PChome同珍珠白、不附Bolt版本的公開價與配送資訊。",
-    "note": "PChome公開新品價NT$2,690，廠商出貨、不受24h到貨限制；未扣券、點數或刷卡回饋。"
+    "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+    "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -3981,7 +3981,7 @@
   },
   "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mobi-fold-mouse/gallery/mobi-fold-off-white-top-angle-gallery-1.png",
   "buyUrl": "https://24h.pchome.com.tw/prod/DCAN87-A900K9KMM",
-  "buyLabel": "PChome 24h 購物（廠商出貨）",
+  "buyLabel": "PChome（同版本待確認／先前參考價）",
   "specs": [
     "類型：標準型可折疊行動辦公滑鼠，台灣consumer珍珠白910-007634",
     "握型／慣用手：左右手通用對稱機身，展開使用、單方向折疊收納，不可強行攤平",
@@ -4174,8 +4174,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-11-30 原頁同版本仍為預購",
-    "note": "2026-11-30 台灣原刊登同黑色FK2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月中；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
+    "confidence": "2026-12-01 原頁同版本仍為預購",
+    "note": "2026-12-01 台灣原刊登同黑色FK2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月中；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4271,8 +4271,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-11-30 原頁同版本仍為預購",
-    "note": "2026-11-30 台灣原刊登同黑色U2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
+    "confidence": "2026-12-01 原頁同版本仍為預購",
+    "note": "2026-12-01 台灣原刊登同黑色U2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4350,6 +4350,318 @@
     "8K",
     "52g",
     "抓握"
+  ]
+},
+{
+  "id": "mouse-zowie-ec1-ew",
+  "category": "mouse",
+  "brand": "ZOWIE",
+  "model": "EC1-EW",
+  "name": "EC1-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+  "type": "standard",
+  "rank": 43,
+  "budget": "premium",
+  "channel": "tw",
+  "topPick": false,
+  "price": {
+    "currency": "TWD",
+    "amount": 5490,
+    "converted": 5490,
+    "basis": "retailer_current",
+    "confidence": "2026-12-01 PCPARTY原始瀏覽器重載精確variation、型號、主價與預購按鈕核對",
+    "note": "台灣預購價NT$5,490；PCPARTY預計2026年12月底交貨，交期可能變更，非現貨。不另扣個人會員券、點數或信用卡回饋。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "USB接收器與隨附線材自行連接；通路未列到府安裝。"
+  },
+  "image": "https://image.benq.com/is/image/benqco/04-ec1-ew-front-left45?wid=1400&fmt=png-alpha",
+  "buyUrl": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c5",
+  "buyLabel": "PCPARTY｜EC1-EW台灣預購（12月底）",
+  "specs": [
+    "類型：標準型無線電競滑鼠，黑色 EC1-EW（台灣預購）",
+    "握型／慣用手：大型右手非對稱機身、側鍵；偏大手掌握，前寬64.4mm與腰寬64.2mm",
+    "連線：2.4 GHz無線；USB 2.0／3.0隨插即用，未列藍牙",
+    "感測器／解析度：光學；官方台灣頁未列感測器料號，DPI 400／800／1000／1200／1600／3200，另可調100–42000",
+    "回報率：125／500／1000／2000／4000／8000 Hz，隨附8K增強型接收器",
+    "按鍵／滾輪：7個按鈕、24段滾輪、分離式Rhythm Click按鍵，Fast／Normal點擊回應",
+    "供電／續航：USB線或接收器充電座；Performance off於1／2／4／8K約143／93／48／29小時，Performance on約29／28／25／22小時；額定V/A未標示",
+    "系統／軟體：免驅動硬體調整DPI、回報率、工作高度、點擊回應與Motion Sync；Auto Game Mode透過ZOWIE Setting to Share，官方未列完整OS版本表",
+    "尺寸：長 129.4 x 寬 69.3 x 高 42.3 mm（原廠本體標尺）；前高 33.6 mm",
+    "重量：本體 55 g",
+    "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方Type G與通路Type E標示不一，依實際到貨確認"
+  ],
+  "description": "EC1-EW提供EC系列大型右手人體工學握型，以分離式Rhythm Click按鍵、8K回報率及約55g更新DW使用體驗；保留現售DW供價差比較。台灣所選SKU為5490元預購、預計12月底，非現貨。",
+  "pros": [
+    "約55g，保留EC系列右手非對稱握型",
+    "8K增強型接收器兼充電座隨附",
+    "硬體免驅動調整主要設定，支援Motion Sync與效能模式"
+  ],
+  "cons": [
+    "台灣目前為預購，12月底為預計交期且可變更",
+    "8K Performance on官方續航約22小時，遠短於1K關閉效能模式",
+    "新EW長期第一人稱資料稀少；V/A與最終鼠貼型號仍需到貨核對"
+  ],
+  "bestFor": "可等待預購、偏好大型EC右手人體工學握型的FPS玩家，購前先試握。",
+  "recommendation": "電競握型補充：先比較EC1-EW與現售對應DW價差，評估8K的CPU負載、續航及手型；預購交付前不作台灣Top Pick。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-01",
+    "note": "EC1-EW已查BigGo、FindPrice、Feebee及兩台灣通路；只有5490當期預購價、共用商品/EC1預設選項與缺日期的比價，沒有同型可核過往日期及交易條件的低價。預購現價不推史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-01",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "\"EC1-EW\" site:ptt.cc",
+        "queryUrl": "https://www.google.com/search?q=%22EC1-EW%22%20site%3Aptt.cc"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"EC1-EW\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%22EC1-EW%22%20site%3Amobile01.com"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"EC1-EW\" site:reddit.com/r/MouseReview",
+        "queryUrl": "https://www.google.com/search?q=%22EC1-EW%22%20site%3Areddit.com%2Fr%2FMouseReview"
+      }
+    ]
+  },
+  "score": 85,
+  "voltage": "USB 2.0／3.0接收器與USB線供電／充電；本次台灣官方產品頁未列額定V/A，EW專屬手冊及保固支援路徑404，不由USB外型、NCC或BSMI推算；未列隨附市電變壓器。",
+  "warranty": "PCPARTY台灣新品預購，同商品頁所選EC1-EW選項及規格明列1年保固；依發票與原廠條款，耗材另依規定。",
+  "tags": [
+    "電競推薦",
+    "台灣預購",
+    "8K",
+    "55g",
+    "右手人體工學",
+    "大型"
+  ]
+},
+{
+  "id": "mouse-zowie-ec2-ew",
+  "category": "mouse",
+  "brand": "ZOWIE",
+  "model": "EC2-EW",
+  "name": "EC2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+  "type": "standard",
+  "rank": 44,
+  "budget": "premium",
+  "channel": "tw",
+  "topPick": false,
+  "price": {
+    "currency": "TWD",
+    "amount": 5490,
+    "converted": 5490,
+    "basis": "retailer_current",
+    "confidence": "2026-12-01 PCPARTY原始瀏覽器重載精確variation、型號、主價與預購按鈕核對",
+    "note": "台灣預購價NT$5,490；PCPARTY預計2026年12月底交貨，交期可能變更，非現貨。不另扣個人會員券、點數或信用卡回饋。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "USB接收器與隨附線材自行連接；通路未列到府安裝。"
+  },
+  "image": "https://image.benq.com/is/image/benqco/04-ec2-ew-front-left45?wid=1400&fmt=png-alpha",
+  "buyUrl": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c6",
+  "buyLabel": "PCPARTY｜EC2-EW台灣預購（12月底）",
+  "specs": [
+    "類型：標準型無線電競滑鼠，黑色 EC2-EW（台灣預購）",
+    "握型／慣用手：中型右手非對稱機身、側鍵；適合偏好EC人體工學握感者，腰寬60.8mm",
+    "連線：2.4 GHz無線；USB 2.0／3.0隨插即用，未列藍牙",
+    "感測器／解析度：光學；官方台灣頁未列感測器料號，DPI 400／800／1000／1200／1600／3200，另可調100–42000",
+    "回報率：125／500／1000／2000／4000／8000 Hz，隨附8K增強型接收器",
+    "按鍵／滾輪：7個按鈕、24段滾輪、分離式Rhythm Click按鍵，Fast／Normal點擊回應",
+    "供電／續航：USB線或接收器充電座；Performance off於1／2／4／8K約143／93／48／29小時，Performance on約29／28／25／22小時；額定V/A未標示",
+    "系統／軟體：免驅動硬體調整DPI、回報率、工作高度、點擊回應與Motion Sync；Auto Game Mode透過ZOWIE Setting to Share，官方未列完整OS版本表",
+    "尺寸：長 123 x 寬 65 x 高 42.1 mm（原廠本體標尺）；前高 33 mm",
+    "重量：本體 52 g",
+    "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方Type G與通路Type E標示不一，依實際到貨確認"
+  ],
+  "description": "EC2-EW提供EC系列中型右手人體工學握型，以分離式Rhythm Click按鍵、8K回報率及約52g更新DW使用體驗；保留現售DW供價差比較。台灣所選SKU為5490元預購、預計12月底，非現貨。",
+  "pros": [
+    "約52g，保留EC系列右手非對稱握型",
+    "8K增強型接收器兼充電座隨附",
+    "硬體免驅動調整主要設定，支援Motion Sync與效能模式"
+  ],
+  "cons": [
+    "台灣目前為預購，12月底為預計交期且可變更",
+    "8K Performance on官方續航約22小時，遠短於1K關閉效能模式",
+    "新EW長期第一人稱資料稀少；V/A與最終鼠貼型號仍需到貨核對"
+  ],
+  "bestFor": "可等待預購、偏好中型EC右手人體工學握型的FPS玩家，購前先試握。",
+  "recommendation": "電競握型補充：先比較EC2-EW與現售對應DW價差，評估8K的CPU負載、續航及手型；預購交付前不作台灣Top Pick。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-01",
+    "note": "EC2-EW已查BigGo、FindPrice、Feebee及兩台灣通路；只有5490當期預購價、共用商品/EC1預設選項與缺日期的比價，沒有同型可核過往日期及交易條件的低價。預購現價不推史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-01",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "\"EC2-EW\" site:ptt.cc",
+        "queryUrl": "https://www.google.com/search?q=%22EC2-EW%22%20site%3Aptt.cc"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"EC2-EW\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%22EC2-EW%22%20site%3Amobile01.com"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"EC2-EW\" site:reddit.com/r/MouseReview",
+        "queryUrl": "https://www.google.com/search?q=%22EC2-EW%22%20site%3Areddit.com%2Fr%2FMouseReview"
+      }
+    ]
+  },
+  "score": 85,
+  "voltage": "USB 2.0／3.0接收器與USB線供電／充電；本次台灣官方產品頁未列額定V/A，EW專屬手冊及保固支援路徑404，不由USB外型、NCC或BSMI推算；未列隨附市電變壓器。",
+  "warranty": "PCPARTY台灣新品預購，同商品頁所選EC2-EW選項及規格明列1年保固；依發票與原廠條款，耗材另依規定。",
+  "tags": [
+    "電競推薦",
+    "台灣預購",
+    "8K",
+    "52g",
+    "右手人體工學",
+    "中型"
+  ]
+},
+{
+  "id": "mouse-zowie-ec3-ew",
+  "category": "mouse",
+  "brand": "ZOWIE",
+  "model": "EC3-EW",
+  "name": "EC3-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+  "type": "standard",
+  "rank": 45,
+  "budget": "premium",
+  "channel": "tw",
+  "topPick": false,
+  "price": {
+    "currency": "TWD",
+    "amount": 5490,
+    "converted": 5490,
+    "basis": "retailer_current",
+    "confidence": "2026-12-01 PCPARTY原始瀏覽器重載精確variation、型號、主價與預購按鈕核對",
+    "note": "台灣預購價NT$5,490；PCPARTY預計2026年12月底交貨，交期可能變更，非現貨。不另扣個人會員券、點數或信用卡回饋。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "USB接收器與隨附線材自行連接；通路未列到府安裝。"
+  },
+  "image": "https://image.benq.com/is/image/benqco/04-ec3-ew-front-left45?wid=1400&fmt=png-alpha",
+  "buyUrl": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c7",
+  "buyLabel": "PCPARTY｜EC3-EW台灣預購（12月底）",
+  "specs": [
+    "類型：標準型無線電競滑鼠，黑色 EC3-EW（台灣預購）",
+    "握型／慣用手：小型右手非對稱機身、側鍵；較短機身利於小手或抓握，腰寬60.5mm",
+    "連線：2.4 GHz無線；USB 2.0／3.0隨插即用，未列藍牙",
+    "感測器／解析度：光學；官方台灣頁未列感測器料號，DPI 400／800／1000／1200／1600／3200，另可調100–42000",
+    "回報率：125／500／1000／2000／4000／8000 Hz，隨附8K增強型接收器",
+    "按鍵／滾輪：7個按鈕、24段滾輪、分離式Rhythm Click按鍵，Fast／Normal點擊回應",
+    "供電／續航：USB線或接收器充電座；Performance off於1／2／4／8K約143／93／48／29小時，Performance on約29／28／25／22小時；額定V/A未標示",
+    "系統／軟體：免驅動硬體調整DPI、回報率、工作高度、點擊回應與Motion Sync；Auto Game Mode透過ZOWIE Setting to Share，官方未列完整OS版本表",
+    "尺寸：長 118.4 x 寬 65.6 x 高 41.1 mm（原廠本體標尺）；前高 32.8 mm",
+    "重量：本體 52 g",
+    "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方Type G與通路Type E標示不一，依實際到貨確認"
+  ],
+  "description": "EC3-EW提供EC系列小型右手人體工學握型，以分離式Rhythm Click按鍵、8K回報率及約52g更新DW使用體驗；保留現售DW供價差比較。台灣所選SKU為5490元預購、預計12月底，非現貨。",
+  "pros": [
+    "約52g，保留EC系列右手非對稱握型",
+    "8K增強型接收器兼充電座隨附",
+    "硬體免驅動調整主要設定，支援Motion Sync與效能模式"
+  ],
+  "cons": [
+    "台灣目前為預購，12月底為預計交期且可變更",
+    "8K Performance on官方續航約22小時，遠短於1K關閉效能模式",
+    "新EW長期第一人稱資料稀少；V/A與最終鼠貼型號仍需到貨核對"
+  ],
+  "bestFor": "可等待預購、偏好小型EC右手人體工學握型的FPS玩家，購前先試握。",
+  "recommendation": "電競握型補充：先比較EC3-EW與現售對應DW價差，評估8K的CPU負載、續航及手型；預購交付前不作台灣Top Pick。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-01",
+    "note": "EC3-EW已查BigGo、FindPrice、Feebee及兩台灣通路；只有5490當期預購價、共用商品/EC1預設選項與缺日期的比價，沒有同型可核過往日期及交易條件的低價。預購現價不推史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-01",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "\"EC3-EW\" site:ptt.cc",
+        "queryUrl": "https://www.google.com/search?q=%22EC3-EW%22%20site%3Aptt.cc"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"EC3-EW\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%22EC3-EW%22%20site%3Amobile01.com"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"EC3-EW\" site:reddit.com/r/MouseReview",
+        "queryUrl": "https://www.google.com/search?q=%22EC3-EW%22%20site%3Areddit.com%2Fr%2FMouseReview"
+      }
+    ]
+  },
+  "score": 85,
+  "voltage": "USB 2.0／3.0接收器與USB線供電／充電；本次台灣官方產品頁未列額定V/A，EW專屬手冊及保固支援路徑404，不由USB外型、NCC或BSMI推算；未列隨附市電變壓器。",
+  "warranty": "PCPARTY台灣新品預購，同商品頁所選EC3-EW選項及規格明列1年保固；依發票與原廠條款，耗材另依規定。",
+  "tags": [
+    "電競推薦",
+    "台灣預購",
+    "8K",
+    "52g",
+    "右手人體工學",
+    "小型"
   ]
 }
 ]);

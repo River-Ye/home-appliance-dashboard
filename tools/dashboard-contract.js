@@ -1,5 +1,5 @@
 const EXPECTED_CATEGORY_COUNT = 37;
-const EXPECTED_PRODUCT_COUNT = 1293;
+const EXPECTED_PRODUCT_COUNT = 1296;
 const MIN_PRODUCTS_PER_CATEGORY = 20;
 const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["tv", 49],
@@ -36,7 +36,7 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["monitor", 73],
   ["monitor-light", 20],
   ["monitorarm", 26],
-  ["mouse", 42],
+  ["mouse", 45],
   ["keyboard", 36],
   ["mousepad", 33],
 ]);
@@ -61,7 +61,7 @@ const DIMENSION_CATEGORY_COUNTS = new Map([
   ["waterheater", 48],
   ["network-switch", 20],
   ["monitor-light", 20],
-  ["mouse", 42],
+  ["mouse", 45],
   ["keyboard", 36],
   ["mousepad", 33],
 ]);
@@ -83,7 +83,7 @@ const WEIGHT_CATEGORY_COUNTS = new Map([
   ["aircon", 30],
   ["waterheater", 48],
   ["monitor-light", 20],
-  ["mouse", 42],
+  ["mouse", 45],
   ["keyboard", 36],
   ["mousepad", 33],
   ["bedsheet", 30],
@@ -102,7 +102,7 @@ const PERIPHERAL_TYPES = {
   mousepad: ["cloth", "hard", "glass"],
 };
 const PERIPHERAL_BUDGET_COUNTS = {
-  mouse: new Map([["value", 6], ["mid", 16], ["premium", 20]]),
+  mouse: new Map([["value", 6], ["mid", 16], ["premium", 23]]),
   keyboard: new Map([["value", 6], ["mid", 14], ["premium", 16]]),
   mousepad: new Map([["value", 6], ["mid", 12], ["premium", 15]]),
 };

@@ -313,13 +313,13 @@
       "currency": "TWD",
       "amount": 3699,
       "converted": 3699,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "Yahoo 原商品主區賣場 12005854 已核對同型號／選定組合、可用購買按鈕與公開價 NT$3,699。未計入個人券、點數及信用卡回饋。 08:01後已重新核對原頁供貨與當前價，排除較早已結束的短期活動。"
+      "note": "2026-12-01 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡NT$3,699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900JKWXK/000001_1783555436.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE58U-V2-BE3600-%E9%9B%99%E9%A0%BB-Wi-Fi-7-%E5%8F%AF%E6%93%B4%E5%85%85%E5%BC%8F%E8%B7%AF%E7%94%B1%E5%99%A8-12005854.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE3600 雙頻",
@@ -412,13 +412,13 @@
       "currency": "TWD",
       "amount": 11999,
       "converted": 11999,
-      "confidence": "2026-11-15 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "PChome DRAN08-A900H851Z 原商品主區公開價 NT$11,999，購買按鈕可用，API Qty 20。會員券、點數與卡回饋未計入。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$11,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN08A900H851Z/000001_1782099268.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN08-A900H851Z",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "Wi-Fi 7",
       "BE11000 三頻",
@@ -609,11 +609,11 @@
     "name": "BE5000 Wi-Fi 7 Mesh 延伸系統路由器+2衛星",
     "price": {
       "currency": "TWD",
-      "amount": 11663,
-      "converted": 11663,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 8900,
+      "converted": 8900,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-22 PChome 同Orbi RBE373公開價NT$11,663，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同Orbi RBE373公開價NT$8,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJAA900JG5AK/000001_1763014538.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJA-A900JG5AK",
@@ -710,13 +710,13 @@
       "currency": "TWD",
       "amount": 2990,
       "converted": 2990,
-      "confidence": "2026-11-02 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-02 人工讀取PChome同型號主商品及原始API：公開2990元、Qty20；不扣個人券或回饋，實際配送依通路。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$2,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFL7A900IJMF6/000001_1744352670.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFL7-A900IJMF6",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 6E",
       "AXE5400 三頻",
@@ -900,8 +900,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6859,
-      "confidence": "2026-10-28 人工覆核同型號同版本公開價與銷售狀態；價格條件與保留參考價原因見註記。；ExchangeRate-API 2026-11-29 匯率換算",
+      "converted": 6857,
+      "confidence": "2026-10-28 人工覆核同型號同版本公開價與銷售狀態；價格條件與保留參考價原因見註記。；ExchangeRate-API 2026-11-30 匯率換算",
       "note": "2026-11-04 午後人工覆核：UniFi美國所選單台原生主頁基價189，強制附加費後總額208USD，Add to Cart可用；不採未含強制費用的schema基價。未含國際運費、進口稅、PoE供電配件與台灣保固風險。"
     },
     "image": "https://cdn.ecomm.ui.com/products/fa8dd4e4-36c8-4c79-a928-22c7bff2ce29/ab5bc8a4-6135-402e-a695-e3ea5e16d3e6.png",
@@ -981,8 +981,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5771,
-      "confidence": "2026-10-30 人工核對同型號、同版本原商品頁公開報價與銷售狀態；條件及交期見註記。；ExchangeRate-API 2026-11-29 匯率換算",
+      "converted": 5769,
+      "confidence": "2026-10-30 人工核對同型號、同版本原商品頁公開報價與銷售狀態；條件及交期見註記。；ExchangeRate-API 2026-11-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-11-04 午後人工覆核：UniFi美國所選單台原生主頁基價159，強制附加費後總額175USD，Add to Cart可用；不採未含強制費用的schema基價。未含國際運費、進口稅、PoE供電配件與台灣保固風險。"
     },
@@ -1100,8 +1100,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3595,
-      "confidence": "2026-10-30 人工核對同型號、同版本原商品頁公開報價與銷售狀態；條件及交期見註記。；ExchangeRate-API 2026-11-29 匯率換算",
+      "converted": 3593,
+      "confidence": "2026-10-30 人工核對同型號、同版本原商品頁公開報價與銷售狀態；條件及交期見註記。；ExchangeRate-API 2026-11-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-11-04 午後人工覆核：UniFi美國所選單台原生主頁基價99，強制附加費後總額109USD，Add to Cart可用；不採未含強制費用的schema基價。未含國際運費、進口稅、PoE供電配件與台灣保固風險。"
     },
@@ -1287,13 +1287,13 @@
       "currency": "TWD",
       "amount": 21112,
       "converted": 21112,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "PChome DRAFJR-A900JB5QX 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$21,112。 下單再折可由同頁公開單件／門檻活動及同型號刊登互證，未計入個人券、點數與信用卡回饋。 公開活動至 2026-11-30T23:59:59+08:00。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$21,112保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJRA900JB5QX/000001_1759459286.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJR-A900JB5QX",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "Wi‑Fi 6",
       "4x4 室內型 AP",
@@ -1387,13 +1387,13 @@
       "currency": "TWD",
       "amount": 19111,
       "converted": 19111,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "PChome DRAFJR-A900JB5RW 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$19,111。 下單再折可由同頁公開單件／門檻活動及同型號刊登互證，未計入個人券、點數與信用卡回饋。 公開活動至 2026-11-30T23:59:59+08:00。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$19,111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJRA900JB5RW/000001_1759459789.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJR-A900JB5RW",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "Wi‑Fi 6E",
       "三頻室內型 AP",
@@ -1487,13 +1487,13 @@
       "currency": "TWD",
       "amount": 9912,
       "converted": 9912,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "PChome DRAFJR-A900JB6BU 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$9,912。 下單再折可由同頁公開單件／門檻活動及同型號刊登互證，未計入個人券、點數與信用卡回饋。 公開活動至 2026-11-30T23:59:59+08:00。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$9,912保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJRA900JB6BU/000001_1759470005.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJR-A900JB6BU",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "Wi‑Fi 6",
       "室內型 AP",
@@ -1586,8 +1586,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4683,
-      "confidence": "2026-10-30 人工核對同型號、同版本原商品頁公開報價與銷售狀態；條件及交期見註記。；ExchangeRate-API 2026-11-29 匯率換算",
+      "converted": 4681,
+      "confidence": "2026-10-30 人工核對同型號、同版本原商品頁公開報價與銷售狀態；條件及交期見註記。；ExchangeRate-API 2026-11-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-11-04 午後人工覆核：UniFi美國所選單台原生主頁基價129，強制附加費後總額142USD，Add to Cart可用；不採未含強制費用的schema基價。未含國際運費、進口稅、PoE供電配件與台灣保固風險。"
     },
@@ -1692,8 +1692,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10124,
-      "confidence": "2026-10-28 人工覆核同型號同版本公開價與銷售狀態；價格條件與保留參考價原因見註記。；ExchangeRate-API 2026-11-29 匯率換算",
+      "converted": 10120,
+      "confidence": "2026-10-28 人工覆核同型號同版本公開價與銷售狀態；價格條件與保留參考價原因見註記。；ExchangeRate-API 2026-11-30 匯率換算",
       "note": "2026-11-04 午後人工覆核：UniFi美國所選單台原生主頁基價279，強制附加費後總額307USD，Add to Cart可用；不採未含強制費用的schema基價。未含國際運費、進口稅、PoE供電配件與台灣保固風險。"
     },
     "image": "https://cdn.ecomm.ui.com/products/350070a0-ae43-431b-b052-8e849c3b0a75/bad94693-bc54-4ab4-b060-9b972401941c.png",
@@ -1789,13 +1789,13 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "Yahoo 原商品主區賣場 11798654 已核對同型號／選定組合、可用購買按鈕與公開價 NT$4,990。未計入個人券、點數及信用卡回饋。 08:01後已重新核對原頁供貨與當前價，排除較早已結束的短期活動。"
+      "note": "2026-12-01 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡NT$4,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900IV4B6/000001_1783556530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE6500 雙頻",
@@ -1888,12 +1888,12 @@
       "currency": "TWD",
       "amount": 5999,
       "converted": 5999,
-      "confidence": "PChome 2026-09-01 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$5,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJBA900I4F5A/000001_1780372394.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJB-A900I4F5A",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE15000 三頻",
@@ -1984,11 +1984,11 @@
     "name": "BE9500 Wi-Fi 7 三頻 2.5G Mesh 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 5499,
-      "converted": 5499,
-      "confidence": "2026-11-27 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 5599,
+      "converted": 5599,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-27 PChome 同R95公開價NT$5,499，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-01 PChome 同R95公開價NT$5,599，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ6A900IZ71A/000001_1755490950.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAF09-A900IXX1D",
@@ -2085,12 +2085,12 @@
       "currency": "TWD",
       "amount": 5490,
       "converted": 5490,
-      "confidence": "PChome 2026-09-02 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$5,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAF02A900I473A/000001_1732699929.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAF02-A900I473A",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE11000 三頻",
@@ -2181,11 +2181,11 @@
     "name": "AX3000 Wi-Fi 6 Mesh 網狀路由器三入組",
     "price": {
       "currency": "TWD",
-      "amount": 5499,
-      "converted": 5499,
-      "confidence": "2026-11-20 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 4699,
+      "converted": 4699,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DRAFEM-A900F9H1Y 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$5,499。"
+      "note": "2026-12-01 PChome 同Halo H80X 3入公開價NT$4,699，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFEMA900F9H1Y/000001_1774858877.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFEM-A900F9H1Y",
@@ -2282,12 +2282,12 @@
       "currency": "TWD",
       "amount": 2299,
       "converted": 2299,
-      "confidence": "2026-11-04 Chrome逐筆核對同型號／所選版本的主商品公開價；折價券、信用卡、點數與未反映於主價的結帳優惠另計。",
-      "note": "2026-11-05 人工核對PChome原SKU/API型號、套組與公開價格；不含個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,299保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DYANAIA900HNEUP/000001_1730700224.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DYANAI-A900HNEUP",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "Wi-Fi 6",
       "AX3000 雙頻",
@@ -2564,12 +2564,12 @@
       "currency": "TWD",
       "amount": 1990,
       "converted": 1990,
-      "confidence": "PChome 2026-07-11 API 查核價",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$1,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJDA900JJ4D4/000001_1765268990.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJD-A900JJ4D4",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE5100 雙頻",
@@ -2662,12 +2662,12 @@
       "currency": "TWD",
       "amount": 2599,
       "converted": 2599,
-      "confidence": "PChome 2026-07-11 API 查核價",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$2,599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ6A900JFC98/000001_1782210759.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ6-A900JFC98",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE3600 雙頻",
@@ -2859,12 +2859,12 @@
       "currency": "TWD",
       "amount": 10990,
       "converted": 10990,
-      "confidence": "2026-11-04人工回讀Yahoo原賣場12019533：主10990元，標題明示MX5502-AH三入(3入)，實際已停售；僅留原三入參考。",
-      "note": "Yahoo 原商品主區顯示此賣場已停售；保留先前參考價，供貨待查。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$10,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFE5A900JUA8C/000001_1774227439.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8Linksys-MX5502-AH-AX5400-Velop-Mesh-WiFi-6%E9%9B%99%E9%A0%BB%E7%B6%B2-12019533.html",
-    "buyLabel": "Yahoo購物中心（此賣場已停售）",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 6",
       "AX5400 雙頻",
@@ -2958,12 +2958,12 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "PChome 2026-09-01 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$9,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4VA900JIQU0/000001_1764896894.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4V-A900JIQU0",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 6",
       "AX6600 三頻",
@@ -3042,13 +3042,13 @@
       "currency": "TWD",
       "amount": 8999,
       "converted": 8999,
-      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "note": "2026-12-01 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$8,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ5A900HRBD9/000001_1760580708.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900HRBD9",
-    "buyLabel": "PChome（原刊登已售完，查看供貨）",
+    "buyLabel": "PChome（原商品已售完，查看供貨）",
     "specs": [
       "Wi-Fi 7",
       "BE7200 雙頻",
@@ -3141,13 +3141,13 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "PChome 2026-11-05 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-05 PChome原SKU API公開價 12999 TWD；先前促銷金額不沿用。未扣個人券、點數或信用卡回饋；實際配送與安裝條件依通路確認。"
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$12,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN5BA900HQT2A/000001_1780372414.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN5B-A900HQT2A",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE19000 三頻",
@@ -3336,13 +3336,13 @@
       "currency": "TWD",
       "amount": 7777,
       "converted": 7777,
-      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$7,777保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJAA900IFBVA/000001_1780997121.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJA-A900IFBVA",
-    "buyLabel": "PChome（原刊登已售完，查看供貨）",
+    "buyLabel": "PChome（原商品已售完，查看供貨）",
     "specs": [
       "Wi-Fi 7",
       "BE9300 三頻",
@@ -3436,13 +3436,13 @@
       "currency": "TWD",
       "amount": 5311,
       "converted": 5311,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "Yahoo 原商品主區賣場 12327907 已核對同型號／選定組合、可用購買按鈕與公開價 NT$5,311。未計入個人券、點數及信用卡回饋。 08:01後已重新核對原頁供貨與當前價，排除較早已結束的短期活動。"
+      "note": "2026-12-01 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡NT$5,311保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAF0IA900HO2DR/000001_1777023675.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12327907",
-    "buyLabel": "Yahoo購物中心（自營）",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 6",
       "AX6000 雙頻",
@@ -3533,10 +3533,10 @@
     "name": "Wi-Fi 6E 三頻電競路由器",
     "price": {
       "currency": "TWD",
-      "amount": 7990,
-      "converted": 7990,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-25 PChome 同RadiX AXE6600公開價NT$7,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 3990,
+      "converted": 3990,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同RadiX AXE6600公開價NT$3,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFKSA900HEQVN/000001_1713512948.jpg",
@@ -3571,16 +3571,16 @@
     "releaseDate": "2023-02-16",
     "historicalLow": {
       "status": "found",
-      "amount": 3999,
+      "amount": 3990,
       "currency": "TWD",
-      "converted": 3999,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAFKS-A900HEQVN",
-      "sourceTitle": "Lowcast 比價趨勢：PChome MSI 微星 RadiX AXE6600 WiFi 6E Tri-Band Gaming Router 三頻電競路由器",
-      "evidenceSnippet": "Lowcast 同刊登 DRAFKS-A900HEQVN 逐日價格於 2026-11-12 收在 NT$3,999。同日 PChome 同 SKU 原商品公開價格相同，API Qty 13。",
-      "sourceKind": "price_history",
+      "converted": 3990,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFKS-A900HEQVN",
+      "sourceTitle": "MSI RadiX AXE6600 原商品頁",
+      "evidenceSnippet": "2026-12-01 PChome DRAFKS-A900HEQVN 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 15；採公開價 NT$3,990。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-01",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3632,10 +3632,10 @@
     "name": "Wi-Fi 7 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 2790,
-      "converted": 2790,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-25 PChome 同Connect Ovia T360公開價NT$2,790，未另扣個人券、點數與信用卡回饋。",
+      "amount": 2990,
+      "converted": 2990,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同Connect Ovia T360公開價NT$2,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ8A900JSZV4/000001_1773200906.jpg",
@@ -3733,13 +3733,13 @@
       "currency": "TWD",
       "amount": 1349,
       "converted": 1349,
-      "confidence": "2026-11-04 Chrome逐筆核對同型號／所選版本的主商品公開價；折價券、信用卡、點數與未反映於主價的結帳優惠另計。",
-      "note": "2026-11-05 人工核對PChome原SKU/API型號、套組與公開價格；不含個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,349保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DYANAIA900HNETW/000001_1730700267.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DYANAI-A900HNETW",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "Wi-Fi 6",
       "AX3000 雙頻",
@@ -3915,13 +3915,13 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$7,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAG6JA900AUW3D/000001_1626400932.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAG6J-A900AUW3D",
-    "buyLabel": "PChome（原刊登已售完，查看供貨）",
+    "buyLabel": "PChome（原商品已售完，查看供貨）",
     "specs": [
       "Wi-Fi 6",
       "AX3600 雙頻",
@@ -4014,13 +4014,13 @@
       "currency": "TWD",
       "amount": 1720,
       "converted": 1720,
-      "confidence": "PChome 2026-07-11 API 查核價",
-      "note": "2026-11-05 人工核對PChome原SKU/API型號、套組與公開價格；不含個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,720保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ8A900JX7UY/000001_1776333176.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ8-A900JX7UY",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "Wi-Fi 6",
       "AX3000 雙頻",
@@ -4212,13 +4212,13 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "note": "2026-12-01 原商品配送主區明示預購；配送資訊；PChome 倉庫出貨，本商品不受24h到貨限制；說明；預購；接單後陸續安排出貨，最晚出貨日為 2026/12/06；可宅配到府，滿 $490 起免運；。保留先前參考價，不作為可購現價或史低。 本卡NT$2,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ5A900K6OV8/000001_1783069758.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900K6OV8",
-    "buyLabel": "PChome（原刊登已售完，查看供貨）",
+    "buyLabel": "PChome（預購／交期待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE3600 雙頻",
@@ -4787,13 +4787,13 @@
       "currency": "TWD",
       "amount": 27990,
       "converted": 27990,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "Yahoo 原商品主區賣場 12032656 已核對同型號／選定組合、可用購買按鈕與公開價 NT$27,990。未計入個人券、點數及信用卡回饋。 08:01後已重新核對原頁供貨與當前價，排除較早已結束的短期活動。"
+      "note": "2026-12-01 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡NT$27,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/FF5DB299-9708-4259-ABF9-167FDC7166BD",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7 / BE19000 三頻（2.4GHz 1376Mbps＋5GHz 5764Mbps＋6GHz 11529Mbps）",
       "運算：2.6GHz 四核心主處理器、4GB RAM／32GB Flash；獨立 AI 核心另有 4GB RAM／32GB Flash",
@@ -4894,11 +4894,11 @@
     "name": "BE9700 三頻 Wi-Fi 7 10G 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 6999,
-      "converted": 6999,
-      "confidence": "2026-11-14 核對原商品公開價及同型供貨條件",
+      "amount": 5999,
+      "converted": 5999,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome 原商品主區及 SKU DRAFKP-A900JM7MV 公開價格 NT$6,999。API Qty 20，以通路配送、安裝條件為準。"
+      "note": "2026-12-01 PChome 同Archer BE600公開價NT$5,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFKPA900JM7MV/000001_1782098969.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFKP-A900JM7MV",
@@ -5093,11 +5093,11 @@
     "name": "BE6800 雙頻 Wi-Fi 7 AiMesh 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 7199,
-      "converted": 7199,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 7999,
+      "converted": 7999,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-25 PChome 同RT-BE86U公開價NT$7,199，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-01 PChome 同RT-BE86U公開價NT$7,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/c591d551-742d-40f9-8c16-f5386255909e/",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900HUUKE",
@@ -5543,8 +5543,8 @@
       "amount": 5499,
       "converted": 5499,
       "basis": "retailer_current",
-      "confidence": "2026-11-14 核對原商品公開價及同型供貨條件",
-      "note": "Yahoo 同商品原頁於上一活動屆期後可下單，目前公開網路價 NT$5,499。未扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$5,499保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -5552,7 +5552,7 @@
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/0ABC7069C0-SP-22643432.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/D-Link%E5%8F%8B%E8%A8%8A-M95-BE9500-Wi-Fi-7-MESH%E7%84%A1%E7%B7%9A%E8%B7%AF%E7%94%B1%E5%99%A8-12093613.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7：BE9500三頻2.4/5/6GHz，支援320MHz與MLO",
       "Mesh：支援AQUILA PRO AI Mesh，另購相容設備可擴充；相容範圍依官方清單",

@@ -664,11 +664,11 @@
     "name": "De'Longhi ECAM290.43.SB Magnifica Evo 全自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 25900,
-      "converted": 25900,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 23900,
+      "converted": 23900,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-21 DeLonghi台灣官店同ECAM29043SB主商品NT$25,900、原價NT$37,900，可下單；不採同頁推薦ECAM290.84.SB或加購商品價格，未扣券/點數/回饋。"
+      "note": "2026-12-01 DeLonghi ECAM290.43.SB 原購買頁公開NT$23,900，可下單；未扣個人券、點數或信用卡回饋。公開現折2000已包含於顯示價，活動12/1至12/16，不再重複扣除。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900GX8R8/000007_1700470715.jpg",
     "buyUrl": "https://www.idelonghi.com.tw/ja/products/ecam29043",
@@ -775,12 +775,12 @@
       "currency": "TWD",
       "amount": 30900,
       "converted": 30900,
-      "confidence": "PChome 24h｜De'Longhi 原廠公司貨 2026-08-04 exact-model 公開新品價；台灣公司貨／原廠通路",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$30,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT03A900J0QWV/000001_1779441345.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900J0QWV",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：全自動",
       "使用原料：咖啡豆；另設咖啡粉槽",
@@ -990,12 +990,12 @@
       "currency": "TWD",
       "amount": 63800,
       "converted": 63800,
-      "confidence": "PChome 2026-09-02 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$63,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT3GA900JFELW/000001_1762414552.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT3G-A900JFELW",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：全自動",
       "使用原料：咖啡豆；另設咖啡粉槽",
@@ -1413,12 +1413,12 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
-      "note": "Yahoo 同 SKU 主商品未提供有效購買按鈕，保留既有參考價。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$4,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/69fb8a2ae4-Gd-11322933.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Philips-%E9%A3%9B%E5%88%A9%E6%B5%A6-Saeco%E5%8D%8A%E8%87%AA%E5%8B%95%E7%BE%A9%E5%BC%8F%E5%92%96%E5%95%A1%E6%A9%9F-EMS5110-02-11322933.html",
-    "buyLabel": "Yahoo購物中心（此賣場已售完）",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",
@@ -1846,12 +1846,12 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "PChome 24h購物 2026-08-04 exact-model 公開新品價；台灣公司貨／原廠通路",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$18,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC4WA900H8QLE/000001_1786352320.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC4W-A900H8QLE",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",
@@ -2063,8 +2063,8 @@
       "currency": "TWD",
       "amount": 6911,
       "converted": 6911,
-      "confidence": "2026-11-19 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "PChome DMAT09-A900IXUVD 原商品主區公開價 NT$6,911，購買按鈕可用，API Qty 3，商品主區活動 11/18 至 11/30。會員券、點數與卡回饋未計入。 活動 PR26111800146761（任選1件$6,911）至 2026-11-30T23:59:59+08:00。",
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同GL-5700公開價NT$6,911，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT09A900IXUVD/000001_1769478978.jpg",
@@ -2170,11 +2170,11 @@
     "name": "La Specialista Arte Evo 半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 27900,
-      "converted": 27900,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 25900,
+      "converted": 25900,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-21 stilus A台灣總代理同EC9255MEX2主商品NT$27,900、原價NT$41,900，可下單；未另扣券、點數、回饋或加購配件。"
+      "note": "2026-12-01 DeLonghi EC9255M 原購買頁公開NT$25,900，可下單；未扣個人券、點數或信用卡回饋。公開現折2000已包含於顯示價，活動12/1至12/16，不再重複扣除。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://www.stilusa.com.tw/zh-TW/products/ec9255m",

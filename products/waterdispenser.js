@@ -15,10 +15,10 @@
     "image": "https://cs-a.ecimg.tw/items/DAANBRA900ASZRJ/000001_1758695631.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 9190,
-      "converted": 9190,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
-      "note": "2026-11-30 PChome 3M官方直營同S301完整主機組公開NT$9,190；原主區與同SKU API正庫存及網路價一致，Price.Low為空，未扣個人券、點數或信用卡回饋。含標準安裝，貨到後三個工作天內由授權安裝商另行聯繫，週一至週六、限台灣本島；非標準配件、額外施工耗材、馬達／減壓閥及偏遠地區費用另計。",
+      "amount": 7999,
+      "converted": 7999,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同S301公開價NT$7,999，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -127,12 +127,12 @@
       "currency": "TWD",
       "amount": 17900,
       "converted": 17900,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
-      "note": "2026-11-30 PChome 3M官方直營同HFRO 800G完整主機組公開NT$17,900；原主區與同SKU API正庫存及網路價一致，Price.Low為空，未扣個人券、點數或信用卡回饋。原刊登標示到府安裝＋鵝頸龍頭，未見完整標準施工與特殊管線／偏遠地區加價範圍；下單前向3M／通路確認。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$17,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（3M官方直營，同型號新刊登）",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMCI0L-A900KAGVT",
     "specs": [
       "櫥下飲水機：3M HFRO 直出式逆滲透純水機",
@@ -447,11 +447,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMCI0PA900HEQ1J/000001_1756977419.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 12255,
-      "converted": 12255,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 12900,
+      "converted": 12900,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-24 PChome 同TK-CB30公開價NT$12,255，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同TK-CB30公開價NT$12,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -552,11 +552,11 @@
     "image": "https://cs-a.ecimg.tw/items/QFAX6BA9009Y2C3/000001_1760596937.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 17550,
-      "converted": 17550,
-      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 19500,
+      "converted": 19500,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-29 PChome 同Slim 3公開價NT$17,550，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同Slim 3公開價NT$19,500，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -658,12 +658,12 @@
       "currency": "TWD",
       "amount": 16110,
       "converted": 16110,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "PChome P0261／P-0261 600G 原頁公開 NT$16,110，含標準安裝，主商品可購，API Qty 15。"
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$16,110保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMCI1I-A900ICM86",
     "specs": [
       "櫥下飲水機：SAKURA RO廚下逆滲透淨水器 P0261/P-0261(600G)",
@@ -966,11 +966,11 @@
     "image": "https://cs-a.ecimg.tw/items/QFAX6BA9009Y2E9/000001_1760596811.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 24120,
-      "converted": 24120,
-      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 26800,
+      "converted": 26800,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-29 PChome 同Slim RO DF公開價NT$24,120，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同Slim RO DF公開價NT$26,800，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1071,11 +1071,11 @@
       "currency": "TWD",
       "amount": 20990,
       "converted": 20990,
-      "confidence": "PChome 2026-07-11 API 查核價",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$20,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAW25-A900G6DJE",
     "specs": [
       "櫥下飲水機：愛惠浦 HS188+PURVIVE-4H2雙溫系統單道式廚下型淨水器",
@@ -2183,8 +2183,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14839,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。；ExchangeRate-API 2026-11-29 匯率換算",
+      "converted": 14834,
+      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。；ExchangeRate-API 2026-11-30 匯率換算",
       "basis": "retailer_current",
       "note": "Brondell 美國 Circle RC100 原商品公開 USD 449.99，主商品購買狀態可用。海外參考，未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
@@ -2222,14 +2222,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9563,
+      "converted": 9559,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-11-29 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-11-30 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2791,8 +2791,8 @@
       "currency": "TWD",
       "amount": 43901,
       "converted": 43901,
-      "confidence": "2026-11-30 原購買頁HTTP403，金額保留先前參考價",
-      "note": "2026-11-30 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$43,901保留為先前參考價，實際金額與交期請向原廠確認。",
+      "confidence": "2026-12-01 原購買頁HTTP403，金額保留先前參考價",
+      "note": "2026-12-01 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$43,901保留為先前參考價，實際金額與交期請向原廠確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a804134b3229c7ed3e5b867/original.jpg?1786790196=&owner_id=68a29a8bdcaaa0001d99fdb7",
@@ -3101,8 +3101,8 @@
       "currency": "TWD",
       "amount": 28000,
       "converted": 28000,
-      "confidence": "2026-11-30 原商品版本與供貨條件已核對，金額保留先前參考價",
-      "note": "2026-11-30 嘉儀商城仍公告暫停購物與會員登入至2026年12月1日14:00（台灣時間），保留28000先前參考價，恢復後確認價格、供貨與安裝，不推定停產。"
+      "confidence": "2026-12-01 原商品版本與供貨條件已核對，金額保留先前參考價",
+      "note": "2026-12-01 嘉儀商城仍公告暫停購物與會員登入至2026年12月1日14:00（台灣時間），保留28000先前參考價，恢復後確認價格、供貨與安裝，不推定停產。"
     },
     "image": "https://ketw.kenk.com.tw/archive/image/product1/images/1751011984578.jpg",
     "buyUrl": "https://shop.kenk.com.tw/product-detail1417.htm",

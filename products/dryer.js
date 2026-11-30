@@ -17,12 +17,12 @@
       "currency": "TWD",
       "amount": 9351,
       "converted": 9351,
-      "confidence": "2026-11-26 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-26 PChome 同NH-80RZ-W公開價NT$9,351，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$9,351保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900I7ZB7",
     "specs": [
       "烘衣機：Panasonic國際牌8公斤乾衣機NH-80RZ-W",
@@ -945,12 +945,12 @@
       "currency": "TWD",
       "amount": 28490,
       "converted": 28490,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-22 PChome 同NH-VS100HP公開價NT$28,490，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$28,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h 購物",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900HH7L6",
     "specs": [
       "烘衣機：Panasonic 國際牌 10kg淨護完美乾衣機NH-VS100HP-B 銀河藍，含拆箱定位",
@@ -1052,12 +1052,12 @@
       "currency": "TWD",
       "amount": 38999,
       "converted": 38999,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-25 Costco好市多同8TWGD6622HW公開單品價NT$38,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 Costco同SKU父頁須先選擇天然氣／桶裝瓦斯規格，父頁只有type=button而無本型號已選規格的主submit與數量欄；未核實子SKU前保留先前參考價，不採頁尾推薦動作。 本卡NT$38,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Whirlpool-16-kg-Gas-Dryer-8TWGD6622HW/p/125469",
     "specs": [
       "烘衣機：Whirlpool惠而浦 16公斤 快烘瓦斯型滾筒乾衣機 8TWGD6622HW 含基本安裝",
@@ -1882,11 +1882,11 @@
       "currency": "TWD",
       "amount": 36900,
       "converted": 36900,
-      "confidence": "Yahoo購物中心 2026-09-01 exact-model 公開結構化價格",
-      "note": "Yahoo 原商品主區顯示此賣場已停售；保留先前參考價，供貨待查。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$36,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（此賣場已停售）",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SAMSUNG-%E4%B8%89%E6%98%9F-10KG-%E6%99%BA%E6%85%A7%E7%86%B1%E6%B3%B5%E4%B9%BE%E8%A1%A3%E6%A9%9F-DV10DB7440GB-DV10DB7440GW-11854932.html",
     "specs": [
       "烘衣機：SAMSUNG 三星 10KG 智慧熱泵乾衣機 DV10DB7440GB/DV10DB7440GW 黑白",
@@ -2297,13 +2297,13 @@
       "currency": "TWD",
       "amount": 38200,
       "converted": 38200,
-      "confidence": "PChome 24h 2026-08-14 exact-model 台灣新品頁公開售價",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$38,200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://i1.momoshop.com.tw/1789385943/goodsimg/0013/574/805/13574805_R_m.webp",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM5L-A900FRSMX",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "installation": {
       "status": "not_stated",
       "note": "PChome 頁說明由安裝單位聯繫並可能另收跨區、樓層與特殊施工費，但未清楚界定現價包含的基本工料；瓦斯種類、排氣管、壁掛／層架、通風與管線須先由合格人員場勘。"
@@ -2821,11 +2821,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 24111,
-      "converted": 24111,
+      "amount": 24900,
+      "converted": 24900,
       "basis": "retailer_current",
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "PChome DPAI3F-A900J14XI 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$24,111。"
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同KD-FKH10DT公開價NT$24,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -2923,11 +2923,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 32000,
-      "converted": 32000,
+      "amount": 32112,
+      "converted": 32112,
       "basis": "retailer_current",
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-24 PChome 同WR-10XW公開價NT$32,000，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同WR-10XW公開價NT$32,112，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",

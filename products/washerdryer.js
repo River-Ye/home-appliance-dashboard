@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-11-30 原購買頁HTTP403，金額保留先前參考價",
-      "note": "2026-11-30 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$20,900保留為先前參考價，實際金額與交期請向原廠確認。",
+      "confidence": "2026-12-01 原購買頁HTTP403，金額保留先前參考價",
+      "note": "2026-12-01 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$20,900保留為先前參考價，實際金額與交期請向原廠確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -333,9 +333,9 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-11-26 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-26 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -649,11 +649,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/88F364AB6B-SP-11096810.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 29811,
-      "converted": 29811,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 29812,
+      "converted": 29812,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-24 PChome 同WD-S13VDW公開價NT$29,811，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同WD-S13VDW公開價NT$29,812，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -967,10 +967,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/953C366DCA-SP-17994282.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 46900,
-      "converted": 46900,
-      "confidence": "2026-11-16 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "PChome DPAI1L-A900HWROD 原商品主區公開價 NT$46,900，購買按鈕可用，API Qty 2。會員券、點數與卡回饋未計入。",
+      "amount": 46112,
+      "converted": 46112,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同WD-S18NDB公開價NT$46,112，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1180,11 +1180,11 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "PChome 2026-09-01 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$19,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1N-A900I8IJ8",
     "specs": [
       "洗烘衣機：SAMSUNG三星 WD12DB9B84GDTW 蒸洗脫烘 12+7KG Bespoke AI智慧滾筒洗衣機",
@@ -1285,12 +1285,12 @@
       "currency": "TWD",
       "amount": 22410,
       "converted": 22410,
-      "confidence": "2026-11-26 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-26 PChome 同NA-V120HDH公開價NT$22,410，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$22,410保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900AMJJK",
     "specs": [
       "洗烘衣機：Panasonic國際牌 12KG 變頻洗脫烘滾筒洗衣機 NA-V120HDH-G",
@@ -1393,11 +1393,11 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1PA900F1KXB/000001_1762877683.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 35910,
-      "converted": 35910,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 32900,
+      "converted": 32900,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DPAI1P-A900F1KXB 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$35,910。"
+      "note": "2026-12-01 PChome 同8TWFC6810LW公開價NT$32,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -2128,11 +2128,12 @@
       "currency": "TWD",
       "amount": 25599,
       "converted": 25599,
-      "confidence": "Costco 好市多 2026-08-17 exact-model 公開結構化價格"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$25,599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hfb/h3d/420197074894878.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/SHARP-13-kg8-kg-Front-Load-Washer-and-Dryer-Combo-ES-FD13BT/p/155140",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "洗/乾容量：13kg / 8kg",
       "滾筒式洗脫烘",
@@ -2227,13 +2228,13 @@
       "currency": "TWD",
       "amount": 18999,
       "converted": 18999,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-30 Costco好市多同EWW1123P5WC公開單品價NT$18,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "2026-12-01 Costco同一SKU公開主價及本商品購買動作未完整互證；保留先前參考價。 本卡NT$18,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h62/h7f/332442479263774.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-11-kg-7-kg-Ultimate-Care-500-Washer-Dryer-EWW1123P5WC/p/151339",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "洗/乾容量：11kg / 7kg",
       "110V / 60Hz",
@@ -2325,10 +2326,10 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900KAQP8/000007_1794412889.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 83900,
-      "converted": 83900,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
-      "note": "2026-11-30 PChome 同WD-S1818PB公開價NT$83,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 79112,
+      "converted": 79112,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同WD-S1818PB公開價NT$79,112，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2437,11 +2438,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPAI1LA900IXKBU/000007_1752484626.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 88111,
-      "converted": 88111,
-      "confidence": "2026-11-20 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 88112,
+      "converted": 88112,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DPAI1L-A900IXKBU 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$88,111。"
+      "note": "2026-12-01 PChome 同WD-S2220B公開價NT$88,112，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -2650,12 +2651,12 @@
       "currency": "TWD",
       "amount": 40410,
       "converted": 40410,
-      "confidence": "2026-11-26 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-26 PChome 同NA-SD10TB公開價NT$40,410，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$40,410保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900JXCDB",
     "specs": [
       "洗/乾容量：10.5kg / 6kg",
@@ -2757,9 +2758,9 @@
       "currency": "TWD",
       "amount": 85111,
       "converted": 85111,
-      "confidence": "2026-11-30 原購買頁HTTP403，金額保留先前參考價",
+      "confidence": "2026-12-01 原購買頁HTTP403，金額保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-30 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$85,111保留為先前參考價，實際金額與交期請向原廠確認。"
+      "note": "2026-12-01 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$85,111保留為先前參考價，實際金額與交期請向原廠確認。"
     },
     "channel": "tw",
     "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
@@ -3273,8 +3274,8 @@
       "amount": 34900,
       "converted": 34900,
       "basis": "retailer_current",
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "PChome 原頁 DMBH1R-A900IQMPQ 主標同型 EWW1143R7WC，加入購物車及立即購買按鈕啟用，API Qty 20、公開網路價 NT$34,900，廠商出貨；依原頁與現場確認安裝。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$34,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3282,7 +3283,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBH1RA900IQMPQ/000001_1746415086.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH1R-A900IQMPQ",
-    "buyLabel": "PChome 24h購物（廠商出貨）",
+    "buyLabel": "PChome（預購／交期待確認）",
     "specs": [
       "類型：獨立式滾筒洗脫烘；左開門",
       "洗/乾容量：11kg / 7kg",
@@ -3558,11 +3559,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 19011,
-      "converted": 19011,
-      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 20900,
+      "converted": 20900,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "note": "2026-12-01 PChome 同TWD-T33B135UWTA(WS)公開價NT$20,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3663,8 +3664,8 @@
       "amount": 64308,
       "converted": 64308,
       "basis": "retailer_current",
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-24 PChome 同BD-SZ150KJ公開價NT$64,308，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同BD-SZ150KJ公開價NT$64,308，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",

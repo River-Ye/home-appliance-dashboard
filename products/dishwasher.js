@@ -229,11 +229,11 @@
       "currency": "TWD",
       "amount": 10900,
       "converted": 10900,
-      "confidence": "PChome 2026-09-13 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$10,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0P-A900I01YW",
     "specs": [
       "洗碗機：日本東芝TOSHIBA 4人份智慧WiFi洗烘存洗碗機 DWS-34BTW",
@@ -540,12 +540,12 @@
       "currency": "TWD",
       "amount": 28888,
       "converted": 28888,
-      "confidence": "2026-11-27 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-27 PChome 同EFF3360VWB公開價NT$28,888，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$28,888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（預購／交期待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR35-A900JVAOT",
     "specs": [
       "洗碗機：Electrolux 伊萊克斯 60cm 13人份 300系列自動開門獨立式洗碗機(EFF3360VWB)",
@@ -1061,12 +1061,12 @@
       "currency": "TWD",
       "amount": 34999,
       "converted": 34999,
-      "confidence": "2026-11-26 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-26 PChome 同SJU4EKW00W公開價NT$34,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-01 原商品主價與同一 SKU API 不一致，保留參考價。 本卡NT$34,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR2H-A900K4KMO",
     "specs": [
       "洗碗機：【BOSCH 博世】15人份 自動開門嵌櫃式洗碗機(SJU4EKW00W)",
@@ -1377,11 +1377,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR16A900HZZEG/000001_1763949344.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 68639,
-      "converted": 68639,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 77999,
+      "converted": 77999,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-22 PChome 同DBI544ID.W.TW公開價NT$68,639，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同DBI544ID.W.TW公開價NT$77,999，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1481,11 +1481,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR1WA900K4MYS/000001_1781748945.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 73470,
-      "converted": 73470,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 79000,
+      "converted": 79000,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-28 PChome 同G5314 C SCI公開價NT$73,470，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-01 PChome 同G5314 C SCI公開價NT$79,000，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1686,11 +1686,11 @@
     "name": "免安裝自動 6 人份洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 14959,
-      "converted": 14959,
-      "confidence": "2026-11-19 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 16999,
+      "converted": 16999,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DMBR17-A900IHTZ3 原商品主區公開價 NT$14,959，購買按鈕可用，API Qty 13，商品主區活動 11/18 至 11/30。會員券、點數與卡回饋未計入。 活動 PR26111800146734（任選1件折$2,040）至 2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同DGF-601公開價NT$16,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR17A900IHTZ3/000001_1777540146.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR17-A900IHTZ3",
@@ -1785,11 +1785,11 @@
     "name": "VORTEX KW1 桌上型全自動洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 15990,
-      "converted": 15990,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 14711,
+      "converted": 14711,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-25 PChome 同KW534-60W公開價NT$15,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-01 PChome 同KW534-60W公開價NT$14,711，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR25A900J5BGP/000001_1782112645.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR25-A900J5BGP",
@@ -1886,13 +1886,13 @@
       "currency": "TWD",
       "amount": 14990,
       "converted": 14990,
-      "confidence": "2026-11-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-24 原商品頁仍為預購，預計2026/11/24 - 2026/11/26出貨；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$14,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR0PA900IAMAC/000001_1770171922.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0P-A900IAMAC",
-    "buyLabel": "PChome（預購／交期待確認）",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "6-8 人份",
       "尺寸：寬 55 x 深 50 x 高 43.8 cm",
@@ -1985,13 +1985,13 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$12,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR24A900JFSR7/000001_1762761618.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR24-A900JFSR7",
-    "buyLabel": "PChome（原刊登已售完，查看供貨）",
+    "buyLabel": "PChome（原商品已售完，查看供貨）",
     "specs": [
       "桌上型",
       "尺寸：寬 55 x 深 35 x 高 59.8 cm",
@@ -2285,11 +2285,12 @@
       "currency": "TWD",
       "amount": 26999,
       "converted": 26999,
-      "confidence": "Costco 好市多 2026-08-31 exact-model 公開結構化價格"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡NT$26,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/heb/hf0/379632229416990.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/Electrolux-60cm-UltimateCare-300-AirDry-Freestanding-Dishwasher/p/155128",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（同版本待確認／先前參考價）",
     "specs": [
       "60cm 獨立式",
       "尺寸：寬 59.8 x 深 59.8 x 高 85 cm",
@@ -3027,12 +3028,12 @@
       "amount": 39468,
       "converted": 39468,
       "basis": "retailer_current",
-      "confidence": "PChome 24h 2026-08-31 exact-model SKU DMBR0N-A900JXF2E 公開售價；API Qty 5，原頁有加入購物車與立即購買，不含信用卡及點數回饋。",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$39,468保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR0NA900JXF2E/000001_1786589992.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0N-A900JXF2E",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "installation": {
       "status": "not_stated",
       "note": "PChome 原頁僅明載含運與拆箱定位，未明確包含水電接管或基本安裝；規格表為 120V／60Hz，官方安裝圖要求鄰近 110V 接地三孔插座且不可使用延長線；進排水、櫥櫃修改及額外材料須下單前評估與報價。"
@@ -3227,11 +3228,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 80550,
-      "converted": 80550,
+      "amount": 73900,
+      "converted": 73900,
       "basis": "retailer_current",
-      "confidence": "2026-11-14 核對原商品公開價及同型供貨條件",
-      "note": "PChome 原商品主區及 SKU DMBR13-A900KIVV7 公開價格 NT$80,550。API Qty 10，以通路配送、安裝條件為準。"
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同SMS8ZCI02X公開價NT$73,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBR13A900KIVV7/000001_1790912458.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR13-A900KIVV7",
@@ -3336,8 +3337,8 @@
       "currency": "TWD",
       "amount": 37777,
       "converted": 37777,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-24 PChome 同EFF5581SXA公開價NT$37,777，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-29T23:59:59+08:00。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$37,777保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3346,7 +3347,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMBH1QA900I2KMQ/000001_1789972047.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH1Q-A900I2KMQ",
-    "buyLabel": "PChome 24h購物（原廠保固／含基本安裝）",
+    "buyLabel": "PChome（預購／交期待確認）",
     "specs": [
       "類型：60公分獨立式，15人份",
       "SpaceFlex中式碗籃；第三層餐具抽屜與可調整碗籃",
@@ -3436,8 +3437,8 @@
       "currency": "TWD",
       "amount": 47777,
       "converted": 47777,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-24 PChome 同EFF7591SXA公開價NT$47,777，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$47,777保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3446,7 +3447,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMBH1QA900I20R4/000001_1789971238.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH1Q-A900I20R4",
-    "buyLabel": "PChome 24h購物（原廠保固／含基本安裝）",
+    "buyLabel": "PChome（預購／交期待確認）",
     "specs": [
       "類型：60公分獨立式，15人份",
       "SpaceFlex中式碗籃；第三層餐具抽屜與可調整碗籃",
@@ -3641,11 +3642,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 31200,
-      "converted": 31200,
+      "amount": 24320,
+      "converted": 24320,
       "basis": "retailer_current",
-      "confidence": "2026-11-23 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-23 PChome 同HDWE16-46SC6SA公開價NT$31,200，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同HDWE16-46SC6SA公開價NT$24,320，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -3683,16 +3684,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 25200,
+      "amount": 24320,
       "currency": "TWD",
-      "converted": 25200,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBR25-A900IUN3O",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Haier 海爾 16人份 變頻獨嵌兩用洗碗機H600(HDWE16-46SC6SA 不含安裝)",
-      "evidenceSnippet": "Lowcast 同一刊登 DMBR25-A900IUN3O 於 2026-10-29 收盤價為 NT$25,200。當日 PChome 同 SKU 公開價格同值，API Qty 2。",
-      "sourceKind": "price_history",
+      "converted": 24320,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR25-A900IUN3O",
+      "sourceTitle": "Haier HDWE16-46SC6SA 原商品頁",
+      "evidenceSnippet": "2026-12-01 PChome DMBR25-A900IUN3O 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 2；採公開價 NT$24,320。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-16",
-      "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-01",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3737,11 +3738,11 @@
     "amount": 28350,
     "converted": 28350,
     "basis": "retailer_current",
-    "confidence": "2026-11-04原始PChome exact商品主購區SSR顯示28350／31000，主button product_button_addToCart無disabled，無熱銷一空；不是schema價或推薦卡。",
-    "note": "2026-11-05 人工核對PChome原SKU/API型號、套組與公開價格；不含個人券、點數或信用卡回饋。"
+    "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+    "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$28,350保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "channel": "tw",
-  "buyLabel": "PChome 24h購物",
+  "buyLabel": "PChome（同版本待確認／先前參考價）",
   "buyUrl": "https://24h.pchome.com.tw/prod/DPAL33-A900GOSS8",
   "specs": [
     "類型：60cm半嵌式洗碗機；不含門板與踢腳板",

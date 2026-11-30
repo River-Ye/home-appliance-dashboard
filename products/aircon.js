@@ -3533,12 +3533,12 @@
     "name": "TECO MS63IC-HS8 / MA63IC-HS8 一對一分離式變頻冷專",
     "price": {
       "currency": "TWD",
-      "amount": 45900,
-      "converted": 45900,
-      "confidence": "2026-11-17 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 47490,
+      "converted": 47490,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "原 PChome API 不再回傳刊登商品。Yahoo 自營原頁整組 MS63IC-HS8 / MA63IC-HS8 仍可下單，公開單件 NT$45,900，含標準安裝與舊機回收；額外配管、鑽孔、室外機架、樓層、配電另計。偏遠與外島不配送。"
+      "note": "2026-12-01 Yahoo購物中心同MS63IC-HS8 / MA63IC-HS8公開價NT$47,490，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3658,12 +3658,12 @@
     "name": "TECO MS80IC-HS8 / MA80IC-HS8 一對一分離式變頻冷專",
     "price": {
       "currency": "TWD",
-      "amount": 52900,
-      "converted": 52900,
-      "confidence": "2026-11-17 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 54490,
+      "converted": 54490,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "原 PChome API 不再回傳刊登商品。Yahoo 自營原頁整組 MS80IC-HS8 / MA80IC-HS8 仍可下單，公開單件 NT$52,900，含標準安裝與舊機回收；額外配管、鑽孔、室外機架、樓層、配電另計。偏遠與外島不配送。"
+      "note": "2026-12-01 Yahoo購物中心同MS80IC-HS8 / MA80IC-HS8公開價NT$54,490，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",

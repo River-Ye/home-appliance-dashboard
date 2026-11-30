@@ -17,11 +17,11 @@
     "name": "16 公升高效型變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 14608,
-      "converted": 14608,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 17600,
+      "converted": 17600,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-24 PChome 同F-YV32NN公開價NT$14,608，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同F-YV32NN公開價NT$17,600，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J0L88/000001_1776323540.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
@@ -409,12 +409,12 @@
       "currency": "TWD",
       "amount": 5690,
       "converted": 5690,
-      "confidence": "PChome 2026-07-11 API 查核價",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$5,690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ34A900HD2SP/000001_1767074559.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ34-A900HD2SP",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "10L 級",
       "第六感智能",
@@ -504,10 +504,10 @@
     "name": "16 公升變頻高效型除濕機磁石黑",
     "price": {
       "currency": "TWD",
-      "amount": 15516,
-      "converted": 15516,
-      "confidence": "2026-11-18 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "Yahoo 原商品主區可下單，公開價 NT$15,516；公開單件活動至 2026-12-01T06:59:59+08:00。未扣會員券、點數與信用卡回饋。",
+      "amount": 17240,
+      "converted": 17240,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 Yahoo購物中心同F-YV32NXK公開價NT$17,240，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900IKOCC/000001_1744795213.jpg",
@@ -798,11 +798,11 @@
     "name": "9 公升除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 8125,
-      "converted": 8125,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 9790,
+      "converted": 9790,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-24 PChome 同F-Y18PN公開價NT$8,125，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同F-Y18PN公開價NT$9,790，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ00A900JB38A/000001_1776329911.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
@@ -896,11 +896,11 @@
     "name": "PuriCare WiFi 變頻除濕機粉紅 16 公升",
     "price": {
       "currency": "TWD",
-      "amount": 14111,
-      "converted": 14111,
-      "confidence": "2026-11-27 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 13900,
+      "converted": 13900,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-27 PChome 同MD161QPK3公開價NT$14,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同MD161QPK3公開價NT$13,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ07A900HQ3L5/000001_1761827365.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ07-A900HQ3L5",
@@ -1094,12 +1094,12 @@
       "currency": "TWD",
       "amount": 15500,
       "converted": 15500,
-      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$15,500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900JBQP2/000001_1759892926.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4Y-A900JBQP2",
-    "buyLabel": "PChome（原刊登已售完，查看供貨）",
+    "buyLabel": "PChome（原商品已售完，查看供貨）",
     "specs": [
       "14 公升級",
       "雙變頻",
@@ -1287,10 +1287,10 @@
     "name": "20L 第六感智能除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 8541,
-      "converted": 8541,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-22 Yahoo購物中心同WDEE20TW公開價NT$8,541，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-01T06:59:59+08:00。",
+      "amount": 8990,
+      "converted": 8990,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 Yahoo購物中心同WDEE20TW公開價NT$8,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900K13ZR/000001_1779265654.jpg",
@@ -1387,12 +1387,12 @@
       "currency": "TWD",
       "amount": 3790,
       "converted": 3790,
-      "confidence": "PChome 2026-07-22 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$3,790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900I7NSN/000001_1767929673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900I7NSN",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "6L",
       "二級能效",
@@ -1484,9 +1484,9 @@
       "currency": "TWD",
       "amount": 3990,
       "converted": 3990,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-25 PChome 同DW-WL6NT-W公開價NT$3,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同DW-WL6NT-W公開價NT$3,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ08A900IXL3K/000001_1753349026.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900IXL3K",
@@ -1580,11 +1580,11 @@
     "name": "6L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 5137,
-      "converted": 5137,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 6190,
+      "converted": 6190,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-24 PChome 同F-Y12PS公開價NT$5,137，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同F-Y12PS公開價NT$6,190，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J9FH9/000001_1776325410.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J9FH9",
@@ -1680,9 +1680,9 @@
       "currency": "TWD",
       "amount": 7911,
       "converted": 7911,
-      "confidence": "2026-11-19 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DMBQ08-A900JPCL1 原商品主區公開價 NT$7,911，購買按鈕可用，API Qty 20，商品主區活動 11/18 至 11/30。會員券、點數與卡回饋未計入。 活動 PR26111800146602（任選1件$7,911）至 2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同DW-PT12HT-W公開價NT$7,911，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ08A900JPCL1/000001_1770962000.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900JPCL1",
@@ -3087,10 +3087,10 @@
     "price": {
       "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 16911,
-      "converted": 16911,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-22 PChome 同WDEV200MTW公開價NT$16,911，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "amount": 17900,
+      "converted": 17900,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同WDEV200MTW公開價NT$17,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3184,10 +3184,10 @@
     "price": {
       "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 13911,
-      "converted": 13911,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-22 PChome 同WDEV150MTW公開價NT$13,911，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "amount": 13900,
+      "converted": 13900,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同WDEV150MTW公開價NT$13,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -3231,16 +3231,16 @@
     "releaseDate": "2026-11",
     "historicalLow": {
       "status": "found",
-      "amount": 13911,
+      "amount": 13900,
       "currency": "TWD",
-      "converted": 13911,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ05-A900KLTP7",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Whirlpool 惠而浦 15公升雙變頻清淨除濕機 WDEV150MTW",
-      "evidenceSnippet": "Lowcast 同一刊登 DMBQ05-A900KLTP7 於 2026-11-22 收盤價為 NT$13,911。當日 PChome 同 SKU 公開價格同值，API Qty 20。",
-      "sourceKind": "price_history",
+      "converted": 13900,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ05-A900KLTP7",
+      "sourceTitle": "Whirlpool WDEV150MTW 原商品頁",
+      "evidenceSnippet": "2026-12-01 PChome DMBQ05-A900KLTP7 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 20；採公開價 NT$13,900。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-23",
-      "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-01",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

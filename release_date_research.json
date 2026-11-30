@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-11-30T00:00:00+08:00",
-    "total": 1293,
-    "researchedThisRun": 1,
+    "checkedAt": "2026-12-01T00:00:00+08:00",
+    "total": 1296,
+    "researchedThisRun": 3,
     "found": 378,
-    "missing": 915,
+    "missing": 918,
     "byConfidence": {
       "official": 190,
-      "not_found": 912,
+      "not_found": 915,
       "retailer_explicit": 26,
       "credible_article": 52,
       "high": 86,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增/身份更正商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-11-30 新增SHARP SJ-PX43-SS上市查核；既有1292筆逐筆證據及實際日期保留。"
+    "scopeNote": "2026-12-01 新增 ZOWIE EC-EW 系列上市查核；既有1293筆逐筆證據及實際日期保留。"
   },
   "results": [
     {
@@ -39882,6 +39882,123 @@
           "url": "https://www.myfone.com.tw/mfo/buy/prod/P0000203787069?prodSortUid=35501",
           "title": "SHARP夏普430公升雙門變頻冰箱SJ-PX43-SS(含標準安裝)-大型/季節家電-台灣大哥大 myfone 網路門市",
           "outcome": "同型台灣商品頁有當期售價、安裝和促銷期限，未見明示上市日；不使用促銷或頁面更新時間。"
+        }
+      ]
+    },
+    {
+      "id": "mouse-zowie-ec1-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "EC1-EW",
+      "name": "EC1-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "checkedAt": "2026-12-01",
+      "reason": "官方2026-11-24為國際EW發表；歐洲供應預計、台灣PCPARTY12月底與硬派12月中皆為預購交期，沒有明確台灣實際上市／發售日。不把新聞發表、上架、認證或交期當上市日。",
+      "query": "\"EC1-EW\" 台灣 上市 發售",
+      "auditQueries": [
+        "\"EC1-EW\" 台灣 上市 發售",
+        "\"EC1-EW\" site:zowie.benq.com/zh-tw/news"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://zowie.benq.com/zh-tw/mouse/ec1-ew.html",
+          "title": "ZOWIE台灣 EC1-EW官方頁",
+          "outcome": "本型完整規格，未明示台灣上市日。"
+        },
+        {
+          "url": "https://zowie.benq.eu/en-uk/news/2026/New-EW-Version-Gaming-Mice-Introduce-Rhythm-Click-Advancing-ZOWIEs-King-of-Shape-Brand-Promise.html",
+          "title": "ZOWIE XQ Series Launch - XQ2566X &amp; XQ2766X | ZOWIE UK",
+          "outcome": "2026-11-24國際新品發表，海外預計供貨不證台灣發售。"
+        },
+        {
+          "url": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c5",
+          "title": "PCPARTY EC1-EW台灣預購",
+          "outcome": "本型預計12月底交貨，不以預購作上市。"
+        }
+      ]
+    },
+    {
+      "id": "mouse-zowie-ec2-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "EC2-EW",
+      "name": "EC2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "checkedAt": "2026-12-01",
+      "reason": "官方2026-11-24為國際EW發表；歐洲供應預計、台灣PCPARTY12月底與硬派12月中皆為預購交期，沒有明確台灣實際上市／發售日。不把新聞發表、上架、認證或交期當上市日。",
+      "query": "\"EC2-EW\" 台灣 上市 發售",
+      "auditQueries": [
+        "\"EC2-EW\" 台灣 上市 發售",
+        "\"EC2-EW\" site:zowie.benq.com/zh-tw/news"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://zowie.benq.com/zh-tw/mouse/ec2-ew.html",
+          "title": "ZOWIE台灣 EC2-EW官方頁",
+          "outcome": "本型完整規格，未明示台灣上市日。"
+        },
+        {
+          "url": "https://zowie.benq.eu/en-uk/news/2026/New-EW-Version-Gaming-Mice-Introduce-Rhythm-Click-Advancing-ZOWIEs-King-of-Shape-Brand-Promise.html",
+          "title": "ZOWIE XQ Series Launch - XQ2566X &amp; XQ2766X | ZOWIE UK",
+          "outcome": "2026-11-24國際新品發表，海外預計供貨不證台灣發售。"
+        },
+        {
+          "url": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c6",
+          "title": "PCPARTY EC2-EW台灣預購",
+          "outcome": "本型預計12月底交貨，不以預購作上市。"
+        }
+      ]
+    },
+    {
+      "id": "mouse-zowie-ec3-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "EC3-EW",
+      "name": "EC3-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "checkedAt": "2026-12-01",
+      "reason": "官方2026-11-24為國際EW發表；歐洲供應預計、台灣PCPARTY12月底與硬派12月中皆為預購交期，沒有明確台灣實際上市／發售日。不把新聞發表、上架、認證或交期當上市日。",
+      "query": "\"EC3-EW\" 台灣 上市 發售",
+      "auditQueries": [
+        "\"EC3-EW\" 台灣 上市 發售",
+        "\"EC3-EW\" site:zowie.benq.com/zh-tw/news"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://zowie.benq.com/zh-tw/mouse/ec3-ew.html",
+          "title": "ZOWIE台灣 EC3-EW官方頁",
+          "outcome": "本型完整規格，未明示台灣上市日。"
+        },
+        {
+          "url": "https://zowie.benq.eu/en-uk/news/2026/New-EW-Version-Gaming-Mice-Introduce-Rhythm-Click-Advancing-ZOWIEs-King-of-Shape-Brand-Promise.html",
+          "title": "ZOWIE XQ Series Launch - XQ2566X &amp; XQ2766X | ZOWIE UK",
+          "outcome": "2026-11-24國際新品發表，海外預計供貨不證台灣發售。"
+        },
+        {
+          "url": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c7",
+          "title": "PCPARTY EC3-EW台灣預購",
+          "outcome": "本型預計12月底交貨，不以預購作上市。"
         }
       ]
     }

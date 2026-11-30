@@ -315,13 +315,13 @@
       "currency": "TWD",
       "amount": 21755,
       "converted": 21755,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-30 PChome 同HT-A7100公開價NT$21,755，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-01T09:59:59+08:00。"
+      "note": "2026-12-01 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$21,755保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAN8-A900K0Y8L",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "5.0.2 聲道 / 9 單體",
       "360 Spatial Sound Mapping",
@@ -803,13 +803,13 @@
       "currency": "TWD",
       "amount": 23900,
       "converted": 23900,
-      "confidence": "2026-11-18 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "PChome DMAAOD-A900JCHIM 原商品主區公開價 NT$23,900，購買按鈕可用，API Qty 3。會員券、點數與卡回饋未計入。"
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$23,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAODA900JCHIM/000007_1769583526.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAOD-A900JCHIM",
-    "buyLabel": "PChome（台灣公司貨新品）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "5.1.3 聲道",
       "Dolby Atmos",
@@ -1111,13 +1111,13 @@
       "currency": "TWD",
       "amount": 9016,
       "converted": 9016,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
-      "note": "2026-11-30 Yahoo購物中心同HT-S40R公開價NT$9,016，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T19:58:59+08:00。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡NT$9,016保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SONY-%E7%B4%A2%E5%B0%BC-5-1-%E8%81%B2%E9%81%93-SOUNDBAR-%E5%AE%B6%E5%BA%AD%E5%8A%87%E9%99%A2%E7%B5%84-HT-S40R-10067449.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "5.1 聲道",
       "後環繞",
@@ -1211,13 +1211,13 @@
       "currency": "TWD",
       "amount": 7590,
       "converted": 7590,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-22 PChome 同HT-S100F公開價NT$7,590，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-01T09:59:59+08:00。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$7,590保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAMTA900I5HHO/000001_1778661010.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAMT-A900I5HHO",
-    "buyLabel": "PChome 24h 購物",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "2.0 聲道",
       "單件式",
@@ -1912,12 +1912,12 @@
       "currency": "TWD",
       "amount": 34930,
       "converted": 34930,
-      "confidence": "2026-11-30 原商品頁的實際下單折扣未完整確認，保留先前參考價",
-      "note": "2026-11-30 原商品頁網路價NT$38,900；另顯示「下單再折」，公開單件折扣的完整條件尚未確認，卡片保留先前NT$34,930參考價。下單前請確認實際折扣；未扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$34,930保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAF02A900H2G5R/000001_1704612188.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAF02-A900H2G5R",
-    "buyLabel": "PChome（下單折扣待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "7.1.2 聲道",
       "Dolby Atmos",
@@ -2010,8 +2010,8 @@
     "price": {
       "currency": "USD",
       "amount": 1299.99,
-      "converted": 42870,
-      "confidence": "Marshall US 2026-07-21 來源價；ExchangeRate-API 2026-11-29 匯率換算"
+      "converted": 42854,
+      "confidence": "Marshall US 2026-07-21 來源價；ExchangeRate-API 2026-11-30 匯率換算"
     },
     "image": "https://images.ctfassets.net/javen7msabdh/2C2sn9CKoKFdIyd94Gm9z5/f3019d4e721511167ebe5c229bf490dd/heston-120_plp.jpg",
     "buyUrl": "https://www.marshall.com/us/en/product/heston-120",
@@ -2110,8 +2110,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.99,
-      "converted": 16488,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件；ExchangeRate-API 2026-11-29 匯率換算",
+      "converted": 16482,
+      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件；ExchangeRate-API 2026-11-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-11-22 Marshall美國官方同Heston 60 Black公開US$499.99，原價US$699.99，可下單；未含國際運費、進口稅、電壓／插頭與台灣保固風險，美國當地免運與兩工作日配送不適用台灣。"
     },
@@ -2556,14 +2556,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 36404,
+      "converted": 36384,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-11-29 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-11-30 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2836,8 +2836,8 @@
       "currency": "TWD",
       "amount": 14399,
       "converted": 14399,
-      "confidence": "2026-11-26 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-26 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$14,399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2845,7 +2845,7 @@
     },
     "image": "https://klipsch.imgix.net/product-images/Klipsch-Flexus-CORE-200-Hero_2000x2000.png?crop=focalpoint&domain=klipsch.imgix.net&fit=crop&fm=webp&fp-x=0.5&fp-y=0.5&h=1000&ixlib=php-3.3.1&q=90&w=1000",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Soundbars-Home-Theater/Klipsch-Flexus-312-Channel-Dolby-Atmos-SoundBar-Core-200/p/148021",
-    "buyLabel": "Costco 好市多（原刊登缺貨，查看供貨）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "3.1.2 聲道；Dolby Atmos；Klipsch 號角中置高音與 2 組天空聲道單體",
       "185W RMS；頻率響應 43Hz–20kHz；內建 2 組 4 吋低音單體",
@@ -3111,11 +3111,11 @@
     "name": "ROG Gjallar 2.1.2 聲道電競 Soundbar 與無線重低音",
     "price": {
       "currency": "TWD",
-      "amount": 17300,
-      "converted": 17300,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 17900,
+      "converted": 17900,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-24 PChome 同ROG Gjallar公開價NT$17,300，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同ROG Gjallar公開價NT$17,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3633,9 +3633,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23051,
+      "converted": 23042,
       "basis": "retailer_current",
-      "confidence": "2026-10-19 人工核對 Sonos US 官方黑色 BMULTUS1BLK 公開單機 US$699 與 Available now/Add to cart；ExchangeRate-API 2026-11-29 匯率換算，未含國際運費與進口稅。"
+      "confidence": "2026-10-19 人工核對 Sonos US 官方黑色 BMULTUS1BLK 公開單機 US$699 與 Available now/Add to cart；ExchangeRate-API 2026-11-30 匯率換算，未含國際運費與進口稅。"
     },
     "installation": {
       "status": "not_stated",

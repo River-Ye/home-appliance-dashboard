@@ -332,12 +332,12 @@
       "currency": "TWD",
       "amount": 14500,
       "converted": 14500,
-      "confidence": "2026-11-23 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-23 Yahoo購物中心同GN-L266SVN公開價NT$14,500，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$14,500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心自營",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG-%E6%A8%82%E9%87%91-266%E5%85%AC%E5%8D%87-%E4%B8%80%E7%B4%9A%E8%83%BD%E6%95%88-%E6%99%BA%E6%85%A7%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-%E6%98%9F%E8%BE%B0%E9%8A%80-GN-L266SVN-%E9%80%81%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11988613.html",
     "specs": [
       "冰箱：LG 樂金 266公升 一級能效 智慧變頻雙門冰箱-星辰銀(GN-L266SVN)(送基本安裝)",
@@ -435,10 +435,10 @@
     "image": "https://img.pchome.com.tw/cs/items/DPACEMA900KNVHL/000001_1793858129.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 34011,
-      "converted": 34011,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome 同NR-C505XV-W公開價NT$34,011，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。",
+      "amount": 35063,
+      "converted": 35063,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同NR-C505XV-W公開價NT$35,063，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -546,12 +546,12 @@
       "currency": "TWD",
       "amount": 36345,
       "converted": 36345,
-      "confidence": "2026-11-14 核對原商品公開價及同型供貨條件",
-      "note": "PChome 主商品 500L 四門雪霧白 NR-D505XV-W 公開 NT$36,345；API 同 PID、Name 及 Nick、Qty 9，原購買按鈕可用。含標準安裝及舊機回收，通常 3–7 個工作天聯絡，偏遠地區和外島不送、無電梯搬運依通路加價。此商品頁不參加原廠贈品活動。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$36,345保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h購物（含標準安裝）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPACEM-A900KNVLA",
     "specs": [
       "冰箱：Panasonic國際牌 500公升一級能效無邊框鋼板系列四門變頻電冰箱NR-D505XV-W~含拆箱定位",
@@ -655,11 +655,11 @@
       "currency": "TWD",
       "amount": 23100,
       "converted": 23100,
-      "confidence": "PChome 2026-08-19 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$23,100保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAC95-A900HE4RJ",
     "specs": [
       "冰箱：HITACHI日立313公升變頻兩門冰箱HRBN5366DF_GPWTW琉璃白",
@@ -966,11 +966,11 @@
       "currency": "TWD",
       "amount": 11900,
       "converted": 11900,
-      "confidence": "Yahoo購物中心 2026-07-17 商品頁公開價",
-      "note": "Yahoo 原商品主區顯示此賣場已售完；保留先前參考價，供貨待查。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$11,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（此賣場已售完）",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SAMSUNG%E4%B8%89%E6%98%9F-237%E5%85%AC%E5%8D%87-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1-RT22M4015S8-TW-11647216.html",
     "specs": [
       "冰箱：SAMSUNG三星 237公升 1級變頻雙門電冰箱 RT22M4015S8/TW",
@@ -1173,10 +1173,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/2D7A5B7B73-SP-16189270.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 15999,
-      "converted": 15999,
-      "confidence": "2026-11-03 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-03 Yahoo所選SR-V430B原主商品本輪公開價15999元，主頁立即購買/加入購物車。未扣個人券、信用卡、點數或贈品。",
+      "amount": 16500,
+      "converted": 16500,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 Yahoo購物中心同SR-V430B公開價NT$16,500，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1385,11 +1385,11 @@
       "currency": "TWD",
       "amount": 12511,
       "converted": 12511,
-      "confidence": "Yahoo購物中心 2026-07-11 頁面查核價",
-      "note": "Yahoo 原商品主區顯示此賣場已停售；保留先前參考價，供貨待查。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$12,511保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（此賣場已停售）",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SANLUX-%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-156%E5%85%AC%E5%8D%87%E9%83%BD%E6%9C%83%E5%B0%8F%E5%AE%85%E9%9B%BB%E5%86%B0%E7%AE%B1-SR-V150BF-11777652.html",
     "specs": [
       "冰箱：【SANLUX 台灣三洋】 156公升都會小宅電冰箱(SR-V150BF)",
@@ -1489,11 +1489,11 @@
       "currency": "TWD",
       "amount": 9499,
       "converted": 9499,
-      "confidence": "Yahoo購物中心 2026-09-14 exact-model 公開結構化價格",
-      "note": "Yahoo 原商品主區顯示此賣場已停售；保留先前參考價，供貨待查。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$9,499保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（此賣場已停售）",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-192L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C192BV1-10126857.html",
     "specs": [
       "冰箱：【SANLUX 台灣三洋】192L 一級變頻雙門電冰箱 SR-C192BV1",
@@ -1593,11 +1593,11 @@
       "currency": "TWD",
       "amount": 23490,
       "converted": 23490,
-      "confidence": "PChome 2026-08-04 exact-model API 公開折扣價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$23,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPACGV-A900BFMHM",
     "specs": [
       "冰箱：HITACHI日立460公升變頻兩門冰箱RV469_BSL星燦銀",
@@ -1697,11 +1697,11 @@
       "currency": "TWD",
       "amount": 17910,
       "converted": 17910,
-      "confidence": "Yahoo購物中心 2026-10-20 exact-model 公開結構化價格",
-      "note": "Yahoo 原商品主區顯示此賣場已停售；保留先前參考價，供貨待查。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$17,910保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（此賣場已停售）",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SAMSUNG-%E4%B8%89%E6%98%9F-466%E5%85%AC%E5%8D%87-%E4%B8%80%E7%B4%9A%E8%83%BD%E6%95%88%E6%99%BA%E6%85%A7%E7%AF%80%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%A5%B5%E7%B0%A1%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-RT47CG662AS9-11751994.html",
     "specs": [
       "冰箱：【SAMSUNG 三星】 466公升 一級能效智慧節能變頻極簡雙門冰箱 RT47CG662AS9",
@@ -1801,12 +1801,12 @@
       "currency": "TWD",
       "amount": 23310,
       "converted": 23310,
-      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-30 原商品頁仍為預購，預購12/7出貨；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "note": "2026-12-01 原商品配送主區明示預購；[預購12/7出貨]SAMPO聲寶 一級變頻350L玻璃兩門觸控面板上冷藏下冷凍冰箱 SR-C35GD 琉璃白含基本安裝+舊機回收。保留先前參考價，不作為可購現價或史低。 本卡NT$23,310保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（預購）",
+    "buyLabel": "Yahoo購物中心（預購／交期待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-%E4%B8%80%E7%B4%9A%E8%AE%8A%E9%A0%BB350L%E7%8E%BB%E7%92%83%E5%85%A9%E9%96%80%E8%A7%B8%E6%8E%A7%E9%9D%A2%E6%9D%BF%E4%B8%8A%E5%86%B7%E8%97%8F%E4%B8%8B%E5%86%B7%E5%87%8D%E5%86%B0%E7%AE%B1-SR-C35GD-%E7%90%89%E7%92%83%E7%99%BD%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11166110.html",
     "specs": [
       "冰箱：SAMPO聲寶 一級變頻350L玻璃兩門觸控面板上冷藏下冷凍冰箱 SR-C35GD 琉璃白含基本安裝+舊機回收",
@@ -2117,13 +2117,13 @@
       "currency": "TWD",
       "amount": 13999,
       "converted": 13999,
-      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-29 Costco好市多同SJ-H25Y-WH公開單品價NT$13,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "2026-12-01 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡NT$13,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h3f/h56/115073136033822.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/SHARP-253-L-Top-Mount-Inverter-Fridge-SJ-H25Y-WH/p/137098",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "253 公升",
       "雙門上冷凍",
@@ -2323,13 +2323,13 @@
       "currency": "TWD",
       "amount": 27899,
       "converted": 27899,
-      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡NT$27,899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h27/h0a/121680122413086.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/Panasonic-650-L-Double-Door-Inverter-Fridge-NR-B65CV-S/p/138021",
-    "buyLabel": "Costco 好市多（原刊登缺貨，查看供貨）",
+    "buyLabel": "Costco 好市多（原商品已售完，查看供貨）",
     "specs": [
       "650L 級雙門變頻",
       "110V",
@@ -5214,11 +5214,11 @@
       "amount": 89608,
       "converted": 89608,
       "basis": "retailer_current",
-      "confidence": "PChome 原頁同刊登 RGG670YJXM 具加入購物車，SKU API Price.P NT$89,608、Qty 2。",
-      "note": "2026-11-17 PChome 原頁標準安裝刊登公開 NT$89,608，另有同色自營刊登同價，未扣點數、信用卡及原廠登錄禮。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$89,608保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "buyUrl": "https://24h.pchome.com.tw/prod/DPACEM-A900KNLS0",
-    "buyLabel": "PChome 24h",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "image": "https://img.pchome.com.tw/cs/items/DPACEMA900KNLS0/000001_1793703115.jpg",
     "installation": {
       "status": "included_basic",
@@ -5317,8 +5317,8 @@
     "amount": 24611,
     "converted": 24611,
     "basis": "retailer_current",
-    "confidence": "2026-11-30 原頁主商品、可用購買按鈕與同SKU API公開價/庫存互證",
-    "note": "2026-11-30 PChome同SJ-PX43-SS柔霧銀新品公開單台價NT$24,611，含基本運送、拆箱定位與舊機回收；未扣信用卡、P幣、個人券或回饋。超大材積倉庫出貨，不適用24小時到貨。"
+    "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+    "note": "2026-12-01 原商品主價與同一 SKU API 不一致，保留參考價。 本卡NT$24,611保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "included_basic",
@@ -5326,7 +5326,7 @@
   },
   "image": "https://tw.sharp/sites/default/files/2026-06/SJ-PX43-SS-01.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DPAC6X-A900K7ETQ",
-  "buyLabel": "PChome 24h",
+  "buyLabel": "PChome（當日價格／供貨待確認）",
   "specs": [
     "430L 總容量：冷藏292L／冷凍138L，冷凍占比約32%",
     "雙門右開、J-TECH Inverter變頻；R600a冷媒",

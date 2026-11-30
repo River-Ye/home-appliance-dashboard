@@ -986,8 +986,8 @@
       "amount": 330,
       "converted": 330,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome選定PChome單張M新品公開330元，不扣會員、信用卡或滿額優惠。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$330保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -995,7 +995,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0P1900JSQH3/000001_1773050971.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBF0P-1900JSQH3",
-    "buyLabel": "PChome 24h 購物（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：布面滑鼠墊；Pro Glide M 灰色",
       "表面材質：微編織紋理布料",
@@ -1083,8 +1083,8 @@
       "amount": 3390,
       "converted": 3390,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome實際選定台灣新品版本公開售價；不扣會員、信用卡、點數或滿額優惠。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$3,390保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1092,7 +1092,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0PA900HJZTL/000001_1718096079.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBF0P-A900HJZTL",
-    "buyLabel": "PChome 24h 購物（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "類型：玻璃滑鼠墊；Atlas 黑色 RZ02-04890100-R3M1",
       "表面材質：強化玻璃",
@@ -1277,8 +1277,8 @@
       "amount": 899,
       "converted": 899,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome實際選定台灣新品版本公開售價；不扣會員、信用卡、點數或滿額優惠。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1286,7 +1286,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0PA900C1ABF/000001_1639473258.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBF0P-A900C1ABF",
-    "buyLabel": "PChome 24h 購物（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "類型：布面長桌墊；Pro Glide XXL RZ02-03332300-R3M1",
       "表面材質：超細緻編織紋理布料",
@@ -1374,7 +1374,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome實際選定台灣新品版本公開售價；不扣會員、信用卡、點數或滿額優惠。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1382,7 +1383,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0PA900HPP42/000001_1722929979.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBF0P-A900HPP42",
-    "buyLabel": "PChome 24h 購物",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "類型：布面長桌墊；Gigantus V2 XXL RZ02-03330400-R3M1",
       "表面材質：超細緻微織紋布料；黑面綠底標準版",
@@ -1470,8 +1471,8 @@
       "amount": 690,
       "converted": 690,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome實際選定台灣新品版本公開售價；不扣會員、信用卡、點數或滿額優惠。",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1479,7 +1480,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DSBC0XA900BY2DP/000001_1635933389.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0X-A900BY2DP",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：硬質滑鼠墊；ROG Strix Slice 黑面版本",
       "表面材質：聚碳酸酯硬表面",
@@ -1567,8 +1568,8 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome實際選定台灣新品版本公開售價；不扣會員、信用卡、點數或滿額優惠。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$1,290保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1576,7 +1577,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DSBC0XA900J2M18/000001_1784019335.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0X-A900J2M18",
-    "buyLabel": "PChome 24h 購物（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：布面長桌墊；ROG Sheath II XXL 黑色",
       "表面材質：具散熱設計的柔軟織布",
@@ -1664,8 +1665,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome實際選定台灣新品版本公開售價；不扣會員、信用卡、點數或滿額優惠。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1673,7 +1674,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DSBC0XA900IOI5R/000001_1784019311.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0X-A900IOI5R",
-    "buyLabel": "PChome 24h 購物（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "類型：布面長桌墊；ROG Scabbard II Arctic Gray XXL 灰白版",
       "表面材質：具特殊塗層的織布",
@@ -1761,8 +1762,8 @@
       "amount": 1790,
       "converted": 1790,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome實際選定台灣新品版本公開售價；不扣會員、信用卡、點數或滿額優惠。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1770,7 +1771,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCANCAA900K5SPD/000001_1782730349.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCANCA-A900K5SPD",
-    "buyLabel": "PChome 24h 購物（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "類型：布面滑鼠墊；ROG Hone Control Ace L Vitality Edition 黃色",
       "表面材質：高摩擦控制型布面",
@@ -1858,8 +1859,8 @@
       "amount": 3399,
       "converted": 3399,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome實際選定台灣新品版本公開售價；不扣會員、信用卡、點數或滿額優惠。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$3,399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1867,7 +1868,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0PA900HEDG3/000001_1755496431.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBF0P-A900HEDG3",
-    "buyLabel": "PChome 24h 購物（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：硬質滑鼠墊；Firefly V2 Pro 黑色原款",
       "表面材質：微紋理硬質表面；官方未列明聚合物成分",
@@ -1955,8 +1956,8 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome實際選定台灣新品版本公開售價；不扣會員、信用卡、點數或滿額優惠。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$2,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1964,7 +1965,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCANCAA900GL0RG/000001_1786959815.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCANCA-A900GL0RG",
-    "buyLabel": "PChome 24h 購物（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：玻璃滑鼠墊；ROG Moonstone Ace L 黑色",
       "表面材質：9H鋼化玻璃與霧面塗層",
@@ -2052,8 +2053,8 @@
       "amount": 247,
       "converted": 247,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome實際選定台灣新品版本公開售價；不扣會員、信用卡、點數或滿額優惠。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$247保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2061,7 +2062,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCAN3CA900JLLIO/000001_1767161587.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAN3C-A900JLLIO",
-    "buyLabel": "PChome 24h 購物（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "類型：布面滑鼠墊；MP-LMWBK 純黑，非水玉黑MP-LMWDBK",
       "表面材質：聚酯纖維布面",
@@ -2242,10 +2243,10 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 1039,
-      "converted": 1039,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-24 PChome 同8X597AA公開價NT$1,039，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。",
+      "amount": 1099,
+      "converted": 1099,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同8X597AA公開價NT$1,099，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -2439,8 +2440,8 @@
       "amount": 999,
       "converted": 999,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome原頁核對所選版本新品公開售價；不扣會員、信用卡、點數或加購優惠。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2448,7 +2449,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCANY8A900K3QVK/000001_1781182181.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCANY8-A900K3QVK",
-    "buyLabel": "PChome 24h購物（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：玻璃滑鼠墊；DMP300曜石黑",
       "表面材質：微蝕刻強化玻璃",
@@ -2536,8 +2537,8 @@
       "amount": 1150,
       "converted": 1150,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome原頁核對所選版本新品公開售價；不扣會員、信用卡、點數或加購優惠。",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$1,150保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2545,7 +2546,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DSBC0XA900I3UV4/000001_1782373479.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0X-A900I3UV4",
-    "buyLabel": "PChome 24h購物（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：控制型布面滑鼠墊；G-SR III L",
       "表面材質：ComfortGlide 布面",
@@ -2630,11 +2631,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 1090,
-      "converted": 1090,
+      "amount": 1150,
+      "converted": 1150,
       "basis": "retailer_current",
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-24 PChome 同G-SR-SE Rouge II公開價NT$1,090，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同G-SR-SE Rouge II公開價NT$1,150，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -2730,8 +2731,8 @@
       "amount": 1088,
       "converted": 1088,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome原頁核對所選版本新品公開售價；不扣會員、信用卡、點數或加購優惠。",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,088保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2739,7 +2740,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DSBC0XA900BQ9CG/000001_1770817342.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0X-A900BQ9CG",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "類型：控制取向布面滑鼠墊；XXL長桌墊",
       "表面材質：QcK微織布料",
@@ -2828,8 +2829,8 @@
       "amount": 1390,
       "converted": 1390,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome原頁核對所選版本新品公開售價；不扣會員、信用卡、點數或加購優惠。",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,390保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2837,7 +2838,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DSBC0XA900IHN91/000001_1782733003.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0X-A900IHN91",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "類型：速度取向布面滑鼠墊；Speed L",
       "表面材質：尼龍混紡編織表面",

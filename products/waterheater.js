@@ -3702,10 +3702,10 @@
       "currency": "TWD",
       "amount": 58294,
       "converted": 58294,
-      "confidence": "泰浦樂 2026-08-14 最後可驗證 exact-model 新品含基本安裝公開價；2026-08-15 Yahoo exact-model 頁明示已停售，僅供規格參考",
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "Yahoo 原商品主區顯示此賣場已停售；保留先前參考價，供貨待查。"
+      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$58,294保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -3713,7 +3713,7 @@
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/323300CF95-SP-12269220.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Toppuror-%E6%B3%B0%E6%B5%A6%E6%A8%82-%E7%91%9E%E6%99%BA%E7%9B%B4%E7%86%B1%E5%BC%8F%E7%86%B1%E6%B3%B5%E7%86%B1%E6%B0%B4%E5%99%A8-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-AT-042AI-10249571.html",
-    "buyLabel": "Yahoo購物中心（此賣場已停售）",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "類型：一體直熱式空氣源熱泵熱水器",
       "能源／氣源：電力；R410A；內建 65 L 儲槽",
@@ -5076,12 +5076,12 @@
     "name": "A.O. Smith HPI-50D1.0BT 一體式空氣源熱泵熱水器",
     "price": {
       "currency": "TWD",
-      "amount": 75000,
-      "converted": 75000,
-      "confidence": "2026-11-16 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 71364,
+      "converted": 71364,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "Yahoo 原商品主區可下單，公開價 NT$75,000。未扣會員券、點數與信用卡回饋。"
+      "note": "2026-12-01 Yahoo購物中心同HPI-50D1.0BT公開價NT$71,364，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -5195,8 +5195,8 @@
       "converted": 18990,
       "basis": "retailer_current",
       "scope": "single_unit",
-      "confidence": "PChome exact DH1670H LPG variant -002 Qty6；公開18990，母項000 Qty0未當無貨；2026-10-23人工核對",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$18,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -5204,7 +5204,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAL7XA900JEJZP/000001_1761892391.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAL7X-A900JEJZP?p=1",
-    "buyLabel": "PChome 台灣新品（桶裝含基本安裝）（原通路缺貨，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：瓦斯瞬熱式（FE 強制排氣）",
       "能源／氣源：LPG 桶裝瓦斯（選定賣場規格）",

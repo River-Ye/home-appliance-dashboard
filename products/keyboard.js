@@ -707,8 +707,8 @@
       "amount": 4790,
       "converted": 4790,
       "basis": "retailer_current",
-      "confidence": "2026-11-23 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-23 PChome 同RZ03-04981500-R3T1公開價NT$4,790，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同RZ03-04981500-R3T1公開價NT$4,790，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -1197,8 +1197,8 @@
       "amount": 16290,
       "converted": 16290,
       "basis": "retailer_current",
-      "confidence": "2026-11-23 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-23 PChome 同90MP03MA-BKTA01公開價NT$16,290，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-01 PChome 同90MP03MA-BKTA01公開價NT$16,290，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -1829,8 +1829,8 @@
       "currency": "TWD",
       "converted": 1811,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 Chrome逐筆核對同型號／所選版本的主商品公開價；折價券、信用卡、點數與未反映於主價的結帳優惠另計。",
-      "note": "中文完整K70 CORE紅軸，主區明示中文PC ABS鍵帽；採網路價1811，不採API1751或滿額折扣。"
+      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1838,7 +1838,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCAHIRA900GQBDJ/000001_1697164205.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAHIR-A900GQBDJ",
-    "buyLabel": "PChome 24h購物",
+    "buyLabel": "PChome（同版本待確認／先前參考價）",
     "specs": [
       "類型：有線機械鍵盤",
       "配列：全尺寸 104 鍵，含數字區與多功能旋鈕",
@@ -2328,8 +2328,8 @@
       "currency": "TWD",
       "amount": 3088,
       "converted": 3088,
-      "confidence": "2026-11-30 原商品版本與供貨條件已核對，金額保留先前參考價",
-      "note": "2026-11-30 Keychron原頁同復古色矮紅軸KBKCK3MQ1T售罄／到貨通知，原顯示3490但不可下單；保留先前3088參考價，不移轉其他顏色或軸體。"
+      "confidence": "2026-12-01 原商品版本與供貨條件已核對，金額保留先前參考價",
+      "note": "2026-12-01 Keychron原頁同復古色矮紅軸KBKCK3MQ1T售罄／到貨通知，原顯示3490但不可下單；保留先前3088參考價，不移轉其他顏色或軸體。"
     },
     "installation": {
       "status": "not_stated",

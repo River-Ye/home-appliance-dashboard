@@ -145,11 +145,11 @@
     "type": "1g",
     "price": {
       "currency": "TWD",
-      "amount": 1155,
-      "converted": 1155,
-      "confidence": "2026-11-18 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 1260,
+      "converted": 1260,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DRAFBY-A900KAR24 原商品主區公開價 NT$1,155，購買按鈕可用，API Qty 20。會員券、點數與卡回饋未計入。"
+      "note": "2026-12-01 PChome 同GS308公開價NT$1,260，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -653,8 +653,9 @@
       "currency": "TWD",
       "amount": 699,
       "converted": 699,
-      "confidence": "PChome 24h 2026-08-24 exact-model 台灣原廠保固新品公開價",
-      "basis": "retailer_current"
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-01 PChome 同DGS-108公開價NT$699，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -1043,8 +1044,9 @@
       "currency": "TWD",
       "amount": 1299,
       "converted": 1299,
-      "confidence": "PChome 2026-10-19 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "basis": "retailer_current"
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-01 PChome 同DGS-1100-08V2公開價NT$1,299，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -1169,9 +1171,9 @@
       "currency": "TWD",
       "amount": 6900,
       "converted": 6900,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-22 PChome 同QSW-L2110-2S8T公開價NT$6,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同QSW-L2110-2S8T公開價NT$6,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -1696,11 +1698,11 @@
     "type": "2_5g",
     "price": {
       "currency": "TWD",
-      "amount": 3568,
-      "converted": 3568,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "amount": 3012,
+      "converted": 3012,
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-30 PChome 同XMG-108公開價NT$3,568，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-01 PChome 同XMG-108公開價NT$3,012，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -2361,9 +2363,9 @@
       "currency": "TWD",
       "amount": 24990,
       "converted": 24990,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-22 PChome 同QSW-3216R-8S8T公開價NT$24,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T23:59:59+08:00。"
+      "note": "2026-12-01 PChome 同QSW-3216R-8S8T公開價NT$24,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
