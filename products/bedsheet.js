@@ -1064,15 +1064,17 @@
   // 2026-11-04 exact-SKU price and source-status updates.
   {
     const product = products.find(({ id }) => id === "bedsheet-nitori-2115100119403");
-    Object.assign(product.price, {
-      "currency": "TWD",
-      "amount": 799,
-      "converted": 799,
-      "basis": "retailer_current",
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原商品頁仍為預購，預計出貨日 2026/12/06 - 2026/12/08；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 799,
+        "converted": 799,
+        "basis": "retailer_current",
+        "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-11-30 原商品頁仍為預購，預計出貨日 2026/12/07 - 2026/12/09；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      },
+      "buyLabel": "PChome（預購／交期待確認）"
     });
-    product.buyLabel = "PChome（預購／交期待確認）";
   }
 
   {

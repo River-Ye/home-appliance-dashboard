@@ -219,8 +219,8 @@
       "currency": "TWD",
       "amount": 22406,
       "converted": 22406,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900IXED0/000001_1749708993.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900IXED0",
@@ -316,15 +316,15 @@
     "name": "30L Healsio 炙燒水波爐",
     "price": {
       "currency": "TWD",
-      "amount": 29900,
-      "converted": 29900,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "amount": 28800,
+      "converted": 28800,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 原頁番茄紅和洋蔥白兩個選項 availableStock 均為 0。特力屋同機型原洋蔥白版本 AX-XP10T(W)，主區公開價 NT$29,900、立即購買和加入購物車可用，廠商宅配，額外地區費用依供應商。"
+      "note": "2026-11-30 三井3C同AX-XP10T(W)洋蔥白全新原廠公司貨公開網路價NT$28,800，主商品數量及立即購買／加入購物車控制可用；未扣會員註冊券、限量黑五券、點數或回饋金。宅配到府，頁面未明示安裝包含與額外地區運費，下單前確認配送與追加費用。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ021900I5KFC/000001_1779346148.jpg",
-    "buyUrl": "https://www.trplus.com.tw/p/026010418",
-    "buyLabel": "特力屋（洋蔥白，廠商宅配）",
+    "buyUrl": "https://www.sanjing3c.com.tw/prod.php?id=UD10_AXXP10T",
+    "buyLabel": "三井3C（洋蔥白，宅配到府）",
     "specs": [
       "30L",
       "尺寸：寬 50 x 深 46.5 x 高 42 cm",
@@ -403,6 +403,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "三井原頁只明示宅配到府，未明示是否含安裝或特殊地區運費；家電櫃散熱、插座及額外配送費用請向通路確認。"
     }
   },
   {
@@ -417,8 +421,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16488,
-      "confidence": "Breville 官方 2026-07-21 來源價；ExchangeRate-API 2026-11-28 匯率換算"
+      "converted": 16487,
+      "confidence": "Breville 官方 2026-07-21 來源價；ExchangeRate-API 2026-11-29 匯率換算"
     },
     "image": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BOV950/BOV950BSS1BUS1/pdp3.png?pdp=",
     "buyUrl": "https://www.breville.com/en-us/product/bov950",
@@ -714,8 +718,8 @@
       "currency": "TWD",
       "amount": 29610,
       "converted": 29610,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ7P1900HCI3E/000001_1782972848.jpg",
@@ -916,10 +920,10 @@
     "name": "20L 多功能蒸氣氣炸烤箱",
     "price": {
       "currency": "TWD",
-      "amount": 9499,
-      "converted": 9499,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome 同CSO-500TW公開價NT$9,499，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T07:59:59+08:00。",
+      "amount": 9999,
+      "converted": 9999,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "note": "2026-11-30 PChome 同CSO-500TW公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900HF91A/000001_1768545220.jpg",
@@ -1415,10 +1419,10 @@
     "name": "32 公升獨立式萬用蒸烤爐",
     "price": {
       "currency": "TWD",
-      "amount": 15484,
-      "converted": 15484,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 PChome 同WSO322EB公開價NT$15,484，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T07:59:59+08:00。",
+      "amount": 15800,
+      "converted": 15800,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "note": "2026-11-30 PChome 同WSO322EB公開價NT$15,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBJ6QA900EO9M8/000001_1716271473.jpg",
@@ -1916,9 +1920,9 @@
       "currency": "TWD",
       "amount": 41724,
       "converted": 41724,
-      "confidence": "2026-11-29 原商品頁的實際下單折扣未完整確認，保留先前參考價",
+      "confidence": "2026-11-30 原商品頁的實際下單折扣未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-29 原商品頁網路價NT$43,920；另顯示「下單再折」，公開單件折扣的完整條件尚未確認，卡片保留先前NT$41,724參考價。下單前請確認實際折扣；未扣個人券、點數或信用卡回饋。"
+      "note": "2026-11-30 原商品頁網路價NT$43,920；另顯示「下單再折」，公開單件折扣的完整條件尚未確認，卡片保留先前NT$41,724參考價。下單前請確認實際折扣；未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
@@ -2118,8 +2122,8 @@
       "currency": "TWD",
       "amount": 1749,
       "converted": 1749,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hd8/h30/308063201099806.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/Gourmia-Digital-Air-Fryer-GAF858/p/6232432",
@@ -2218,9 +2222,11 @@
     "name": "26 公升水波爐",
     "price": {
       "currency": "TWD",
-      "amount": 19999,
-      "converted": 19999,
-      "confidence": "Costco 好市多 2026-07-11 頁面查核價"
+      "amount": 15899,
+      "converted": 15899,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-11-30 Costco同SHARP AX-AS10T(W)公開單品價NT$15,899（原19,999、公開折扣4,100，含運），需好市多會員；未另扣黑鑽限定輸碼880、聯名卡好多金、黑鑽回饋或個人券。價格與供貨以下單時原頁為準。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h0f/hf9/206736935813150.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/SHARP-26-L-Healsio-Water-Oven-AX-AS10TW/p/143973",
@@ -2321,8 +2327,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14840,
-      "confidence": "2026-11-04 Chrome人工核對原商品主價、所選版本及購買／預購CTA；依當日匯率換算TWD。；ExchangeRate-API 2026-11-28 匯率換算",
+      "converted": 14839,
+      "confidence": "2026-11-04 Chrome人工核對原商品主價、所選版本及購買／預購CTA；依當日匯率換算TWD。；ExchangeRate-API 2026-11-29 匯率換算",
       "basis": "retailer_current",
       "note": "2026-11-05 人工覆核：原生Chrome原buyURL選定Silver MW101，主機主區449.99USD、Quantity1、主機Addtocart可見啟用，完整載入再次確認。黑色另為MW101BK1／449.99／OutofStock，未轉移。台灣配送未確認，未含國際運費、進口稅、電壓／插頭及台灣保固風險。 不扣個人化折價券、點數、信用卡回饋或贈品價值。"
     },

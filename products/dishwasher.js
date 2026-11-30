@@ -17,17 +17,18 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "PChome 2026-09-13 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "note": "2026-11-30 Panasonic台灣官方商城同NP-K1YWHR2TW公開會員優惠價NT$19,900（定價NT$22,900）；需免費加入CLUB Panasonic才能結帳，未扣CP Coin積點或個人回饋。原主區同型號庫存與加入購物車均已確認。物流只配送，服務站會在訂單後3–5個工作天聯繫免費安裝；額外管材與特殊施工範圍下單前向原廠確認。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBR1P-A900I386D",
+    "buyLabel": "Panasonic 台灣官方商城（需免費CLUB會員）",
+    "buyUrl": "https://pstw.panasonic.com.tw/Shop/Product/Detail/LCF62QQ5R9LMV776ZM97",
     "specs": [
-      "洗碗機：【Panasonic 國際牌】全省安裝 6人份桌上型洗碗機(NP-K1YWHR2TW)",
+      "洗碗機：Panasonic NP-K1YWHR2TW，6人份桌上型；官方服務站另行聯繫免費安裝",
       "尺寸：寬 55 x 深 34.4 x 高 59.8 cm",
       "容量/安裝型式依商品頁標示",
-      "PChome 24h 可信通路低價",
+      "Panasonic 台灣官方商城公開CLUB會員優惠價；需免費加入會員",
       "排除福利品與配件"
     ],
     "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
@@ -44,7 +45,7 @@
     "bestFor": "想依家庭人數、廚房形式與安裝條件挑選洗碗機的人。",
     "recommendation": "本類 Top Pick：Panasonic NP-K1YWHR2TW 價格、台灣售後與 6 人份容量最均衡，適合多數小家庭或雙人家庭。",
     "voltage": "多數為 110V 或依機型不同；需確認插座、專用迴路、進排水與櫃體尺寸",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示；安裝費依通路方案",
+    "warranty": "Panasonic 台灣官方售後；保固期限與免費安裝範圍以下單時原廠條款為準",
     "score": 94,
     "budget": "value",
     "tags": [
@@ -106,6 +107,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "官方訂購說明明示物流只配送，服務站將在訂單成立後3–5個工作天內聯繫免費安裝；不代表送貨當天完成安裝，額外管材與特殊施工的適用範圍下單前向原廠確認。"
     }
   },
   {
@@ -1980,8 +1985,8 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR24A900JFSR7/000001_1762761618.jpg",
@@ -2079,9 +2084,9 @@
       "currency": "TWD",
       "amount": 20769,
       "converted": 20769,
-      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-29 Costco好市多同SPS2IKW00X公開單品價NT$20,769（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。 原主區明示2026/11/27–2026/11/29限購期間，每帳號每3天限購1組；此處保守以期間結束為參考價截止，下單前請重查。"
+      "note": "2026-11-30 Costco好市多同SPS2IKW00X公開單品價NT$20,769（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h3d/h7a/66317147242526.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/BOSCH-45-cm-Freestanding-Dishwasher-SPS2IKW00X/p/131781",
@@ -2694,11 +2699,11 @@
     "name": "8 人份抽屜式洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 44460,
-      "converted": 44460,
-      "confidence": "2026-11-14 核對原商品公開價及同型供貨條件",
+      "amount": 49400,
+      "converted": 49400,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome 同型南紡商品明示 60 cm、約 8 人份、含標準安裝，公開單件折後 NT$44,460（網路價 NT$49,400），API 同型 Qty 3，購買按鈕可用。公開折扣截至 2026/11/30 00:00:59。下單前確認櫥櫃、管線、電力及額外施工。"
+      "note": "2026-11-30 PChome 同RKW-601C-SV-TR公開價NT$49,400，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBM1KA900FRWDQ/000001_1669194535.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM1K-A900FRWDQ",

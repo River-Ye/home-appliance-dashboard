@@ -404,10 +404,10 @@
     "price": {
       "currency": "USD",
       "amount": 99.99,
-      "converted": 3298,
-      "confidence": "2026-11-23 核對原商品主區及同一商品公開價和供貨條件；ExchangeRate-API 2026-11-28 匯率換算",
+      "converted": 3297,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-11-29 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-11-23 Abt美國同BN701公開US$99.99，已含廠商公開折扣至2026-12-05（美國通路日期），未含國際運費、進口稅、電壓／插頭及台灣保固風險。美國配送與退換貨條件以原頁為準。"
+      "note": "2026-11-30 Ninja BN701 原購買頁公開US$99.99，可下單；未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險，美國配送條件不等於台灣可送。公開廠商折扣至2026-12-05（美國通路日期）。"
     },
     "image": "https://ak1.ostkcdn.com/images/products/is/images/direct/d1c25153baa2aa99eae7831be826d2a51d87c485/Ninja-BN701-Professional-Plus-Blender-with-Auto-iQ.jpg",
     "buyUrl": "https://www.abt.com/Ninja-Professional-Plus-Blender-with-Auto-iQ-in-Gray-BN701/p/230106.html",
@@ -449,7 +449,7 @@
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-11-28 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-11-29 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2060,13 +2060,15 @@
     "name": "多功能蔬果破壁冷熱調理豆漿機",
     "price": {
       "currency": "TWD",
-      "amount": 1999,
-      "converted": 1999,
-      "confidence": "Costco 好市多 2026-07-11 頁面查核價"
+      "amount": 1599,
+      "converted": 1599,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-11-30 Costco好市多同TECO XYFYS007W白色公開單品價NT$1,599（含運）；已核對原父頁連結的149225-WHITE子商品可下單，父頁需先選色。需具好市多會員資格，未扣黑鑽輸碼、聯名卡回饋、黑鑽會員回饋或個人券。未見公開折扣明確結束日，價格及庫存以下單時為準。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hcd/he8/292858303643678.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/TECO-Blender-With-Variable-Speeds-XYFYS007W/p/149225",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（選擇白色XYFYS007W）",
     "specs": [
       "破壁調理",
       "冷熱調理/豆漿",

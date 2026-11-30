@@ -799,9 +799,9 @@
       "currency": "TWD",
       "amount": 13410,
       "converted": 13410,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-29 原商品頁仍為預購，預計出貨日 2026/12/01 - 2026/12/03；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "note": "2026-11-30 原商品頁仍為預購，預計出貨日 2026/12/02 - 2026/12/04；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
@@ -1086,8 +1086,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原商品頁仍為預購，預計出貨日 2026/12/10 - 2026/12/14；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原商品頁仍為預購，預計出貨日 2026/12/11 - 2026/12/15；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
@@ -1130,8 +1130,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-11-29",
-      "note": "2026-11-29 同SKU11/15最低NT$7,590與當日公開價/可用購買動作一致，但原日存證缺完整配送或預購條件，不能用API Qty或今天交期回推，維持找不到可靠史低。"
+      "checkedAt": "2026-11-30",
+      "note": "2026-11-30 同SKU32天記錄最低NT$7,590與11/15原頁公開價及可用購買動作一致，但當日摘要只留到「配送資訊 廠商出貨」，缺完整交期或預購條件；不得用今天交期或原日API庫存回推，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1966,9 +1966,9 @@
       "currency": "TWD",
       "amount": 6899,
       "converted": 6899,
-      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-29 Costco好市多同Ergoking 171 S Plus公開單品價NT$6,899（原NT$8,899、公開折扣NT$2,000，含運），黑色132324-BLK與灰色132324-GRY均已核對可下單；原父頁需先選色。需具好市多會員資格，未扣聯名卡好多金、黑鑽會員回饋、個人券或11/27已過期輸碼活動。未見此折扣明確結束日，價格及庫存以下單時為準。"
+      "note": "2026-11-30 Costco好市多同Ergoking 171 S Plus公開單品價NT$6,899（含運）；已核對原父頁連結的132324-BLK／132324-GRY子商品可下單，父頁需先選色。需具好市多會員資格，未扣黑鑽輸碼、聯名卡回饋、黑鑽會員回饋或個人券。未見公開折扣明確結束日，價格及庫存以下單時為準。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h31/haa/69411991388190.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Ergoking-Mesh-Chair-171-S-Plus/p/132324",
@@ -2164,12 +2164,12 @@
       "currency": "TWD",
       "amount": 6599,
       "converted": 6599,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "Costco #151433 原頁及規格對應 Anda Seat PHANTOM 3 PRO 灰色布面。價格與購買需登入，保留參考價，供貨待查。"
+      "confidence": "2026-11-30 原商品主區需登入顯示價格，保留先前參考價",
+      "note": "2026-11-30 Costco同一SKU原商品主區需登入顯示價格，當日沒有可重現的公開單品價；本卡金額保留為先前參考價，實際會員可購金額與供貨請登入原頁確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hd2/h2a/344500471693342.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Anda-Seat-Fabric-Gaming-Chair-Gray/p/151433",
-    "buyLabel": "Costco（登入看價／供貨待確認）",
+    "buyLabel": "Costco 好市多（登入確認價格／先前參考價）",
     "specs": [
       "布面電競椅",
       "高約 140 公分",

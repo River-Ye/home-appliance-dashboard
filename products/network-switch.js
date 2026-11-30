@@ -526,9 +526,9 @@
       "currency": "TWD",
       "amount": 604,
       "converted": 604,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-24 PChome 同GS-108B v5公開價NT$604，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-29T23:59:59+08:00。"
+      "note": "2026-11-30 PChome 同GS-108B v5公開價NT$604，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -1696,11 +1696,11 @@
     "type": "2_5g",
     "price": {
       "currency": "TWD",
-      "amount": 3389,
-      "converted": 3389,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 3568,
+      "converted": 3568,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-24 PChome 同XMG-108公開價NT$3,389，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-29T23:59:59+08:00。"
+      "note": "2026-11-30 PChome 同XMG-108公開價NT$3,568，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",

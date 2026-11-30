@@ -15,22 +15,24 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/480af7b355-Gd-11679958.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 16000,
-      "converted": 16000,
-      "confidence": "momo購物 2026-07-14 頁面查核價"
+      "amount": 15811,
+      "converted": 15811,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-11-30 原momo頁明示查無商品資料。PChome exact WT-VDN12HM 曜石黑12公斤新品原頁主價15811元，數量1及加入購物車／立即購買啟用；同SKU API Qty20、P15811、Low null。六都指定區域快速安裝與拆箱定位，偏遠、特殊搬運及追加施工依通路說明。不扣點數、登記、信用卡或個人化優惠。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940002327",
+    "buyLabel": "PChome 24h",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900KAQPU",
     "specs": [
-      "洗衣機：LG樂金 WT-VDN12HM 12KG 直驅變頻直立洗衣機 曜石黑 贈基本安裝 (獨家贈好禮)",
+      "洗衣機：LG WT-VDN12HM，12KG曜石黑直立式；快速安裝依通路指定服務範圍",
       "容量：12kg",
       "尺寸：寬 54 x 深 56 x 高 94.5 cm",
       "形式：直立式",
       "變頻：有標示",
       "溫水洗：依商品頁標示",
       "需確認進排水、插座、門向與安裝空間",
-      "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
+      "PChome同型號新品刊登；排除洗脫烘、福利品、展示機與配件頁"
     ],
     "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
     "pros": [
@@ -107,6 +109,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "新刊登列六都指定區域快速安裝及贈拆箱定位；本輪未完整確認各地區進排水接管與安裝免費邊界，偏遠、特殊搬運及追加施工費用下單前向通路確認。"
     }
   },
   {
@@ -1298,8 +1304,8 @@
       "currency": "TWD",
       "amount": 8990,
       "converted": 8990,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原商品頁仍為預購，預購12/5出貨；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原商品頁仍為預購，預購12/5出貨；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2341,9 +2347,9 @@
       "currency": "TWD",
       "amount": 18810,
       "converted": 18810,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/he0/h00/103644752314398.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAR29-A900A63AZ",

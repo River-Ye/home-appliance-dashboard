@@ -65,8 +65,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-11-29",
-      "note": "2026-11-29 同一PChome SKU記錄最低NT$49,911；較低點原日單件公開價與配送條件完整證據未取得，不以較高已存證價當史低。"
+      "checkedAt": "2026-11-30",
+      "note": "2026-11-30 同SKU40天記錄最低NT$49,911，11/09–17有同額日點；16個完整原日批次沒有可互證的該金額單件公開價與配送條件，不以較高已存證價當史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -326,13 +326,13 @@
       "currency": "TWD",
       "amount": 74900,
       "converted": 74900,
-      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-11-30 原購買頁HTTP403，金額保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-29 LG OLED65C6PTA 原購買頁公開NT$74,900，可下單；未扣個人券、點數或信用卡回饋。"
+      "note": "2026-11-30 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$74,900保留為先前參考價，實際金額與交期請向原廠確認。"
     },
     "image": "https://i6.momoshop.com.tw/1781278602/goodsimg/TP000/9148/0000/554/TP00091480000554_L.webp",
     "buyUrl": "https://www.lg.com/tw/tv-soundbars/oled-evo/oled65c6pta/",
-    "buyLabel": "LG 台灣官方",
+    "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
     "specs": [
       "尺寸：不含底座 寬 144.1 x 深 4.51 x 高 82.6 cm；含底座 寬 144.1 x 深 23 x 高 88 cm",
       "重量：不含底座 16.6 kg；含底座 18.4 kg",
@@ -1043,8 +1043,8 @@
       "currency": "TWD",
       "amount": 79900,
       "converted": 79900,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原商品頁仍為預購，預計出貨日 2026/12/02 - 2026/12/04；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原商品頁仍為預購，預計出貨日 2026/12/03 - 2026/12/07；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADIKA900HJGF2/000001_1782900149.jpg",
@@ -1347,8 +1347,8 @@
       "currency": "TWD",
       "amount": 30990,
       "converted": 30990,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原商品頁仍為預購，預計出貨日 2027/01/28 - 2027/02/01；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原商品頁仍為預購，預計出貨日 2027/01/29 - 2027/02/02；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K39X4/000001_1781238906.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K39X4",
@@ -1961,13 +1961,13 @@
       "currency": "TWD",
       "amount": 14391,
       "converted": 14391,
-      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-29 PChome 同CQ-65QX250公開價NT$14,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T08:59:59+08:00。",
+      "confidence": "2026-11-30 原頁短促於08:59:59結束，金額保留先前參考價",
+      "note": "2026-11-30 原同款查核時另有公開限時價NT$14,391，僅至2026-11-30T08:59:59+08:00；此短促未作為本輪持續可購現價。卡片NT$14,391保留為先前參考價，實際金額與供貨請向原頁確認，未扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADTO-A900JNMOP",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（短促截止／先前參考價）",
     "specs": [
       "尺寸：不含底座 寬 144.53 x 深 6.73 x 高 83.15 cm；含底座 寬 144.53 x 深 27.7 x 高 89 cm",
       "重量：查不到",
@@ -2062,8 +2062,8 @@
       "currency": "TWD",
       "amount": 21500,
       "converted": 21500,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原商品頁仍為預購，預計出貨日 2026/12/02 - 2026/12/04；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原商品頁仍為預購，預計出貨日 2026/12/03 - 2026/12/07；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD0WA900I9LNS/000001_1769648262.jpg",
@@ -2272,13 +2272,13 @@
       "currency": "TWD",
       "amount": 30599,
       "converted": 30599,
-      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-11-30 原商品主區需登入顯示價格，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-29 Costco好市多同75Z670NT公開單品價NT$30,599（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。 原主區明示2026/11/23–2026/11/29限購期間，每帳號每7天限購1組；此處保守以期間結束為參考價截止，下單前請重查。"
+      "note": "2026-11-30 Costco同一SKU原商品主區需登入顯示價格，當日沒有可重現的公開單品價；本卡金額保留為先前參考價，實際會員可購金額與供貨請登入原頁確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hfe/ha8/438072160518174.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/Toshiba-Regza-75-inch-Full-Array-4K-QLED-144Hz-Smart-Monitor-75Z670NT/p/152535",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（登入確認價格／先前參考價）",
     "specs": [
       "尺寸：不含底座 寬 167.3 x 深 7.7 x 高 96.1 cm；含底座 寬 167.3 x 深 34.8 x 高 101.3 cm",
       "重量：不含底座 28 kg；含底座 28.7 kg",
@@ -4218,8 +4218,8 @@
       "amount": 164990,
       "converted": 164990,
       "basis": "retailer_current",
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -4420,8 +4420,8 @@
     "amount": 23999,
     "converted": 23999,
     "basis": "retailer_current",
-    "confidence": "2026-11-29 原商品主區需登入顯示價格，保留先前參考價",
-    "note": "2026-11-29 Costco同一SKU原商品主區需登入顯示價格，當日沒有可重現的公開單品價；本卡金額保留為先前參考價，實際會員可購金額與供貨請登入原頁確認。"
+    "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+    "note": "2026-11-30 Costco好市多同65M450RP公開單品價NT$23,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
   },
   "installation": {
     "status": "included_basic",
@@ -4429,7 +4429,7 @@
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hba/h81/504582071123998.jpg",
   "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TOSHIBA-65-inch-4K-QLED-VIDAA-Smart-Monitor-65M450RP/p/162412",
-  "buyLabel": "Costco 好市多（登入確認價格／先前參考價）",
+  "buyLabel": "Costco 好市多",
   "specs": [
     "尺寸：不含底座 寬 145.2 x 深 7.2 x 高 83.7 cm；含底座 寬 145.2 x 深 31.8 x 高 89.3 cm",
     "重量：不含底座 13.1 kg；含底座 13.3 kg",
@@ -4790,11 +4790,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 33572,
-    "converted": 33572,
+    "amount": 34257,
+    "converted": 34257,
     "basis": "retailer_current",
-    "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-    "note": "2026-11-28 Yahoo購物中心同Y-65XR30M2公開價NT$33,572，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T06:59:59+08:00。"
+    "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+    "note": "2026-11-30 Yahoo購物中心同Y-65XR30M2公開價NT$34,257，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",

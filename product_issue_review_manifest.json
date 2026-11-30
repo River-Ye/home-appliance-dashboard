@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-11-30",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -103373,6 +103373,51 @@
       ],
       "reviewerNote": "U2-EW：逐頁人工覆核原始作者、版本及第一人稱；新上市／預購的長期使用證據仍少，不等於沒有個別負評或日後風險。",
       "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "refrigerator-sharp-sj-px43-ss",
+      "category": "refrigerator",
+      "brand": "SHARP",
+      "model": "SJ-PX43-SS",
+      "name": "430 公升大冷凍雙門除菌變頻冰箱",
+      "reviewedAt": "2026-11-30",
+      "reviewBatch": "refrigerator",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"SJ-PX43-SS\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22SJ-PX43-SS%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"SJ-PX43-SS\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22SJ-PX43-SS%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"SJ-PX43-SS\" (問題 OR 災情 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22SJ-PX43-SS%22%20(%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"SJ-PX43-SS\" (問題 OR 災情 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22SJ-PX43-SS%22%20(%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E8%B2%A0%E8%A9%95)"
+        }
+      ],
+      "candidateDisposition": "SJ-PX43-SS：人工檢視PTT與Mobile01的完整型號一般查詢及問題／負評查詢，另補SJ-PX43與空格別名發現查詢，未得到通過型號邊界的原頁候選；沒有可逐人計數的同故障回報，不借SJ-PX48或其他SHARP冰箱案例。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "SJ-PX43-SS：web搜尋四組完整型號跨兩個目標網站均無結果，並人工檢視短型號／空格別名發現查詢，未見exact-model候選，因此使用no-candidate attestation；這不是完全沒有負評的宣稱。Yahoo直取補充查詢皆HTTP500，明列失敗且未當作無結果證據；Google連結是同字串可重現查詢入口。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
     }
   ]
 }

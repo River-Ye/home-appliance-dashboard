@@ -17,11 +17,11 @@
     "name": "智慧記憶電動升降桌 120x60",
     "price": {
       "currency": "TWD",
-      "amount": 7569,
-      "converted": 7569,
-      "confidence": "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
+      "amount": 8999,
+      "converted": 8999,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-05 人工覆核：原生Chrome選定白桌架＋原木桌板F2 120x60，主價7569元、數量1、直接購買／放入購物車啟用；11/04–11/11滿1件9折已反映於主價，交期需專人約定。 不扣個人化折價券、點數、信用卡回饋或贈品價值。"
+      "note": "2026-11-30 同F2二節式120x60圓弧桌面原頁仍可購，公開主區明示限時折後價8999元、促銷價9999元刪線；不是自行乘9折推算。活動說明11/23 00:00至11/30 23:59，滿1件享9折；不另扣券、點數、信用卡或贈品。廠商配送須專人約定，組裝方式自行組裝。最後結帳及配送加價依通路。公開活動至2026-11-30T23:59:00+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1TA900HSZZ8/000001_1738574919.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=12281947",
@@ -47,7 +47,7 @@
     "recommendation": "本類 Top Pick：價格、品牌、記憶升降與小宅尺寸最均衡，先買它通常不容易踩雷。",
     "score": 91,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "momo同F2原頁：升降桌保固5年、電機2年；不泛稱所有元件5年",
     "tags": [
       "CP 值",
       "記憶高度",
@@ -104,6 +104,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "momo同F2 120x60白桌架＋原木桌板規格列自行組裝，廠商配送須專人約定；特殊地區配送費用依通路說明。"
     }
   },
   {
@@ -818,8 +822,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原商品頁仍為預購，預計出貨日 2026/12/06 - 2026/12/08；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原商品頁仍為預購，預計出貨日 2026/12/07 - 2026/12/09；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
@@ -1254,17 +1258,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 13491,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-29",
-      "note": "2026-11-29 同SKU最低NT$13,491及11/21公開價/供貨可互證，但原日留存主區與API摘要未明示白色版本；當日HTML內雖有同SKU白色Name，不可回推原日版本，維持找不到可靠史低。"
+      "converted": 13491,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DQCBEM-A900GJUOI",
+      "sourceTitle": "Lowcast — Apexgaming LUMI 同PChome SKU價格記錄",
+      "evidenceSnippet": "2026-11-30 重查同SKU DQCBEM-A900GJUOI 的Lowcast價格記錄，69天期間最低NT$13,491，11/29日點同額。11/29原商品主區同SKU公開單件9折價NT$13,491、加入購物車可用、付款後預計11/30出貨；當日主商品prodDetail與API皆明示白色，API庫存5。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-11-30",
+      "note": "採2026-11-29同型號白色新品的公開單件價，未計個人券、點數或卡回饋。Lowcast記錄期間69天；不宣稱全網或上市以來最低。原11/21版本缺口未回推，改用11/29具白色與交期存證的獨立日期。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2109,8 +2113,8 @@
       "currency": "TWD",
       "amount": 5489,
       "converted": 5489,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/h61/386020263100446.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015",

@@ -1287,10 +1287,10 @@
     "name": "Purifier Cool De-NOx 甲醛 NOx 偵測涼風空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 20482,
-      "converted": 20482,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 Yahoo購物中心同TP12公開價NT$20,482，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T06:59:59+08:00。",
+      "amount": 20900,
+      "converted": 20900,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "note": "2026-11-30 Yahoo購物中心同TP12公開價NT$20,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900HTKRG/000001_1767758629.jpg",
@@ -1678,10 +1678,10 @@
     "name": "10坪圓嘟嘟空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 5314,
-      "converted": 5314,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 Yahoo購物中心同FU-J41T-W公開價NT$5,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T06:59:59+08:00。",
+      "amount": 5422,
+      "converted": 5422,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "note": "2026-11-30 Yahoo購物中心同FU-J41T-W公開價NT$5,422，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU6TA900IVWE0/000001_1748922662.jpg",
@@ -1874,11 +1874,11 @@
     "name": "PuriCare 超淨化大白空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 6511,
-      "converted": 6511,
-      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 6911,
+      "converted": 6911,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-29 PChome 同AS601HWG0公開價NT$6,511，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-29T09:59:59+08:00。"
+      "note": "2026-11-30 PChome 同AS601HWG0公開價NT$6,911，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-01T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0BA900GI0Q1/000001_1763349087.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU0B-A900GI0Q1",
@@ -1972,11 +1972,11 @@
     "name": "Big+Quiet 強效極靜抗敏空氣清淨機濾網組",
     "price": {
       "currency": "TWD",
-      "amount": 21999,
-      "converted": 21999,
-      "confidence": "2026-11-12 人工核對原商品主區公開報價及供貨條件。",
+      "amount": 19999,
+      "converted": 19999,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "兩次瀏覽器核對 Costco 台灣原商品 156487，主購買區為 NT$21,999 含運、加入購物車可用。先前 NT$19,999 未於本次主區重現；需依 Costco 購買資格。"
+      "note": "2026-11-30 Costco好市多同BP02公開單品價NT$19,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h75/382511683305502.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Air-Purifiers-Filters-Accessories/Dyson-Purifier-BigQuiet-BP02-Filter-X-3-Pack/p/156487",
@@ -2695,11 +2695,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 12139,
-      "converted": 12139,
+      "amount": 9139,
+      "converted": 9139,
       "basis": "retailer_current",
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 Costco好市多同AC3681/81公開單品價NT$12,139（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "note": "2026-11-30 Costco好市多同AC3681/81公開單品價NT$9,139（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "installation": {
       "status": "not_stated",

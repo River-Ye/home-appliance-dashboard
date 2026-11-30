@@ -17,12 +17,13 @@
       "currency": "TWD",
       "amount": 9190,
       "converted": 9190,
-      "confidence": "PChome 2026-08-26 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "note": "2026-11-30 PChome 3M官方直營同S301完整主機組公開NT$9,190；原主區與同SKU API正庫存及網路價一致，Price.Low為空，未扣個人券、點數或信用卡回饋。含標準安裝，貨到後三個工作天內由授權安裝商另行聯繫，週一至週六、限台灣本島；非標準配件、額外施工耗材、馬達／減壓閥及偏遠地區費用另計。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DAANBR-A900ASZRJ",
+    "buyLabel": "PChome（3M官方直營，同型號新刊登）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMCI0L-A900KAHPO",
     "specs": [
       "櫥下飲水機：3M S301 櫥下型三道式淨水器 鵝頸款",
       "3M S301櫥下型生飲三道式淨水器-鵝頸款(S004+樹脂軟水+PP三效整合/附流量計/安裝)",
@@ -44,7 +45,7 @@
     "bestFor": "想把廚房飲水、淨水與加熱功能收進櫥下，並重視耗材取得與售後服務的人。",
     "recommendation": "本類 Top Pick：3M S301 價格仍在中低區間，濾材與售後穩定，適合多數家庭先建立可靠廚下淨水。",
     "voltage": "多為 110V 或免插電；需依商品頁確認插座、龍頭孔、進排水與櫥下空間",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示；耗材另計",
+    "warranty": "1年原廠保固；耗材另計，安裝與額外施工邊界依同型號刊登說明",
     "score": 94,
     "budget": "value",
     "tags": [
@@ -108,6 +109,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含標準安裝，貨到後三個工作天內由授權安裝商另行聯繫，週一至週六、限台灣本島；非標準配件、額外施工耗材、馬達／減壓閥及偏遠地區費用另計。"
     }
   },
   {
@@ -120,14 +125,15 @@
     "image": "https://cs-a.ecimg.tw/items/DMCI0LA900K3T0I/000001_1781228710.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 19800,
-      "converted": 19800,
-      "confidence": "PChome 2026-07-11 API 查核價",
-      "note": "2026-11-04 Chrome逐筆開啟原商品頁，頁面明示「本商品已熱銷一空，歡迎您繼續瀏覽其他商品」。此金額保留為先前參考價，未確認可購現價；通路售完不等同原廠停產。"
+      "amount": 17900,
+      "converted": 17900,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "note": "2026-11-30 PChome 3M官方直營同HFRO 800G完整主機組公開NT$17,900；原主區與同SKU API正庫存及網路價一致，Price.Low為空，未扣個人券、點數或信用卡回饋。原刊登標示到府安裝＋鵝頸龍頭，未見完整標準施工與特殊管線／偏遠地區加價範圍；下單前向3M／通路確認。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMCI0L-A900K3T0I",
+    "buyLabel": "PChome（3M官方直營，同型號新刊登）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMCI0L-A900KAGVT",
     "specs": [
       "櫥下飲水機：3M HFRO 直出式逆滲透純水機",
       "3M HFRO 櫥下型無桶直出式RO逆滲透純水機/淨水器 800G(到府安裝+鵝頸龍頭)",
@@ -149,7 +155,7 @@
     "bestFor": "想把廚房飲水、淨水與加熱功能收進櫥下，並重視耗材取得與售後服務的人。",
     "recommendation": "櫥下飲水機第 2 推薦：3M HFRO 800G 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
     "voltage": "多為 110V 或免插電；需依商品頁確認插座、龍頭孔、進排水與櫥下空間",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示；耗材另計",
+    "warranty": "1年原廠保固；耗材另計，安裝與額外施工邊界依同型號刊登說明",
     "score": 93,
     "budget": "mid",
     "tags": [
@@ -211,6 +217,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "原刊登標示到府安裝＋鵝頸龍頭，未見完整標準施工與特殊管線／偏遠地區加價範圍；下單前向3M／通路確認。"
     }
   },
   {
@@ -223,11 +233,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMAW25A900G453U/000001_1781668075.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 8333,
-      "converted": 8333,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 8590,
+      "converted": 8590,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-28 Yahoo購物中心同PURVIVE-H300NXT公開價NT$8,333，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T07:00:59+08:00。"
+      "note": "2026-11-30 Yahoo購物中心同PURVIVE-H300NXT公開價NT$8,590，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -1268,8 +1278,8 @@
       "currency": "TWD",
       "amount": 16800,
       "converted": 16800,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（原刊登已售完，查看供貨）",
@@ -2074,10 +2084,10 @@
     "name": "廚下型飲用水加熱器",
     "price": {
       "currency": "TWD",
-      "amount": 21855,
-      "converted": 21855,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 Yahoo購物中心同DWH30A公開價NT$21,855，未另扣個人券、點數與信用卡回饋。公開活動至2026-11-30T07:00:59+08:00。",
+      "amount": 23500,
+      "converted": 23500,
+      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "note": "2026-11-30 Yahoo購物中心同DWH30A公開價NT$23,500，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAWB8A900BVEOG/000001_1760685693.jpg",
@@ -2173,8 +2183,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14840,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。；ExchangeRate-API 2026-11-28 匯率換算",
+      "converted": 14839,
+      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。；ExchangeRate-API 2026-11-29 匯率換算",
       "basis": "retailer_current",
       "note": "Brondell 美國 Circle RC100 原商品公開 USD 449.99，主商品購買狀態可用。海外參考，未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
@@ -2219,7 +2229,7 @@
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-11-28 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-11-29 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2470,8 +2480,8 @@
       "currency": "TWD",
       "amount": 32600,
       "converted": 32600,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DSBE1FA900IHRME/000001_1742870958.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBE1F-A900IHRME",
@@ -2781,13 +2791,13 @@
       "currency": "TWD",
       "amount": 43901,
       "converted": 43901,
-      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-29 LG WU525BS 原購買頁公開NT$43,901，可下單；未扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-11-30 原購買頁HTTP403，金額保留先前參考價",
+      "note": "2026-11-30 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$43,901保留為先前參考價，實際金額與交期請向原廠確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a804134b3229c7ed3e5b867/original.jpg?1786790196=&owner_id=68a29a8bdcaaa0001d99fdb7",
     "buyUrl": "https://www.lg.com/tw/water-purifier/all-water-purifier/wu525bs/",
-    "buyLabel": "LG 台灣官方",
+    "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
     "specs": [
       "無水箱廚下型；瞬冰、瞬熱與常溫水",
       "40／75／85°C 熱水；120／250／500 mL 定量",
@@ -3091,8 +3101,8 @@
       "currency": "TWD",
       "amount": 28000,
       "converted": 28000,
-      "confidence": "2026-11-29 原商品版本與供貨條件已核對，金額保留先前參考價",
-      "note": "2026-11-29 嘉儀商城仍公告暫停購物與會員登入至2026年12月1日14:00（台灣時間），保留28000先前參考價，恢復後確認價格、供貨與安裝，不推定停產。"
+      "confidence": "2026-11-30 原商品版本與供貨條件已核對，金額保留先前參考價",
+      "note": "2026-11-30 嘉儀商城仍公告暫停購物與會員登入至2026年12月1日14:00（台灣時間），保留28000先前參考價，恢復後確認價格、供貨與安裝，不推定停產。"
     },
     "image": "https://ketw.kenk.com.tw/archive/image/product1/images/1751011984578.jpg",
     "buyUrl": "https://shop.kenk.com.tw/product-detail1417.htm",

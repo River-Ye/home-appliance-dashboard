@@ -1801,9 +1801,9 @@
       "currency": "TWD",
       "amount": 23310,
       "converted": 23310,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-29 原商品頁仍為預購，預購12/7出貨；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
+      "note": "2026-11-30 原商品頁仍為預購，預購12/7出貨；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（預購）",
@@ -2323,8 +2323,8 @@
       "currency": "TWD",
       "amount": 27899,
       "converted": 27899,
-      "confidence": "2026-11-29 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-11-29 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
+      "confidence": "2026-11-30 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-11-30 原同款刊登主區顯示已售完或有貨通知，當日未能下單；本卡金額保留為先前參考價，實際下單金額與交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h27/h0a/121680122413086.jpg",
@@ -5301,6 +5301,113 @@
         }
       ]
     }
+  },
+{
+  "id": "refrigerator-sharp-sj-px43-ss",
+  "category": "refrigerator",
+  "rank": 54,
+  "topPick": false,
+  "budget": "mid",
+  "channel": "tw",
+  "brand": "SHARP",
+  "model": "SJ-PX43-SS",
+  "name": "430 公升大冷凍雙門除菌變頻冰箱",
+  "price": {
+    "currency": "TWD",
+    "amount": 24611,
+    "converted": 24611,
+    "basis": "retailer_current",
+    "confidence": "2026-11-30 原頁主商品、可用購買按鈕與同SKU API公開價/庫存互證",
+    "note": "2026-11-30 PChome同SJ-PX43-SS柔霧銀新品公開單台價NT$24,611，含基本運送、拆箱定位與舊機回收；未扣信用卡、P幣、個人券或回饋。超大材積倉庫出貨，不適用24小時到貨。"
+  },
+  "installation": {
+    "status": "included_basic",
+    "note": "所選PChome刊登含基本運送、拆箱定位與舊機回收；舊機過大需拆門或三人以上等特殊搬運另收費。未配送離島，搬運門寬、樓梯與預留散熱空間須先確認。"
+  },
+  "image": "https://tw.sharp/sites/default/files/2026-06/SJ-PX43-SS-01.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DPAC6X-A900K7ETQ",
+  "buyLabel": "PChome 24h",
+  "specs": [
+    "430L 總容量：冷藏292L／冷凍138L，冷凍占比約32%",
+    "雙門右開、J-TECH Inverter變頻；R600a冷媒",
+    "尺寸：寬 70 x 深 72.6 x 高 168 cm",
+    "重量：64 kg（本體淨重）",
+    "PCI自動除菌離子、奈米銀觸媒脫臭、ECO節能模式",
+    "微凍保鮮室 -2～0°C、快速冷凍、移動式雙製冰盒",
+    "能源效率1級；年耗電264度（台灣官方現行規格）",
+    "110V／60Hz；電動機額定消耗172W、電熱裝置160W",
+    "原廠手冊：上方至少9cm、兩側各6cm；背面與開門空間依手冊及現場確認"
+  ],
+  "description": "以70cm寬、430L容量與138L冷凍室，補上中型雙門冰箱中重視冷凍收納與PCI除菌的選擇。官方本體尺寸、64kg與110V/60Hz可由台灣手冊核對，適合預算約2.5萬元且能保留散熱空間的家庭。",
+  "pros": [
+    "138L冷凍室約占總容量32%，方便冷凍食材分區收納",
+    "官方明示110V/60Hz、一級能效、PCI除菌與微凍保鮮",
+    "所選台灣新品刊登含基本運送、拆箱定位與舊機回收"
+  ],
+  "cons": [
+    "本體深72.6cm，另需散熱與開門空間，不能只按櫃內尺寸選購",
+    "雙門右開，不具多門各室獨立開關的便利性",
+    "本體重量與年耗以官方64kg及264度為準，部分通路數字有出入，購前需按完整型號確認"
+  ],
+  "bestFor": "需要約430L、較大冷凍比例及台灣110V雙門冰箱，且能容納70cm機寬與散熱空間的家庭。",
+  "recommendation": "中型大冷凍補充推薦：以138L冷凍室、PCI除菌及約2.5萬元公開價，適合需要430L雙門與較高冷凍比例的家庭；購買前先確認門向、散熱與搬運條件。",
+  "score": 88,
+  "voltage": "110V／60Hz；直接接符合額定電壓且妥善接地的牆上插座，依原廠手冊保留散熱空間",
+  "warranty": "所選PChome刊登為全機1年原廠保固；延長保固依SHARP台灣登錄條款，SJ-PX43-SS不在本輪頁面列出的十年壓縮機指定型號內。",
+  "tags": [
+    "430L",
+    "138L冷凍",
+    "雙門右開",
+    "一級能效",
+    "PCI除菌",
+    "110V"
+  ],
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-11-30",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"SJ-PX43-SS\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22SJ-PX43-SS%22"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"SJ-PX43-SS\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22SJ-PX43-SS%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"SJ-PX43-SS\" (問題 OR 災情 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22SJ-PX43-SS%22%20(%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"SJ-PX43-SS\" (問題 OR 災情 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22SJ-PX43-SS%22%20(%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E8%B2%A0%E8%A9%95)"
+      }
+    ]
+  },
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-11-30",
+    "note": "已查同型SJ-PX43-SS的FindPrice與Feebee原始比價頁及台灣商品頁；僅有當期報價、相對時間降價提示與月租分期價，缺可核過往日期、同款單件公開價及供貨條件的完整佐證。本日NT$24,611不推作史低。"
   }
+}
 ]);
 })();

@@ -4174,8 +4174,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-11-29 原始瀏覽器核對硬派所選黑色FK2-EW公開預購主區與預購控制",
-    "note": "台灣預購價NT$5,490，硬派預計2026年12月中到貨；交期可能調整，非現貨，不另扣會員券／點數／信用卡回饋。"
+    "confidence": "2026-11-30 原頁同版本仍為預購",
+    "note": "2026-11-30 台灣原刊登同黑色FK2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月中；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4183,7 +4183,7 @@
   },
   "image": "https://image.benq.com/is/image/benqco/04-fk2-ew-front-left45?wid=1000&hei=1000&fmt=png-alpha",
   "buyUrl": "https://www.inpad.com.tw/product.php?act=view&id=14728",
-  "buyLabel": "硬派精璽｜台灣預購（2026年12月中）",
+  "buyLabel": "台灣新品預購（查看原頁交期）",
   "specs": [
     "類型：標準型無線電競滑鼠，黑色 FK2-EW（台灣預購）",
     "握型／慣用手：中型對稱機身、右手側鍵；低鼠背，留較多指尖微調空間；原廠腰寬 58.8 mm",
@@ -4271,8 +4271,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-11-29 原始瀏覽器核對硬派所選黑色U2-EW公開預購主區與預購控制",
-    "note": "台灣預購價NT$5,490，硬派預計2026年12月到貨；交期可能調整，非現貨，不另扣會員券／點數／信用卡回饋。"
+    "confidence": "2026-11-30 原頁同版本仍為預購",
+    "note": "2026-11-30 台灣原刊登同黑色U2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4280,7 +4280,7 @@
   },
   "image": "https://image.benq.com/is/image/benqco/04-u2-ew-front-left45?wid=1000&hei=1000&fmt=png-alpha",
   "buyUrl": "https://www.inpad.com.tw/zh-tw/product.php?act=view&id=14731",
-  "buyLabel": "硬派精璽｜台灣預購（2026年12月）",
+  "buyLabel": "台灣新品預購（查看原頁交期）",
   "specs": [
     "類型：標準型無線電競滑鼠，黑色 U2-EW（台灣預購）",
     "握型／慣用手：中型對稱機身、右手側鍵；左右側內縮腰身，偏抓握與多角度移動；原廠腰寬 58.4 mm",
