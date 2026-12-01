@@ -15,11 +15,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/480af7b355-Gd-11679958.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 15900,
-      "converted": 15900,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 16900,
+      "converted": 16900,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同WT-VDN12HM公開價NT$15,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同WT-VDN12HM公開價NT$16,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h",
@@ -125,11 +125,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/2E9A754FA4-SP-22052141.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 18812,
-      "converted": 18812,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 19900,
+      "converted": 19900,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同WT-TD16HW公開價NT$18,812，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同WT-TD16HW公開價NT$19,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h 購物",
@@ -235,11 +235,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/7A7EBA14D6-SP-22052251.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 19771,
-      "converted": 19771,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "amount": 20812,
+      "converted": 20812,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$19,771保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-02 Yahoo購物中心同WT-TD18OB公開價NT$20,812，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -453,8 +453,8 @@
       "currency": "TWD",
       "amount": 20610,
       "converted": 20610,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$20,610保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$20,610保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -557,11 +557,11 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1HA900BRSFN/000001_1761009178.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 17910,
-      "converted": 17910,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "amount": 17512,
+      "converted": 17512,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$17,910保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-02 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -669,9 +669,9 @@
       "currency": "TWD",
       "amount": 26899,
       "converted": 26899,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$26,899，主購買按鈕可用。公開活動截至 2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-02 Yahoo購物中心同WD-S13VBW公開價NT$26,899，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -775,8 +775,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-25 Yahoo購物中心同WM-MD10公開價NT$7,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 Yahoo購物中心同WM-MD10公開價NT$7,990，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -881,8 +881,8 @@
       "currency": "TWD",
       "amount": 8910,
       "converted": 8910,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$8,910保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$8,910保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1090,11 +1090,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/ce2bc90225-Gd-9291102.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 5890,
-      "converted": 5890,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 5590,
+      "converted": 5590,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 Yahoo購物中心同WM07PW公開價NT$5,890，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 Yahoo購物中心同WM07PW公開價NT$5,590，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -1304,12 +1304,12 @@
       "currency": "TWD",
       "amount": 8990,
       "converted": 8990,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原商品配送主區明示預購；[預購12/5出貨]SAMPO聲寶 10公斤窄身變頻單槽直立式洗衣機ES- K10DF香檳金 含基本安裝+舊機回收。保留先前參考價，不作為可購現價或史低。 本卡NT$8,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原商品配送主區明示預購；[預購12/5出貨]SAMPO聲寶 10公斤窄身變頻單槽直立式洗衣機ES- K10DF香檳金 含基本安裝+舊機回收。保留先前參考價，不作為可購現價或史低。 本卡NT$8,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（預購／交期待確認）",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SAMPO-%E8%81%B2%E5%AF%B610%E5%85%AC%E6%96%A4%E7%AA%84%E8%BA%AB%E8%AE%8A%E9%A0%BB%E5%96%AE%E6%A7%BD%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%A1%A3%E6%A9%9F-ES-K10DF-%E9%A6%99%E6%AA%B3%E9%87%91-9713719.html",
     "specs": [
       "洗衣機：SAMPO聲寶 10公斤窄身變頻單槽直立式洗衣機ES- K10DF香檳金 含基本安裝+舊機回收",
@@ -1516,8 +1516,8 @@
       "currency": "TWD",
       "amount": 8690,
       "converted": 8690,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$8,690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$8,690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1831,9 +1831,9 @@
       "currency": "TWD",
       "amount": 5691,
       "converted": 5691,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$5,691，主購買按鈕可用。公開活動截至 2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-02 Yahoo購物中心同HWM-0691公開價NT$5,691，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -2146,13 +2146,13 @@
       "currency": "TWD",
       "amount": 12199,
       "converted": 12199,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "Costco 台灣原商品 #122954 為 SHARP ES-ASF10T，主價 NT$12,199，原商品表單及可用的加入購物車按鈕均綁定 #122954，不借推薦品庫存。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$12,199保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hab/h23/12352726728734.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/SHARP-10-kg-Top-Load-Washer-ES-ASF10T/p/122954",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "10 公斤洗衣容量",
       "直立式",
@@ -2246,8 +2246,8 @@
       "currency": "TWD",
       "amount": 15999,
       "converted": 15999,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$15,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$15,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h82/h09/384281302630430.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Samsung-13-kg-AI-Top-Load-Washer-WA80F13S5LTW/p/155133",
@@ -2347,13 +2347,13 @@
       "currency": "TWD",
       "amount": 18810,
       "converted": 18810,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$18,810保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-02 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$18,810保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/he0/h00/103644752314398.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAR29-A900A63AZ",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "12 公斤",
       "滾筒式",

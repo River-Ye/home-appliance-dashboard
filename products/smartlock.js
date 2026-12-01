@@ -213,11 +213,11 @@
     "name": "ByYou Pro Apple 認證智能電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 25399,
-      "converted": 25399,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 24129,
+      "converted": 24129,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同ByYou Pro Apple公開價NT$25,399，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同ByYou Pro Apple公開價NT$24,129，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS40A900ITUBT/000001_1747374050.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS40-A900ITUBT",
@@ -648,8 +648,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-01",
-      "note": "2026-12-01 同SKU27天記錄最低NT$15,200；原日同額單件公開價與配送條件未完整取得，維持找不到可靠史低。"
+      "checkedAt": "2026-12-02",
+      "note": "2026-12-02 同SKU記錄最低NT$15,200；原日同額單件公開價與配送條件未完整取得，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -835,17 +835,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 22325,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-12-01",
-      "note": "2026-12-01 同SKU28天記錄最低NT$22,325；原日同額單件公開價與配送條件未完整取得，維持找不到可靠史低。"
+      "converted": 22325,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DQBS4N-A900I7PXH",
+      "sourceTitle": "Lowcast — PHILIPS ALPHA VP 貓眼含安裝同PChome SKU價格記錄",
+      "evidenceSnippet": "2026-12-02 重查同SKU DQBS4N-A900I7PXH 的Lowcast價格記錄，29天期間最低NT$22,325，12/01日點同額。12/01原商品主區同SKU ALPHA VP貓眼含安裝公開單件95折價NT$22,325、加入購物車可用；廠商出貨、可宅配到府、不受24h到貨限制；API庫存17。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-02",
+      "note": "採2026-12-01同型號同規格新品的公開單件價，未計個人券、點數或卡回饋。Lowcast記錄期間29天；不宣稱全網或上市以來最低。以當日原頁價格、單件活動、可用購買動作、配送與同SKU庫存存證互證，未由今日現價推定。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1095,13 +1095,13 @@
       "currency": "TWD",
       "amount": 20852,
       "converted": 20852,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同DDL801公開價NT$20,852，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-02 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡NT$20,852保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JBQF3/000001_1782804231.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JBQF3",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "指紋/卡片/密碼",
       "機械鑰匙",
@@ -1479,11 +1479,11 @@
     "name": "A100 智能門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 14241,
-      "converted": 14241,
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
+      "amount": 12999,
+      "converted": 12999,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-10-31 原頁同型號主商品公開價格14241元；不扣會員券、信用卡、點數、贈品或相關商品價格。銷售／交期以原通路為準。"
+      "note": "2026-12-02 PChome 同A100公開價NT$12,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I8573/000001_1749627194.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900I8573",
@@ -2022,9 +2022,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40584,
+      "converted": 40483,
       "basis": "retailer_current",
-      "confidence": "EasyLock 香港 2026-08-28 exact-model 公開促銷價；ExchangeRate-API 2026-11-30 匯率換算",
+      "confidence": "EasyLock 香港 2026-08-28 exact-model 公開促銷價；ExchangeRate-API 2026-12-01 匯率換算",
       "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
     },
     "installation": {
@@ -2893,13 +2893,13 @@
       "currency": "TWD",
       "amount": 10555,
       "converted": 10555,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$10,555保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$10,555保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I8ITU/000001_1753416985.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900I8ITU",
-    "buyLabel": "PChome（同版本待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "細窄門框",
       "電子智慧門鎖",
@@ -3086,11 +3086,11 @@
     "name": "FB90 築韻掌靜脈貓眼電子門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 33121,
-      "converted": 33121,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 31464,
+      "converted": 31464,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同FB90公開價NT$33,121，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同FB90公開價NT$31,464，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J43AP/000001_1764829802.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900J43AP",
@@ -3380,8 +3380,8 @@
       "currency": "TWD",
       "amount": 36800,
       "converted": 36800,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$36,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$36,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2QWO/000001_1782963114.jpg",
@@ -3576,8 +3576,8 @@
       "currency": "TWD",
       "amount": 8990,
       "converted": 8990,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$8,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$8,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE36A900EXHPC/000001_1776403865.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE36-A900EXHPC",
@@ -3965,13 +3965,13 @@
       "currency": "TWD",
       "amount": 6165,
       "converted": 6165,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$6,165保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$6,165保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS3CA900HOV94/000001_1722063380.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS3C-A900HOV94",
-    "buyLabel": "PChome（同版本待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "電子鎖",
       "入門價格",
@@ -4357,13 +4357,13 @@
       "currency": "TWD",
       "amount": 19890,
       "converted": 19890,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$19,890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$19,890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J5GYW/000001_1755762130.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900J5GYW",
-    "buyLabel": "PChome（同版本待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "全自動",
       "指紋/密碼",
@@ -4848,11 +4848,12 @@
       "currency": "TWD",
       "amount": 21399,
       "converted": 21399,
-      "confidence": "Costco 好市多 2026-07-11 頁面查核價"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$21,399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h4d/h33/118693275828254.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Home-Safety/dormakaba-AS901-4-in-1-Digital-Door-Lock/p/137465",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "四合一推拉式",
       "重量：3.5公斤",
@@ -5146,8 +5147,8 @@
       "amount": 33180,
       "converted": 33180,
       "basis": "retailer_current",
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 Philips DDL902-MFVP-11HWS 原購買頁公開NT$33,180，可下單；未扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 Philips DDL902-MFVP-11HWS 原購買頁公開NT$33,180，可下單；未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",

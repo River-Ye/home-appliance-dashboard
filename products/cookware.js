@@ -119,12 +119,12 @@
       "currency": "TWD",
       "amount": 759,
       "converted": 759,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$759保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$759保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（同版本待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWN3-A900JOVE3",
     "specs": [
       "鍋具：牛頭牌 小牛石英陶瓷不沾平圓炒鍋26cm",
@@ -221,11 +221,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMWA900JMZB6/000001_1768290450.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1399,
-      "converted": 1399,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 1189,
+      "converted": 1189,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同KFM-030D-R 30cm公開價NT$1,399，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同KFM-030D-R 30cm公開價NT$1,189，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -325,11 +325,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMWA900JCBKJ/000001_1760418137.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 2690,
-      "converted": 2690,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 2555,
+      "converted": 2555,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同Durado 24cm公開價NT$2,690，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同Durado 24cm公開價NT$2,555，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -428,11 +428,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWN3A900JSN52/000001_1772965996.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 2490,
-      "converted": 2490,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 2116,
+      "converted": 2116,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同Cianmic 28cm公開價NT$2,490，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同Cianmic 28cm公開價NT$2,116，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -531,11 +531,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMWA900J5MY9/000001_1756189443.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 3180,
-      "converted": 3180,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 3021,
+      "converted": 3021,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同Joy Plus 24cm公開價NT$3,180，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同Joy Plus 24cm公開價NT$3,021，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -637,12 +637,12 @@
       "currency": "TWD",
       "amount": 4490,
       "converted": 4490,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$4,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$4,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（同版本待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWTG-A900FCFJC",
     "specs": [
       "鍋具：LE CREUSET-超完美不沾鍋系列-TNS 單柄單耳煎鍋 28cm",
@@ -740,8 +740,8 @@
       "currency": "TWD",
       "amount": 13616,
       "converted": 13616,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡NT$13,616保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 Yahoo購物中心同圓形鑄鐵鍋 26cm公開價NT$13,616，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T09:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -843,8 +843,8 @@
       "currency": "TWD",
       "amount": 1980,
       "converted": 1980,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$1,980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$1,980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -1355,11 +1355,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWGAA900B4V1I/000001_1670815636.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1490,
-      "converted": 1490,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 1341,
+      "converted": 1341,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同OG-42BK公開價NT$1,490，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同OG-42BK公開價NT$1,341，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1460,8 +1460,8 @@
       "currency": "TWD",
       "amount": 5125,
       "converted": 5125,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$5,125保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$5,125保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1563,13 +1563,13 @@
       "currency": "TWD",
       "amount": 2288,
       "converted": 2288,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,288保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,288保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900J9BIR/000001_1758078020.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWMJ-A900J9BIR",
-    "buyLabel": "PChome（同版本待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "20cm",
       "2.5L",
@@ -1661,8 +1661,8 @@
       "currency": "TWD",
       "amount": 6864,
       "converted": 6864,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$6,864保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$6,864保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900JMZA5/000001_1768290148.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/WMF%E5%BE%B7%E5%9C%8B%E8%A3%BDFusiontecMineral%E5%A3%BA%E5%9E%8B%E9%8D%8B12-5cm1-7L%E9%89%91%E9%87%91%E8%89%B2%E9%99%B6%E6%99%B6%E9%8D%8B-11964316.html",
@@ -1758,13 +1758,13 @@
       "currency": "TWD",
       "amount": 6850,
       "converted": 6850,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$6,850保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$6,850保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWTGA900FCHLZ/000001_1745980849.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWTG-A900FCHLZ",
-    "buyLabel": "PChome（同版本待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "28cm",
       "不沾鍋",
@@ -1954,8 +1954,8 @@
       "currency": "TWD",
       "amount": 1946,
       "converted": 1946,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$1,946保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$1,946保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMLA900JSTI6/000001_1773108785.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWML-A900JSTI6",
@@ -2051,12 +2051,12 @@
       "currency": "TWD",
       "amount": 2289,
       "converted": 2289,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡NT$2,289保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡NT$2,289保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h44/hef/114625982267422.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/TETSU-Nitriding-Iron-Wok-30-cm/p/136446",
-    "buyLabel": "Costco 好市多（同版本待確認／先前參考價）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "30 公分炒鍋",
       "窒化鐵",
@@ -2148,13 +2148,13 @@
       "currency": "TWD",
       "amount": 2699,
       "converted": 2699,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡NT$2,699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$2,699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h82/h10/325943411802142.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Circulon-A1-Non-Stick-Saute-Pan-With-Glass-Lid-26-cm/p/151585",
-    "buyLabel": "Costco 好市多（同版本待確認／先前參考價）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "26 公分深煎鍋",
       "約 4.35 公升",
@@ -2249,8 +2249,8 @@
       "currency": "TWD",
       "amount": 3999,
       "converted": 3999,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡NT$3,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡NT$3,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h61/h4b/367883333861406.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Tefal-Ingenio-Non-Stick-Cookware-with-Lid-6-Piece-Set-Milk-Tea-Pink/p/141472",

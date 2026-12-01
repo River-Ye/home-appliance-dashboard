@@ -117,11 +117,11 @@
     "name": "26L 8 合 1 變頻氣炸蒸烤微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 18900,
-      "converted": 18900,
+      "amount": 17955,
+      "converted": 17955,
       "basis": "retailer_current",
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 Yahoo購物中心同MWP269TMT公開價NT$18,900，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 Yahoo購物中心同MWP269TMT公開價NT$17,955，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T02:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900J1WEX/000001_1753093870.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-Coloris%E7%B3%BB%E5%88%97-26%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E9%9B%B2%E9%9C%A7%E7%99%BD-MWP2-11705976.html",
@@ -219,8 +219,8 @@
       "currency": "TWD",
       "amount": 22406,
       "converted": 22406,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$22,406保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$22,406保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900IXED0/000001_1749708993.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900IXED0",
@@ -421,8 +421,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16481,
-      "confidence": "Breville 官方 2026-07-21 來源價；ExchangeRate-API 2026-11-30 匯率換算"
+      "converted": 16446,
+      "confidence": "Breville 官方 2026-07-21 來源價；ExchangeRate-API 2026-12-01 匯率換算"
     },
     "image": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BOV950/BOV950BSS1BUS1/pdp3.png?pdp=",
     "buyUrl": "https://www.breville.com/en-us/product/bov950",
@@ -718,8 +718,8 @@
       "currency": "TWD",
       "amount": 29610,
       "converted": 29610,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$29,610保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$29,610保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ7P1900HCI3E/000001_1782972848.jpg",
@@ -816,11 +816,11 @@
     "name": "Coloris 系列 32L 8 合 1 變頻氣炸蒸烤微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 22222,
-      "converted": 22222,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 21111,
+      "converted": 21111,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 Yahoo購物中心同MWP329TST公開價NT$22,222，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 Yahoo購物中心同MWP329TST公開價NT$21,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T02:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ03A900IYX0L/000001_1750758530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Whirlpool-%E6%83%A0%E8%80%8C%E6%B5%A6Coloris%E7%B3%BB%E5%88%97-32%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E5%A4%A7%E5%9C%B0%E6%A3%95-MWP3-12006007.html",
@@ -922,8 +922,8 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$9,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$9,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900HF91A/000001_1768545220.jpg",
@@ -1421,8 +1421,8 @@
       "currency": "TWD",
       "amount": 15800,
       "converted": 15800,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$15,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$15,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBJ6QA900EO9M8/000001_1716271473.jpg",
@@ -1621,8 +1621,8 @@
       "currency": "TWD",
       "amount": 14900,
       "converted": 14900,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$14,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$14,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ0FA900AEX9T/000001_1765349539.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ0F-A900AEX9T",
@@ -1718,11 +1718,11 @@
     "name": "過熱水蒸氣烘烤微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 22908,
-      "converted": 22908,
+      "amount": 21763,
+      "converted": 21763,
       "basis": "retailer_current",
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 Yahoo購物中心同MROS800AT公開價NT$22,908，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 Yahoo購物中心同MROS800AT公開價NT$21,763，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T02:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ031900I80DM/000001_1778655849.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/HITACHI-%E6%97%A5%E7%AB%8B-%E9%81%8E%E7%86%B1%E6%B0%B4%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E7%88%B5%E8%89%B2%E9%BB%91-MROS800AT-11995105.html",
@@ -1920,13 +1920,13 @@
       "currency": "TWD",
       "amount": 43920,
       "converted": 43920,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同VE8966公開價NT$43,920，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$43,920保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
-    "buyLabel": "PChome（下單折扣待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "蒸烘烤",
       "尺寸：寬 59.5 x 深 49.5 x 高 45.7 cm",
@@ -2024,11 +2024,12 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "Costco 好市多 2026-07-11 頁面查核價"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$2,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h5f/h94/382254135640094.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/BRUNO-Air-Fryer-Oven-BXM301-IV-KE/p/153079",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "多功能氣炸烤箱",
       "尺寸：寬 33.4 x 深 34.8 x 高 32.2 cm",
@@ -2120,10 +2121,11 @@
     "name": "數位氣炸鍋",
     "price": {
       "currency": "TWD",
-      "amount": 1749,
-      "converted": 1749,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡NT$1,749保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "amount": 1769,
+      "converted": 1769,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 Costco好市多同GAF858公開單品價NT$1,769（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hd8/h30/308063201099806.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/Gourmia-Digital-Air-Fryer-GAF858/p/6232432",
@@ -2224,13 +2226,13 @@
       "currency": "TWD",
       "amount": 15899,
       "converted": 15899,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡NT$15,899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-02 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡NT$15,899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h0f/hf9/206736935813150.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/SHARP-26-L-Healsio-Water-Oven-AX-AS10TW/p/143973",
-    "buyLabel": "Costco 好市多（原商品已售完，查看供貨）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "26L",
       "尺寸：寬 50 x 深 46.5 x 高 38.5 cm",
@@ -2327,8 +2329,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14834,
-      "confidence": "2026-11-04 Chrome人工核對原商品主價、所選版本及購買／預購CTA；依當日匯率換算TWD。；ExchangeRate-API 2026-11-30 匯率換算",
+      "converted": 14803,
+      "confidence": "2026-11-04 Chrome人工核對原商品主價、所選版本及購買／預購CTA；依當日匯率換算TWD。；ExchangeRate-API 2026-12-01 匯率換算",
       "basis": "retailer_current",
       "note": "2026-11-05 人工覆核：原生Chrome原buyURL選定Silver MW101，主機主區449.99USD、Quantity1、主機Addtocart可見啟用，完整載入再次確認。黑色另為MW101BK1／449.99／OutofStock，未轉移。台灣配送未確認，未含國際運費、進口稅、電壓／插頭及台灣保固風險。 不扣個人化折價券、點數、信用卡回饋或贈品價值。"
     },
@@ -2433,11 +2435,11 @@
     "name": "Combi 14 合 1 多功能氣炸蒸烤箱",
     "price": {
       "currency": "TWD",
-      "amount": 12900,
-      "converted": 12900,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 9900,
+      "converted": 9900,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-21 SharkNinja台灣原商品SFP701TW公開主價NT$12,900，可下單；不另扣訂閱電子報95折券或其他個人化優惠。"
+      "note": "2026-12-02 NINJA SFP701TW 原購買頁公開NT$9,900，可下單；未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://sharkninja.tw/cdn/shop/files/1_814ff1dc-2e54-41b6-84b8-bf2af373ecac.jpg?v=1769416258",
     "buyUrl": "https://sharkninja.tw/products/combi-sfp701tw",

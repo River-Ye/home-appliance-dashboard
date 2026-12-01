@@ -17,11 +17,11 @@
       "currency": "TWD",
       "amount": 2890,
       "converted": 2890,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$2,890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$2,890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（原商品已售完，查看供貨）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBE0M-A900JD4AE",
     "specs": [
       "刀具：日本製 藤次郎 DP 牛刀 210mm F-808 VG10 主廚刀",
@@ -120,8 +120,8 @@
       "currency": "TWD",
       "amount": 2580,
       "converted": 2580,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$2,580保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$2,580保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -222,9 +222,9 @@
       "currency": "TWD",
       "amount": 1510,
       "converted": 1510,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$1,510保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$1,510保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -323,11 +323,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGRWA900JUUQL/000001_1774596210.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 811,
-      "converted": 811,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 729,
+      "converted": 729,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同關孫六若竹 16.5cm公開價NT$811，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同關孫六若竹 16.5cm公開價NT$729，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -427,11 +427,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGY1A900JBVOD/000001_1759990405.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 2280,
-      "converted": 2280,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 2166,
+      "converted": 2166,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同陶瓷刀具廚房三件組公開價NT$2,280，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同陶瓷刀具廚房三件組公開價NT$2,166，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -530,11 +530,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWRUA900HDL2T/000001_1712729313.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 3747,
-      "converted": 3747,
-      "confidence": "2026-11-17 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 3559,
+      "converted": 3559,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DEAWRU-A900HDL2T 原商品主區公開價 NT$3,747，購買按鈕可用，API Qty 3。會員券、點數與卡回饋未計入。"
+      "note": "2026-12-02 PChome 同卓越三德刀 18cm公開價NT$3,559，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -735,10 +735,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900HK440/000001_1718174769.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 621,
-      "converted": 621,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同Ice Force 15cm公開價NT$621，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
+      "amount": 655,
+      "converted": 655,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 PChome 同Ice Force 15cm公開價NT$655，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -839,11 +839,11 @@
       "currency": "TWD",
       "amount": 2480,
       "converted": 2480,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,480保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,480保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（同版本待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBE0M-A900JDNTT",
     "specs": [
       "刀具：Global 具良治 G-1 萬用 蔬果刀 主廚刀 210mm",
@@ -938,11 +938,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGRWA900GMT17/000001_1714111453.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1711,
-      "converted": 1711,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 1539,
+      "converted": 1539,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同關孫六槌目紋 18cm公開價NT$1,711，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同關孫六槌目紋 18cm公開價NT$1,539，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1145,11 +1145,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGRUA900K5DX6/000001_1782358818.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1163,
-      "converted": 1163,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 1104,
+      "converted": 1104,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同5.2000.15公開價NT$1,163，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同5.2000.15公開價NT$1,104，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1248,10 +1248,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900IWZUQ/000001_1749456278.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1439,
-      "converted": 1439,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同Ice Force 三件組公開價NT$1,439，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
+      "amount": 1519,
+      "converted": 1519,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 PChome 同Ice Force 三件組公開價NT$1,519，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1353,12 +1353,12 @@
       "currency": "TWD",
       "amount": 3453,
       "converted": 3453,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$3,453保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$3,453保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（同版本待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAGY2-A900G9EBC",
     "specs": [
       "刀具：《WUSTHOF》德國三叉GOURMET 17cm三德刀3件組(含鋸齒刀+水果刀)",
@@ -1458,8 +1458,8 @@
       "currency": "TWD",
       "amount": 3360,
       "converted": 3360,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$3,360保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$3,360保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE0MA900JD4AD/000001_1761016741.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBE0M-A900JD4AD",
@@ -1555,8 +1555,8 @@
       "currency": "TWD",
       "amount": 13440,
       "converted": 13440,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$13,440保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$13,440保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEBM2CA900J9CYP/000001_1758097012.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEBM2C-A900J9CYP",
@@ -1844,8 +1844,8 @@
       "currency": "TWD",
       "amount": 697,
       "converted": 697,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$697保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$697保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWRUA900HDKXQ/000001_1712727942.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWRU-A900HDKXQ",
@@ -1941,12 +1941,12 @@
       "currency": "TWD",
       "amount": 749,
       "converted": 749,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡NT$749保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡NT$749保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h71/h7a/368495609872414.jpg",
     "buyUrl": "https://www.costco.com.tw/p/665347",
-    "buyLabel": "Costco 好市多（同版本待確認／先前參考價）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "廚房刀具 3 件組",
       "鈦金不沾塗層",
@@ -2038,12 +2038,12 @@
       "currency": "TWD",
       "amount": 559,
       "converted": 559,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡NT$559保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡NT$559保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hc6/had/255946337517598.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/3M-Scotch-Titanium-Wide-Handle-Kitchen-Scissors-2-Piece-Set/p/144921",
-    "buyLabel": "Costco 好市多（同版本待確認／先前參考價）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "料理剪刀 2 入",
       "鈦金屬刀刃",

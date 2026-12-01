@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-01 原購買頁HTTP403，金額保留先前參考價",
-      "note": "2026-12-01 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$20,900保留為先前參考價，實際金額與交期請向原廠確認。",
+      "confidence": "2026-12-02 原購買頁HTTP403，金額保留先前參考價",
+      "note": "2026-12-02 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$20,900保留為先前參考價，實際金額與交期請向原廠確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -333,9 +333,9 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T23:59:59+08:00。"
+      "note": "2026-12-02 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -649,11 +649,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/88F364AB6B-SP-11096810.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 29812,
-      "converted": 29812,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 31900,
+      "converted": 31900,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同WD-S13VDW公開價NT$29,812，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同WD-S13VDW公開價NT$31,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -755,11 +755,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/1f2a33ce70-Gd-10053955.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 44910,
-      "converted": 44910,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 43900,
+      "converted": 43900,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 原商品主區賣場 10053955 已核對同型號／選定組合、可用購買按鈕與公開價 NT$44,910。未計入個人券、點數及信用卡回饋。"
+      "note": "2026-12-02 Yahoo購物中心同8TWFC6820LW公開價NT$43,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -967,10 +967,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/953C366DCA-SP-17994282.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 46112,
-      "converted": 46112,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同WD-S18NDB公開價NT$46,112，未另扣個人券、點數與信用卡回饋。",
+      "amount": 47900,
+      "converted": 47900,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 PChome 同WD-S18NDB公開價NT$47,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1180,8 +1180,8 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$19,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$19,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1283,11 +1283,11 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1HA900AMJJK/000001_1761009175.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 22410,
-      "converted": 22410,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "amount": 21912,
+      "converted": 21912,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$22,410保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-02 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -2029,13 +2029,13 @@
       "currency": "TWD",
       "amount": 25599,
       "converted": 25599,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-30 Costco好市多同EWW1243R7WC公開單品價NT$25,599（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$25,599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h7b/h3c/346620867051550.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-12-kg-9-kg-UltimateCare-700-Washer-Dryer-EWW1243R7WC/p/152411",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "洗/乾容量：12kg / 9kg",
       "滾筒洗脫烘",
@@ -2126,10 +2126,11 @@
     "name": "13 公斤 / 8 公斤滾筒洗脫烘衣機",
     "price": {
       "currency": "TWD",
-      "amount": 25599,
-      "converted": 25599,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$25,599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "amount": 19999,
+      "converted": 19999,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 Costco好市多同ES-FD13BT公開單品價NT$19,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hfb/h3d/420197074894878.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/SHARP-13-kg8-kg-Front-Load-Washer-and-Dryer-Combo-ES-FD13BT/p/155140",
@@ -2165,16 +2166,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 20479,
+      "amount": 19999,
       "currency": "TWD",
-      "converted": 20479,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1269937705&cgp=25599",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【Costco好市多】夏普 13公斤/8公斤滾筒洗脫烘衣機 ES-FD13BT SHARP 13 kg/8 kg Front Load Washer and Dryer Combo ES-FD13BT",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Costco好市多 / 【Costco好市多】夏普 13公斤/8公斤滾筒洗脫烘衣機 ES-FD13BT SHARP 13 kg/8 kg Front Load Washer and Dryer Combo ES-FD13BT」最低價為 NT$20,479，最低點日期 2026-05-11。",
-      "sourceKind": "price_history",
+      "converted": 19999,
+      "sourceUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/SHARP-13-kg8-kg-Front-Load-Washer-and-Dryer-Combo-ES-FD13BT/p/155140",
+      "sourceTitle": "SHARP ES-FD13BT 原商品頁",
+      "evidenceSnippet": "2026-12-02 Costco同一商品編號#155140原主區完整型號、主價19,999（含運）及本商品加入購物車已核對；不是頁尾推薦商品、模板庫存或個人會員回饋價。 另以本次原頁主form核對同SKU productCodePost、數量1與可見啟用type=submit加入購物車；頁尾推薦動作未採。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "checkedAt": "2026-12-02",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2326,10 +2327,10 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900KAQP8/000007_1794412889.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 79112,
-      "converted": 79112,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同WD-S1818PB公開價NT$79,112，未另扣個人券、點數與信用卡回饋。",
+      "amount": 82900,
+      "converted": 82900,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 PChome 同WD-S1818PB公開價NT$82,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2438,11 +2439,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPAI1LA900IXKBU/000007_1752484626.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 88112,
-      "converted": 88112,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 92900,
+      "converted": 92900,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同WD-S2220B公開價NT$88,112，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-02 PChome 同WD-S2220B公開價NT$92,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -2649,10 +2650,10 @@
     "image": "https://pstw.panasonic.com.tw/shop/Upload/Product/20260514190222S44S2J5E.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 40410,
-      "converted": 40410,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$40,410保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 39512,
+      "converted": 39512,
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 PChome 同NA-SD10TB公開價NT$39,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2758,9 +2759,9 @@
       "currency": "TWD",
       "amount": 85111,
       "converted": 85111,
-      "confidence": "2026-12-01 原購買頁HTTP403，金額保留先前參考價",
+      "confidence": "2026-12-02 原購買頁HTTP403，金額保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$85,111保留為先前參考價，實際金額與交期請向原廠確認。"
+      "note": "2026-12-02 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$85,111保留為先前參考價，實際金額與交期請向原廠確認。"
     },
     "channel": "tw",
     "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
@@ -3274,8 +3275,8 @@
       "amount": 34900,
       "converted": 34900,
       "basis": "retailer_current",
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$34,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$34,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3283,7 +3284,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBH1RA900IQMPQ/000001_1746415086.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH1R-A900IQMPQ",
-    "buyLabel": "PChome（預購／交期待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：獨立式滾筒洗脫烘；左開門",
       "洗/乾容量：11kg / 7kg",

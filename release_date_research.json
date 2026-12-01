@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-01T00:00:00+08:00",
-    "total": 1296,
-    "researchedThisRun": 3,
+    "checkedAt": "2026-12-02T00:00:00+08:00",
+    "total": 1298,
+    "researchedThisRun": 2,
     "found": 378,
-    "missing": 918,
+    "missing": 920,
     "byConfidence": {
       "official": 190,
-      "not_found": 915,
+      "not_found": 917,
       "retailer_explicit": 26,
       "credible_article": 52,
       "high": 86,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增/身份更正商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-01 新增 ZOWIE EC-EW 系列上市查核；既有1293筆逐筆證據及實際日期保留。"
+    "scopeNote": "2026-12-02新增ZOWIE ZA13-EW及Panasonic NC-EA802上市查核，既有1296筆逐筆證據及實際日期保留。"
   },
   "results": [
     {
@@ -39999,6 +39999,84 @@
           "url": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c7",
           "title": "PCPARTY EC3-EW台灣預購",
           "outcome": "本型預計12月底交貨，不以預購作上市。"
+        }
+      ]
+    },
+    {
+      "id": "mouse-zowie-za13-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "ZA13-EW",
+      "name": "ZA13-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "checkedAt": "2026-12-02",
+      "reason": "官方2026-11-24為國際EW發表；ZA13-EW歐洲預計後續供應，台灣PCPARTY12月底及硬派12月中皆是預購交期，沒有明確台灣實際上市／發售日。不把新聞發表、上架、認證或交期當上市日。",
+      "query": "\"ZA13-EW\" 台灣 上市 發售",
+      "auditQueries": [
+        "\"ZA13-EW\" 台灣 上市 發售",
+        "\"ZA13-EW\" site:zowie.benq.com/zh-tw/news"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://zowie.benq.com/zh-tw/mouse/za13-ew.html",
+          "title": "ZOWIE台灣 ZA13-EW官方頁",
+          "outcome": "完整規格未明示台灣上市日。"
+        },
+        {
+          "url": "https://zowie.benq.eu/en-uk/news/2026/New-EW-Version-Gaming-Mice-Introduce-Rhythm-Click-Advancing-ZOWIEs-King-of-Shape-Brand-Promise.html",
+          "title": "ZOWIE XQ Series Launch - XQ2566X &amp; XQ2766X | ZOWIE UK",
+          "outcome": "2026-11-24國際EW發表、海外預計供應，不證台灣發售。"
+        },
+        {
+          "url": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-za13-ew?variation=6b091a0753806e000eabf945",
+          "title": "PCPARTY ZA13-EW台灣預購",
+          "outcome": "預計12月底交貨，不以預購作上市。"
+        }
+      ]
+    },
+    {
+      "id": "coffee-panasonic-nc-ea802",
+      "category": "coffee",
+      "brand": "Panasonic",
+      "model": "NC-EA802",
+      "name": "NC-EA802 全自動義式咖啡機（台灣公司貨）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "checkedAt": "2026-12-02",
+      "reason": "已查台灣官方本型商城、官方consumer路徑（403）與通路／2026秋季新品文字，但未取得明示本型台灣實際上市／發售日期。PChome的2027年新機宣傳、圖片20261125檔名、BSMI認證日及媒體文章日期均不採為上市日。",
+      "query": "\"NC-EA802\" 台灣 上市 發售",
+      "auditQueries": [
+        "\"NC-EA802\" 台灣 上市 發售",
+        "\"NC-EA802\" site:panasonic.com/tw"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://pstw.panasonic.com.tw/Shop/Product/Detail/ENN3W1K077K5BE3XARSU",
+          "title": "全自動義式咖啡機NC-EA802 台灣官方商城",
+          "outcome": "當期可購與完整本型規格；無明示上市日。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMATJD-A900KR4TH",
+          "title": "Panasonic NC-EA802 PChome",
+          "outcome": "2027年全新機種宣傳，不當實際上市年月日。"
+        },
+        {
+          "url": "https://www.panasonic.com/tw/consumer/kitchen/coffee-maker/nc-ea802.html",
+          "title": "Panasonic consumer候選路徑",
+          "outcome": "本輪403，無可用上市日期證據。"
         }
       ]
     }

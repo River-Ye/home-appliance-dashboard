@@ -19,13 +19,13 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-11-26 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-26 PChome 同T07 Plus公開價NT$11,111，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$11,111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900JM0HG/000001_1783562693.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900JM0HG",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "人體工學",
       "BIFMA X5.1",
@@ -217,8 +217,8 @@
       "currency": "TWD",
       "amount": 6990,
       "converted": 6990,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$6,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$6,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBE2LA900F8CX4/000001_1783563753.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBE2L-A900F8CX4",
@@ -511,13 +511,13 @@
       "currency": "TWD",
       "amount": 12911,
       "converted": 12911,
-      "confidence": "2026-11-26 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-26 PChome 同T27公開價NT$12,911，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$12,911保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBE2LA900HA2WP/000001_1783563647.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBE2L-A900HA2WP",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "人體工學",
       "雲岩網",
@@ -610,9 +610,9 @@
       "currency": "TWD",
       "amount": 11691,
       "converted": 11691,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$11,691保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-02 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$11,691保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBT0KA900GSDTK/000001_1762771347.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBT0K-A900GSDTK",
@@ -799,13 +799,13 @@
       "currency": "TWD",
       "amount": 13410,
       "converted": 13410,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；獨立結帳；本商品無法與其他商品合併結帳；預購；預計出貨日 2026/12/03 - 2026/12/07；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$13,410保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-02 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；獨立結帳；本商品無法與其他商品合併結帳；預購；預計出貨日 2026/12/04 - 2026/12/08；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$13,410保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
-    "buyLabel": "PChome（預購／交期待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "電競椅",
       "高背",
@@ -889,13 +889,13 @@
       "currency": "TWD",
       "amount": 38900,
       "converted": 38900,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$38,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$38,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBV09A900IUC3Q/000001_1754552553.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBV09-A900IUC3Q",
-    "buyLabel": "PChome（同版本待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "人體工學",
       "C Size",
@@ -988,8 +988,8 @@
       "currency": "TWD",
       "amount": 65900,
       "converted": 65900,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$65,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$65,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ1HA900ICP8J/000001_1739333373.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ1H-A900ICP8J",
@@ -1086,13 +1086,13 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/12 - 2026/12/15；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$7,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/13 - 2026/12/15；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$7,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ0A-A900IGLW6",
-    "buyLabel": "PChome（預購／交期待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "人體工學",
       "透氣網椅",
@@ -1130,8 +1130,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-01",
-      "note": "2026-12-01 同SKU33天記錄最低NT$7,590與11/15原頁公開價及可用購買動作一致，但當日摘要缺完整交期或預購條件；不以當日API庫存或今天交期回推，維持找不到可靠史低。"
+      "checkedAt": "2026-12-02",
+      "note": "2026-12-02 同SKU記錄最低NT$7,590與11/15原頁公開價及可用購買動作一致，但當日摘要缺完整交期或預購條件；不以當日API庫存或今天交期回推，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1185,8 +1185,8 @@
       "currency": "TWD",
       "amount": 1699,
       "converted": 1699,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$1,699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$1,699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4TA900HIGB4/000001_1777429228.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4T-A900HIGB4",
@@ -1773,8 +1773,8 @@
       "currency": "TWD",
       "amount": 3880,
       "converted": 3880,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$3,880保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$3,880保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ2XA900K3I6A/000001_1781062288.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ2X-A900K3I6A",
@@ -1966,9 +1966,9 @@
       "currency": "TWD",
       "amount": 6899,
       "converted": 6899,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 Costco好市多同Ergoking 171 S Plus公開單品價NT$6,899（含運），已核對原父頁連結的132324-BLK／132324-GRY子商品主區、數量1與type=submit加入購物車可用；父頁需先選色。需具好市多會員資格，未扣個人券、黑鑽輸碼或聯名卡回饋。"
+      "note": "2026-12-02 Costco好市多同171 S Plus公開單品價NT$6,899（含運），已核對原父頁直接連結之132324-BLK／132324-GRY子SKU、選定黑／灰色、主價及數量1與可見啟用主submit；父頁須先選色。需具好市多會員資格，未扣個人券、聯名卡、黑鑽或滿額輸碼回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h31/haa/69411991388190.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Ergoking-Mesh-Chair-171-S-Plus/p/132324",
@@ -2064,8 +2064,8 @@
       "currency": "TWD",
       "amount": 4389,
       "converted": 4389,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$4,389保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$4,389保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h6a/hd8/384789238284318.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/True-Innovations-Insight-Gaming-Chair-Black-Red/p/1861987",
@@ -2164,8 +2164,8 @@
       "currency": "TWD",
       "amount": 6599,
       "converted": 6599,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡NT$6,599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$6,599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hd2/h2a/344500471693342.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Anda-Seat-Fabric-Gaming-Chair-Gray/p/151433",
@@ -3070,11 +3070,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 18290,
-      "converted": 18290,
+      "amount": 17690,
+      "converted": 17690,
       "basis": "retailer_current",
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同Soma Chroma公開價NT$18,290，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 PChome 同Soma Chroma公開價NT$17,690，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",

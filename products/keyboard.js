@@ -1829,8 +1829,8 @@
       "currency": "TWD",
       "converted": 1811,
       "basis": "retailer_current",
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1838,7 +1838,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCAHIRA900GQBDJ/000001_1697164205.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAHIR-A900GQBDJ",
-    "buyLabel": "PChome（同版本待確認／先前參考價）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：有線機械鍵盤",
       "配列：全尺寸 104 鍵，含數字區與多功能旋鈕",
@@ -2328,8 +2328,8 @@
       "currency": "TWD",
       "amount": 3088,
       "converted": 3088,
-      "confidence": "2026-12-01 原商品版本與供貨條件已核對，金額保留先前參考價",
-      "note": "2026-12-01 Keychron原頁同復古色矮紅軸KBKCK3MQ1T售罄／到貨通知，原顯示3490但不可下單；保留先前3088參考價，不移轉其他顏色或軸體。"
+      "confidence": "2026-12-02 原商品版本與供貨條件已核對，金額保留先前參考價",
+      "note": "2026-12-02 Keychron原頁同復古色矮紅軸KBKCK3MQ1T售罄／到貨通知，原顯示3490但不可下單；保留先前3088參考價，不移轉其他顏色或軸體。"
     },
     "installation": {
       "status": "not_stated",

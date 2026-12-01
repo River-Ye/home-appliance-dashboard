@@ -666,9 +666,9 @@
       "currency": "TWD",
       "amount": 23900,
       "converted": 23900,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 DeLonghi ECAM290.43.SB 原購買頁公開NT$23,900，可下單；未扣個人券、點數或信用卡回饋。公開現折2000已包含於顯示價，活動12/1至12/16，不再重複扣除。"
+      "note": "2026-12-02 DeLonghi ECAM290.43.SB 原購買頁公開NT$23,900，可下單；未扣個人券、點數或信用卡回饋。公開現折2000已包含於顯示價，活動12/1至12/16，不再重複扣除。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900GX8R8/000007_1700470715.jpg",
     "buyUrl": "https://www.idelonghi.com.tw/ja/products/ecam29043",
@@ -775,8 +775,8 @@
       "currency": "TWD",
       "amount": 30900,
       "converted": 30900,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$30,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$30,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT03A900J0QWV/000001_1779441345.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900J0QWV",
@@ -990,8 +990,8 @@
       "currency": "TWD",
       "amount": 63800,
       "converted": 63800,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$63,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$63,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT3GA900JFELW/000001_1762414552.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT3G-A900JFELW",
@@ -1413,8 +1413,8 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$4,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$4,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/69fb8a2ae4-Gd-11322933.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Philips-%E9%A3%9B%E5%88%A9%E6%B5%A6-Saeco%E5%8D%8A%E8%87%AA%E5%8B%95%E7%BE%A9%E5%BC%8F%E5%92%96%E5%95%A1%E6%A9%9F-EMS5110-02-11322933.html",
@@ -1846,8 +1846,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$18,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$18,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC4WA900H8QLE/000001_1786352320.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC4W-A900H8QLE",
@@ -2172,9 +2172,9 @@
       "currency": "TWD",
       "amount": 25900,
       "converted": 25900,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 DeLonghi EC9255M 原購買頁公開NT$25,900，可下單；未扣個人券、點數或信用卡回饋。公開現折2000已包含於顯示價，活動12/1至12/16，不再重複扣除。"
+      "note": "2026-12-02 DeLonghi EC9255M 原購買頁公開NT$25,900，可下單；未扣個人券、點數或信用卡回饋。公開現折2000已包含於顯示價，活動12/1至12/16，不再重複扣除。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://www.stilusa.com.tw/zh-TW/products/ec9255m",
@@ -2696,6 +2696,109 @@
     "status": "not_stated",
     "note": "官方商品頁未明示到府裝機或基本安裝費是否包含；桌上型需台灣110V15A接地插座及合適檯面，安裝/教學與運送費先向阿爾派確認。"
   }
+},
+{
+  "id": "coffee-panasonic-nc-ea802",
+  "category": "coffee",
+  "brand": "Panasonic",
+  "model": "NC-EA802",
+  "name": "NC-EA802 全自動義式咖啡機（台灣公司貨）",
+  "rank": 26,
+  "budget": "mid",
+  "channel": "tw",
+  "topPick": false,
+  "price": {
+    "currency": "TWD",
+    "amount": 21755,
+    "converted": 21755,
+    "basis": "retailer_current",
+    "confidence": "2026-12-02 Yahoo12368036原生主價／exactmodel／可購按鈕與公共促銷813247核對",
+    "note": "Yahoo公開滿NT$711享95折，NT$22,900×95%=NT$21,755，活動至2026-12-08 02:59:59（台灣時間）；不扣點數、個人會員券或信用卡回饋。台灣官方商城同型NT$22,900且本輪可購，實際以通路結帳條件為準。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "桌上型自行放置與接電；通路未明示免費到府安裝或開機教學，須預留水箱取放、沖泡器清潔與散熱空間。"
+  },
+  "image": "https://pstw.panasonic.com.tw/shop/Upload/Product/202611251430502FPPRZI5.jpg",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368036",
+  "buyLabel": "Yahoo購物中心｜NC-EA802台灣公司貨",
+  "specs": [
+    "類型：全自動",
+    "使用原料：咖啡豆；官方豆／粉模式欄為咖啡豆，不以相近EA801推定可投咖啡粉",
+    "研磨系統：內建研磨盤，15段粗細與5段濃度；磨盤材質未標示",
+    "萃取／沖煮：雙鍋爐同步加熱、高壓深萃，10項飲品行程、3種杯量與最多4組個人配方；官方未列泵浦bar數",
+    "奶泡：可調式冷／熱奶泡系統，可調溫度與厚薄；奶泡盒最大350mL，具奶泡盒清潔行程",
+    "容量：磨豆腔150g；水箱最大1.5L；奶泡盒最大350mL；咖啡渣盒約8杯飲品容量",
+    "尺寸：寬 19.8 x 深 44.5 x 高 32 cm",
+    "重量：本體 8.4 kg",
+    "電壓／頻率：台灣官方額定110V／60Hz，電源線1.2m",
+    "功率：額定消耗電功率1150W；額定研磨功率150W，兩數不自行相加成總額定值",
+    "清潔維護：官方列可拆洗水箱、奶泡盒、蓄水盤、咖啡渣盒、研磨盤及沖泡器；具沖泡器／奶泡盒清潔、清空豆槽、除垢、清潔落粉口及深度清潔行程",
+    "耗材／配件相容性：隨附清潔刷；其他奶泡盒、沖泡器與除垢用品須向Panasonic台灣服務中心確認NC-EA802相容料號，不借EA801配件規格"
+  ],
+  "description": "Panasonic台灣NC-EA802以雙鍋爐同步加熱、15段研磨、10種飲品與可調冷熱奶泡，補充中階全自動義式選擇。官方本型圖明示110V／60Hz、1.5L水箱與8.4kg；適合重視一鍵奶咖、可拆沖泡器與台灣原廠服務的家庭。",
+  "pros": [
+    "台灣官方110V／60Hz本型規格與本地供貨可核對",
+    "雙鍋爐、可調冷熱奶泡與4組個人配方，偏向奶咖便利使用",
+    "水箱與沖泡器等部件可拆清潔，配合多項自動維護行程"
+  ],
+  "cons": [
+    "官方未列泵浦壓力、磨盤材質與完整耗材相容料號，不借其他版本推定",
+    "1.5L水箱與150g豆槽需依每日杯數補充，奶系統仍要清潔",
+    "台灣長期使用與集中問題樣本有限；公開95折有期限，購前重核"
+  ],
+  "bestFor": "希望一鍵製作奶咖、重視可拆清潔與台灣原廠服務，且可接受中階預算的家庭。",
+  "recommendation": "全自動補充推薦：先比較同預算Philips／DeLonghi的清潔方式、奶咖需求與耗材取得，再確認44.5cm深度及水箱上方取放空間。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-02",
+    "note": "NC-EA802本輪查FindPrice、Feebee、BigGo與官方／Yahoo／樂天原頁；21755及22900為當期報價，樂天券後20839需領券，未得台灣同型可重現過往日期與條件的史低。中國國補／以舊換新／PLUS會員價與未確認電力版本均排除，不以現價推史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-02",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "\"NC-EA802\" site:ptt.cc",
+        "queryUrl": "https://www.google.com/search?q=%22NC-EA802%22%20site%3Aptt.cc"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"NC-EA802\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%22NC-EA802%22%20site%3Amobile01.com"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"NC-EA802\" site:reddit.com",
+        "queryUrl": "https://www.google.com/search?q=%22NC-EA802%22%20site%3Areddit.com"
+      }
+    ]
+  },
+  "score": 87,
+  "voltage": "台灣官方NC-EA802規格圖明示110V～60Hz、額定消耗功率1150W、研磨功率150W、1.2m電源線；不借中國同名版或NC-EA801額定值。",
+  "warranty": "台灣公司貨，Yahoo本型原頁及PChome DMATJD-A900KR4TH明列1年原廠保固（產品故障）；Panasonic台灣官方商城與顧客服務0800-098-800／02-412-8222提供在地售後，耗材與人為損壞依保固書。",
+  "tags": [
+    "全自動推薦",
+    "台灣公司貨",
+    "雙鍋爐",
+    "冷熱奶泡",
+    "可拆沖泡器"
+  ]
 }
 ]);
 })();

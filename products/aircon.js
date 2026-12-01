@@ -3035,9 +3035,10 @@
       "currency": "TWD",
       "amount": 21900,
       "converted": 21900,
-      "confidence": "PChome 2026-10-19 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "scope": "complete_system"
+      "scope": "complete_system",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$21,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -3045,7 +3046,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAF24A900IR3AW/000001_1746523973.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAF24-A900IR3AW",
-    "buyLabel": "PChome 24h exact-pair 完整室內外機新品價",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 ASCG022KMTC；室外機 AOCG022KMTC",
@@ -3160,9 +3161,10 @@
       "currency": "TWD",
       "amount": 52475,
       "converted": 52475,
-      "confidence": "PChome 24h exact-pair 完整室內外機新品價 2026-08-14 可公開重現現價；型號與室內外機完整組合已核對",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "scope": "complete_system"
+      "scope": "complete_system",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$52,475保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -3170,7 +3172,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAF24A900IR3M5/000001_1746525491.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAF24-A900IR3M5",
-    "buyLabel": "PChome 24h exact-pair 完整室內外機新品價",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 ASCG050KMTC；室外機 AOCG050KMTC",
@@ -3285,9 +3287,10 @@
       "currency": "TWD",
       "amount": 59660,
       "converted": 59660,
-      "confidence": "PChome 24h exact-pair 完整室內外機新品價 2026-08-14 可公開重現現價；型號與室內外機完整組合已核對",
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "scope": "complete_system"
+      "scope": "complete_system",
+      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$59,660保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -3295,7 +3298,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAF24A900IR3NA/000001_1746525613.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAF24-A900IR3NA",
-    "buyLabel": "PChome 24h exact-pair 完整室內外機新品價",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 ASCG063KMTC；室外機 AOCG063KMTC",

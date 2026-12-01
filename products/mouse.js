@@ -1789,8 +1789,8 @@
       "amount": 888,
       "converted": 888,
       "basis": "retailer_current",
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-01 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2621,8 +2621,8 @@
       "amount": 399,
       "converted": 399,
       "basis": "retailer_current",
-      "confidence": "Yahoo購物中心 2026-10-19 同型號新品公開價；未扣會員券、點數或信用卡回饋。",
-      "note": "通路明示 M190 黑色，但未列製造商料號；購前請核對木炭黑 910-005916。"
+      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-02 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2630,7 +2630,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/m190-666692.jpg?v=1705570757&width=1220",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9175424",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "類型：標準型全尺寸無線滑鼠，木炭黑910-005916",
       "握型／慣用手：左右對稱、中至大型手掌外形；掌握是否舒適需依實際手型試用",
@@ -3098,11 +3098,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 4990,
-      "converted": 4990,
+      "amount": 1990,
+      "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-11-23 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-23 Sony MSE-G500 同型號原購買頁公開NT$4,990，可下單；未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-02 Sony MSE-G500 原購買頁公開NT$1,990，可下單；未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3672,8 +3672,8 @@
     "amount": 3912,
     "converted": 3912,
     "basis": "retailer_current",
-    "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-01 三井MAAS051黑色原主價3912，12/1–12/14公開活動；可見數量1、IMG立即購買與加入購物車onclick均綁定MAAS051/黑色/3912。未點擊控制，未扣個人券。"
+    "confidence": "2026-12-02 原頁購買動作無法重現，保留先前參考價",
+    "note": "2026-12-02 三井同黑色Harpe II Ace主頁顯示NT$3,912（12/1–12/14），但原頁未能重現可用的主購買動作；本卡NT$4,990保留為先前參考價，實際可購金額與供貨請向通路確認，不推定整型停產。"
   },
   "installation": {
     "status": "not_stated",
@@ -3681,7 +3681,7 @@
   },
   "image": "https://shop.asus.com/media/catalog/product/5/3/53c1a25da96a63ad3bfc3b0e2d96848e.png",
   "buyUrl": "https://www.sanjing3c.com.tw/prod-MAAS051.html",
-  "buyLabel": "三井3C 購物網",
+  "buyLabel": "三井3C（價格／供貨待確認）",
   "specs": [
     "類型：標準型無線電競滑鼠，P723 黑色，料號 90MP0490-BMUA00",
     "握型／慣用手：右手半對稱；側腰收窄，建議依手長和抓握習慣試握",
@@ -3776,8 +3776,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-    "note": "2026-12-01 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡NT$4,750保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-02 PChome 同ZA12-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
   },
   "installation": {
     "status": "not_stated",
@@ -3874,8 +3874,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-    "note": "2026-12-01 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡NT$4,750保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-02 PChome 同FK1-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
   },
   "installation": {
     "status": "not_stated",
@@ -3972,8 +3972,8 @@
     "amount": 2690,
     "converted": 2690,
     "basis": "retailer_current",
-    "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
-    "note": "2026-12-01 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+    "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -3981,7 +3981,7 @@
   },
   "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mobi-fold-mouse/gallery/mobi-fold-off-white-top-angle-gallery-1.png",
   "buyUrl": "https://24h.pchome.com.tw/prod/DCAN87-A900K9KMM",
-  "buyLabel": "PChome（同版本待確認／先前參考價）",
+  "buyLabel": "PChome（當日價格／供貨待確認）",
   "specs": [
     "類型：標準型可折疊行動辦公滑鼠，台灣consumer珍珠白910-007634",
     "握型／慣用手：左右手通用對稱機身，展開使用、單方向折疊收納，不可強行攤平",
@@ -4174,8 +4174,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-01 原頁同版本仍為預購",
-    "note": "2026-12-01 台灣原刊登同黑色FK2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月中；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
+    "confidence": "2026-12-02 原頁同版本仍為預購",
+    "note": "2026-12-02 台灣原刊登同黑色FK2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月中；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4271,8 +4271,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-01 原頁同版本仍為預購",
-    "note": "2026-12-01 台灣原刊登同黑色U2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
+    "confidence": "2026-12-02 原頁同版本仍為預購",
+    "note": "2026-12-02 台灣原刊登同黑色U2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4368,8 +4368,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-01 PCPARTY原始瀏覽器重載精確variation、型號、主價與預購按鈕核對",
-    "note": "台灣預購價NT$5,490；PCPARTY預計2026年12月底交貨，交期可能變更，非現貨。不另扣個人會員券、點數或信用卡回饋。"
+    "confidence": "2026-12-02 同黑色版本仍為預購，12月底交期待確認",
+    "note": "2026-12-02 PCPARTY台灣原刊登同黑色EC1-EW公開預購價NT$5,490，選定variant可由原URL還原，原頁預計交貨12月底；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4377,7 +4377,7 @@
   },
   "image": "https://image.benq.com/is/image/benqco/04-ec1-ew-front-left45?wid=1400&fmt=png-alpha",
   "buyUrl": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c5",
-  "buyLabel": "PCPARTY｜EC1-EW台灣預購（12月底）",
+  "buyLabel": "PCPARTY 台灣新品預購（查看交期）",
   "specs": [
     "類型：標準型無線電競滑鼠，黑色 EC1-EW（台灣預購）",
     "握型／慣用手：大型右手非對稱機身、側鍵；偏大手掌握，前寬64.4mm與腰寬64.2mm",
@@ -4472,8 +4472,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-01 PCPARTY原始瀏覽器重載精確variation、型號、主價與預購按鈕核對",
-    "note": "台灣預購價NT$5,490；PCPARTY預計2026年12月底交貨，交期可能變更，非現貨。不另扣個人會員券、點數或信用卡回饋。"
+    "confidence": "2026-12-02 同黑色版本仍為預購，12月底交期待確認",
+    "note": "2026-12-02 PCPARTY台灣原刊登同黑色EC2-EW公開預購價NT$5,490，選定variant可由原URL還原，原頁預計交貨12月底；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4481,7 +4481,7 @@
   },
   "image": "https://image.benq.com/is/image/benqco/04-ec2-ew-front-left45?wid=1400&fmt=png-alpha",
   "buyUrl": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c6",
-  "buyLabel": "PCPARTY｜EC2-EW台灣預購（12月底）",
+  "buyLabel": "PCPARTY 台灣新品預購（查看交期）",
   "specs": [
     "類型：標準型無線電競滑鼠，黑色 EC2-EW（台灣預購）",
     "握型／慣用手：中型右手非對稱機身、側鍵；適合偏好EC人體工學握感者，腰寬60.8mm",
@@ -4576,8 +4576,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-01 PCPARTY原始瀏覽器重載精確variation、型號、主價與預購按鈕核對",
-    "note": "台灣預購價NT$5,490；PCPARTY預計2026年12月底交貨，交期可能變更，非現貨。不另扣個人會員券、點數或信用卡回饋。"
+    "confidence": "2026-12-02 同黑色版本仍為預購，12月底交期待確認",
+    "note": "2026-12-02 PCPARTY台灣原刊登同黑色EC3-EW公開預購價NT$5,490，選定variant可由原URL還原，原頁預計交貨12月底；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4585,7 +4585,7 @@
   },
   "image": "https://image.benq.com/is/image/benqco/04-ec3-ew-front-left45?wid=1400&fmt=png-alpha",
   "buyUrl": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c7",
-  "buyLabel": "PCPARTY｜EC3-EW台灣預購（12月底）",
+  "buyLabel": "PCPARTY 台灣新品預購（查看交期）",
   "specs": [
     "類型：標準型無線電競滑鼠，黑色 EC3-EW（台灣預購）",
     "握型／慣用手：小型右手非對稱機身、側鍵；較短機身利於小手或抓握，腰寬60.5mm",
@@ -4662,6 +4662,116 @@
     "52g",
     "右手人體工學",
     "小型"
+  ]
+},
+{
+  "id": "mouse-zowie-za13-ew",
+  "category": "mouse",
+  "brand": "ZOWIE",
+  "model": "ZA13-EW",
+  "name": "ZA13-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+  "type": "standard",
+  "rank": 46,
+  "budget": "premium",
+  "channel": "tw",
+  "topPick": false,
+  "price": {
+    "currency": "TWD",
+    "amount": 5490,
+    "converted": 5490,
+    "basis": "retailer_current",
+    "confidence": "2026-12-02 PCPARTY原始瀏覽器重載精確variation、型號、主價與預購按鈕核對",
+    "note": "台灣預購價NT$5,490；PCPARTY預計2026年12月底交貨，交期可能變更，非現貨。不另扣個人會員券、點數或信用卡回饋。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "USB接收器與隨附線材自行連接；通路未列到府安裝。"
+  },
+  "image": "https://image.benq.com/is/image/benqco/04-za13-ew-front-left45?$ResponsivePreset$&fmt=png-alpha&wid=1400",
+  "buyUrl": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-za13-ew?variation=6b091a0753806e000eabf945",
+  "buyLabel": "PCPARTY｜ZA13-EW台灣預購（12月底）",
+  "specs": [
+    "類型：標準型無線電競滑鼠，黑色 ZA13-EW（台灣預購）",
+    "握型／慣用手：小型對稱機身、右手專用側鍵與高鼠背；偏好掌心支撐的抓握玩家，前寬60mm、腰寬57mm，建議先試握",
+    "連線：2.4 GHz無線；USB 2.0／3.0隨插即用，未列藍牙",
+    "感測器／解析度：光學；官方台灣頁未列感測器料號，DPI 400／800／1000／1200／1600／3200，另可調100–42000",
+    "回報率：125／500／1000／2000／4000／8000 Hz，隨附8K增強型接收器",
+    "按鍵／滾輪：7個按鈕、24段滾輪、分離式Rhythm Click按鍵，Fast／Normal點擊回應",
+    "供電／續航：USB線或接收器充電座；Performance off於1／2／4／8K約143／93／48／29小時，Performance on約29／28／25／22小時；額定V/A未標示",
+    "系統／軟體：免驅動硬體調整DPI、回報率、工作高度、點擊回應與Motion Sync；Auto Game Mode透過ZOWIE Setting to Share，官方未列完整OS版本表",
+    "尺寸：長 121.7 x 寬 62.8 x 高 40.2 mm（原廠本體標尺）；前高 29.1 mm",
+    "重量：本體 50 g",
+    "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方與PCPARTY列Type H，硬派Type E不同，依實際到貨確認"
+  ],
+  "description": "ZA13-EW保留ZA系列小型對稱、高鼠背與較窄腰身，以分離式Rhythm Click按鍵、8K回報率及約50g更新DW使用體驗；保留現售ZA13-DW與ZA12-DW供手型與價差比較。台灣所選SKU為5490元預購、預計12月底，非現貨。",
+  "pros": [
+    "50g小型高鼠背、57mm腰寬，提供掌心支撐的抓握選擇",
+    "8K增強型接收器兼充電座隨附",
+    "硬體免驅動調整主要設定，支援Motion Sync與效能模式"
+  ],
+  "cons": [
+    "台灣目前為預購，12月底為預計交期且可變更",
+    "8K Performance on官方續航約22小時，遠短於1K關閉效能模式",
+    "新EW長期第一人稱資料稀少；額定V/A與最終鼠貼型號仍需到貨核對"
+  ],
+  "bestFor": "可等待預購、偏好小型高鼠背與窄腰抓握的FPS右手玩家，購前先試握。",
+  "recommendation": "電競握型補充：先比較ZA13-EW與現售ZA13-DW／ZA12-DW的尺寸及價差，評估8K的CPU負載、續航與手型；預購交付前不作台灣Top Pick。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-02",
+    "note": "ZA13-EW已查BigGo、FindPrice、Feebee及PCPARTY／硬派兩台灣通路；BigGo僅5490且已下架的當期刊登，Feebee兩筆5490現時報價，FindPrice請求未取得內容。未有同型帶過往日期與條件的可靠低價，預購價不推史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-02",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "\"ZA13-EW\" site:ptt.cc",
+        "queryUrl": "https://www.google.com/search?q=%22ZA13-EW%22%20site%3Aptt.cc"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"ZA13-EW\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%22ZA13-EW%22%20site%3Amobile01.com"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"ZA13-EW\" site:reddit.com/r/MouseReview",
+        "queryUrl": "https://www.google.com/search?q=%22ZA13-EW%22%20site%3Areddit.com%2Fr%2FMouseReview"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"ZA13-EW\" site:reddit.com/r/Zowie",
+        "queryUrl": "https://www.google.com/search?q=%22ZA13-EW%22%20site%3Areddit.com%2Fr%2FZowie"
+      }
+    ]
+  },
+  "score": 85,
+  "voltage": "USB 2.0／3.0接收器與USB線供電／充電；本次台灣官方產品頁未列額定V/A，台灣EW手冊／下載／保固支援路徑404。exact QSG連到美國download頁但modelID空白、本輪未取得手冊，不借DW、NCC或BSMI推算；未列隨附市電變壓器。",
+  "warranty": "PCPARTY台灣新品預購，同商品頁所選ZA13-EW選項及規格明列1年保固；依發票與原廠條款，耗材另依規定。",
+  "tags": [
+    "電競推薦",
+    "台灣預購",
+    "8K",
+    "50g",
+    "右手專用",
+    "小型高鼠背"
   ]
 }
 ]);

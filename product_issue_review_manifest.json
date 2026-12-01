@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-02",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -103864,6 +103864,312 @@
         }
       ],
       "reviewerNote": "EC3-EW：人工讀取原頁及具名作者，不把搜尋摘要或按讚計入人數；目前為預購，長期使用資料稀少，不等於沒有個別負評或往後風險。直接HTTP Reddit為空殼，採web原頁可讀正文人工覆核，已留來源查核限制。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "mouse-zowie-za13-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "ZA13-EW",
+      "name": "ZA13-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "status": "completed",
+      "reviewedAt": "2026-12-02",
+      "reviewBatch": "mouse",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"ZA13-EW\" site:ptt.cc",
+          "queryUrl": "https://www.google.com/search?q=%22ZA13-EW%22%20site%3Aptt.cc"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"ZA13-EW\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22ZA13-EW%22%20site%3Amobile01.com"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"ZA13-EW\" site:reddit.com/r/MouseReview",
+          "queryUrl": "https://www.google.com/search?q=%22ZA13-EW%22%20site%3Areddit.com%2Fr%2FMouseReview"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"ZA13-EW\" site:reddit.com/r/Zowie",
+          "queryUrl": "https://www.google.com/search?q=%22ZA13-EW%22%20site%3Areddit.com%2Fr%2FZowie"
+        }
+      ],
+      "candidateDisposition": "ZA13-EW：PTT／Mobile01完整型號搜尋未得候選；Reddit六個經exact-model／明確EW別名邊界保留的原頁已逐作者人工覆核，皆為公告、未購選型或其他型號體驗，沒有本型六名跨兩站同問題。",
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y6bfai/zowie_u2ew_mini_review/",
+          "title": "Zowie U2-EW mini review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xpgi39/zowie_ec2_ew/",
+          "title": "Zowie ec2 EW"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y8nby5/mouse_recommendations/",
+          "title": "Mouse recommendations?"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y8hxhd/help_me_what_to_chose_pleas/",
+          "title": "Help me what to chose pleas"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y47j7e/introducing_the_new_ew_version_mice/",
+          "title": "Introducing the new EW version mice",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "ZOWIESupport"
+          ],
+          "locator": "ZOWIESupport原貼，Expected Product Availability的USA／Canada／PAN-EU三行",
+          "sourceExcerpt": "ZOWIESupport把ZA13-EW列在美國12月底、加拿大1月底、歐洲1月初的預計供貨名單，其他地區請看在地社群。",
+          "specificReason": "品牌供貨公告沒有消費者持有後故障，海外時程不證台灣發售，也不增加獨立負評使用者。",
+          "reason": "品牌供貨公告沒有消費者持有後故障，海外時程不證台灣發售，也不增加獨立負評使用者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-02",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "modelBoundaryEvidence": "原貼完整ZA13-EW在三地供應表，屬官方公告。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y4a158/zowie_ew_series_reveal/",
+          "title": "ZOWIE EW Series Reveal",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Suitedbadge401",
+            "bulgogeta",
+            "bblnx"
+          ],
+          "locator": "bulgogeta供應表與bblnx聲音評論；原貼Suitedbadge401影片",
+          "sourceExcerpt": "bulgogeta轉列ZA13-EW海外預定供應表。bblnx批評新品點擊與滾輪聲音，但依據是網路音測，沒有自述用過ZA13-EW。",
+          "specificReason": "系列影片、供應表轉貼、價格看法與網路音測轉述，不是ZA13-EW本人使用後的同一故障；不能將其他EW或舊DW混計。",
+          "reason": "系列影片、供應表轉貼、價格看法與網路音測轉述，不是ZA13-EW本人使用後的同一故障；不能將其他EW或舊DW混計。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-02",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "modelBoundaryEvidence": "bulgogeta完整型號供應表有ZA13-EW；評論沒有本型持有自述。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y6bfai/zowie_u2ew_mini_review/",
+          "title": "Zowie U2-EW mini review",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "xKatt007",
+            "SirQuayjay"
+          ],
+          "locator": "xKatt007原貼首段、Receiver段與供應表回覆；SirQuayjay USB cable提問",
+          "sourceExcerpt": "xKatt007清楚表示本次收到的是U2-EW，與原U2及ZA12-DW相比；ZA13-EW只在轉貼供應表出現。SirQuayjay所抱怨的是U2-DW線材。",
+          "specificReason": "第一人稱U2-EW體驗及U2-DW線材問題不能套ZA13-EW；ZA13-EW只有供應表，未形成這個型號持有後故障。",
+          "reason": "第一人稱U2-EW體驗及U2-DW線材問題不能套ZA13-EW；ZA13-EW只有供應表，未形成這個型號持有後故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-02",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "modelBoundaryEvidence": "ZA13-EW完整型號出現在xKatt007轉貼表，原評測主體明為U2-EW。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1xpgi39/zowie_ec2_ew/",
+          "title": "Zowie ec2 EW",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "zneelix1337",
+            "byGenn",
+            "OkTank3258",
+            "No_Tonight_5278",
+            "Repulsive_Letter2183"
+          ],
+          "locator": "byGenn期待ZA13-EW的留言；原貼與舊DW充電座抱怨逐人核對",
+          "sourceExcerpt": "byGenn要求ZOWIE快推出ZA13-EW。原貼zneelix1337是選手影片截圖；相鄰充電座、電池或按鍵抱怨明指EC2-DW／EC1-DW。",
+          "specificReason": "等待ZA13-EW上市的留言沒有持有使用；EC1／EC2舊DW的個人故障不移植到ZA13-EW，不計本型同問題作者。",
+          "reason": "等待ZA13-EW上市的留言沒有持有使用；EC1／EC2舊DW的個人故障不移植到ZA13-EW，不計本型同問題作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-02",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "modelBoundaryEvidence": "byGenn留言完整ZA13-EW，文意為尚未取得而期待推出。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1y8nby5/mouse_recommendations/",
+          "title": "Mouse recommendations?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "aanubis_",
+            "AC1086",
+            "numbers909"
+          ],
+          "locator": "aanubis_原貼與回覆、AC1086及numbers909對G Pro X3的回應",
+          "sourceExcerpt": "aanubis_正在用gpro x3與finalmouse ulx classic，對za13-ew有興趣但還在等更多評測；AC1086的滾輪／側鍵與觸覺評論是在回應X3。",
+          "specificReason": "本人尚未購買ZA13-EW，與舊持有滑鼠比較的取捨不是本型故障；X3的側鍵或滾輪評論不能誤掛ZA13-EW。",
+          "reason": "本人尚未購買ZA13-EW，與舊持有滑鼠比較的取捨不是本型故障；X3的側鍵或滾輪評論不能誤掛ZA13-EW。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-02",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "modelBoundaryEvidence": "原貼與本人回覆明列za13-ew，但語意為考慮而非持有。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1y8hxhd/help_me_what_to_chose_pleas/",
+          "title": "Help me what to chose pleas",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Unlucky_Win4819",
+            "Crashkt90",
+            "skimanguy69",
+            "paulvincent07"
+          ],
+          "locator": "Unlucky_Win4819澄清版本回覆與Crashkt90／握型建議",
+          "sourceExcerpt": "Unlucky_Win4819澄清在比較u2 DW/ew或za13ew/dw，原貼對鼠背高度的擔心來自尚未選購；Crashkt90泛稱無線滑鼠漏準但沒有型號。",
+          "specificReason": "以原文za13ew明確別名辨識候選；選購疑慮不是ZA13-EW使用後問題，未標型號的無線失準與一般ZA13握感不能計入本型故障。",
+          "reason": "以原文za13ew明確別名辨識候選；選購疑慮不是ZA13-EW使用後問題，未標型號的無線失準與一般ZA13握感不能計入本型故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-02",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "modelBoundaryEvidence": "本人回覆za13ew/dw為明確EW別名，原貼尚在選購。"
+        }
+      ],
+      "reviewerNote": "ZA13-EW：人工讀取六個原頁與具名作者，PTT及Mobile01 exact查詢無候選；搜尋摘要只發現候選，不當第一人稱證據。U2-EW實測、EC-DW充電座、G Pro X3側鍵與泛稱ZA13握型均有明確型號邊界。新型台灣預購、長期使用資料稀少，不等於沒有個別負評或往後風險。直接HTTP Reddit常為空殼，本輪採web原頁可讀正文，保留取用限制。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "coffee-panasonic-nc-ea802",
+      "category": "coffee",
+      "brand": "Panasonic",
+      "model": "NC-EA802",
+      "name": "NC-EA802 全自動義式咖啡機（台灣公司貨）",
+      "status": "completed",
+      "reviewedAt": "2026-12-02",
+      "reviewBatch": "coffee",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Reddit",
+        "什麼值得買",
+        "Yahoo購物中心"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"NC-EA802\" site:ptt.cc",
+          "queryUrl": "https://www.google.com/search?q=%22NC-EA802%22%20site%3Aptt.cc"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"NC-EA802\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22NC-EA802%22%20site%3Amobile01.com"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"NC-EA802\" site:reddit.com",
+          "queryUrl": "https://www.google.com/search?q=%22NC-EA802%22%20site%3Areddit.com"
+        }
+      ],
+      "candidateDisposition": "NC-EA802：PTT／Mobile01／Reddit exact-model搜尋未得可核第一人稱候選；另逐頁人工讀什麼值得買購買分析／百科與Yahoo原始評價區，三候選均未形成六名跨兩站同問題。",
+      "representativeSources": [
+        {
+          "platform": "什麼值得買",
+          "url": "https://post.smzdm.com/p/avg7ogp7/",
+          "title": "松下 绵云Pro全自动咖啡机锅炉高压水泵萃取NC-EA802 购买分析"
+        },
+        {
+          "platform": "什麼值得買",
+          "url": "https://wiki.smzdm.com/p/8o7m1eo/",
+          "title": "松下 NC-EA802 全自动研磨一体双锅炉意式咖啡机【报价 价格 评测 怎么样】"
+        },
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368036",
+          "title": "Panasonic 國際牌全自動義式咖啡機 NC-EA802 | 其他小家電 | Yahoo購物中心"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "什麼值得買",
+          "url": "https://post.smzdm.com/p/avg7ogp7/",
+          "title": "松下 绵云Pro全自动咖啡机锅炉高压水泵萃取NC-EA802 购买分析",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "萌萌哒解物"
+          ],
+          "locator": "文章首段、必須接受的缺點、購買渠道與頁尾作者／0評論",
+          "sourceExcerpt": "萌萌哒解物稱這篇是購買分析，給出人民幣價位與京東／天貓連結；沒有自述購入、使用多久或發生故障，且1.2L水箱說法與台灣官方1.5L不同，評論區0篇。",
+          "specificReason": "價格建議與奶泡清潔評論缺少本人持有的故障回報；中國通路與未核電力版本也不直接套台灣110V版，不能計入本型跨站同問題作者。",
+          "reason": "價格建議與奶泡清潔評論缺少本人持有的故障回報；中國通路與未核電力版本也不直接套台灣110V版，不能計入本型跨站同問題作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-02",
+          "reviewBasis": "manual_original_page_author_and_first_person_review"
+        },
+        {
+          "platform": "什麼值得買",
+          "url": "https://wiki.smzdm.com/p/8o7m1eo/",
+          "title": "松下 NC-EA802 全自动研磨一体双锅炉意式咖啡机【报价 价格 评测 怎么样】",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "商品口碑區、全網內容與兩筆國補價格",
+          "sourceExcerpt": "百科頁商品口碑明示暫無該款口碑；全網內容重列萌萌哒解物同一購買分析與NC-A701等不同型號，國補價格是促銷資訊。",
+          "specificReason": "不是另一位第一人稱使用者；同文跨入口不得重複計人，NC-A701不是NC-EA802，點讚／促銷留言不作持有故障。",
+          "reason": "不是另一位第一人稱使用者；同文跨入口不得重複計人，NC-A701不是NC-EA802，點讚／促銷留言不作持有故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-02",
+          "reviewBasis": "manual_original_page_author_and_first_person_review"
+        },
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368036",
+          "title": "Panasonic 國際牌全自動義式咖啡機 NC-EA802 | 其他小家電 | Yahoo購物中心",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "主標題及商品評價區「尚無任何評價」",
+          "sourceExcerpt": "本頁精確NC-EA802可購，商品評價區本輪原生頁面明示尚無任何評價，沒有可核對的具名使用者故障。",
+          "specificReason": "只有原始零售商品與空評價區，不能由在售推定品質沒有問題；本次沒有可計入六名／兩站集中問題的作者。",
+          "reason": "只有原始零售商品與空評價區，不能由在售推定品質沒有問題；本次沒有可計入六名／兩站集中問題的作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-02",
+          "reviewBasis": "manual_original_page_author_and_first_person_review"
+        }
+      ],
+      "reviewerNote": "NC-EA802：逐原頁核對作者、持有自述、地域與型號，不把點讚、促銷摘要、同文百科入口或NC-A701內容當獨立故障。中國同名版不借用作台灣電力／保固，台灣新品使用樣本仍稀少；no_common_issue不是完全沒有個別負評。",
       "attestation": "manual_original_pages_reviewed"
     }
   ]

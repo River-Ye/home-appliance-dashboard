@@ -1,5 +1,5 @@
 const EXPECTED_CATEGORY_COUNT = 37;
-const EXPECTED_PRODUCT_COUNT = 1296;
+const EXPECTED_PRODUCT_COUNT = 1298;
 const MIN_PRODUCTS_PER_CATEGORY = 20;
 const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["tv", 49],
@@ -22,7 +22,7 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["cookware", 29],
   ["knife", 23],
   ["blender", 26],
-  ["coffee", 25],
+  ["coffee", 26],
   ["oven", 28],
   ["waterdispenser", 48],
   ["dishwasher", 40],
@@ -36,7 +36,7 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["monitor", 73],
   ["monitor-light", 20],
   ["monitorarm", 26],
-  ["mouse", 45],
+  ["mouse", 46],
   ["keyboard", 36],
   ["mousepad", 33],
 ]);
@@ -53,7 +53,7 @@ const DIMENSION_CATEGORY_COUNTS = new Map([
   ["comforter", 32],
   ["pillow", 33],
   ["refrigerator", 54],
-  ["coffee", 25],
+  ["coffee", 26],
   ["oven", 28],
   ["dishwasher", 40],
   ["bidet", 23],
@@ -61,7 +61,7 @@ const DIMENSION_CATEGORY_COUNTS = new Map([
   ["waterheater", 48],
   ["network-switch", 20],
   ["monitor-light", 20],
-  ["mouse", 45],
+  ["mouse", 46],
   ["keyboard", 36],
   ["mousepad", 33],
 ]);
@@ -78,12 +78,12 @@ const DIMENSION_CONFIDENCE_VALUES = new Set(["high", "medium", "low", "not_found
 const WEIGHT_CATEGORY_COUNTS = new Map([
   ["tv", 49],
   ["soundbar", 39],
-  ["coffee", 25],
+  ["coffee", 26],
   ["oven", 28],
   ["aircon", 30],
   ["waterheater", 48],
   ["monitor-light", 20],
-  ["mouse", 45],
+  ["mouse", 46],
   ["keyboard", 36],
   ["mousepad", 33],
   ["bedsheet", 30],
@@ -102,7 +102,7 @@ const PERIPHERAL_TYPES = {
   mousepad: ["cloth", "hard", "glass"],
 };
 const PERIPHERAL_BUDGET_COUNTS = {
-  mouse: new Map([["value", 6], ["mid", 16], ["premium", 23]]),
+  mouse: new Map([["value", 6], ["mid", 16], ["premium", 24]]),
   keyboard: new Map([["value", 6], ["mid", 14], ["premium", 16]]),
   mousepad: new Map([["value", 6], ["mid", 12], ["premium", 15]]),
 };
@@ -398,16 +398,16 @@ const GARMENTCARE_SPEC_PREFIXES = [
 ];
 const GARMENTCARE_TOP_PICK_MODEL = "R723WG";
 const COFFEE_TYPE_COUNTS = new Map([
-  ["全自動", 12],
+  ["全自動", 13],
   ["半自動", 13],
 ]);
 const COFFEE_BUDGET_COUNTS = new Map([
   ["value", 8],
-  ["mid", 8],
+  ["mid", 9],
   ["premium", 9],
 ]);
 const COFFEE_TYPE_BUDGET_COUNTS = new Map([
-  ["全自動", new Map([["value", 4], ["mid", 4], ["premium", 4]])],
+  ["全自動", new Map([["value", 4], ["mid", 5], ["premium", 4]])],
   ["半自動", new Map([["value", 4], ["mid", 4], ["premium", 5]])],
 ]);
 const COFFEE_SEMI_AUTO_GRINDER_COUNTS = new Map([

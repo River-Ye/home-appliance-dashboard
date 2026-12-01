@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-02",
   "sourcePolicy": "本站共 21 類尺寸、13 類重量研究，尺寸涵蓋 電視、Soundbar、冷氣、洗衣機、烘衣機、洗烘衣機(多功能型)、電子衣櫥（衣物護理機）、床包、棉被、枕頭、冰箱、咖啡機、多功能氣炸烤箱／微波爐、洗碗機、熱水器、免治馬桶、網路交換器、螢幕燈、滑鼠、鍵盤、滑鼠墊。優先採 exact-model／相同版本的官方產品頁、官方規格表或官方 PDF，其次為可信新品通路。只採本體／機身／明確組件的尺寸與淨重，排除包裝、外箱尺寸與毛重；來源沒有明示軸序時不自行推定。既有家電與床包、棉被、枕頭維持 cm／kg，滑鼠、鍵盤與滑鼠墊使用 mm／g 並保留來源軸序。滑鼠墊厚度、床包可包覆高度另列；棉被的填充重量與整件淨重分開記錄。冷氣分列室內機與室外機，熱泵複合熱水器分列主機與儲槽。generatedAt 為最新證據批次日期，既有逐筆 checkedAt 與 weightCheckedAt 保留原查核日期，不表示重新查核。",
   "results": [
     {
@@ -11714,6 +11714,48 @@
       "weightConfidence": "high",
       "weightIsOfficialSource": true,
       "weightCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "mouse-zowie-za13-ew",
+      "category": "mouse",
+      "brand": "ZOWIE",
+      "model": "ZA13-EW",
+      "name": "ZA13-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "dimension": "尺寸：長 121.7 x 寬 62.8 x 高 40.2 mm（原廠本體標尺）；前高 29.1 mm",
+      "sourceUrl": "https://image.benq.com/is/image/benqco/07-za13-ew-measurement?$ResponsivePreset$&fmt=png-alpha",
+      "sourceTitle": "ZOWIE台灣 ZA13-EW本體標尺圖",
+      "evidenceSnippet": "人工視讀官方exact-model標尺圖：俯視前寬60mm、腰寬57mm、最大寬62.8mm；側視全長121.7mm、最高40.2mm、前高29.1mm；Weight 50g。非包裝尺寸，硬派另明示長x寬x高121.7 x 57~62.8 x 29.1~40.2mm互證。",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "checkedAt": "2026-12-02",
+      "weight": "重量：本體 50 g",
+      "weightSourceUrl": "https://zowie.benq.com/zh-tw/mouse/za13-ew.html",
+      "weightSourceTitle": "ZOWIE台灣 ZA13-EW規格與本體標尺圖",
+      "weightEvidenceSnippet": "台灣官方重量(g)欄及exact-model標尺圖同列50g，不採包裝重量。",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true,
+      "weightCheckedAt": "2026-12-02"
+    },
+    {
+      "id": "coffee-panasonic-nc-ea802",
+      "category": "coffee",
+      "brand": "Panasonic",
+      "model": "NC-EA802",
+      "name": "NC-EA802 全自動義式咖啡機（台灣公司貨）",
+      "dimension": "尺寸：寬 19.8 x 深 44.5 x 高 32 cm",
+      "sourceUrl": "https://pstw.panasonic.com.tw/shop/Upload/Product/20261125143050K4ITF31K.jpg",
+      "sourceTitle": "Panasonic台灣NC-EA802官方商品規格長圖",
+      "evidenceSnippet": "人工視讀台灣官方商品長圖末端規格：本體箭頭高度320mm、寬度198mm、深度445mm；表格明示尺寸(高×寬×深)(約)320×198×445mm及重量(約)8.4kg。依來源明確軸名轉成cm寬19.8×深44.5×高32，非包裝尺寸／毛重。",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "checkedAt": "2026-12-02",
+      "weight": "重量：本體 8.4 kg",
+      "weightSourceUrl": "https://pstw.panasonic.com.tw/shop/Upload/Product/20261125143050K4ITF31K.jpg",
+      "weightSourceTitle": "Panasonic台灣NC-EA802官方商品規格長圖",
+      "weightEvidenceSnippet": "本型規格表明示重量(約)8.4kg，旁列本體三軸尺寸；未使用包裝或貨運重量。",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true,
+      "weightCheckedAt": "2026-12-02"
     }
   ]
 }

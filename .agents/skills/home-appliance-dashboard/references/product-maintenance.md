@@ -9,7 +9,7 @@ Use this reference for recurring catalog work: new products, price/link/image up
 - Keep every category at 20+ products, preserve required brand/category coverage, and update research JSON files whenever evidence-backed fields change.
 - On every full catalog review, map each existing exact model or family to the brand's current Taiwan lineup and look for a direct successor. Add an eligible successor without removing the old model. `covered_existing` proves brand coverage only; it never proves that the generation check is complete. Record the per-category successor decision or concrete rejection reason in `categoryScan`, including when nothing is added.
 - Original fixed rosters and quotas may expand when the user explicitly requests eligible successor additions. Preserve eligible current old models and update the exact category/type/budget counts in `tools/dashboard-contract.js`, config, evidence, and documentation. Keep strict exact-count checks and all power, variant, historical-low, and manual cross-site issue-evidence gates; do not replace quotas with minimums or delete current models to recover original counts.
-- Current peripheral totals are mouse 45 (value/mid/premium 6/16/23), keyboard 36 (6/14/16), and mousepad 33 (6/12/15), enforced through category totals and `PERIPHERAL_BUDGET_COUNTS`. Their original 30 and 6/12/12 rosters remain historical baselines.
+- Current peripheral totals are mouse 46 (value/mid/premium 6/16/24), keyboard 36 (6/14/16), and mousepad 33 (6/12/15), enforced through category totals and `PERIPHERAL_BUDGET_COUNTS`. Their original 30 and 6/12/12 rosters remain historical baselines.
 - Start a new data date with `npm run maintain:catalog -- --draft --date=YYYY-MM-DD --baseline-ref=origin/main`. Review `.maintenance-draft.json`, record every category as `manually_reviewed`, then rerun with `--write`; the daily workflow uploads a draft instead of failing or mutating data when same-date decisions do not yet exist.
 
 ## Price, Link, And Image Audits
@@ -44,8 +44,8 @@ https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=<PID>&fields=Id,Name,N
 
 ## Coffee Machine Scope
 
-- `coffee` contains exactly 25 Taiwan-market espresso machines: 12 fully automatic and 13 semi-automatic. Exclude capsule, drip, commercial, and built-in machines, as well as standalone grinders, milk frothers, consumables, accessories, color duplicates, and bundles used only to inflate the roster.
-- Fully automatic keeps value/mid/premium 4/4/4 and semi-automatic keeps 4/4/5, enforced by `COFFEE_TYPE_BUDGET_COUNTS`. Exactly 6 semi-automatic products have built-in grinders and 7 require an external grinder. Keep at least 6 brands and no more than 6 products from one brand.
+- `coffee` contains exactly 26 Taiwan-market espresso machines: 13 fully automatic and 13 semi-automatic. Exclude capsule, drip, commercial, and built-in machines, as well as standalone grinders, milk frothers, consumables, accessories, color duplicates, and bundles used only to inflate the roster.
+- Fully automatic keeps value/mid/premium 4/5/4 and semi-automatic keeps 4/4/5, enforced by `COFFEE_TYPE_BUDGET_COUNTS`. Exactly 6 semi-automatic products have built-in grinders and 7 require an external grinder. Keep at least 6 brands and no more than 6 products from one brand.
 - Every coffee product must use the Taiwan channel and TWD price, use a Taiwan-market 110V or 120V/60Hz rating, state Taiwan warranty, and include exactly one each of these prefixes: `類型：`, `使用原料：`, `研磨系統：`, `萃取／沖煮：`, `奶泡：`, `容量：`, `尺寸：`, `重量：`, `電壓／頻率：`, `功率：`, `清潔維護：`, `耗材／配件相容性：`.
 - Keep exactly one dynamic Top Pick rather than pinning a model in validation. It must have Taiwan warranty and explicitly available Taiwan service plus consumables or parts. Preserve `全自動推薦`, `半自動推薦`, and `入門推薦` tags across the roster.
 
