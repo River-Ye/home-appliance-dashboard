@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "dataDate": "2026-12-02",
-  "checkedAt": "2026-12-01T23:53:04.923Z",
+  "checkedAt": "2026-12-02T00:07:38.805Z",
   "baselineRef": "9fed15d3975431f2e0610efd4742b375b016c07f",
   "policy": {
     "exactModelOrReviewedSourceBindingOnly": true,
@@ -32,8 +32,8 @@
       "mouse-zowie-za13-ew"
     ],
     "catalogEntriesReplaced": [],
-    "priceChanges": 76,
-    "priceDrops": 50,
+    "priceChanges": 75,
+    "priceDrops": 49,
     "priceRises": 26,
     "linkChanges": 133,
     "imageChanges": 2,
@@ -68,15 +68,15 @@
   },
   "exchange": {
     "source": "ExchangeRate-API",
-    "date": "2026-12-01 00:02 UTC",
-    "timeLastUpdateUnix": 1796083351,
-    "USD_TWD": 32.895564,
-    "GBP_TWD": 42.90606348345089,
-    "EUR_TWD": 35.82360647525496,
-    "JPY_TWD": 0.2060714608868602,
-    "CNY_TWD": 4.93360763291529,
-    "HKD_TWD": 4.200340618225399,
-    "KRW_TWD": 0.024778178002663246
+    "date": "2026-12-02 00:02 UTC",
+    "timeLastUpdateUnix": 1796169752,
+    "USD_TWD": 32.903759,
+    "GBP_TWD": 42.876151594836685,
+    "EUR_TWD": 35.79020308891816,
+    "JPY_TWD": 0.20518628599251612,
+    "CNY_TWD": 4.927661359477805,
+    "HKD_TWD": 4.1976072799882225,
+    "KRW_TWD": 0.024792293549946148
   },
   "categoryReviewProvenance": "current_run",
   "categoryScan": [
@@ -38329,14 +38329,6 @@
         "source": "https://24h.pchome.com.tw/prod/DMAAMT-A900I5HHO"
       },
       {
-        "id": "soundbar-extra-17-dmbm1da900hpuxn",
-        "before": 29900,
-        "after": 26910,
-        "currency": "TWD",
-        "basis": "retailer_current",
-        "source": "https://24h.pchome.com.tw/prod/DMBM1D-A900HTC64"
-      },
-      {
         "id": "soundbar-sony-ht-a7100",
         "before": 21755,
         "after": 22900,
@@ -39540,264 +39532,264 @@
         "currency": "USD",
         "amount": 1299.99,
         "before": 42854,
-        "after": 42764,
-        "rate": 32.895564
+        "after": 42775,
+        "rate": 32.903759
       },
       {
         "id": "soundbar-marshall-heston-60",
         "currency": "USD",
         "amount": 499.99,
         "before": 16482,
-        "after": 16447,
-        "rate": 32.895564
+        "after": 16452,
+        "rate": 32.903759
       },
       {
         "id": "soundbar-sonos-beam-ultra",
         "currency": "USD",
         "amount": 699,
         "before": 23042,
-        "after": 22994,
-        "rate": 32.895564
+        "after": 23000,
+        "rate": 32.903759
       },
       {
         "id": "robot-narwal-flow-2",
         "currency": "EUR",
         "amount": 999,
         "before": 36018,
-        "after": 35788,
-        "rate": 35.82360647525496
+        "after": 35754,
+        "rate": 35.79020308891816
       },
       {
         "id": "robot-narwal-freo-z10-ultra",
         "currency": "USD",
         "amount": 551.69,
         "before": 18186,
-        "after": 18148,
-        "rate": 32.895564
+        "after": 18153,
+        "rate": 32.903759
       },
       {
         "id": "robot-shark-powerdetect-nevertouch-pro",
         "currency": "USD",
         "amount": 549.99,
         "before": 18130,
-        "after": 18092,
-        "rate": 32.895564
+        "after": 18097,
+        "rate": 32.903759
       },
       {
         "id": "robot-costco-us-roborock-qx-revo",
         "currency": "USD",
         "amount": 399.99,
         "before": 13186,
-        "after": 13158,
-        "rate": 32.895564
+        "after": 13161,
+        "rate": 32.903759
       },
       {
         "id": "vacuum-dreame-aero-ultra-steam",
         "currency": "USD",
         "amount": 679.99,
         "before": 22416,
-        "after": 22369,
-        "rate": 32.895564
+        "after": 22374,
+        "rate": 32.903759
       },
       {
         "id": "garmentcare-lg-sc5gmr80h",
         "currency": "USD",
         "amount": 1999,
         "before": 65897,
-        "after": 65758,
-        "rate": 32.895564
+        "after": 65775,
+        "rate": 32.903759
       },
       {
         "id": "garmentcare-lg-sc5mar4g",
         "currency": "USD",
         "amount": 1799,
         "before": 59304,
-        "after": 59179,
-        "rate": 32.895564
+        "after": 59194,
+        "rate": 32.903759
       },
       {
         "id": "garmentcare-lg-s3mfbn",
         "currency": "USD",
         "amount": 1599,
         "before": 52711,
-        "after": 52600,
-        "rate": 32.895564
+        "after": 52613,
+        "rate": 32.903759
       },
       {
         "id": "garmentcare-lg-s3wfbn",
         "currency": "USD",
         "amount": 1399,
         "before": 46118,
-        "after": 46021,
-        "rate": 32.895564
+        "after": 46032,
+        "rate": 32.903759
       },
       {
         "id": "garmentcare-lg-s3rfbn",
         "currency": "USD",
         "amount": 1499,
         "before": 49414,
-        "after": 49310,
-        "rate": 32.895564
+        "after": 49323,
+        "rate": 32.903759
       },
       {
         "id": "garmentcare-samsung-df90h24r5c",
         "currency": "KRW",
         "amount": 2327320,
         "before": 57499,
-        "after": 57667,
-        "rate": 0.024778178002663246
+        "after": 57700,
+        "rate": 0.024792293549946148
       },
       {
         "id": "garmentcare-samsung-df90h24r4d",
         "currency": "KRW",
         "amount": 2061500,
         "before": 50931,
-        "after": 51080,
-        "rate": 0.024778178002663246
+        "after": 51109,
+        "rate": 0.024792293549946148
       },
       {
         "id": "garmentcare-samsung-df90h24r4p",
         "currency": "KRW",
         "amount": 2061500,
         "before": 50931,
-        "after": 51080,
-        "rate": 0.024778178002663246
+        "after": 51109,
+        "rate": 0.024792293549946148
       },
       {
         "id": "garmentcare-samsung-df90h24r4b",
         "currency": "KRW",
         "amount": 1970600,
         "before": 48686,
-        "after": 48828,
-        "rate": 0.024778178002663246
+        "after": 48856,
+        "rate": 0.024792293549946148
       },
       {
         "id": "garmentcare-samsung-df80h24r1c",
         "currency": "KRW",
         "amount": 1919030,
         "before": 47412,
-        "after": 47550,
-        "rate": 0.024778178002663246
+        "after": 47577,
+        "rate": 0.024792293549946148
       },
       {
         "id": "garmentcare-samsung-df80h24r1d",
         "currency": "KRW",
         "amount": 1694250,
         "before": 41858,
-        "after": 41980,
-        "rate": 0.024778178002663246
+        "after": 42004,
+        "rate": 0.024792293549946148
       },
       {
         "id": "garmentcare-panasonic-hcc-r600al-x",
         "currency": "JPY",
         "amount": 328680,
         "before": 67913,
-        "after": 67732,
-        "rate": 0.2060714608868602
+        "after": 67441,
+        "rate": 0.20518628599251612
       },
       {
         "id": "blender-ninja-bn701",
         "currency": "USD",
         "amount": 99.99,
         "before": 3296,
-        "after": 3289,
-        "rate": 32.895564
+        "after": 3290,
+        "rate": 32.903759
       },
       {
         "id": "oven-breville-joule",
         "currency": "USD",
         "amount": 499.95,
         "before": 16481,
-        "after": 16446,
-        "rate": 32.895564
+        "after": 16450,
+        "rate": 32.903759
       },
       {
         "id": "oven-ninja-crispi-mw101",
         "currency": "USD",
         "amount": 449.99,
         "before": 14834,
-        "after": 14803,
-        "rate": 32.895564
+        "after": 14806,
+        "rate": 32.903759
       },
       {
         "id": "waterdispenser-costco-us-brondell-circle",
         "currency": "USD",
         "amount": 449.99,
         "before": 14834,
-        "after": 14803,
-        "rate": 32.895564
+        "after": 14806,
+        "rate": 32.903759
       },
       {
         "id": "bidet-costco-us-brondell-cl1700",
         "currency": "USD",
         "amount": 479.99,
         "before": 15823,
-        "after": 15790,
-        "rate": 32.895564
+        "after": 15793,
+        "rate": 32.903759
       },
       {
         "id": "smartlock-lockin-v7-max",
         "currency": "HKD",
         "amount": 9638,
         "before": 40584,
-        "after": 40483,
-        "rate": 4.200340618225399
+        "after": 40457,
+        "rate": 4.1976072799882225
       },
       {
         "id": "wifi-unifi-u7-pro",
         "currency": "USD",
         "amount": 208,
         "before": 6857,
-        "after": 6842,
-        "rate": 32.895564
+        "after": 6844,
+        "rate": 32.903759
       },
       {
         "id": "wifi-unifi-u6-pro",
         "currency": "USD",
         "amount": 175,
         "before": 5769,
-        "after": 5757,
-        "rate": 32.895564
+        "after": 5758,
+        "rate": 32.903759
       },
       {
         "id": "wifi-unifi-u7-lite",
         "currency": "USD",
         "amount": 109,
         "before": 3593,
-        "after": 3586,
-        "rate": 32.895564
+        "after": 3587,
+        "rate": 32.903759
       },
       {
         "id": "wifi-unifi-u6-plus",
         "currency": "USD",
         "amount": 142,
         "before": 4681,
-        "after": 4671,
-        "rate": 32.895564
+        "after": 4672,
+        "rate": 32.903759
       },
       {
         "id": "wifi-unifi-u7-pro-max",
         "currency": "USD",
         "amount": 307,
         "before": 10120,
-        "after": 10099,
-        "rate": 32.895564
+        "after": 10101,
+        "rate": 32.903759
       },
       {
         "id": "monitor-light-yeelight-yltd003",
         "currency": "USD",
         "amount": 103.99,
         "before": 3428,
-        "after": 3421,
-        "rate": 32.895564
+        "after": 3422,
+        "rate": 32.903759
       },
       {
         "id": "monitor-light-quntis-f51bk",
         "currency": "USD",
         "amount": 79.99,
         "before": 2637,
-        "after": 2631,
-        "rate": 32.895564
+        "after": 2632,
+        "rate": 32.903759
       },
       {
         "id": "monitor-light-quntis-fr52gy",
@@ -39805,15 +39797,15 @@
         "amount": 75.99,
         "before": 2505,
         "after": 2500,
-        "rate": 32.895564
+        "rate": 32.903759
       },
       {
         "id": "monitor-light-quntis-f45bk",
         "currency": "USD",
         "amount": 69.99,
         "before": 2307,
-        "after": 2302,
-        "rate": 32.895564
+        "after": 2303,
+        "rate": 32.903759
       },
       {
         "id": "monitor-light-quntis-i51gy",
@@ -39821,7 +39813,7 @@
         "amount": 66.99,
         "before": 2208,
         "after": 2204,
-        "rate": 32.895564
+        "rate": 32.903759
       },
       {
         "id": "monitor-light-quntis-g66bk",
@@ -39829,7 +39821,7 @@
         "amount": 75.99,
         "before": 2505,
         "after": 2500,
-        "rate": 32.895564
+        "rate": 32.903759
       },
       {
         "id": "monitor-light-quntis-i66bk",
@@ -39837,15 +39829,15 @@
         "amount": 75.99,
         "before": 2505,
         "after": 2500,
-        "rate": 32.895564
+        "rate": 32.903759
       },
       {
         "id": "monitor-light-quntis-ims45bk",
         "currency": "USD",
         "amount": 79.99,
         "before": 2637,
-        "after": 2631,
-        "rate": 32.895564
+        "after": 2632,
+        "rate": 32.903759
       }
     ]
   },
@@ -47077,6 +47069,7 @@
         "httpStatus": 200,
         "exactModel": true,
         "excluded": false,
+        "checkedAt": "2026-12-02T00:00:08.874Z",
         "manualReview": "2026-12-02 UniFi美國原主區U6+明示Sold out Dec 1、Expected Restock Dec 23，沒有Add to Cart；US$142含附加費僅保留先前參考價，12/23預計補貨非保證交期，未含國際運費、進口稅與台灣保固風險。",
         "observedMainPrice": 142
       },
@@ -53241,7 +53234,7 @@
     "carriedEvidence": true
   },
   "manualPriceReview": {
-    "checkedAt": "2026-12-01T23:53:04.923Z",
+    "checkedAt": "2026-12-02T00:07:38.805Z",
     "scope": "original_product_page_and_exact_sku_api",
     "approvedSourceCount": 535,
     "rows": [
@@ -54600,17 +54593,20 @@
       {
         "id": "soundbar-extra-17-dmbm1da900hpuxn",
         "sourceUrl": "https://24h.pchome.com.tw/prod/DMBM1D-A900HTC64",
-        "checkedAt": "2026-12-01T23:30:33.280Z",
+        "checkedAt": "2026-12-02T00:00:39.993Z",
         "currency": "TWD",
         "title": "Theatre Bar 8 HT-A8000 家庭劇院 聲霸",
         "httpStatus": 200,
         "status": "verified_available",
-        "priceNote": "2026-12-02 PChome 同HT-A8000公開價NT$26,910，未另扣個人券、點數與信用卡回饋。",
-        "amount": 26910,
+        "priceNote": "2026-12-02 08:00後重新查核，PChome同HT-A8000公開價NT$29,900；07:54較低價NT$26,910已無法重現，採同一SKU原商品主價與API互證之當前金額。未另扣個人券、點數與信用卡回饋。",
+        "amount": 29900,
         "sku": "DMBM1D-A900HTC64",
         "quantity": 3,
         "manualSkuBinding": false,
-        "evidence": "PChome DMBM1D-A900HTC64 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 3；採公開價 NT$26,910。"
+        "evidence": "2026-12-02 08:00:08台灣時間同一DMBM1D-A900HTC64 SKU API顯示P=29900、Low=null、Qty=3，完整HT-A8000型號及新品狀態確認；08:00:39原商品主區也顯示29900，標題、原SKU網址與啟用加入購物車／立即購買互證。07:54較低26910已不再顯示，沒有以未來網路價或過期促銷推測取代現價。",
+        "refreshNote": true,
+        "browserEvidenceFile": "post-expiry-browser.json",
+        "apiEvidenceFile": "latest-source-rows.json"
       },
       {
         "id": "soundbar-jbl-bar-1300-mk2",

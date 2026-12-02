@@ -419,10 +419,10 @@
 ## 價格與匯率
 
 <!-- catalog-maintenance-summary:start -->
-- 2026-12-02 07:53（台灣時間）完成 1298 筆商品、37 類價格與來源全量查核；566 筆 PChome SKU API 已完成（279 筆 exact model、88 筆人工 SKU 綁定可寫入，51 筆型號未自動確認），更新 76 筆公開價格（50 筆下修、26 筆上修），30 筆缺貨／預購保留狀態提醒。
+- 2026-12-02 08:07（台灣時間）完成 1298 筆商品、37 類價格與來源全量查核；566 筆 PChome SKU API 已完成（279 筆 exact model、88 筆人工 SKU 綁定可寫入，51 筆型號未自動確認），更新 75 筆公開價格（49 筆下修、26 筆上修），30 筆缺貨／預購保留狀態提醒。
 - 本次增量新增 coffee-panasonic-nc-ea802、mouse-zowie-za13-ew；本次增量沒有移除停產產品。已逐類覆核取得的新品來源；尚未確認的逐型號後繼對照與來源限制詳見 categoryScan，所有分類至少 20 筆；停產只採品牌官方明確證據，缺貨、反爬或單次連線錯誤不作為刪除依據。
 - 圖片查核覆蓋 1298 筆；777 筆來源可由 exact model 或人工 SKU 綁定確認，521 筆來源例外與 0 筆圖片例外保留原資料。史低為 666 筆 `found`、632 筆 `not_found`，本輪下修 1 筆、其他更正 13 筆；242 筆來源可重現，其餘保留原逐筆證據且未臆測失效。
-- ExchangeRate-API 最新批次為 2026-12-01 00:02 UTC，USD/TWD 32.895564；39 筆外幣商品已重算。完整摘要與例外保存在 `catalog_maintenance_latest.json`。
+- ExchangeRate-API 最新批次為 2026-12-02 00:02 UTC，USD/TWD 32.903759；39 筆外幣商品已重算。完整摘要與例外保存在 `catalog_maintenance_latest.json`。
 <!-- catalog-maintenance-summary:end -->
 
 ## 驗證清單
