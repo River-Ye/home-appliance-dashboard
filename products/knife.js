@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 2890,
       "converted": 2890,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$2,890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 2890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -120,8 +120,8 @@
       "currency": "TWD",
       "amount": 2580,
       "converted": 2580,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$2,580保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 2580保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -222,9 +222,9 @@
       "currency": "TWD",
       "amount": 1510,
       "converted": 1510,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$1,510保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1510保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -735,10 +735,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900HK440/000001_1718174769.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 655,
-      "converted": 655,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 PChome 同Ice Force 15cm公開價NT$655，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。",
+      "amount": 621,
+      "converted": 621,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同Ice Force 15cm公開價NT$621，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -839,8 +839,8 @@
       "currency": "TWD",
       "amount": 2480,
       "converted": 2480,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,480保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 2480保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1248,10 +1248,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900IWZUQ/000001_1749456278.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1519,
-      "converted": 1519,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 PChome 同Ice Force 三件組公開價NT$1,519，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。",
+      "amount": 1439,
+      "converted": 1439,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同Ice Force 三件組公開價NT$1,439，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1353,8 +1353,8 @@
       "currency": "TWD",
       "amount": 3453,
       "converted": 3453,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$3,453保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 3453保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1458,8 +1458,8 @@
       "currency": "TWD",
       "amount": 3360,
       "converted": 3360,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$3,360保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3360保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE0MA900JD4AD/000001_1761016741.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBE0M-A900JD4AD",
@@ -1555,8 +1555,8 @@
       "currency": "TWD",
       "amount": 13440,
       "converted": 13440,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$13,440保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 13440保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEBM2CA900J9CYP/000001_1758097012.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEBM2C-A900J9CYP",
@@ -1844,8 +1844,8 @@
       "currency": "TWD",
       "amount": 697,
       "converted": 697,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$697保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 697保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWRUA900HDKXQ/000001_1712727942.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWRU-A900HDKXQ",
@@ -1941,12 +1941,12 @@
       "currency": "TWD",
       "amount": 749,
       "converted": 749,
-      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
-      "note": "2026-12-03 Costco好市多Titanium Non-Stick Knives 3-Piece Set 原同SKU主form明示缺貨／到貨通知，未採頁尾推薦商品的加入購物車；本卡NT$749保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 749保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h71/h7a/368495609872414.jpg",
     "buyUrl": "https://www.costco.com.tw/p/665347",
-    "buyLabel": "Costco 好市多（缺貨／到貨通知）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "廚房刀具 3 件組",
       "鈦金不沾塗層",
@@ -2038,12 +2038,12 @@
       "currency": "TWD",
       "amount": 559,
       "converted": 559,
-      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
-      "note": "2026-12-03 Costco好市多Titanium Kitchen Scissors 2-Piece 原刊登重試回傳404／頁面不存在，官方/p/SKU入口亦未回到同商品；本卡NT$559保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 559保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hc6/had/255946337517598.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/3M-Scotch-Titanium-Wide-Handle-Kitchen-Scissors-2-Piece-Set/p/144921",
-    "buyLabel": "Costco 好市多（原刊登／供貨待確認）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "料理剪刀 2 入",
       "鈦金屬刀刃",

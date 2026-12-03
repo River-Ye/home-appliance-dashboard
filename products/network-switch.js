@@ -780,9 +780,9 @@
       "currency": "TWD",
       "amount": 1999,
       "converted": 1999,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-01 人工核對PChome原始API同型號商品ID、名稱、正數庫存與公開網路價1999元；HTML另遇429限制，不把API當完整出貨承諾。"
+      "note": "2026-12-04 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 1999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -790,7 +790,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN3CA900BI9V0/000001_1772767490.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN3C-A900BI9V0",
-    "buyLabel": "PChome 24h",
+    "buyLabel": "PChome 24h（當日價格／供貨待確認）",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "2_5g",

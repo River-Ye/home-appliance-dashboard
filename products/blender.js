@@ -405,9 +405,9 @@
       "currency": "USD",
       "amount": 99.99,
       "converted": 3295,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-03 匯率換算",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-03 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-03 Ninja BN701 原購買頁公開US$99.99，可下單；未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險，美國配送條件不等於台灣可送。公開廠商折扣至2026-12-05（美國通路日期）。"
+      "note": "2026-12-04 Abt原BN701灰色主區Your Price99.99，已含公開manufacturer rebate至12/05/2026，主ADD TO CART啟用；未採旁邊149.99其他商品或個人優惠。 未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險；美國配送條件不等於台灣可送。"
     },
     "image": "https://ak1.ostkcdn.com/images/products/is/images/direct/d1c25153baa2aa99eae7831be826d2a51d87c485/Ninja-BN701-Professional-Plus-Blender-with-Auto-iQ.jpg",
     "buyUrl": "https://www.abt.com/Ninja-Professional-Plus-Blender-with-Auto-iQ-in-Gray-BN701/p/230106.html",
@@ -892,8 +892,8 @@
       "currency": "TWD",
       "amount": 49500,
       "converted": 49500,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$49,500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 49500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY0HA9009QNF5/000001_1782873831.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY0H-A9009QNF5",
@@ -989,8 +989,8 @@
       "currency": "TWD",
       "amount": 28200,
       "converted": 28200,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$28,200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 28200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/QBAO0GA900A6DWK/000001_1782719457.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAO0G-A900A6DWK",
@@ -1129,8 +1129,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-03",
-      "note": "2026-12-03 同SKU71天記錄最低NT$24,120；11/21及22原頁有公開單件9折與11/23出貨，但11/23至30另有已確認公開下單再折NT$22,780且未被圖表收錄。較高追蹤低點不採為史低，也不把單一原日價推為最低。"
+      "checkedAt": "2026-12-04",
+      "note": "2026-12-04 同SKU記錄最低NT$24,120；11/21–22原日公開價與出貨可證，但11/23–30另已確認下單再折NT$22,780未入圖表。較高追蹤低點不作史低，也不以單一原日價推為最低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1378,8 +1378,8 @@
       "currency": "TWD",
       "amount": 3793,
       "converted": 3793,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$3,793保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 3793保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900J7NYF/000001_1757141350.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY4Y-A900J7NYF",
@@ -1963,8 +1963,8 @@
       "currency": "TWD",
       "amount": 1899,
       "converted": 1899,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYFGA900IXDP8/000001_1749698286.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",
@@ -2160,13 +2160,13 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 原Costco同型號刊登無法重現，已改用SharkNinja 台灣官方同TB401TW新品頁公開NT$9,999，主購買動作啟用，且同源當日JSON唯一variant 43651068198954／SKU TB401TW同價available=true；不採配件、其他型號、會員券、點數或回饋。台灣總代理官方一年保固；維持同TB401TW多容器成品，不扣訂閱券。",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 SharkNinja台灣TB401TW主區9999（原11900）、主加入購物車及一年保固；不扣訂閱95折券。 未扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/he0/hb8/400499548815390.jpg",
     "buyUrl": "https://sharkninja.tw/products/ninja-blender-tb401tw",
-    "buyLabel": "SharkNinja 台灣官方",
+    "buyLabel": "SharkNinja 台灣官方商城",
     "specs": [
       "2.1L 調理壺 / 1.9L 調理碗 / 700ml 隨行杯",
       "1200W",
@@ -2259,13 +2259,13 @@
       "currency": "TWD",
       "amount": 15999,
       "converted": 15999,
-      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 Costco好市多E310 原同SKU主form明示缺貨／到貨通知，未採頁尾推薦商品的加入購物車；本卡NT$15,999保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
+      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 15999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h26/h56/489268492075038.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Vitamix-Blender-E310-Black/p/162761",
-    "buyLabel": "Costco 好市多（缺貨／到貨通知）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "1.4L 容杯",
       "1200W",

@@ -17,12 +17,12 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-03 原購買頁HTTP403，金額保留先前參考價",
-      "note": "2026-12-03 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$20,900保留為先前參考價，實際金額與交期請向原廠確認。",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 LG台灣原主區WD-S90VDW白色9kg/6kg20900與立即購買；不取下方其他洗衣機。 未扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
+    "buyLabel": "LG 台灣官方",
     "buyUrl": "https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s90vdw/",
     "specs": [
       "洗烘衣機：LG樂金 9公斤WiFi蒸洗脫烘滾筒洗衣機 WD-S90VDW 贈基本安裝 (獨家送好禮)",
@@ -757,9 +757,9 @@
       "currency": "TWD",
       "amount": 43900,
       "converted": 43900,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$43,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 43900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -1180,8 +1180,8 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$19,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1607,12 +1607,12 @@
       "currency": "TWD",
       "amount": 37260,
       "converted": 37260,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡NT$37,260保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 Yahoo購物中心同NA-V150MDH公開價NT$37,260，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-15-10kg%E6%BB%BE%E7%AD%92%E5%BC%8F%E6%BA%AB%E6%B0%B4%E6%B4%97%E8%84%AB%E7%83%98%E8%AE%8A%E9%A0%BB%E6%B4%97%E8%A1%A3%E6%A9%9F-NA-V150MDH%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-10266758.html",
     "specs": [
       "洗烘衣機：Panasonic 國際牌 15/10kg滾筒式溫水洗脫烘ECONAVI變頻洗衣機 NA-V150MDH -含基本安裝+舊機回收",
@@ -2029,13 +2029,13 @@
       "currency": "TWD",
       "amount": 25599,
       "converted": 25599,
-      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 Costco好市多EWW1243R7WC 原刊登重試回傳404／頁面不存在，官方/p/SKU入口亦未回到同商品；本卡NT$25,599保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
+      "note": "2026-12-04 Costco好市多同EWW1243R7WC公開單品價NT$25,599（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h7b/h3c/346620867051550.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-12-kg-9-kg-UltimateCare-700-Washer-Dryer-EWW1243R7WC/p/152411",
-    "buyLabel": "Costco 好市多（原刊登／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "洗/乾容量：12kg / 9kg",
       "滾筒洗脫烘",
@@ -2128,13 +2128,13 @@
       "currency": "TWD",
       "amount": 19999,
       "converted": 19999,
-      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
-      "note": "2026-12-03 Costco好市多ES-FD13BT 原刊登重試回傳404／頁面不存在，官方/p/SKU入口亦未回到同商品；本卡NT$19,999保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 Costco好市多同ES-FD13BT公開單品價NT$19,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hfb/h3d/420197074894878.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/SHARP-13-kg8-kg-Front-Load-Washer-and-Dryer-Combo-ES-FD13BT/p/155140",
-    "buyLabel": "Costco 好市多（原刊登／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "洗/乾容量：13kg / 8kg",
       "滾筒式洗脫烘",
@@ -2229,13 +2229,13 @@
       "currency": "TWD",
       "amount": 18999,
       "converted": 18999,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 Costco好市多同EWW1123P5WC公開單品價NT$18,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
+      "note": "2026-12-04 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h62/h7f/332442479263774.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-11-kg-7-kg-Ultimate-Care-500-Washer-Dryer-EWW1123P5WC/p/151339",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "洗/乾容量：11kg / 7kg",
       "110V / 60Hz",
@@ -2652,12 +2652,12 @@
       "currency": "TWD",
       "amount": 39512,
       "converted": 39512,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$39,512保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同NA-SD10TB公開價NT$39,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900JXCDB",
     "specs": [
       "洗/乾容量：10.5kg / 6kg",
@@ -2759,12 +2759,12 @@
       "currency": "TWD",
       "amount": 85111,
       "converted": 85111,
-      "confidence": "2026-12-03 原購買頁HTTP403，金額保留先前參考價",
+      "confidence": "2026-12-04 同版本供貨條件已核對，金額保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$85,111保留為先前參考價，實際金額與交期請向原廠確認。"
+      "note": "2026-12-04 LG台灣WD-S22FHDB原頁主區86900、預購，明示將於2026年12月9日按購買次序發貨；不採套組99800與下方其他商品，保留85111先前參考價，未當現貨或史低。"
     },
     "channel": "tw",
-    "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
+    "buyLabel": "LG 台灣官方（預購／12月9日起出貨）",
     "buyUrl": "https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s22fhdb/",
     "specs": [
       "洗/乾容量：22kg / 15kg",
@@ -2980,13 +2980,13 @@
       "currency": "TWD",
       "amount": 50000,
       "converted": 50000,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡NT$50,000保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 Yahoo購物中心同WNC554A0TC公開價NT$50,000，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAID7A900IHEVX/000001_1776657918.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/BOSCH%E5%8D%9A%E4%B8%96-10-7%E5%85%AC%E6%96%A4%E9%AB%98%E6%95%88%E6%99%BA%E6%85%A7%E6%BB%BE%E7%AD%92%E6%B4%97%E8%84%AB%E7%83%98-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-220V%E6%8B%89%E9%9B%BB-WNC554A0TC-11546320.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "installation": {
       "status": "included_basic",
       "note": "Yahoo exact-model 頁標示含基本安裝與 220V 拉電；Bosch 當期活動的拉線範圍為 10m，超距、換配電、鑽孔、無電梯樓層與特殊進排水施工另計，須先確認單相 220V 接地迴路。"
@@ -3275,8 +3275,8 @@
       "amount": 34900,
       "converted": 34900,
       "basis": "retailer_current",
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$34,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 34900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",

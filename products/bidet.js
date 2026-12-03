@@ -17,15 +17,15 @@
     "name": "WASHLET 溫水洗淨便座",
     "price": {
       "currency": "TWD",
-      "amount": 9900,
-      "converted": 9900,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡NT$9,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 9111,
+      "converted": 9111,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同TCF8342TW S2公開價NT$9,111，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAL2NA900HYYVV/000001_1732173829.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAL2N-A900HYYVV",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "溫水洗淨",
       "溫熱無縫便座",
@@ -412,15 +412,15 @@
     "name": "S7 輕奢款 WASHLET 溫水洗淨便座",
     "price": {
       "currency": "TWD",
-      "amount": 23900,
-      "converted": 23900,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡NT$23,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 22911,
+      "converted": 22911,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同TCF47160GTW S7公開價NT$22,911，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JNQF2/000001_1783412715.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JNQF2",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "WASHLET",
       "電解除菌水",
@@ -513,8 +513,8 @@
       "currency": "TWD",
       "amount": 14300,
       "converted": 14300,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$14,300保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 14300保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6IA900JEWPS/000001_1765348841.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6I-A900JEWPS",
@@ -609,10 +609,10 @@
     "name": "S5 除菌溫水洗淨便座",
     "price": {
       "currency": "TWD",
-      "amount": 17900,
-      "converted": 17900,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-25 PChome 同TCF34461GTW S5公開價NT$17,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 17599,
+      "converted": 17599,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同TCF34461GTW S5公開價NT$17,599，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JVX5O/000001_1775638184.jpg",
@@ -647,16 +647,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 17900,
+      "amount": 17599,
       "currency": "TWD",
-      "converted": 17900,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAL6W-A900JVX5O",
-      "sourceTitle": "Lowcast 比價趨勢：PChome TOTO S5 除菌溫水洗淨便座 TCF34461GTW(電解除菌水/強力除臭/無線遙控/WASHLET/免治馬桶座)",
-      "evidenceSnippet": "Lowcast 同一 PChome SKU DMAL6W-A900JVX5O 的5天記錄（2026-11-20至2026-11-24）最低為 NT$17,900，11/24歷史點同額；當日原主頁同TCF34461GTW S5公開單件價17,900、可宅配及可用購買動作，API Qty 20。",
-      "sourceKind": "price_history",
+      "converted": 17599,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JVX5O",
+      "sourceTitle": "TOTO TCF34461GTW S5 原商品頁",
+      "evidenceSnippet": "2026-12-04 原商品主標題：S5 除菌溫水洗淨便座 TCF34461GTW(電解除菌水/強力除臭/無線遙控/WASHLET/免治馬桶座)；PChome DMAL6W-A900JVX5O 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 20；採公開價 NT$17,599。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-25",
-      "note": "僅為同型號同規格、同一PChome新品刊登5天可驗證記錄最低，非保證全網或上市以來最低；未扣個人券、點數、信用卡回饋、贈品或會員個人優惠。"
+      "checkedAt": "2026-12-04",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -710,8 +710,8 @@
       "currency": "TWD",
       "amount": 11300,
       "converted": 11300,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$11,300保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 11300保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JW0LW/000001_1775705407.jpg",
@@ -809,8 +809,8 @@
       "currency": "TWD",
       "amount": 34900,
       "converted": 34900,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$34,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 34900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6IA900JEKAD/000001_1783410655.jpg",
@@ -1104,8 +1104,8 @@
       "currency": "TWD",
       "amount": 15752,
       "converted": 15752,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$15,752保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15752保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900I0L73/000001_1729761324.jpg",
@@ -1207,8 +1207,8 @@
       "currency": "TWD",
       "amount": 13900,
       "converted": 13900,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/28 - 2026/12/30；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$13,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/29 - 2026/12/31；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 13900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JEEZE/000001_1776140283.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JEEZE",
@@ -1402,8 +1402,8 @@
       "currency": "TWD",
       "amount": 7088,
       "converted": 7088,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$7,088保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 7088保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0MA900G29JM/000001_1676948545.jpg",

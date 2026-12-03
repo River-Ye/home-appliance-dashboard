@@ -131,9 +131,9 @@
       "currency": "TWD",
       "amount": 26811,
       "converted": 26811,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$26,811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 26811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900J8NAE/000001_1775034251.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900J8NAE",
@@ -575,12 +575,12 @@
       "currency": "TWD",
       "amount": 37799,
       "converted": 37799,
-      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
-      "note": "2026-12-03 Costco好市多E523IR 原刊登重試回傳404／頁面不存在，官方/p/SKU入口亦未回到同商品；本卡NT$37,799保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 37799保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/ha6/h6b/81437973610526.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/LG-WiFi-Styler-Smart-Enabled-Steam-Closet-E523IR/p/133957",
-    "buyLabel": "Costco 好市多（原刊登／供貨待確認）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "容量：3 件吊掛衣物＋褲管護理",
       "護理技術：TrueSteam 蒸氣護理與 Moving Hanger 動態衣架",
@@ -682,11 +682,11 @@
     "name": "LG Styler Smart Steam Closet Mirror with HandySteamer",
     "price": {
       "currency": "USD",
-      "amount": 1999,
-      "converted": 65875,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-03 匯率換算",
+      "amount": 2199,
+      "converted": 72466,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-03 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-03 LG SC5GMR80H 原購買頁公開US$1,999，可下單；未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險，美國配送條件不等於台灣可送。"
+      "note": "2026-12-04 LG美國SC5GMR80H主區$2,199.00、Add to Cart、90210配送預估Dec8；配件與服務價不納入，沒有延用前日1999優惠。 未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險；美國配送條件不等於台灣可送。"
     },
     "image": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/80ff5e54-eada-4b61-a822-7b8e27555153/Styler-SC5GMR80H-gallery-01_5000x5000?io=transform:fill,width:1024",
     "buyUrl": "https://www.lg.com/us/washers-dryers/lg-sc5gmr80h-styler-steam-closet",

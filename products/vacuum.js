@@ -19,13 +19,13 @@
       "currency": "TWD",
       "amount": 21900,
       "converted": 21900,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
-      "note": "2026-11-30 賈維斯同Dyson V12 Detect Slim Fluffy SV46銀灰HEPA版公開NT$21,900，原主區可下單、同商品結構化報價為InStock新品；非可見的庫存數量保證，出貨前請向通路確認。台灣原廠公司貨、主機2年原廠授權保固；未扣個人券、點數、贈品或信用卡回饋。",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 Jarvis原商品2922 V12 Detect Slim Fluffy SV46主區21900與新增到購物車，保留原灰色HEPA標準配件版。 未扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900JVQDR/000001_1775552057.jpg",
     "buyUrl": "https://www.jarvis.com.tw/appliances/dyson/dyson-v12-detect-slim-fluffy-sv46/",
-    "buyLabel": "JARVIS 賈維斯（SV46銀灰HEPA版）",
+    "buyLabel": "Jarvis 家電購物",
     "specs": [
       "輕量無線",
       "雷射顯塵",
@@ -118,9 +118,9 @@
       "currency": "TWD",
       "amount": 17111,
       "converted": 17111,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$17,111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 17111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLX9W/000001_1744871467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLX9W",
@@ -216,8 +216,8 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$11,111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 11111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900JI8XJ/000001_1764582934.jpg",
@@ -509,8 +509,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$18,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900I2DSH/000001_1780465775.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-1900I2DSH",
@@ -994,8 +994,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$7,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 7990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUKMI/000001_1768459978.jpg",
@@ -1286,8 +1286,8 @@
       "currency": "TWD",
       "amount": 2912,
       "converted": 2912,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 Plus Minus Zero XJC-Y011 原購買頁公開NT$2,912，可下單；未扣個人券、點數或信用卡回饋。白色現貨，粉色無庫存，單機活動至12/13。",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 正負零台灣XJC-Y011原主區2912、原4990，12/1–12/13單機活動與白色可選、粉色無庫存及主加入購物車，未採下方其他吸塵器或耗材。 未扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900J8H81/000001_1757576197.jpg",
@@ -1384,8 +1384,8 @@
       "currency": "TWD",
       "amount": 3490,
       "converted": 3490,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$3,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900HA30V/000001_1709535798.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX3T-A900GYQP6",
@@ -2766,13 +2766,13 @@
       "currency": "TWD",
       "amount": 12499,
       "converted": 12499,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 Costco好市多同WD5M14A公開單品價NT$12,499（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
+      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 12499保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/Roborock_F25_ACE_Pro_ID.png?v=1766373303&width=600",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/Roborock-Floor-Scrubber-F25-ACE-Pro-WD5M14A/p/163011",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "installation": {
       "status": "not_stated",
       "note": "Costco所選頁明示含運、廠商原箱配送且不送離島，未列到府安裝；需自行依原廠說明放置充電座、注水並清潔污水箱。"
@@ -3236,12 +3236,12 @@
       "amount": 17111,
       "converted": 17111,
       "basis": "retailer_current",
-      "confidence": "2026-12-03 原商品版本與供貨條件已核對，金額保留先前參考價",
-      "note": "2026-12-03 石頭台灣原主標仍預購、預計11月中旬依序出貨，當日實際交期待確認；17112為預購價，即使JSONavailable=true亦不當現貨／史低，保留17111先前參考價。"
+      "confidence": "2026-12-04 同版本供貨條件已核對，金額保留先前參考價",
+      "note": "2026-12-04 原F25 Ultra Steam Gen2主標仍預購，主價17112，當日原頁預計1月下旬依訂單出貨，不能延用11月中交期；仍保留17111先前參考價，預購非現貨／史低，實際交期需向通路確認。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/F25_Ultra_Steam_Gen_2_1_1200x1200.png?v=1790784065",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2",
-    "buyLabel": "Roborock 石頭台灣官方（預購／交期待確認）",
+    "buyLabel": "Roborock 台灣官方（預購／1月下旬交期待確認）",
     "installation": {
       "status": "not_stated",
       "note": "需自行依說明書組裝及放置充電自清潔底座，官方未列到府安裝；需預留污水箱拆裝、清水補充及熱風排散空間。"
@@ -3425,10 +3425,10 @@
     "price": {
       "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 6159,
-      "converted": 6159,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 PChome 同F204公開價NT$6,159，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "amount": 6649,
+      "converted": 6649,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同F204公開價NT$6,649，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -3469,17 +3469,17 @@
     ],
     "releaseDate": "2026-08-28",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 6159,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-19",
-      "note": "PChome 前期 11/14–11/16 同額促銷以及飛比索引的 NT$6,511，均缺當日原始可購與交易條件。小米雙 11 NT$6,711 要先付訂金再付尾款，當期供貨及交易未另證。本輪 NT$6,565 列作現價，等待獨立歷史記錄。"
+      "converted": 6159,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAXAZ-A900KCKGP",
+      "sourceTitle": "Lowcast 比價趨勢：PChome 米家無線吸塵器 4 Pro F204",
+      "evidenceSnippet": "2026-12-04 重取同PChome SKU DMAXAZ-A900KCKGP，71天價格記錄最低NT$6,159，2026-12-03日點同額；12/03原頁公開單件主價、可用購買按鈕、倉庫出貨與宅配及API Qty 20互證。12/03原頁單機無線吸塵器4 Pro、280AW與隨附配件，非旁列4或4 C；小米台灣官方規格當日明示同名型號F204。主區任選1件88折6,159。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-04",
+      "note": "同型號同規格新品、同一PChome SKU可驗證記錄最低。來源摘要明示71天；初始30日視窗有27筆日期（2026-11-05至2026-12-03），部分日期可能缺記錄。不保證全網或上市以來最低，不扣個人券、會員個人化折扣、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3626,8 +3626,8 @@
       "amount": 11999,
       "converted": 11999,
       "basis": "retailer_current",
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 原Costco同型號刊登無法重現，已改用Roborock 石頭台灣官方同H9A4A新品頁公開NT$11,999，主購買動作啟用，且同源當日JSON唯一variant 62915442737523／SKU H9A4A同價available=true；不採配件、其他型號、會員券、點數或回饋。原廠一年保固，下單後預計7個工作天出貨，實際交期依通路；寵物清潔套組另購。"
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 石頭台灣H60 Hub Plus原主區11999、主加入購物車；下單後預計7個工作天出貨，原廠一年保固，不扣首單500或LINE100優惠。 未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",

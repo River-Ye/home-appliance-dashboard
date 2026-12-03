@@ -121,11 +121,11 @@
     "name": "D01-SL-DX 電動升降桌 120x80",
     "price": {
       "currency": "TWD",
-      "amount": 15990,
-      "converted": 15990,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 15190,
+      "converted": 15190,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-25 PChome 同D01-SL-DX 120x80公開價NT$15,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-04 PChome 同D01-SL-DX 120x80公開價NT$15,190，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900I9XVY/000001_1773043590.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900I9XVY",
@@ -221,11 +221,11 @@
     "name": "D01-SL-DX 電動升降桌 150x80",
     "price": {
       "currency": "TWD",
-      "amount": 16790,
-      "converted": 16790,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 15950,
+      "converted": 15950,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-25 PChome 同D01-SL-DX 150x80公開價NT$16,790，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-04 PChome 同D01-SL-DX 150x80公開價NT$15,950，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900HUG3C/000001_1773043903.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900HUG3C",
@@ -321,11 +321,11 @@
     "name": "D01-SL-DX 電動升降桌 160x80",
     "price": {
       "currency": "TWD",
-      "amount": 17290,
-      "converted": 17290,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 16425,
+      "converted": 16425,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-25 PChome 同D01-SL-DX 160x80公開價NT$17,290，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-04 PChome 同D01-SL-DX 160x80公開價NT$16,425，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900ITV12/000001_1773043461.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900ITV12",
@@ -421,11 +421,11 @@
     "name": "D01-SL-DX 電動升降桌 180x80",
     "price": {
       "currency": "TWD",
-      "amount": 17990,
-      "converted": 17990,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 17090,
+      "converted": 17090,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-25 PChome 同D01-SL-DX 180x80公開價NT$17,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-04 PChome 同D01-SL-DX 180x80公開價NT$17,090，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900HUGSO/000001_1773043706.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900HUGSO",
@@ -723,8 +723,8 @@
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$8,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15SP/000001_1779286467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15SP",
@@ -822,8 +822,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/10 - 2026/12/14；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$9,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/11 - 2026/12/15；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 9490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
@@ -920,11 +920,11 @@
     "name": "ROYAL MOSSA 150 加大電動升降桌",
     "price": {
       "currency": "TWD",
-      "amount": 10990,
-      "converted": 10990,
-      "confidence": "PChome 2026-11-13 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "amount": 10440,
+      "converted": 10440,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-13 PChome 原 SKU 公開價 NT$10990，API Qty 2。未扣會員券、點數或信用卡回饋，配送及安裝依原頁。"
+      "note": "2026-12-04 PChome 同ROYAL MOSSA 150公開價NT$10,440，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900HZWA5/000001_1783085629.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HZWA5",
@@ -959,16 +959,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 10660,
+      "amount": 10440,
       "currency": "TWD",
-      "converted": 10660,
+      "converted": 10440,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HZWA5",
-      "sourceTitle": "PChome 24h 購物：【COUGAR 美洲獅】ROYAL MOSSA 150 加大電動升降桌 白色",
-      "evidenceSnippet": "PChome 24h 購物於 2026-11-12 顯示同型號可信新品公開價 NT$10,660，低於既有史低 NT$10,990。",
+      "sourceTitle": "COUGAR ROYAL MOSSA 150 原商品頁",
+      "evidenceSnippet": "2026-12-04 原商品主標題：ROYAL MOSSA 150 加大電動升降桌 白色；PChome DCBB6O-A900HZWA5 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 2；採公開價 NT$10,440。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-12",
-      "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "checkedAt": "2026-12-04",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1020,10 +1020,10 @@
     "name": "E-Ares 120 RGB 電動升降桌",
     "price": {
       "currency": "TWD",
-      "amount": 12990,
-      "converted": 12990,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "PChome 新商品編號 DCBB6O-A900KKHI5 原頁明示「E-Ares 120 RGB 電動升降桌 電競桌 電腦桌」，網路價 12990元，可加入購物車，API 庫存 3。金額未扣會員券、點數或信用卡回饋。",
+      "amount": 12340,
+      "converted": 12340,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同E-Ares 120 RGB公開價NT$12,340，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900JPZTQ/000001_1774958562.jpg",
@@ -1059,16 +1059,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 12990,
+      "amount": 12340,
       "currency": "TWD",
-      "converted": 12990,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBB6O-A900KKHI5",
-      "sourceTitle": "Lowcast 比價趨勢：PChome COUGAR 美洲獅 E-Ares 120 RGB 電動升降桌 電競桌 電腦桌",
-      "evidenceSnippet": "Lowcast 同一刊登 DCBB6O-A900KKHI5 於 2026-11-15 收盤價為 NT$12,990。當日 PChome 同 SKU 公開價格同值，API Qty 3。",
-      "sourceKind": "price_history",
+      "converted": 12340,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900KKHI5",
+      "sourceTitle": "COUGAR E-Ares 120 RGB 原商品頁",
+      "evidenceSnippet": "2026-12-04 原商品主標題：E-Ares 120 RGB 電動升降桌 電競桌 電腦桌；PChome DCBB6O-A900KKHI5 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 2；採公開價 NT$12,340。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-16",
-      "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-04",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1120,11 +1120,11 @@
     "name": "E-GRAV 160 雙馬達電動升降桌",
     "price": {
       "currency": "TWD",
-      "amount": 14990,
-      "converted": 14990,
-      "confidence": "PChome 2026-11-13 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "amount": 14240,
+      "converted": 14240,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-13 PChome 原 SKU 公開價 NT$14990，API Qty 3。未扣會員券、點數或信用卡回饋，配送及安裝依原頁。"
+      "note": "2026-12-04 PChome 同E-GRAV 160公開價NT$14,240，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900JHYFV/000001_1764230649.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYFV",
@@ -1159,16 +1159,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 14990,
+      "amount": 14240,
       "currency": "TWD",
-      "converted": 14990,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBB6O-A900JHYFV",
-      "sourceTitle": "Lowcast 比價趨勢：PChome COUGAR 美洲獅 E-GRAV 160 雙馬達電動升降桌 電競桌 電腦桌",
-      "evidenceSnippet": "Lowcast 同刊登 DCBB6O-A900JHYFV 逐日價格於 2026-11-13 收在 NT$14,990。同日 PChome 同 SKU 原商品公開價格相同，API Qty 3。",
-      "sourceKind": "price_history",
+      "converted": 14240,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYFV",
+      "sourceTitle": "COUGAR E-GRAV 160 原商品頁",
+      "evidenceSnippet": "2026-12-04 原商品主標題：E-GRAV 160 雙馬達電動升降桌 電競桌 電腦桌；PChome DCBB6O-A900JHYFV 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 3；採公開價 NT$14,240。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-04",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1222,8 +1222,8 @@
       "currency": "TWD",
       "amount": 13491,
       "converted": 13491,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$13,491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 13491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCBEMA900GJUOI/000001_1691116279.png",
@@ -1322,8 +1322,8 @@
       "currency": "TWD",
       "amount": 13491,
       "converted": 13491,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$13,491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 13491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEDD8CA900FK2JV/000001_1663900736.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEDD8C-A900FK2JV",
@@ -1419,11 +1419,11 @@
     "name": "E-GRAV 180 雙馬達電動升降桌",
     "price": {
       "currency": "TWD",
-      "amount": 15990,
-      "converted": 15990,
-      "confidence": "PChome 2026-11-13 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "amount": 15190,
+      "converted": 15190,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-13 PChome 原 SKU 公開價 NT$15990，API Qty 3。未扣會員券、點數或信用卡回饋，配送及安裝依原頁。"
+      "note": "2026-12-04 PChome 同E-GRAV 180公開價NT$15,190，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900JHYGC/000001_1764230983.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYGC",
@@ -1458,16 +1458,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 15990,
+      "amount": 15190,
       "currency": "TWD",
-      "converted": 15990,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBB6O-A900JHYGC",
-      "sourceTitle": "Lowcast 比價趨勢：PChome COUGAR 美洲獅 E-GRAV 180 雙馬達電動升降桌 電競桌 電腦桌",
-      "evidenceSnippet": "Lowcast 同刊登 DCBB6O-A900JHYGC 逐日價格於 2026-11-14 收在 NT$15,990。同日 PChome 同 SKU 原商品公開價格相同，API Qty 3。",
-      "sourceKind": "price_history",
+      "converted": 15190,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYGC",
+      "sourceTitle": "COUGAR E-GRAV 180 原商品頁",
+      "evidenceSnippet": "2026-12-04 原商品主標題：E-GRAV 180 雙馬達電動升降桌 電競桌 電腦桌；PChome DCBB6O-A900JHYGC 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 3；採公開價 NT$15,190。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-04",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1616,10 +1616,10 @@
     "name": "柚木色電動升降桌",
     "price": {
       "currency": "TWD",
-      "amount": 6201,
-      "converted": 6201,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同人體工學電動升降桌公開價NT$6,201，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "amount": 5890,
+      "converted": 5890,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同人體工學電動升降桌公開價NT$5,890，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEBHCTA900BW2X6/000001_1634603420.jpg",
@@ -1654,16 +1654,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 6201,
+      "amount": 5890,
       "currency": "TWD",
-      "converted": 6201,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DEBHCT-A900BW2X6",
-      "sourceTitle": "Lowcast 比價趨勢：PChome 美國Kraftdale 人體工學電動升降桌-柚木色",
-      "evidenceSnippet": "Lowcast 同一 PChome SKU DEBHCT-A900BW2X6 的 64 天價格記錄最低為 NT$6,201，2026-11-23 歷史點同額；當日原頁同款主商品公開價、可購動作及配送可重現，API Qty 17。",
-      "sourceKind": "price_history",
+      "converted": 5890,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEBHCT-A900BW2X6",
+      "sourceTitle": "Kraftdale 人體工學電動升降桌 原商品頁",
+      "evidenceSnippet": "2026-12-04 原商品主標題：人體工學電動升降桌-柚木色；PChome DEBHCT-A900BW2X6 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 17；採公開價 NT$5,890。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-24",
-      "note": "同型號同規格新品、同一PChome SKU過往公開單件價，未扣個人券、點數、刷卡回饋或贈品；屬可驗證記錄最低，非保證全網或上市以來最低。"
+      "checkedAt": "2026-12-04",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1715,11 +1715,11 @@
     "name": "電競電動升降桌",
     "price": {
       "currency": "TWD",
-      "amount": 10990,
-      "converted": 10990,
-      "confidence": "PChome 2026-11-13 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "amount": 10440,
+      "converted": 10440,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-13 PChome 原 SKU 公開價 NT$10990，API Qty 2。未扣會員券、點數或信用卡回饋，配送及安裝依原頁。"
+      "note": "2026-12-04 PChome 同E-STAR 140公開價NT$10,440，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900HSVT2/000001_1782822944.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HSVT2",
@@ -1753,16 +1753,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 10990,
+      "amount": 10440,
       "currency": "TWD",
-      "converted": 10990,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBB6O-A900HSVT2",
-      "sourceTitle": "Lowcast 比價趨勢：PChome COUGAR 美洲獅 E-STAR 140 電動升降桌 電競桌 電腦桌 黑色",
-      "evidenceSnippet": "Lowcast 同刊登 DCBB6O-A900HSVT2 逐日價格於 2026-11-14 收在 NT$10,990。同日 PChome 同 SKU 原商品公開價格相同，API Qty 2。",
-      "sourceKind": "price_history",
+      "converted": 10440,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HSVT2",
+      "sourceTitle": "COUGAR E-STAR 140 原商品頁",
+      "evidenceSnippet": "2026-12-04 原商品主標題：E-STAR 140 電動升降桌 電競桌 電腦桌 黑色；PChome DCBB6O-A900HSVT2 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 2；採公開價 NT$10,440。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-04",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1816,8 +1816,8 @@
       "currency": "TWD",
       "amount": 6755,
       "converted": 6755,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$6,755，主購買按鈕可用。公開活動截至 2027-01-01T09:59:59+08:00。",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 Yahoo購物中心同一片式鴨嘴斜沿雙節USB電動記憶升降桌公開價NT$6,755，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-31T09:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900FRSK6/000001_1669107568.jpg",
@@ -1915,13 +1915,13 @@
       "currency": "TWD",
       "amount": 8999,
       "converted": 8999,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 Costco好市多同ET200公開單品價NT$8,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 8999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hc9/hb9/261465662193694.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Loctek-Adjustable-Desk-ET200-White/p/141578",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "桌面 120 x 60 公分",
       "升降範圍 71-121 公分",
@@ -2014,13 +2014,13 @@
       "currency": "TWD",
       "amount": 5299,
       "converted": 5299,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 Costco好市多同Dyback Lite 100x60公開單品價NT$5,299（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。原價6,699、公開單件折1,400後5,299，11/30–12/06每帳號每7日限5組，不需多件才能取得此單價。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 5299保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h73/h6d/345529950470174.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Backbone-Dyback-Lite-Adjustable-Desk-100-cm-X-60-cm/p/149174",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "100 x 60 公分",
       "升降 72-118 公分",
@@ -2115,12 +2115,12 @@
       "currency": "TWD",
       "amount": 5489,
       "converted": 5489,
-      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
-      "note": "2026-12-03 Costco好市多GET156E-14070 原同SKU主form明示缺貨／到貨通知，未採頁尾推薦商品的加入購物車；本卡NT$5,489保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 5489保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/h61/386020263100446.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015",
-    "buyLabel": "Costco 好市多（缺貨／到貨通知）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "140 x 70 公分",
       "升降 73.5-117 公分",
@@ -2744,8 +2744,8 @@
       "amount": 19990,
       "converted": 19990,
       "basis": "retailer_current",
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$19,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",

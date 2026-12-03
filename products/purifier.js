@@ -19,9 +19,9 @@
       "currency": "TWD",
       "amount": 4762,
       "converted": 4762,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同AP-1019C公開價NT$4,762，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同AP-1019C公開價NT$4,762，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3EA900AU9PA/000001_1782107657.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900AU9PA",
@@ -113,9 +113,9 @@
       "currency": "TWD",
       "amount": 8791,
       "converted": 8791,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同BlueMax 3450i公開價NT$8,791，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同BlueMax 3450i公開價NT$8,791，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I5SSZ/000001_1780654673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I5SSZ",
@@ -309,9 +309,9 @@
       "currency": "TWD",
       "amount": 7199,
       "converted": 7199,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同AC2936公開價NT$7,199，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同AC2936公開價NT$7,199，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900GH5RL/000001_1781800112.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900GH5RL",
@@ -410,8 +410,8 @@
       "currency": "TWD",
       "amount": 29800,
       "converted": 29800,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$29,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 29800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3EA900I6ITM/000001_1782876939.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900I6ITM",
@@ -507,9 +507,9 @@
       "currency": "TWD",
       "amount": 23751,
       "converted": 23751,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同ClassicPro CP9i公開價NT$23,751，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同ClassicPro CP9i公開價NT$23,751，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900IJCAP/000001_1780654528.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900IJCAP",
@@ -605,9 +605,9 @@
       "currency": "TWD",
       "amount": 17591,
       "converted": 17591,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同Blue Signature SP4i公開價NT$17,591，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同Blue Signature SP4i公開價NT$17,591，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900J9KNK/000001_1780654611.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J9KNK",
@@ -639,17 +639,17 @@
     ],
     "releaseDate": "2025-08-08",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 17591,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Blueair Blue Signature SP4i: 蝦皮商城 - Blueair | 恆隆行官方旗艦館 【Blueair】Blue Signature空氣清淨機SP4i前置濾網-六色可選(不含主機) 型號/規格不相符；LBJ Blueair Blue Signature SP4i: Momo富邦購物 【Blueair】Blue Signature空氣清淨機SP4i前置濾網(六色可選) 型號/規格不相符；LBJ Blueair Blue Signature SP4i: 蝦皮商城 - Blueair | 恆隆行官方旗艦館 【Blueair】Blue Signature空氣清淨機SP4i配件-蠟樹實木腳座(不含主機) 型號/規格不相符。"
+      "converted": 17591,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAUE4-A900J9KNK",
+      "sourceTitle": "Lowcast 比價趨勢：PChome Blueair Blue Signature SP4i 極夜藍(L)",
+      "evidenceSnippet": "2026-12-04 重取同PChome SKU DMAUE4-A900J9KNK，72天價格記錄最低NT$17,591，2026-12-03日點同額；12/03原頁公開單件主價、可用購買按鈕、倉庫出貨與宅配及API Qty 3互證。12/03原頁SP4i極夜藍(L)，同22–39坪版本，未採旁列晨曙灰15,831；主區公開任選1件88折17,591，無個人券或會員條件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-04",
+      "note": "同型號同規格新品、同一PChome SKU可驗證記錄最低。來源摘要明示72天；初始30日視窗有29筆日期（2026-11-05至2026-12-03），部分日期可能缺記錄。不保證全網或上市以來最低，不扣個人券、會員個人化折扣、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -703,9 +703,9 @@
       "currency": "TWD",
       "amount": 4391,
       "converted": 4391,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同BlueMax 3250i公開價NT$4,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同BlueMax 3250i公開價NT$4,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I7DJ1/000001_1780654701.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DJ1",
@@ -801,9 +801,9 @@
       "currency": "TWD",
       "amount": 7031,
       "converted": 7031,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同BlueMax 3350i公開價NT$7,031，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同BlueMax 3350i公開價NT$7,031，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I7DN1/000001_1780654653.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DN1",
@@ -899,9 +899,9 @@
       "currency": "TWD",
       "amount": 15831,
       "converted": 15831,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同ComfortPure T20i公開價NT$15,831，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同ComfortPure T20i公開價NT$15,831，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900J40NE/000001_1780654570.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J40NE",
@@ -1289,8 +1289,8 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$20,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 20900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900HTKRG/000001_1767758629.jpg",
@@ -1387,9 +1387,9 @@
       "currency": "TWD",
       "amount": 4491,
       "converted": 4491,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同MUJI AC0650公開價NT$4,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同MUJI AC0650公開價NT$4,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900GD1ZV/000001_1781800174.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900GD1ZV",
@@ -1583,8 +1583,8 @@
       "currency": "TWD",
       "amount": 11990,
       "converted": 11990,
-      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$11,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 11990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU5EA900JYG87/000001_1782872232.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU5E-A900JYG87",
@@ -1778,9 +1778,9 @@
       "currency": "TWD",
       "amount": 9891,
       "converted": 9891,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同AC3360/80公開價NT$9,891，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同AC3360/80公開價NT$9,891，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900J7SBO/000001_1781799851.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900J7SBO",
@@ -1874,11 +1874,11 @@
     "name": "PuriCare 超淨化大白空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 6912,
-      "converted": 6912,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 6512,
+      "converted": 6512,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同AS601HWG0公開價NT$6,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同AS601HWG0公開價NT$6,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-04T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0BA900GI0Q1/000001_1763349087.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU0B-A900GI0Q1",
@@ -1974,13 +1974,13 @@
       "currency": "TWD",
       "amount": 19999,
       "converted": 19999,
-      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 Costco好市多BP02 原同SKU主form明示缺貨／到貨通知，未採頁尾推薦商品的加入購物車；本卡NT$19,999保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
+      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 19999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h75/382511683305502.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Air-Purifiers-Filters-Accessories/Dyson-Purifier-BigQuiet-BP02-Filter-X-3-Pack/p/156487",
-    "buyLabel": "Costco 好市多（缺貨／到貨通知）",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "適用約 30 坪",
       "110V",
@@ -2177,9 +2177,9 @@
       "currency": "TWD",
       "amount": 7191,
       "converted": 7191,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同AC0921/84公開價NT$7,191，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同AC0921/84公開價NT$7,191，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAUFVA900JZR3M/000001_1785203322.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUFV-A900JZR3M",
@@ -2496,9 +2496,9 @@
       "currency": "TWD",
       "amount": 2737,
       "converted": 2737,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同HPA-100APTW公開價NT$2,737，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同HPA-100APTW公開價NT$2,737，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
