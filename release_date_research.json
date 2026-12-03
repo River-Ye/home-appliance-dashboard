@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-02T00:00:00+08:00",
-    "total": 1298,
+    "checkedAt": "2026-12-03T00:00:00+08:00",
+    "total": 1300,
     "researchedThisRun": 2,
-    "found": 378,
-    "missing": 920,
+    "found": 379,
+    "missing": 921,
     "byConfidence": {
       "official": 190,
-      "not_found": 917,
+      "not_found": 918,
       "retailer_explicit": 26,
       "credible_article": 52,
-      "high": 86,
+      "high": 87,
       "medium": 24,
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增/身份更正商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-02新增ZOWIE ZA13-EW及Panasonic NC-EA802上市查核，既有1296筆逐筆證據及實際日期保留。"
+    "scopeNote": "2026-12-03新增BPLDS12DM及90MP055F-BKTA30上市研究；既有1298筆逐筆證據與日期保留。"
   },
   "results": [
     {
@@ -40077,6 +40077,78 @@
           "url": "https://www.panasonic.com/tw/consumer/kitchen/coffee-maker/nc-ea802.html",
           "title": "Panasonic consumer候選路徑",
           "outcome": "本輪403，無可用上市日期證據。"
+        }
+      ]
+    },
+    {
+      "id": "fan-xiaomi-bplds12dm",
+      "category": "fan",
+      "brand": "Xiaomi",
+      "model": "BPLDS12DM",
+      "name": "米家智慧 DC 超薄電風扇 Pro（台灣公司貨）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-05-05",
+      "sourceUrl": "https://www.sogi.com.tw/articles/xiaomi/6268708",
+      "sourceTitle": "收納便利、支援Type-C供電！米家智慧DC超薄電風扇Pro台灣開賣",
+      "evidenceSnippet": "SOGI 2026-05-05報導明確寫出台灣「5月5日上午10點起於小米商城mi.com等通路開賣」，同頁完整產品名稱與台灣官方BPLDS12DM頁對齊；不是僅將文章發布日當上市日。",
+      "confidence": "high",
+      "sourceKind": "credible_media_release_report",
+      "checkedAt": "2026-12-03",
+      "reason": "先查台灣官方本型與母親節條款，條款只有促銷不當上市日；採可信媒體明確開賣句，海外日本4/23及認證日不套台灣。",
+      "query": "\"BPLDS12DM\" 台灣 上市 開賣",
+      "auditQueries": [
+        "\"BPLDS12DM\" 台灣 上市",
+        "\"米家智慧 DC 超薄電風扇 Pro\" 上市 台灣"
+      ],
+      "auditDisposition": "confirmed_explicit_release_date",
+      "checkedSources": [
+        {
+          "url": "https://www.mi.com/tw/product/mijia-smart-standing-fan-pro-slim/",
+          "title": "Xiaomi台灣本型頁",
+          "outcome": "產品與規格可核，未明列上市日期"
+        },
+        {
+          "url": "https://www.mi.com/tw/support/terms/mothers-day-2026/",
+          "title": "小米母親節活動條款",
+          "outcome": "促銷時間不當上市日期"
+        },
+        {
+          "url": "https://www.sogi.com.tw/articles/xiaomi/6268708",
+          "title": "SOGI台灣開賣報導",
+          "outcome": "正文明確5/5上午10點台灣開賣"
+        }
+      ]
+    },
+    {
+      "id": "keyboard-asus-rog-strix-morph-96-x-snow",
+      "category": "keyboard",
+      "brand": "ASUS",
+      "model": "90MP055F-BKTA30",
+      "name": "ROG Strix Morph 96 X Wireless（白色中文 ROG NX 雪軸 V2）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://rog.asus.com/tw/keyboards/keyboards/aura-rgb/rog-strix-morph-96-x-wireless/",
+      "sourceTitle": "ASUS ROG台灣Morph96X官方頁",
+      "evidenceSnippet": "本型官方功能與規格未明示台灣雪軸中文SKU實際上市／發售日。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-03",
+      "reason": "Gamescom發表、Mobile01開箱發布、台灣店家上架及日本BKUA30 12/4發售均不等於此台灣SKU上市。",
+      "query": "\"90MP055F-BKTA30\" 上市 發售",
+      "auditQueries": [
+        "\"90MP055F-BKTA30\" 上市 發售",
+        "\"ROG Strix Morph 96 X\" 台灣 上市"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://rog.asus.com/tw/keyboards/keyboards/aura-rgb/rog-strix-morph-96-x-wireless/",
+          "title": "ASUS台灣官方",
+          "outcome": "本型規格可核，沒有台灣SKU上市日。"
+        },
+        {
+          "url": "https://www.eclife.com.tw/keyboard/moreinfo_214830.htm",
+          "title": "良興同雪軸中文新品",
+          "outcome": "當期可購不代表上市日。"
         }
       ]
     }

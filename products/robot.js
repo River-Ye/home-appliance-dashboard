@@ -116,9 +116,9 @@
       "currency": "TWD",
       "amount": 31261,
       "converted": 31261,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$31,261保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$31,261保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JNELR/000001_1769062030.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JNELR",
@@ -303,13 +303,13 @@
       "currency": "TWD",
       "amount": 29912,
       "converted": 29912,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同Saros 20公開價NT$29,912，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-03 PChome 同Saros 20公開價NT$29,912，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JMMCO/000001_1769061975.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JMMCO",
-    "buyLabel": "PChome（預購／交期待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "specs": [
       "36000Pa",
       "8.8cm 雙門檻越障",
@@ -598,8 +598,8 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原商品配送主區明示預購；新品預購中，到貨後依訂單順序依序發貨。保留先前參考價，不作為可購現價或史低。 本卡NT$24,700保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原商品配送主區明示預購；新品預購中，到貨後依訂單順序依序發貨。保留先前參考價，不作為可購現價或史低。 本卡NT$24,700保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JRDAS/000001_1771917633.jpg",
@@ -893,8 +893,8 @@
       "currency": "TWD",
       "amount": 14999,
       "converted": 14999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$14,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$14,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900IDIPA/000001_1763087835.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900IDIPA",
@@ -990,8 +990,8 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$12,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$12,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J0KF3/000001_1765762606.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900J0KF3",
@@ -1087,8 +1087,8 @@
       "currency": "TWD",
       "amount": 31911,
       "converted": 31911,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$31,911保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$31,911保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL3EA900JZ3SP/000001_1780033309.jpg",
@@ -1185,8 +1185,8 @@
       "currency": "TWD",
       "amount": 9811,
       "converted": 9811,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$9,811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$9,811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL3EA900JY4G0/000001_1780033612.jpg",
@@ -1380,8 +1380,8 @@
     "price": {
       "currency": "EUR",
       "amount": 999,
-      "converted": 35754,
-      "confidence": "2026-11-04 下午人工核對同型號原商品頁公開報價；供貨、優惠與交期見註記。；ExchangeRate-API 2026-12-02 匯率換算",
+      "converted": 35710,
+      "confidence": "2026-11-04 下午人工核對同型號原商品頁公開報價；供貨、優惠與交期見註記。；ExchangeRate-API 2026-12-03 匯率換算",
       "note": "2026-11-04 下午覆核：原生Narwal德國URL variant52366680523028選中Schwarz Basisstation及Standardpaket；主價999EUR、劃線1299EUR，In den Warenkorb可用、2–5Tage Lieferzeit。與上午所選缺貨不同，仍未保證台灣寄送。未含國際運費、進口稅、電壓/插頭與台灣保固風險。",
       "basis": "retailer_current"
     },
@@ -1478,8 +1478,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18153,
-      "confidence": "Geekbuying 2026-07-21 來源價；ExchangeRate-API 2026-12-02 匯率換算"
+      "converted": 18180,
+      "confidence": "Geekbuying 2026-07-21 來源價；ExchangeRate-API 2026-12-03 匯率換算"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
     "buyUrl": "https://www.geekbuying.com/item/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438.html",
@@ -1674,8 +1674,8 @@
       "currency": "TWD",
       "amount": 13480,
       "converted": 13480,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$13,480保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$13,480保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900ITF7U/000001_1782802931.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900ITF7U",
@@ -1860,8 +1860,8 @@
       "currency": "TWD",
       "amount": 12780,
       "converted": 12780,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$12,780保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$12,780保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900J02LR/000001_1782803287.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900J02LR",
@@ -2447,8 +2447,8 @@
       "currency": "TWD",
       "amount": 13290,
       "converted": 13290,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$13,290保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$13,290保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUC17/000001_1778123320.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM2Z-A900IUC17",
@@ -2544,8 +2544,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$9,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$9,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUC1E/000001_1768835646.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM2Z-A900IUC1E",
@@ -2640,8 +2640,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18097,
-      "confidence": "2026-11-02 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。；ExchangeRate-API 2026-12-02 匯率換算",
+      "converted": 18124,
+      "confidence": "2026-11-02 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。；ExchangeRate-API 2026-12-03 匯率換算",
       "basis": "retailer_current",
       "note": "2026-11-04 Shark美國所選黑色RV2820ZE當日原variationAPI549.99USD，available/readyToOrder均true、inStockDate為2026-11-26，交期待確認；不混白色缺貨SKU，不稱即時現貨。未含國際運費、進口稅、電壓/插頭與台灣保固風險。"
     },
@@ -2838,8 +2838,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13161,
-      "confidence": "Costco US 2026-07-21 最後可驗證價；2026-08-15 exact-model 頁顯示 Unavailable；ExchangeRate-API 2026-12-02 匯率換算",
+      "converted": 13181,
+      "confidence": "Costco US 2026-07-21 最後可驗證價；2026-08-15 exact-model 頁顯示 Unavailable；ExchangeRate-API 2026-12-03 匯率換算",
       "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。 2026-11-01 原Costco美國QXRevo頁HTTP404，現貨與現價未確認；保留USD399.99舊參考價，含海外運稅、電力與台灣保固風險，不能推定原廠整型停產。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
@@ -2923,8 +2923,8 @@
       "currency": "TWD",
       "amount": 21911,
       "converted": 21911,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$21,911保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$21,911保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/5A801ABE6A-SP-22823743.jpg",
@@ -3135,8 +3135,8 @@
       "currency": "TWD",
       "amount": 24999,
       "converted": 24999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$24,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$24,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JS61Y/000001_1772592930.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JS61Y",
@@ -3343,9 +3343,9 @@
       "currency": "TWD",
       "amount": 17800,
       "converted": 17800,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$17,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$17,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0PA900IW7Y7/yt000001_1749100214.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0P-A900IW7Y7",
@@ -3674,9 +3674,9 @@
       "currency": "TWD",
       "amount": 16900,
       "converted": 16900,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$16,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$16,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3783,9 +3783,9 @@
       "currency": "TWD",
       "amount": 14999,
       "converted": 14999,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同PV32GL公開價NT$14,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-03 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$14,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3793,7 +3793,7 @@
     },
     "image": "https://i02.appmifile.com/518_operatorx_operatorx_xm/01/06/2026/2f6dd7e2204db8a3e0090a511888fff7.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL53-A900KAFM1",
-    "buyLabel": "PChome 24h exact-model 新品",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "吸力：30,000Pa；主動活水滾筒拖布",
       "AI 避障可辨識 220 種以上物體；機身高度 9cm",
@@ -3875,9 +3875,9 @@
       "currency": "TWD",
       "amount": 18999,
       "converted": 18999,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同PV21GL公開價NT$18,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-03 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$18,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3885,7 +3885,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBL53A900KAFL2/000001_1786094362.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL53-A900KAFL2",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "吸力：30,000Pa；主動活水滾筒拖布",
       "AI 可辨識 47 種污漬與 280 種以上障礙物，支援污漬複拖與遠端鏡頭",

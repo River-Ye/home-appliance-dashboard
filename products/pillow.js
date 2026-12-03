@@ -678,5 +678,20 @@
   }
 
 
+  {
+    const product = products.find(({ id }) => id === "pillow-emma-black-diamond");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 3199,
+        "converted": 3199,
+        "basis": "retailer_current",
+        "confidence": "2026-12-03 原商品版本與供貨條件已核對，金額保留先前參考價",
+        "note": "2026-12-03 Emma原主商品仍為40×70cm數量2、買一送一總價5599；2799.5僅雙入平均價，不是單入可買價。保留單顆3199先前參考，單入價格／供貨待確認。"
+      },
+      "buyLabel": "Emma 台灣官方（原頁雙入，單入價待確認）"
+    });
+  }
+
   dashboard.registerProducts("pillow", products);
 })();

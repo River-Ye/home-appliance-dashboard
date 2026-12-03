@@ -22,8 +22,8 @@
       "amount": 499,
       "converted": 499,
       "basis": "retailer_current",
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-21 Logitech 台灣官方商城玫瑰粉 956-000045 公開價NT$499，可下單；官店滿NT$2,000免運，實際運費依結帳。未扣會員券、點數或信用卡回饋。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同DESK MAT - Studio Series／SKU 956-000045（玫瑰粉）主商品區公開NT$499與主加入購物車可用；當日同源JSON同variant 40018406735895同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -31,7 +31,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/desk-mat-709232.jpg?v=1752142078&width=1220",
     "buyUrl": "https://store.logitech.tw/collections/%E6%BB%91%E9%BC%A0%E5%A2%8A%E5%92%8C%E6%A1%8C%E5%A2%8A/products/deskmat",
-    "buyLabel": "Logitech 台灣官方商城（玫瑰粉）",
+    "buyLabel": "羅技台灣旗艦店（956-000045）",
     "specs": [
       "類型：布面滑鼠墊；DESK MAT - Studio Series 956-000045",
       "表面材質：100% 回收聚酯纖維表面與內層（占整品重量16%）",
@@ -119,7 +119,8 @@
       "amount": 999,
       "converted": 999,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome 原頁核對所選台灣 SKU 的新品公開售價；不扣會員、信用卡、點數或加購優惠。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同G740／SKU 943-000809（既有單一版本）主商品區公開NT$999與主加入購物車可用；當日同源JSON同variant 40438095511575同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -127,7 +128,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g740-565556.jpg?v=1729180675&width=1220",
     "buyUrl": "https://store.logitech.tw/products/g740",
-    "buyLabel": "Logitech 台灣官方商城",
+    "buyLabel": "羅技台灣旗艦店（943-000809）",
     "specs": [
       "類型：布面滑鼠墊；G740 943-000809",
       "表面材質：布面",
@@ -215,8 +216,8 @@
       "amount": 1190,
       "converted": 1190,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 Chrome核對官方所選SKU單件公開主價與可購控制項，不扣會員券、信用卡、點數或其他版本優惠。",
-      "note": "Chrome主商品G840超大型布面遊戲滑鼠墊明示943-000781與1190元、加入購物車；精確黑色900×400×3mm，同價改連可核完整料號的官方來源。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同G840／SKU 943-000781（既有單一版本）主商品區公開NT$1,190與主加入購物車可用；當日同源JSON同variant 40438095970327同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -224,7 +225,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g840-455396.jpg?v=1729180679&width=1220",
     "buyUrl": "https://store.logitech.tw/products/g840?variant=40438095970327",
-    "buyLabel": "Logi 台灣官方旗艦店",
+    "buyLabel": "羅技台灣旗艦店（943-000781）",
     "specs": [
       "類型：布面長桌墊；G840 XL 黑色 943-000781",
       "表面材質：布面",
@@ -312,7 +313,8 @@
       "amount": 599,
       "converted": 599,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome 原頁核對所選台灣新品版本公開售價；不扣會員、信用卡、點數或加購優惠。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同G440／SKU 943-000795（既有單一版本）主商品區公開NT$599與主加入購物車可用；當日同源JSON同variant 40018409062423同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -320,7 +322,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g440-631509.jpg?v=1729179198&width=1220",
     "buyUrl": "https://store.logitech.tw/collections/%E9%81%8A%E6%88%B2%E6%BB%91%E9%BC%A0%E5%A2%8A/products/g440",
-    "buyLabel": "Logitech 台灣官方商城",
+    "buyLabel": "羅技台灣旗艦店（943-000795）",
     "specs": [
       "類型：硬質滑鼠墊；G440 943-000795",
       "表面材質：硬質塑料表面；聚苯乙烯核心（官方表面化學名稱有矛盾，不選用其中一種）",
@@ -504,16 +506,16 @@
       "amount": 199,
       "converted": 199,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome 原頁核對所選台灣新品版本公開售價；不扣會員、信用卡、點數或加購優惠。",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "confidence": "2026-12-03 同SKU版本售完，金額保留先前參考價",
+      "note": "2026-12-03 羅技台灣旗艦店同MOUSE PAD - Studio Series／SKU 956-000031（石墨黑）選定頁主區明示售完，同源當日JSON同variant 40018416697367 available=false；其他顏色、推薦商品與不同版本可購均不採。本卡NT$199保留為先前參考價，補貨與同版本金額請向通路確認，不推定整型停產。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊，無固定配線或到府安裝；桌面空間與滑鼠感測相容性需自行確認。"
     },
     "image": "https://store.logitech.tw/cdn/shop/products/mouse-pad-988065.jpg?v=1729179550&width=1220",
-    "buyUrl": "https://store.logitech.tw/collections/%E6%BB%91%E9%BC%A0%E5%A2%8A%E5%92%8C%E6%A1%8C%E5%A2%8A/products/mousepad",
-    "buyLabel": "Logitech 台灣官方商城（來源待確認）",
+    "buyUrl": "https://store.logitech.tw/collections/%E6%BB%91%E9%BC%A0%E5%A2%8A%E5%92%8C%E6%A1%8C%E5%A2%8A/products/mousepad?variant=40018416697367",
+    "buyLabel": "羅技台灣旗艦店（同SKU售完）",
     "specs": [
       "類型：布面滑鼠墊；MOUSE PAD - Studio Series 956-000031",
       "表面材質：100% 回收聚酯纖維表面與內層（占整品重量13%）",
@@ -529,7 +531,7 @@
     ],
     "description": "200 × 230 mm小布墊和73 g重量適合小桌面與筆電辦公；價格低、帶縫邊，對不需要大幅度滑鼠行程的人較直接。這筆固定石墨黑956-000031。",
     "pros": [
-      "199元台灣官方新品",
+      "台灣官方石墨黑版本，當前供貨見價格註記",
       "73 g 小尺寸，便於放入工作包",
       "有防潑濺塗層與縫邊"
     ],
@@ -601,8 +603,8 @@
       "amount": 1190,
       "converted": 1190,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome 原頁核對所選台灣新品版本公開售價；不扣會員、信用卡、點數或加購優惠。",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同943-000735／SKU 943-000735（粉）主商品區公開NT$1,190與主加入購物車可用；當日同源JSON同variant 40304472784919同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -610,7 +612,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/product-233626.jpg?v=1729180193&width=1220",
     "buyUrl": "https://store.logitech.tw/products/largemousepad",
-    "buyLabel": "Logitech 台灣官方商城（來源待確認）",
+    "buyLabel": "羅技台灣旗艦店（943-000735）",
     "specs": [
       "類型：布面滑鼠墊；943-000735",
       "表面材質：布面",
@@ -890,7 +892,8 @@
       "amount": 399,
       "converted": 399,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome 原頁核對所選台灣SKU新品公開售價；不扣會員、點數與信用卡優惠。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同G240／SKU 943-000788（既有單一版本）主商品區公開NT$399與主加入購物車可用；當日同源JSON同variant 40018407751703同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -898,7 +901,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g240-855027.jpg?v=1729179111",
     "buyUrl": "https://store.logitech.tw/collections/%E9%81%8A%E6%88%B2%E6%BB%91%E9%BC%A0%E5%A2%8A/products/g240",
-    "buyLabel": "Logitech 台灣官方商城",
+    "buyLabel": "羅技台灣旗艦店（943-000788）",
     "specs": [
       "類型：布面滑鼠墊；G240 943-000788",
       "表面材質：布面",
@@ -986,8 +989,8 @@
       "amount": 330,
       "converted": 330,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$330保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$330保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1083,8 +1086,8 @@
       "amount": 3390,
       "converted": 3390,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$3,390保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$3,390保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1277,8 +1280,8 @@
       "amount": 899,
       "converted": 899,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1374,8 +1377,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1471,8 +1474,8 @@
       "amount": 690,
       "converted": 690,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1568,8 +1571,8 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$1,290保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$1,290保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1665,8 +1668,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1762,8 +1765,8 @@
       "amount": 1790,
       "converted": 1790,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1859,8 +1862,8 @@
       "amount": 3399,
       "converted": 3399,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$3,399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$3,399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1956,8 +1959,8 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$2,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$2,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2053,8 +2056,8 @@
       "amount": 247,
       "converted": 247,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$247保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$247保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2150,7 +2153,8 @@
       "amount": 99,
       "converted": 99,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome原頁核對所選版本新品公開售價；不扣會員、信用卡、點數或加購優惠。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 PChome 同MP-30公開價NT$99，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -2245,8 +2249,8 @@
       "currency": "TWD",
       "amount": 1039,
       "converted": 1039,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 PChome 同8X597AA公開價NT$1,039，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 PChome 同8X597AA公開價NT$1,039，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -2440,8 +2444,8 @@
       "amount": 999,
       "converted": 999,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2537,8 +2541,8 @@
       "amount": 1150,
       "converted": 1150,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$1,150保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$1,150保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2634,8 +2638,8 @@
       "amount": 1090,
       "converted": 1090,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 PChome 同G-SR-SE Rouge II公開價NT$1,090，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 PChome 同G-SR-SE Rouge II公開價NT$1,090，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -2731,8 +2735,8 @@
       "amount": 1088,
       "converted": 1088,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,088保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,088保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2829,8 +2833,8 @@
       "amount": 1390,
       "converted": 1390,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,390保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,390保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2926,8 +2930,8 @@
       "amount": 2290,
       "converted": 2290,
       "basis": "retailer_current",
-      "confidence": "2026-10-27 人工覆核同型號同版本公開價與銷售狀態；價格條件與保留參考價的原因見註記。",
-      "note": "2026-10-31 官店選定variant45539650568215、943-001617主商品2290元，可加入購物車；原可讀正文未見舊最快10/30預購日期，實際交期待確認。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同943-001617／SKU 943-001617（既有單一版本）主商品區公開NT$2,290與主加入購物車可用；當日同源JSON同variant 45539650568215同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2935,7 +2939,7 @@
     },
     "image": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-control-pdp/gallery/pro-x-control-mouse-pad-top-angle-gallery-1.png",
     "buyUrl": "https://store.logitech.tw/products/pro-x-control?variant=45539650568215",
-    "buyLabel": "Logitech（交期待確認）",
+    "buyLabel": "羅技台灣旗艦店（943-001617）",
     "specs": [
       "類型：布質控制向電競滑鼠墊，黑色943-001617；非POWERPLAY充電墊",
       "表面材質：精密針織布面",

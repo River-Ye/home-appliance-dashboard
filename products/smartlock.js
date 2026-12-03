@@ -648,8 +648,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-02",
-      "note": "2026-12-02 同SKU記錄最低NT$15,200；原日同額單件公開價與配送條件未完整取得，維持找不到可靠史低。"
+      "checkedAt": "2026-12-03",
+      "note": "2026-12-03 同SKU記錄最低NT$15,200；原日同額單件公開價與完整供貨條件未取得，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1095,9 +1095,9 @@
       "currency": "TWD",
       "amount": 20852,
       "converted": 20852,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡NT$20,852保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-03 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡NT$20,852保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JBQF3/000001_1782804231.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JBQF3",
@@ -2022,9 +2022,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40457,
+      "converted": 40529,
       "basis": "retailer_current",
-      "confidence": "EasyLock 香港 2026-08-28 exact-model 公開促銷價；ExchangeRate-API 2026-12-02 匯率換算",
+      "confidence": "EasyLock 香港 2026-08-28 exact-model 公開促銷價；ExchangeRate-API 2026-12-03 匯率換算",
       "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
     },
     "installation": {
@@ -2400,11 +2400,12 @@
       "currency": "TWD",
       "amount": 20999,
       "converted": 20999,
-      "confidence": "Costco 好市多 2026-07-11 頁面查核價"
+      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
+      "note": "2026-12-03 Costco好市多ML770 原刊登重試回傳404／頁面不存在，官方/p/SKU入口亦未回到同商品；本卡NT$20,999保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/haa/hba/448868338237470.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Home-Safety/dormakaba-ML770-Wi-Fi-6-in-1-Digital-Door-Lock/p/156131",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（原刊登／供貨待確認）",
     "specs": [
       "Wi-Fi APP",
       "指紋/卡片/密碼/鑰匙",
@@ -2893,8 +2894,8 @@
       "currency": "TWD",
       "amount": 10555,
       "converted": 10555,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$10,555保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$10,555保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I8ITU/000001_1753416985.jpg",
@@ -3380,8 +3381,8 @@
       "currency": "TWD",
       "amount": 36800,
       "converted": 36800,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$36,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$36,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2QWO/000001_1782963114.jpg",
@@ -3576,8 +3577,8 @@
       "currency": "TWD",
       "amount": 8990,
       "converted": 8990,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$8,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$8,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE36A900EXHPC/000001_1776403865.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE36-A900EXHPC",
@@ -3965,8 +3966,8 @@
       "currency": "TWD",
       "amount": 6165,
       "converted": 6165,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$6,165保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$6,165保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS3CA900HOV94/000001_1722063380.jpg",
@@ -4357,8 +4358,8 @@
       "currency": "TWD",
       "amount": 19890,
       "converted": 19890,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$19,890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$19,890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J5GYW/000001_1755762130.jpg",
@@ -4749,11 +4750,12 @@
       "currency": "TWD",
       "amount": 19095,
       "converted": 19095,
-      "confidence": "Costco 好市多 2026-07-11 頁面查核價"
+      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
+      "note": "2026-12-03 Costco好市多AS701 原刊登重試回傳404／頁面不存在，官方/p/SKU入口亦未回到同商品；本卡NT$19,095保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hba/he5/63028705919006.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Home-Safety/dormakaba-4-in-1-Digital-Door-Lock-AS701/p/128973",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（原刊登／供貨待確認）",
     "specs": [
       "四合一推拉式",
       "重量：約5.3公斤",
@@ -4848,12 +4850,12 @@
       "currency": "TWD",
       "amount": 21399,
       "converted": 21399,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$21,399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
+      "note": "2026-12-03 Costco好市多AS901 原刊登重試回傳404／頁面不存在，官方/p/SKU入口亦未回到同商品；本卡NT$21,399保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h4d/h33/118693275828254.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Home-Safety/dormakaba-AS901-4-in-1-Digital-Door-Lock/p/137465",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多（原刊登／供貨待確認）",
     "specs": [
       "四合一推拉式",
       "重量：3.5公斤",
@@ -5147,8 +5149,8 @@
       "amount": 33180,
       "converted": 33180,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 Philips DDL902-MFVP-11HWS 原購買頁公開NT$33,180，可下單；未扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 Philips DDL902-MFVP-11HWS 原購買頁公開NT$33,180，可下單；未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -5242,17 +5244,17 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 22000,
-      "converted": 22000,
+      "amount": 17121,
+      "converted": 17121,
       "basis": "retailer_current",
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-25 FIBRE台灣官方FB70K主區公開價NT$22,000，提供門厚、門向、顏色及加入購物車；11/1–11/22的NT$17,111優惠已結束。現頁未再明示22,000元含基本安裝，請先確認安裝總額與交期；未扣會員、信用卡或點數。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 FIBRE FB70K 原購買頁公開NT$17,121，可下單；未扣個人券、點數或信用卡回饋。門厚、門向及安裝費須先由原廠確認，主頁未明示含基本安裝。"
     },
     "installation": {
       "status": "not_stated",
-      "note": "2026-11-25官方FB70K主價22,000元，新主圖未明示含安裝；11/1–11/22的17,111元含安裝方案已結束。基本安裝是否含價、門厚套件、特殊鎖體、天地栓、既有孔位、補孔及門扇調整須先現勘報價；規格表與下單選單的門厚區間不同，仍需原廠確認。"
+      "note": "2026-12-03官方FB70K公開主價17,121元，主頁未明示含安裝；基本安裝是否含價、門厚套件、特殊鎖體、天地栓、既有孔位、補孔及門扇調整須先現勘報價；規格表與下單選單的門厚區間不同，仍需原廠確認。"
     },
-    "image": "https://www.fibrekey.com/images/pdt2/tw/0202611240824499499.webp",
+    "image": "https://www.fibrekey.com/images/pdt2/tw/0202612021643235239.webp",
     "buyUrl": "https://www.fibrekey.com/tw/ProductDetail/2/FB70K",
     "buyLabel": "FIBRE台灣官方商城（門型／安裝先確認）",
     "specs": [
@@ -5266,7 +5268,7 @@
       "面板：官方原序65×225×22mm，未自行補寬高深軸序；鋅合金與模內塑造面板",
       "保固：機械結構與塗裝3年、電子器件2年；安裝完成14日內至官方LINE登錄，未登錄依出貨日起算；電池誤用/漏液依除外條款",
       "維護：每半年檢查電池盒/電量，至少每年換電池；夜間、假日與偏遠地區出勤可能另收派工費，現場教學與保固外維修依條款",
-      "安裝費：2026-11-25官方主價22,000元；當期主圖未再明示含安裝，基本安裝是否含價及特殊鎖體、天地栓、補孔等加價須先現勘確認。"
+      "安裝費：當日官方主頁未明示基本安裝是否含價；特殊鎖體、天地栓、補孔等加價須先現勘確認。"
     ],
     "description": "FIBRE台灣官方仍公開可選購的FB70K樸實，採AA電池與把手一體指紋，適合希望維持傳統把手操作的家庭。它與在冊FB70X是不同官方型號；原PChome商品頁已改為K型，不能把X款的價格、負評或世代關係直接繼承。官方沒有明示FB70K取代FB70X或X停產。",
     "pros": [
@@ -5281,7 +5283,7 @@
       "官方沒有公開確切上市日與可信史低；新舊型號不能共用負評證據"
     ],
     "bestFor": "偏好把手指紋與AA電池、能先完成台灣原廠門型評估的家庭。",
-    "recommendation": "台灣官方把手式參考款；目前公開主價22,000元，含安裝範圍、門厚套件與特殊工程總額須先確認。保留FB70X的原參考資料，未據K款出現推定X停產。",
+    "recommendation": "台灣官方把手式參考款；含安裝範圍、門厚套件與特殊工程總額須先確認。保留FB70X的原參考資料，未據K款出現推定X停產。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "not_found",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "sourcePolicy": "本站共 21 類尺寸、13 類重量研究，尺寸涵蓋 電視、Soundbar、冷氣、洗衣機、烘衣機、洗烘衣機(多功能型)、電子衣櫥（衣物護理機）、床包、棉被、枕頭、冰箱、咖啡機、多功能氣炸烤箱／微波爐、洗碗機、熱水器、免治馬桶、網路交換器、螢幕燈、滑鼠、鍵盤、滑鼠墊。優先採 exact-model／相同版本的官方產品頁、官方規格表或官方 PDF，其次為可信新品通路。只採本體／機身／明確組件的尺寸與淨重，排除包裝、外箱尺寸與毛重；來源沒有明示軸序時不自行推定。既有家電與床包、棉被、枕頭維持 cm／kg，滑鼠、鍵盤與滑鼠墊使用 mm／g 並保留來源軸序。滑鼠墊厚度、床包可包覆高度另列；棉被的填充重量與整件淨重分開記錄。冷氣分列室內機與室外機，熱泵複合熱水器分列主機與儲槽。generatedAt 為最新證據批次日期，既有逐筆 checkedAt 與 weightCheckedAt 保留原查核日期，不表示重新查核。",
   "results": [
     {
@@ -11756,6 +11756,27 @@
       "weightConfidence": "high",
       "weightIsOfficialSource": true,
       "weightCheckedAt": "2026-12-02"
+    },
+    {
+      "id": "keyboard-asus-rog-strix-morph-96-x-snow",
+      "category": "keyboard",
+      "brand": "ASUS",
+      "model": "90MP055F-BKTA30",
+      "name": "ROG Strix Morph 96 X Wireless（白色中文 ROG NX 雪軸 V2）",
+      "dimension": "尺寸：查不到",
+      "sourceUrl": "https://rog.asus.com/tw/keyboards/keyboards/aura-rgb/rog-strix-morph-96-x-wireless/spec/",
+      "sourceTitle": "ASUS台灣Morph96X技術規格",
+      "evidenceSnippet": "本型列398 x134 x39mm，未標示三軸順序；PCPARTY同樣無軸序，不能自行標長寬高。X功能頁PBT與手托不同於規格頁黑色ABS欄位，保留限制。",
+      "confidence": "not_found",
+      "isOfficialSource": true,
+      "checkedAt": "2026-12-03",
+      "weight": "重量：本體 1125 g（不含線材）",
+      "weightSourceUrl": "https://rog.asus.com/tw/keyboards/keyboards/aura-rgb/rog-strix-morph-96-x-wireless/spec/",
+      "weightSourceTitle": "ASUS台灣Morph96X重量",
+      "weightEvidenceSnippet": "本型技術規格重量1125g（不含線材），台灣PCPARTY同值；未採包裝重量。",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true,
+      "weightCheckedAt": "2026-12-03"
     }
   ]
 }

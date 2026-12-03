@@ -723,8 +723,8 @@
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$8,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$8,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15SP/000001_1779286467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15SP",
@@ -822,8 +822,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/09 - 2026/12/11；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$9,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/10 - 2026/12/14；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$9,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
@@ -1222,8 +1222,8 @@
       "currency": "TWD",
       "amount": 13491,
       "converted": 13491,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$13,491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$13,491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCBEMA900GJUOI/000001_1691116279.png",
@@ -1322,8 +1322,8 @@
       "currency": "TWD",
       "amount": 13491,
       "converted": 13491,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$13,491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$13,491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEDD8CA900FK2JV/000001_1663900736.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEDD8C-A900FK2JV",
@@ -1915,12 +1915,13 @@
       "currency": "TWD",
       "amount": 8999,
       "converted": 8999,
-      "confidence": "Costco 好市多 2026-10-19 exact-model 公開結構化價格",
-      "note": "Costco 原 URL #141578 未呈現該 SKU 主商品與購買區，保留原參考價。品牌分類頁未見白色 #141578，Water3F 白色玻璃變體原始選項為無庫存。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 Costco好市多同ET200公開單品價NT$8,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hc9/hb9/261465662193694.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Loctek-Adjustable-Desk-ET200-White/p/141578",
-    "buyLabel": "Costco（原頁供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "桌面 120 x 60 公分",
       "升降範圍 71-121 公分",
@@ -2011,14 +2012,15 @@
     "name": "Dyback Lite 電動升降桌 100 x 60 公分",
     "price": {
       "currency": "TWD",
-      "amount": 6699,
-      "converted": 6699,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡NT$6,699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "amount": 5299,
+      "converted": 5299,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 Costco好市多同Dyback Lite 100x60公開單品價NT$5,299（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。原價6,699、公開單件折1,400後5,299，11/30–12/06每帳號每7日限5組，不需多件才能取得此單價。",
+      "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h73/h6d/345529950470174.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Backbone-Dyback-Lite-Adjustable-Desk-100-cm-X-60-cm/p/149174",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "100 x 60 公分",
       "升降 72-118 公分",
@@ -2113,12 +2115,12 @@
       "currency": "TWD",
       "amount": 5489,
       "converted": 5489,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡NT$5,489保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
+      "note": "2026-12-03 Costco好市多GET156E-14070 原同SKU主form明示缺貨／到貨通知，未採頁尾推薦商品的加入購物車；本卡NT$5,489保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/h61/386020263100446.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多（缺貨／到貨通知）",
     "specs": [
       "140 x 70 公分",
       "升降 73.5-117 公分",
@@ -2742,8 +2744,8 @@
       "amount": 19990,
       "converted": 19990,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$19,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$19,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",

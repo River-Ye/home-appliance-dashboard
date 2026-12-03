@@ -409,8 +409,8 @@
       "currency": "TWD",
       "amount": 5690,
       "converted": 5690,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$5,690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$5,690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ34A900HD2SP/000001_1767074559.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ34-A900HD2SP",
@@ -1094,8 +1094,8 @@
       "currency": "TWD",
       "amount": 15500,
       "converted": 15500,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$15,500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$15,500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900JBQP2/000001_1759892926.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4Y-A900JBQP2",
@@ -1189,11 +1189,11 @@
     "name": "18 公升一級能效 PuriCare 雙變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 17500,
-      "converted": 17500,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 17172,
+      "converted": 17172,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 Yahoo購物中心同DD181MWE0公開價NT$17,500，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-03 Yahoo購物中心同DD181MWE0公開價NT$17,172，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4NA900JCHFZ/000001_1783342859.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-PuriCare-18%E5%85%AC%E5%8D%87%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-%E7%99%BD%E8%89%B2-DD181MWE0-11971018.html",
@@ -1387,8 +1387,8 @@
       "currency": "TWD",
       "amount": 3790,
       "converted": 3790,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$3,790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$3,790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900I7NSN/000001_1767929673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900I7NSN",
@@ -2591,7 +2591,8 @@
       "amount": 12999,
       "converted": 12999,
       "basis": "retailer_current",
-      "confidence": "2026-09-07 台灣 Costco exact WDEE123HTW 商品158446公開價12,999元含運；主商品可加入購物車，JSON-LD為NewCondition/InStock。未扣貨物稅退稅、回饋或私人優惠。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 Costco好市多同WDEE123HTW公開單品價NT$12,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2884,11 +2885,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 9411,
-      "converted": 9411,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 10500,
+      "converted": 10500,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 Panasonic F-YV20QBH 原購買頁公開NT$9,411，可下單；未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-03 Panasonic F-YV20QBH 原購買頁公開NT$10,500，可下單；未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",

@@ -3702,10 +3702,10 @@
       "currency": "TWD",
       "amount": 58294,
       "converted": 58294,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-02 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$58,294保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-03 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$58,294保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -5195,8 +5195,8 @@
       "converted": 18990,
       "basis": "retailer_current",
       "scope": "single_unit",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$18,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$18,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -5290,12 +5290,12 @@
     "type": "gas",
     "price": {
       "currency": "TWD",
-      "amount": 25110,
-      "converted": 25110,
+      "amount": 22599,
+      "converted": 22599,
       "basis": "retailer_current",
       "scope": "single_unit",
-      "confidence": "2026-11-18 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "PChome DPAL1N-A900KIFI0 原商品主區公開價 NT$25,110，購買按鈕可用，API Qty 20。會員券、點數與卡回饋未計入。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 PChome 同DH1693H公開價NT$22,599，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",

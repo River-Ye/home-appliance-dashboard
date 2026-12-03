@@ -65,8 +65,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-02",
-      "note": "2026-12-02 同SKU記錄最低NT$49,911；18個完整原日批次仍無同額單件公開價與完整配送條件互證，不以較高已存證價當史低。"
+      "checkedAt": "2026-12-03",
+      "note": "2026-12-03 同SKU記錄最低NT$49,911；19個完整原日批次仍無同額單件公開價及完整供貨條件互證，不以較高已存證價作史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -221,8 +221,8 @@
       "currency": "TWD",
       "amount": 53910,
       "converted": 53910,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$53,910保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$53,910保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADFNA900K7VQ8/000001_1784011502.jpg",
@@ -326,9 +326,9 @@
       "currency": "TWD",
       "amount": 74900,
       "converted": 74900,
-      "confidence": "2026-12-02 原購買頁HTTP403，金額保留先前參考價",
+      "confidence": "2026-12-03 原購買頁HTTP403，金額保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$74,900保留為先前參考價，實際金額與交期請向原廠確認。"
+      "note": "2026-12-03 LG台灣原商品頁兩次回傳HTTP403，當日公開價格與供貨無法重新確認；本卡NT$74,900保留為先前參考價，實際金額與交期請向原廠確認。"
     },
     "image": "https://i6.momoshop.com.tw/1781278602/goodsimg/TP000/9148/0000/554/TP00091480000554_L.webp",
     "buyUrl": "https://www.lg.com/tw/tv-soundbars/oled-evo/oled65c6pta/",
@@ -835,10 +835,10 @@
     "name": "BRAVIA 8 65 型 XR OLED 4K HDR Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 93900,
-      "converted": 93900,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 PChome 同Y-65XR80公開價NT$93,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 84510,
+      "converted": 84510,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 PChome 同Y-65XR80公開價NT$84,510，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD06A900HLBJO/000001_1776334113.jpg",
@@ -1043,8 +1043,8 @@
       "currency": "TWD",
       "amount": 79900,
       "converted": 79900,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/05 - 2026/12/08；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$79,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/06 - 2026/12/08；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$79,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADIKA900HJGF2/000001_1782900149.jpg",
@@ -1148,8 +1148,8 @@
       "currency": "TWD",
       "amount": 94900,
       "converted": 94900,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$94,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$94,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900IXJZG/000001_1772871053.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900IXJZG",
@@ -1347,8 +1347,8 @@
       "currency": "TWD",
       "amount": 30990,
       "converted": 30990,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；獨立結帳；本商品無法與其他商品合併結帳；預購；預計出貨日 2027/01/31 - 2027/02/02；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$30,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；獨立結帳；本商品無法與其他商品合併結帳；預購；預計出貨日 2027/02/01 - 2027/02/03；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$30,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K39X4/000001_1781238906.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K39X4",
@@ -1447,8 +1447,8 @@
       "currency": "TWD",
       "amount": 26999,
       "converted": 26999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$26,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$26,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADBU1900JC97W/000001_1761379704.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADBU-A900JMIS1",
@@ -1757,8 +1757,8 @@
       "currency": "TWD",
       "amount": 13999,
       "converted": 13999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$13,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$13,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADB2A900JGKQB/000001_1764820202.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADB2-A900JGKQB",
@@ -1962,8 +1962,8 @@
       "currency": "TWD",
       "amount": 14391,
       "converted": 14391,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$14,391保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$14,391保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
@@ -2063,8 +2063,8 @@
       "currency": "TWD",
       "amount": 21500,
       "converted": 21500,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/05 - 2026/12/08；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$21,500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/06 - 2026/12/08；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$21,500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD0WA900I9LNS/000001_1769648262.jpg",
@@ -2168,9 +2168,9 @@
       "currency": "TWD",
       "amount": 19710,
       "converted": 19710,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$19,710保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$19,710保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADW5A900JHKJS/000001_1763963052.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADW5-A900JHKJS",
@@ -2273,13 +2273,13 @@
       "currency": "TWD",
       "amount": 38299,
       "converted": 38299,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 Costco好市多同75Z670NT公開單品價NT$38,299（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "2026-12-03 Costco好市多同75Z670NT公開單品價NT$38,299（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hfe/ha8/438072160518174.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/Toshiba-Regza-75-inch-Full-Array-4K-QLED-144Hz-Smart-Monitor-75Z670NT/p/152535",
-    "buyLabel": "Costco 好市多（登入確認價格／先前參考價）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "尺寸：不含底座 寬 167.3 x 深 7.7 x 高 96.1 cm；含底座 寬 167.3 x 深 34.8 x 高 101.3 cm",
       "重量：不含底座 28 kg；含底座 28.7 kg",
@@ -2686,8 +2686,8 @@
       "currency": "TWD",
       "amount": 16999,
       "converted": 16999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$16,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$16,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADB2A900J8K60/000001_1757578880.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADB2-A900J8K60",
@@ -2790,8 +2790,8 @@
       "currency": "TWD",
       "amount": 18888,
       "converted": 18888,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$18,888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$18,888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADK9A900HY2CU/000001_1761921890.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADK9-A900HY2CU",
@@ -2894,8 +2894,8 @@
       "currency": "TWD",
       "amount": 25999,
       "converted": 25999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$25,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$25,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADIKA900JFCPA/000001_1762407157.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADIK-A900JFCPA",
@@ -2998,8 +2998,8 @@
       "currency": "TWD",
       "amount": 22999,
       "converted": 22999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$22,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$22,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADIKA900K0GIF/000001_1778751319.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADIK-A900K0GIF",
@@ -3416,9 +3416,9 @@
       "currency": "TWD",
       "amount": 42900,
       "converted": 42900,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$42,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$42,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -3924,8 +3924,9 @@
       "currency": "TWD",
       "amount": 33999,
       "converted": 33999,
-      "confidence": "Costco 台灣 2026-09-02 exact-model 主商品公開含運價，可加入購物車",
-      "basis": "retailer_current"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-03 Costco好市多同65U7Q公開單品價NT$33,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3933,7 +3934,7 @@
     },
     "image": "https://www.hisense.com.tw/wp-content/uploads/2025/08/65U7Q_3Y.jpeg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/Hisense-65-inch-4K-Mini-LED-QLED-Voice-Control-AI-Smart-Monitor-SolarCell-Remote-65U7Q/p/155012",
-    "buyLabel": "Costco 台灣現價（含運）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "尺寸：不含底座 寬 144.6 x 深 7.5 x 高 83.7 cm；含底座 寬 144.6 x 深 32.6 x 高 89.6 cm",
       "重量：不含底座 19.6 kg；含底座 20.7 kg",
@@ -4220,8 +4221,8 @@
       "amount": 164990,
       "converted": 164990,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$164,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$164,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -4422,8 +4423,8 @@
     "amount": 23999,
     "converted": 23999,
     "basis": "retailer_current",
-    "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
-    "note": "2026-11-30 Costco好市多同65M450RP公開單品價NT$23,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+    "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-03 Costco好市多同65M450RP公開單品價NT$23,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4515,8 +4516,8 @@
     "amount": 47999,
     "converted": 47999,
     "basis": "retailer_current",
-    "confidence": "2026-11-04 人工讀exact原頁主價格與主購買按鈕HTML，主CTA非disabled；不是schema或分類價格。",
-    "note": "好市多公開主價含運，購買需有效好市多會員；未扣黑鑽回饋或個人化折扣。"
+    "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-03 Costco好市多同75Z770ST公開單品價NT$47,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4524,7 +4525,7 @@
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hcb/h76/504582057230366.jpg",
   "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TOSHIBA-75-inch-4K-165Hz-QD-Mini-LED-VIDAA-Smart-Monitor-75Z770ST/p/162406",
-  "buyLabel": "Costco好市多（需有效會員）",
+  "buyLabel": "Costco 好市多",
   "specs": [
     "尺寸：不含底座 寬 166.8 x 深 7.4 x 高 97.4 cm；含底座 寬 166.8 x 深 35.9 x 高 100.4 cm",
     "重量：不含底座 29.5 kg；含底座 31 kg",
@@ -4609,8 +4610,8 @@
     "amount": 62999,
     "converted": 62999,
     "basis": "retailer_current",
-    "confidence": "2026-11-04 人工讀exact原頁主價格與主購買按鈕HTML，主CTA非disabled；不是schema或分類價格。",
-    "note": "好市多公開主價含運，購買需有效好市多會員；未扣黑鑽回饋或個人化折扣。"
+    "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-03 Costco好市多同75ZXSP公開單品價NT$62,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4618,7 +4619,7 @@
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/h04/hca/504582051495966.jpg",
   "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TOSHIBA-75-inch-4K-180Hz-RGB-Mini-LED-VIDAA-Smart-Monitor-75ZXSP/p/162404",
-  "buyLabel": "Costco好市多（需有效會員）",
+  "buyLabel": "Costco 好市多",
   "specs": [
     "尺寸：不含底座 寬 166.8 x 深 5.3 x 高 97.6 cm；含底座 寬 166.8 x 深 38.9 x 高 102.5 cm",
     "重量：不含底座 30.9 kg；含底座 32 kg",
@@ -4703,8 +4704,8 @@
     "amount": 33999,
     "converted": 33999,
     "basis": "retailer_current",
-    "confidence": "2026-11-04 人工讀exact原頁主價格與主購買按鈕HTML，主CTA非disabled；不是schema或分類價格。",
-    "note": "好市多公開主價含運，購買需有效好市多會員；未扣黑鑽回饋或個人化折扣。"
+    "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-03 Costco好市多同75M450RP公開單品價NT$33,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4712,7 +4713,7 @@
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hdf/hbc/504582065225758.jpg",
   "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TOSHIBA-75-inch-4K-QLED-VIDAA-Smart-Monitor-75M450RP/p/162408",
-  "buyLabel": "Costco好市多（需有效會員）",
+  "buyLabel": "Costco 好市多",
   "specs": [
     "尺寸：不含底座 寬 167.6 x 深 7.9 x 高 96.3 cm；含底座 寬 167.6 x 深 31.8 x 高 101.8 cm",
     "重量：不含底座 18.5 kg；含底座 18.7 kg",
@@ -4900,8 +4901,8 @@
     "amount": 39999,
     "converted": 39999,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-    "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$39,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
+    "note": "2026-12-03 Costco好市多65C7L 原頁只顯示網站錯誤／不完整內容，未能重現同SKU主商品價格及可購form；本卡NT$39,999保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
   },
   "installation": {
     "status": "included_basic",
@@ -4909,7 +4910,7 @@
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hd1/hea/490097896554526.jpg",
   "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-C7L-Premium-SQD-Mini-LED-Smart-Monitor-without-Tuner-Box-65C7L/p/161712",
-  "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+  "buyLabel": "Costco 好市多（原刊登／供貨待確認）",
   "specs": [
     "尺寸：不含底座 寬 144.4 x 深 5.6 x 高 83.2 cm；含底座 寬 144.4 x 深 36.9 x 高 86.9 cm",
     "重量：官頁／Costco整機淨重 19.9 kg；台灣說明書整機淨重 21.1 kg",

@@ -25,12 +25,12 @@
       "amount": 3490,
       "converted": 3490,
       "basis": "retailer_current",
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
-      "note": "2026-10-31 Logi網路旗艦店同型號／既有選定SKU主購買區Sale公開價3490元，可加車；保留原有語言／軸體／顏色所選版本，不採刪除原價或其他型號價格。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同G502 X LIGHTSPEED／SKU 910-006226（白）主商品區公開NT$3,490與主加入購物車可用；當日同源JSON同variant 40325534384151同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g502-x-lightspeed-766213.jpg?v=1770259311",
     "buyUrl": "https://store.logitech.tw/products/g502xlightspeed?variant=40325534384151",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店（白色）",
+    "buyLabel": "羅技台灣旗艦店（910-006226）",
     "specs": [
       "類型：一般平置多鍵電競滑鼠，白色910-006226；不是有線G502 X或RGB G502 X PLUS",
       "握型／慣用手：右手輪廓與拇指支撐，較大的本體建議先試握；可翻轉或移除DPI切換鍵",
@@ -120,12 +120,12 @@
       "amount": 3390,
       "converted": 3390,
       "basis": "retailer_current",
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。 2026-11-01 羅技台灣原頁所選型號公開單件價3390元，可加入購物車；折前價、其他顏色及個人點數/優惠不混用。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同910-006641／SKU 910-006641（白）主商品區公開NT$3,390與主加入購物車可用；當日同源JSON同variant 40632667013143同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://store.logitech.tw/cdn/shop/products/pro-x-superlight-2-463287.jpg?v=1770258821",
     "buyUrl": "https://store.logitech.tw/products/superlight2?variant=40632667013143",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店（白色）（來源待確認）",
+    "buyLabel": "羅技台灣旗艦店（910-006641）",
     "specs": [
       "類型：一般平置輕量競技滑鼠，白色910-006641，普通第二代；非DEX、SE或COMPACT",
       "握型／慣用手：對稱本體搭左側鍵，右手使用側鍵較方便；偏抓握／指握仍須依手掌大小試握",
@@ -219,15 +219,15 @@
     "score": 91,
     "price": {
       "currency": "TWD",
-      "amount": 3490,
-      "converted": 3490,
+      "amount": 3690,
+      "converted": 3690,
       "basis": "retailer_current",
-      "confidence": "2026-11-02 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。 2026-11-02 羅技台灣原頁所選型號公開單件價3490元，可加車；不採折前價、其他版本或個人折扣。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同910-007360／SKU 910-007360（黑）主商品區公開NT$3,690與主加入購物車可用；當日同源JSON同variant 41659842592791同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://store.logitech.tw/cdn/shop/files/High_Resolution_JPG-PROXSUPERLIGHT2DEXTOPBlack.jpg?v=1770258964",
     "buyUrl": "https://store.logitech.tw/products/superlight2dex",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店（黑色）（來源待確認）",
+    "buyLabel": "羅技台灣旗艦店（910-007360）",
     "specs": [
       "類型：一般平置右手非對稱競技滑鼠，黑色910-007360；DEX與普通SUPERLIGHT2為不同握形版本",
       "握型／慣用手：右手專用非對稱支撐，背部較高；掌握或抓握需依手掌大小試握",
@@ -408,8 +408,8 @@
       "amount": 2490,
       "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-09-01 Chrome重新開台灣羅技官店獨立商品頁，型號910-005643、2490元及可加入購物車，單一黑色不需再選版本。Chrome直接開同頁原圖確認1000x787及黑色本體；不採比價搜尋快取的2290、2176或個人拍賣。",
-      "note": "2026-11-04 羅技台灣所選主商品公開單件價2490元，原頁可加車；不扣個人折扣。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同910-005643／SKU 910-005643（既有單一版本）主商品區公開NT$2,490與主加入購物車可用；當日同源JSON同variant 40018410274839同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -417,7 +417,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g703-753065.jpg?v=1748793885",
     "buyUrl": "https://store.logitech.tw/products/g703",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-005643）",
     "specs": [
       "類型：一般平置電競滑鼠，G703 HERO黑色910-005643，非前代3366版",
       "握型／慣用手：右手人體工學外型，橡膠側握；適合掌握仍須依手長試握",
@@ -771,7 +771,8 @@
       "amount": 2190,
       "converted": 2190,
       "basis": "retailer_current",
-      "confidence": "2026-09-01 Chrome官店預設黑色910-007202、2190元、加入購物車可用；不是POWERPLAY套裝。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同G309／SKU 910-007202（黑）主商品區公開NT$2,190與主加入購物車可用；當日同源JSON同variant 41525756559383同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -779,7 +780,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-G309LIGHTSPEEDBTYOpenBlack.jpg?v=1761494816",
     "buyUrl": "https://store.logitech.tw/products/g309-lightspeed",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-007202）",
     "specs": [
       "類型：一般平置電競滑鼠，標準黑色910-007202、硬體MR0109，非綾華特仕",
       "握型／慣用手：對稱本體搭左側鍵，右手使用側鍵較方便；手型與後方重心需先試握",
@@ -866,7 +867,7 @@
       "note": "透過藍牙配對，接收器需另購；中鍵自訂需Windows/macOS的Options+。"
     },
     "buyUrl": "https://store.logitech.tw/products/m350s?variant=40641445527575",
-    "buyLabel": "Logi 台灣官方旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-006996）",
     "specs": [
       "類型：一般平置薄型便攜滑鼠，M350S玫瑰粉910-006996；不是前代M350",
       "握型／慣用手：扁平對稱三鍵布局，無側鍵；薄形不一定適合長時間掌握，需試握",
@@ -909,8 +910,8 @@
       "amount": 699,
       "converted": 699,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 Chrome核對官方所選SKU單件公開主價與可購控制項，不扣會員券、信用卡、點數或其他版本優惠。",
-      "note": "Chrome原頁玫瑰粉radio為checked，主SKU910-006996，刪除799／主價699，加入購物車啟用。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同M350S／SKU 910-006996（玫瑰粉）主商品區公開NT$699與主加入購物車可用；當日同源JSON同variant 40641445527575同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://www.cdn-tkec.tw/image/product/202401/245490_M.jpg?t=20250513174631",
     "releaseDate": "2023-09-06",
@@ -964,7 +965,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-09-01 Chrome官店預設石墨黑910-007163、990元、可加入購物車；非鍵鼠套装。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同POP Mouse／SKU 910-007163（石墨黑）主商品區公開NT$990與主加入購物車可用；當日同源JSON同variant 41804842106903同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -972,7 +974,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-POPMouseTOPGraphite.jpg?v=1757668267&width=1220",
     "buyUrl": "https://store.logitech.tw/products/popmouse",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-007163）",
     "specs": [
       "類型：一般平置小型辦公滑鼠，2024配色石墨黑910-007163；官規稱石墨灰，非POP Keys套裝",
       "握型／慣用手：圓弧對稱外形、上方四鍵、無側键；手型與長時間掌心支撐需試握",
@@ -1308,7 +1310,7 @@
       "note": "藍牙連線即用；Logi Bolt接收器需另購，自訂及Flow需相容電腦與軟體。"
     },
     "buyUrl": "https://store.logitech.tw/products/anywhere3s",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-006935）",
     "specs": [
       "類型：一般平置便攜生產力滑鼠，通用版石墨灰910-006935；不是for Mac或商務接收器套裝",
       "握型／慣用手：小型右手側鍵配置，攜帶便利；手掌支撐與側鍵位置需試握",
@@ -1347,11 +1349,11 @@
     ],
     "price": {
       "currency": "TWD",
-      "amount": 1990,
-      "converted": 1990,
+      "amount": 2290,
+      "converted": 2290,
       "basis": "retailer_current",
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
-      "note": "2026-10-31 Logi網路旗艦店同型號／既有選定SKU主購買區Sale公開價1990元，可加車；保留原有語言／軸體／顏色所選版本，不採刪除原價或其他型號價格。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同MX Anywhere 3S／SKU 910-006935（石墨灰）主商品區公開NT$2,290與主加入購物車可用；當日同源JSON同variant 40583597162519同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://store.logitech.tw/cdn/shop/products/mx-anywhere-3s-472144.jpg?v=1770130977&width=1220",
     "releaseDate": "2023-06-28",
@@ -1405,7 +1407,8 @@
       "amount": 1490,
       "converted": 1490,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome官店單品910-005635／1490元／加入購物車，未計推薦配件。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同G403 HERO／SKU 910-005635（既有單一版本）主商品區公開NT$1,490與主加入購物車可用；當日同源JSON同variant 40018408701975同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -1413,7 +1416,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g403-hero-488438.jpg?v=1729179172&width=1220",
     "buyUrl": "https://store.logitech.tw/products/g403",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-005635）",
     "specs": [
       "類型：一般平置有線電競滑鼠，G403 HERO黑色910-005635；不是Prodigy或無線G403",
       "握型／慣用手：右手輪廓、兩側橡膠握把；高背握感需試握",
@@ -1594,10 +1597,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 699,
-      "converted": 699,
+      "amount": 599,
+      "converted": 599,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome官店黑色4917、699元、加入購物車可用；未承諾特定NCC出貨批次。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同M331／SKU 910-004917（黑）主商品區公開NT$599與主加入購物車可用；當日同源JSON同variant 40018414764055同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -1605,7 +1609,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-M330_M331_M280_M275_Black_TOP.jpg?v=1787824341&width=1220",
     "buyUrl": "https://store.logitech.tw/products/m331",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-004917）",
     "specs": [
       "類型：一般平置靜音辦公滑鼠，M331黑色910-004917；官店同列MR0112/MR0098，出貨硬體批次未標明",
       "握型／慣用手：右手輪廓、拇指側支撐；現官店主圖為logi標誌無指示燈，側材與旧版可能不同，先試握",
@@ -1619,7 +1623,7 @@
       "重量：查不到",
       "隨附配件：M331滑鼠、USB接收器、1顆AA電池（預裝）、使用者文件"
     ],
-    "description": "699元的三鍵靜音辦公選擇，USB接收器隨插即用，適合不需要側鍵與多裝置切換的人。此SKU經過硬體刷新，官店未鎖NCC批次；需要舊版橡膠側面、Options+或Unifying能力者不宜只憑M331名稱下單。",
+    "description": "三鍵靜音辦公選擇，USB接收器隨插即用，適合不需要側鍵與多裝置切換的人。此SKU經過硬體刷新，官店未鎖NCC批次；需要舊版橡膠側面、Options+或Unifying能力者不宜只憑M331名稱下單。",
     "pros": [
       "價格與黑色SKU可在台灣官店直接核對",
       "三鍵與隨附接收器，基本辦公容易上手",
@@ -1693,8 +1697,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
-      "note": "2026-10-31 Logi網路旗艦店同型號／既有選定SKU主購買區Sale公開價990元，可加車；保留原有語言／軸體／顏色所選版本，不採刪除原價或其他型號價格。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同M650／SKU 910-006259（黑）主商品區公開NT$990與主加入購物車可用；當日同源JSON同variant 40018415386647同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -1702,7 +1706,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/m650-611461.jpg?v=1761498503&width=1220",
     "buyUrl": "https://store.logitech.tw/products/m650",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-006259）",
     "specs": [
       "類型：一般平置靜音辦公滑鼠，Signature M650標準尺寸石墨灰910-006259；非M650 L大型或企業版",
       "握型／慣用手：標準中小手尺寸、左側快捷鍵，橡膠側握與柔軟拇指區；先試握",
@@ -1789,8 +1793,8 @@
       "amount": 888,
       "converted": 888,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1910,11 +1914,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 1490,
-      "converted": 1490,
+      "amount": 1290,
+      "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
-      "note": "2026-10-31 Logi網路旗艦店同型號／既有選定SKU主購買區Sale公開價1490元，可加車；保留原有語言／軸體／顏色所選版本，不採刪除原價或其他型號價格。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同G502 HERO／SKU 910-005473（既有單一版本）主商品區公開NT$1,290與主加入購物車可用；當日同源JSON同variant 40018409127959同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -1922,7 +1926,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/G502LIGHTSPEED_EC_-1.jpg?v=1770259313",
     "buyUrl": "https://store.logitech.tw/products/g502hero?variant=40018409127959",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-005473）",
     "specs": [
       "類型：一般平置有線電競滑鼠，G502 HERO黑色910-005473；現售官店改塑料線，非LIGHTSPEED或G502 X",
       "握型／慣用手：拇指側鍵與側墊造型；官方未列指定握型與手掌尺寸，建議實際試握",
@@ -2047,8 +2051,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-21 Logi網路旗艦店原選定G304白色910-005294公開NT$990、原價NT$1,090，可下單；未扣會員券/回饋，未改其他配色版本。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同G304／SKU 910-005294（白）主商品區公開NT$990與主加入購物車可用；當日同源JSON同variant 40018407981079同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2056,7 +2060,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g304-lightspeed-623471.jpg?v=1748793663&width=1220",
     "buyUrl": "https://store.logitech.tw/products/g304?variant=40018407981079",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-005294）",
     "specs": [
       "類型：一般平置無線電競滑鼠，原G304 LIGHTSPEED白色910-005294，非G304 X SUPERLIGHT",
       "握型／慣用手：精巧平置造型；官方未列指定握型、慣用手與手掌尺寸，側鍵可達性請實際試握",
@@ -2181,8 +2185,8 @@
       "amount": 499,
       "converted": 499,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome已選莫蘭紫910-005856，旗艦店499、可加入購物車。",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+      "confidence": "2026-12-03 同SKU版本售完，金額保留先前參考價",
+      "note": "2026-12-03 羅技台灣旗艦店同G102／SKU 910-005856（莫蘭紫）選定頁主區明示售完，同源當日JSON同variant 40018407653399 available=false；其他顏色、推薦商品與不同版本可購均不採。本卡NT$499保留為先前參考價，補貨與同版本金額請向通路確認，不推定整型停產。"
     },
     "installation": {
       "status": "not_stated",
@@ -2190,7 +2194,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g102-rgb-650925.jpg?v=1737302398&width=1220",
     "buyUrl": "https://store.logitech.tw/products/g102?variant=40018407653399",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店（來源待確認）",
+    "buyLabel": "羅技台灣旗艦店（同SKU售完）",
     "specs": [
       "類型：一般平置有線電競滑鼠，G102 LIGHTSYNC第二代莫蘭紫910-005856，非Prodigy",
       "握型／慣用手：一般平置握持；官方未列指定握型與手掌尺寸，側鍵可達性需實際試握",
@@ -2274,11 +2278,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 2690,
-      "converted": 2690,
+      "amount": 2490,
+      "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-11-02 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-02 羅技台灣原頁所選型號公開單件價2690元，可加車；不採折前價、其他版本或個人折扣。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同MX Vertical／SKU 910-005450（既有單一版本）主商品區公開NT$2,490與主加入購物車可用；當日同源JSON同variant 40018441928727同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2286,7 +2290,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Vertical_01.jpg?v=1770260291&width=1220",
     "buyUrl": "https://store.logitech.tw/products/vertical",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-005450）",
     "specs": [
       "類型：57°垂直人體工學滑鼠，石墨灰910-005450，非Lift或軌跡球",
       "握型／慣用手：右手握手姿勢；舒適度取決於手型與桌面高度，需試握，不保證改善醫療症狀",
@@ -2407,8 +2411,8 @@
       "amount": 1990,
       "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-01 羅技台灣原頁所選型號公開單件價1990元，可加入購物車；折前價、其他顏色及個人點數/優惠不混用。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同Lift／SKU 910-006483（珍珠白）主商品區公開NT$1,990與主加入購物車可用；當日同源JSON同variant 40213292711959同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2416,7 +2420,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Lift_FOB_Top_Off_White.png?v=1773626475&width=1220",
     "buyUrl": "https://store.logitech.tw/products/lift?variant=40213292711959",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-006483）",
     "specs": [
       "類型：57°垂直人體工學滑鼠，珍珠白910-006483右手一般版，非左手／Mac／Business版",
       "握型／慣用手：右手握手姿勢，官方定位小至中型手掌；舒適度需實際試握，不保證改善醫療症狀",
@@ -2505,7 +2509,8 @@
       "amount": 629,
       "converted": 629,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome已核對台灣旗艦店選定珍珠白、910-007126、629與加入購物車。搜尋快取599不採為現價。"
+      "confidence": "2026-12-03 同SKU版本售完，金額保留先前參考價",
+      "note": "2026-12-03 羅技台灣旗艦店同M240／SKU 910-007126（珍珠白）選定頁主區明示售完，同源當日JSON同variant 40584388280343 available=false；其他顏色、推薦商品與不同版本可購均不採。本卡NT$629保留為先前參考價，補貨與同版本金額請向通路確認，不推定整型停產。"
     },
     "installation": {
       "status": "not_stated",
@@ -2513,7 +2518,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/m240-432654.jpg?v=1729181288&width=1220",
     "buyUrl": "https://store.logitech.tw/products/m240?variant=40584388280343",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（同SKU售完）",
     "specs": [
       "類型：標準型靜音藍牙滑鼠，珍珠白910-007126、不附接收器一般版",
       "握型／慣用手：緊湊左右對稱外形，官方明示可供左右手使用；掌握是否舒適需實際試握",
@@ -2621,8 +2626,8 @@
       "amount": 399,
       "converted": 399,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 Yahoo購物中心同M190公開價NT$399，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2630,7 +2635,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/m190-666692.jpg?v=1705570757&width=1220",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9175424",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心｜同型號新品",
     "specs": [
       "類型：標準型全尺寸無線滑鼠，木炭黑910-005916",
       "握型／慣用手：左右對稱、中至大型手掌外形；掌握是否舒適需依實際手型試用",
@@ -2714,11 +2719,11 @@
     ],
     "price": {
       "currency": "TWD",
-      "amount": 1290,
-      "converted": 1290,
+      "amount": 1490,
+      "converted": 1490,
       "basis": "retailer_current",
-      "confidence": "2026-11-02 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-02 羅技台灣原頁所選型號公開單件價1290元，可加車；不採折前價、其他版本或個人折扣。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同M750／SKU 910-007440（黑）主商品區公開NT$1,490與主加入購物車可用；當日同源JSON同variant 41653773926423同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2726,7 +2731,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/High_Resolution_PNG-M750_Medium_Graphite_Top-1.png?v=1761498454&width=1220",
     "buyUrl": "https://store.logitech.tw/products/m750",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-007440）",
     "specs": [
       "類型：標準型辦公滑鼠，Signature Plus M750 一般尺寸石墨黑910-007440；非M750 L／AI Edition",
       "握型／慣用手：流線型外形、橡膠側條及拇指區域，側鍵配置偏右手；一般尺寸建議先試握",
@@ -2810,11 +2815,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 3290,
-      "converted": 3290,
+      "amount": 2490,
+      "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome 核對台灣旗艦店 MX ERGO S、SKU 910-007262、公開價3290與可加入購物車；單品非 Plus／套裝。",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同MX Ergo S／SKU 910-007262（既有單一版本）主商品區公開NT$2,490與主加入購物車可用；當日同源JSON同variant 41655899422743同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2822,7 +2827,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/ERGOs_01.jpg?v=1770260024&width=1220",
     "buyUrl": "https://store.logitech.tw/products/ergos?variant=41655899422743",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店（來源待確認）",
+    "buyLabel": "羅技台灣旗艦店（910-007262）",
     "specs": [
       "類型：右手拇指軌跡球，MX Ergo S 910-007262；非舊 MX Ergo／北美 Plus",
       "握型／慣用手：右手拇指控制球體，金屬傾斜底板可調至 20°；不保證所有手型適合",
@@ -2906,11 +2911,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 1490,
-      "converted": 1490,
+      "amount": 1290,
+      "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome 核對官方規格頁導向台灣旗艦店 M575S，石墨灰已選、SKU 910-007033、公開價1490且加入購物車可用；不採頁尾其他滑鼠起價。",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同ERGO M575S／SKU 910-007033（石墨灰）主商品區公開NT$1,290與主加入購物車可用；當日同源JSON同variant 41655872323607同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2918,7 +2923,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/High_Resolution_JPG-ERGO_M575S_Graphite_Blue_Ball_TOP_DOWN.jpg?v=1770260254&width=1220",
     "buyUrl": "https://store.logitech.tw/products/m575s?variant=41655872323607",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店（來源待確認）",
+    "buyLabel": "羅技台灣旗艦店（910-007033）",
     "specs": [
       "類型：右手拇指軌跡球，ERGO M575S 石墨灰；台灣販售 SKU 910-007033，非舊 M575",
       "握型／慣用手：右手拇指操控球體、固定角度底座，無 MX Ergo S 傾角調整",
@@ -3006,8 +3011,8 @@
       "amount": 3590,
       "converted": 3590,
       "basis": "retailer_current",
-      "confidence": "2026-11-23 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-23 Logitech MX Master 4 同型號原購買頁公開NT$3,590，可下單；未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同MX Master 4／SKU 910-007567（石墨灰）主商品區公開NT$3,590與主加入購物車可用；當日同源JSON同variant 43460457988119同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -3015,7 +3020,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-MX_Master_4_Graphite_TOP_DOWN_c9419bcd-31a8-4692-b7e3-11cba448ef64.jpg?v=1770953056&width=1220",
     "buyUrl": "https://store.logitech.tw/products/master4?variant=43460457988119",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（910-007567）",
     "specs": [
       "類型：標準型多裝置辦公滑鼠，一般版石墨灰 910-007567，非 for Mac／Business",
       "握型／慣用手：右手拇指支撐外形；掌握為主的實際合手程度仍應先試握",
@@ -3101,8 +3106,8 @@
       "amount": 1990,
       "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 Sony MSE-G500 原購買頁公開NT$1,990，可下單；未扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-03 同黑色版本已缺貨，金額保留先前參考價",
+      "note": "2026-12-03 Sony台灣原MSE-G500/B黑色主區仍顯示NT$1,990，但同版本主動作已改為「貨到通知我」，不能下單；本卡金額保留為先前參考價，實際補貨日及優惠是否持續請向原廠確認，不推定整型停產。"
     },
     "installation": {
       "status": "not_stated",
@@ -3110,7 +3115,7 @@
     },
     "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/GG25_MSE-G500_Primary_image?$primaryshotPreset$&fmt=png-alpha",
     "buyUrl": "https://store.sony.com.tw/product/MSE-G500/B",
-    "buyLabel": "Sony 台灣官方購物網站",
+    "buyLabel": "Sony 台灣官方（缺貨／到貨通知）",
     "specs": [
       "類型：標準型無線電競滑鼠，MSE-G500/B 黑色成品",
       "握型／慣用手：官方明示對稱型右手專用；抓握適應仍取決於手型，建議先試握",
@@ -3177,11 +3182,12 @@
       "amount": 2490,
       "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-10-23：台灣羅技官店黑色910-007742原生variant現價2490；產品JSON available=true，非中國較早G304 X LIGHTSPEED。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同G304 X SUPERLIGHT／SKU 910-007742（黑）主商品區公開NT$2,490與主加入購物車可用；當日同源JSON同variant 45152974733335同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://store.logitech.tw/cdn/shop/files/High_Resolution_PNG-G304_X_PLUS_Black_TOP_DOWN.png?v=1781171820",
     "buyUrl": "https://store.logitech.tw/products/g304x-superlight?variant=45152974733335",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店（黑色）",
+    "buyLabel": "羅技台灣旗艦店（910-007742）",
     "installation": {
       "status": "not_stated",
       "note": "滑鼠自行配對與軟體設定；無到府施工。"
@@ -3272,12 +3278,12 @@
       "amount": 6390,
       "converted": 6390,
       "basis": "retailer_current",
-      "confidence": "2026-10-23：台灣官方旗艦店910-007881黑色6390，原生variant available=true；非X2或桃紅色。",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同PRO X3 SUPERSTRIKE／SKU 910-007881（黑）主商品區公開NT$6,390與主加入購物車可用；當日同源JSON同variant 45533947297815同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://cdn.shopify.com/s/files/1/0568/7787/5223/files/High_Resolution_PNG-PRO_X3_Superstrike_Black_3QTR_L_WH_1500x1500px_1.jpg?v=1789980952",
     "buyUrl": "https://store.logitech.tw/products/pro-x3-superstrike?variant=45533947297815",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店（黑色）（來源待確認）",
+    "buyLabel": "羅技台灣旗艦店（910-007881）",
     "installation": {
       "status": "not_stated",
       "note": "自行配對、連線並按需求安裝G HUB；POWERPLAY另購。"
@@ -3672,8 +3678,8 @@
     "amount": 3912,
     "converted": 3912,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 原頁購買動作無法重現，保留先前參考價",
-    "note": "2026-12-02 三井同黑色Harpe II Ace主頁顯示NT$3,912（12/1–12/14），但原頁未能重現可用的主購買動作；本卡NT$4,990保留為先前參考價，實際可購金額與供貨請向通路確認，不推定整型停產。"
+    "confidence": "2026-12-03 原頁購買動作無法重現，保留先前參考價",
+    "note": "2026-12-03 三井同黑色Harpe II Ace主頁顯示NT$3,912（12/1–12/14），但原頁未能重現可用的主購買動作；本卡NT$4,990保留為先前參考價，實際可購金額與供貨請向通路確認，不推定整型停產。"
   },
   "installation": {
     "status": "not_stated",
@@ -3776,8 +3782,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-02 PChome 同ZA12-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
+    "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-03 PChome 同ZA12-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
   },
   "installation": {
     "status": "not_stated",
@@ -3785,7 +3791,7 @@
   },
   "image": "https://image.benq.com/is/image/benqco/za12-dw-front-left-45?wid=1000&hei=1000&fmt=png-alpha",
   "buyUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900K2FUA",
-  "buyLabel": "PChome（當日價格／供貨待確認）",
+  "buyLabel": "PChome 24h｜同型號新品",
   "specs": [
     "類型：標準型無線電競滑鼠，淺灰 ZA12-DW",
     "握型／慣用手：中型對稱機身，右手側鍵，後段高背適合抓握",
@@ -3874,8 +3880,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-02 PChome 同FK1-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
+    "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-03 PChome 同FK1-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
   },
   "installation": {
     "status": "not_stated",
@@ -3883,7 +3889,7 @@
   },
   "image": "https://image.benq.com/is/image/benqco/fk1-dw-front-left-45?wid=1000&hei=1000&fmt=png-alpha",
   "buyUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900K2FU6",
-  "buyLabel": "PChome（當日價格／供貨待確認）",
+  "buyLabel": "PChome 24h｜同型號新品",
   "specs": [
     "類型：標準型無線電競滑鼠，淺灰 FK1-DW",
     "握型／慣用手：大型對稱機身，右手側鍵，低鼠背適合趴握或抓握微調",
@@ -3972,8 +3978,8 @@
     "amount": 2690,
     "converted": 2690,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-    "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+    "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -4070,8 +4076,8 @@
     "amount": 1790,
     "converted": 1790,
     "basis": "retailer_current",
-    "confidence": "2026-11-23 原生Chrome核對羅技台灣旗艦店石墨黑SKU910-007723選項、公開價格與可用購買按鈕，Shopify同variant available=true佐證。",
-    "note": "羅技台灣旗艦店石墨黑910-007723公開單件NT$1,790，未扣會員券、點數或刷卡回饋。滿NT$2,000免運，本單未達門檻，實際運費依結帳顯示；週一至週四原則次日安排出貨。"
+    "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-03 羅技台灣旗艦店同M850 L／SKU 910-007723（石墨黑）主商品區公開NT$1,790與主加入購物車可用；當日同源JSON同variant 45152965689367同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
   },
   "installation": {
     "status": "not_stated",
@@ -4079,7 +4085,7 @@
   },
   "image": "https://resource.logitech.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/signature-comfort-plus-m850l/gallery/graphite/signature-comfort-plus-m850-l-mouse-graphite-top-angle-gallery-1.png",
   "buyUrl": "https://store.logitech.tw/products/m850l?variant=45152965689367",
-  "buyLabel": "羅技台灣旗艦店（石墨黑）",
+  "buyLabel": "羅技台灣旗艦店（910-007723）",
   "specs": [
     "類型：標準型右手辦公滑鼠；台灣consumer石墨黑910-007723",
     "握型／慣用手：右手塑形、掌墊與拇指托，大手掌握較適合；小手先試握",
@@ -4174,8 +4180,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 原頁同版本仍為預購",
-    "note": "2026-12-02 台灣原刊登同黑色FK2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月中；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
+    "confidence": "2026-12-03 原頁同版本仍為預購",
+    "note": "2026-12-03 台灣原刊登同黑色FK2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月中；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4271,8 +4277,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 原頁同版本仍為預購",
-    "note": "2026-12-02 台灣原刊登同黑色U2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
+    "confidence": "2026-12-03 原頁同版本仍為預購",
+    "note": "2026-12-03 台灣原刊登同黑色U2-EW公開預購價NT$5,490，原頁預計到貨時間為2026年12月；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4368,8 +4374,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 同黑色版本仍為預購，12月底交期待確認",
-    "note": "2026-12-02 PCPARTY台灣原刊登同黑色EC1-EW公開預購價NT$5,490，選定variant可由原URL還原，原頁預計交貨12月底；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
+    "confidence": "2026-12-03 同黑色版本仍為預購，12月底交期待確認",
+    "note": "2026-12-03 PCPARTY台灣原刊登同黑色EC1-EW公開預購價NT$5,490，選定variant可由原URL還原，原頁預計交貨12月底；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4472,8 +4478,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 同黑色版本仍為預購，12月底交期待確認",
-    "note": "2026-12-02 PCPARTY台灣原刊登同黑色EC2-EW公開預購價NT$5,490，選定variant可由原URL還原，原頁預計交貨12月底；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
+    "confidence": "2026-12-03 同黑色版本仍為預購，12月底交期待確認",
+    "note": "2026-12-03 PCPARTY台灣原刊登同黑色EC2-EW公開預購價NT$5,490，選定variant可由原URL還原，原頁預計交貨12月底；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4576,8 +4582,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 同黑色版本仍為預購，12月底交期待確認",
-    "note": "2026-12-02 PCPARTY台灣原刊登同黑色EC3-EW公開預購價NT$5,490，選定variant可由原URL還原，原頁預計交貨12月底；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
+    "confidence": "2026-12-03 同黑色版本仍為預購，12月底交期待確認",
+    "note": "2026-12-03 PCPARTY台灣原刊登同黑色EC3-EW公開預購價NT$5,490，選定variant可由原URL還原，原頁預計交貨12月底；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4680,8 +4686,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 PCPARTY原始瀏覽器重載精確variation、型號、主價與預購按鈕核對",
-    "note": "台灣預購價NT$5,490；PCPARTY預計2026年12月底交貨，交期可能變更，非現貨。不另扣個人會員券、點數或信用卡回饋。"
+    "confidence": "2026-12-03 同黑色版本仍為預購，12月底交期待確認",
+    "note": "2026-12-03 PCPARTY台灣原刊登同黑色ZA13-EW公開預購價NT$5,490，選定variant可由原URL還原，原頁預計交貨12月底；仍屬預購，實際交期請向通路確認，不當作現貨或歷史最低價。"
   },
   "installation": {
     "status": "not_stated",
@@ -4689,7 +4695,7 @@
   },
   "image": "https://image.benq.com/is/image/benqco/04-za13-ew-front-left45?$ResponsivePreset$&fmt=png-alpha&wid=1400",
   "buyUrl": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-za13-ew?variation=6b091a0753806e000eabf945",
-  "buyLabel": "PCPARTY｜ZA13-EW台灣預購（12月底）",
+  "buyLabel": "PCPARTY 台灣新品預購（查看交期）",
   "specs": [
     "類型：標準型無線電競滑鼠，黑色 ZA13-EW（台灣預購）",
     "握型／慣用手：小型對稱機身、右手專用側鍵與高鼠背；偏好掌心支撐的抓握玩家，前寬60mm、腰寬57mm，建議先試握",

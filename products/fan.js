@@ -214,8 +214,8 @@
       "currency": "TWD",
       "amount": 9990,
       "converted": 9990,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$9,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$9,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900J971J/000001_1767758265.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J971J",
@@ -1572,7 +1572,9 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "Costco 好市多 2026-08-17 exact-model 公開結構化價格"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-03 Costco好市多同FT89R公開單品價NT$2,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/ha1/h9a/361109992439838.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-DC-Remote-Control-Tower-Fan-FT89R/p/150625",
@@ -1668,12 +1670,12 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$2,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
+      "note": "2026-12-03 Costco好市多DXF1645A 原頁只顯示網站錯誤／不完整內容，未能重現同SKU主商品價格及可購form；本卡NT$2,999保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hc9/h49/348867521806366.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/DeWALT-40-cm-Drum-Fan/p/9631000",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多（原刊登／供貨待確認）",
     "specs": [
       "40 公分鼓風扇",
       "重量：約7.05公斤",
@@ -1768,7 +1770,9 @@
       "currency": "TWD",
       "amount": 2099,
       "converted": 2099,
-      "confidence": "Costco 好市多 2026-08-31 exact-model 公開結構化價格"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-03 Costco好市多同FS35150R公開單品價NT$2,099（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h33/h32/333377590099998.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-14-inch-DC-Inverter-Stand-Fan-FS35150R/p/149335",
@@ -2070,6 +2074,108 @@
       "遙控",
       "台灣品牌"
     ]
-  }
+  },
+{
+  "id": "fan-xiaomi-bplds12dm",
+  "category": "fan",
+  "brand": "Xiaomi",
+  "model": "BPLDS12DM",
+  "name": "米家智慧 DC 超薄電風扇 Pro（台灣公司貨）",
+  "rank": 25,
+  "budget": "value",
+  "channel": "tw",
+  "topPick": false,
+  "price": {
+    "currency": "TWD",
+    "amount": 2899,
+    "converted": 2899,
+    "basis": "retailer_current",
+    "confidence": "PChome本型原生主價、庫存API與台灣官方規格交叉核對",
+    "note": "PChome台灣小米官方旗艦館單台公開價，Qty20且原生可用加入購物車/立即購買；未扣信用卡、P幣、個人券或贈品價值。Yahoo12070113同型2999可購，2699的12104672售完；比價2599候選未完成原頁交付條件核對，不宣稱全網最低。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "自行組裝隨附支柱、底座與M8螺栓；通路未明示免費到府組裝，需依手冊鎖緊、確認站穩並預留擺頭空間。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMABMHA900JY5XB/000001_1782359515.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMABMH-A900JY5XB",
+  "buyLabel": "PChome｜台灣小米官方旗艦館",
+  "specs": [
+    "類型：DC直流桌立兩用電風扇；7片翼型扇葉，非主動冷氣",
+    "風速／送風：米家App直吹100段、機身4段；8種自然風、左右90°擺頭，官方最大風量25m³/min/最遠14m為指定測試條件",
+    "控制：機身觸控、磁吸藍牙遙控器、米家App；Wi-Fi IEEE802.11b/g/n 2.4GHz",
+    "供電／功率：本體12V DC/15W，隨附18W供應器100–240V AC/50–60Hz/0.6A，線長1.8m",
+    "行動供電：無內建電池；相容QC/PD行動電源需9V或12V且至少18W，低電壓/低功率可能限制功能或無法運作",
+    "噪音：最低26.8dB(A)為最低檔測試，規格表噪音等級≤63dB(A)，不混成全速同值",
+    "高度／收納：以支柱拆裝切換桌上/落地；非無段伸縮，扇頭厚8.7cm，隨附EPP收納盒",
+    "尺寸：31 x 33.7 x 100 cm（官方原值310 x 337 x 1000mm，未標示軸序，不推定寬深高）",
+    "重量：淨重3.3kg",
+    "隨附配件：風扇頭、上/下支柱、基座與接頭、電源供應器、六角扳手、M8螺栓、磁吸遙控器（電池另購）、收納盒與手冊"
+  ],
+  "description": "以8.7cm薄型扇頭、可拆支柱與收納盒減少換季收納負擔，台灣官方確認12V/15W本體及100–240V/50–60Hz供應器。Type-C外接供電可搭相容行動電源，但本機沒有內建電池；適合小空間近距離送風與在意收納的使用者。",
+  "pros": [
+    "台灣官方明列本型供電、1年保固與本地維修",
+    "薄型扇頭、可拆支柱與EPP盒便於季節收納",
+    "App細調風速、磁吸遙控與相容Type-C外接電源較便利"
+  ],
+  "cons": [
+    "無內建電池；行動電源需符合QC/PD、9V或12V及18W條件",
+    "90°擺頭與兩段組裝高度有取捨，不能當大空間強風工業扇",
+    "已見原始使用者對最大風量、搬動輕震及活動贈品的抱怨；未達跨兩站六人同問題門檻"
+  ],
+  "bestFor": "換季需要收納、想在桌上/地板兩用，並接受近距離自然風與外接行動電源條件的小宅或租屋族。",
+  "recommendation": "收納導向補充款；優先確認風量與90°擺頭是否足夠，購前備妥合適供電，保留既有Philips等用途不同候選。",
+  "releaseDate": "2026-05-05",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-03",
+    "note": "已查FindPrice、Feebee、PChome與Yahoo同型；2599酷澎與2899/2999均為當期報價，沒有可核過往日期與原交易條件。Yahoo2699同型已售完，海外韓國/香港額定版及附帶會員/點數條件不套台灣新品史低，不以現價建立史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-03",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "\"BPLDS12DM\" site:ptt.cc",
+        "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Aptt.cc"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"BPLDS12DM\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Amobile01.com"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"BPLDS12DM\" site:reddit.com",
+        "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Areddit.com"
+      }
+    ]
+  },
+  "score": 84,
+  "voltage": "台灣官方BPLDS12DM本體12V DC/15W，隨附供應器100–240V AC、50/60Hz、0.6A；使用18W相容供應器，台灣110V/60Hz適用。無內建電池，行動電源須QC/PD、9V或12V、輸出≥18W。",
+  "warranty": "台灣小米公司貨；官方電風扇售後政策明列米家智慧DC超薄電風扇Pro保固1年/維修，客服02-7725-5376。PChome本型明列1年原廠保固；遙控器/耗材與人為損壞依原廠條款。",
+  "tags": [
+    "收納推薦",
+    "台灣公司貨",
+    "Type-C供電",
+    "桌立兩用",
+    "DC直流",
+    "米家App"
+  ]
+}
 ]);
 })();

@@ -117,15 +117,15 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 2490,
-      "converted": 2490,
+      "amount": 2690,
+      "converted": 2690,
       "basis": "retailer_current",
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
-      "note": "2026-10-31 Logi網路旗艦店同型號／既有選定SKU主購買區Sale公開價2490元，可加車；保留原有語言／軸體／顏色所選版本，不採刪除原價或其他型號價格。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同K98M／SKU 920-013578（石墨黑）主商品區公開NT$2,690與主加入購物車可用；當日同源JSON同variant 43052241354775同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-ALTOKEYSK98MGraphite3QTRLCHT.jpg?v=1761497810",
     "buyUrl": "https://store.logitech.tw/products/k98m?variant=43052241354775",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（920-013578）",
     "specs": [
       "類型：機械式無線鍵盤",
       "配列：98鍵，保留數字鍵區",
@@ -218,7 +218,8 @@
       "amount": 349,
       "converted": 349,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome人工核對Logi台灣旗艦店SKU920-002584公開349元、正常新品與加入購物車按鈕；未計信用卡或個人化優惠。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同K120／SKU 920-002584（既有單一版本）主商品區公開NT$349與主加入購物車可用；當日同源JSON同variant 40018411782167同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -226,7 +227,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/k120-675611.jpg?v=1729179335&width=1220",
     "buyUrl": "https://store.logitech.tw/products/k120",
-    "buyLabel": "Logi 台灣官方旗艦店",
+    "buyLabel": "羅技台灣旗艦店（920-002584）",
     "specs": [
       "類型：薄膜式有線鍵盤",
       "配列：全尺寸，含獨立數字鍵區",
@@ -315,7 +316,8 @@
       "amount": 799,
       "converted": 799,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome核對官方旗艦店SKU920-013497公開799元、加入購物車按鈕；無使用首購券或點數。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同920-013497／SKU 920-013497（既有單一版本）主商品區公開NT$799與主加入購物車可用；當日同源JSON同variant 42313248473111同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -323,7 +325,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/K250.jpg?v=1761497811",
     "buyUrl": "https://store.logitech.tw/products/k250",
-    "buyLabel": "Logi 台灣官方旗艦店",
+    "buyLabel": "羅技台灣旗艦店（920-013497）",
     "specs": [
       "類型：薄膜式藍牙鍵盤",
       "配列：精簡配列含數字鍵區；7度傾斜腳架",
@@ -412,8 +414,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-21 Logi網路旗艦店同K380S石墨灰中文920-011745公開Sale NT$990、原價NT$1,090，可下單；未扣券、信用卡或點數。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同K380S／SKU 920-011745（石墨灰）主商品區公開NT$990與主加入購物車可用；當日同源JSON同variant 40721802330135同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -421,7 +423,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/pebble-k380s-841620.jpg?v=1761497815",
     "buyUrl": "https://store.logitech.tw/products/k380s",
-    "buyLabel": "Logi 台灣官方旗艦店（原通路缺貨，查看供貨）",
+    "buyLabel": "羅技台灣旗艦店（920-011745）",
     "specs": [
       "類型：剪刀腳薄型藍牙鍵盤",
       "配列：精簡圓角鍵帽配列，無獨立數字鍵區",
@@ -508,11 +510,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 1090,
-      "converted": 1090,
+      "amount": 1290,
+      "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-11-02 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。 2026-11-02 羅技台灣原頁所選型號公開單件價1090元，可加車；不採折前價、其他版本或個人折扣。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同K580／SKU 920-009212（黑）主商品區公開NT$1,290與主加入購物車可用；當日同源JSON同variant 40018412109847同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -520,7 +522,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/k580-874993.jpg?v=1761497820",
     "buyUrl": "https://store.logitech.tw/products/k580",
-    "buyLabel": "Logi 台灣官方旗艦店（來源待確認）",
+    "buyLabel": "羅技台灣旗艦店（920-009212）",
     "specs": [
       "類型：薄型剪刀腳無線鍵盤",
       "配列：精簡含數字鍵區與手機置放槽，2台裝置切換",
@@ -539,7 +541,7 @@
     "pros": [
       "有獨立數字區，373.5mm寬比傳統全尺寸配置更緊湊",
       "Unifying接收器隨附，也能藍牙連手機或平板",
-      "台灣中文版本、公開價格1090元及本地購買通路"
+      "台灣中文版本與本地購買通路"
     ],
     "cons": [
       "只有兩個配對槽，不適合固定切三台以上裝置",
@@ -547,7 +549,7 @@
       "有單站連打、按鍵與配對個案；未達同問題跨兩站六人門檻，仍應留意保固與試用"
     ],
     "bestFor": "需要數字區、桌面不寬，平常在電腦與手機之間切換的文書工作者。",
-    "recommendation": "平價數字區辦公選項：先確認两裝置已足夠並試按方向鍵；現價已等於本次可驗證歷史低點1090元，重度遊戲或三裝置需求可改看其他款。",
+    "recommendation": "平價數字區辦公選項：先確認兩裝置已足夠並試按方向鍵；購前對照本卡現價與已驗證歷史低點，重度遊戲或三裝置需求可改看其他款。",
     "releaseDate": "2019-08-14",
     "historicalLow": {
       "status": "found",
@@ -609,15 +611,16 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome旗艦店原頁選920-013091潮玩黑，公開1290元，可加入購物車。"
+      "confidence": "2026-12-03 同SKU版本售完，金額保留先前參考價",
+      "note": "2026-12-03 羅技台灣旗艦店同POP ICON KEYS／SKU 920-013091（潮玩黑）選定頁主區明示售完，同源當日JSON同variant 41804618334231 available=false；其他顏色、推薦商品與不同版本可購均不採。本卡NT$1,290保留為先前參考價，補貨與同版本金額請向通路確認，不推定整型停產。"
     },
     "installation": {
       "status": "not_stated",
       "note": "無施工；需主機Bluetooth Low Energy，或另購相容Bolt接收器。自訂Action Keys需Windows/macOS安裝Options+；公司設備先確認軟體權限。"
     },
     "image": "https://store.logitech.tw/cdn/shop/files/POPIconKeysGraphiteGreenFOBCHT.jpg?v=1761497811",
-    "buyUrl": "https://store.logitech.tw/products/popiconkeys",
-    "buyLabel": "Logi 台灣官方旗艦店",
+    "buyUrl": "https://store.logitech.tw/products/popiconkeys?variant=41804618334231",
+    "buyLabel": "羅技台灣旗艦店（同SKU售完）",
     "specs": [
       "類型：精簡剪刀腳藍牙鍵盤",
       "配列：無數字區、完整方向鍵與右側4顆Action Keys",
@@ -636,7 +639,7 @@
     "pros": [
       "原生中文注音，三裝置切換與完整方向鍵",
       "四顆Action Keys可為常用工作流程配置快捷操作",
-      "台灣供應、2AAA隨附，最長36個月續航"
+      "2AAA隨附，最長36個月續航"
     ],
     "cons": [
       "無數字區，530g含電池不算最輕的隨身鍵盤",
@@ -644,7 +647,7 @@
       "Bolt接收器另購；個別連線及連打回報未達跨站同問題門檻"
     ],
     "bestFor": "偏好薄型鍵程、原生注音與桌面配色，會在Windows/macOS設定快捷鍵的文書工作者。",
-    "recommendation": "快捷鍵辦公推薦：先確定公司允許Options+；若僅連iPad，不應為不能使用的自訂功能加價。1290元已達本次可驗證同版歷史低點，未將英文海外版882元套用。",
+    "recommendation": "快捷鍵辦公推薦：先確定公司允許Options+；若僅連iPad，不應為不能使用的自訂功能加價。原選定潮玩黑目前缺貨，歷史低點不代表現在可購；未將英文海外版價格套用。",
     "releaseDate": "2024-12-06",
     "historicalLow": {
       "status": "found",
@@ -1533,7 +1536,8 @@
       "amount": 1490,
       "converted": 1490,
       "basis": "retailer_current",
-      "confidence": "2026-08-31根代理Chrome核對Logi台灣官方黑色920-010953為1490元，可加入購物車。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同920-010953／SKU 920-010953（黑）主商品區公開NT$1,490與主加入購物車可用；當日同源JSON同variant 40304557686807同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -1541,7 +1545,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/k650-723523.jpg?v=1729180264&width=1220",
     "buyUrl": "https://store.logitech.tw/products/k650",
-    "buyLabel": "Logi 台灣官方旗艦店",
+    "buyLabel": "羅技台灣旗艦店（920-010953）",
     "specs": [
       "類型：全尺寸薄膜辦公無線鍵盤，整合柔軟手托",
       "配列：全尺寸含獨立數字鍵區與快捷鍵",
@@ -1631,8 +1635,8 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
-      "note": "2026-10-31 Logi網路旗艦店同型號／既有選定SKU主購買區Sale公開價2990元，可加車；保留原有語言／軸體／顏色所選版本，不採刪除原價或其他型號價格。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同920-011596／SKU 920-011596（石墨灰）主商品區公開NT$2,990與主加入購物車可用；當日同源JSON同variant 40583597490199同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -1640,7 +1644,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/mx-keys-s-561389.jpg?v=1770260681&width=1220",
     "buyUrl": "https://store.logitech.tw/products/keys-s",
-    "buyLabel": "Logi 台灣官方旗艦店",
+    "buyLabel": "羅技台灣旗艦店（920-011596）",
     "specs": [
       "類型：全尺寸剪刀腳無線辦公鍵盤，智能感應背光",
       "配列：全尺寸含獨立數字區與多系統功能標示",
@@ -1829,8 +1833,8 @@
       "currency": "TWD",
       "converted": 1811,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2132,8 +2136,8 @@
       "amount": 1990,
       "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-22 Logi網路旗艦店同石墨黑中文920-012313公開NT$1,990，原價NT$2,490，可下單；未扣會員券、信用卡、點數或加購價。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同920-012313／SKU 920-012313（石墨黑）主商品區公開NT$1,990與主加入購物車可用；當日同源JSON同variant 40689567858711同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2141,7 +2145,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/wave-keys-625900.jpg?v=1773593106&width=1220",
     "buyUrl": "https://store.logitech.tw/collections/%E7%84%A1%E7%B7%9A%E9%8D%B5%E7%9B%A4/products/wavekeys",
-    "buyLabel": "Logi 台灣官方旗艦店",
+    "buyLabel": "羅技台灣旗艦店（920-012313）",
     "specs": [
       "類型：薄膜人體工學無線鍵盤，波浪布局與整合緩衝腕托",
       "配列：緊湊含數字區、Windows／Mac雙配置，三台Easy-Switch",
@@ -2231,8 +2235,8 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。 2026-10-31 Logi網路旗艦店同型號／既有選定SKU主購買區Sale公開價2990元，可加車；保留原有語言／軸體／顏色所選版本，不採刪除原價或其他型號價格。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同920-010508／SKU 920-010508（石墨灰）主商品區公開NT$2,990與主加入購物車可用；當日同源JSON同variant 40018442158103同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2240,7 +2244,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/mx-keys-mini-368363.jpg?v=1770130977&width=1220",
     "buyUrl": "https://store.logitech.tw/products/keysmini",
-    "buyLabel": "Logi 台灣官方旗艦店（來源待確認）",
+    "buyLabel": "羅技台灣旗艦店（920-010508）",
     "specs": [
       "類型：低筒剪刀腳無線辦公鍵盤",
       "配列：精簡6排79鍵、無數字區；三台Easy-Switch",
@@ -2328,8 +2332,8 @@
       "currency": "TWD",
       "amount": 3088,
       "converted": 3088,
-      "confidence": "2026-12-02 原商品版本與供貨條件已核對，金額保留先前參考價",
-      "note": "2026-12-02 Keychron原頁同復古色矮紅軸KBKCK3MQ1T售罄／到貨通知，原顯示3490但不可下單；保留先前3088參考價，不移轉其他顏色或軸體。"
+      "confidence": "2026-12-03 原商品版本與供貨條件已核對，金額保留先前參考價",
+      "note": "2026-12-03 Keychron原頁同復古色矮紅軸KBKCK3MQ1T售罄／到貨通知，原顯示3490但不可下單；保留先前3088參考價，不移轉其他顏色或軸體。"
     },
     "installation": {
       "status": "not_stated",
@@ -2525,7 +2529,8 @@
       "amount": 3990,
       "converted": 3990,
       "basis": "retailer_current",
-      "confidence": "2026-09-01 Chrome官方台灣網路旗艦館，同頁920-010763現3990（舊4990）、加入購物車可用，選自然載入產品圖500px非活動圖；此頁單一商品無軸/語言選項，需官方規格另核對中文靜音觸感。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同920-010763／SKU 920-010763（既有單一版本）主商品區公開NT$3,990與主加入購物車可用；當日同源JSON同variant 40221935861783同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2533,7 +2538,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/mx-mechanical-776971.jpg?v=1770953055&width=1220",
     "buyUrl": "https://store.logitech.tw/products/mechanical",
-    "buyLabel": "Logi 台灣官方旗艦店",
+    "buyLabel": "羅技台灣旗艦店（920-010763）",
     "specs": [
       "類型：低筒機械式無線辦公鍵盤",
       "配列：全尺寸中文QWERTY，保留數字鍵區",
@@ -2622,7 +2627,8 @@
       "amount": 3990,
       "converted": 3990,
       "basis": "retailer_current",
-      "confidence": "2026-09-01 Chrome官店有線觸感軸920-0129483990（舊5490）加入購物車可用，切線性再回觸感SKU還原但URL仍父頁；本家族只收預設觸感一版，不依顏色或其他軸湊數。中文CHT主圖自然500px。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同920-012948／SKU 920-012948（觸感軸）主商品區公開NT$3,990與主加入購物車可用；當日同源JSON同variant 41731531178007同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2630,7 +2636,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-G915XCordedTOPCarbonCHT.jpg?v=1761494813&width=1220",
     "buyUrl": "https://store.logitech.tw/products/g915x-wired",
-    "buyLabel": "Logi 台灣官方旗艦店",
+    "buyLabel": "羅技台灣旗艦店（920-012948）",
     "specs": [
       "類型：低筒機械式有線電競鍵盤",
       "配列：全尺寸中文配置，獨立多媒體滾輪與左側G鍵",
@@ -2716,11 +2722,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 3990,
-      "converted": 3990,
+      "amount": 4490,
+      "converted": 4490,
       "basis": "retailer_current",
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
-      "note": "2026-10-31 Logi網路旗艦店同型號／既有選定SKU主購買區Sale公開價3990元，可加車；保留原有語言／軸體／顏色所選版本，不採刪除原價或其他型號價格。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同920-013257／SKU 920-013257（桃紅）主商品區公開NT$4,490與主加入購物車可用；當日同源JSON同variant 41831729889303同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2728,7 +2734,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-ProXTKLRAPIDMAGENTAFOBCHT.jpg?v=1761494813&width=1220",
     "buyUrl": "https://store.logitech.tw/products/proxtklrapid?country=TW&currency=TWD&variant=41831729889303",
-    "buyLabel": "Logi 台灣官方旗艦店",
+    "buyLabel": "羅技台灣旗艦店（920-013257）",
     "specs": [
       "類型：磁性類比軸有線電競鍵盤",
       "配列：TKL無數字區，獨立多媒體滾輪與遊戲模式",
@@ -2813,12 +2819,12 @@
     "variantFamily": "G515 LIGHTSPEED TKL",
     "topPick": false,
     "price": {
-      "amount": 3290,
+      "amount": 2690,
       "currency": "TWD",
-      "converted": 3290,
+      "converted": 2690,
       "basis": "retailer_current",
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
-      "note": "2026-10-31 Logi網路旗艦店同型號／既有選定SKU主購買區Sale公開價3290元，可加車；保留原有語言／軸體／顏色所選版本，不採刪除原價或其他型號價格。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同920-012578／SKU 920-012578（黑）主商品區公開NT$2,690與主加入購物車可用；當日同源JSON同variant 41525774745623同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2826,7 +2832,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-G515LightspeedTKLTOPMidnightBlackCHT.jpg?v=1773646374",
     "buyUrl": "https://store.logitech.tw/products/g515-lightspeed-tkl",
-    "buyLabel": "羅技 Logi 網路旗艦店",
+    "buyLabel": "羅技台灣旗艦店（920-012578）",
     "specs": [
       "類型：三模薄型機械鍵盤，完整成品",
       "配列：TKL 無數字鍵區，保留 F 列與方向鍵",
@@ -3016,11 +3022,12 @@
       "amount": 7290,
       "converted": 7290,
       "basis": "retailer_current",
-      "confidence": "2026-10-23台灣官店黑色920-014090，7290且available=true；官方原頁variant將此SKU標為美國英文QWERTY，非舊中文PRO X TKL RAPID。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 羅技台灣旗艦店同920-014090／SKU 920-014090（黑）主商品區公開NT$7,290與主加入購物車可用；當日同源JSON同variant 45519401353239同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://cdn.shopify.com/s/files/1/0568/7787/5223/files/High_Resolution_PNG-PRO_X2_Rapid_Black_TOP_DOWN_US_WH_1500x1500px_1.jpg?v=1789981115",
     "buyUrl": "https://store.logitech.tw/products/pro-x2-rapid?variant=45519401353239",
-    "buyLabel": "羅技 Logi 台灣網路旗艦店（美國英文黑色）",
+    "buyLabel": "羅技台灣旗艦店（920-014090）",
     "installation": {
       "status": "not_stated",
       "note": "自行USB連接與軟體設定；不含到府施工。"
@@ -3601,6 +3608,106 @@
       "8K回報",
       "熱插拔"
     ]
-  }
+  },
+{
+  "id": "keyboard-asus-rog-strix-morph-96-x-snow",
+  "category": "keyboard",
+  "brand": "ASUS",
+  "model": "90MP055F-BKTA30",
+  "name": "ROG Strix Morph 96 X Wireless（白色中文 ROG NX 雪軸 V2）",
+  "rank": 37,
+  "budget": "premium",
+  "channel": "tw",
+  "topPick": false,
+  "type": "mechanical",
+  "variantFamily": "ROG Strix Morph 96 X Wireless",
+  "price": {
+    "currency": "TWD",
+    "amount": 5490,
+    "converted": 5490,
+    "basis": "retailer_current",
+    "confidence": "2026-12-03 良興214830原生主價／白色中文雪軸／正常供貨與可用購買動作核對",
+    "note": "良興同雪軸中文單品公開NT$5,490；未扣新會員折50、門市取貨1%、點數、信用卡或贈品價值。原頁正常供貨、部分門市少量庫存，網購交期仍依通路確認。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "自行連接USB或配對無線裝置，通路未列到府安裝。"
+  },
+  "image": "https://dlcdnwebimgs.asus.com/gain/2CB08D48-3DA3-47AA-88F6-8D6851F38DA7/w717/h525/fwebp",
+  "buyUrl": "https://www.eclife.com.tw/keyboard/moreinfo_214830.htm",
+  "buyLabel": "良興｜Morph96X 中文雪軸V2",
+  "specs": [
+    "類型：機械式成品鍵盤",
+    "配列：96%含數字鍵區；控制旋鈕與macOS快捷鍵，非獨立數字鍵盤",
+    "鍵帽語言／材質：原生中文；PBT熱昇華、非透光ROG主題鍵帽，材質採本X版功能頁與台灣通路",
+    "軸體：ROG NX 雪軸 V2；90MP055F-BKTA30線性軸，不借風暴軸90MP055G-BKTA30手感與證據",
+    "熱插拔：支援ROG NX V2機械軸熱插拔；南向PCB、Gasket與多層矽膠消音，支援由上拆卸客製化",
+    "連線：USB 2.0 Type-C轉Type-A、有線／2.4GHz ROG SpeedNova／Bluetooth 5.1，藍牙最多3台",
+    "回報率：有線USB與RF 2.4GHz皆1000Hz；藍牙回報率未標示，不宣稱8K",
+    "供電／續航：USB供電／充電與內建電池；官方X系列2.4GHz條件下預設燈效100+小時、關燈590+小時為原廠測試聲明，實際依使用而異；本台灣SKU額定充電V/A與電池容量未確認",
+    "系統／軟體：Windows 11、macOS 10.11以上；Gear Link網頁設定、全鍵可編程與N-key rollover；Speed Tap使用須遵守遊戲規範",
+    "尺寸：查不到",
+    "重量：本體 1125 g（不含線材）",
+    "隨附配件：可拆卸軟墊手托、Omni接收器、二合一拔鍵／拔軸器、USB延長器、星形扳手、USB線、貼紙及手冊；活動加贈品與基本盒裝分開確認"
+  ],
+  "description": "96%含數字鍵區的三模機械鍵盤，X版加入PBT熱昇華鍵帽及可拆卸軟墊手托，適合兼顧數字輸入與遊戲。此筆只收台灣中文ROG NX雪軸V2完整SKU；不將顏色、語言或贈品另計一款。 原廠圖片為系列示意，鍵帽語言以台灣中文料號90MP055F-BKTA30實品為準。",
+  "pros": [
+    "96%保留數字鍵，三模與macOS快捷鍵兼顧工作及遊戲",
+    "PBT熱昇華鍵帽、附手托，提供與非X版不同的實際配備",
+    "機械軸熱插拔、由上拆卸結構與Gear Link方便調整"
+  ],
+  "cons": [
+    "1000Hz機械軸，沒有磁軸類比或Rapid Trigger；PBT非透光鍵帽令鍵面燈光較不明顯，屬設計取捨",
+    "官方本型規格頁混列黑色ABS欄位；本款PBT採X版功能頁與台灣通路，不借非X版推規格",
+    "原廠398×134×39mm未標示軸序，含手托空間與額定充電V/A購前再核對；第三方軸體部分鍵列可能輕微干涉，長期版本樣本仍有限"
+  ],
+  "bestFor": "需要數字鍵、喜歡線性雪軸並想保留熱插拔與結構客製空間的工作／遊戲兩用者。",
+  "recommendation": "機械鍵盤補充推薦：以PBT鍵帽、附手托與96%數字區提供不同配備取向；先與既有Keychron、Logitech與磁軸款比較空間、手感及連線需求。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-03",
+    "note": "已查完整90MP055F-BKTA30與Morph96X雪軸比價、PCPARTY／良興原頁及Mobile01活動表；5490為當期公開價，會員限定九折、個人券、贈品及回饋不作無條件史低。沒有同雪軸中文SKU帶過往日期與完整新品條件的可靠最低記錄；日本BKUA30、非X與風暴軸排除。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-03",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"90MP055F-BKTA30\" site:reddit.com",
+        "queryUrl": "https://www.google.com/search?q=%2290MP055F-BKTA30%22%20site%3Areddit.com"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"90MP055F-BKTA30\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%2290MP055F-BKTA30%22%20site%3Amobile01.com"
+      }
+    ]
+  },
+  "score": 86,
+  "voltage": "USB有線供電／充電及電池無線使用；台灣本型額定充電V/A未標示，不以接頭外型或其他ROG鍵盤額定值推定。",
+  "warranty": "良興214830同白色中文雪軸原頁明列2年保固；台灣ASUS公司貨，依保固書與良興／ASUS台灣售後受理，人為損壞及耗材依規定。",
+  "tags": [
+    "電競推薦",
+    "辦公遊戲兩用",
+    "台灣公司貨",
+    "96%數字鍵",
+    "PBT熱昇華",
+    "可拆手托"
+  ]
+}
 ]);
 })();

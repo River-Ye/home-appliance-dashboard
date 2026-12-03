@@ -17,11 +17,11 @@
     "name": "5-10 坪綠淨力玩美雙禦空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 5412,
-      "converted": 5412,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 4762,
+      "converted": 4762,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同AP-1019C公開價NT$5,412，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-03 PChome 同AP-1019C公開價NT$4,762，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3EA900AU9PA/000001_1782107657.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900AU9PA",
@@ -54,16 +54,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 5411,
+      "amount": 4762,
       "currency": "TWD",
-      "converted": 5411,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAU3E-A900AU9PA",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Coway 5-10坪 綠淨力玩美雙禦空氣清淨機 AP-1019C(純淨白)(贈活性碳濾網)",
-      "evidenceSnippet": "Lowcast 同一刊登 DMAU3E-A900AU9PA 於 2026-11-13 收盤價為 NT$5,411。當日 PChome 同 SKU 公開價格同值，API Qty 6。",
-      "sourceKind": "price_history",
+      "converted": 4762,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900AU9PA",
+      "sourceTitle": "Coway AP-1019C 原商品頁",
+      "evidenceSnippet": "2026-12-03 原商品主標題：5-10坪 綠淨力玩美雙禦空氣清淨機 AP-1019C(純淨白)(贈活性碳濾網)；PChome DMAU3E-A900AU9PA 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 12；採公開價 NT$4,762。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-16",
-      "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-03",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -111,11 +111,11 @@
     "name": "14-29 坪智能 Wi-Fi 空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 9490,
-      "converted": 9490,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 8791,
+      "converted": 8791,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同BlueMax 3450i公開價NT$9,490，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-03 PChome 同BlueMax 3450i公開價NT$8,791，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I5SSZ/000001_1780654673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I5SSZ",
@@ -309,13 +309,13 @@
       "currency": "TWD",
       "amount": 7199,
       "converted": 7199,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同AC2936公開價NT$7,199，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-02T23:59:59+08:00。"
+      "note": "2026-12-03 PChome 同AC2936公開價NT$7,199，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900GH5RL/000001_1781800112.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900GH5RL",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "specs": [
       "17 坪",
       "360 度進風",
@@ -410,8 +410,8 @@
       "currency": "TWD",
       "amount": 29800,
       "converted": 29800,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$29,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁與正庫存 SKU 綁定無法完整互證。 本卡NT$29,800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3EA900I6ITM/000001_1782876939.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900I6ITM",
@@ -505,11 +505,11 @@
     "name": "ClassicPro CP9i 空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 24990,
-      "converted": 24990,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 23751,
+      "converted": 23751,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同ClassicPro CP9i公開價NT$24,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-03 PChome 同ClassicPro CP9i公開價NT$23,751，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900IJCAP/000001_1780654528.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900IJCAP",
@@ -603,11 +603,11 @@
     "name": "Blue Signature SP4i 極夜藍空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 18490,
-      "converted": 18490,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 17591,
+      "converted": 17591,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同Blue Signature SP4i公開價NT$18,490，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-03 PChome 同Blue Signature SP4i公開價NT$17,591，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900J9KNK/000001_1780654611.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J9KNK",
@@ -701,11 +701,11 @@
     "name": "BlueMax 智能 WiFi 空氣清淨機 3250i",
     "price": {
       "currency": "TWD",
-      "amount": 4990,
-      "converted": 4990,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 4391,
+      "converted": 4391,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同BlueMax 3250i公開價NT$4,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-03 PChome 同BlueMax 3250i公開價NT$4,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I7DJ1/000001_1780654701.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DJ1",
@@ -738,16 +738,16 @@
     "releaseDate": "2023",
     "historicalLow": {
       "status": "found",
-      "amount": 4990,
+      "amount": 4391,
       "currency": "TWD",
-      "converted": 4990,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAUE4-A900I7DJ1",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Blueair BlueMax智能wifi空氣清淨機3250i(輕巧/安靜/除異味)(適用8-12坪)",
-      "evidenceSnippet": "Lowcast 同一 PChome SKU DMAUE4-A900I7DJ1 的 62 天價格記錄最低為 NT$4,990，2026-11-23 歷史點同額；當日原頁同款主商品公開價、可購動作及配送可重現，API Qty 9。",
-      "sourceKind": "price_history",
+      "converted": 4391,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DJ1",
+      "sourceTitle": "Blueair BlueMax 3250i 原商品頁",
+      "evidenceSnippet": "2026-12-03 原商品主標題：BlueMax智能wifi空氣清淨機3250i(輕巧/安靜/除異味)(適用8-12坪)；PChome DMAUE4-A900I7DJ1 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 8；採公開價 NT$4,391。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-24",
-      "note": "同型號同規格新品、同一PChome SKU過往公開單件價，未扣個人券、點數、刷卡回饋或贈品；屬可驗證記錄最低，非保證全網或上市以來最低。"
+      "checkedAt": "2026-12-03",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -799,11 +799,11 @@
     "name": "BlueMax 智能 WiFi 空氣清淨機 3350i",
     "price": {
       "currency": "TWD",
-      "amount": 7490,
-      "converted": 7490,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 7031,
+      "converted": 7031,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同BlueMax 3350i公開價NT$7,490，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-03 PChome 同BlueMax 3350i公開價NT$7,031，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I7DN1/000001_1780654653.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DN1",
@@ -897,11 +897,11 @@
     "name": "ComfortPure 智能三合一涼暖空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 16490,
-      "converted": 16490,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 15831,
+      "converted": 15831,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同ComfortPure T20i公開價NT$16,490，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-03 PChome 同ComfortPure T20i公開價NT$15,831，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900J40NE/000001_1780654570.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J40NE",
@@ -1289,13 +1289,13 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
-      "note": "2026-11-30 Yahoo購物中心同TP12公開價NT$20,900，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原商品主區未能重現可用購買動作，保留參考價。 本卡NT$20,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900HTKRG/000001_1767758629.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Dyson-%E6%88%B4%E6%A3%AE-Purifier-Cool-%E7%94%B2%E9%86%9BNOx-%E5%81%B5%E6%B8%AC%E6%B6%BC%E9%A2%A8%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9FTP12-%E4%BA%8C%E8%89%B2%E5%8F%AF%E9%81%B8-11903396.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "涼風清淨",
       "甲醛/NOx 偵測",
@@ -1387,13 +1387,13 @@
       "currency": "TWD",
       "amount": 4491,
       "converted": 4491,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同MUJI AC0650公開價NT$4,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-02T23:59:59+08:00。"
+      "note": "2026-12-03 PChome 同MUJI AC0650公開價NT$4,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900GD1ZV/000001_1781800174.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900GD1ZV",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "specs": [
       "奈米級濾淨",
       "簡約外型",
@@ -1583,8 +1583,8 @@
       "currency": "TWD",
       "amount": 11990,
       "converted": 11990,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$11,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$11,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU5EA900JYG87/000001_1782872232.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU5E-A900JYG87",
@@ -1778,13 +1778,13 @@
       "currency": "TWD",
       "amount": 9891,
       "converted": 9891,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同AC3360/80公開價NT$9,891，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-02T23:59:59+08:00。"
+      "note": "2026-12-03 PChome 同AC3360/80公開價NT$9,891，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900J7SBO/000001_1781799851.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900J7SBO",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "specs": [
       "寵物抗敏",
       "空氣品質偵測",
@@ -1974,13 +1974,13 @@
       "currency": "TWD",
       "amount": 19999,
       "converted": 19999,
-      "confidence": "2026-12-01 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 Costco同一SKU公開主價及本商品購買動作未完整互證；保留先前參考價。 本卡NT$19,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-03 Costco好市多BP02 原同SKU主form明示缺貨／到貨通知，未採頁尾推薦商品的加入購物車；本卡NT$19,999保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h75/382511683305502.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Air-Purifiers-Filters-Accessories/Dyson-Purifier-BigQuiet-BP02-Filter-X-3-Pack/p/156487",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多（缺貨／到貨通知）",
     "specs": [
       "適用約 30 坪",
       "110V",
@@ -2177,13 +2177,13 @@
       "currency": "TWD",
       "amount": 7191,
       "converted": 7191,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同AC0921/84公開價NT$7,191，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-02T23:59:59+08:00。"
+      "note": "2026-12-03 PChome 同AC0921/84公開價NT$7,191，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAUFVA900JZR3M/000001_1785203322.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUFV-A900JZR3M",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "specs": [
       "CADR 250 m³/h；建議適用 10–12 坪",
       "NanoProtect HEPA 雙層過濾；可濾除小至 PM0.003 微粒 99.97%",
@@ -2494,11 +2494,11 @@
     "name": "4–8 坪抗敏系列空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 3111,
-      "converted": 3111,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "amount": 2737,
+      "converted": 2737,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡NT$3,111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-03 PChome 同HPA-100APTW公開價NT$2,737，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -2506,7 +2506,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU00A77331975/000001_1747044686.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU00-A77331975",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "specs": [
       "適用坪數：約 4–8 坪；CADR 100 cfm（約 170 m³/h）",
       "True HEPA 濾網搭配活性碳前置濾網",
@@ -2698,8 +2698,8 @@
       "amount": 9139,
       "converted": 9139,
       "basis": "retailer_current",
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
-      "note": "2026-11-30 Costco好市多同AC3681/81公開單品價NT$9,139（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 Costco好市多同AC3681/81公開單品價NT$9,139（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
     },
     "installation": {
       "status": "not_stated",

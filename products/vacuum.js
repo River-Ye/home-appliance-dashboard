@@ -118,9 +118,9 @@
       "currency": "TWD",
       "amount": 17111,
       "converted": 17111,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$17,111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-03 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$17,111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLX9W/000001_1744871467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLX9W",
@@ -216,8 +216,8 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$11,111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$11,111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900JI8XJ/000001_1764582934.jpg",
@@ -509,8 +509,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$18,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$18,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900I2DSH/000001_1780465775.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-1900I2DSH",
@@ -994,8 +994,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$7,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$7,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUKMI/000001_1768459978.jpg",
@@ -1286,8 +1286,8 @@
       "currency": "TWD",
       "amount": 2912,
       "converted": 2912,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 Plus Minus Zero XJC-Y011 原購買頁公開NT$2,912，可下單；未扣個人券、點數或信用卡回饋。白色現貨，粉色無庫存，單機活動至12/13。",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 Plus Minus Zero XJC-Y011 原購買頁公開NT$2,912，可下單；未扣個人券、點數或信用卡回饋。白色現貨，粉色無庫存，單機活動至12/13。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900J8H81/000001_1757576197.jpg",
@@ -1384,8 +1384,8 @@
       "currency": "TWD",
       "amount": 3490,
       "converted": 3490,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$3,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$3,490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900HA30V/000001_1709535798.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX3T-A900GYQP6",
@@ -2159,7 +2159,9 @@
       "currency": "TWD",
       "amount": 2359,
       "converted": 2359,
-      "confidence": "Costco 好市多 2026-07-11 頁面查核價"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-03 Costco好市多同HCD-22MW公開單品價NT$2,359（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hdb/h8a/363834870693918.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/IRIS-OHYAMA-Handy-Rechargeable-Cleaner-HCD-22MW/p/151572",
@@ -2257,8 +2259,8 @@
     "price": {
       "currency": "USD",
       "amount": 679.99,
-      "converted": 22374,
-      "confidence": "Dreame Vacuum Mop US 2026-07-21 原廠公開特價；ExchangeRate-API 2026-12-02 匯率換算",
+      "converted": 22408,
+      "confidence": "Dreame Vacuum Mop US 2026-07-21 原廠公開特價；ExchangeRate-API 2026-12-03 匯率換算",
       "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
     },
     "image": "https://m.media-amazon.com/images/I/61Yuy5vtWFL._AC_SL1500_.jpg",
@@ -2298,14 +2300,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22374,
+      "converted": 22408,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-02 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-03 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2764,9 +2766,9 @@
       "currency": "TWD",
       "amount": 12499,
       "converted": 12499,
-      "confidence": "2026-11-26 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-26 Costco好市多同WD5M14A公開單品價NT$12,499（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "2026-12-03 Costco好市多同WD5M14A公開單品價NT$12,499（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/Roborock_F25_ACE_Pro_ID.png?v=1766373303&width=600",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/Roborock-Floor-Scrubber-F25-ACE-Pro-WD5M14A/p/163011",
@@ -3234,8 +3236,8 @@
       "amount": 17111,
       "converted": 17111,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原商品版本與供貨條件已核對，金額保留先前參考價",
-      "note": "2026-12-02 石頭台灣原主標仍預購、預計11月中旬依序出貨，當日實際交期待確認；17112為預購價，即使JSONavailable=true亦不當現貨／史低，保留17111先前參考價。"
+      "confidence": "2026-12-03 原商品版本與供貨條件已核對，金額保留先前參考價",
+      "note": "2026-12-03 石頭台灣原主標仍預購、預計11月中旬依序出貨，當日實際交期待確認；17112為預購價，即使JSONavailable=true亦不當現貨／史低，保留17111先前參考價。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/F25_Ultra_Steam_Gen_2_1_1200x1200.png?v=1790784065",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2",
@@ -3423,10 +3425,10 @@
     "price": {
       "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 6999,
-      "converted": 6999,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 PChome 同F204公開價NT$6,999，未另扣個人券、點數與信用卡回饋。"
+      "amount": 6159,
+      "converted": 6159,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 PChome 同F204公開價NT$6,159，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-03T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -3527,8 +3529,8 @@
       "amount": 10999,
       "converted": 10999,
       "basis": "retailer_current",
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-28 Costco好市多同WD5M21A公開單品價NT$10,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 Costco好市多同WD5M21A公開單品價NT$10,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3621,19 +3623,19 @@
     "name": "H60 Hub Plus 自動集塵半基座無線吸塵器（台灣110V版）",
     "price": {
       "currency": "TWD",
-      "amount": 10099,
-      "converted": 10099,
+      "amount": 11999,
+      "converted": 11999,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡NT$10,099保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 原Costco同型號刊登無法重現，已改用Roborock 石頭台灣官方同H9A4A新品頁公開NT$11,999，主購買動作啟用，且同源當日JSON唯一variant 62915442737523／SKU H9A4A同價available=true；不採配件、其他型號、會員券、點數或回饋。原廠一年保固，下單後預計7個工作天出貨，實際交期依通路；寵物清潔套組另購。"
     },
     "installation": {
       "status": "not_stated",
       "note": "未列到府安裝；依說明自行組裝伸縮管、吸頭及集塵底座，需在插座旁保留取放與配件收納空間。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hd7/h19/486580192968734.jpg",
-    "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/Roborock-Cordless-Vacuum-H60-Hub-Plus/p/162023",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyUrl": "https://taiwan.roborock.com/products/roborock-h60-hub-plus",
+    "buyLabel": "Roborock 石頭台灣官方",
     "specs": [
       "類型：無線直立／手持乾式吸塵器＋自動集塵半基座；H60 Hub Plus主機H9A4A、底座MDS34LRR",
       "清潔：台灣官方標示最大170AW；三檔手動模式，不可吸液體",
@@ -3675,7 +3677,7 @@
     },
     "score": 84,
     "voltage": "H60 Hub Plus台灣說明書主機H9A4A額定28.8V DC／16.6A、2500mAh；專用MDS34LRR自動集塵充電座輸入110V AC／50–60Hz，充電0.6A、集塵＋充電5A，輸出34.5V DC／1A。",
-    "warranty": "Costco台灣162023 H60 Hub Plus新品頁明列原廠一年保固，台灣官方亦提供本款售後；耗材及非保固事項依原廠條款。",
+    "warranty": "Roborock石頭台灣官方H60 Hub Plus原頁明示原廠一年保固，依台灣原廠條款及購買憑證辦理；耗材及非保固事項另計。",
     "tags": [
       "台灣公司貨",
       "自動集塵",

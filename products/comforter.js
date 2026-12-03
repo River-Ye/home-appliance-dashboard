@@ -1326,6 +1326,127 @@
     });
   }
 
+  {
+    const product = products.find(({ id }) => id === "comforter-hiyori-thin-deat3aa900bfnyl");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 750,
+        "converted": 750,
+        "basis": "retailer_current",
+        "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$750保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-shikoku-washable-debclla900jcc6a");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 5856,
+        "converted": 5856,
+        "basis": "retailer_current",
+        "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$5,856保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-hola-down-014301109");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 3312,
+        "converted": 3312,
+        "basis": "retailer_current",
+        "confidence": "2026-11-04 Chrome人工核對HOLA台灣官方同SKU、選定尺寸主價與啟用購買按鈕。",
+        "note": "官方公開全館限時9折已反映主價；不扣新會員200券、信用卡、點數或其他結帳優惠。單品價格，並非組合或其他尺寸起價。 長210×寬150cm；1.35kg；填充300g"
+      },
+      "buyLabel": "HOLA 台灣官方商城",
+      "image": "https://pcm.trplus.com.tw/1000x1000/sys-master/productImages/h99/h33/12829537697822/000000000014301109-gallery-01-20261015150522967.jpg"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-shikoku-sofair-deatgma900hqsfg");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 9231,
+        "converted": 9231,
+        "basis": "retailer_current",
+        "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-03 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$9,231保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-tonia-graphene-debcb6a900gropd");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 4980,
+        "converted": 4980,
+        "basis": "retailer_current",
+        "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$4,980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900c15jx");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1415,
+        "converted": 1415,
+        "basis": "retailer_current",
+        "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,415保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900c15xv");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1510,
+        "converted": 1510,
+        "basis": "retailer_current",
+        "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,510保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900aytrq");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2650,
+        "converted": 2650,
+        "basis": "retailer_current",
+        "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+        "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$2,650保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
   dashboard.registerProducts("comforter", [
     ...products,
     {

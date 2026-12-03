@@ -404,10 +404,10 @@
     "price": {
       "currency": "USD",
       "amount": 99.99,
-      "converted": 3290,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-02 匯率換算",
+      "converted": 3295,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-03 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-02 Ninja BN701 原購買頁公開US$99.99，可下單；未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險，美國配送條件不等於台灣可送。公開廠商折扣至2026-12-05（美國通路日期）。"
+      "note": "2026-12-03 Ninja BN701 原購買頁公開US$99.99，可下單；未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險，美國配送條件不等於台灣可送。公開廠商折扣至2026-12-05（美國通路日期）。"
     },
     "image": "https://ak1.ostkcdn.com/images/products/is/images/direct/d1c25153baa2aa99eae7831be826d2a51d87c485/Ninja-BN701-Professional-Plus-Blender-with-Auto-iQ.jpg",
     "buyUrl": "https://www.abt.com/Ninja-Professional-Plus-Blender-with-Auto-iQ-in-Gray-BN701/p/230106.html",
@@ -442,14 +442,14 @@
       "status": "found",
       "amount": 79.99,
       "currency": "USD",
-      "converted": 2632,
+      "converted": 2636,
       "sourceUrl": "https://deal.ai/p/ninja-bn701-professional-plus-blender-6aef3cebb87d9ffb97235f94",
       "sourceTitle": "Deal.ai – Ninja BN701 Professional Plus Blender price history (Abt Electronics)",
       "evidenceSnippet": "Deal.ai 的 BN701 72 oz 逐店紀錄於 2026-11-15 20:34 UTC 擷取 Abt Electronics 新品有貨 US$79.99。Abt 美國原商品頁同型 BN701、UPC 622356561884，11/18 仍為公開售價 US$79.99（原廠即時折讓至 11/21）。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-02 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-03 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -892,8 +892,8 @@
       "currency": "TWD",
       "amount": 49500,
       "converted": 49500,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$49,500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$49,500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY0HA9009QNF5/000001_1782873831.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY0H-A9009QNF5",
@@ -989,8 +989,8 @@
       "currency": "TWD",
       "amount": 28200,
       "converted": 28200,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$28,200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$28,200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/QBAO0GA900A6DWK/000001_1782719457.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAO0G-A900A6DWK",
@@ -1129,8 +1129,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-02",
-      "note": "2026-12-02 同SKU70天Lowcast記錄最低NT$24,120，11/21及22原頁具公開單件9折及11/23出貨存證，但11/23至30另有已確認單件公開下單再折NT$22,780且未被圖表收錄。較高追蹤低點不採為史低，亦不把單一原日價當歷史最低。"
+      "checkedAt": "2026-12-03",
+      "note": "2026-12-03 同SKU71天記錄最低NT$24,120；11/21及22原頁有公開單件9折與11/23出貨，但11/23至30另有已確認公開下單再折NT$22,780且未被圖表收錄。較高追蹤低點不採為史低，也不把單一原日價推為最低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1378,8 +1378,8 @@
       "currency": "TWD",
       "amount": 3793,
       "converted": 3793,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$3,793保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$3,793保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900J7NYF/000001_1757141350.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY4Y-A900J7NYF",
@@ -1963,8 +1963,8 @@
       "currency": "TWD",
       "amount": 1899,
       "converted": 1899,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$1,899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYFGA900IXDP8/000001_1749698286.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",
@@ -2062,9 +2062,9 @@
       "currency": "TWD",
       "amount": 1599,
       "converted": 1599,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 Costco好市多同XYFYS007W公開單品價NT$1,599（含運），已核對原父頁直接連結之149225-WHITE子SKU、選定白色XYFYS007W、主價及數量1與可見啟用主submit；父頁須先選色。需具好市多會員資格，未扣個人券、聯名卡、黑鑽或滿額輸碼回饋。"
+      "note": "2026-12-03 Costco好市多同XYFYS007W公開單品價NT$1,599（含運），已核對原父頁連結的149225-WHITE子SKU、選定白色XYFYS007W、主價及數量1與可見啟用主submit；父頁需先選色，未採推薦商品CTA。需會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hcd/he8/292858303643678.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/TECO-Blender-With-Variable-Speeds-XYFYS007W/p/149225",
@@ -2160,40 +2160,38 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$9,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-03 原Costco同型號刊登無法重現，已改用SharkNinja 台灣官方同TB401TW新品頁公開NT$9,999，主購買動作啟用，且同源當日JSON唯一variant 43651068198954／SKU TB401TW同價available=true；不採配件、其他型號、會員券、點數或回饋。台灣總代理官方一年保固；維持同TB401TW多容器成品，不扣訂閱券。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/he0/hb8/400499548815390.jpg",
-    "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Ninja-Detect-Food-Processor-TB401TW/p/156889",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyUrl": "https://sharkninja.tw/products/ninja-blender-tb401tw",
+    "buyLabel": "SharkNinja 台灣官方",
     "specs": [
       "2.1L 調理壺 / 1.9L 調理碗 / 700ml 隨行杯",
       "1200W",
       "110V / 60Hz",
-      "重量：約6.5公斤",
-      "Costco 評價 4.8 / 6 則"
+      "重量：約6.5公斤"
     ],
-    "description": "Costco 評價不錯的多功能調理機候選，兼具大容量調理壺、調理碗與隨行杯，補進高馬力食物處理比較。",
+    "description": "TB401TW多功能調理機兼具大容量調理壺、調理碗與隨行杯，供高馬力攪拌與食物處理用途比較。",
     "pros": [
       "1200W 與多容器配置用途彈性高",
-      "好市多正常新品頁且評分高"
+      "台灣總代理官網提供同TB401TW新品與一年保固"
     ],
     "cons": [
       "評論數未達標準門檻，屬稀少候選",
       "體積與配件收納需預留空間"
     ],
     "bestFor": "想同時處理冰沙、醬料、切碎與隨行杯飲品的人。",
-    "recommendation": "好市多補充推薦：Detect 多功能調理機 評價不錯，補進破壁機分類作為 Costco 候選比較。",
+    "recommendation": "多功能調理參考：同一主機搭配調理壺、調理碗與隨行杯，採台灣總代理同TB401TW新品刊登；配件收納及使用限制仍須按原廠說明。",
     "score": 87,
     "voltage": "110V / 60Hz",
-    "warranty": "依 Costco 好市多商品頁與品牌 1 年保固標示",
+    "warranty": "SharkNinja台灣總代理官方TB401TW商品頁明示1年保固，依台灣原廠條款與購買憑證辦理。",
     "tags": [
-      "Costco",
-      "好市多",
       "Ninja",
       "多功能調理",
-      "1200W"
+      "1200W",
+      "台灣官方商城"
     ],
     "releaseDate": "找不到",
     "historicalLow": {
@@ -2261,13 +2259,13 @@
       "currency": "TWD",
       "amount": 15999,
       "converted": 15999,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 Costco好市多同E310黑色1.4L單機SKU#162761公開價NT$15,999（含運），原#153290已無法瀏覽，改用可下單的同型號黑色新品刊登；主機1200W／110V50–60Hz及5年保固已核對。需好市多會員，未扣個人券、聯名卡、黑鑽或滿額輸碼回饋。"
+      "note": "2026-12-03 Costco好市多E310 原同SKU主form明示缺貨／到貨通知，未採頁尾推薦商品的加入購物車；本卡NT$15,999保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h26/h56/489268492075038.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Vitamix-Blender-E310-Black/p/162761",
-    "buyLabel": "Costco 好市多（E310黑色）",
+    "buyLabel": "Costco 好市多（缺貨／到貨通知）",
     "specs": [
       "1.4L 容杯",
       "1200W",

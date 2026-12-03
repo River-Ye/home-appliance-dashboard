@@ -229,8 +229,8 @@
       "currency": "TWD",
       "amount": 10900,
       "converted": 10900,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$10,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$10,900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -332,9 +332,9 @@
       "currency": "TWD",
       "amount": 15111,
       "converted": 15111,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$15,111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$15,111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -540,8 +540,8 @@
       "currency": "TWD",
       "amount": 28888,
       "converted": 28888,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$28,888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$28,888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1061,12 +1061,12 @@
       "currency": "TWD",
       "amount": 34900,
       "converted": 34900,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同SJU4EKW00W公開價NT$34,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-03 PChome 同SJU4EKW00W公開價NT$34,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR2H-A900K4KMO",
     "specs": [
       "洗碗機：【BOSCH 博世】15人份 自動開門嵌櫃式洗碗機(SJU4EKW00W)",
@@ -1587,11 +1587,11 @@
     "name": "桌上型洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 9900,
-      "converted": 9900,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 9350,
+      "converted": 9350,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-25 PChome 同KDW-156W公開價NT$9,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-03 PChome 同KDW-156W公開價NT$9,350，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR0PA900JBV02/000001_1762938951.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0P-A900JBV02",
@@ -1886,8 +1886,8 @@
       "currency": "TWD",
       "amount": 14990,
       "converted": 14990,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$14,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$14,990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR0PA900IAMAC/000001_1770171922.jpg",
@@ -1985,8 +1985,8 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$12,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡NT$12,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR24A900JFSR7/000001_1762761618.jpg",
@@ -2082,40 +2082,41 @@
     "name": "45公分 獨立式洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 20769,
-      "converted": 20769,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "amount": 32200,
+      "converted": 32200,
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-30 Costco好市多同SPS2IKW00X公開單品價NT$20,769（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "2026-12-03 原Costco SPS2IKW00X刊登無法呈現，改用老王電器同白色45cm/9人份/110V完整SPS2IKW00X新品，公開價NT$32,200；同主商品325832數量1與可見啟用submit、MPN及同SKU InStock結構價互證。原主區列含標準安裝與舊機回收、可訂購約3–7天；地區、交期與特殊施工先確認，不採登入價、貸款月付或福利品。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h3d/h7a/66317147242526.jpg",
-    "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/BOSCH-45-cm-Freestanding-Dishwasher-SPS2IKW00X/p/131781",
-    "buyLabel": "Costco 好市多",
+    "buyUrl": "https://www.unbox.tw/product/%E3%80%90bosch%E3%80%91%E7%8D%A8%E7%AB%8B%E5%BC%8F%E6%B4%97%E7%A2%97%E6%A9%9F-45cm-%E7%99%BD%E8%89%B2-sps2ikw00x",
+    "buyLabel": "老王電器（同白色／含標準安裝）",
     "specs": [
       "45 公分獨立式",
       "尺寸：寬 45 x 深 60 x 高 84.5 cm",
       "窄版洗碗機",
-      "需進排水與插座",
-      "Costco 評價 4.7 / 154 則"
+      "需進排水與插座"
     ],
-    "description": "Bosch SPS2IKW00X 是 Costco 評論數多的 45 公分獨立式洗碗機，適合廚房寬度有限但想上歐系洗碗機的人。",
+    "description": "45cm窄版白色獨立式洗碗機，110V、9人份；購買前需核對進排水、插座接地、門片開啟與標準安裝範圍。",
     "pros": [
-      "45 公分窄版較好塞進小廚房",
-      "Costco 154 則評論、4.7 分"
+      "45cm窄版機身，適合空間有限的配置",
+      "同型號台灣新品通路明示標準安裝與舊機回收"
     ],
     "cons": [
       "容量小於 60 公分機",
       "需確認進排水、插座與檯面/門片動線"
     ],
-    "bestFor": "小家庭、廚房寬度有限且想買 Bosch 獨立式洗碗機的人。",
-    "recommendation": "好市多補充推薦：SPS2IKW00X 是 Costco 評價穩定的窄版洗碗機，安裝門檻低於嵌入式。",
+    "bestFor": "需要45cm窄版獨立式洗碗機，能先確認進排水與安裝環境的家庭。",
+    "recommendation": "窄版獨立式參考：確認45cm機位、進排水與開門空間，再比較含標準安裝的整機總價；特殊工程與服務區域先向通路確認。",
     "score": 87,
-    "voltage": "台灣通路；需確認插座、進排水與安裝位置",
-    "warranty": "依 Costco 好市多商品頁、品牌保固與退貨政策",
+    "voltage": "同白色SPS2IKW00X台灣新品頁列110V；須確認插座接地、進排水及安裝位置。",
+    "warranty": "BOSCH博西家電台灣官方保固條款：一般新品自購買日起24個月，憑保固卡或原始購買憑證辦理；福利品為12個月，本列為一般新品。",
     "tags": [
-      "Costco",
       "45公分",
-      "獨立式"
+      "獨立式",
+      "台灣新品通路",
+      "45cm窄版",
+      "含標準安裝"
     ],
     "releaseDate": "找不到",
     "historicalLow": {
@@ -2168,6 +2169,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "老王同SPS2IKW00X主商品頁列含標準安裝與舊機回收、可訂購約3–7天；服務地區及交期先確認。延長進排水管、插座／接地、樓層搬運、開孔、櫃體裁切、拆卸等特殊施工依通路費用表另計。"
     }
   },
   {
@@ -2183,9 +2188,9 @@
       "currency": "TWD",
       "amount": 26859,
       "converted": 26859,
-      "confidence": "2026-11-29 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-29 Costco好市多同SMS4ITW00X公開單品價NT$26,859（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。 原主區明示2026/11/26–2026/11/29限購期間，每帳號每4天限購1組；此處保守以期間結束為參考價截止，下單前請重查。"
+      "note": "2026-12-03 Costco好市多同SMS4ITW00X公開單品價NT$26,859（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h60/hd2/205293596377118.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/BOSCH-60-cm-Series-4-Freestanding-Dishwasher-SMS4ITW00X/p/143549",
@@ -2285,12 +2290,12 @@
       "currency": "TWD",
       "amount": 26999,
       "converted": 26999,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡NT$26,999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨待確認，保留先前參考價",
+      "note": "2026-12-03 Costco好市多EFF3560VXB 原頁只顯示網站錯誤／不完整內容，未能重現同SKU主商品價格及可購form；本卡NT$26,999保留為先前參考價，實際同版本價格及供貨請向通路確認，不推定整型停產。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/heb/hf0/379632229416990.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/Electrolux-60cm-UltimateCare-300-AirDry-Freestanding-Dishwasher/p/155128",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多（原刊登／供貨待確認）",
     "specs": [
       "60cm 獨立式",
       "尺寸：寬 59.8 x 深 59.8 x 高 85 cm",
@@ -3028,8 +3033,8 @@
       "amount": 39468,
       "converted": 39468,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$39,468保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡NT$39,468保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR0NA900JXF2E/000001_1786589992.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0N-A900JXF2E",
@@ -3337,8 +3342,8 @@
       "currency": "TWD",
       "amount": 37777,
       "converted": 37777,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$37,777保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$37,777保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3437,8 +3442,8 @@
       "currency": "TWD",
       "amount": 47777,
       "converted": 47777,
-      "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-      "note": "2026-12-02 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$47,777保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+      "note": "2026-12-03 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡NT$47,777保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3738,8 +3743,8 @@
     "amount": 28350,
     "converted": 28350,
     "basis": "retailer_current",
-    "confidence": "2026-12-02 原刊登價格／供貨未完整確認，保留先前參考價",
-    "note": "2026-12-02 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$28,350保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-03 原刊登價格／供貨未完整確認，保留先前參考價",
+    "note": "2026-12-03 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡NT$28,350保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "channel": "tw",
   "buyLabel": "PChome（當日價格／供貨待確認）",

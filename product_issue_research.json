@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-02T00:00:00+08:00",
-    "total": 1298,
+    "checkedAt": "2026-12-03T00:00:00+08:00",
+    "total": 1300,
     "commonIssueProducts": 55,
-    "noCommonIssueProducts": 1243,
+    "noCommonIssueProducts": 1245,
     "pendingManualReview": 0,
     "commonIssues": 56,
     "searchUnavailable": 614,
@@ -55,9 +55,10 @@
       "2026-11-22 新增Mobi Fold珍珠白910-007634，人工核對20個原頁候選。觸控捲動4位跨兩站，中鍵按住7位僅Reddit；未達同問題6人且跨2站門檻。未知SKU與修復未確認限制保留。既有逐筆研究日期不變。",
       "2026-11-23 新增M850 Lconsumer石墨黑910-007723，人工處置14個候選（11頁原文可重現，另三個二手/影片頁未能獨立重現並排除為證據）；品牌泛論、其他型號、未知SKU與OpenLogi個案分開，未達同問題6人且跨2站。既有逐筆研究日期不變。",
       "2026-11-23 新增WD5M21A／H9A4A人工查詢Mobile01及Reddit硬體型號＋商品名，並延伸PTT、商品名；F25逐讀Costco兩評（僅一名負向一站）、Hatena非實機、EFTM其他LT型；H60逐讀Kukinews單一韓國評測與Nate同文，均不足同問題六名跨兩原始網站。查詢稀少不表示完全無負評。舊逐筆日期不變。",
-      "2026-11-26 新增TCL65C7L，逐項人工覆核PTT、Mobile01及Costco共18筆原頁候選，未達同問題6人且跨2站；既有1289筆逐型號研究日期不變。"
+      "2026-11-26 新增TCL65C7L，逐項人工覆核PTT、Mobile01及Costco共18筆原頁候選，未達同問題6人且跨2站；既有1289筆逐型號研究日期不變。",
+      "2026-12-03僅新增BPLDS12DM及90MP055F-BKTA30的逐型跨站人工負評覆核；既有1298筆研究與398筆逐人回報保留原日期。"
     ],
-    "researchedThisRun": 1
+    "researchedThisRun": 2
   },
   "results": [
     {
@@ -242915,6 +242916,760 @@
           "inspectedAt": "2026-12-01T23:45:02.769278+00:00"
         }
       ]
+    },
+    {
+      "id": "fan-xiaomi-bplds12dm",
+      "category": "fan",
+      "brand": "Xiaomi",
+      "model": "BPLDS12DM",
+      "name": "米家智慧 DC 超薄電風扇 Pro（台灣公司貨）",
+      "identity": {
+        "canonicalModel": "BPLDS12DM",
+        "lookupLabel": "Xiaomi 米家智慧 DC 超薄電風扇 Pro 台灣版",
+        "aliases": [
+          "BPLDS12DM",
+          "米家智慧 DC 超薄電風扇 Pro"
+        ],
+        "evidenceUrl": "https://www.mi.com/tw/product/mijia-smart-standing-fan-pro-slim/specs/"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "fan-xiaomi-bplds12dm",
+        "category": "fan",
+        "brand": "Xiaomi",
+        "model": "BPLDS12DM",
+        "name": "米家智慧 DC 超薄電風扇 Pro（台灣公司貨）",
+        "status": "completed",
+        "reviewedAt": "2026-12-03",
+        "reviewBatch": "fan",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "PTT",
+          "Mobile01",
+          "Reddit",
+          "PChome"
+        ],
+        "queries": [
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "\"BPLDS12DM\" site:ptt.cc",
+            "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Aptt.cc"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"BPLDS12DM\" site:mobile01.com",
+            "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Amobile01.com"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"BPLDS12DM\" site:reddit.com",
+            "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Areddit.com"
+          }
+        ],
+        "candidateDisposition": "BPLDS12DM數字型號跨PTT/Mobile01/Reddit未找到問題候選；再以官方中文名發現Mobile01原文與21頁，並讀PChome最相關/最低分原生評價。已見風量、搬動與贈品抱怨，但無六名跨兩站同問題；不是零負評，也未宣稱讀完203樓/全部36評價。",
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?all=1&f=731&t=7292539",
+            "title": "小米米家智慧 DC 超薄電風扇 Pro 開箱實測"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=21&t=7292539",
+            "title": "超薄電風扇Pro原串第21頁"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMABMH-A900JY5XB",
+            "title": "PChome台灣小米官方旗艦館BPLDS12DM原始評價"
+          }
+        ],
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?all=1&f=731&t=7292539",
+            "title": "小米米家智慧 DC 超薄電風扇 Pro 開箱實測",
+            "exactModel": true,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "Deelin"
+            ],
+            "locator": "原文93477086，外觀與開箱、Type-C供電、心得結語",
+            "sourceExcerpt": "Deelin對台灣超薄Pro實機評測，確認310×337×1000mm/3.3kg、兩段支柱組裝、無內建電池；提到高速擺頭端點些微慣性震動、需鎖緊接合，沒有本型停轉、損壞或多人同故障回報。",
+            "specificReason": "屬作者本型體驗與設計取捨，沒有六位獨立持有者同一故障；文章回覆抽查不是完整全串203樓覆核，不把媒體結語當集中負評證明。",
+            "outcome": "excluded",
+            "reason": "屬作者本型體驗與設計取捨，沒有六位獨立持有者同一故障；文章回覆抽查不是完整全串203樓覆核，不把媒體結語當集中負評證明。",
+            "reviewedAt": "2026-12-03",
+            "reviewBasis": "manual_original_page_author_and_exact_model_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=21&t=7292539",
+            "title": "超薄電風扇Pro原串第21頁",
+            "exactModel": true,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "阿兔5932",
+              "oculata",
+              "moeshug"
+            ],
+            "locator": "201樓93574104、202樓93612307、203樓93754353",
+            "sourceExcerpt": "201樓阿兔5932回憶以前另一款連線風扇風小；202樓oculata只依15W規格與外觀擔心底座，未自述持有本型受損；203樓moeshug稱平底外型俐落。",
+            "specificReason": "其他舊機經驗、未購外觀推測與一般稱讚不計本型第一人稱故障；三人亦均在同一Mobile01網站。",
+            "outcome": "excluded",
+            "reason": "其他舊機經驗、未購外觀推測與一般稱讚不計本型第一人稱故障；三人亦均在同一Mobile01網站。",
+            "reviewedAt": "2026-12-03",
+            "reviewBasis": "manual_original_page_author_and_exact_model_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMABMH-A900JY5XB",
+            "title": "PChome台灣小米官方旗艦館BPLDS12DM原始評價",
+            "exactModel": true,
+            "independentAuthors": 3,
+            "reviewedAuthors": [
+              "湯**",
+              "徐**",
+              "王**",
+              "陳**"
+            ],
+            "locator": "商品評價最相關首屏與最低分首屏；湯**2026/05/17、徐**05/30與06/11、王**09/21、陳**11/09",
+            "sourceExcerpt": "湯**明示握扇頭搬動有風險、腳邊輕震、最大風量較小但符合小體積；王**與陳**也談風量及靜音並偏肯定。最低一星徐**抱怨登錄行動電源贈品審核未通過，另一則徐**反映延長線贈品缺漏。",
+            "specificReason": "風量取捨最多三位可區別顯示作者，仍不足六人且跨站未找到同問題群；贈品審核/缺贈屬活動履約，不當風扇共同硬體故障。徐**同遮罩作者不自行算兩個人，沒有彙總星數代替作者判讀。",
+            "outcome": "excluded",
+            "reason": "風量取捨最多三位可區別顯示作者，仍不足六人且跨站未找到同問題群；贈品審核/缺贈屬活動履約，不當風扇共同硬體故障。徐**同遮罩作者不自行算兩個人，沒有彙總星數代替作者判讀。",
+            "reviewedAt": "2026-12-03",
+            "reviewBasis": "manual_original_page_author_and_exact_model_review"
+          }
+        ],
+        "reviewerNote": "BPLDS12DM：人工判讀原頁作者、第一人稱、台灣機型與兩站門檻；相近小米DC風扇、Toshiba風扇和外觀推測不計。僅以原頁實際覆核範圍作截至查核日未達集中負評門檻的決策，不聲稱無任何負評。",
+        "attestation": "manual_original_pages_reviewed",
+        "reports": []
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-03",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "\"BPLDS12DM\" site:ptt.cc",
+            "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Aptt.cc"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"BPLDS12DM\" site:mobile01.com",
+            "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Amobile01.com"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"BPLDS12DM\" site:reddit.com",
+            "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Areddit.com"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"BPLDS12DM\" site:ptt.cc",
+          "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Aptt.cc",
+          "searchUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Aptt.cc",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-02T23:41:40.061Z"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"BPLDS12DM\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Amobile01.com",
+          "searchUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Amobile01.com",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-02T23:41:40.061Z"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"BPLDS12DM\" site:reddit.com",
+          "queryUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Areddit.com",
+          "searchUrl": "https://www.google.com/search?q=%22BPLDS12DM%22%20site%3Areddit.com",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-02T23:41:40.061Z"
+        }
+      ],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?all=1&f=731&t=7292539",
+          "title": "小米米家智慧 DC 超薄電風扇 Pro 開箱實測",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "Deelin"
+          ],
+          "locator": "原文93477086，外觀與開箱、Type-C供電、心得結語",
+          "sourceExcerpt": "Deelin對台灣超薄Pro實機評測，確認310×337×1000mm/3.3kg、兩段支柱組裝、無內建電池；提到高速擺頭端點些微慣性震動、需鎖緊接合，沒有本型停轉、損壞或多人同故障回報。",
+          "specificReason": "屬作者本型體驗與設計取捨，沒有六位獨立持有者同一故障；文章回覆抽查不是完整全串203樓覆核，不把媒體結語當集中負評證明。",
+          "outcome": "excluded",
+          "reason": "屬作者本型體驗與設計取捨，沒有六位獨立持有者同一故障；文章回覆抽查不是完整全串203樓覆核，不把媒體結語當集中負評證明。",
+          "reviewedAt": "2026-12-03",
+          "reviewBasis": "manual_original_page_author_and_exact_model_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=21&t=7292539",
+          "title": "超薄電風扇Pro原串第21頁",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "阿兔5932",
+            "oculata",
+            "moeshug"
+          ],
+          "locator": "201樓93574104、202樓93612307、203樓93754353",
+          "sourceExcerpt": "201樓阿兔5932回憶以前另一款連線風扇風小；202樓oculata只依15W規格與外觀擔心底座，未自述持有本型受損；203樓moeshug稱平底外型俐落。",
+          "specificReason": "其他舊機經驗、未購外觀推測與一般稱讚不計本型第一人稱故障；三人亦均在同一Mobile01網站。",
+          "outcome": "excluded",
+          "reason": "其他舊機經驗、未購外觀推測與一般稱讚不計本型第一人稱故障；三人亦均在同一Mobile01網站。",
+          "reviewedAt": "2026-12-03",
+          "reviewBasis": "manual_original_page_author_and_exact_model_review"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMABMH-A900JY5XB",
+          "title": "PChome台灣小米官方旗艦館BPLDS12DM原始評價",
+          "exactModel": true,
+          "independentAuthors": 3,
+          "reviewedAuthors": [
+            "湯**",
+            "徐**",
+            "王**",
+            "陳**"
+          ],
+          "locator": "商品評價最相關首屏與最低分首屏；湯**2026/05/17、徐**05/30與06/11、王**09/21、陳**11/09",
+          "sourceExcerpt": "湯**明示握扇頭搬動有風險、腳邊輕震、最大風量較小但符合小體積；王**與陳**也談風量及靜音並偏肯定。最低一星徐**抱怨登錄行動電源贈品審核未通過，另一則徐**反映延長線贈品缺漏。",
+          "specificReason": "風量取捨最多三位可區別顯示作者，仍不足六人且跨站未找到同問題群；贈品審核/缺贈屬活動履約，不當風扇共同硬體故障。徐**同遮罩作者不自行算兩個人，沒有彙總星數代替作者判讀。",
+          "outcome": "excluded",
+          "reason": "風量取捨最多三位可區別顯示作者，仍不足六人且跨站未找到同問題群；贈品審核/缺贈屬活動履約，不當風扇共同硬體故障。徐**同遮罩作者不自行算兩個人，沒有彙總星數代替作者判讀。",
+          "reviewedAt": "2026-12-03",
+          "reviewBasis": "manual_original_page_author_and_exact_model_review"
+        }
+      ],
+      "reports": [],
+      "evidence": [],
+      "additionalSearchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"米家智慧 DC 超薄電風扇 Pro\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22%E7%B1%B3%E5%AE%B6%E6%99%BA%E6%85%A7%20DC%20%E8%B6%85%E8%96%84%E9%9B%BB%E9%A2%A8%E6%89%87%20Pro%22%20site%3Amobile01.com",
+          "searchUrl": "https://www.google.com/search?q=%22%E7%B1%B3%E5%AE%B6%E6%99%BA%E6%85%A7%20DC%20%E8%B6%85%E8%96%84%E9%9B%BB%E9%A2%A8%E6%89%87%20Pro%22%20site%3Amobile01.com",
+          "result": "candidates_manually_reviewed",
+          "resultCount": 2,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?all=1&f=731&t=7292539",
+            "https://www.mobile01.com/topicdetail.php?f=731&p=21&t=7292539"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?all=1&f=731&t=7292539",
+              "title": "小米米家智慧 DC 超薄電風扇 Pro 開箱實測"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&p=21&t=7292539",
+              "title": "超薄電風扇Pro原串第21頁"
+            }
+          ],
+          "inspectedAt": "2026-12-02T23:41:40.061Z"
+        }
+      ]
+    },
+    {
+      "id": "keyboard-asus-rog-strix-morph-96-x-snow",
+      "category": "keyboard",
+      "brand": "ASUS",
+      "model": "90MP055F-BKTA30",
+      "name": "ROG Strix Morph 96 X Wireless（白色中文 ROG NX 雪軸 V2）",
+      "identity": {
+        "canonicalModel": "90MP055F-BKTA30",
+        "lookupLabel": "ASUS Morph96X台灣中文ROG NX雪軸V2",
+        "aliases": [
+          "90MP055F-BKTA30",
+          "ROG Strix Morph 96 X",
+          "Morph 96 X Wireless"
+        ],
+        "evidenceUrl": "https://www.pcparty.com.tw/products/pcparty-asus-rog-morph-96-x"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "keyboard-asus-rog-strix-morph-96-x-snow",
+        "category": "keyboard",
+        "brand": "ASUS",
+        "model": "90MP055F-BKTA30",
+        "name": "ROG Strix Morph 96 X Wireless（白色中文 ROG NX 雪軸 V2）",
+        "status": "completed",
+        "reviewedAt": "2026-12-03",
+        "reviewBatch": "keyboard",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "Reddit",
+          "Mobile01",
+          "PTT"
+        ],
+        "queries": [
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"90MP055F-BKTA30\" site:reddit.com",
+            "queryUrl": "https://www.google.com/search?q=%2290MP055F-BKTA30%22%20site%3Areddit.com"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"90MP055F-BKTA30\" site:mobile01.com",
+            "queryUrl": "https://www.google.com/search?q=%2290MP055F-BKTA30%22%20site%3Amobile01.com"
+          }
+        ],
+        "candidateDisposition": "90MP055F-BKTA30：完整SKU跨站未得候選；系列別名發現原頁已人工辨識為公告、開箱或價格討論，不足以建立雪軸中文版本六人跨兩站同問題。",
+        "representativeSources": [
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ASUSROG/comments/1vzm5v5/new_white_aesthetic_variant_rog_strix_morph_96_x/",
+            "title": "New white aesthetic variant - ROG Strix Morph 96 X Wireless"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ASUSROG/comments/1wakknl/highly_customizable_strix_morph_96_x_wireless_a/",
+            "title": "Highly customizable Strix Morph 96 X Wireless - a closer look"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ASUS/comments/1w6ug8a/rog_at_gamescom_2026_peripherals_edition/",
+            "title": "ROG at Gamescom 2026 - Peripherals Edition - Featuring the ROG Gladius IV Ace Gaming Mouse, ROG Spatha X 65K Gaming Mouse, ROG Strix Morph 96 X Wireless Gaming Keyboard"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=351&t=7311961",
+            "title": "【開箱｜心得】全模組DIY客製，獨特設計鍵帽｜ROG Strix Morph 96 X"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=685&t=7313190",
+            "title": "ROG無懼之眼 雙十一特價產品"
+          }
+        ],
+        "candidateReviews": [
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ASUSROG/comments/1vzm5v5/new_white_aesthetic_variant_rog_strix_morph_96_x/",
+            "title": "New white aesthetic variant - ROG Strix Morph 96 X Wireless",
+            "reviewedAuthors": [
+              "Howwanna",
+              "Apart_Cheesecake_382"
+            ],
+            "locator": "Howwanna主文與白色版手托回覆；Apart_Cheesecake_382發售日提問",
+            "sourceExcerpt": "Howwanna介紹PBT鍵帽與白色X版附手托；Apart_Cheesecake_382詢問何時發售，沒有本雪軸中文SKU故障自述。",
+            "specificReason": "新品外觀與供應日期討論，未明90MP055F-BKTA30雪軸中文版本，也不是購後故障；不計作獨立負評作者。",
+            "independentAuthors": 0,
+            "exactModel": false,
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-03",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+            "reason": "新品外觀與供應日期討論，未明90MP055F-BKTA30雪軸中文版本，也不是購後故障；不計作獨立負評作者。"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ASUSROG/comments/1wakknl/highly_customizable_strix_morph_96_x_wireless_a/",
+            "title": "Highly customizable Strix Morph 96 X Wireless - a closer look",
+            "reviewedAuthors": [
+              "Howwanna",
+              "ZiverYalcin",
+              "FiddleGreatSticks",
+              "Needitdailytho"
+            ],
+            "locator": "Howwanna功能主文、ZiverYalcin鼠墊提問與FiddleGreatSticks黑色手托需求",
+            "sourceExcerpt": "主文是模組與PBT功能介紹；留言詢問鼠墊、黑色版手托和購買意願，沒有本SKU持有後故障。",
+            "specificReason": "功能宣傳與選購留言不屬本台灣雪軸中文版本的同問題第一人稱回報；不移植黑色非X版規格或問題。",
+            "independentAuthors": 0,
+            "exactModel": false,
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-03",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+            "reason": "功能宣傳與選購留言不屬本台灣雪軸中文版本的同問題第一人稱回報；不移植黑色非X版規格或問題。"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ASUS/comments/1w6ug8a/rog_at_gamescom_2026_peripherals_edition/",
+            "title": "ROG at Gamescom 2026 - Peripherals Edition - Featuring the ROG Gladius IV Ace Gaming Mouse, ROG Spatha X 65K Gaming Mouse, ROG Strix Morph 96 X Wireless Gaming Keyboard",
+            "reviewedAuthors": [
+              "ASUS_MKTLeeM"
+            ],
+            "locator": "Brand Affiliate主文ROG Strix Morph 96 X Wireless段落",
+            "sourceExcerpt": "ASUS_MKTLeeM以品牌關係身分介紹Gamescom新品；X鍵盤段落列PBT與手托，其他段落包含不同滑鼠。",
+            "specificReason": "官方關係新品公告，不是獨立購買者的本雪軸中文故障；其他滑鼠留言不計入鍵盤問題。",
+            "independentAuthors": 0,
+            "exactModel": false,
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-03",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+            "reason": "官方關係新品公告，不是獨立購買者的本雪軸中文故障；其他滑鼠留言不計入鍵盤問題。"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=351&t=7311961",
+            "title": "【開箱｜心得】全模組DIY客製，獨特設計鍵帽｜ROG Strix Morph 96 X",
+            "reviewedAuthors": [
+              "Pctony888",
+              "wilddog",
+              "幸福人生遊四海",
+              "特卡立",
+              "pluiev",
+              "YYxuanyy",
+              "Tan1007",
+              "Shin Liu",
+              "ChongYu69",
+              "MoonQuakeOvO",
+              "wakada001",
+              "Propecia",
+              "八幡",
+              "嘿啊嘿啊",
+              "Charlie5537",
+              "ane989",
+              "jamesnn",
+              "Lin Lin Lin Lin",
+              "Xiniii",
+              "Xuan0000",
+              "Yxuannn",
+              "fukuro",
+              "Xuan7788",
+              "gordon.",
+              "原來是這樣",
+              "BBAnswer",
+              "萊斯利里恩",
+              "Silvanus.J",
+              "夏君佾",
+              "Tzu268",
+              "barry0302",
+              "cy.n"
+            ],
+            "locator": "全4頁#1–#32；Pctony888 #1/93691400與Xiniii第2頁#19/93700867；Tan1007第1頁#7",
+            "sourceExcerpt": "Pctony888本次雪軸中文開箱整體正面，但明指非透光鍵帽令燈光不明顯、1000Hz上限與升級差異小；Xiniii #19也對鍵帽不透光有意見。其餘32樓為外觀、選購、配色或表情回應。",
+            "specificReason": "已讀同原串4頁；燈效、1000Hz與升級取捨是明示設計限制，不是故障。樓主雪軸中文未列完整SKU，Xiniii未自述持有；其他回應不湊故障人數，仍未達本SKU六名跨兩站同問題。",
+            "independentAuthors": 0,
+            "exactModel": false,
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-03",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+            "reason": "已讀同原串4頁；燈效、1000Hz與升級取捨是明示設計限制，不是故障。樓主雪軸中文未列完整SKU，Xiniii未自述持有；其他回應不湊故障人數，仍未達本SKU六名跨兩站同問題。",
+            "checkedPages": [
+              "https://www.mobile01.com/topicdetail.php?f=351&t=7311961",
+              "https://www.mobile01.com/topicdetail.php?f=351&p=2&t=7311961",
+              "https://www.mobile01.com/topicdetail.php?f=351&p=3&t=7311961",
+              "https://www.mobile01.com/topicdetail.php?f=351&p=4&t=7311961"
+            ]
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=685&t=7313190",
+            "title": "ROG無懼之眼 雙十一特價產品",
+            "reviewedAuthors": [
+              "科技毒蟲",
+              "夢想叫醒我了",
+              "dqfk0521"
+            ],
+            "locator": "科技毒蟲新品表格及#5、#6價格／期限討論",
+            "sourceExcerpt": "原貼將Morph 96 X列新品5490；留言詢問哪裡划算及提醒11/16優惠期限。",
+            "specificReason": "促銷整理與購買討論，沒有本雪軸中文SKU使用後同一故障；活動期限與價格不當上市或史低證據。",
+            "independentAuthors": 0,
+            "exactModel": false,
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-03",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+            "reason": "促銷整理與購買討論，沒有本雪軸中文SKU使用後同一故障；活動期限與價格不當上市或史低證據。"
+          }
+        ],
+        "reviewerNote": "已讀原頁具名作者及版本邊界。台灣雪軸中文90MP055F-BKTA30不可與風暴軸、海外語言、非X黑色ABS版或其他ROG型號共用問題結論；樣本有限，不等於完全沒有負評。 Mobile01開箱全4頁32樓已覆核，Pctony888與Xiniii對不透光／1000Hz的負面取捨已明示於商品cons，不稱沒有負評。",
+        "attestation": "manual_original_pages_reviewed",
+        "additionalQueries": [
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"ROG Strix Morph 96 X\" site:reddit.com problem",
+            "queryUrl": "https://www.google.com/search?q=%22ROG%20Strix%20Morph%2096%20X%22%20site%3Areddit.com%20problem"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"ROG Strix Morph 96 X\" site:mobile01.com",
+            "queryUrl": "https://www.google.com/search?q=%22ROG%20Strix%20Morph%2096%20X%22%20site%3Amobile01.com"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "\"ROG Strix Morph 96 X\" site:ptt.cc",
+            "queryUrl": "https://www.google.com/search?q=%22ROG%20Strix%20Morph%2096%20X%22%20site%3Aptt.cc"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-03",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"90MP055F-BKTA30\" site:reddit.com",
+            "queryUrl": "https://www.google.com/search?q=%2290MP055F-BKTA30%22%20site%3Areddit.com"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"90MP055F-BKTA30\" site:mobile01.com",
+            "queryUrl": "https://www.google.com/search?q=%2290MP055F-BKTA30%22%20site%3Amobile01.com"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"90MP055F-BKTA30\" site:reddit.com",
+          "queryUrl": "https://www.google.com/search?q=%2290MP055F-BKTA30%22%20site%3Areddit.com",
+          "searchUrl": "https://www.google.com/search?q=%2290MP055F-BKTA30%22%20site%3Areddit.com",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-03"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"90MP055F-BKTA30\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%2290MP055F-BKTA30%22%20site%3Amobile01.com",
+          "searchUrl": "https://www.google.com/search?q=%2290MP055F-BKTA30%22%20site%3Amobile01.com",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-03"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"ROG Strix Morph 96 X\" site:reddit.com problem",
+          "queryUrl": "https://www.google.com/search?q=%22ROG%20Strix%20Morph%2096%20X%22%20site%3Areddit.com%20problem",
+          "searchUrl": "https://www.google.com/search?q=%22ROG%20Strix%20Morph%2096%20X%22%20site%3Areddit.com%20problem",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 3,
+          "candidateUrls": [
+            "https://www.reddit.com/r/ASUSROG/comments/1vzm5v5/new_white_aesthetic_variant_rog_strix_morph_96_x/",
+            "https://www.reddit.com/r/ASUSROG/comments/1wakknl/highly_customizable_strix_morph_96_x_wireless_a/",
+            "https://www.reddit.com/r/ASUS/comments/1w6ug8a/rog_at_gamescom_2026_peripherals_edition/"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.reddit.com/r/ASUSROG/comments/1vzm5v5/new_white_aesthetic_variant_rog_strix_morph_96_x/",
+              "title": "New white aesthetic variant - ROG Strix Morph 96 X Wireless"
+            },
+            {
+              "url": "https://www.reddit.com/r/ASUSROG/comments/1wakknl/highly_customizable_strix_morph_96_x_wireless_a/",
+              "title": "Highly customizable Strix Morph 96 X Wireless - a closer look"
+            },
+            {
+              "url": "https://www.reddit.com/r/ASUS/comments/1w6ug8a/rog_at_gamescom_2026_peripherals_edition/",
+              "title": "ROG at Gamescom 2026 - Peripherals Edition - Featuring the ROG Gladius IV Ace Gaming Mouse, ROG Spatha X 65K Gaming Mouse, ROG Strix Morph 96 X Wireless Gaming Keyboard"
+            }
+          ],
+          "inspectedAt": "2026-12-03"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"ROG Strix Morph 96 X\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22ROG%20Strix%20Morph%2096%20X%22%20site%3Amobile01.com",
+          "searchUrl": "https://www.google.com/search?q=%22ROG%20Strix%20Morph%2096%20X%22%20site%3Amobile01.com",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 2,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7311961",
+            "https://www.mobile01.com/topicdetail.php?f=685&t=7313190"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=351&t=7311961",
+              "title": "【開箱｜心得】全模組DIY客製，獨特設計鍵帽｜ROG Strix Morph 96 X"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=685&t=7313190",
+              "title": "ROG無懼之眼 雙十一特價產品"
+            }
+          ],
+          "inspectedAt": "2026-12-03"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"ROG Strix Morph 96 X\" site:ptt.cc",
+          "queryUrl": "https://www.google.com/search?q=%22ROG%20Strix%20Morph%2096%20X%22%20site%3Aptt.cc",
+          "searchUrl": "https://www.google.com/search?q=%22ROG%20Strix%20Morph%2096%20X%22%20site%3Aptt.cc",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ASUSROG/comments/1vzm5v5/new_white_aesthetic_variant_rog_strix_morph_96_x/",
+          "title": "New white aesthetic variant - ROG Strix Morph 96 X Wireless",
+          "reviewedAuthors": [
+            "Howwanna",
+            "Apart_Cheesecake_382"
+          ],
+          "locator": "Howwanna主文與白色版手托回覆；Apart_Cheesecake_382發售日提問",
+          "sourceExcerpt": "Howwanna介紹PBT鍵帽與白色X版附手托；Apart_Cheesecake_382詢問何時發售，沒有本雪軸中文SKU故障自述。",
+          "specificReason": "新品外觀與供應日期討論，未明90MP055F-BKTA30雪軸中文版本，也不是購後故障；不計作獨立負評作者。",
+          "independentAuthors": 0,
+          "exactModel": false,
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-03",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "新品外觀與供應日期討論，未明90MP055F-BKTA30雪軸中文版本，也不是購後故障；不計作獨立負評作者。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ASUSROG/comments/1wakknl/highly_customizable_strix_morph_96_x_wireless_a/",
+          "title": "Highly customizable Strix Morph 96 X Wireless - a closer look",
+          "reviewedAuthors": [
+            "Howwanna",
+            "ZiverYalcin",
+            "FiddleGreatSticks",
+            "Needitdailytho"
+          ],
+          "locator": "Howwanna功能主文、ZiverYalcin鼠墊提問與FiddleGreatSticks黑色手托需求",
+          "sourceExcerpt": "主文是模組與PBT功能介紹；留言詢問鼠墊、黑色版手托和購買意願，沒有本SKU持有後故障。",
+          "specificReason": "功能宣傳與選購留言不屬本台灣雪軸中文版本的同問題第一人稱回報；不移植黑色非X版規格或問題。",
+          "independentAuthors": 0,
+          "exactModel": false,
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-03",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "功能宣傳與選購留言不屬本台灣雪軸中文版本的同問題第一人稱回報；不移植黑色非X版規格或問題。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ASUS/comments/1w6ug8a/rog_at_gamescom_2026_peripherals_edition/",
+          "title": "ROG at Gamescom 2026 - Peripherals Edition - Featuring the ROG Gladius IV Ace Gaming Mouse, ROG Spatha X 65K Gaming Mouse, ROG Strix Morph 96 X Wireless Gaming Keyboard",
+          "reviewedAuthors": [
+            "ASUS_MKTLeeM"
+          ],
+          "locator": "Brand Affiliate主文ROG Strix Morph 96 X Wireless段落",
+          "sourceExcerpt": "ASUS_MKTLeeM以品牌關係身分介紹Gamescom新品；X鍵盤段落列PBT與手托，其他段落包含不同滑鼠。",
+          "specificReason": "官方關係新品公告，不是獨立購買者的本雪軸中文故障；其他滑鼠留言不計入鍵盤問題。",
+          "independentAuthors": 0,
+          "exactModel": false,
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-03",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "官方關係新品公告，不是獨立購買者的本雪軸中文故障；其他滑鼠留言不計入鍵盤問題。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=351&t=7311961",
+          "title": "【開箱｜心得】全模組DIY客製，獨特設計鍵帽｜ROG Strix Morph 96 X",
+          "reviewedAuthors": [
+            "Pctony888",
+            "wilddog",
+            "幸福人生遊四海",
+            "特卡立",
+            "pluiev",
+            "YYxuanyy",
+            "Tan1007",
+            "Shin Liu",
+            "ChongYu69",
+            "MoonQuakeOvO",
+            "wakada001",
+            "Propecia",
+            "八幡",
+            "嘿啊嘿啊",
+            "Charlie5537",
+            "ane989",
+            "jamesnn",
+            "Lin Lin Lin Lin",
+            "Xiniii",
+            "Xuan0000",
+            "Yxuannn",
+            "fukuro",
+            "Xuan7788",
+            "gordon.",
+            "原來是這樣",
+            "BBAnswer",
+            "萊斯利里恩",
+            "Silvanus.J",
+            "夏君佾",
+            "Tzu268",
+            "barry0302",
+            "cy.n"
+          ],
+          "locator": "全4頁#1–#32；Pctony888 #1/93691400與Xiniii第2頁#19/93700867；Tan1007第1頁#7",
+          "sourceExcerpt": "Pctony888本次雪軸中文開箱整體正面，但明指非透光鍵帽令燈光不明顯、1000Hz上限與升級差異小；Xiniii #19也對鍵帽不透光有意見。其餘32樓為外觀、選購、配色或表情回應。",
+          "specificReason": "已讀同原串4頁；燈效、1000Hz與升級取捨是明示設計限制，不是故障。樓主雪軸中文未列完整SKU，Xiniii未自述持有；其他回應不湊故障人數，仍未達本SKU六名跨兩站同問題。",
+          "independentAuthors": 0,
+          "exactModel": false,
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-03",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "已讀同原串4頁；燈效、1000Hz與升級取捨是明示設計限制，不是故障。樓主雪軸中文未列完整SKU，Xiniii未自述持有；其他回應不湊故障人數，仍未達本SKU六名跨兩站同問題。",
+          "checkedPages": [
+            "https://www.mobile01.com/topicdetail.php?f=351&t=7311961",
+            "https://www.mobile01.com/topicdetail.php?f=351&p=2&t=7311961",
+            "https://www.mobile01.com/topicdetail.php?f=351&p=3&t=7311961",
+            "https://www.mobile01.com/topicdetail.php?f=351&p=4&t=7311961"
+          ]
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=685&t=7313190",
+          "title": "ROG無懼之眼 雙十一特價產品",
+          "reviewedAuthors": [
+            "科技毒蟲",
+            "夢想叫醒我了",
+            "dqfk0521"
+          ],
+          "locator": "科技毒蟲新品表格及#5、#6價格／期限討論",
+          "sourceExcerpt": "原貼將Morph 96 X列新品5490；留言詢問哪裡划算及提醒11/16優惠期限。",
+          "specificReason": "促銷整理與購買討論，沒有本雪軸中文SKU使用後同一故障；活動期限與價格不當上市或史低證據。",
+          "independentAuthors": 0,
+          "exactModel": false,
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-03",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "促銷整理與購買討論，沒有本雪軸中文SKU使用後同一故障；活動期限與價格不當上市或史低證據。"
+        }
+      ],
+      "reports": []
     }
   ]
 }
