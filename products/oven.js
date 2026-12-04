@@ -17,11 +17,11 @@
     "name": "27L 蒸烘烤微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 12492,
-      "converted": 12492,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 14310,
+      "converted": 14310,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同NN-BS607公開價NT$12,492，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同NN-BS607公開價NT$14,310，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900G62BM/000001_1756899692.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900IXECX",
@@ -421,8 +421,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16475,
-      "confidence": "Breville 官方 2026-07-21 來源價；ExchangeRate-API 2026-12-03 匯率換算"
+      "converted": 16468,
+      "confidence": "Breville 官方 2026-07-21 來源價；ExchangeRate-API 2026-12-04 匯率換算"
     },
     "image": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BOV950/BOV950BSS1BUS1/pdp3.png?pdp=",
     "buyUrl": "https://www.breville.com/en-us/product/bov950",
@@ -922,13 +922,13 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 9999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同CSO-500TW公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900HF91A/000001_1768545220.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM0G-A900HF91A",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "20L",
       "尺寸：查不到",
@@ -1421,13 +1421,13 @@
       "currency": "TWD",
       "amount": 15800,
       "converted": 15800,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 15800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同WSO322EB公開價NT$15,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBJ6QA900EO9M8/000001_1716271473.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "32L",
       "尺寸：寬 53 x 深 45.7 x 高 40.5 cm",
@@ -1920,13 +1920,13 @@
       "currency": "TWD",
       "amount": 43920,
       "converted": 43920,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 43920保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 PChome 同VE8966公開價NT$43,920，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "蒸烘烤",
       "尺寸：寬 59.5 x 深 49.5 x 高 45.7 cm",
@@ -2330,8 +2330,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14829,
-      "confidence": "2026-11-04 Chrome人工核對原商品主價、所選版本及購買／預購CTA；依當日匯率換算TWD。；ExchangeRate-API 2026-12-03 匯率換算",
+      "converted": 14822,
+      "confidence": "2026-11-04 Chrome人工核對原商品主價、所選版本及購買／預購CTA；依當日匯率換算TWD。；ExchangeRate-API 2026-12-04 匯率換算",
       "basis": "retailer_current",
       "note": "2026-11-05 人工覆核：原生Chrome原buyURL選定Silver MW101，主機主區449.99USD、Quantity1、主機Addtocart可見啟用，完整載入再次確認。黑色另為MW101BK1／449.99／OutofStock，未轉移。台灣配送未確認，未含國際運費、進口稅、電壓／插頭及台灣保固風險。 不扣個人化折價券、點數、信用卡回饋或贈品價值。"
     },
@@ -2740,8 +2740,8 @@
       "amount": 36900,
       "converted": 36900,
       "basis": "retailer_current",
-      "confidence": "2026-10-31 人工讀全國電子2166309原主頁及原生Chrome可訂購按鈕，採主商品公開標價；活動最終結帳金額未驗證。",
-      "note": "2026-11-01 全國電子2166309 NN-BS10EK主價36900元、可訂購；原頁仍並列舊「預購商品10月中陸續出貨」與「出貨天數3工作日」，實際交期需確認。9–10月每滿10000折1010活動已過期且本輪主頁不再顯示，不延用推算價。"
+      "confidence": "2026-12-04 同版本價格／供貨待確認",
+      "note": "2026-12-04 全國電子原NN-BS10EK主價32900與主購買入口仍有「預購商品10月中陸續出貨」說明，舊交期無法作為現貨證據，先保留36900參考價，需向通路確認實際交期。 實際同版本金額與供貨請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2749,7 +2749,7 @@
     },
     "image": "https://ecimg.elifemall.com.tw/App_Images/753/ERPItem/2026/1013/m_654bcbde-f878-46de-af3f-1d22ea36845b.jpg.webp",
     "buyUrl": "https://www.elifemall.com.tw/product/2166309",
-    "buyLabel": "全國電子（可訂購／交期待確認）",
+    "buyLabel": "全國電子（可訂購／交期待確認）（當日價格／供貨待確認）",
     "specs": [
       "類型：30L蒸烘烤氣炸微波爐；蒸氣、烘烤、燒烤、氣炸與微波五合一，台灣完整型號NN-BS10EK",
       "加熱：64眼紅外線自動加熱感知、旋風微波加熱技術；微波輸出1000W、火力6段",

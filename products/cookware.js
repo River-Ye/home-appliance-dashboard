@@ -2052,7 +2052,7 @@
       "amount": 2289,
       "converted": 2289,
       "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 2289保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 2289保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h44/hef/114625982267422.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/TETSU-Nitriding-Iron-Wok-30-cm/p/136446",
@@ -2250,7 +2250,7 @@
       "amount": 3999,
       "converted": 3999,
       "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 3999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 3999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h61/h4b/367883333861406.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Tefal-Ingenio-Non-Stick-Cookware-with-Lid-6-Piece-Set-Milk-Tea-Pink/p/141472",

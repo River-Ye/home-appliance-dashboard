@@ -326,13 +326,13 @@
       "currency": "TWD",
       "amount": 74900,
       "converted": 74900,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 LG台灣原主區OLED65C6PTA同65吋74900與立即購買；不取其他尺寸或推薦商品金額。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-04 原商品頁本次回應HTTP 403，未以其他來源或舊頁推定當日現價。 本卡TWD 74900保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
     },
     "image": "https://i6.momoshop.com.tw/1781278602/goodsimg/TP000/9148/0000/554/TP00091480000554_L.webp",
     "buyUrl": "https://www.lg.com/tw/tv-soundbars/oled-evo/oled65c6pta/",
-    "buyLabel": "LG 台灣官方",
+    "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
     "specs": [
       "尺寸：不含底座 寬 144.1 x 深 4.51 x 高 82.6 cm；含底座 寬 144.1 x 深 23 x 高 88 cm",
       "重量：不含底座 16.6 kg；含底座 18.4 kg",
@@ -835,10 +835,10 @@
     "name": "BRAVIA 8 65 型 XR OLED 4K HDR Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 84510,
-      "converted": 84510,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 PChome 同Y-65XR80公開價NT$84,510，未另扣個人券、點數與信用卡回饋。",
+      "amount": 93900,
+      "converted": 93900,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同Y-65XR80公開價NT$93,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD06A900HLBJO/000001_1776334113.jpg",
@@ -1962,15 +1962,15 @@
     "name": "65型 4K QLED 120Hz Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 14391,
-      "converted": 14391,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 14391保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 14312,
+      "converted": 14312,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同CQ-65QX250公開價NT$14,312，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADTO-A900JNMOP",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "尺寸：不含底座 寬 144.53 x 深 6.73 x 高 83.15 cm；含底座 寬 144.53 x 深 27.7 x 高 89 cm",
       "重量：查不到",
@@ -2275,13 +2275,13 @@
       "currency": "TWD",
       "amount": 38299,
       "converted": 38299,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡TWD 38299保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 Costco好市多同75Z670NT公開單品價NT$38,299（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hfe/ha8/438072160518174.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/Toshiba-Regza-75-inch-Full-Array-4K-QLED-144Hz-Smart-Monitor-75Z670NT/p/152535",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "尺寸：不含底座 寬 167.3 x 深 7.7 x 高 96.1 cm；含底座 寬 167.3 x 深 34.8 x 高 101.3 cm",
       "重量：不含底座 28 kg；含底座 28.7 kg",
@@ -4331,11 +4331,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 31990,
-    "converted": 31990,
+    "amount": 30990,
+    "converted": 30990,
     "basis": "retailer_current",
-    "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-    "note": "PChome TCL 官方旗艦館原頁 DPADT3-A900K7NI4 主標同型 65A400 Pro，加入購物車啟用，API Qty 10；Price.Low 無數值，公開網路價 NT$31,990。廠商出貨。"
+    "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-04 PChome 同65A400 Pro公開價NT$30,990，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4368,16 +4368,16 @@
   "releaseDate": "找不到",
   "historicalLow": {
     "status": "found",
-    "amount": 31990,
+    "amount": 30990,
     "currency": "TWD",
-    "converted": 31990,
-    "sourceUrl": "https://price.shhwa.cc/product/pchome/DPADT3-A900K7NI4",
-    "sourceTitle": "Lowcast 比價趨勢：PChome TCL 官方旗艦館 65吋 A400 Pro QD-Mini LED 藝術智能連網液晶顯示器(65A400 PRO)",
-    "evidenceSnippet": "Lowcast 同刊登 DPADT3-A900K7NI4 逐日價格於 2026-11-14 收在 NT$31,990。同日 PChome 同 SKU 原商品公開價格相同，API Qty 10。",
-    "sourceKind": "price_history",
+    "converted": 30990,
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DPADT3-A900K7NI4",
+    "sourceTitle": "TCL 65A400 Pro 原商品頁",
+    "evidenceSnippet": "2026-12-04 原商品主標題：官方旗艦館 65吋 A400 Pro QD-Mini LED 藝術智能連網液晶顯示器(65A400 PRO)；PChome DPADT3-A900K7NI4 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 9；採公開價 NT$30,990。 低於原有同款紀錄。",
+    "sourceKind": "retailer_page",
     "confidence": "medium",
-    "checkedAt": "2026-11-15",
-    "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+    "checkedAt": "2026-12-04",
+    "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -4795,11 +4795,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 34257,
-    "converted": 34257,
+    "amount": 33572,
+    "converted": 33572,
     "basis": "retailer_current",
-    "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
-    "note": "2026-11-30 Yahoo購物中心同Y-65XR30M2公開價NT$34,257，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-04 Yahoo購物中心同Y-65XR30M2公開價NT$33,572，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T06:59:59+08:00。"
   },
   "installation": {
     "status": "included_basic",

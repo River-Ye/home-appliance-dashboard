@@ -1770,13 +1770,13 @@
       "currency": "TWD",
       "amount": 2099,
       "converted": 2099,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 2099保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 Costco好市多同FS35150R公開單品價NT$2,099（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h33/h32/333377590099998.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-14-inch-DC-Inverter-Stand-Fan-FS35150R/p/149335",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "14 吋 DC 立扇",
       "110V / 60Hz",

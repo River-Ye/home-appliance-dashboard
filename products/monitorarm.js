@@ -2019,12 +2019,13 @@
       "currency": "TWD",
       "amount": 825,
       "converted": 825,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 825保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 Costco好市多同DA-4550公開單品價NT$825（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hde/h28/102012466561054.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/IRIS-OHYAMA-Monitor-Arm-Clamp-Type-DA-4550/p/135869",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "支援 17-32 吋",
       "承重範圍 8kg",
@@ -2157,14 +2158,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 12095,
+      "converted": 12049,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-03 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-04 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2428,13 +2429,13 @@
       "currency": "TWD",
       "amount": 5990,
       "converted": 5990,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 欣亞原AAS01R完整標題與網路售價5990（6990立即折1000已折）、購買數量可選與主加入購物車。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-04 原商品頁本次回應HTTP 500，未以其他來源或舊頁推定當日現價。 本卡TWD 5990保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/BB9364DD-2E84-41A8-B533-24BEFCE681DC",
     "buyUrl": "https://www.sinya.com.tw/prod/226165",
-    "buyLabel": "欣亞",
+    "buyLabel": "欣亞（當日價格／供貨待確認）",
     "installation": {
       "status": "not_stated",
       "note": "售價為支架本體與原廠夾桌／穿桌配件，不含到府安裝；安裝前需核對 VESA、桌板厚度與螢幕不含腳架重量。"

@@ -404,8 +404,8 @@
     "price": {
       "currency": "USD",
       "amount": 99.99,
-      "converted": 3295,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-03 匯率換算",
+      "converted": 3294,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-04 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-04 Abt原BN701灰色主區Your Price99.99，已含公開manufacturer rebate至12/05/2026，主ADD TO CART啟用；未採旁邊149.99其他商品或個人優惠。 未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險；美國配送條件不等於台灣可送。"
     },
@@ -442,14 +442,14 @@
       "status": "found",
       "amount": 79.99,
       "currency": "USD",
-      "converted": 2636,
+      "converted": 2635,
       "sourceUrl": "https://deal.ai/p/ninja-bn701-professional-plus-blender-6aef3cebb87d9ffb97235f94",
       "sourceTitle": "Deal.ai – Ninja BN701 Professional Plus Blender price history (Abt Electronics)",
       "evidenceSnippet": "Deal.ai 的 BN701 72 oz 逐店紀錄於 2026-11-15 20:34 UTC 擷取 Abt Electronics 新品有貨 US$79.99。Abt 美國原商品頁同型 BN701、UPC 622356561884，11/18 仍為公開售價 US$79.99（原廠即時折讓至 11/21）。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-03 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-04 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -1863,11 +1863,11 @@
     "name": "多功能營養調理機",
     "price": {
       "currency": "TWD",
-      "amount": 3380,
-      "converted": 3380,
-      "confidence": "2026-11-17 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 3099,
+      "converted": 3099,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DMAYGB-A900IW311 原商品主區公開價 NT$3,380，購買按鈕可用，API Qty 7。會員券、點數與卡回饋未計入。"
+      "note": "2026-12-04 PChome 同SMM55公開價NT$3,099，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYGBA900IW311/000001_1767836506.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYGB-A900IW311",
@@ -2062,13 +2062,13 @@
       "currency": "TWD",
       "amount": 1599,
       "converted": 1599,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 Costco好市多同XYFYS007W公開單品價NT$1,599（含運），已核對原父頁連結的149225-WHITE子SKU、選定白色XYFYS007W、主價及數量1與可見啟用主submit；父頁需先選色，未採推薦商品CTA。需會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
+      "note": "2026-12-04 Costco同一SKU公開主價及本商品購買動作未完整互證；保留先前參考價。 本卡TWD 1599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hcd/he8/292858303643678.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/TECO-Blender-With-Variable-Speeds-XYFYS007W/p/149225",
-    "buyLabel": "Costco 好市多（選擇白色XYFYS007W）",
+    "buyLabel": "Costco 好市多（選擇白色XYFYS007W）（當日價格／供貨待確認）",
     "specs": [
       "破壁調理",
       "冷熱調理/豆漿",
@@ -2259,13 +2259,13 @@
       "currency": "TWD",
       "amount": 15999,
       "converted": 15999,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 15999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 Costco好市多同E310公開單品價NT$15,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h26/h56/489268492075038.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Vitamix-Blender-E310-Black/p/162761",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "1.4L 容杯",
       "1200W",

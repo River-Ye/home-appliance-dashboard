@@ -231,8 +231,8 @@
       "amount": 3490,
       "converted": 3490,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 Chrome人工核對所選完整掛燈方案主價與供貨狀態。",
-      "note": "2026-11-04 Chrome核選定「E1133掛燈單品」主價3490元，加入購物車／立即購買可用；490元控制器底座與其他加購品不是掛燈價格。"
+      "confidence": "2026-12-04 同版本價格／供貨待確認",
+      "note": "2026-12-04 原E1133掛燈單品選項明示out-of-stock狀態，頁面預設490為控制器充電底座，不能採為掛燈價格；3490保留同完整掛燈方案先前參考價，不轉用配件或推定整型停產。 實際同版本金額與供貨請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -240,7 +240,7 @@
     },
     "image": "https://shoplineimg.com/5a238dc8080f0658ad003280/682d7caff11f630011504b64/800x.webp?source_format=jpg",
     "buyUrl": "https://www.witsper.com/products/elesense-gemini-light-ultra-e1133",
-    "buyLabel": "WitsPer 智選家（E1133掛燈單品）",
+    "buyLabel": "WitsPer 智選家（E1133掛燈單品）（當日價格／供貨待確認）",
     "specs": [
       "類型：50cm 前後補光桌機螢幕掛燈",
       "配光：非對稱定向投光 3.0、隱藏式光源；DC 調光",
@@ -420,11 +420,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 2490,
-      "converted": 2490,
+      "amount": 2090,
+      "converted": 2090,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 Chrome人工核對所選完整掛燈方案主價與供貨狀態。",
-      "note": "2026-11-04 Chrome核灰色E1132主價2490元、現在預購及立即購買可用；頁面明示預計11月中旬到貨、到貨後依訂單順序出貨，不承諾現貨。"
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 智選家原E1132灰色完整掛燈主區公開價2090（原3400）、主加入購物車／立即購買可用；未採其他燈型或490配件。 未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -909,8 +909,8 @@
       "amount": 2490,
       "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 Chrome人工核對所選完整掛燈方案主價與供貨狀態。",
-      "note": "2026-11-04 Chrome實際選「單掛燈（掛燈1、無線控制器1、線材1）」後主價2490元，加入購物車／立即購買可用；原頁預設雙燈3490元，購買時須切換單掛燈，沒有將雙入價拆算或採配件價。"
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 智選家原頁明確手動切換單掛燈方案（掛燈1、無線控制器1、線材1）後主價2490與主加入購物車／立即購買可用；預設3490是雙燈組，不能拆算，購買時仍需選單掛燈。 未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1175,9 +1175,9 @@
     "price": {
       "currency": "USD",
       "amount": 103.99,
-      "converted": 3427,
+      "converted": 3425,
       "basis": "retailer_current",
-      "confidence": "Yeelight 美國官方商店 2026-08-31 Chrome原頁USD公開新品單件價（1-pack）。本輪重取ExchangeRate-API同批次USD/TWD 31.649299（2026-08-31 00:02 UTC）換算；海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。；ExchangeRate-API 2026-12-03 匯率換算",
+      "confidence": "Yeelight 美國官方商店 2026-08-31 Chrome原頁USD公開新品單件價（1-pack）。本輪重取ExchangeRate-API同批次USD/TWD 31.649299（2026-08-31 00:02 UTC）換算；海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。；ExchangeRate-API 2026-12-04 匯率換算",
       "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
     },
     "installation": {
@@ -1272,9 +1272,9 @@
     "price": {
       "currency": "USD",
       "amount": 79.99,
-      "converted": 2636,
+      "converted": 2635,
       "basis": "retailer_current",
-      "confidence": "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。；ExchangeRate-API 2026-12-03 匯率換算",
+      "confidence": "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。；ExchangeRate-API 2026-12-04 匯率換算",
       "note": "2026-11-05 人工覆核：原生ChromeQuntis主商品VariantCodeF51BK公開79.99USD、InStock，預估美國境內5–7日；未確認台灣配送。未含國際運費、進口稅、供電／插頭與台灣保固風險。 不扣個人化折價券、點數、信用卡回饋或贈品價值。"
     },
     "installation": {
@@ -1369,9 +1369,9 @@
     "price": {
       "currency": "USD",
       "amount": 75.99,
-      "converted": 2504,
+      "converted": 2503,
       "basis": "retailer_current",
-      "confidence": "2026-09-07 下午官方FR52GY顯示USD72.99，但購物區仍標 Ship by September 30th；保留先前USD75.99參考價，較低延後交貨價只追蹤，不作即時現貨價或史低。海外價未含國際運費、進口稅；須核對電壓／插頭／USB 供電，台灣保固及跨國送修不保證。；ExchangeRate-API 2026-12-03 匯率換算"
+      "confidence": "2026-09-07 下午官方FR52GY顯示USD72.99，但購物區仍標 Ship by September 30th；保留先前USD75.99參考價，較低延後交貨價只追蹤，不作即時現貨價或史低。海外價未含國際運費、進口稅；須核對電壓／插頭／USB 供電，台灣保固及跨國送修不保證。；ExchangeRate-API 2026-12-04 匯率換算"
     },
     "installation": {
       "status": "not_stated",
@@ -1465,9 +1465,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2306,
+      "converted": 2305,
       "basis": "retailer_current",
-      "confidence": "2026-10-24人工核對www.quntis.com同型號同版本公開USD 69.99；未扣個人化券、信用卡或點數。；ExchangeRate-API 2026-12-03 匯率換算",
+      "confidence": "2026-10-24人工核對www.quntis.com同型號同版本公開USD 69.99；未扣個人化券、信用卡或點數。；ExchangeRate-API 2026-12-04 匯率換算",
       "note": "2026-10-24官方F45BK黑色45cm單燈公開USD69.99；未含國際運費、進口稅，另須確認USB供電、台灣保固與跨國送修風險。"
     },
     "installation": {
@@ -1562,9 +1562,9 @@
     "price": {
       "currency": "USD",
       "amount": 66.99,
-      "converted": 2208,
+      "converted": 2207,
       "basis": "retailer_current",
-      "confidence": "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。；ExchangeRate-API 2026-12-03 匯率換算",
+      "confidence": "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。；ExchangeRate-API 2026-12-04 匯率換算",
       "note": "2026-11-05 人工覆核：原生ChromeQuntis灰色I51GY主品66.99USD、原69.99、庫存402、主表單Addtocart可見啟用；未確認台灣配送，未含國際運費、進口稅、供電／插頭與台灣保固風險。 不扣個人化折價券、點數、信用卡回饋或贈品價值。"
     },
     "installation": {
@@ -1659,9 +1659,9 @@
     "price": {
       "currency": "USD",
       "amount": 75.99,
-      "converted": 2504,
+      "converted": 2503,
       "basis": "retailer_current",
-      "confidence": "Quntis 官方商店 2026-08-31 Chrome原頁USD公開新品單件價（Warmwhite／US）。本輪重取ExchangeRate-API同批次USD/TWD 31.649299（2026-08-31 00:02 UTC）換算；海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。；ExchangeRate-API 2026-12-03 匯率換算",
+      "confidence": "Quntis 官方商店 2026-08-31 Chrome原頁USD公開新品單件價（Warmwhite／US）。本輪重取ExchangeRate-API同批次USD/TWD 31.649299（2026-08-31 00:02 UTC）換算；海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。；ExchangeRate-API 2026-12-04 匯率換算",
       "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
     },
     "installation": {
@@ -1756,9 +1756,9 @@
     "price": {
       "currency": "USD",
       "amount": 75.99,
-      "converted": 2504,
+      "converted": 2503,
       "basis": "retailer_current",
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。；ExchangeRate-API 2026-12-03 匯率換算",
+      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。；ExchangeRate-API 2026-12-04 匯率換算",
       "note": "2026-11-13 實讀 Playwright 原頁：RGB 選中、美規插頭 US checked、Variant Code I66BK、Sale price USD 75.99、Add to cart 可用，與當日主商品結構價相符；較舊索引 USD 69.99，保留原幣價，台灣配送與運費未確認。"
     },
     "installation": {
@@ -1852,10 +1852,11 @@
     "channel": "global",
     "price": {
       "currency": "USD",
-      "amount": 79.99,
-      "converted": 2636,
+      "amount": 89.99,
+      "converted": 2964,
       "basis": "retailer_current",
-      "confidence": "Quntis 官方商店 2026-08-31 Chrome原頁USD公開新品單件價。本輪重取ExchangeRate-API同批次USD/TWD 31.649299（2026-08-31 00:02 UTC）換算；海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。；ExchangeRate-API 2026-12-03 匯率換算"
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-04 匯率換算",
+      "note": "2026-12-04 Quntis原45cm黑色掛燈Variant Code IMS45BK主價89.99USD與ADD TO CART，未採下方69.99其他型號。 未扣個人券、點數與信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險；美國可配送不等於台灣可送。"
     },
     "installation": {
       "status": "not_stated",

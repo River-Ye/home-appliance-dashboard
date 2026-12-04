@@ -2183,11 +2183,11 @@
     "name": "Circle Reverse Osmosis Water Filtration System",
     "price": {
       "currency": "USD",
-      "amount": 449.99,
-      "converted": 14829,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。；ExchangeRate-API 2026-12-03 匯率換算",
+      "amount": 337.49,
+      "converted": 11116,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-04 匯率換算",
       "basis": "retailer_current",
-      "note": "Brondell 美國 Circle RC100 原商品公開 USD 449.99，主商品購買狀態可用。海外參考，未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "note": "2026-12-04 Brondell美國原Circle整機主Sale Price337.49USD（449.99公開75折）、主Add to Cart可用，HSA/FSA及其他個人節稅或配件不扣入。 未扣個人券、點數與信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險；美國可配送不等於台灣可送。"
     },
     "image": "https://cdn11.bigcommerce.com/s-mpfo2gcqca/images/stencil/1280x1280/products/560/5775/brondell-circle-rc100-reverse-osmosis-system-faucet.jpg__76718.1789593792.jpg?c=1",
     "buyUrl": "https://www.brondell.com/circle-reverse-osmosis-water-filter-system/",
@@ -2223,14 +2223,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9556,
+      "converted": 9552,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-03 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-04 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2793,13 +2793,13 @@
       "currency": "TWD",
       "amount": 44900,
       "converted": 44900,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 LG台灣原WU525BS主區44900與立即購買；1700/675/1025為別列濾芯，不採為主機價格。 未扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原商品頁本次回應HTTP 403，未以其他來源或舊頁推定當日現價。 本卡TWD 44900保留為先前參考價，實際價格與同版本供貨請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a804134b3229c7ed3e5b867/original.jpg?1786790196=&owner_id=68a29a8bdcaaa0001d99fdb7",
     "buyUrl": "https://www.lg.com/tw/water-purifier/all-water-purifier/wu525bs/",
-    "buyLabel": "LG 台灣官方",
+    "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
     "specs": [
       "無水箱廚下型；瞬冰、瞬熱與常溫水",
       "40／75／85°C 熱水；120／250／500 mL 定量",
@@ -2897,7 +2897,9 @@
       "currency": "TWD",
       "amount": 38500,
       "converted": 38500,
-      "confidence": "Rewatt 台灣官方 2026-08-08 exact-model 組合公開價與立即購買入口"
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-04 Rewatt原YO-50搭配BRITA mypure P1淨水組公開38500，原機單獨30600與其他濾芯組不移轉為此組合價格。 未扣個人券、點數與信用卡回饋。"
     },
     "image": "https://www.rewatt.com.tw/wp-content/uploads/elementor/thumbs/BRITA-P1%E7%B5%84%E5%90%88-e1681435669237-q54roko68rk7f2dummzduob2l9dplaam21edwmtjnc.png",
     "buyUrl": "https://www.rewatt.com.tw/yo50/",

@@ -642,11 +642,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR0OA900IFXRC/000001_1780551938.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 29900,
-      "converted": 29900,
-      "confidence": "2026-11-26 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 29400,
+      "converted": 29400,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-26 PChome 同DFB533FW公開價NT$29,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-04 PChome 同DFB533FW公開價NT$29,400，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -953,11 +953,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR0YA900FMAWF/000001_1692315551.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 23310,
-      "converted": 23310,
-      "confidence": "PChome 2026-11-05 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "amount": 20979,
+      "converted": 20979,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-05 PChome原SKU API公開價 23310 TWD；先前促銷金額不沿用。未扣個人券、點數或信用卡回饋；實際配送與安裝條件依通路確認。"
+      "note": "2026-12-04 PChome 同E-7682公開價NT$20,979，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T07:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -2291,7 +2291,7 @@
       "amount": 26999,
       "converted": 26999,
       "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 26999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 26999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/heb/hf0/379632229416990.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/Electrolux-60cm-UltimateCare-300-AirDry-Freestanding-Dishwasher/p/155128",
@@ -2705,11 +2705,11 @@
     "name": "8 人份抽屜式洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 49400,
-      "converted": 49400,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "amount": 41990,
+      "converted": 41990,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-30 PChome 同RKW-601C-SV-TR公開價NT$49,400，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-04 PChome 同RKW-601C-SV-TR公開價NT$41,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBM1KA900FRWDQ/000001_1669194535.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM1K-A900FRWDQ",
@@ -2751,16 +2751,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 44460,
+      "amount": 41990,
       "currency": "TWD",
-      "converted": 44460,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBM1K-A900FRWDQ",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Rinnai 林內 【南紡購物中心】 【RKW-601C-SV-TR】洗碗機(寬60cm)(約8人份)(標準安裝)",
-      "evidenceSnippet": "Lowcast 同刊登 DMBM1K-A900FRWDQ 逐日價格於 2026-11-14 收在 NT$44,460。同日 PChome 同 SKU 原商品主區公開價格相同，API Qty 3。",
-      "sourceKind": "price_history",
+      "converted": 41990,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBM1K-A900FRWDQ",
+      "sourceTitle": "Rinnai RKW-601C-SV-TR 原商品頁",
+      "evidenceSnippet": "2026-12-04 原商品主標題：【南紡購物中心】 【RKW-601C-SV-TR】洗碗機(寬60cm)(約8人份)(標準安裝)；PChome DMBM1K-A900FRWDQ 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 3；採公開價 NT$41,990。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-04",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

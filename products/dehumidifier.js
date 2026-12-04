@@ -17,11 +17,11 @@
     "name": "16 公升高效型變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 14449,
-      "converted": 14449,
+      "amount": 15840,
+      "converted": 15840,
       "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同F-YV32NN公開價NT$14,449，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同F-YV32NN公開價NT$15,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-04T19:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J0L88/000001_1776323540.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
@@ -115,10 +115,10 @@
     "name": "22 公升 PuriCare 雙變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 20900,
-      "converted": 20900,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 PChome 同DE221MWE0公開價NT$20,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "amount": 20610,
+      "converted": 20610,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同DE221MWE0公開價NT$20,610，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4NA900JMY77/000001_1783337653.jpg",
@@ -309,10 +309,10 @@
     "name": "19.6 公升 PuriCare 雙變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 20924,
-      "converted": 20924,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
-      "note": "2026-11-30 Yahoo購物中心同DD201MEE0公開價NT$20,924，未另扣個人券、點數與信用卡回饋。",
+      "amount": 18832,
+      "converted": 18832,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 Yahoo購物中心同DD201MEE0公開價NT$18,832，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T06:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4OA900JX7GH/000001_1783563034.jpg",
@@ -798,11 +798,11 @@
     "name": "9 公升除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 8125,
-      "converted": 8125,
+      "amount": 8811,
+      "converted": 8811,
       "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同F-Y18PN公開價NT$8,125，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同F-Y18PN公開價NT$8,811，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-04T19:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ00A900JB38A/000001_1776329911.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
@@ -896,11 +896,11 @@
     "name": "PuriCare WiFi 變頻除濕機粉紅 16 公升",
     "price": {
       "currency": "TWD",
-      "amount": 13900,
-      "converted": 13900,
+      "amount": 14111,
+      "converted": 14111,
       "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同MD161QPK3公開價NT$13,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同MD161QPK3公開價NT$14,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ07A900HQ3L5/000001_1761827365.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ07-A900HQ3L5",
@@ -994,11 +994,11 @@
     "name": "PuriCare 12 公升雙變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 13231,
-      "converted": 13231,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "amount": 12967,
+      "converted": 12967,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-30 Yahoo購物中心同DD121QWE0公開價NT$13,231，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-04 Yahoo購物中心同DD121QWE0公開價NT$12,967，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T06:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4NA900JF9HP/000001_1778165423.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-12%E5%85%AC%E5%8D%87-%E6%97%A5UV%E6%AE%BA%E8%8F%8C%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9FDD121QWE0-11864251.html",
@@ -1189,11 +1189,11 @@
     "name": "18 公升一級能效 PuriCare 雙變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 17172,
-      "converted": 17172,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "amount": 17900,
+      "converted": 17900,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 Yahoo購物中心同DD181MWE0公開價NT$17,172，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-04 Yahoo購物中心同DD181MWE0公開價NT$17,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4NA900JCHFZ/000001_1783342859.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-PuriCare-18%E5%85%AC%E5%8D%87%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-%E7%99%BD%E8%89%B2-DD181MWE0-11971018.html",
@@ -1580,11 +1580,11 @@
     "name": "6L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 5137,
-      "converted": 5137,
+      "amount": 5571,
+      "converted": 5571,
       "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同F-Y12PS公開價NT$5,137，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-04 PChome 同F-Y12PS公開價NT$5,571，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-04T19:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J9FH9/000001_1776325410.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J9FH9",
@@ -2072,11 +2072,11 @@
     "name": "23 公升超變頻清淨除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 22771,
-      "converted": 22771,
-      "confidence": "2026-11-27 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 23575,
+      "converted": 23575,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-27 PChome 同RD-460VC公開價NT$22,771，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-04 PChome 同RD-460VC公開價NT$23,575，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h2d/h02/421140862271518.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I752Z",
@@ -2497,10 +2497,10 @@
     "name": "乾淨方 Pro 雙氣流變頻美學 25L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 21900,
-      "converted": 21900,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
-      "note": "2026-11-30 Yahoo購物中心同DW-UW25HT-W公開價NT$21,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 20805,
+      "converted": 20805,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 Yahoo購物中心同DW-UW25HT-W公開價NT$20,805，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T06:59:59+08:00。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -2591,8 +2591,8 @@
       "amount": 12999,
       "converted": 12999,
       "basis": "retailer_current",
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 12999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 Costco好市多同WDEE123HTW公開單品價NT$12,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "installation": {
       "status": "not_stated",
@@ -2600,7 +2600,7 @@
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hca/h21/434451464323102.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Whirlpool-12-L-Air-Purifier-Dehumidifier-WDEE123HTW/p/158446",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "除濕能力：12L／日（27°C、RH60%）；原廠除濕適用15坪，實際依濕度與空間條件調整",
       "空氣清淨：可單獨運轉；HEPA等多重過濾與負離子；CASR 1.89cmm，原廠清淨適用3坪",
@@ -2885,11 +2885,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 9628,
-      "converted": 9628,
+      "amount": 10440,
+      "converted": 10440,
       "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 原GlobalMall2EC0320950000302回傳404，改用PChome同完整F-YV20QBH單機DMBQ00-A900KIWQG，主區公開折扣價9628（網路價11600，12/1–12/31任選1件83折已折）、可用主CTA與當日API同ID/Price.Low9628/Qty20互證；不扣貨物稅、個人券、點數或銀行回饋。"
+      "note": "2026-12-04 PChome 同F-YV20QBH公開價NT$10,440，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-04T19:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -2986,10 +2986,10 @@
     "price": {
       "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 12540,
-      "converted": 12540,
-      "confidence": "全聯全電商 SDH-V160N 商品編號 00419511，同型號新品原頁可購，結構化庫存與主區價格一致。",
-      "note": "2026-11-18 查核：全聯全電商新品公開價 NT$12,540（原價 NT$13,340，單件 94 折至 2026-11-30 23:59:59 台灣時間）。免運，廠商預計 5 個工作天出貨；不扣券、點數、刷卡回饋或貨物稅減徵。"
+      "amount": 12673,
+      "converted": 12673,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 全聯全電商SDH-V160N原主區公開單件95折後12673（13340×95%），配送3工作天、主加入購物車可用；不另扣1013點數或登記贈點。 未扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",

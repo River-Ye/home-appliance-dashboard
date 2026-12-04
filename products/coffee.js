@@ -125,9 +125,11 @@
     "name": "Philips 飛利浦 EP3326/94 雙溫萃取全自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 14900,
-      "converted": 14900,
-      "confidence": "台灣飛利浦家電官方網站 2026-08-04 exact-model 公開新品價；台灣公司貨／原廠通路"
+      "amount": 15900,
+      "converted": 15900,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-04 飛利浦台灣原EP3326/94主區15900、加入購物車／立即購買可用，28900是原價；結帳優惠、LINE POINTS、贈品及個人券不另扣。 未扣個人券、點數與信用卡回饋。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_ac10e200_8033_4a0d_a1b1306abcbc18f8?$pnglarge$",
     "buyUrl": "https://www.philips-da.com.tw/products/ep3326",
@@ -446,11 +448,11 @@
     "name": "Philips 飛利浦 EP3347/84 LatteGo 雙溫萃取全自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 26550,
-      "converted": 26550,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "amount": 26556,
+      "converted": 26556,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "全國電子原商品 #2149579 為 Philips EP3347/84，主區公開預購價 NT$26,550、加入購物車可用；商品主區明示預購接單，依排單順序出貨。"
+      "note": "2026-12-04 全國電子同EP3347/84金色、商品貨號2149579主價26556、出貨3工作天與主加入購物車／直接購買，未採31900原價。 未扣個人券、點數與信用卡回饋。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_635dc934_7995_4bd3_9be963f05e9b68b4?$pnglarge$",
     "buyUrl": "https://www.elifemall.com.tw/product/2149579",
@@ -2061,10 +2063,10 @@
     "name": "Barista EX 系列經典義式濃縮咖啡機（爵士灰）",
     "price": {
       "currency": "TWD",
-      "amount": 6911,
-      "converted": 6911,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同GL-5700公開價NT$6,911，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "amount": 6565,
+      "converted": 6565,
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 PChome 同GL-5700公開價NT$6,565，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT09A900IXUVD/000001_1769478978.jpg",

@@ -17,12 +17,12 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 LG台灣原主區WD-S90VDW白色9kg/6kg20900與立即購買；不取下方其他洗衣機。 未扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-04 原商品頁本次回應HTTP 403，未以其他來源或舊頁推定當日現價。 本卡TWD 20900保留為先前參考價，實際價格與同版本供貨請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "LG 台灣官方",
+    "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
     "buyUrl": "https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s90vdw/",
     "specs": [
       "洗烘衣機：LG樂金 9公斤WiFi蒸洗脫烘滾筒洗衣機 WD-S90VDW 贈基本安裝 (獨家送好禮)",
@@ -2231,7 +2231,7 @@
       "converted": 18999,
       "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-04 Costco同一SKU公開主價及本商品購買動作未完整互證；保留先前參考價。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h62/h7f/332442479263774.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-11-kg-7-kg-Ultimate-Care-500-Washer-Dryer-EWW1123P5WC/p/151339",
@@ -2759,12 +2759,12 @@
       "currency": "TWD",
       "amount": 85111,
       "converted": 85111,
-      "confidence": "2026-12-04 同版本供貨條件已核對，金額保留先前參考價",
+      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 LG台灣WD-S22FHDB原頁主區86900、預購，明示將於2026年12月9日按購買次序發貨；不採套組99800與下方其他商品，保留85111先前參考價，未當現貨或史低。"
+      "note": "2026-12-04 原商品頁本次回應HTTP 403，先前預購或供貨條件未能重新確認。 本卡TWD 85111保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "LG 台灣官方（預購／12月9日起出貨）",
+    "buyLabel": "LG 台灣官方（預購／12月9日起出貨）（當日價格／供貨待確認）",
     "buyUrl": "https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s22fhdb/",
     "specs": [
       "洗/乾容量：22kg / 15kg",
@@ -3161,11 +3161,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 64201,
-      "converted": 64201,
+      "amount": 67860,
+      "converted": 67860,
       "basis": "retailer_current",
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "2026-11-13 myfone 原頁左開 NA-LX128EL 公開網路價 NT$64,201，Chrome 主商品有放入購物車，含基本安裝與舊機回收。原廠登錄回饋另計；旺季安裝約 14–21 個工作天以上，偏遠及超出標準施工另計。"
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 myfone原NA-LX128EL左開式完整12/6kg主機網路限定價67860與主放入購物車可用；含基本安裝與舊機回收，未扣原廠登錄送3000。 未扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",

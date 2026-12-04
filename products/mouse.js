@@ -1059,10 +1059,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 999,
-      "converted": 999,
+      "amount": 1349,
+      "converted": 1349,
       "basis": "retailer_current",
-      "confidence": "2026-10-24 人工核對 www.inpad.com.tw 同型號與所選版本公開價 TWD 999，可下單；未扣會員、信用卡或點數。"
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 硬派精璽原Cobra有線RZ01-04650100-R3M1主價1349、放入購物車可用，未採380/450加購商品。 未扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1183,10 +1184,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 1311,
-      "converted": 1311,
+      "amount": 1312,
+      "converted": 1312,
       "basis": "retailer_current",
-      "confidence": "2026-10-24 人工核對 www.inpad.com.tw 同型號與所選版本公開價 TWD 1311，可下單；未扣會員、信用卡或點數。"
+      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-04 硬派精璽原Basilisk V3 RZ01-04000100-R3M1主促銷價1312、放入購物車可用，2099為原價，未採380/450加購商品。 未扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3678,8 +3680,8 @@
     "amount": 3912,
     "converted": 3912,
     "basis": "retailer_current",
-    "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-04 良興原MAAS051 ROG Harpe II Ace主區促銷3912與主加入購物車，未扣滿額券、回饋金或加贈鼠墊。 未扣個人券、點數或信用卡回饋。"
+    "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-04 原商品主區尚未能重現同版本可用購買動作，不推定為可購現價。 本卡TWD 3912保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -3687,7 +3689,7 @@
   },
   "image": "https://shop.asus.com/media/catalog/product/5/3/53c1a25da96a63ad3bfc3b0e2d96848e.png",
   "buyUrl": "https://www.sanjing3c.com.tw/prod-MAAS051.html",
-  "buyLabel": "良興購物網",
+  "buyLabel": "良興購物網（當日價格／供貨待確認）",
   "specs": [
     "類型：標準型無線電競滑鼠，P723 黑色，料號 90MP0490-BMUA00",
     "握型／慣用手：右手半對稱；側腰收窄，建議依手長和抓握習慣試握",
