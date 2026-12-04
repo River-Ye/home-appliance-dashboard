@@ -17,11 +17,11 @@
     "name": "16 公升高效型變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 15840,
-      "converted": 15840,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 14449,
+      "converted": 14449,
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同F-YV32NN公開價NT$15,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-04T19:59:59+08:00。"
+      "note": "2026-12-05 PChome 同F-YV32NN公開價NT$14,449，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J0L88/000001_1776323540.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
@@ -409,8 +409,8 @@
       "currency": "TWD",
       "amount": 5690,
       "converted": 5690,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ34A900HD2SP/000001_1767074559.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ34-A900HD2SP",
@@ -798,11 +798,11 @@
     "name": "9 公升除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 8811,
-      "converted": 8811,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 8125,
+      "converted": 8125,
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同F-Y18PN公開價NT$8,811，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-04T19:59:59+08:00。"
+      "note": "2026-12-05 PChome 同F-Y18PN公開價NT$8,125，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ00A900JB38A/000001_1776329911.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
@@ -1094,8 +1094,8 @@
       "currency": "TWD",
       "amount": 15500,
       "converted": 15500,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900JBQP2/000001_1759892926.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4Y-A900JBQP2",
@@ -1387,8 +1387,8 @@
       "currency": "TWD",
       "amount": 3790,
       "converted": 3790,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900I7NSN/000001_1767929673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900I7NSN",
@@ -1580,11 +1580,11 @@
     "name": "6L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 5571,
-      "converted": 5571,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 5137,
+      "converted": 5137,
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同F-Y12PS公開價NT$5,571，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-04T19:59:59+08:00。"
+      "note": "2026-12-05 PChome 同F-Y12PS公開價NT$5,137，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J9FH9/000001_1776325410.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J9FH9",
@@ -2885,11 +2885,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 10440,
-      "converted": 10440,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 9628,
+      "converted": 9628,
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同F-YV20QBH公開價NT$10,440，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-04T19:59:59+08:00。"
+      "note": "2026-12-05 PChome 同F-YV20QBH公開價NT$9,628，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -2986,10 +2986,10 @@
     "price": {
       "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 12673,
-      "converted": 12673,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 全聯全電商SDH-V160N原主區公開單件95折後12673（13340×95%），配送3工作天、主加入購物車可用；不另扣1013點數或登記贈點。 未扣個人券、點數與信用卡回饋。"
+      "amount": 12540,
+      "converted": 12540,
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-05 全聯全電商SDH-V160N原主區公開單件94折後12540（13340×94%，通路取整），配送3工作天、主加入購物車可用；不另扣1003點數或登記贈點。 未扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",

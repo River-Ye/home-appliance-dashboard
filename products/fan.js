@@ -214,8 +214,8 @@
       "currency": "TWD",
       "amount": 9990,
       "converted": 9990,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900J971J/000001_1767758265.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J971J",
@@ -1670,8 +1670,8 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 2999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 2999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hc9/h49/348867521806366.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/DeWALT-40-cm-Drum-Fan/p/9631000",
@@ -2090,8 +2090,8 @@
     "amount": 2899,
     "converted": 2899,
     "basis": "retailer_current",
-    "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 2899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-05 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 2899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "not_stated",

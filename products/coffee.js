@@ -127,9 +127,9 @@
       "currency": "TWD",
       "amount": 15900,
       "converted": 15900,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 飛利浦台灣原EP3326/94主區15900、加入購物車／立即購買可用，28900是原價；結帳優惠、LINE POINTS、贈品及個人券不另扣。 未扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-05 飛利浦台灣原EP3326/94主區15900、加入購物車／立即購買可用，28900是原價；結帳優惠、LINE POINTS、贈品及個人券不另扣。 未扣個人券、點數與信用卡回饋。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_ac10e200_8033_4a0d_a1b1306abcbc18f8?$pnglarge$",
     "buyUrl": "https://www.philips-da.com.tw/products/ep3326",
@@ -450,9 +450,9 @@
       "currency": "TWD",
       "amount": 26556,
       "converted": 26556,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 全國電子同EP3347/84金色、商品貨號2149579主價26556、出貨3工作天與主加入購物車／直接購買，未採31900原價。 未扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-05 全國電子同EP3347/84金色、商品貨號2149579主價26556、出貨3工作天與主加入購物車／直接購買，未採31900原價。 未扣個人券、點數與信用卡回饋。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_635dc934_7995_4bd3_9be963f05e9b68b4?$pnglarge$",
     "buyUrl": "https://www.elifemall.com.tw/product/2149579",
@@ -559,9 +559,9 @@
       "currency": "TWD",
       "amount": 36900,
       "converted": 36900,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-21 飛利浦台灣家電官店EP5547/90星光銀主價NT$36,900，原價NT$49,900；所選主商品可下單，實際交期待確認。贈品依結帳與剩餘數量，未扣回饋或贈品價值；不沿用頁面已過期11/15贈品活動。"
+      "note": "2026-12-05 飛利浦台灣原星光銀EP5547/90主價36900、商品編號EP5547/90及主加入購物車／立即購買；咖啡豆與贈品不折現，未採耗材加購價。 未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_8236e6d7_84b6_4a40_a27587047fae427e?$pnglarge$",
     "buyUrl": "https://www.philips-da.com.tw/products/ep554790",
@@ -668,9 +668,9 @@
       "currency": "TWD",
       "amount": 23900,
       "converted": 23900,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 欣格原ECAM290.43.SB/29043主機商品編號ECAM29043SB、23900及主加入購物車／立即購買，12/1–12/16現折2000，未採290.84推薦機或配件。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-05 欣格原ECAM290.43.SB/29043主機商品編號ECAM29043SB、23900及主加入購物車／立即購買，12/1–12/16現折2000，未採290.84推薦機或配件。 未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900GX8R8/000007_1700470715.jpg",
     "buyUrl": "https://www.idelonghi.com.tw/ja/products/ecam29043",
@@ -777,8 +777,8 @@
       "currency": "TWD",
       "amount": 30900,
       "converted": 30900,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 30900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 30900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT03A900J0QWV/000001_1779441345.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900J0QWV",
@@ -992,8 +992,8 @@
       "currency": "TWD",
       "amount": 63800,
       "converted": 63800,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 63800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 63800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT3GA900JFELW/000001_1762414552.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT3G-A900JFELW",
@@ -1415,8 +1415,8 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/69fb8a2ae4-Gd-11322933.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Philips-%E9%A3%9B%E5%88%A9%E6%B5%A6-Saeco%E5%8D%8A%E8%87%AA%E5%8B%95%E7%BE%A9%E5%BC%8F%E5%92%96%E5%95%A1%E6%A9%9F-EMS5110-02-11322933.html",
@@ -1848,8 +1848,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC4WA900H8QLE/000001_1786352320.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC4W-A900H8QLE",
@@ -2174,9 +2174,9 @@
       "currency": "TWD",
       "amount": 25900,
       "converted": 25900,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 欣格原EC9255M/9255主機商品編號EC9255MEX2、25900及主加入購物車／立即購買，12/1–12/16現折2000，未採拉花杯或除鈣劑。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-05 欣格原EC9255M/9255主機商品編號EC9255MEX2、25900及主加入購物車／立即購買，12/1–12/16現折2000，未採拉花杯或除鈣劑。 未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://www.stilusa.com.tw/zh-TW/products/ec9255m",

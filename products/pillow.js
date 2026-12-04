@@ -723,5 +723,35 @@
     });
   }
 
+  {
+    const product = products.find(({ id }) => id === "pillow-tempur-symphony-medium");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 8880,
+        "converted": 8880,
+        "basis": "retailer_current",
+        "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-05 丹普原Medium長63寬43高12.5cm、variant34660708909211／TPILSYMM主價8880與立即購買，同源當日JSON同SKU888000分available=true，不移轉Large。 未扣個人券、點數或信用卡回饋。"
+      },
+      "buyLabel": "TEMPUR 台灣官方商城（MEDIUM）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-emma-black-diamond");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 3199,
+        "converted": 3199,
+        "basis": "retailer_current",
+        "confidence": "2026-12-05 同版本供貨條件已核對，金額保留先前參考價",
+        "note": "2026-12-05 原主商品仍為40×70cm數量2、雙入總價5599；2799.5只是雙入平均，非單入可買價。保留單顆3199先前參考價，單入價格與供貨待確認。"
+      },
+      "buyLabel": "Emma 台灣官方（原頁雙入，單入價待確認）"
+    });
+  }
+
   dashboard.registerProducts("pillow", products);
 })();

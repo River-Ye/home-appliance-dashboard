@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原商品頁本次回應HTTP 403，未以其他來源或舊頁推定當日現價。 本卡TWD 20900保留為先前參考價，實際價格與同版本供貨請向原通路確認。",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原商品頁本次回應HTTP 403，未以其他來源或舊頁推定當日現價。 本卡TWD 20900保留為先前參考價，實際價格與同版本供貨請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -757,9 +757,9 @@
       "currency": "TWD",
       "amount": 43900,
       "converted": 43900,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 43900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-05 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 43900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -1180,8 +1180,8 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1605,10 +1605,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/41046DB844-SP-12334280.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 37260,
-      "converted": 37260,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 Yahoo購物中心同NA-V150MDH公開價NT$37,260，未另扣個人券、點數與信用卡回饋。",
+      "amount": 34652,
+      "converted": 34652,
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-05 Yahoo購物中心同NA-V150MDH公開價NT$34,652，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T07:30:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2229,9 +2229,9 @@
       "currency": "TWD",
       "amount": 18999,
       "converted": 18999,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 Costco同一SKU公開主價及本商品購買動作未完整互證；保留先前參考價。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-05 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h62/h7f/332442479263774.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-11-kg-7-kg-Ultimate-Care-500-Washer-Dryer-EWW1123P5WC/p/151339",
@@ -2759,9 +2759,9 @@
       "currency": "TWD",
       "amount": 85111,
       "converted": 85111,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 原商品頁本次回應HTTP 403，先前預購或供貨條件未能重新確認。 本卡TWD 85111保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
+      "note": "2026-12-05 原商品頁本次回應HTTP 403，先前預購或供貨條件未能重新確認。 本卡TWD 85111保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "LG 台灣官方（預購／12月9日起出貨）（當日價格／供貨待確認）",
@@ -2978,11 +2978,11 @@
     "name": "10/7kg i-DOS 智慧聯網洗脫烘",
     "price": {
       "currency": "TWD",
-      "amount": 50000,
-      "converted": 50000,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 46000,
+      "converted": 46000,
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 Yahoo購物中心同WNC554A0TC公開價NT$50,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-05 Yahoo購物中心同WNC554A0TC公開價NT$46,000，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T07:30:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAID7A900IHEVX/000001_1776657918.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/BOSCH%E5%8D%9A%E4%B8%96-10-7%E5%85%AC%E6%96%A4%E9%AB%98%E6%95%88%E6%99%BA%E6%85%A7%E6%BB%BE%E7%AD%92%E6%B4%97%E8%84%AB%E7%83%98-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-220V%E6%8B%89%E9%9B%BB-WNC554A0TC-11546320.html",
@@ -3161,11 +3161,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 67860,
-      "converted": 67860,
+      "amount": 64201,
+      "converted": 64201,
       "basis": "retailer_current",
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 myfone原NA-LX128EL左開式完整12/6kg主機網路限定價67860與主放入購物車可用；含基本安裝與舊機回收，未扣原廠登錄送3000。 未扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-05 myfone原NA-LX128EL左開式完整12/6kg主機網路限定價64201與主放入購物車可用；含基本安裝與舊機回收，未扣原廠登錄送3000。 未扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3275,8 +3275,8 @@
       "amount": 34900,
       "converted": 34900,
       "basis": "retailer_current",
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 34900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 34900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3966,8 +3966,8 @@
       "amount": 39900,
       "converted": 39900,
       "basis": "retailer_current",
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-21 全聯全電商997069同WS-H139WD完整機公開特價NT$39,900，含基本安裝與舊機回收；大型家電專人約配。未另扣再折回饋500元、會員券、信用卡或點數。"
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-05 全聯PXBox原997069同WS-H139WD完整機主區39900、含基本安裝及舊機回收，主加入購物車啟用；約配大家電由專人聯繫配送，額外500回饋不扣入。 未扣個人券、點數或信用卡回饋。"
     },
     "buyUrl": "https://pxbox.es.pxmart.com.tw/product/997069",
     "buyLabel": "全聯全電商",

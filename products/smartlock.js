@@ -648,8 +648,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-04",
-      "note": "2026-12-04 同SKU記錄最低NT$15,200；欠同額原日單件公開價與完整供貨條件，維持找不到可靠史低。"
+      "checkedAt": "2026-12-05",
+      "note": "2026-12-05 同SKU記錄最低NT$15,200；欠同額原日單件公開價與完整供貨條件，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1095,9 +1095,9 @@
       "currency": "TWD",
       "amount": 20852,
       "converted": 20852,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡TWD 20852保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-05 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡TWD 20852保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JBQF3/000001_1782804231.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JBQF3",
@@ -2024,8 +2024,8 @@
       "amount": 9638,
       "converted": 40524,
       "basis": "retailer_current",
-      "confidence": "EasyLock 香港 2026-08-28 exact-model 公開促銷價；ExchangeRate-API 2026-12-04 匯率換算",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-04 匯率換算",
+      "note": "2026-12-05 EasyLock香港原V7 Max深空灰主區HKD9638與加入購物車；未採網站橫幅V5 Max4888或EL800VF6888，安裝地區限香港，台灣安裝需另確認。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "installation": {
       "status": "included_basic",
@@ -2033,7 +2033,7 @@
     },
     "image": "https://easylock.com.hk/cdn/shop/files/Lockin-V7-Max-726x726.webp?v=1782731439&width=700",
     "buyUrl": "https://easylock.com.hk/products/lockin-v7-max-gy",
-    "buyLabel": "EasyLock 香港（來源待確認）",
+    "buyLabel": "EasyLock 香港",
     "specs": [
       "掌靜脈/指靜脈/3D 人臉",
       "三鏡頭 / 內外雙 5 吋螢幕",
@@ -2597,9 +2597,9 @@
       "currency": "TWD",
       "amount": 9500,
       "converted": 9500,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-28 愛購智能+同MI-510F新品公開價NT$9,500，主區明示尚有庫存；含基本安裝、台灣三年保固。配送限台灣本島；運費未單列，額外材料與施工按現場報價，需先確認門型。未扣紅利、個人券與信用卡回饋。"
+      "note": "2026-12-05 樂買同MI-510F主商品ML01-MI510F-10、9500、庫存6、主加入購物車／立即購買，含基本安裝與三年保固；未採配件藍牙模組4700或感應卡220。 未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjE3NDQ0L3Byb2R1Y3RzLzMzMzg5MDQwLzE2MTgxMTM5NTFfMzJjNTU0OGExZGVmODgyYmYxNmYuanBlZyJdLFsicCIsInRodW1iIiwiNjAweDYwMCJdXQ.jpeg?sha=e30c25f2ec7d6014",
     "buyUrl": "https://www.lovebuyigo.com.tw/products/milre-mi510f",
@@ -2895,8 +2895,8 @@
       "currency": "TWD",
       "amount": 10555,
       "converted": 10555,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 10555保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 10555保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I8ITU/000001_1753416985.jpg",
@@ -3382,8 +3382,8 @@
       "currency": "TWD",
       "amount": 36800,
       "converted": 36800,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 36800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 36800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2QWO/000001_1782963114.jpg",
@@ -3578,8 +3578,8 @@
       "currency": "TWD",
       "amount": 8990,
       "converted": 8990,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE36A900EXHPC/000001_1776403865.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE36-A900EXHPC",
@@ -3967,8 +3967,8 @@
       "currency": "TWD",
       "amount": 6165,
       "converted": 6165,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 6165保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 6165保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS3CA900HOV94/000001_1722063380.jpg",
@@ -4359,8 +4359,8 @@
       "currency": "TWD",
       "amount": 19890,
       "converted": 19890,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J5GYW/000001_1755762130.jpg",
@@ -4555,13 +4555,13 @@
       "currency": "TWD",
       "amount": 31160,
       "converted": 31160,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同A50公開價NT$31,160，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。"
+      "note": "2026-12-05 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/10 - 2026/12/14；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 31160保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2WIC/000001_1783308785.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K2WIC",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "12 合 1",
       "人臉/指紋/掌靜脈",
@@ -4653,13 +4653,13 @@
       "currency": "TWD",
       "amount": 32110,
       "converted": 32110,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 PChome 同A90公開價NT$32,110，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/10 - 2026/12/14；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 32110保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2STR/000001_1783309040.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K2STR",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "13 合 1",
       "人臉/指紋/掌靜脈",
@@ -5152,8 +5152,8 @@
       "amount": 33180,
       "converted": 33180,
       "basis": "retailer_current",
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 Philips DDL902-MFVP-11HWS 原購買頁公開NT$33,180，可下單；未扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-05 飛利浦台灣總代理原曜石黑variant43280997449937主區33180、現貨陸續寄出中、主CTA啟用；同源當日JSON同variant3318000分available=true。完整DDL902-MFVP-11HWS對應沿用既有同一variant證據，不移轉其他型號。 未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -5250,8 +5250,8 @@
       "amount": 17121,
       "converted": 17121,
       "basis": "retailer_current",
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 FIBRE FB70K 原購買頁公開NT$17,121，可下單；未扣個人券、點數或信用卡回饋。門厚、門向及安裝費須先由原廠確認，主頁未明示含基本安裝。"
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-05 FIBRE台灣原FB70K主區17121與加入購物車可用，門厚／門向／深紅古選項存在，安裝總額先確認。初次同URL逾時，成功重試紀錄另存。 未扣個人券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",

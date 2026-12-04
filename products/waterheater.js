@@ -3702,10 +3702,10 @@
       "currency": "TWD",
       "amount": 58294,
       "converted": 58294,
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-04 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 58294保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-05 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 58294保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -4963,10 +4963,10 @@
       "currency": "TWD",
       "amount": 49000,
       "converted": 49000,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-11-22 Dajinan 大金安原商品DJNHP-200L完整一體機公開NT$49,000，含送貨、不含安裝；標準安裝另NT$6,000，樓層搬運及吊車另計，實際施工依現場。"
+      "note": "2026-12-05 大金安DJNHP-200L完整一體機原主區目前價49000、原70000與主加入購物車，含送貨不含安裝，標準安裝6000及樓層吊運另計。 未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -5195,8 +5195,8 @@
       "converted": 18990,
       "basis": "retailer_current",
       "scope": "single_unit",
-      "confidence": "2026-12-04 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-04 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 18990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-05 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 18990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
