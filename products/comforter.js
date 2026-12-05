@@ -1657,6 +1657,111 @@
     });
   }
 
+  {
+    const product = products.find(({ id }) => id === "comforter-hiyori-thin-deat3aa900bfnyl");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 750,
+        "converted": 750,
+        "basis": "retailer_current",
+        "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 750保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-shikoku-washable-debclla900jcc6a");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 5856,
+        "converted": 5856,
+        "basis": "retailer_current",
+        "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 5856保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-shikoku-sofair-deatgma900hqsfg");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 9231,
+        "converted": 9231,
+        "basis": "retailer_current",
+        "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-06 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 9231保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-tonia-graphene-debcb6a900gropd");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 4980,
+        "converted": 4980,
+        "basis": "retailer_current",
+        "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 4980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900c15jx");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1415,
+        "converted": 1415,
+        "basis": "retailer_current",
+        "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1415保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900c15xv");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1510,
+        "converted": 1510,
+        "basis": "retailer_current",
+        "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1510保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900aytrq");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2650,
+        "converted": 2650,
+        "basis": "retailer_current",
+        "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 2650保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
   dashboard.registerProducts("comforter", [
     ...products,
     {

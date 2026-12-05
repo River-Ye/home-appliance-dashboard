@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-03T00:00:00+08:00",
-    "total": 1300,
-    "researchedThisRun": 2,
+    "checkedAt": "2026-12-06T00:00:00+08:00",
+    "total": 1301,
+    "researchedThisRun": 1,
     "found": 379,
-    "missing": 921,
+    "missing": 922,
     "byConfidence": {
       "official": 190,
-      "not_found": 918,
+      "not_found": 919,
       "retailer_explicit": 26,
       "credible_article": 52,
       "high": 87,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增/身份更正商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-03新增BPLDS12DM及90MP055F-BKTA30上市研究；既有1298筆逐筆證據與日期保留。"
+    "scopeNote": "2026-12-06僅新增COFO Eda上市研究；既有1300筆逐筆證據與日期保留。"
   },
   "results": [
     {
@@ -40149,6 +40149,39 @@
           "url": "https://www.eclife.com.tw/keyboard/moreinfo_214830.htm",
           "title": "良興同雪軸中文新品",
           "outcome": "當期可購不代表上市日。"
+        }
+      ]
+    },
+    {
+      "id": "monitorarm-cofo-eda",
+      "category": "monitorarm",
+      "brand": "COFO",
+      "model": "Eda",
+      "name": "無重力螢幕懸臂 Eda 上下雙臂（黑色，預購／交期待確認）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.cofo.com.tw/products/cofo-mount_arms_eda_buy",
+      "sourceTitle": "COFO Taiwan Eda本型官方頁",
+      "evidenceSnippet": "官方本型頁與台灣購物來源可核規格與可接單資訊，未提供明確實際上市／發售日。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-06",
+      "reason": "2024設計獎、Shopify published_at／created_at與預計出貨日不是本款實際上市日；不以Pro/Duo首次販售日借給Eda。",
+      "query": "\"COFO\" \"Eda\" 上市 發售",
+      "auditQueries": [
+        "\"COFO\" \"Eda\" 上市 發售",
+        "\"COFO\" \"Eda\" released launch date"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://www.cofo.com.tw/products/cofo-mount_arms_eda_buy",
+          "title": "COFO Taiwan Eda官方",
+          "outcome": "未明示上市日；預計出貨日不可替代。"
+        },
+        {
+          "url": "https://www.ubstore.com.tw/products/cofo-monitor-arm-eda",
+          "title": "UBStore Eda",
+          "outcome": "預購交期，不代表上市日。"
         }
       ]
     }

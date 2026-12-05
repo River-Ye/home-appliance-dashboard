@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-06",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -104497,6 +104497,66 @@
           "queryUrl": "https://www.google.com/search?q=%22ROG%20Strix%20Morph%2096%20X%22%20site%3Aptt.cc"
         }
       ]
+    },
+    {
+      "id": "monitorarm-cofo-eda",
+      "category": "monitorarm",
+      "brand": "COFO",
+      "model": "Eda",
+      "name": "無重力螢幕懸臂 Eda 上下雙臂（黑色，預購／交期待確認）",
+      "status": "completed",
+      "reviewedAt": "2026-12-06",
+      "reviewBatch": "monitorarm",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Mobile01",
+        "Reddit",
+        "flyingV"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"COFO\" \"Eda\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Amobile01.com"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"COFO\" \"Eda\" site:reddit.com",
+          "queryUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Areddit.com"
+        }
+      ],
+      "candidateDisposition": "Eda：人工覆核Mobile01與Reddit exact型號查詢均無本款結果；廣泛搜尋找到flyingV一位Eda加購交期抱怨，原頁已讀並排除Pro2椅背故障混型。",
+      "representativeSources": [
+        {
+          "platform": "flyingV",
+          "url": "https://www.flyingv.cc/projects/36822/comments",
+          "title": "COFO專業級工學椅Pro2募資留言（含Eda加購交期）"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "flyingV",
+          "url": "https://www.flyingv.cc/projects/36822/comments",
+          "title": "COFO專業級工學椅Pro2募資留言（含Eda加購交期）",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "杜慶聰"
+          ],
+          "locator": "留言作者杜慶聰之Eda加購配送提問與COFO Taiwan回覆；頁內搜尋 Eda",
+          "sourceExcerpt": "杜慶聰明指加購Eda上下雙臂尚未收到，品牌回覆當時預計一月底出貨。相鄰留言談椅背高度故障與椅子退款，產品是Pro2工學椅，不是Eda懸臂。",
+          "specificReason": "Eda在本原頁只有一名可辨識作者的交貨進度抱怨，未自述支架使用後故障；不可把不同Pro2椅背故障作者借來湊Eda六名跨站同問題，保留交期風險於商品缺點。",
+          "outcome": "excluded",
+          "reason": "一位Eda加購交期抱怨不足建立六人跨至少兩原始站的同款集中問題；其他椅背故障屬Pro2工學椅。",
+          "reviewedAt": "2026-12-06",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        }
+      ],
+      "reviewerNote": "Eda：本輪實際執行跨Mobile01/Reddit限制網域的exact查詢，搜尋工具回空結果；Google URL為可重現查詢入口，直接HTTP框架不當沒有候選證據。另人工讀flyingV Eda作者與品牌回覆，僅一位交貨延遲。無法證實六位跨兩原站同問題，不等於沒有負評，未以Pro/Duo或Pro2工學椅回報代替。",
+      "attestation": "manual_original_pages_reviewed",
+      "reports": []
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-03T00:00:00+08:00",
-    "total": 1300,
+    "checkedAt": "2026-12-06T00:00:00+08:00",
+    "total": 1301,
     "commonIssueProducts": 55,
-    "noCommonIssueProducts": 1245,
+    "noCommonIssueProducts": 1246,
     "pendingManualReview": 0,
     "commonIssues": 56,
     "searchUnavailable": 614,
@@ -56,9 +56,10 @@
       "2026-11-23 新增M850 Lconsumer石墨黑910-007723，人工處置14個候選（11頁原文可重現，另三個二手/影片頁未能獨立重現並排除為證據）；品牌泛論、其他型號、未知SKU與OpenLogi個案分開，未達同問題6人且跨2站。既有逐筆研究日期不變。",
       "2026-11-23 新增WD5M21A／H9A4A人工查詢Mobile01及Reddit硬體型號＋商品名，並延伸PTT、商品名；F25逐讀Costco兩評（僅一名負向一站）、Hatena非實機、EFTM其他LT型；H60逐讀Kukinews單一韓國評測與Nate同文，均不足同問題六名跨兩原始網站。查詢稀少不表示完全無負評。舊逐筆日期不變。",
       "2026-11-26 新增TCL65C7L，逐項人工覆核PTT、Mobile01及Costco共18筆原頁候選，未達同問題6人且跨2站；既有1289筆逐型號研究日期不變。",
-      "2026-12-03僅新增BPLDS12DM及90MP055F-BKTA30的逐型跨站人工負評覆核；既有1298筆研究與398筆逐人回報保留原日期。"
+      "2026-12-03僅新增BPLDS12DM及90MP055F-BKTA30的逐型跨站人工負評覆核；既有1298筆研究與398筆逐人回報保留原日期。",
+      "2026-12-06僅新增COFO Eda的逐型跨站人工負評覆核；一位加購交期詢問已揭露，其他Pro2椅背故障屬不同產品；既有1300筆研究與398筆逐人回報保留原日期。"
     ],
-    "researchedThisRun": 2
+    "researchedThisRun": 1
   },
   "results": [
     {
@@ -243670,6 +243671,174 @@
         }
       ],
       "reports": []
+    },
+    {
+      "id": "monitorarm-cofo-eda",
+      "category": "monitorarm",
+      "brand": "COFO",
+      "model": "Eda",
+      "name": "無重力螢幕懸臂 Eda 上下雙臂（黑色，預購／交期待確認）",
+      "identity": {
+        "canonicalModel": "Eda",
+        "lookupLabel": "COFO Eda上下雙臂黑色4582527093520",
+        "aliases": [
+          "Eda",
+          "COFO Eda",
+          "COFO 無重力螢幕懸臂 Eda"
+        ],
+        "evidenceUrl": "https://www.cofo.com.tw/products/cofo-mount_arms_eda_buy?variant=50303983616302"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "monitorarm-cofo-eda",
+        "category": "monitorarm",
+        "brand": "COFO",
+        "model": "Eda",
+        "name": "無重力螢幕懸臂 Eda 上下雙臂（黑色，預購／交期待確認）",
+        "status": "completed",
+        "reviewedAt": "2026-12-06",
+        "reviewBatch": "monitorarm",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "Mobile01",
+          "Reddit",
+          "flyingV"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"COFO\" \"Eda\" site:mobile01.com",
+            "queryUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Amobile01.com"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"COFO\" \"Eda\" site:reddit.com",
+            "queryUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Areddit.com"
+          }
+        ],
+        "candidateDisposition": "Eda：人工覆核Mobile01與Reddit exact型號查詢均無本款結果；廣泛搜尋找到flyingV一位Eda加購交期抱怨，原頁已讀並排除Pro2椅背故障混型。",
+        "representativeSources": [
+          {
+            "platform": "flyingV",
+            "url": "https://www.flyingv.cc/projects/36822/comments",
+            "title": "COFO專業級工學椅Pro2募資留言（含Eda加購交期）"
+          }
+        ],
+        "candidateReviews": [
+          {
+            "platform": "flyingV",
+            "url": "https://www.flyingv.cc/projects/36822/comments",
+            "title": "COFO專業級工學椅Pro2募資留言（含Eda加購交期）",
+            "exactModel": true,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "杜慶聰"
+            ],
+            "locator": "留言作者杜慶聰之Eda加購配送提問與COFO Taiwan回覆；頁內搜尋 Eda",
+            "sourceExcerpt": "杜慶聰明指加購Eda上下雙臂尚未收到，品牌回覆當時預計一月底出貨。相鄰留言談椅背高度故障與椅子退款，產品是Pro2工學椅，不是Eda懸臂。",
+            "specificReason": "Eda在本原頁只有一名可辨識作者的交貨進度抱怨，未自述支架使用後故障；不可把不同Pro2椅背故障作者借來湊Eda六名跨站同問題，保留交期風險於商品缺點。",
+            "outcome": "excluded",
+            "reason": "一位Eda加購交期抱怨不足建立六人跨至少兩原始站的同款集中問題；其他椅背故障屬Pro2工學椅。",
+            "reviewedAt": "2026-12-06",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          }
+        ],
+        "reviewerNote": "Eda：本輪實際執行跨Mobile01/Reddit限制網域的exact查詢，搜尋工具回空結果；Google URL為可重現查詢入口，直接HTTP框架不當沒有候選證據。另人工讀flyingV Eda作者與品牌回覆，僅一位交貨延遲。無法證實六位跨兩原站同問題，不等於沒有負評，未以Pro/Duo或Pro2工學椅回報代替。",
+        "attestation": "manual_original_pages_reviewed",
+        "reports": []
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-06",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"COFO\" \"Eda\" site:mobile01.com",
+            "queryUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Amobile01.com"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"COFO\" \"Eda\" site:reddit.com",
+            "queryUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Areddit.com"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"COFO\" \"Eda\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Amobile01.com",
+          "searchUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Amobile01.com",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-05T23:35:44.389Z",
+          "note": "人工使用網路搜尋工具限制本targetHost，本輪回傳空結果；queryUrl供重現入口，未以Google動態框架判決。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"COFO\" \"Eda\" site:reddit.com",
+          "queryUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Areddit.com",
+          "searchUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Areddit.com",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-05T23:35:44.389Z",
+          "note": "人工使用網路搜尋工具限制本targetHost，本輪回傳空結果；queryUrl供重現入口，未以Google動態框架判決。"
+        }
+      ],
+      "rejectedCandidates": [
+        {
+          "platform": "flyingV",
+          "url": "https://www.flyingv.cc/projects/36822/comments",
+          "title": "COFO專業級工學椅Pro2募資留言（含Eda加購交期）",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "杜慶聰"
+          ],
+          "locator": "留言作者杜慶聰之Eda加購配送提問與COFO Taiwan回覆；頁內搜尋 Eda",
+          "sourceExcerpt": "杜慶聰明指加購Eda上下雙臂尚未收到，品牌回覆當時預計一月底出貨。相鄰留言談椅背高度故障與椅子退款，產品是Pro2工學椅，不是Eda懸臂。",
+          "specificReason": "Eda在本原頁只有一名可辨識作者的交貨進度抱怨，未自述支架使用後故障；不可把不同Pro2椅背故障作者借來湊Eda六名跨站同問題，保留交期風險於商品缺點。",
+          "outcome": "excluded",
+          "reason": "Eda在本原頁只有一名可辨識作者的交貨進度抱怨，未自述支架使用後故障；不可把不同Pro2椅背故障作者借來湊Eda六名跨站同問題，保留交期風險於商品缺點。",
+          "reviewedAt": "2026-12-06",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        }
+      ],
+      "reports": [],
+      "evidence": [],
+      "additionalSearchChecks": [
+        {
+          "platform": "flyingV",
+          "targetHost": "flyingv.cc",
+          "query": "\"COFO\" \"Eda\" site:flyingv.cc",
+          "queryUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Aflyingv.cc",
+          "searchUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Aflyingv.cc",
+          "result": "candidates_manually_reviewed",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.flyingv.cc/projects/36822/comments"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.flyingv.cc/projects/36822/comments",
+              "title": "COFO專業級工學椅Pro2募資留言（含Eda加購交期）"
+            }
+          ],
+          "inspectedAt": "2026-12-05T23:35:44.389Z"
+        }
+      ]
     }
   ]
 }

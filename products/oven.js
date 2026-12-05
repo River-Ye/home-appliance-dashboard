@@ -219,8 +219,8 @@
       "currency": "TWD",
       "amount": 22406,
       "converted": 22406,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 22406保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 22406保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900IXED0/000001_1749708993.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900IXED0",
@@ -318,9 +318,9 @@
       "currency": "TWD",
       "amount": 28800,
       "converted": 28800,
-      "confidence": "2026-12-05 同版本價格／供貨待確認",
+      "confidence": "2026-12-06 同版本價格／供貨待確認",
       "basis": "retailer_current",
-      "note": "2026-12-05 三井原URL回到其他商品首頁，沒有AX-XP10主商品區，HTTP200不足以證明同型號可買，未修復為已停售PChome或其他顏色商品。 本卡TWD 28800保留先前參考價，同版本當日價格與供貨請向原通路確認。"
+      "note": "2026-12-06 三井原URL回到其他商品首頁，沒有AX-XP10主商品區，HTTP200不足以證明同型號可買，未修復為已停售PChome或其他顏色商品。 本卡TWD 28800保留先前參考價，同版本當日價格與供貨請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ021900I5KFC/000001_1779346148.jpg",
     "buyUrl": "https://www.sanjing3c.com.tw/prod.php?id=UD10_AXXP10T",
@@ -421,10 +421,10 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16468,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-04 匯率換算",
+      "converted": 16506,
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-05 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-05 Breville美國原Joule Oven Air Fryer Pro BOV950主區499.95USD與Add to cart；未扣訂閱或個人優惠。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "note": "2026-12-06 Breville美國原Joule Oven Air Fryer Pro BOV950主區499.95USD與Add to cart；未扣訂閱或個人優惠。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "image": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BOV950/BOV950BSS1BUS1/pdp3.png?pdp=",
     "buyUrl": "https://www.breville.com/en-us/product/bov950",
@@ -720,8 +720,8 @@
       "currency": "TWD",
       "amount": 29610,
       "converted": 29610,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 29610保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 29610保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ7P1900HCI3E/000001_1782972848.jpg",
@@ -1623,8 +1623,8 @@
       "currency": "TWD",
       "amount": 14900,
       "converted": 14900,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 14900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 14900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ0FA900AEX9T/000001_1765349539.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ0F-A900AEX9T",
@@ -2026,13 +2026,13 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 Costco好市多同BXM301-IV-KE公開單品價NT$2,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡TWD 2999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h5f/h94/382254135640094.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/BRUNO-Air-Fryer-Oven-BXM301-IV-KE/p/153079",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "多功能氣炸烤箱",
       "尺寸：寬 33.4 x 深 34.8 x 高 32.2 cm",
@@ -2229,9 +2229,9 @@
       "currency": "TWD",
       "amount": 15899,
       "converted": 15899,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-05 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-06 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h0f/hf9/206736935813150.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/SHARP-26-L-Healsio-Water-Oven-AX-AS10TW/p/143973",
@@ -2332,10 +2332,10 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14822,
-      "confidence": "2026-12-05 同版本價格／供貨待確認；ExchangeRate-API 2026-12-04 匯率換算",
+      "converted": 14857,
+      "confidence": "2026-12-06 同版本價格／供貨待確認；ExchangeRate-API 2026-12-05 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-05 原商品頁本輪HTTP 403，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 449.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "note": "2026-12-06 原商品頁本輪HTTP 403，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 449.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/MW101_01.jpg",
     "buyUrl": "https://www.sharkninja.com/ninja-crispi-microwave/MW101.html",
@@ -2440,9 +2440,9 @@
       "currency": "TWD",
       "amount": 9900,
       "converted": 9900,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-05 SharkNinja台灣SFP701TW 14合1主機9900、主加入購物車；同源當日JSON SFP701TW990000分available=true，未採SFP700或玻璃氣炸鍋。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-06 SharkNinja台灣SFP701TW 14合1主機9900、主加入購物車；同源當日JSON SFP701TW990000分available=true，未採SFP700或玻璃氣炸鍋。 未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://sharkninja.tw/cdn/shop/files/1_814ff1dc-2e54-41b6-84b8-bf2af373ecac.jpg?v=1769416258",
     "buyUrl": "https://sharkninja.tw/products/combi-sfp701tw",
@@ -2742,8 +2742,8 @@
       "amount": 36900,
       "converted": 36900,
       "basis": "retailer_current",
-      "confidence": "2026-12-05 同版本價格／供貨待確認",
-      "note": "2026-12-05 全國電子原NN-BS10EK主價32900與主購買入口仍有「預購商品10月中陸續出貨」說明，舊交期無法作為現貨證據，先保留36900參考價，需向通路確認實際交期。 實際同版本金額與供貨請向原通路確認。"
+      "confidence": "2026-12-06 同版本價格／供貨待確認",
+      "note": "2026-12-06 全國電子原NN-BS10EK主價32900與主購買入口仍有「預購商品10月中陸續出貨」說明，舊交期無法作為現貨證據，先保留36900參考價，需向通路確認實際交期。 實際同版本金額與供貨請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",

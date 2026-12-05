@@ -2661,10 +2661,10 @@
       "currency": "TWD",
       "amount": 29900,
       "converted": 29900,
-      "confidence": "2026-11-04 Chrome逐筆核對同型號／所選版本的主商品公開價；折價券、信用卡、點數與未反映於主價的結帳優惠另計。",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-11-05 人工核對PChome原SKU/API型號、套組與公開價格；不含個人券、點數或信用卡回饋。"
+      "note": "2026-12-06 原商品完整型號與主價格已核對，但原頁主動作僅「有貨通知我」、無本商品加入購物車；即使API仍顯示正庫存，也不作為可購現價或史低。保留先前參考價，不推定整型停產。 本卡TWD 29900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -2672,7 +2672,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DPAF0WA900JIYV8/000001_1765173479.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAF0W-A900JIYV8",
-    "buyLabel": "PChome 24h exact-pair 完整室內外機公司貨新品",
+    "buyLabel": "PChome 24h exact-pair 完整室內外機公司貨新品（當日價格／供貨待確認）",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 AY-28ZAMH-W；室外機 AE-28ZAMH",
@@ -3035,10 +3035,10 @@
       "currency": "TWD",
       "amount": 21900,
       "converted": 21900,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 21900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 21900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -3161,10 +3161,10 @@
       "currency": "TWD",
       "amount": 52475,
       "converted": 52475,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 52475保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 52475保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -3287,10 +3287,10 @@
       "currency": "TWD",
       "amount": 59660,
       "converted": 59660,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 59660保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 59660保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",

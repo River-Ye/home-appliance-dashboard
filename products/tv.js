@@ -65,8 +65,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-05",
-      "note": "2026-12-05 同SKU記錄最低NT$49,911；22個已保存完整原日批次仍無同額單件公開價及完整供貨條件互證，維持找不到可靠史低。"
+      "checkedAt": "2026-12-06",
+      "note": "2026-12-06 同SKU記錄最低NT$49,911；23個已保存完整原日批次仍無同額單件公開價及完整供貨條件互證，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -221,8 +221,8 @@
       "currency": "TWD",
       "amount": 53910,
       "converted": 53910,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 53910保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 53910保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADFNA900K7VQ8/000001_1784011502.jpg",
@@ -326,9 +326,9 @@
       "currency": "TWD",
       "amount": 74900,
       "converted": 74900,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-05 原商品頁本次回應HTTP 403，未以其他來源或舊頁推定當日現價。 本卡TWD 74900保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
+      "note": "2026-12-06 原商品頁本次回應HTTP 403，未以其他來源或舊頁推定當日現價。 本卡TWD 74900保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
     },
     "image": "https://i6.momoshop.com.tw/1781278602/goodsimg/TP000/9148/0000/554/TP00091480000554_L.webp",
     "buyUrl": "https://www.lg.com/tw/tv-soundbars/oled-evo/oled65c6pta/",
@@ -1043,8 +1043,8 @@
       "currency": "TWD",
       "amount": 79900,
       "converted": 79900,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/08 - 2026/12/10；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 79900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/09 - 2026/12/11；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 79900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADIKA900HJGF2/000001_1782900149.jpg",
@@ -1148,8 +1148,8 @@
       "currency": "TWD",
       "amount": 94900,
       "converted": 94900,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 94900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 94900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900IXJZG/000001_1772871053.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900IXJZG",
@@ -1248,9 +1248,9 @@
       "currency": "TWD",
       "amount": 51291,
       "converted": 51291,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同65C8L公開價NT$51,291，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-02T23:59:59+08:00。"
+      "note": "2026-12-06 PChome 同65C8L公開價NT$51,291，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T08:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K2L4V/000001_1784823240.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K2L4V",
@@ -1349,8 +1349,8 @@
       "currency": "TWD",
       "amount": 30990,
       "converted": 30990,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；獨立結帳；本商品無法與其他商品合併結帳；預購；預計出貨日 2027/02/03 - 2027/02/05；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 30990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；獨立結帳；本商品無法與其他商品合併結帳；預購；預計出貨日 2027/02/04 - 2027/02/08；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 30990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K39X4/000001_1781238906.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K39X4",
@@ -1449,8 +1449,8 @@
       "currency": "TWD",
       "amount": 26999,
       "converted": 26999,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 26999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 26999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADBU1900JC97W/000001_1761379704.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADBU-A900JMIS1",
@@ -1759,8 +1759,8 @@
       "currency": "TWD",
       "amount": 13999,
       "converted": 13999,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 13999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 13999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADB2A900JGKQB/000001_1764820202.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADB2-A900JGKQB",
@@ -1859,8 +1859,8 @@
       "currency": "TWD",
       "amount": 16199,
       "converted": 16199,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-05 PChome 同65M450NT公開價NT$16,199，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-06T06:59:59+08:00。",
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-06 PChome 同65M450NT公開價NT$16,199，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADBHA900HWJZ7/000001_1780076528.jpg",
@@ -2065,8 +2065,8 @@
       "currency": "TWD",
       "amount": 21500,
       "converted": 21500,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/08 - 2026/12/10；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 21500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/09 - 2026/12/11；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 21500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD0WA900I9LNS/000001_1769648262.jpg",
@@ -2170,9 +2170,9 @@
       "currency": "TWD",
       "amount": 19710,
       "converted": 19710,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19710保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19710保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADW5A900JHKJS/000001_1763963052.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADW5-A900JHKJS",
@@ -2275,13 +2275,13 @@
       "currency": "TWD",
       "amount": 38299,
       "converted": 38299,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-05 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡TWD 38299保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-06 Costco好市多同75Z670NT公開單品價NT$38,299（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hfe/ha8/438072160518174.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/Toshiba-Regza-75-inch-Full-Array-4K-QLED-144Hz-Smart-Monitor-75Z670NT/p/152535",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "尺寸：不含底座 寬 167.3 x 深 7.7 x 高 96.1 cm；含底座 寬 167.3 x 深 34.8 x 高 101.3 cm",
       "重量：不含底座 28 kg；含底座 28.7 kg",
@@ -2374,10 +2374,10 @@
     "name": "65 吋 C8K QD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 49990,
-      "converted": 49990,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "Costco #154789 原頁未提供主商品。PChome TCL 官方旗艦館 exact 65C8K 原頁與 API 同為 NT$49,990、Qty 9，加入購物車可用；含基本運送、拆箱定位與舊機回收，偏遠另計。",
+      "amount": 44991,
+      "converted": 44991,
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-06 PChome 同65C8K公開價NT$44,991，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h2d/ha5/438072223236126.jpg",
@@ -2688,8 +2688,8 @@
       "currency": "TWD",
       "amount": 16999,
       "converted": 16999,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 16999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 16999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADB2A900J8K60/000001_1757578880.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADB2-A900J8K60",
@@ -2792,8 +2792,8 @@
       "currency": "TWD",
       "amount": 18888,
       "converted": 18888,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 18888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 18888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADK9A900HY2CU/000001_1761921890.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADK9-A900HY2CU",
@@ -2896,8 +2896,8 @@
       "currency": "TWD",
       "amount": 25999,
       "converted": 25999,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 25999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 25999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADIKA900JFCPA/000001_1762407157.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADIK-A900JFCPA",
@@ -3000,8 +3000,8 @@
       "currency": "TWD",
       "amount": 22999,
       "converted": 22999,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 22999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 22999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADIKA900K0GIF/000001_1778751319.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADIK-A900K0GIF",
@@ -3418,9 +3418,9 @@
       "currency": "TWD",
       "amount": 42900,
       "converted": 42900,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 42900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 42900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -4220,11 +4220,11 @@
     "name": "75 吋 X11L SQD-Mini LED 4K Google TV 旗艦顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 164990,
-      "converted": 164990,
+      "amount": 148491,
+      "converted": 148491,
       "basis": "retailer_current",
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-05 PChome 同75X11L公開價NT$164,990，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-06 PChome 同75X11L公開價NT$148,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T08:59:59+08:00。"
     },
     "installation": {
       "status": "included_basic",
@@ -4331,11 +4331,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 30990,
-    "converted": 30990,
+    "amount": 27891,
+    "converted": 27891,
     "basis": "retailer_current",
-    "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-04 PChome 同65A400 Pro公開價NT$30,990，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-06 PChome 同65A400 Pro公開價NT$27,891，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T08:59:59+08:00。"
   },
   "installation": {
     "status": "included_basic",
@@ -4368,15 +4368,15 @@
   "releaseDate": "找不到",
   "historicalLow": {
     "status": "found",
-    "amount": 30990,
+    "amount": 27891,
     "currency": "TWD",
-    "converted": 30990,
+    "converted": 27891,
     "sourceUrl": "https://24h.pchome.com.tw/prod/DPADT3-A900K7NI4",
     "sourceTitle": "TCL 65A400 Pro 原商品頁",
-    "evidenceSnippet": "2026-12-04 原商品主標題：官方旗艦館 65吋 A400 Pro QD-Mini LED 藝術智能連網液晶顯示器(65A400 PRO)；PChome DPADT3-A900K7NI4 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 9；採公開價 NT$30,990。 低於原有同款紀錄。",
+    "evidenceSnippet": "2026-12-06 原商品主標題：官方旗艦館 65吋 A400 Pro QD-Mini LED 藝術智能連網液晶顯示器(65A400 PRO)；PChome DPADT3-A900K7NI4 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 9；採公開價 NT$27,891。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 低於原有同款紀錄。",
     "sourceKind": "retailer_page",
     "confidence": "medium",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-06",
     "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
   },
   "issueResearch": {
@@ -4518,8 +4518,8 @@
     "amount": 47999,
     "converted": 47999,
     "basis": "retailer_current",
-    "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-03 Costco好市多同75Z770ST公開單品價NT$47,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
+    "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-06 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 47999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "included_basic",
@@ -4527,7 +4527,7 @@
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hcb/h76/504582057230366.jpg",
   "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TOSHIBA-75-inch-4K-165Hz-QD-Mini-LED-VIDAA-Smart-Monitor-75Z770ST/p/162406",
-  "buyLabel": "Costco 好市多",
+  "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
   "specs": [
     "尺寸：不含底座 寬 166.8 x 深 7.4 x 高 97.4 cm；含底座 寬 166.8 x 深 35.9 x 高 100.4 cm",
     "重量：不含底座 29.5 kg；含底座 31 kg",
@@ -4903,8 +4903,8 @@
     "amount": 39999,
     "converted": 39999,
     "basis": "retailer_current",
-    "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-05 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 39999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-06 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 39999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "included_basic",

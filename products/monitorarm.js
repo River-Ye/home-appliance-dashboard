@@ -19,8 +19,8 @@
       "currency": "TWD",
       "amount": 3099,
       "converted": 3099,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-05 Raymii原LS-116-M1主區3099與主加入購物車，未採其他支架價格。 未扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-06 Raymii原LS-116-M1主區3099與主加入購物車，未採其他支架價格。 未扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBBC5A900JM6ZN/000001_1767687719.jpg",
@@ -120,8 +120,8 @@
       "currency": "TWD",
       "amount": 2849,
       "converted": 2849,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2849保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2849保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900I6VLQ/000001_1734668162.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900I6VLQ",
@@ -220,8 +220,8 @@
       "currency": "TWD",
       "amount": 2279,
       "converted": 2279,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 2279保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 2279保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JVFLM/000001_1775109563.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JVFLM",
@@ -421,8 +421,8 @@
       "currency": "TWD",
       "amount": 2459,
       "converted": 2459,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 2459保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 2459保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JZFGW/000001_1778056158.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JZFGW",
@@ -620,8 +620,8 @@
       "currency": "TWD",
       "amount": 1019,
       "converted": 1019,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1019保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1019保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900IWS5L/000001_1749202897.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900IWS5L",
@@ -720,8 +720,8 @@
       "currency": "TWD",
       "amount": 1379,
       "converted": 1379,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 1379保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 1379保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JVFY0/000001_1775114085.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JVFY0",
@@ -921,8 +921,8 @@
       "currency": "TWD",
       "amount": 2050,
       "converted": 2050,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2050保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2050保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGQ5A900JJ59E/000001_1769669615.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGQ5-A900JJ59E",
@@ -1021,8 +1021,8 @@
       "currency": "TWD",
       "amount": 3499,
       "converted": 3499,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-05 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3499保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3499保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1TA900HSZYL/000001_1727240766.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBC1T-A900HSZYL",
@@ -2158,14 +2158,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 12049,
+      "converted": 12080,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-04 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-05 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2429,9 +2429,9 @@
       "currency": "TWD",
       "amount": 5990,
       "converted": 5990,
-      "confidence": "2026-12-05 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-05 原商品頁本次回應HTTP 500，未以其他來源或舊頁推定當日現價。 本卡TWD 5990保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
+      "note": "2026-12-06 原商品頁本次回應HTTP 500，未以其他來源或舊頁推定當日現價。 本卡TWD 5990保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/BB9364DD-2E84-41A8-B533-24BEFCE681DC",
     "buyUrl": "https://www.sinya.com.tw/prod/226165",
@@ -2610,6 +2610,99 @@
       "氣壓式",
       "台灣官店"
     ]
-  }
+  },
+{
+  "id": "monitorarm-cofo-eda",
+  "category": "monitorarm",
+  "rank": 27,
+  "budget": "premium",
+  "channel": "tw",
+  "brand": "COFO",
+  "model": "Eda",
+  "name": "無重力螢幕懸臂 Eda 上下雙臂（黑色，預購／交期待確認）",
+  "price": {
+    "currency": "TWD",
+    "amount": 6690,
+    "converted": 6690,
+    "basis": "retailer_current",
+    "confidence": "2026-12-06 台灣官方黑色SKU公開價；預購／交期待確認",
+    "note": "2026-12-06 台灣官店黑色variant50303983616302／條碼4582527093520公開6690，JSON可接單；原頁仍留預計11月下旬出貨及預購字樣，日期已過，不能視為現貨。UBStore同型另標12月中預購，不代表官店承諾交期；付款前先確認。未扣個人券、點數、贈品或信用卡回饋。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "完整上下雙臂支架，售價未明示到府組裝；桌夾／穿桌與VESA固定需自行依手冊安裝，大螢幕建議兩人操作。"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0846/9148/4974/files/0002.jpg?v=1775008810",
+  "buyUrl": "https://www.cofo.com.tw/products/cofo-mount_arms_eda_buy?variant=50303983616302",
+  "buyLabel": "COFO台灣官方｜Eda黑色（預購／交期待確認）",
+  "specs": [
+    "類型：上下雙臂雙螢幕支架；雙重機械式彈簧，可垂直堆疊",
+    "支援尺寸：17–40吋；本型未標示支援49／57吋超寬螢幕，不建議用於超出尺寸或承重的Odyssey G9",
+    "承重：各螢幕須在2.5–14kg範圍；依實際面板不含底座重量核對，不自行推算整架總負重",
+    "VESA：75×75／100×100mm；快拆卡扣與旋鈕鎖定，調整後需按手冊固定",
+    "安裝：桌夾適用桌厚10–50mm；穿桌10–55mm；桌緣至桌腳安裝位置須至少67mm，玻璃／空心或薄弱桌板先向原廠確認",
+    "尺寸：長113.6 x 寬11.5 x 高59.2 cm（官方Eda尺寸軸序）；重量：6.5kg本體，不採7.8kg包裝重或JSON物流3.5kg",
+    "材質：鋼、鋁合金、ABS樹脂、POM樹脂；滑蓋式藏線；專用筆電座為另購",
+    "供貨與版本：黑色SKU／條碼4582527093520；官店可接單但保留預購、實際交期須確認"
+  ],
+  "description": "COFO Eda以上下排列的雙臂配置支援兩台17–40吋螢幕，適合想把橫向桌面留給工作區的人。台灣官方有一年保固，但官頁交期文案過期且仍含預購字樣，收錄為交期需確認的參考。",
+  "pros": [
+    "上下堆疊雙螢幕，與並排雙臂配置不同",
+    "台灣本型明示桌板、VESA與承重限制",
+    "台灣官方送達日起一年保固，有本地售後窗口"
+  ],
+  "cons": [
+    "官店仍有過期出貨日期與預購文案，不可當現貨；曾見一位加購者詢問延遲交貨",
+    "最高40吋／14kg規格不適用49／57吋超寬大螢幕",
+    "需確認桌板強度、背部與線材餘裕；筆電座另購"
+  ],
+  "bestFor": "有兩台17–40吋螢幕、想上下堆疊並能先確認預購交期的工作者。",
+  "recommendation": "上下雙螢幕參考：先核對每台面板不含底座重量、VESA孔位、桌板厚度與實際交期。超寬49／57吋應另選有明確適用證據的高承重款，大螢幕安裝最好兩人操作。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-06",
+    "note": "已查COFO Eda原廠6690、硬派6356預購、UBStore6690預購及飛比/FindPrice同型價格搜尋。比價現時價格與過期95折活動、個人券/回饋不當過往史低；沒有可重現的同款過往日期及公開新品供貨條件，維持找不到。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-06",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"COFO\" \"Eda\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Amobile01.com"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"COFO\" \"Eda\" site:reddit.com",
+        "queryUrl": "https://www.google.com/search?q=%22COFO%22%20%22Eda%22%20site%3Areddit.com"
+      }
+    ]
+  },
+  "score": 86,
+  "voltage": "非電器；無需供電；機械式彈簧支架",
+  "warranty": "COFO Taiwan薩爾股份有限公司：台灣使用者自送達日起一年保固；依手冊正確使用的自然故障適用，外力／物理損壞排除，售後由台灣官店Contact窗口辦理。",
+  "tags": [
+    "懸臂支架",
+    "上下雙臂",
+    "雙螢幕",
+    "17–40吋",
+    "14kg",
+    "預購"
+  ]
+}
 ]);
 })();
