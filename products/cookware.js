@@ -119,8 +119,8 @@
       "currency": "TWD",
       "amount": 759,
       "converted": 759,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 759保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 759保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -740,12 +740,12 @@
       "currency": "TWD",
       "amount": 13616,
       "converted": 13616,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 Yahoo購物中心同圓形鑄鐵鍋 26cm公開價NT$13,616，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T09:59:59+08:00。",
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 13616保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心｜同型號新品",
+    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Staub-%E5%9C%93%E5%BD%A2%E7%90%BA%E7%91%AF%E9%91%84%E9%90%B5%E9%8D%8B-26cm-5-2L-%E7%9F%B3-7909398.html",
     "specs": [
       "鍋具：Staub 圓形鑄鐵鍋 26cm 全色系 湯鍋 燉鍋 法國製 (電磁爐 IH爐可用)",
@@ -843,8 +843,8 @@
       "currency": "TWD",
       "amount": 1980,
       "converted": 1980,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 1980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 1980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -1046,11 +1046,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEDG3BA900GQDVZ/000001_1776769920.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 968,
-      "converted": 968,
+      "amount": 1099,
+      "converted": 1099,
       "basis": "retailer_current",
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-05 Yahoo購物中心同饗樂系列不沾鍋具4件組公開價NT$968，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T07:00:59+08:00。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 Yahoo購物中心同饗樂系列不沾鍋具4件組公開價NT$1,099，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -1460,8 +1460,8 @@
       "currency": "TWD",
       "amount": 5125,
       "converted": 5125,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5125保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5125保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1563,8 +1563,8 @@
       "currency": "TWD",
       "amount": 2288,
       "converted": 2288,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 2288保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 2288保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900J9BIR/000001_1758078020.jpg",
@@ -1661,8 +1661,8 @@
       "currency": "TWD",
       "amount": 6864,
       "converted": 6864,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 6864保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 6864保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900JMZA5/000001_1768290148.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/WMF%E5%BE%B7%E5%9C%8B%E8%A3%BDFusiontecMineral%E5%A3%BA%E5%9E%8B%E9%8D%8B12-5cm1-7L%E9%89%91%E9%87%91%E8%89%B2%E9%99%B6%E6%99%B6%E9%8D%8B-11964316.html",
@@ -1758,8 +1758,8 @@
       "currency": "TWD",
       "amount": 6850,
       "converted": 6850,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 6850保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 6850保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWTGA900FCHLZ/000001_1745980849.jpg",
@@ -1954,8 +1954,8 @@
       "currency": "TWD",
       "amount": 1946,
       "converted": 1946,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1946保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1946保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMLA900JSTI6/000001_1773108785.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWML-A900JSTI6",
@@ -2051,8 +2051,8 @@
       "currency": "TWD",
       "amount": 2289,
       "converted": 2289,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 2289保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 2289保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h44/hef/114625982267422.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/TETSU-Nitriding-Iron-Wok-30-cm/p/136446",
@@ -2148,9 +2148,9 @@
       "currency": "TWD",
       "amount": 2699,
       "converted": 2699,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-06 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 2699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-07 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡TWD 2699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h82/h10/325943411802142.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Circulon-A1-Non-Stick-Saute-Pan-With-Glass-Lid-26-cm/p/151585",
@@ -2249,8 +2249,8 @@
       "currency": "TWD",
       "amount": 3999,
       "converted": 3999,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 3999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 3999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h61/h4b/367883333861406.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Tefal-Ingenio-Non-Stick-Cookware-with-Lid-6-Piece-Set-Milk-Tea-Pink/p/141472",

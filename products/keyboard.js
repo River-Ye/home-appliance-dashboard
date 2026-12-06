@@ -42,8 +42,8 @@
       "amount": 8990,
       "converted": 8990,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 Sony台灣原主區機型KBD-G900/B、優惠價8990、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 Sony台灣原主區機型KBD-G900/B、優惠價8990、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -120,8 +120,8 @@
       "amount": 2690,
       "converted": 2690,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同K98M／SKU 920-013578（石墨黑）主商品區公開NT$2,690與主加入購物車可用；當日同源JSON同variant 43052241354775同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同K98M／SKU 920-013578（石墨黑）主商品區公開NT$2,690與主加入購物車可用；當日同源JSON同variant 43052241354775同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-ALTOKEYSK98MGraphite3QTRLCHT.jpg?v=1761497810",
     "buyUrl": "https://store.logitech.tw/products/k98m?variant=43052241354775",
@@ -218,8 +218,8 @@
       "amount": 349,
       "converted": 349,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同K120／SKU 920-002584（既有單一版本）主商品區公開NT$349與主加入購物車可用；當日同源JSON同variant 40018411782167同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同K120／SKU 920-002584（既有單一版本）主商品區公開NT$349與主加入購物車可用；當日同源JSON同variant 40018411782167同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -316,8 +316,8 @@
       "amount": 799,
       "converted": 799,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同920-013497／SKU 920-013497（既有單一版本）主商品區公開NT$799與主加入購物車可用；當日同源JSON同variant 42313248473111同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同920-013497／SKU 920-013497（既有單一版本）主商品區公開NT$799與主加入購物車可用；當日同源JSON同variant 42313248473111同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -414,8 +414,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同K380S／SKU 920-011745（石墨灰）主商品區公開NT$990與主加入購物車可用；當日同源JSON同variant 40721802330135同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同K380S／SKU 920-011745（石墨灰）主商品區公開NT$990與主加入購物車可用；當日同源JSON同variant 40721802330135同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -513,8 +513,8 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同K580／SKU 920-009212（黑）主商品區公開NT$1,290與主加入購物車可用；當日同源JSON同variant 40018412109847同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同K580／SKU 920-009212（黑）主商品區公開NT$1,290與主加入購物車可用；當日同源JSON同variant 40018412109847同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -611,8 +611,8 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同POP ICON KEYS／SKU 920-013091（潮玩黑）主商品區公開NT$1,290與主加入購物車可用；當日同源JSON同variant 41804618334231同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 同SKU版本售完，金額保留先前參考價",
+      "note": "2026-12-07 羅技台灣旗艦店同POP ICON KEYS／SKU 920-013091（潮玩黑）選定頁主區明示售完，同源當日JSON同variant 41804618334231 available=false；其他顏色、推薦商品與不同版本可購均不採。本卡NT$1,290保留為先前參考價，補貨與同版本金額請向通路確認，不推定整型停產。"
     },
     "installation": {
       "status": "not_stated",
@@ -620,7 +620,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/POPIconKeysGraphiteGreenFOBCHT.jpg?v=1761497811",
     "buyUrl": "https://store.logitech.tw/products/popiconkeys?variant=41804618334231",
-    "buyLabel": "羅技台灣旗艦店（920-013091）",
+    "buyLabel": "羅技台灣旗艦店（同SKU售完）",
     "specs": [
       "類型：精簡剪刀腳藍牙鍵盤",
       "配列：無數字區、完整方向鍵與右側4顆Action Keys",
@@ -707,11 +707,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 4790,
-      "converted": 4790,
+      "amount": 4590,
+      "converted": 4590,
       "basis": "retailer_current",
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同RZ03-04981500-R3T1公開價NT$4,790，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 PChome 同RZ03-04981500-R3T1公開價NT$4,590，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -746,7 +746,7 @@
       "已見Reddit同家族Synapse4切換profile斷線個案，未達六人跨站門檻；進階功能需軟體環境配合"
     ],
     "bestFor": "想在中文TKL上試類比光軸和快速觸發，能接受有線與軟體設定的遊戲玩家。",
-    "recommendation": "電競推薦：若偏好光學偵測及可調觸發，這款比追逐8K新品更容易控制預算；本次公開主價4990元低於先前可驗5211元歷史點，但更低追蹤候選的活動條件未還原，不宣稱現價就是全網史低。",
+    "recommendation": "電競推薦：若偏好光學偵測及可調觸發，這款比追逐8K新品更容易控制預算；現價與史低請對照同版本的證據列，未能還原活動條件的更低追蹤候選不採，不宣稱現價就是全網史低。",
     "tags": [
       "台灣公司貨",
       "電競推薦",
@@ -759,16 +759,16 @@
     "releaseDate": "2023-10",
     "historicalLow": {
       "status": "found",
-      "amount": 4790,
+      "amount": 4590,
       "currency": "TWD",
-      "converted": 4790,
+      "converted": 4590,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DCBF02-A900GQNOQ",
       "sourceTitle": "Razer RZ03-04981500-R3T1 原商品頁",
-      "evidenceSnippet": "2026-11-23 PChome DCBF02-A900GQNOQ 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 4；採公開價 NT$4,790。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 本輪直接讀取精技台灣代理原頁ID37731，品號RZ03-04981500-R3T1明列Huntsman V3 Pro Tenkeyless/中文、第二代類比光軸與1000Hz。PChome主標題及商品圖同TKL光學軸中文，非8K/全尺寸；4990單件已達公開滿3000折200門檻，4790與同SKU API一致。 公開活動至 2026-11-30T23:59:59+08:00。 低於原有同款紀錄。",
+      "evidenceSnippet": "2026-12-07 原商品主標題：Huntsman V3 Pro TKL 獵魂光蛛 V3 Pro TKL 機械式鍵盤(光學軸/中文)；PChome DCBF02-A900GQNOQ 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 9；採公開價 NT$4,590。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-23",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員特價與信用卡回饋。"
+      "checkedAt": "2026-12-07",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1536,8 +1536,8 @@
       "amount": 1490,
       "converted": 1490,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同920-010953／SKU 920-010953（黑）主商品區公開NT$1,490與主加入購物車可用；當日同源JSON同variant 40304557686807同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同920-010953／SKU 920-010953（黑）主商品區公開NT$1,490與主加入購物車可用；當日同源JSON同variant 40304557686807同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -1635,8 +1635,8 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同920-011596／SKU 920-011596（石墨灰）主商品區公開NT$2,990與主加入購物車可用；當日同源JSON同variant 40583597490199同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同920-011596／SKU 920-011596（石墨灰）主商品區公開NT$2,990與主加入購物車可用；當日同源JSON同variant 40583597490199同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -1833,8 +1833,8 @@
       "currency": "TWD",
       "converted": 1811,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2136,8 +2136,8 @@
       "amount": 1990,
       "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同920-012313／SKU 920-012313（石墨黑）主商品區公開NT$1,990與主加入購物車可用；當日同源JSON同variant 40689567858711同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同920-012313／SKU 920-012313（石墨黑）主商品區公開NT$1,990與主加入購物車可用；當日同源JSON同variant 40689567858711同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2235,8 +2235,8 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同920-010508／SKU 920-010508（石墨灰）主商品區公開NT$2,990與主加入購物車可用；當日同源JSON同variant 40018442158103同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同920-010508／SKU 920-010508（石墨灰）主商品區公開NT$2,990與主加入購物車可用；當日同源JSON同variant 40018442158103同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2332,8 +2332,8 @@
       "currency": "TWD",
       "amount": 3088,
       "converted": 3088,
-      "confidence": "2026-12-06 同版本供貨條件已核對，金額保留先前參考價",
-      "note": "2026-12-06 原同復古色矮紅軸KBKCK3MQ1T明示售罄／到貨通知，3490不能下單；保留3088先前參考價，不移轉其他軸體或顏色。"
+      "confidence": "2026-12-07 同版本供貨條件已核對，金額保留先前參考價",
+      "note": "2026-12-07 原同復古色矮紅軸KBKCK3MQ1T明示售罄／到貨通知，3490不能下單；保留3088先前參考價，不移轉其他軸體或顏色。"
     },
     "installation": {
       "status": "not_stated",
@@ -2529,8 +2529,8 @@
       "amount": 3990,
       "converted": 3990,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同920-010763／SKU 920-010763（既有單一版本）主商品區公開NT$3,990與主加入購物車可用；當日同源JSON同variant 40221935861783同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同920-010763／SKU 920-010763（既有單一版本）主商品區公開NT$3,990與主加入購物車可用；當日同源JSON同variant 40221935861783同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2627,8 +2627,8 @@
       "amount": 3990,
       "converted": 3990,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同920-012948／SKU 920-012948（觸感軸）主商品區公開NT$3,990與主加入購物車可用；當日同源JSON同variant 41731531178007同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同920-012948／SKU 920-012948（觸感軸）主商品區公開NT$3,990與主加入購物車可用；當日同源JSON同variant 41731531178007同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2725,8 +2725,8 @@
       "amount": 4490,
       "converted": 4490,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同920-013257／SKU 920-013257（桃紅）主商品區公開NT$4,490與主加入購物車可用；當日同源JSON同variant 41831729889303同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同920-013257／SKU 920-013257（桃紅）主商品區公開NT$4,490與主加入購物車可用；當日同源JSON同variant 41831729889303同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2823,8 +2823,8 @@
       "currency": "TWD",
       "converted": 2690,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同920-012578／SKU 920-012578（黑）主商品區公開NT$2,690與主加入購物車可用；當日同源JSON同variant 41525774745623同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同920-012578／SKU 920-012578（黑）主商品區公開NT$2,690與主加入購物車可用；當日同源JSON同variant 41525774745623同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -3022,8 +3022,8 @@
       "amount": 7290,
       "converted": 7290,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 羅技台灣旗艦店同920-014090／SKU 920-014090（黑）主商品區公開NT$7,290與主加入購物車可用；當日同源JSON同variant 45519401353239同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店同920-014090／SKU 920-014090（黑）主商品區公開NT$7,290與主加入購物車可用；當日同源JSON同variant 45519401353239同價available=true互證，原URL仍還原同SKU；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://cdn.shopify.com/s/files/1/0568/7787/5223/files/High_Resolution_PNG-PRO_X2_Rapid_Black_TOP_DOWN_US_WH_1500x1500px_1.jpg?v=1789981115",
     "buyUrl": "https://store.logitech.tw/products/pro-x2-rapid?variant=45519401353239",

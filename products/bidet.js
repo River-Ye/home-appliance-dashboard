@@ -513,8 +513,8 @@
       "currency": "TWD",
       "amount": 14300,
       "converted": 14300,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 14300保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 14300保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6IA900JEWPS/000001_1765348841.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6I-A900JEWPS",
@@ -710,8 +710,8 @@
       "currency": "TWD",
       "amount": 11300,
       "converted": 11300,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 11300保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 11300保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JW0LW/000001_1775705407.jpg",
@@ -809,8 +809,8 @@
       "currency": "TWD",
       "amount": 34900,
       "converted": 34900,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 34900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 34900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6IA900JEKAD/000001_1783410655.jpg",
@@ -1104,8 +1104,8 @@
       "currency": "TWD",
       "amount": 15752,
       "converted": 15752,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15752保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15752保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900I0L73/000001_1729761324.jpg",
@@ -1207,8 +1207,8 @@
       "currency": "TWD",
       "amount": 13900,
       "converted": 13900,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/31 - 2027/01/04；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 13900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2027/01/01 - 2027/01/05；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 13900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JEEZE/000001_1776140283.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JEEZE",
@@ -1402,8 +1402,8 @@
       "currency": "TWD",
       "amount": 7088,
       "converted": 7088,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 7088保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 7088保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0MA900G29JM/000001_1676948545.jpg",
@@ -1889,9 +1889,9 @@
       "currency": "USD",
       "amount": 479.99,
       "converted": 15845,
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-06 Brondell美國原Swash CL1700 elongated新品主Current Price 479.99USD；主商品form product_id=323有啟用的input submit Add to Cart，非推薦商品按鈕。排除Open-Box299.99、Round座型與配件。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "note": "2026-12-07 Brondell美國原Swash CL1700 elongated新品主Current Price 479.99USD；主商品form product_id=323有啟用的input submit Add to Cart，非推薦商品按鈕。排除Open-Box299.99、Round座型與配件。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "image": "https://cdn11.bigcommerce.com/s-mpfo2gcqca/images/stencil/1280w/products/323/1888/brondell-swash-cl1700-bidet-toilet-seat__57018.1738792956.jpg?c=1",
     "buyUrl": "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/",

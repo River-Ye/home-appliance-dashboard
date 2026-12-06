@@ -1,18 +1,18 @@
 {
   "summary": {
-    "checkedAt": "2026-12-06T00:00:00+08:00",
-    "total": 1301,
+    "checkedAt": "2026-12-07T00:00:00+08:00",
+    "total": 1303,
     "commonIssueProducts": 55,
-    "noCommonIssueProducts": 1246,
+    "noCommonIssueProducts": 1248,
     "pendingManualReview": 0,
     "commonIssues": 56,
-    "searchUnavailable": 614,
+    "searchUnavailable": 610,
     "threshold": {
       "minimumDistinctUsers": 6,
       "minimumPlatforms": 2,
       "exactModelOnly": true
     },
-    "sourcePolicy": "本次逐型人工負評研究涵蓋本輪新增商品。既有逐筆研究、原始來源與實際查核日期沿用。",
+    "sourcePolicy": "本次逐型人工負評研究涵蓋本輪新增商品；既有逐筆研究、原始來源與實際查核日期沿用。",
     "noIssueWording": "截至查核日，查無達門檻的集中負評／災情",
     "searchLimitations": [
       "2026-08-31 增量批次定向覆核7款既有商品（Flexus Core 100/200/300、U7 Pro、U7 Pro Max、AP22、AW3225QF），另研究Mobius 60候選但因台灣電力證據不足未正式納入。其餘逐型人工負評查核沿用既有日期；AP22及AW3225QF原逐人證據保留，該批次只補修正背景，不表示當時943款皆重新閱讀原始評價。",
@@ -57,9 +57,10 @@
       "2026-11-23 新增WD5M21A／H9A4A人工查詢Mobile01及Reddit硬體型號＋商品名，並延伸PTT、商品名；F25逐讀Costco兩評（僅一名負向一站）、Hatena非實機、EFTM其他LT型；H60逐讀Kukinews單一韓國評測與Nate同文，均不足同問題六名跨兩原始網站。查詢稀少不表示完全無負評。舊逐筆日期不變。",
       "2026-11-26 新增TCL65C7L，逐項人工覆核PTT、Mobile01及Costco共18筆原頁候選，未達同問題6人且跨2站；既有1289筆逐型號研究日期不變。",
       "2026-12-03僅新增BPLDS12DM及90MP055F-BKTA30的逐型跨站人工負評覆核；既有1298筆研究與398筆逐人回報保留原日期。",
-      "2026-12-06僅新增COFO Eda的逐型跨站人工負評覆核；一位加購交期詢問已揭露，其他Pro2椅背故障屬不同產品；既有1300筆研究與398筆逐人回報保留原日期。"
+      "2026-12-06僅新增COFO Eda的逐型跨站人工負評覆核；一位加購交期詢問已揭露，其他Pro2椅背故障屬不同產品；既有1300筆研究與398筆逐人回報保留原日期。",
+      "2026-12-07 僅新增 Xiaomi H50、MOVA E50 Pro Ultra 的獨立逐型號研究；既有1301筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
     ],
-    "researchedThisRun": 1
+    "researchedThisRun": 2
   },
   "results": [
     {
@@ -243837,6 +243838,788 @@
             }
           ],
           "inspectedAt": "2026-12-05T23:35:44.389Z"
+        }
+      ]
+    },
+    {
+      "id": "robot-xiaomi-h50-ov43gl",
+      "category": "robot",
+      "brand": "Xiaomi",
+      "model": "H50",
+      "name": "H50（OV43GL）全能基站掃拖機器人",
+      "identity": {
+        "canonicalModel": "H50",
+        "lookupLabel": "Xiaomi H50標準版OV43GL台灣基座",
+        "aliases": [
+          "H50",
+          "Xiaomi H50",
+          "OV43GL"
+        ],
+        "evidenceUrl": "https://www.mi.com/tw/product/xiaomi-robot-vacuum-h50/specs/"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "robot-xiaomi-h50-ov43gl",
+        "category": "robot",
+        "brand": "Xiaomi",
+        "model": "H50",
+        "name": "H50（OV43GL）全能基站掃拖機器人",
+        "status": "completed",
+        "reviewedAt": "2026-12-07",
+        "reviewBatch": "robot",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "Reddit",
+          "PChome",
+          "Mobile01",
+          "PTT"
+        ],
+        "queries": [
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"Xiaomi\" \"H50\" site:reddit.com",
+            "queryUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Areddit.com"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"Xiaomi\" \"H50\" site:mobile01.com",
+            "queryUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Amobile01.com"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "\"Xiaomi\" \"H50\" site:ptt.cc",
+            "queryUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Aptt.cc"
+          }
+        ],
+        "candidateDisposition": "逐頁人工覆核Reddit與PChome：H50回座異常二位跨兩站，異音一位單站，皆不足六人；Mobile01候選明示Pro而排除。PTT搜尋無標準H50候選。不等於沒有負評。",
+        "representativeSources": [
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1y09vji/brand_new_xiaomi_h50_makes_an_occasional/",
+            "title": "H50間歇尖銳異音"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1xvhsnw/xiaomi_h50_n%C3%A3o_volta_pra_base/",
+            "title": "H50無法返回基座"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMBL53-A900K23Z1",
+            "title": "H50 exact SKU買家評價"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1vuz3px/xiaomi_h50/",
+            "title": "H50使用分享與Pro比較"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1tqec4x/is_the_xiaomi_h50_robot_vacuum_good_hardly_seeing/",
+            "title": "H50詢問與混合H50 Pro回覆"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7264391",
+            "title": "H50 Pro污水箱滿或未安裝"
+          }
+        ],
+        "candidateReviews": [
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1y09vji/brand_new_xiaomi_h50_makes_an_occasional/",
+            "title": "H50間歇尖銳異音",
+            "exactModel": true,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "Adrianrff"
+            ],
+            "locator": "原文作者Adrianrff主文及同作者後續回覆",
+            "sourceExcerpt": "作者自述新H50吸塵時偶有尖銳異音，主刷無纏髮；同一作者後續說在刷軸端處理後改善。",
+            "specificReason": "僅一位海外H50作者的異音經驗；同作者主文與回覆不重複計數，未達六名且台灣基座版本不明。",
+            "reason": "僅一位海外H50作者的異音經驗；同作者主文與回覆不重複計數，未達六名且台灣基座版本不明。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-07",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1xvhsnw/xiaomi_h50_n%C3%A3o_volta_pra_base/",
+            "title": "H50無法返回基座",
+            "exactModel": true,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "Ok-Pianist4979"
+            ],
+            "locator": "主文作者Ok-Pianist4979、標題H50與葡文首段",
+            "sourceExcerpt": "作者說H50可以清潔，但靠近基座無法對接；曾恢復後又出現，懷疑基座紅外線。",
+            "specificReason": "同款一位海外作者的回座問題；與PChome一位買家合計仍僅二位，未達六名，不由兩個網站就成立集中問題。",
+            "reason": "同款一位海外作者的回座問題；與PChome一位買家合計仍僅二位，未達六名，不由兩個網站就成立集中問題。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-07",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMBL53-A900K23Z1",
+            "title": "H50 exact SKU買家評價",
+            "exactModel": true,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "鄭**"
+            ],
+            "locator": "商品評價區鄭**、2026/12/03、主SKU DMBL53-A900K23Z1",
+            "sourceExcerpt": "該買家自述使用第十天機器人回基地異常、無法返回並送修；另一位龍**沒有文字問題敘述。",
+            "specificReason": "本SKU只一位有明確回座故障文字的作者；另一無文字評分不計。跨Reddit同症狀共二位，不能湊到六位。",
+            "reason": "本SKU只一位有明確回座故障文字的作者；另一無文字評分不計。跨Reddit同症狀共二位，不能湊到六位。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-07",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1vuz3px/xiaomi_h50/",
+            "title": "H50使用分享與Pro比較",
+            "exactModel": false,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "Sea_Pack_1801"
+            ],
+            "locator": "Sea_Pack_1801主文第2至6段",
+            "sourceExcerpt": "標題H50且說Pro較貴，內文卻有H50 pro字樣；並提及邊角留灰與拖布捲入線材。",
+            "specificReason": "原文型號敘述自相混用H50/Pro，未確認官方SKU；不把此一模糊版本作者計入標準H50同款災情。",
+            "reason": "原文型號敘述自相混用H50/Pro，未確認官方SKU；不把此一模糊版本作者計入標準H50同款災情。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-07",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1tqec4x/is_the_xiaomi_h50_robot_vacuum_good_hardly_seeing/",
+            "title": "H50詢問與混合H50 Pro回覆",
+            "exactModel": false,
+            "independentAuthors": 3,
+            "reviewedAuthors": [
+              "Select_Rip_6350",
+              "pisciss88",
+              "Regular-Lettuce8917"
+            ],
+            "locator": "主文與pisciss88明示H50 PRO的回覆、Regular-Lettuce8917短句",
+            "sourceExcerpt": "主文是購前詢問；pisciss88自述的是H50 PRO並提及需清理基座；另一短句只說H50要修，未交代症狀。",
+            "specificReason": "購前詢問不算第一人稱故障；PRO不轉移到H50；模糊維修短句沒有同一症狀，不計入回座或異音人數。",
+            "reason": "購前詢問不算第一人稱故障；PRO不轉移到H50；模糊維修短句沒有同一症狀，不計入回座或異音人數。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-07",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7264391",
+            "title": "H50 Pro污水箱滿或未安裝",
+            "exactModel": false,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "twdreamjimmy"
+            ],
+            "locator": "樓主twdreamjimmy #1及#3，標題明示H50 Pro",
+            "sourceExcerpt": "樓主自述H50 Pro首次建圖就出現污水箱滿或未安裝訊息；回覆是在同一台Pro上的排查。",
+            "specificReason": "原文完整型號是H50 Pro，非OV43GL H50；同一樓主重複留言不重算，完全排除於H50標準版集中問題。",
+            "reason": "原文完整型號是H50 Pro，非OV43GL H50；同一樓主重複留言不重算，完全排除於H50標準版集中問題。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-07",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          }
+        ],
+        "reviewerNote": "逐頁人工覆核Reddit與PChome：H50回座異常二位跨兩站，異音一位單站，皆不足六人；Mobile01候選明示Pro而排除。PTT搜尋無標準H50候選。不等於沒有負評。 未採搜尋摘要、讚數或相近Pro型號湊人數，海外電力版本未驗證故保留地域限制。",
+        "attestation": "manual_original_pages_reviewed",
+        "reports": []
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-07",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"Xiaomi\" \"H50\" site:reddit.com",
+            "queryUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Areddit.com"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"Xiaomi\" \"H50\" site:mobile01.com",
+            "queryUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Amobile01.com"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "\"Xiaomi\" \"H50\" site:ptt.cc",
+            "queryUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Aptt.cc"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"Xiaomi\" \"H50\" site:reddit.com",
+          "queryUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Areddit.com",
+          "searchUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Areddit.com",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 4,
+          "candidateUrls": [
+            "https://www.reddit.com/r/RobotVacuums/comments/1y09vji/brand_new_xiaomi_h50_makes_an_occasional/",
+            "https://www.reddit.com/r/RobotVacuums/comments/1xvhsnw/xiaomi_h50_n%C3%A3o_volta_pra_base/",
+            "https://www.reddit.com/r/RobotVacuums/comments/1vuz3px/xiaomi_h50/",
+            "https://www.reddit.com/r/RobotVacuums/comments/1tqec4x/is_the_xiaomi_h50_robot_vacuum_good_hardly_seeing/"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.reddit.com/r/RobotVacuums/comments/1y09vji/brand_new_xiaomi_h50_makes_an_occasional/",
+              "title": "H50間歇尖銳異音"
+            },
+            {
+              "url": "https://www.reddit.com/r/RobotVacuums/comments/1xvhsnw/xiaomi_h50_n%C3%A3o_volta_pra_base/",
+              "title": "H50無法返回基座"
+            },
+            {
+              "url": "https://www.reddit.com/r/RobotVacuums/comments/1vuz3px/xiaomi_h50/",
+              "title": "H50使用分享與Pro比較"
+            },
+            {
+              "url": "https://www.reddit.com/r/RobotVacuums/comments/1tqec4x/is_the_xiaomi_h50_robot_vacuum_good_hardly_seeing/",
+              "title": "H50詢問與混合H50 Pro回覆"
+            }
+          ],
+          "inspectedAt": "2026-12-06T23:47:07.649Z",
+          "note": "逐原頁覆核作者、H50/Pro與第一人稱邊界；排除理由見candidateReviews。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"Xiaomi\" \"H50\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Amobile01.com",
+          "searchUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Amobile01.com",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=728&t=7264391"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7264391",
+              "title": "H50 Pro污水箱滿或未安裝"
+            }
+          ],
+          "inspectedAt": "2026-12-06T23:47:07.649Z",
+          "note": "逐原頁覆核作者、H50/Pro與第一人稱邊界；排除理由見candidateReviews。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"Xiaomi\" \"H50\" site:ptt.cc",
+          "queryUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Aptt.cc",
+          "searchUrl": "https://www.google.com/search?q=%22Xiaomi%22%20%22H50%22%20site%3Aptt.cc",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-06T23:47:07.649Z",
+          "note": "實際執行限制PTT網站的H50 exact查詢，未取得標準H50原文候選；不以搜尋框架或舊日結果代替。"
+        }
+      ],
+      "rejectedCandidates": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/RobotVacuums/comments/1y09vji/brand_new_xiaomi_h50_makes_an_occasional/",
+          "title": "H50間歇尖銳異音",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "Adrianrff"
+          ],
+          "locator": "原文作者Adrianrff主文及同作者後續回覆",
+          "sourceExcerpt": "作者自述新H50吸塵時偶有尖銳異音，主刷無纏髮；同一作者後續說在刷軸端處理後改善。",
+          "specificReason": "僅一位海外H50作者的異音經驗；同作者主文與回覆不重複計數，未達六名且台灣基座版本不明。",
+          "reason": "僅一位海外H50作者的異音經驗；同作者主文與回覆不重複計數，未達六名且台灣基座版本不明。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-07",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/RobotVacuums/comments/1xvhsnw/xiaomi_h50_n%C3%A3o_volta_pra_base/",
+          "title": "H50無法返回基座",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "Ok-Pianist4979"
+          ],
+          "locator": "主文作者Ok-Pianist4979、標題H50與葡文首段",
+          "sourceExcerpt": "作者說H50可以清潔，但靠近基座無法對接；曾恢復後又出現，懷疑基座紅外線。",
+          "specificReason": "同款一位海外作者的回座問題；與PChome一位買家合計仍僅二位，未達六名，不由兩個網站就成立集中問題。",
+          "reason": "同款一位海外作者的回座問題；與PChome一位買家合計仍僅二位，未達六名，不由兩個網站就成立集中問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-07",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBL53-A900K23Z1",
+          "title": "H50 exact SKU買家評價",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "鄭**"
+          ],
+          "locator": "商品評價區鄭**、2026/12/03、主SKU DMBL53-A900K23Z1",
+          "sourceExcerpt": "該買家自述使用第十天機器人回基地異常、無法返回並送修；另一位龍**沒有文字問題敘述。",
+          "specificReason": "本SKU只一位有明確回座故障文字的作者；另一無文字評分不計。跨Reddit同症狀共二位，不能湊到六位。",
+          "reason": "本SKU只一位有明確回座故障文字的作者；另一無文字評分不計。跨Reddit同症狀共二位，不能湊到六位。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-07",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/RobotVacuums/comments/1vuz3px/xiaomi_h50/",
+          "title": "H50使用分享與Pro比較",
+          "exactModel": false,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "Sea_Pack_1801"
+          ],
+          "locator": "Sea_Pack_1801主文第2至6段",
+          "sourceExcerpt": "標題H50且說Pro較貴，內文卻有H50 pro字樣；並提及邊角留灰與拖布捲入線材。",
+          "specificReason": "原文型號敘述自相混用H50/Pro，未確認官方SKU；不把此一模糊版本作者計入標準H50同款災情。",
+          "reason": "原文型號敘述自相混用H50/Pro，未確認官方SKU；不把此一模糊版本作者計入標準H50同款災情。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-07",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/RobotVacuums/comments/1tqec4x/is_the_xiaomi_h50_robot_vacuum_good_hardly_seeing/",
+          "title": "H50詢問與混合H50 Pro回覆",
+          "exactModel": false,
+          "independentAuthors": 3,
+          "reviewedAuthors": [
+            "Select_Rip_6350",
+            "pisciss88",
+            "Regular-Lettuce8917"
+          ],
+          "locator": "主文與pisciss88明示H50 PRO的回覆、Regular-Lettuce8917短句",
+          "sourceExcerpt": "主文是購前詢問；pisciss88自述的是H50 PRO並提及需清理基座；另一短句只說H50要修，未交代症狀。",
+          "specificReason": "購前詢問不算第一人稱故障；PRO不轉移到H50；模糊維修短句沒有同一症狀，不計入回座或異音人數。",
+          "reason": "購前詢問不算第一人稱故障；PRO不轉移到H50；模糊維修短句沒有同一症狀，不計入回座或異音人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-07",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7264391",
+          "title": "H50 Pro污水箱滿或未安裝",
+          "exactModel": false,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "twdreamjimmy"
+          ],
+          "locator": "樓主twdreamjimmy #1及#3，標題明示H50 Pro",
+          "sourceExcerpt": "樓主自述H50 Pro首次建圖就出現污水箱滿或未安裝訊息；回覆是在同一台Pro上的排查。",
+          "specificReason": "原文完整型號是H50 Pro，非OV43GL H50；同一樓主重複留言不重算，完全排除於H50標準版集中問題。",
+          "reason": "原文完整型號是H50 Pro，非OV43GL H50；同一樓主重複留言不重算，完全排除於H50標準版集中問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-07",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        }
+      ],
+      "reports": [],
+      "evidence": []
+    },
+    {
+      "id": "robot-mova-e50-pro-ultra-r6710t",
+      "category": "robot",
+      "brand": "MOVA",
+      "model": "E50 Pro Ultra",
+      "name": "MOVA E50 Pro Ultra 雙機械臂掃拖機器人（R6710T台灣版）",
+      "identity": {
+        "canonicalModel": "E50 Pro Ultra",
+        "lookupLabel": "MOVA E50 Pro Ultra R6710T台灣白色",
+        "aliases": [
+          "E50 Pro Ultra",
+          "MOVA E50 Pro Ultra",
+          "R6710T"
+        ],
+        "evidenceUrl": "https://24h.pchome.com.tw/prod/DMBL5W-A900KC594"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "robot-mova-e50-pro-ultra-r6710t",
+        "category": "robot",
+        "brand": "MOVA",
+        "model": "E50 Pro Ultra",
+        "name": "MOVA E50 Pro Ultra 雙機械臂掃拖機器人（R6710T台灣版）",
+        "status": "completed",
+        "reviewedAt": "2026-12-07",
+        "reviewBatch": "robot",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "Mobile01",
+          "Reddit",
+          "PTT",
+          "Şikayetvar"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"MOVA E50 Pro Ultra\" site:mobile01.com (故障 OR 災情 OR 問題)",
+            "queryUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Amobile01.com%20%28%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%29"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"MOVA E50 Pro Ultra\" site:reddit.com",
+            "queryUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Areddit.com"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "\"MOVA E50 Pro Ultra\" site:ptt.cc (故障 OR 災情 OR 問題)",
+            "queryUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Aptt.cc%20%28%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%29"
+          }
+        ],
+        "candidateDisposition": "E50 Pro Ultra：逐頁覆核Reddit三帖及Şikayetvar兩帖：一位踢腳板、一位續航/清潔、一位到貨破損；比較帖V50/E40與購前詢問排除，無跨站六人同問題。",
+        "representativeSources": [
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1xwt6mr/mova_e50_pro_ultra/",
+            "title": "Mova E50 Pro Ultra"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1xw0sg5/mova_e50_ultra_vs_e50_pro_ultra/",
+            "title": "Mova E50 Ultra vs E50 Pro Ultra"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1umdkgx/e50_pro_ultra/",
+            "title": "E50 Pro Ultra"
+          },
+          {
+            "platform": "Şikayetvar",
+            "url": "https://www.sikayetvar.com/mova/mova-e50-pro-ultra-robot-supurge-kisa-sarj-suresi-ve-dusuk-temizlik-performansi",
+            "title": "Mova E50 Pro Ultra Robot Süpürge Kısa Şarj Süresi Ve Düşük Temizlik Performansı"
+          },
+          {
+            "platform": "Şikayetvar",
+            "url": "https://www.sikayetvar.com/mova/media-markttan-kirik-gelen-mova-robot-supurge-icin-hizli-cozum-talebi",
+            "title": "Media Markt'tan Kırık Gelen Mova Robot Süpürge İçin Hızlı Çözüm Talebi"
+          }
+        ],
+        "candidateReviews": [
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1xwt6mr/mova_e50_pro_ultra/",
+            "title": "Mova E50 Pro Ultra",
+            "exactModel": true,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "MPuki"
+            ],
+            "locator": "u/MPuki主帖與Your_MOVA_Guru回覆",
+            "sourceExcerpt": "MPuki表示所買E50 Pro Ultra會爬上踢腳板，即使切換碰撞避免、設虛擬牆仍有邊界問題；Your_MOVA_Guru回覆詢問踢腳板顏色、建議清潔感測器與更新韌體。",
+            "specificReason": "本頁僅MPuki一名可辨識第一人稱使用者，品牌回覆不計第二人；未明示台灣R6710T電力版本，且不足六名跨站同問題。",
+            "outcome": "excluded",
+            "reason": "本頁僅MPuki一名可辨識第一人稱使用者，品牌回覆不計第二人；未明示台灣R6710T電力版本，且不足六名跨站同問題。",
+            "reviewedAt": "2026-12-07",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1xw0sg5/mova_e50_ultra_vs_e50_pro_ultra/",
+            "title": "Mova E50 Ultra vs E50 Pro Ultra",
+            "exactModel": false,
+            "independentAuthors": 0,
+            "reviewedAuthors": [],
+            "locator": "原帖標題及主文",
+            "sourceExcerpt": "Healthy_Molasses_758詢問兩款如何選；SiriShopUSA抱怨自己的V50，Purr_Meowssage自述E40 Ultra並談功能差異。",
+            "specificReason": "主帖是購前比較；負面使用回報明指V50、其他經驗是E40 Ultra，均非E50 Pro Ultra，不計人數。",
+            "outcome": "excluded",
+            "reason": "主帖是購前比較；負面使用回報明指V50、其他經驗是E40 Ultra，均非E50 Pro Ultra，不計人數。",
+            "reviewedAt": "2026-12-07",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1umdkgx/e50_pro_ultra/",
+            "title": "E50 Pro Ultra",
+            "exactModel": true,
+            "independentAuthors": 0,
+            "reviewedAuthors": [],
+            "locator": "原帖標題及主文",
+            "sourceExcerpt": "Sea_Pack_1801在馬來西亞比較Xiaomi H50 Pro與MOVA E50 Pro Ultra，詢問品牌可靠度與App；回覆泛談品牌與當地三年保固。",
+            "specificReason": "購前詢問與一般品牌建議，沒有E50 Pro Ultra故障第一人稱回報；馬來西亞保固亦不借給台灣。",
+            "outcome": "excluded",
+            "reason": "購前詢問與一般品牌建議，沒有E50 Pro Ultra故障第一人稱回報；馬來西亞保固亦不借給台灣。",
+            "reviewedAt": "2026-12-07",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          },
+          {
+            "platform": "Şikayetvar",
+            "url": "https://www.sikayetvar.com/mova/mova-e50-pro-ultra-robot-supurge-kisa-sarj-suresi-ve-dusuk-temizlik-performansi",
+            "title": "Mova E50 Pro Ultra Robot Süpürge Kısa Şarj Süresi Ve Düşük Temizlik Performansı",
+            "exactModel": true,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "Esmanur"
+            ],
+            "locator": "頁內ID37624252、作者Esmanur、23 Kasım19:00主文",
+            "sourceExcerpt": "Esmanur明指11/11在土耳其Media Markt購E50 Pro Ultra，使用約15天抱怨續航不到一小時、清潔時將髒污推到地毯邊，要求保固處理。",
+            "specificReason": "僅一位作者的續航/清潔抱怨；與Reddit踢腳板問題不同，未明示台灣R6710T版本，不能合併成六名跨站同問題。",
+            "outcome": "excluded",
+            "reason": "僅一位作者的續航/清潔抱怨；與Reddit踢腳板問題不同，未明示台灣R6710T版本，不能合併成六名跨站同問題。",
+            "reviewedAt": "2026-12-07",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          },
+          {
+            "platform": "Şikayetvar",
+            "url": "https://www.sikayetvar.com/mova/media-markttan-kirik-gelen-mova-robot-supurge-icin-hizli-cozum-talebi",
+            "title": "Media Markt'tan Kırık Gelen Mova Robot Süpürge İçin Hızlı Çözüm Talebi",
+            "exactModel": false,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "Handan"
+            ],
+            "locator": "頁內ID37670462、作者Handan、29 Kasım12:55主文",
+            "sourceExcerpt": "Handan自述購買e50 Ultra Pro，配送拆箱時前輪組件掉落且破損，未使用即要求換貨；同頁推薦的E40/V50抱怨屬別款。",
+            "specificReason": "主文明指e50 Ultra Pro但未提供R6710T或完整E50 Pro Ultra識別；此為一位到貨破損與退換貨事件，和續航/避障不是同一問題，不能借其他款回報湊門檻。",
+            "outcome": "excluded",
+            "reason": "主文明指e50 Ultra Pro但未提供R6710T或完整E50 Pro Ultra識別；此為一位到貨破損與退換貨事件，和續航/避障不是同一問題，不能借其他款回報湊門檻。",
+            "reviewedAt": "2026-12-07",
+            "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+          }
+        ],
+        "reviewerNote": "E50 Pro Ultra：本輪實際使用網路搜尋工具執行Mobile01/PTT exact查詢無候選，Reddit/Şikayetvar候選均開原頁讀作者與主文；不把搜尋摘要、品牌總分、手冊故障排除、推薦帖與外國SKU未確認回報作台灣同款集中問題。Google URL僅為可還原查詢入口。",
+        "attestation": "manual_original_pages_reviewed",
+        "reports": [],
+        "additionalQueries": [
+          {
+            "platform": "Şikayetvar",
+            "targetHost": "sikayetvar.com",
+            "query": "\"Mova E50 Pro Ultra\" site:sikayetvar.com (şarj OR sorun OR arıza)",
+            "queryUrl": "https://www.google.com/search?q=%22Mova%20E50%20Pro%20Ultra%22%20site%3Asikayetvar.com%20%28%C5%9Farj%20OR%20sorun%20OR%20ar%C4%B1za%29"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-07",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"MOVA E50 Pro Ultra\" site:mobile01.com (故障 OR 災情 OR 問題)",
+            "queryUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Amobile01.com%20%28%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%29"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"MOVA E50 Pro Ultra\" site:reddit.com",
+            "queryUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Areddit.com"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "\"MOVA E50 Pro Ultra\" site:ptt.cc (故障 OR 災情 OR 問題)",
+            "queryUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Aptt.cc%20%28%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%29"
+          }
+        ],
+        "additionalCheckedSources": [
+          {
+            "platform": "Şikayetvar",
+            "targetHost": "sikayetvar.com",
+            "query": "\"Mova E50 Pro Ultra\" site:sikayetvar.com (şarj OR sorun OR arıza)",
+            "queryUrl": "https://www.google.com/search?q=%22Mova%20E50%20Pro%20Ultra%22%20site%3Asikayetvar.com%20%28%C5%9Farj%20OR%20sorun%20OR%20ar%C4%B1za%29"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"MOVA E50 Pro Ultra\" site:mobile01.com (故障 OR 災情 OR 問題)",
+          "queryUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Amobile01.com%20%28%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%29",
+          "searchUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Amobile01.com%20%28%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%29",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-06T23:46:32.599604Z",
+          "note": "實際網路搜尋工具與原始頁人工覆核；非由HTTP框架或批次結果自動推定。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"MOVA E50 Pro Ultra\" site:reddit.com",
+          "queryUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Areddit.com",
+          "searchUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Areddit.com",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 3,
+          "candidateUrls": [
+            "https://www.reddit.com/r/MOVA_robotvacuum/comments/1xwt6mr/mova_e50_pro_ultra/",
+            "https://www.reddit.com/r/MOVA_robotvacuum/comments/1xw0sg5/mova_e50_ultra_vs_e50_pro_ultra/",
+            "https://www.reddit.com/r/MOVA_robotvacuum/comments/1umdkgx/e50_pro_ultra/"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1xwt6mr/mova_e50_pro_ultra/",
+              "title": "Mova E50 Pro Ultra"
+            },
+            {
+              "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1xw0sg5/mova_e50_ultra_vs_e50_pro_ultra/",
+              "title": "Mova E50 Ultra vs E50 Pro Ultra"
+            },
+            {
+              "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1umdkgx/e50_pro_ultra/",
+              "title": "E50 Pro Ultra"
+            }
+          ],
+          "inspectedAt": "2026-12-06T23:46:32.599604Z",
+          "note": "實際網路搜尋工具與原始頁人工覆核；非由HTTP框架或批次結果自動推定。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"MOVA E50 Pro Ultra\" site:ptt.cc (故障 OR 災情 OR 問題)",
+          "queryUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Aptt.cc%20%28%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%29",
+          "searchUrl": "https://www.google.com/search?q=%22MOVA%20E50%20Pro%20Ultra%22%20site%3Aptt.cc%20%28%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%29",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-06T23:46:32.599604Z",
+          "note": "實際網路搜尋工具與原始頁人工覆核；非由HTTP框架或批次結果自動推定。"
+        }
+      ],
+      "rejectedCandidates": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1xwt6mr/mova_e50_pro_ultra/",
+          "title": "Mova E50 Pro Ultra",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "MPuki"
+          ],
+          "locator": "u/MPuki主帖與Your_MOVA_Guru回覆",
+          "sourceExcerpt": "MPuki表示所買E50 Pro Ultra會爬上踢腳板，即使切換碰撞避免、設虛擬牆仍有邊界問題；Your_MOVA_Guru回覆詢問踢腳板顏色、建議清潔感測器與更新韌體。",
+          "specificReason": "本頁僅MPuki一名可辨識第一人稱使用者，品牌回覆不計第二人；未明示台灣R6710T電力版本，且不足六名跨站同問題。",
+          "outcome": "excluded",
+          "reason": "本頁僅MPuki一名可辨識第一人稱使用者，品牌回覆不計第二人；未明示台灣R6710T電力版本，且不足六名跨站同問題。",
+          "reviewedAt": "2026-12-07",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1xw0sg5/mova_e50_ultra_vs_e50_pro_ultra/",
+          "title": "Mova E50 Ultra vs E50 Pro Ultra",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "原帖標題及主文",
+          "sourceExcerpt": "Healthy_Molasses_758詢問兩款如何選；SiriShopUSA抱怨自己的V50，Purr_Meowssage自述E40 Ultra並談功能差異。",
+          "specificReason": "主帖是購前比較；負面使用回報明指V50、其他經驗是E40 Ultra，均非E50 Pro Ultra，不計人數。",
+          "outcome": "excluded",
+          "reason": "主帖是購前比較；負面使用回報明指V50、其他經驗是E40 Ultra，均非E50 Pro Ultra，不計人數。",
+          "reviewedAt": "2026-12-07",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MOVA_robotvacuum/comments/1umdkgx/e50_pro_ultra/",
+          "title": "E50 Pro Ultra",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "原帖標題及主文",
+          "sourceExcerpt": "Sea_Pack_1801在馬來西亞比較Xiaomi H50 Pro與MOVA E50 Pro Ultra，詢問品牌可靠度與App；回覆泛談品牌與當地三年保固。",
+          "specificReason": "購前詢問與一般品牌建議，沒有E50 Pro Ultra故障第一人稱回報；馬來西亞保固亦不借給台灣。",
+          "outcome": "excluded",
+          "reason": "購前詢問與一般品牌建議，沒有E50 Pro Ultra故障第一人稱回報；馬來西亞保固亦不借給台灣。",
+          "reviewedAt": "2026-12-07",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Şikayetvar",
+          "url": "https://www.sikayetvar.com/mova/mova-e50-pro-ultra-robot-supurge-kisa-sarj-suresi-ve-dusuk-temizlik-performansi",
+          "title": "Mova E50 Pro Ultra Robot Süpürge Kısa Şarj Süresi Ve Düşük Temizlik Performansı",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "Esmanur"
+          ],
+          "locator": "頁內ID37624252、作者Esmanur、23 Kasım19:00主文",
+          "sourceExcerpt": "Esmanur明指11/11在土耳其Media Markt購E50 Pro Ultra，使用約15天抱怨續航不到一小時、清潔時將髒污推到地毯邊，要求保固處理。",
+          "specificReason": "僅一位作者的續航/清潔抱怨；與Reddit踢腳板問題不同，未明示台灣R6710T版本，不能合併成六名跨站同問題。",
+          "outcome": "excluded",
+          "reason": "僅一位作者的續航/清潔抱怨；與Reddit踢腳板問題不同，未明示台灣R6710T版本，不能合併成六名跨站同問題。",
+          "reviewedAt": "2026-12-07",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Şikayetvar",
+          "url": "https://www.sikayetvar.com/mova/media-markttan-kirik-gelen-mova-robot-supurge-icin-hizli-cozum-talebi",
+          "title": "Media Markt'tan Kırık Gelen Mova Robot Süpürge İçin Hızlı Çözüm Talebi",
+          "exactModel": false,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "Handan"
+          ],
+          "locator": "頁內ID37670462、作者Handan、29 Kasım12:55主文",
+          "sourceExcerpt": "Handan自述購買e50 Ultra Pro，配送拆箱時前輪組件掉落且破損，未使用即要求換貨；同頁推薦的E40/V50抱怨屬別款。",
+          "specificReason": "主文明指e50 Ultra Pro但未提供R6710T或完整E50 Pro Ultra識別；此為一位到貨破損與退換貨事件，和續航/避障不是同一問題，不能借其他款回報湊門檻。",
+          "outcome": "excluded",
+          "reason": "主文明指e50 Ultra Pro但未提供R6710T或完整E50 Pro Ultra識別；此為一位到貨破損與退換貨事件，和續航/避障不是同一問題，不能借其他款回報湊門檻。",
+          "reviewedAt": "2026-12-07",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        }
+      ],
+      "reports": [],
+      "evidence": [],
+      "additionalSearchChecks": [
+        {
+          "platform": "Şikayetvar",
+          "targetHost": "sikayetvar.com",
+          "query": "\"Mova E50 Pro Ultra\" site:sikayetvar.com (şarj OR sorun OR arıza)",
+          "queryUrl": "https://www.google.com/search?q=%22Mova%20E50%20Pro%20Ultra%22%20site%3Asikayetvar.com%20%28%C5%9Farj%20OR%20sorun%20OR%20ar%C4%B1za%29",
+          "searchUrl": "https://www.google.com/search?q=%22Mova%20E50%20Pro%20Ultra%22%20site%3Asikayetvar.com%20%28%C5%9Farj%20OR%20sorun%20OR%20ar%C4%B1za%29",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 2,
+          "candidateUrls": [
+            "https://www.sikayetvar.com/mova/mova-e50-pro-ultra-robot-supurge-kisa-sarj-suresi-ve-dusuk-temizlik-performansi",
+            "https://www.sikayetvar.com/mova/media-markttan-kirik-gelen-mova-robot-supurge-icin-hizli-cozum-talebi"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.sikayetvar.com/mova/mova-e50-pro-ultra-robot-supurge-kisa-sarj-suresi-ve-dusuk-temizlik-performansi",
+              "title": "Mova E50 Pro Ultra Robot Süpürge Kısa Şarj Süresi Ve Düşük Temizlik Performansı"
+            },
+            {
+              "url": "https://www.sikayetvar.com/mova/media-markttan-kirik-gelen-mova-robot-supurge-icin-hizli-cozum-talebi",
+              "title": "Media Markt'tan Kırık Gelen Mova Robot Süpürge İçin Hızlı Çözüm Talebi"
+            }
+          ],
+          "inspectedAt": "2026-12-06T23:46:32.599604Z",
+          "note": "實際網路搜尋工具與原始頁人工覆核；非由HTTP框架或批次結果自動推定。"
         }
       ]
     }

@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-06T00:00:00+08:00",
-    "total": 1301,
-    "researchedThisRun": 1,
+    "checkedAt": "2026-12-07T00:00:00+08:00",
+    "total": 1303,
+    "researchedThisRun": 2,
     "found": 379,
-    "missing": 922,
+    "missing": 924,
     "byConfidence": {
       "official": 190,
-      "not_found": 919,
+      "not_found": 921,
       "retailer_explicit": 26,
       "credible_article": 52,
       "high": 87,
       "medium": 24,
       "unknown": 3
     },
-    "sourcePolicy": "本輪僅新增/身份更正商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-06僅新增COFO Eda上市研究；既有1300筆逐筆證據與日期保留。"
+    "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
+    "scopeNote": "2026-12-07 僅新增 Xiaomi H50、MOVA E50 Pro Ultra 的獨立逐型號研究；既有1301筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -40184,6 +40184,77 @@
           "outcome": "預購交期，不代表上市日。"
         }
       ]
+    },
+    {
+      "id": "robot-xiaomi-h50-ov43gl",
+      "category": "robot",
+      "brand": "Xiaomi",
+      "model": "H50",
+      "name": "H50（OV43GL）全能基站掃拖機器人",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.mi.com/tw/product/xiaomi-robot-vacuum-h50/",
+      "sourceTitle": "Xiaomi H50小米台灣官方頁",
+      "evidenceSnippet": "台灣官方本型產品與規格頁可核型號，但未明示標準H50上市／發售日期。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-07",
+      "reason": "官方與可信台灣搜尋結果主要是H50 Pro發售；不把Pro的2026-03-06、搜尋爬取日期、評論日期或通路新上架當成H50發售日。",
+      "query": "\"Xiaomi\" \"H50\" 上市 發售 -Pro",
+      "auditQueries": [
+        "\"Xiaomi\" \"H50\" 上市 發售 -Pro",
+        "\"Xiaomi H50\" release launch date"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://www.mi.com/tw/product/xiaomi-robot-vacuum-h50/",
+          "title": "小米台灣H50",
+          "outcome": "無明確上市日。"
+        },
+        {
+          "url": "https://www.mi.com/tw/product/xiaomi-robot-vacuum-h50/specs/",
+          "title": "小米台灣H50規格",
+          "outcome": "有OV43GL及台灣供電，無明確上市日。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBL53-A900K23Z1",
+          "title": "PChome H50新品",
+          "outcome": "新機上市標籤及評論日期不能替代發售日。"
+        }
+      ]
+    },
+    {
+      "id": "robot-mova-e50-pro-ultra-r6710t",
+      "category": "robot",
+      "brand": "MOVA",
+      "model": "E50 Pro Ultra",
+      "name": "MOVA E50 Pro Ultra 雙機械臂掃拖機器人（R6710T台灣版）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.hengstyle.com/news/article/4926",
+      "sourceTitle": "恆隆行官方：MOVA 全新旗艦掃拖機器人系列正式上市",
+      "evidenceSnippet": "台灣代理恆隆行有2026-07-27「MOVA全新旗艦掃拖機器人系列正式上市」公告，明指E50 Pro Ultra；正文未另明示確切開始販售日期，故不以頁頭刊登日或Shopify上架時間推定實際上市日。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-07",
+      "reason": "有官方新品上市公告，但無明示實際發售日期；保守記找不到。",
+      "query": "\"MOVA E50 Pro Ultra\" 上市 發售 台灣 2026",
+      "auditQueries": [
+        "\"MOVA E50 Pro Ultra\" 上市 發售 台灣 2026"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://www.hengstyle.com/news/article/4926",
+          "title": "恆隆行官方新品正式上市公告",
+          "outcome": "官方新品公告可確立台灣產品身分與保固，但未另明示實際開始販售日期。"
+        },
+        {
+          "url": "https://campaigns.hengstyle.com/news/article/4916",
+          "title": "恆隆行官方全新旗艦正式登場",
+          "outcome": "官方新品公告可確立台灣產品身分與保固，但未另明示實際開始販售日期。"
+        }
+      ],
+      "sourceKind": "official_launch"
     }
   ]
 }
