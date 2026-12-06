@@ -7,20 +7,20 @@
     costcoDate: "2026-12-06",
     expectedCategoryCount: 37,
     expectedProductCount: 1301,
-    cacheVersion: "20261206-233936-catalog",
-    exchangeSummary: "USD 1 = TWD 33.016",
+    cacheVersion: "20261206-073950-catalog",
+    exchangeSummary: "USD 1 = TWD 33.010",
   };
 
   const exchange = {
     source: "ExchangeRate-API",
-    date: "2026-12-05 00:02 UTC",
-    USD_TWD: 33.015518,
-    GBP_TWD: 42.83573987313606,
-    EUR_TWD: 35.738699701126755,
-    JPY_TWD: 0.2054096289023282,
-    CNY_TWD: 4.941976729739561,
-    HKD_TWD: 4.214204870581967,
-    KRW_TWD: 0.02503625954095724,
+    date: "2026-12-06 00:02 UTC",
+    USD_TWD: 33.010449,
+    GBP_TWD: 42.82588485299803,
+    EUR_TWD: 35.73135603035555,
+    JPY_TWD: 0.20536564033706559,
+    CNY_TWD: 4.937305449478636,
+    HKD_TWD: 4.213665416540244,
+    KRW_TWD: 0.025029651032306092,
   };
 
   const categories = [

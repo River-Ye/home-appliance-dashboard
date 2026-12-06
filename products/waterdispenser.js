@@ -2184,8 +2184,8 @@
     "price": {
       "currency": "USD",
       "amount": 314.99,
-      "converted": 10400,
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-05 匯率換算",
+      "converted": 10398,
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-06 Brondell美國原Circle完整淨水整機主Sale Price 314.99USD；主商品form product_id=560有啟用的input submit Add to Cart，非推薦商品按鈕。公開30%折扣已直接反映314.99，449.99為原價；推薦299.99與HSA／FSA節稅不採。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
@@ -2223,14 +2223,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9574,
+      "converted": 9573,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-05 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-06 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",

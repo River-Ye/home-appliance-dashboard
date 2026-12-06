@@ -2065,13 +2065,13 @@
       "currency": "TWD",
       "amount": 6565,
       "converted": 6565,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 PChome 同GL-5700公開價NT$6,565，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-06 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 6565保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT09A900IXUVD/000001_1769478978.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT09-A900IXUVD",
-    "buyLabel": "PChome 24h購物",
+    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",

@@ -66,7 +66,7 @@
       "sourceKind": "not_found",
       "confidence": "not_found",
       "checkedAt": "2026-12-06",
-      "note": "2026-12-06 同SKU記錄最低NT$49,911；23個已保存完整原日批次仍無同額單件公開價及完整供貨條件互證，維持找不到可靠史低。"
+      "note": "2026-12-06 同SKU記錄最低NT$49,911；24個已保存完整原日批次仍無同額單件公開價及完整供貨條件互證，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3528,10 +3528,11 @@
     "name": "65 型 QN80H Neo QLED 4K Vision AI 智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 48900,
-      "converted": 48900,
-      "confidence": "PChome 24h 於 2026-08-28 的 exact-model 新品公開價",
-      "basis": "retailer_current"
+      "amount": 38900,
+      "converted": 38900,
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-06 PChome 同QA65QN80HAXXZW公開價NT$38,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3557,24 +3558,23 @@
     ],
     "cons": [
       "Mini LED 光暈與黑位表現仍須依觀影環境實機比較，不能等同 OLED",
-      "現價高於可驗證的 NT$43,866 歷史最低點",
       "壁掛與特殊施工不在已證明的基本安裝範圍"
     ],
     "bestFor": "同時接遊戲主機與電競 PC、重視 4K 144Hz、多 HDMI、AirPlay／Google Cast，又不想承擔 OLED 烙印疑慮的家庭。",
-    "recommendation": "65 吋 Mini LED 遊戲平衡推薦：四組 144Hz HDMI 與完整投影協定形成明確比較價值；接近 NT$43,866 史低時更值得入手。",
+    "recommendation": "65 吋 Mini LED 遊戲平衡推薦：四組 144Hz HDMI 與完整投影協定形成明確比較價值；購前可對照卡片現價與已驗證史低。",
     "releaseDate": "2026-06-08",
     "historicalLow": {
       "status": "found",
-      "amount": 43866,
+      "amount": 38900,
       "currency": "TWD",
-      "converted": 43866,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1282767496&cgp=43866",
-      "sourceTitle": "LBJ 歷史價格：Samsung QA65QN80HAXXZW 65 型 Neo QLED 4K AI 智慧顯示器",
-      "evidenceSnippet": "LBJ 的 exact-model 新品價格歷史於 2026-08-07、08-12 與 08-28 記錄 NT$43,866；2026-05-28、06-12、07-28、08-10 可見節點為 NT$48,900。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-08-28",
-      "note": "採完全相同台灣型號、含桌放基本安裝與舊機回收的可信新品公開歷史曲線；未扣除信用卡、點數或會員個人化回饋。"
+      "converted": 38900,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K4NKW",
+      "sourceTitle": "Samsung QA65QN80HAXXZW 原商品頁",
+      "evidenceSnippet": "2026-12-06 原商品主標題：QA65QN80HAXXZW Neo QLED 4K Vision AI 智慧顯示器 送除濕機；PChome DPADO2-A900K4NKW 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 2；採公開價 NT$38,900。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-06",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -900,8 +900,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6867,
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-05 匯率換算",
+      "converted": 6866,
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
       "note": "2026-12-06 UniFi同完整型號／原選定版本主區公開208，已含頁面附加費及主購買按鈕已核對，不採UI Care、PoE配件與其他型號；PoE電源與管理Gateway另備。未含國際運費、進口稅、電壓／插頭及台灣保固風險。",
       "basis": "retailer_current"
     },
@@ -982,8 +982,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5778,
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-05 匯率換算",
+      "converted": 5777,
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-06 UniFi同完整型號／原選定版本主區公開175，已含頁面附加費及主購買按鈕已核對，不採UI Care、PoE配件與其他型號；PoE電源與管理Gateway另備。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
@@ -1101,8 +1101,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3599,
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-05 匯率換算",
+      "converted": 3598,
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-06 UniFi同完整型號／原選定版本主區公開109，已含頁面附加費及主購買按鈕已核對，不採UI Care、PoE配件與其他型號；PoE電源與管理Gateway另備。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
@@ -1587,8 +1587,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4688,
-      "confidence": "2026-12-06 同版本供貨條件已核對，金額保留先前參考價；ExchangeRate-API 2026-12-05 匯率換算",
+      "converted": 4687,
+      "confidence": "2026-12-06 同版本供貨條件已核對，金額保留先前參考價；ExchangeRate-API 2026-12-06 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-06 原美國U6+主區明示Sold out Dec1、Expected Restock Dec23且沒有Add to Cart；US$142保留先前參考價，12/23不是保證交期。未含國際運費、進口稅、電壓／插頭與台灣保固風險。"
     },
@@ -1693,8 +1693,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10136,
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-05 匯率換算",
+      "converted": 10134,
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
       "note": "2026-12-06 UniFi同完整型號／原選定版本主區公開307，已含頁面附加費及主購買按鈕已核對，不採UI Care、PoE配件與其他型號；PoE電源與管理Gateway另備。未含國際運費、進口稅、電壓／插頭及台灣保固風險。",
       "basis": "retailer_current"
     },
@@ -1791,13 +1791,13 @@
       "currency": "TWD",
       "amount": 4799,
       "converted": 4799,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-06 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 4799保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-06 Yahoo購物中心同RT-BE82U公開價NT$4,799，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900IV4B6/000001_1783556530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心｜同型號新品",
     "specs": [
       "Wi-Fi 7",
       "BE6500 雙頻",
@@ -4607,13 +4607,13 @@
       "currency": "TWD",
       "amount": 2149,
       "converted": 2149,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡TWD 2149保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-06 Costco好市多同Archer BE3600公開單品價NT$2,149（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h75/h55/366793139191838.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/TP-Link-BE3600-Dual-Band-Wi-Fi-7-Router-Archer-BE3600/p/154268",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "Wi-Fi 7 / BE3600",
       "雙頻",
@@ -4800,13 +4800,13 @@
       "currency": "TWD",
       "amount": 27990,
       "converted": 27990,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-06 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 27990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-06 Yahoo購物中心同ROG Rapture GT-BE19000AI公開價NT$27,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/FF5DB299-9708-4259-ABF9-167FDC7166BD",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心｜同型號新品",
     "specs": [
       "Wi-Fi 7 / BE19000 三頻（2.4GHz 1376Mbps＋5GHz 5764Mbps＋6GHz 11529Mbps）",
       "運算：2.6GHz 四核心主處理器、4GB RAM／32GB Flash；獨立 AI 核心另有 4GB RAM／32GB Flash",
@@ -5556,8 +5556,8 @@
       "amount": 4999,
       "converted": 4999,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 4999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-06 Yahoo購物中心同M95公開價NT$4,999，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -5565,7 +5565,7 @@
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/0ABC7069C0-SP-22643432.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/D-Link%E5%8F%8B%E8%A8%8A-M95-BE9500-Wi-Fi-7-MESH%E7%84%A1%E7%B7%9A%E8%B7%AF%E7%94%B1%E5%99%A8-12093613.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "Wi-Fi 7：BE9500三頻2.4/5/6GHz，支援320MHz與MLO",
       "Mesh：支援AQUILA PRO AI Mesh，另購相容設備可擴充；相容範圍依官方清單",

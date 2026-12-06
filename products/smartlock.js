@@ -2022,9 +2022,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40617,
+      "converted": 40611,
       "basis": "retailer_current",
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-05 匯率換算",
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
       "note": "2026-12-06 EasyLock香港原V7 Max深空灰主區HKD9638與加入購物車；未採網站橫幅V5 Max4888或EL800VF6888，安裝地區限香港，台灣安裝需另確認。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "installation": {

@@ -421,8 +421,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16506,
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-05 匯率換算",
+      "converted": 16504,
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-06 Breville美國原Joule Oven Air Fryer Pro BOV950主區499.95USD與Add to cart；未扣訂閱或個人優惠。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
@@ -2026,13 +2026,13 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-06 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡TWD 2999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-06 Costco好市多同BXM301-IV-KE公開單品價NT$2,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h5f/h94/382254135640094.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/BRUNO-Air-Fryer-Oven-BXM301-IV-KE/p/153079",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "多功能氣炸烤箱",
       "尺寸：寬 33.4 x 深 34.8 x 高 32.2 cm",
@@ -2332,8 +2332,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14857,
-      "confidence": "2026-12-06 同版本價格／供貨待確認；ExchangeRate-API 2026-12-05 匯率換算",
+      "converted": 14854,
+      "confidence": "2026-12-06 同版本價格／供貨待確認；ExchangeRate-API 2026-12-06 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-06 原商品頁本輪HTTP 403，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 449.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },

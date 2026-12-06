@@ -820,13 +820,13 @@
       "currency": "TWD",
       "amount": 1424,
       "converted": 1424,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-06 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同TC92-10公開價NT$1,424，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-06 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 1424保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB69A900IHPC0/000001_1742812418.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB69-A900IHPC0",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "支援 17-49 吋",
       "承重 20kg",
@@ -2158,14 +2158,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 12080,
+      "converted": 12077,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-05 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-06 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2625,8 +2625,8 @@
     "amount": 6690,
     "converted": 6690,
     "basis": "retailer_current",
-    "confidence": "2026-12-06 台灣官方黑色SKU公開價；預購／交期待確認",
-    "note": "2026-12-06 台灣官店黑色variant50303983616302／條碼4582527093520公開6690，JSON可接單；原頁仍留預計11月下旬出貨及預購字樣，日期已過，不能視為現貨。UBStore同型另標12月中預購，不代表官店承諾交期；付款前先確認。未扣個人券、點數、贈品或信用卡回饋。"
+    "confidence": "2026-12-06 原同版本仍有未更新預購交期，保留參考價",
+    "note": "2026-12-06 午後COFO台灣原收錄黑色variant50303983616302／Eda上下臂主價NT$6,690，原頁仍明示「預計11月下旬開始出貨」舊交期；主購買按鈕可用不足以證明當日現貨，實際交期請先向官方確認。金額保留預購參考，不列即時現貨或史低。"
   },
   "installation": {
     "status": "not_stated",
@@ -2634,7 +2634,7 @@
   },
   "image": "https://cdn.shopify.com/s/files/1/0846/9148/4974/files/0002.jpg?v=1775008810",
   "buyUrl": "https://www.cofo.com.tw/products/cofo-mount_arms_eda_buy?variant=50303983616302",
-  "buyLabel": "COFO台灣官方｜Eda黑色（預購／交期待確認）",
+  "buyLabel": "COFO 台灣官方（預購／交期待確認）",
   "specs": [
     "類型：上下雙臂雙螢幕支架；雙重機械式彈簧，可垂直堆疊",
     "支援尺寸：17–40吋；本型未標示支援49／57吋超寬螢幕，不建議用於超出尺寸或承重的Odyssey G9",
