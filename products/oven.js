@@ -120,8 +120,8 @@
       "amount": 17955,
       "converted": 17955,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 Yahoo購物中心同MWP269TMT公開價NT$17,955，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T02:59:59+08:00。"
+      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-08 Yahoo購物中心同MWP269TMT公開價NT$17,955，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-10T02:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900J1WEX/000001_1753093870.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-Coloris%E7%B3%BB%E5%88%97-26%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E9%9B%B2%E9%9C%A7%E7%99%BD-MWP2-11705976.html",
@@ -219,8 +219,8 @@
       "currency": "TWD",
       "amount": 22406,
       "converted": 22406,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 22406保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 22406保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900IXED0/000001_1749708993.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900IXED0",
@@ -318,9 +318,9 @@
       "currency": "TWD",
       "amount": 28800,
       "converted": 28800,
-      "confidence": "2026-12-07 同版本價格／供貨待確認",
+      "confidence": "2026-12-08 同版本價格／供貨待確認",
       "basis": "retailer_current",
-      "note": "2026-12-07 三井原URL回到其他商品首頁，沒有AX-XP10主商品區，HTTP200不足以證明同型號可買，未修復為已停售PChome或其他顏色商品。 本卡TWD 28800保留先前參考價，同版本當日價格與供貨請向原通路確認。"
+      "note": "2026-12-08 三井原URL回到其他商品首頁，沒有AX-XP10主商品區，HTTP200不足以證明同型號可買，未修復為已停售PChome或其他顏色商品。 本卡TWD 28800保留先前參考價，同版本當日價格與供貨請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ021900I5KFC/000001_1779346148.jpg",
     "buyUrl": "https://www.sanjing3c.com.tw/prod.php?id=UD10_AXXP10T",
@@ -422,9 +422,9 @@
       "currency": "USD",
       "amount": 499.95,
       "converted": 16511,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
+      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-07 Breville美國原Joule Oven Air Fryer Pro BOV950主區499.95USD與Add to cart；未扣訂閱或個人優惠。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "note": "2026-12-08 Breville美國原Joule Oven Air Fryer Pro BOV950主區499.95USD與Add to cart；未扣訂閱或個人優惠。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "image": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BOV950/BOV950BSS1BUS1/pdp3.png?pdp=",
     "buyUrl": "https://www.breville.com/en-us/product/bov950",
@@ -720,8 +720,8 @@
       "currency": "TWD",
       "amount": 29610,
       "converted": 29610,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 29610保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 29610保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ7P1900HCI3E/000001_1782972848.jpg",
@@ -820,9 +820,9 @@
       "currency": "TWD",
       "amount": 21111,
       "converted": 21111,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 Yahoo購物中心同MWP329TST公開價NT$21,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T02:59:59+08:00。"
+      "note": "2026-12-08 Yahoo購物中心同MWP329TST公開價NT$21,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-10T02:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ03A900IYX0L/000001_1750758530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Whirlpool-%E6%83%A0%E8%80%8C%E6%B5%A6Coloris%E7%B3%BB%E5%88%97-32%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E5%A4%A7%E5%9C%B0%E6%A3%95-MWP3-12006007.html",
@@ -924,13 +924,13 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 PChome 同CSO-500TW公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 9999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900HF91A/000001_1768545220.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM0G-A900HF91A",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "20L",
       "尺寸：查不到",
@@ -1423,13 +1423,13 @@
       "currency": "TWD",
       "amount": 15800,
       "converted": 15800,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 PChome 同WSO322EB公開價NT$15,800，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 15800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBJ6QA900EO9M8/000001_1716271473.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "32L",
       "尺寸：寬 53 x 深 45.7 x 高 40.5 cm",
@@ -1623,8 +1623,8 @@
       "currency": "TWD",
       "amount": 14900,
       "converted": 14900,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 14900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 14900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ0FA900AEX9T/000001_1765349539.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ0F-A900AEX9T",
@@ -1723,8 +1723,8 @@
       "amount": 21763,
       "converted": 21763,
       "basis": "retailer_current",
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 Yahoo購物中心同MROS800AT公開價NT$21,763，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T02:59:59+08:00。"
+      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-08 Yahoo購物中心同MROS800AT公開價NT$21,763，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-10T02:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ031900I80DM/000001_1778655849.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/HITACHI-%E6%97%A5%E7%AB%8B-%E9%81%8E%E7%86%B1%E6%B0%B4%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E7%88%B5%E8%89%B2%E9%BB%91-MROS800AT-11995105.html",
@@ -1922,13 +1922,13 @@
       "currency": "TWD",
       "amount": 43920,
       "converted": 43920,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-07 PChome 同VE8966公開價NT$43,920，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 43920保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "蒸烘烤",
       "尺寸：寬 59.5 x 深 49.5 x 高 45.7 cm",
@@ -2026,13 +2026,13 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-06 Costco好市多同BXM301-IV-KE公開單品價NT$2,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 2999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h5f/h94/382254135640094.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/BRUNO-Air-Fryer-Oven-BXM301-IV-KE/p/153079",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "多功能氣炸烤箱",
       "尺寸：寬 33.4 x 深 34.8 x 高 32.2 cm",
@@ -2229,9 +2229,9 @@
       "currency": "TWD",
       "amount": 15899,
       "converted": 15899,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-07 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-08 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 15899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h0f/hf9/206736935813150.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/SHARP-26-L-Healsio-Water-Oven-AX-AS10TW/p/143973",
@@ -2333,9 +2333,9 @@
       "currency": "USD",
       "amount": 449.99,
       "converted": 14861,
-      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-07 匯率換算",
+      "confidence": "2026-12-08 同版本價格／供貨待確認；ExchangeRate-API 2026-12-07 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-07 原商品頁本輪HTTP 403，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 449.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "note": "2026-12-08 原商品頁本輪HTTP 403，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 449.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/MW101_01.jpg",
     "buyUrl": "https://www.sharkninja.com/ninja-crispi-microwave/MW101.html",
@@ -2440,9 +2440,9 @@
       "currency": "TWD",
       "amount": 9900,
       "converted": 9900,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 SharkNinja台灣SFP701TW 14合1主機9900、主加入購物車；同源當日JSON SFP701TW990000分available=true，未採SFP700或玻璃氣炸鍋。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-08 SharkNinja台灣SFP701TW 14合1主機9900、主加入購物車；同源當日JSON SFP701TW990000分available=true，未採SFP700或玻璃氣炸鍋。 未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://sharkninja.tw/cdn/shop/files/1_814ff1dc-2e54-41b6-84b8-bf2af373ecac.jpg?v=1769416258",
     "buyUrl": "https://sharkninja.tw/products/combi-sfp701tw",
@@ -2548,8 +2548,8 @@
       "amount": 7994,
       "converted": 7994,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 7994保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 7994保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2743,8 +2743,8 @@
       "amount": 36900,
       "converted": 36900,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 同版本價格／供貨待確認",
-      "note": "2026-12-07 全國電子原NN-BS10EK主價32900與主購買入口仍有「預購商品10月中陸續出貨」說明，舊交期無法作為現貨證據，先保留36900參考價，需向通路確認實際交期。 實際同版本金額與供貨請向原通路確認。"
+      "confidence": "2026-12-08 同版本價格／供貨待確認",
+      "note": "2026-12-08 全國電子原NN-BS10EK主價32900與主購買入口仍有「預購商品10月中陸續出貨」說明，舊交期無法作為現貨證據，先保留36900參考價，需向通路確認實際交期。 實際同版本金額與供貨請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",

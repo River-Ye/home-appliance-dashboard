@@ -208,8 +208,8 @@
       "currency": "TWD",
       "amount": 3980,
       "converted": 3980,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABRBA900JTLHW/000001_1773730777.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABRB-A900JTLHW",
@@ -308,9 +308,9 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-07 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-08 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABONA900JZ7RG/000001_1777952241.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900JCGXY",
@@ -510,8 +510,8 @@
       "currency": "TWD",
       "amount": 3690,
       "converted": 3690,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW6A900K63WS/000001_1782880934.jpg",
@@ -1416,8 +1416,8 @@
       "currency": "TWD",
       "amount": 8588,
       "converted": 8588,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8588保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8588保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTAA900IGUKX/000001_1742198541.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABTA-A900IGUKX",
@@ -1617,8 +1617,8 @@
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原商品頁本次回應HTTP 500，未以其他來源或舊頁推定當日現價。 本卡TWD 8490保留為先前參考價，實際價格與同版本供貨請向原通路確認。",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原商品頁本次回應HTTP 500，未以其他來源或舊頁推定當日現價。 本卡TWD 8490保留為先前參考價，實際價格與同版本供貨請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABHUA900J98GT/000001_1758009805.jpg",
@@ -1718,13 +1718,13 @@
       "currency": "TWD",
       "amount": 14888,
       "converted": 14888,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-07 Yahoo購物中心同MA270U公開價NT$14,888，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-08 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 14888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABF1A900HW6JB/000001_1754623836.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11264826",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "27 吋",
       "4K/UHD",
@@ -2021,8 +2021,8 @@
       "currency": "TWD",
       "amount": 24888,
       "converted": 24888,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 24888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 24888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOLA900IIFQG/000001_1744702043.jpg",
@@ -2118,9 +2118,9 @@
       "currency": "TWD",
       "amount": 19888,
       "converted": 19888,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW5A900JNAEB/000001_1768452551.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900JNAEB",
@@ -2320,8 +2320,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1ZA900HE04M/000001_1757303897.jpg",
@@ -2897,8 +2897,8 @@
       "currency": "TWD",
       "amount": 16111,
       "converted": 16111,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 Yahoo 主賣場與完整型號未能互證。 本卡TWD 16111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 Yahoo 主賣場與完整型號未能互證。 本卡TWD 16111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABSLA900JNWTU/000001_1768983299.jpg",
@@ -3044,8 +3044,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-07",
-      "note": "2026-12-07 同SKU記錄最低NT$32,888，12/03原頁公開價與倉庫配送吻合；但11/26及11/29原頁公開單件95折NT$32,193更低且未入圖表，不能以較高追蹤點作史低。"
+      "checkedAt": "2026-12-08",
+      "note": "2026-12-08 同SKU記錄最低NT$32,888，12/03原頁公開價與倉庫配送吻合；但11/26及11/29原頁公開單件95折NT$32,193更低且未入圖表，不能以較高追蹤點作史低。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3085,9 +3085,9 @@
       "currency": "TWD",
       "amount": 5999,
       "converted": 5999,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTEA900JE4G6/000001_1761734629.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABTE-A900JE4G6",
@@ -3289,8 +3289,8 @@
       "currency": "TWD",
       "amount": 6588,
       "converted": 6588,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 6588保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 6588保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPFA900K0AJK/000001_1778658221.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/MSI%E5%BE%AE%E6%98%9FPRO-MP341CQW-E12-34%E5%9E%8B-VA-UWQHD-120Hz-%E6%9B%B2%E9%9D%A2%E8%9E%A2%E5%B9%95-1ms-12002868.html",
@@ -3390,8 +3390,8 @@
       "currency": "TWD",
       "amount": 6543,
       "converted": 6543,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 6543保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 6543保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900JPRWC/000001_1770367990.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABQR-A900JPRWC",
@@ -3899,8 +3899,8 @@
       "currency": "TWD",
       "amount": 22900,
       "converted": 22900,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 22900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 22900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW5A900K1VVE/000001_1779865665.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900K1VVE",
@@ -4302,9 +4302,9 @@
       "currency": "TWD",
       "amount": 63990,
       "converted": 63990,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-07 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2027/01/15 - 2027/01/19；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 63990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-08 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2027/01/15 - 2027/01/19；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 63990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900GQLSE/000001_1783054239.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900GQLSE",
@@ -4706,13 +4706,13 @@
       "currency": "TWD",
       "amount": 3499,
       "converted": 3499,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 Costco好市多同ED270 P0公開單品價NT$3,499（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 3499保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h51/h54/386020452630558.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Monitors/Acer-Nitro-27-inch-Gaming-Curved-Monitor-ED270-P0/p/156545",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "27 吋 VA 曲面",
       "1920 x 1080",
@@ -4807,8 +4807,8 @@
       "currency": "TWD",
       "amount": 8199,
       "converted": 8199,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 8199保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 8199保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hac/h33/274515179241502.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Monitors/Samsung-ViewFinity-S7-32-inch-UHD-Monitor-S32D706EAC/p/147917",
@@ -4907,8 +4907,8 @@
       "currency": "TWD",
       "amount": 27900,
       "converted": 27900,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 27900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 27900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/ls40h850tacxzw/gallery/tw-viewfinity-s8-40s85th-ls40h850tacxzw-552039945?$624_468_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900K0BMC",
@@ -5445,9 +5445,9 @@
       "currency": "TWD",
       "amount": 26990,
       "converted": 26990,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 Sony台灣原主區機型SDM-27U9M2、優惠價26990、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-08 Sony台灣原主區機型SDM-27U9M2、優惠價26990、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/Primary_image_1200-42?$primaryshotPreset$&fmt=png-alpha",
     "buyUrl": "https://store.sony.com.tw/product/SDM-27U9M2",
@@ -5863,9 +5863,9 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-07 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-08 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/ls27hg806efxzw/gallery/tw-odyssey-g8-g80hf-ls27hg806efxzw-551950593?$1164_776_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900K2NJE",
@@ -6045,8 +6045,8 @@
       "amount": 5688,
       "converted": 5688,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原商品頁本次回應HTTP 500，未以其他來源或舊頁推定當日現價。 本卡TWD 5688保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原商品頁本次回應HTTP 連線失敗，未以其他來源或舊頁推定當日現價。 本卡TWD 5688保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/9DAD1A48-800C-48CF-B561-968F56200CAC/w717/h525/fwebp",
     "buyUrl": "https://www.sinya.com.tw/prod/227313",
@@ -6625,12 +6625,12 @@
       "amount": 19888,
       "converted": 19888,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 Yahoo購物中心同RD320U公開價NT$19,888，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 19888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/A547B09451-SP-17883815.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11255959",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "installation": {
       "status": "not_stated",
       "note": "含官方桌面腳架，自行組裝；VESA支架或安裝服務另購，採面板7.3kg核對支架承重與桌深。"
@@ -6929,8 +6929,8 @@
     "amount": 6888,
     "converted": 6888,
     "basis": "retailer_current",
-    "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-07 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 6888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-08 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 6888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -7132,8 +7132,8 @@
     "amount": 37990,
     "converted": 37990,
     "basis": "retailer_current",
-    "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-07 Sony台灣原主區機型SDM-27Q102、優惠價37990、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
+    "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-08 Sony台灣原主區機型SDM-27Q102、優惠價37990、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",

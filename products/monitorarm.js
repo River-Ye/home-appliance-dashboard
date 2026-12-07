@@ -19,8 +19,8 @@
       "currency": "TWD",
       "amount": 3099,
       "converted": 3099,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 Raymii原LS-116-M1主區3099與主加入購物車，未採其他支架價格。 未扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-08 Raymii原LS-116-M1主區3099與主加入購物車，未採其他支架價格。 未扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBBC5A900JM6ZN/000001_1767687719.jpg",
@@ -120,8 +120,8 @@
       "currency": "TWD",
       "amount": 2849,
       "converted": 2849,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2849保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2849保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900I6VLQ/000001_1734668162.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900I6VLQ",
@@ -220,8 +220,8 @@
       "currency": "TWD",
       "amount": 2279,
       "converted": 2279,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2279保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2279保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JVFLM/000001_1775109563.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JVFLM",
@@ -421,8 +421,8 @@
       "currency": "TWD",
       "amount": 2459,
       "converted": 2459,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 2459保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 2459保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JZFGW/000001_1778056158.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JZFGW",
@@ -620,8 +620,8 @@
       "currency": "TWD",
       "amount": 1019,
       "converted": 1019,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1019保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1019保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900IWS5L/000001_1749202897.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900IWS5L",
@@ -720,8 +720,8 @@
       "currency": "TWD",
       "amount": 1379,
       "converted": 1379,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 1379保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 1379保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JVFY0/000001_1775114085.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JVFY0",
@@ -820,9 +820,9 @@
       "currency": "TWD",
       "amount": 1424,
       "converted": 1424,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-07 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 1424保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-08 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 1424保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB69A900IHPC0/000001_1742812418.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB69-A900IHPC0",
@@ -921,8 +921,8 @@
       "currency": "TWD",
       "amount": 2050,
       "converted": 2050,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2050保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2050保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGQ5A900JJ59E/000001_1769669615.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGQ5-A900JJ59E",
@@ -1021,8 +1021,8 @@
       "currency": "TWD",
       "amount": 3499,
       "converted": 3499,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3499保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3499保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1TA900HSZYL/000001_1727240766.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBC1T-A900HSZYL",
@@ -1525,8 +1525,8 @@
       "currency": "TWD",
       "amount": 2901,
       "converted": 2901,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 PChome 同BSH01公開價NT$2,901，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。",
+      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-08 PChome 同BSH01公開價NT$2,901，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGU1A900I6WCY/000001_1754374453.jpg",
@@ -1623,8 +1623,8 @@
       "currency": "TWD",
       "amount": 4791,
       "converted": 4791,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 PChome 同BDH01公開價NT$4,791，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-07T23:59:59+08:00。",
+      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-08 PChome 同BDH01公開價NT$4,791，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGU1A900IX2MD/000001_1749518938.jpg",
@@ -2019,13 +2019,13 @@
       "currency": "TWD",
       "amount": 825,
       "converted": 825,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 Costco好市多同DA-4550公開單品價NT$825（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-08 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 825保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hde/h28/102012466561054.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/IRIS-OHYAMA-Monitor-Arm-Clamp-Type-DA-4550/p/135869",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "支援 17-32 吋",
       "承重範圍 8kg",
@@ -2429,9 +2429,9 @@
       "currency": "TWD",
       "amount": 5990,
       "converted": 5990,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-07 原商品頁本次回應HTTP 500，未以其他來源或舊頁推定當日現價。 本卡TWD 5990保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
+      "note": "2026-12-08 原商品頁本次回應HTTP 連線失敗，未以其他來源或舊頁推定當日現價。 本卡TWD 5990保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/BB9364DD-2E84-41A8-B533-24BEFCE681DC",
     "buyUrl": "https://www.sinya.com.tw/prod/226165",
@@ -2625,8 +2625,8 @@
     "amount": 6690,
     "converted": 6690,
     "basis": "retailer_current",
-    "confidence": "2026-12-07 預購／交期待確認，保留先前參考價",
-    "note": "2026-12-07 COFO台灣Eda上下雙臂黑色原主區6690、加入購物車與一年保固，但仍標預計11月下旬開始出貨的過期交期；不能由可下單視作現貨，保留預購參考及交期待確認。"
+    "confidence": "2026-12-08 預購／交期待確認，保留先前參考價",
+    "note": "2026-12-08 COFO台灣Eda上下雙臂黑色原主區6690、加入購物車與一年保固，但仍標預計11月下旬開始出貨的過期交期；不能由可下單視作現貨，保留預購參考及交期待確認。"
   },
   "installation": {
     "status": "not_stated",

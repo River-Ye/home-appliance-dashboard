@@ -3,11 +3,11 @@
   const dashboard = root.applianceDashboard || {};
 
   const meta = {
-    dataDate: "2026-12-07",
-    costcoDate: "2026-12-07",
+    dataDate: "2026-12-08",
+    costcoDate: "2026-12-08",
     expectedCategoryCount: 37,
     expectedProductCount: 1303,
-    cacheVersion: "20261207-065818-catalog",
+    cacheVersion: "20261208-234043-catalog",
     exchangeSummary: "USD 1 = TWD 33.025",
   };
 
