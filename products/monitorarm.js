@@ -221,7 +221,7 @@
       "amount": 2279,
       "converted": 2279,
       "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 2279保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-07 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2279保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JVFLM/000001_1775109563.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JVFLM",
@@ -2158,14 +2158,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 12077,
+      "converted": 12090,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-06 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-07 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2625,8 +2625,8 @@
     "amount": 6690,
     "converted": 6690,
     "basis": "retailer_current",
-    "confidence": "2026-12-07 原同款預購交期待確認，保留參考價",
-    "note": "2026-12-07 COFO台灣Eda上下雙臂黑色原主區6690、加入購物車與一年保固，但仍標預計11月下旬開始出貨的過期交期；不能由可下單或JSON available視作現貨，保留預購參考及交期待確認。"
+    "confidence": "2026-12-07 預購／交期待確認，保留先前參考價",
+    "note": "2026-12-07 COFO台灣Eda上下雙臂黑色原主區6690、加入購物車與一年保固，但仍標預計11月下旬開始出貨的過期交期；不能由可下單視作現貨，保留預購參考及交期待確認。"
   },
   "installation": {
     "status": "not_stated",

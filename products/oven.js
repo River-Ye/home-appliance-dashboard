@@ -421,8 +421,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16504,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
+      "converted": 16511,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-07 Breville美國原Joule Oven Air Fryer Pro BOV950主區499.95USD與Add to cart；未扣訂閱或個人優惠。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
@@ -922,15 +922,15 @@
     "name": "20L 多功能蒸氣氣炸烤箱",
     "price": {
       "currency": "TWD",
-      "amount": 8599,
-      "converted": 8599,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 8599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 9999,
+      "converted": 9999,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 PChome 同CSO-500TW公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900HF91A/000001_1768545220.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM0G-A900HF91A",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "20L",
       "尺寸：查不到",
@@ -1421,15 +1421,15 @@
     "name": "32 公升獨立式萬用蒸烤爐",
     "price": {
       "currency": "TWD",
-      "amount": 13588,
-      "converted": 13588,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 13588保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 15800,
+      "converted": 15800,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 PChome 同WSO322EB公開價NT$15,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBJ6QA900EO9M8/000001_1716271473.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "32L",
       "尺寸：寬 53 x 深 45.7 x 高 40.5 cm",
@@ -1920,15 +1920,15 @@
     "name": "蒸烘烤變頻微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 37771,
-      "converted": 37771,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 43920,
+      "converted": 43920,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 37771保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-07 PChome 同VE8966公開價NT$43,920，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "蒸烘烤",
       "尺寸：寬 59.5 x 深 49.5 x 高 45.7 cm",
@@ -2332,8 +2332,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14854,
-      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-06 匯率換算",
+      "converted": 14861,
+      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-07 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-07 原商品頁本輪HTTP 403，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 449.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
@@ -2548,7 +2548,8 @@
       "amount": 7994,
       "converted": 7994,
       "basis": "retailer_current",
-      "confidence": "PChome 2026-10-21 exact-model商品API Price.P=7994、Price.Low=null、Qty=4，原頁同價；未計折價券或回饋。"
+      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-07 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 7994保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2556,7 +2557,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ5PA900HSLQT/000001_1750839437.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ5P-A900HSLQT",
-    "buyLabel": "PChome 24h購物",
+    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
     "specs": [
       "27L；變頻微波＋3D旋風氣炸＋燒烤／烘烤＋組合烹調",
       "尺寸：寬 49.5 x 深 42.4 x 高 29 cm",

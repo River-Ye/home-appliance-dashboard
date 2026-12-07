@@ -66,7 +66,7 @@
       "sourceKind": "not_found",
       "confidence": "not_found",
       "checkedAt": "2026-12-07",
-      "note": "2026-12-07 同SKU記錄最低NT$49,911；25個已保存完整原日批次仍無同額單件公開價及完整供貨條件互證，維持找不到可靠史低。"
+      "note": "2026-12-07 同SKU記錄最低NT$49,911；26個已保存完整原日批次仍無同額單件公開價及完整供貨條件互證，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -835,10 +835,10 @@
     "name": "BRAVIA 8 65 型 XR OLED 4K HDR Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 84510,
-      "converted": 84510,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-05 PChome 同Y-65XR80公開價NT$84,510，未另扣個人券、點數與信用卡回饋。",
+      "amount": 93900,
+      "converted": 93900,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 PChome 同Y-65XR80公開價NT$93,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD06A900HLBJO/000001_1776334113.jpg",
@@ -1248,13 +1248,13 @@
       "currency": "TWD",
       "amount": 51291,
       "converted": 51291,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 51291保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-07 PChome 同65C8L公開價NT$51,291，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-02T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K2L4V/000001_1784823240.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K2L4V",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "尺寸：不含底座 寬 143.4 x 深 5 x 高 82.4 cm；含底座 寬 143.4 x 深 36.8 x 高 86 cm",
       "重量：不含底座 21.1 kg；含底座 23.1 kg",
@@ -1857,15 +1857,15 @@
     "name": "REGZA 65型 4K QLED Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 16199,
-      "converted": 16199,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 16199保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 17999,
+      "converted": 17999,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 PChome 同65M450NT公開價NT$17,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADBHA900HWJZ7/000001_1780076528.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADZM-A900KNWEJ",
-    "buyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "尺寸：不含底座 寬 145.3 x 深 7.6 x 高 83.8 cm；含底座 寬 145.3 x 深 31.8 x 高 89.3 cm",
       "重量：不含底座 15.7 kg；含底座 15.9 kg",
@@ -1962,15 +1962,15 @@
     "name": "65型 4K QLED 120Hz Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 12880,
-      "converted": 12880,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 12880保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 14312,
+      "converted": 14312,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 PChome 同CQ-65QX250公開價NT$14,312，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADTO-A900JNMOP",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "尺寸：不含底座 寬 144.53 x 深 6.73 x 高 83.15 cm；含底座 寬 144.53 x 深 27.7 x 高 89 cm",
       "重量：查不到",
@@ -2374,15 +2374,15 @@
     "name": "65 吋 C8K QD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 44991,
-      "converted": 44991,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 44991保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 49990,
+      "converted": 49990,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 PChome 同65C8K公開價NT$49,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h2d/ha5/438072223236126.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADT3-A900IXUIE",
-    "buyLabel": "PChome TCL 官方旗艦館（當日價格／供貨待確認）",
+    "buyLabel": "PChome TCL 官方旗艦館",
     "specs": [
       "尺寸：不含底座 寬 143.4 x 深 5 x 高 82.4 cm；含底座 寬 143.4 x 深 36.8 x 高 86 cm",
       "重量：不含底座 21.2 kg；含底座 23.1 kg",
@@ -4220,11 +4220,11 @@
     "name": "75 吋 X11L SQD-Mini LED 4K Google TV 旗艦顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 148491,
-      "converted": 148491,
+      "amount": 164990,
+      "converted": 164990,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 148491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 PChome 同75X11L公開價NT$164,990，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -4232,7 +4232,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DPADT3A900K7NOX/000001_1783749208.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADT3-A900K7NOX",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "75 吋 SQD-Mini LED／4K UHD 3840 x 2160；WHVA 2.0 Ultra 面板",
       "背光：11,520 區精準控光；官方HDR峰值亮度9000 nits（測試值）",
@@ -4331,11 +4331,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 27891,
-    "converted": 27891,
+    "amount": 30990,
+    "converted": 30990,
     "basis": "retailer_current",
-    "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-07 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 27891保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-07 PChome 同65A400 Pro公開價NT$30,990，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4343,7 +4343,7 @@
   },
   "image": "https://img.pchome.com.tw/cs/items/DPADT3A900K7NI4/000001_1783742219.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DPADT3-A900K7NI4",
-  "buyLabel": "PChome 官方旗艦館（廠商出貨）（當日價格／供貨待確認）",
+  "buyLabel": "PChome 官方旗艦館（廠商出貨）",
   "specs": [
     "尺寸：不含底座 寬 145.2 x 深 4 x 高 83.2 cm；含底座 寬 145.2 x 深 29.5 x 高 88.5 cm",
     "重量：整機 18.5 kg",

@@ -813,5 +813,20 @@
     });
   }
 
+  {
+    const product = products.find(({ id }) => id === "pillow-3m-mz600");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2690,
+        "converted": 2690,
+        "basis": "retailer_current",
+        "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-07 公開優惠的期限與單件適用條件無法完整互證。 本卡TWD 2690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）"
+    });
+  }
+
   dashboard.registerProducts("pillow", products);
 })();

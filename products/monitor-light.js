@@ -909,8 +909,8 @@
       "amount": 2490,
       "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 智選家原頁手動選單掛燈方案（掛燈1、無線控制器1、線材1）後主價2490；不採預設3490雙燈組、不拆算套裝，購買時仍需選單掛燈。 未扣個人券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-07 同版本價格／供貨待確認",
+      "note": "2026-12-07 智選家原E1129手動選單掛燈（掛燈1、無線控制器1、線材1）後主價2490，但同主區明示預購中、預計1月中旬到貨且只有現在預購／立即購買；不當即時現貨，不用預設雙燈組3490。 本卡TWD 2490保留先前參考價，同版本當日價格與供貨請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -918,7 +918,7 @@
     },
     "image": "https://shoplineimg.com/5a238dc8080f0658ad003280/63455214160ac5001ff0b78d/800x.webp?source_format=jpg",
     "buyUrl": "https://www.witsper.com/products/elesense-uni-light-e1129",
-    "buyLabel": "WitsPer 智選家（請選單掛燈）",
+    "buyLabel": "WitsPer 智選家（請選單掛燈）（當日價格／供貨待確認）",
     "specs": [
       "類型：45cm 桌機螢幕掛燈；採單燈，不以雙燈套裝重複計數",
       "配光：非對稱前向桌面光，PWM 調光",
@@ -1175,9 +1175,9 @@
     "price": {
       "currency": "USD",
       "amount": 103.99,
-      "converted": 3433,
+      "converted": 3434,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-06 匯率換算",
+      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-07 匯率換算",
       "note": "2026-12-07 原商品頁本輪HTTP 404，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 103.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "installation": {
@@ -1272,9 +1272,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2310,
+      "converted": 2311,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-06 匯率換算",
+      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-07 匯率換算",
       "note": "2026-12-07 Quntis原同Variant Code主區仍可下單，但明示Ships Dec 15排定出貨，JSON available不等同即時現貨；不以一般In stock文案覆蓋具體出貨日期。 本卡USD 69.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "installation": {
@@ -1369,9 +1369,9 @@
     "price": {
       "currency": "USD",
       "amount": 85.99,
-      "converted": 2839,
+      "converted": 2840,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
       "note": "2026-12-07 Quntis原FR52GY同款完整掛燈主區公開85.99USD；原頁Add to cart與同源當日JSON variant 45136574742594／SKU LI-HY-3003-GY-QU available=true同價互證。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "installation": {
@@ -1466,9 +1466,9 @@
     "price": {
       "currency": "USD",
       "amount": 84.99,
-      "converted": 2806,
+      "converted": 2807,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
       "note": "2026-12-07 Quntis原F45BK同款完整掛燈主區公開84.99USD；原頁Add to cart與同源當日JSON variant 41588497449026／SKU LI-HY-3002-BK-QU available=true同價互證。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "installation": {
@@ -1563,9 +1563,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2310,
+      "converted": 2311,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
       "note": "2026-12-07 Quntis原I51GY同款完整掛燈主區公開69.99USD；原頁Add to cart與同源當日JSON variant 42099858702402／SKU LI-HY-2216-GY-QU available=true同價互證。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "installation": {
@@ -1660,9 +1660,9 @@
     "price": {
       "currency": "USD",
       "amount": 63.99,
-      "converted": 2112,
+      "converted": 2113,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-06 匯率換算",
+      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-07 匯率換算",
       "note": "2026-12-07 Quntis原同Variant Code主區仍可下單，但明示Ships Dec 15排定出貨，JSON available不等同即時現貨；不以一般In stock文案覆蓋具體出貨日期。 本卡USD 63.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "installation": {
@@ -1757,9 +1757,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2310,
+      "converted": 2311,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
       "note": "2026-12-07 Quntis原I66BK同款完整掛燈主區公開69.99USD；原頁Add to cart與同源當日JSON variant 42284554616898／SKU LI-HY-2218-BK-US-QU available=true同價互證。保留US美規插頭，未轉用EU／UK／AU版本。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "installation": {
@@ -1854,9 +1854,9 @@
     "price": {
       "currency": "USD",
       "amount": 89.99,
-      "converted": 2971,
+      "converted": 2972,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
       "note": "2026-12-07 Quntis原IMS45BK同款完整掛燈主區公開89.99USD；原頁Add to cart與同源當日JSON variant 42696539144258／SKU LI-HY-3006-BK-QU available=true同價互證。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "installation": {

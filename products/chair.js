@@ -116,10 +116,10 @@
     "name": "特仕版 2.0 人體工學椅",
     "price": {
       "currency": "TWD",
-      "amount": 11900,
-      "converted": 11900,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-05 PChome 同特仕版 2.0公開價NT$11,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 9999,
+      "converted": 9999,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 PChome 同特仕版 2.0公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKHPA900HEQ4H/000001_1760581993.jpg",
@@ -313,11 +313,11 @@
     "name": "T03 NEO 人體工學椅",
     "price": {
       "currency": "TWD",
-      "amount": 9590,
-      "converted": 9590,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 9110,
+      "converted": 9110,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同T03 NEO公開價NT$9,590，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-07 PChome 同T03 NEO公開價NT$9,110，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900HS19G/000001_1773036067.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900HS19G",
@@ -412,10 +412,10 @@
     "name": "T05 PLUS 人體工學辦公椅",
     "price": {
       "currency": "TWD",
-      "amount": 16500,
-      "converted": 16500,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 PChome 同T05 Plus公開價NT$16,500，未另扣個人券、點數與信用卡回饋。",
+      "amount": 15675,
+      "converted": 15675,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 PChome 同T05 Plus公開價NT$15,675，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/QABD80A900AS2SD/000001_1773039881.jpg",
@@ -1382,11 +1382,11 @@
     "name": "TITAN PRO V2 電競椅",
     "price": {
       "currency": "TWD",
-      "amount": 13990,
-      "converted": 13990,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 13430,
+      "converted": 13430,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同TITAN PRO V2公開價NT$13,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-07 PChome 同TITAN PRO V2公開價NT$13,430，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ6ZA900JIKKR/000001_1782824760.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ6Z-A900JIKKR",
@@ -2167,7 +2167,7 @@
       "amount": 6599,
       "converted": 6599,
       "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡TWD 6599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-07 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 6599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hd2/h2a/344500471693342.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Anda-Seat-Fabric-Gaming-Chair-Gray/p/151433",
@@ -2467,11 +2467,11 @@
     "name": "STRYDER 高椅背可上掀扶手人體工學椅",
     "price": {
       "currency": "TWD",
-      "amount": 6990,
-      "converted": 6990,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 6710,
+      "converted": 6710,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同CGR-STD-BLB公開價NT$6,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-07 PChome 同CGR-STD-BLB公開價NT$6,710，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900JCVY5/000001_1785087796.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ0A-A900JCVY5",

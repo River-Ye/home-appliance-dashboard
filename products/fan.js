@@ -407,13 +407,13 @@
       "currency": "TWD",
       "amount": 3050,
       "converted": 3050,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-07 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 3050保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 PChome 同F-S16LMD公開價NT$3,050，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLMA900EOROV/000001_1757038312.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM3G-A900G8DK5",
-    "buyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "16 吋",
       "DC 變頻",
@@ -505,13 +505,13 @@
       "currency": "TWD",
       "amount": 3580,
       "converted": 3580,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 3580保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-07 PChome 同F-H14GND-K公開價NT$3,580，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLMA900EOQ12/000001_1695005225.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAF5V-A9009ZZPS",
-    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "14 吋",
       "DC 馬達",

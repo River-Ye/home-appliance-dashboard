@@ -2781,10 +2781,10 @@
       "currency": "TWD",
       "amount": 12800,
       "converted": 12800,
-      "confidence": "2026-12-07 原廠建議售價；供貨待確認",
+      "confidence": "2026-12-07 官方建議售價／定價，非通路現價",
       "basis": "official_suggested",
       "scope": "single_unit",
-      "note": "2026-12-07 2026-12-07 Haier台灣原VH1 15加侖主區及HR-ES15VSVH1說明書型號可對應，公開12800明示建議售價，只有外部通路入口、沒有本頁購買按鈕；保留official_suggested，不採隱藏價或轉稱通路現價。 本卡TWD 12800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-07 Haier台灣原VH1 15加侖主區公開12800明示建議售價，只有外部通路入口、沒有本頁購買按鈕；保留official_suggested及建議售價標示，不採隱藏10520或轉稱通路現價。"
     },
     "installation": {
       "status": "excluded",
@@ -2792,7 +2792,7 @@
     },
     "image": "https://www.haierpro.com.tw/wp-content/uploads/VH1F.jpg",
     "buyUrl": "https://www.haierpro.com.tw/product/vh1/",
-    "buyLabel": "Haier 海爾台灣官方商城（當日價格／供貨待確認）",
+    "buyLabel": "Haier 台灣官方（建議售價／查看官方資料）",
     "specs": [
       "類型：儲熱式電熱水器",
       "能源／氣源：電力；15 加侖儲槽；2.2 kW",

@@ -2661,10 +2661,10 @@
       "currency": "TWD",
       "amount": 29900,
       "converted": 29900,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-07 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 29900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-07 PChome 同AY-28ZAMH-W / AE-28ZAMH公開價NT$29,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -2672,7 +2672,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DPAF0WA900JIYV8/000001_1765173479.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAF0W-A900JIYV8",
-    "buyLabel": "PChome 24h exact-pair 完整室內外機公司貨新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h exact-pair 完整室內外機公司貨新品",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 AY-28ZAMH-W；室外機 AE-28ZAMH",

@@ -611,8 +611,8 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 同SKU版本售完，金額保留先前參考價",
-      "note": "2026-12-07 羅技台灣旗艦店同POP ICON KEYS／SKU 920-013091（潮玩黑）選定頁主區明示售完，同源當日JSON同variant 41804618334231 available=false；其他顏色、推薦商品與不同版本可購均不採。本卡NT$1,290保留為先前參考價，補貨與同版本金額請向通路確認，不推定整型停產。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 羅技台灣旗艦店 POP ICON KEYS 潮玩黑（SKU 920-013091）公開價 NT$1,290，所選版本已恢復可購；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -620,7 +620,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/POPIconKeysGraphiteGreenFOBCHT.jpg?v=1761497811",
     "buyUrl": "https://store.logitech.tw/products/popiconkeys?variant=41804618334231",
-    "buyLabel": "羅技台灣旗艦店（同SKU售完）",
+    "buyLabel": "羅技台灣旗艦店（920-013091）",
     "specs": [
       "類型：精簡剪刀腳藍牙鍵盤",
       "配列：無數字區、完整方向鍵與右側4顆Action Keys",

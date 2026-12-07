@@ -3161,11 +3161,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 64201,
-      "converted": 64201,
+      "amount": 67860,
+      "converted": 67860,
       "basis": "retailer_current",
       "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 myfone原NA-LX128EL左開式完整12/6kg主機網路限定價64201與主放入購物車可用；含基本安裝與舊機回收，未扣原廠登錄送3000。 未扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-07 myfone原NA-LX128EL左開式完整12/6kg主機網路限定價67860與主放入購物車可用；含基本安裝與舊機回收；另有本日95折結帳宣傳，未取得結帳實價，不自行扣算折後金額，亦未扣原廠登錄送3000。 未扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",

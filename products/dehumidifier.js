@@ -17,11 +17,11 @@
     "name": "16 公升高效型變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 14449,
-      "converted": 14449,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "amount": 15840,
+      "converted": 15840,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-05 PChome 同F-YV32NN公開價NT$14,449，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-07 PChome 同F-YV32NN公開價NT$15,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J0L88/000001_1776323540.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
@@ -798,11 +798,11 @@
     "name": "9 公升除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 8125,
-      "converted": 8125,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "amount": 8811,
+      "converted": 8811,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-05 PChome 同F-Y18PN公開價NT$8,125，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-07 PChome 同F-Y18PN公開價NT$8,811，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ00A900JB38A/000001_1776329911.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
@@ -1580,11 +1580,11 @@
     "name": "6L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 5137,
-      "converted": 5137,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "amount": 5571,
+      "converted": 5571,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-05 PChome 同F-Y12PS公開價NT$5,137，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-07 PChome 同F-Y12PS公開價NT$5,571，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J9FH9/000001_1776325410.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J9FH9",
@@ -2885,11 +2885,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 9628,
-      "converted": 9628,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "amount": 10440,
+      "converted": 10440,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-05 PChome 同F-YV20QBH公開價NT$9,628，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-07 PChome 同F-YV20QBH公開價NT$10,440，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",

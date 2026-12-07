@@ -3108,8 +3108,8 @@
       "amount": 1990,
       "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 原同型號貨到通知，金額保留先前參考價",
-      "note": "2026-12-07 Sony台灣原MSE-G500/B主區限時優惠價1990，但兩個主動作均為貨到通知，未能加入購物車；保留1990先前參考價，不推定整型停產。"
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-07 Sony台灣原INZONE Mouse-A主區機型MSE-G500/B、限時優惠價1990與主加入購物車啟用；已無前次無庫存提示。 未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3117,7 +3117,7 @@
     },
     "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/GG25_MSE-G500_Primary_image?$primaryshotPreset$&fmt=png-alpha",
     "buyUrl": "https://store.sony.com.tw/product/MSE-G500/B",
-    "buyLabel": "Sony 台灣官方（貨到通知／保留先前參考價）",
+    "buyLabel": "Sony 台灣官方",
     "specs": [
       "類型：標準型無線電競滑鼠，MSE-G500/B 黑色成品",
       "握型／慣用手：官方明示對稱型右手專用；抓握適應仍取決於手型，建議先試握",

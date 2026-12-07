@@ -1380,8 +1380,8 @@
     "price": {
       "currency": "EUR",
       "amount": 899,
-      "converted": 32122,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-06 匯率換算",
+      "converted": 32126,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
       "note": "2026-12-07 Narwal德國原Flow2手動選黑色完整基站＋Standardpaket後主價899EUR，In den Warenkorb可用；同源JSON原URL固定variant52366680523028、SKU CP-ZD-A00254-00-00_DTC_N_DE_YX_260416、available=true同價，未轉用白色、緊湊基站或1／2年耗材套組。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。",
       "basis": "retailer_current"
     },
@@ -1478,8 +1478,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18212,
-      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-06 匯率換算",
+      "converted": 18220,
+      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-07 匯率換算",
       "note": "2026-12-07 Geekbuying同528438灰色Freo Z10 Ultra原頁明示Currently out of stock，其他站EUR539／599只是外連替代選項，不移轉為此頁USD現價。 本卡USD 551.69保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
@@ -2054,11 +2054,11 @@
     "name": "自清潔掃拖一體全能機器人",
     "price": {
       "currency": "TWD",
-      "amount": 11111,
-      "converted": 11111,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 11112,
+      "converted": 11112,
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同Omni E25公開價NT$11,111，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-07 PChome 同Omni E25公開價NT$11,112，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900IUBA2/000001_1782120226.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900IUBA2",
@@ -2641,8 +2641,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18155,
-      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-06 匯率換算",
+      "converted": 18164,
+      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-07 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-07 原商品頁本輪HTTP 403，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 549.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
@@ -2839,9 +2839,9 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13204,
-      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-06 匯率換算",
-      "note": "2026-12-07 原商品頁本輪連線逾時，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 399.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 13210,
+      "confidence": "2026-12-07 同版本價格／供貨待確認；ExchangeRate-API 2026-12-07 匯率換算",
+      "note": "2026-12-07 原商品頁本輪HTTP undefined，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 399.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
     "buyUrl": "https://www.costco.com/p/-/roborock-qx-revo-robot-vacuum-and-mop-with-multifunctional-dock/4000233271",
@@ -3784,9 +3784,9 @@
       "currency": "TWD",
       "amount": 14999,
       "converted": 14999,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 14999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-07 PChome 同PV32GL公開價NT$14,999，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3794,7 +3794,7 @@
     },
     "image": "https://i02.appmifile.com/518_operatorx_operatorx_xm/01/06/2026/2f6dd7e2204db8a3e0090a511888fff7.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL53-A900KAFM1",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "吸力：30,000Pa；主動活水滾筒拖布",
       "AI 避障可辨識 220 種以上物體；機身高度 9cm",
@@ -3876,9 +3876,9 @@
       "currency": "TWD",
       "amount": 18999,
       "converted": 18999,
-      "confidence": "2026-12-07 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-07 PChome 同PV21GL公開價NT$18,999，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3886,7 +3886,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBL53A900KAFL2/000001_1786094362.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL53-A900KAFL2",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "吸力：30,000Pa；主動活水滾筒拖布",
       "AI 可辨識 47 種污漬與 280 種以上障礙物，支援污漬複拖與遠端鏡頭",
@@ -5282,8 +5282,8 @@
     "amount": 8999,
     "converted": 8999,
     "basis": "retailer_current",
-    "confidence": "2026-12-07 Yahoo原商品主區公開價、型號與可用購買動作互證",
-    "note": "2026-12-07 Yahoo自營原賣場12123103／商品40203294的H50標準版主區公開8999元、currentPrice8999且無promotionPrice，立即購買與加入購物車均可用，宅配免運。PChome同型8549元活動至2026-12-07T07:59:59+08:00即將截止，未採作發佈現價；本卡保留可重現Yahoo單品價，不扣信用卡、點數、登記送或個人券。"
+    "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-07 Yahoo購物中心同H50公開價NT$8,999，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",
