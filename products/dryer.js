@@ -17,12 +17,12 @@
       "currency": "TWD",
       "amount": 9143,
       "converted": 9143,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 9143保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h｜同型號新品",
+    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900I7ZB7",
     "specs": [
       "烘衣機：Panasonic國際牌8公斤乾衣機NH-80RZ-W",
@@ -326,12 +326,12 @@
       "currency": "TWD",
       "amount": 20599,
       "converted": 20599,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 20599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 Costco好市多同8TWGD5050PW公開單品價NT$20,599（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Dryer-Size-11-13-kg/Whirlpool-12-kg-Gas-Dryer-8TWGD5050PW/p/159758",
     "specs": [
       "烘衣機：Whirlpool惠而浦 12公斤 快烘瓦斯型乾衣機 8TWGD5050PW 含基本安裝",
@@ -945,8 +945,8 @@
       "currency": "TWD",
       "amount": 28490,
       "converted": 28490,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 28490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 28490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1156,9 +1156,9 @@
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$8,490，主購買按鈕可用。公開活動截至 2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-09 Yahoo購物中心同SD-7C公開價NT$8,490，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -1259,9 +1259,9 @@
       "currency": "TWD",
       "amount": 35788,
       "converted": 35788,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$35,788，主購買按鈕可用。公開活動截至 2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-09 Yahoo購物中心同TD120XFVEM公開價NT$35,788，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -1467,9 +1467,9 @@
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$8,490，主購買按鈕可用。公開活動截至 2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-09 Yahoo購物中心同SD-7B公開價NT$8,490，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -1882,8 +1882,8 @@
       "currency": "TWD",
       "amount": 36900,
       "converted": 36900,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 36900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 36900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -2090,13 +2090,13 @@
       "currency": "TWD",
       "amount": 27999,
       "converted": 27999,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 27999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 Costco好市多同DVG16CG8600WTW公開單品價NT$27,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h6d/h02/208447528140830.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Samsung-16-kg-Smart-Dial-Gas-Dryer-DVG16CG8600WTW/p/144425",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "16 公斤乾衣容量",
       "瓦斯型",
@@ -2297,9 +2297,9 @@
       "currency": "TWD",
       "amount": 38200,
       "converted": 38200,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 38200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 38200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://i1.momoshop.com.tw/1789385943/goodsimg/0013/574/805/13574805_R_m.webp",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM5L-A900FRSMX",

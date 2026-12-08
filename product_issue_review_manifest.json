@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-09",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -104895,6 +104895,558 @@
           "queryUrl": "https://www.google.com/search?q=%22Mova%20E50%20Pro%20Ultra%22%20site%3Asikayetvar.com%20%28%C5%9Farj%20OR%20sorun%20OR%20ar%C4%B1za%29"
         }
       ]
+    },
+    {
+      "id": "monitor-asus-pg259qws-ace",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "PG259QWS Ace",
+      "name": "ASUS ROG Swift OLED PG259QWS Ace 24.5吋電競螢幕",
+      "status": "completed",
+      "reviewedAt": "2026-12-09",
+      "reviewBatch": "monitor",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Reddit",
+        "Mobile01",
+        "PTT",
+        "ASUS ROG Forum"
+      ],
+      "queries": [
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"PG259QWS Ace\" site:reddit.com",
+          "queryUrl": "https://www.google.com/search?q=%22PG259QWS%20Ace%22%20site%3Areddit.com"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"PG259QWS Ace\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22PG259QWS%20Ace%22%20site%3Amobile01.com"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"PG259QWS Ace\" site:ptt.cc",
+          "queryUrl": "https://www.google.com/search?q=%22PG259QWS%20Ace%22%20site%3Aptt.cc"
+        }
+      ],
+      "additionalQueries": [
+        {
+          "platform": "ASUS ROG Forum",
+          "targetHost": "rog-forum.asus.com",
+          "query": "\"PG259QWS Ace\" site:rog-forum.asus.com",
+          "queryUrl": "https://www.google.com/search?q=%22PG259QWS%20Ace%22%20site%3Arog-forum.asus.com"
+        }
+      ],
+      "candidateDisposition": "PG259QWS Ace：逐頁人工讀取原文作者與型號。黑屏僅PepperEmbarrassed963一位；PTT及ASUS論壇候選為新聞，Mobile01未找到exact-model候選。各症狀均不足六位跨兩個原始網站，不等於沒有負評。",
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ASUS/comments/1yd3w99/blinking_logo_on_pg259qws_ace_am_i_cooked/",
+          "title": "blinking logo on pg259qws ace - am I cooked?"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1y9ja34/xg259qwpg_pg259qws_are_restocked_on_asus_eshop/",
+          "title": "XG259QWPG & PG259QWS are restocked on ASUS eshop!"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1x0wgj2/pg259qws_xg259qwpg_launched/",
+          "title": "PG259QWS, XG259QWPG launched"
+        },
+        {
+          "platform": "ASUS ROG Forum",
+          "url": "https://rog-forum.asus.com/t5/news-announcements/rog-forum-newswire-august-30th/ta-p/1159912",
+          "title": "ROG FORUM // NEWSWIRE - August 30th"
+        },
+        {
+          "platform": "ASUS ROG Forum",
+          "url": "https://rog-forum.asus.com/t5/news-announcements/rog-forum-newswire-october/ta-p/1171233",
+          "title": "ASUS ROG November 2026: XG Station 3, Harpe II Ace Mini & OLED Deals"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1787712832.A.FA3.html",
+          "title": "[情報] ROG Gamescom 2026 新品矚目亮相"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ASUS/comments/1yd3w99/blinking_logo_on_pg259qws_ace_am_i_cooked/",
+          "title": "blinking logo on pg259qws ace - am I cooked?",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "PepperEmbarrassed963"
+          ],
+          "locator": "u/PepperEmbarrassed963主文；u/Fredde90建議回覆",
+          "sourceExcerpt": "PepperEmbarrassed963主文明示剛收到PG259QWS Ace，接電後logo閃爍但黑屏，改牆上插座、拔電及按搖桿仍無效；Fredde90僅引用手冊建議送修。",
+          "specificReason": "本頁只有PepperEmbarrassed963一位明確同型號第一人稱黑屏回報；手冊引述與機器人留言不是第二個故障作者，未達六位及兩個原始網站。",
+          "reason": "本頁只有PepperEmbarrassed963一位明確同型號第一人稱黑屏回報；手冊引述與機器人留言不是第二個故障作者，未達六位及兩個原始網站。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1y9ja34/xg259qwpg_pg259qws_are_restocked_on_asus_eshop/",
+          "title": "XG259QWPG & PG259QWS are restocked on ASUS eshop!",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "k-nye"
+          ],
+          "locator": "主文及相關回覆",
+          "sourceExcerpt": "k-nye說兩款ASUS eshop重新開預購、預估12/11出貨，自己訂了XG259QWPG，尚未提供實機故障經驗。",
+          "specificReason": "這是海外預購及供貨消息；尚未到貨的購買期待不算PG259QWS Ace或XG259QWPG Ace的第一人稱硬體問題，也不移植海外供貨到台灣。",
+          "reason": "這是海外預購及供貨消息；尚未到貨的購買期待不算PG259QWS Ace或XG259QWPG Ace的第一人稱硬體問題，也不移植海外供貨到台灣。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1x0wgj2/pg259qws_xg259qwpg_launched/",
+          "title": "PG259QWS, XG259QWPG launched",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "ParkGGoki"
+          ],
+          "locator": "主文及相關回覆",
+          "sourceExcerpt": "ParkGGoki轉貼兩款發表資訊，內文提醒已有通路頁但當時似乎尚不可購買；回覆談發售地區與期待。",
+          "specificReason": "原文是產品消息、上市時間與上市前期待，沒有PG259QWS Ace或XG259QWPG Ace實機故障作者；不能把通路頁或新聞轉貼作使用者災情。",
+          "reason": "原文是產品消息、上市時間與上市前期待，沒有PG259QWS Ace或XG259QWPG Ace實機故障作者；不能把通路頁或新聞轉貼作使用者災情。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "ASUS ROG Forum",
+          "url": "https://rog-forum.asus.com/t5/news-announcements/rog-forum-newswire-august-30th/ta-p/1159912",
+          "title": "ROG FORUM // NEWSWIRE - August 30th",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Silent_Scone"
+          ],
+          "locator": "Silent_Scone文章DISPLAY // ROG ACE OLED區",
+          "sourceExcerpt": "Super Moderator Silent_Scone整理Gamescom新品，列PG259QWS ACE 720Hz、XG259QWPG ACE 540Hz及其他QD-OLED型號，沒有兩款使用者故障敘述。",
+          "specificReason": "這是品牌論壇管理員的新品介紹，沒有第一人稱失效回報，其他QD-OLED型號不借給PG259QWS Ace或XG259QWPG Ace。",
+          "reason": "這是品牌論壇管理員的新品介紹，沒有第一人稱失效回報，其他QD-OLED型號不借給PG259QWS Ace或XG259QWPG Ace。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "ASUS ROG Forum",
+          "url": "https://rog-forum.asus.com/t5/news-announcements/rog-forum-newswire-october/ta-p/1171233",
+          "title": "ASUS ROG November 2026: XG Station 3, Harpe II Ace Mini & OLED Deals",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "DISPLAY // ESPORTS，720HZ OLED MOVES FROM SHOW FLOOR TO AVAILABILITY",
+          "sourceExcerpt": "ROG論壇月刊回顧10月底宣布PG259QWS Ace與XG259QWPG Ace供應，介紹24.5吋WOLED、720Hz/540Hz與連接埠。",
+          "specificReason": "這是品牌新品月刊及功能說明，不是同型號使用者故障；未找到此頁有六名同一問題的第一人稱作者。",
+          "reason": "這是品牌新品月刊及功能說明，不是同型號使用者故障；未找到此頁有六名同一問題的第一人稱作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1787712832.A.FA3.html",
+          "title": "[情報] ROG Gamescom 2026 新品矚目亮相",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "click2258"
+          ],
+          "locator": "樓主click2258主文新品名單及所有推文",
+          "sourceExcerpt": "click2258轉貼Gamescom新品列表，包含PG259QWS Ace；推文談顯卡、記憶體、其他尺寸螢幕與價格，沒有PG259QWS Ace第一人稱黑屏回報。",
+          "specificReason": "PG259QWS Ace只有新聞列名；推文的其他32吋或27吋款供貨及規格討論不能當本款災情，沒有對應黑屏作者。",
+          "reason": "PG259QWS Ace只有新聞列名；推文的其他32吋或27吋款供貨及規格討論不能當本款災情，沒有對應黑屏作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        }
+      ],
+      "reviewerNote": "PG259QWS Ace：逐頁人工讀取原文作者與型號。黑屏僅PepperEmbarrassed963一位；PTT及ASUS論壇候選為新聞，Mobile01未找到exact-model候選。各症狀均不足六位跨兩個原始網站，不等於沒有負評。",
+      "attestation": "manual_original_pages_reviewed",
+      "reports": []
+    },
+    {
+      "id": "monitor-asus-xg259qwpg-ace",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "XG259QWPG Ace",
+      "name": "ASUS ROG Strix OLED XG259QWPG Ace 24.5吋電競螢幕",
+      "status": "completed",
+      "reviewedAt": "2026-12-09",
+      "reviewBatch": "monitor",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Reddit",
+        "Mobile01",
+        "PTT",
+        "ASUS ROG Forum"
+      ],
+      "queries": [
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"XG259QWPG Ace\" site:reddit.com",
+          "queryUrl": "https://www.google.com/search?q=%22XG259QWPG%20Ace%22%20site%3Areddit.com"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"XG259QWPG Ace\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22XG259QWPG%20Ace%22%20site%3Amobile01.com"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"XG259QWPG Ace\" site:ptt.cc",
+          "queryUrl": "https://www.google.com/search?q=%22XG259QWPG%20Ace%22%20site%3Aptt.cc"
+        }
+      ],
+      "additionalQueries": [
+        {
+          "platform": "ASUS ROG Forum",
+          "targetHost": "rog-forum.asus.com",
+          "query": "\"XG259QWPG Ace\" site:rog-forum.asus.com",
+          "queryUrl": "https://www.google.com/search?q=%22XG259QWPG%20Ace%22%20site%3Arog-forum.asus.com"
+        }
+      ],
+      "candidateDisposition": "XG259QWPG Ace：逐頁人工讀取原文作者與型號。壞點僅knacks-nibbe一位、同台退貨與後續回覆去重；xScofield1337訂單取消與civick5送測重貼均不算多位故障。Mobile01/PTT未找到本款故障候選。各症狀均不足六位跨兩個原始網站，不等於沒有負評。",
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1xokwsg/my_asus_rog_xg259qwpg_ace_has_arrived/",
+          "title": "my asus rog xg259qwpg ace has arrived :)"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1y9ja34/xg259qwpg_pg259qws_are_restocked_on_asus_eshop/",
+          "title": "XG259QWPG & PG259QWS are restocked on ASUS eshop!"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1x0wgj2/pg259qws_xg259qwpg_launched/",
+          "title": "PG259QWS, XG259QWPG launched"
+        },
+        {
+          "platform": "ASUS ROG Forum",
+          "url": "https://rog-forum.asus.com/t5/news-announcements/rog-forum-newswire-august-30th/ta-p/1159912",
+          "title": "ROG FORUM // NEWSWIRE - August 30th"
+        },
+        {
+          "platform": "ASUS ROG Forum",
+          "url": "https://rog-forum.asus.com/t5/news-announcements/rog-forum-newswire-october/ta-p/1171233",
+          "title": "ASUS ROG November 2026: XG Station 3, Harpe II Ace Mini & OLED Deals"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1ya7pdz/asus_rog_strix_oled_xg259qwpg_ace_any_infos/",
+          "title": "ASUS ROG Strix OLED XG259QWPG Ace any infos?"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1ya7qfx/asus_rog_strix_oled_xg259qwpg_ace_any_infos/",
+          "title": "ASUS ROG Strix OLED XG259QWPG Ace any infos?"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ASUSROG/comments/1yavubo/asus_rog_strix_oled_xg259qwpg_ace_any_infos/",
+          "title": "ASUS ROG Strix OLED XG259QWPG Ace any infos?"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1y3yhbo/asus_rog_strix_esports_oled_xg259qwpg_ace_245/",
+          "title": "ASUS ROG STRIX ESPORTS OLED XG259QWPG ACE (24.5” 540Hz TANDEM WOLED) WRITTEN REVIEW"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1y3yi4f/asus_rog_strix_esports_oled_xg259qwpg_ace_245/",
+          "title": "ASUS ROG STRIX ESPORTS OLED XG259QWPG ACE (24.5” 540Hz TANDEM WOLED) WRITTEN REVIEW"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1xopzw0/been_testing_out_asus_rog_new_1080p_540hz_esports/",
+          "title": "Been Testing Out ASUS ROG New 1080p 540Hz Esports OLED Gaming Monitor The ROG Strix XG259QWPG Ace"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1xoq1tq/been_testing_out_asus_rog_new_1080p_540hz_esports/",
+          "title": "Been Testing Out ASUS ROG New 1080p 540Hz Esports OLED Gaming Monitor The ROG Strix XG259QWPG Ace"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1tv3wth/recommendations_for_a_high_end_1080p_monitor/",
+          "title": "Recommendations for a high end 1080p monitor?"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ASUSROG/comments/1ybfed5/asus_rog_strix_oled_xg259qdpg_ace_560_hz_any_new/",
+          "title": "ASUS ROG Strix OLED XG259QDPG Ace (560 Hz) – Any new information or product images?"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1xokwsg/my_asus_rog_xg259qwpg_ace_has_arrived/",
+          "title": "my asus rog xg259qwpg ace has arrived :)",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "knacks-nibbe"
+          ],
+          "locator": "u/knacks-nibbe主文及含dead pixels、green subpixels、returned it already的回覆",
+          "sourceExcerpt": "knacks-nibbe先分享XG259QWPG Ace，後續自述出現dead pixels、綠色子像素失效，清理未改善且已退回，準備同價再買；同作者多樓及12月回覆重複提及同一台。",
+          "specificReason": "同一位knacks-nibbe的到貨、壞點、退貨與後續回覆全部去重只算一位；其他作者提問或尚未到貨，不算獨立壞點案例。只有Reddit一站，不足六人兩站。",
+          "reason": "同一位knacks-nibbe的到貨、壞點、退貨與後續回覆全部去重只算一位；其他作者提問或尚未到貨，不算獨立壞點案例。只有Reddit一站，不足六人兩站。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review",
+          "crossPostKey": "xg259qwpg-knacks-nibbe-one-monitor"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1y9ja34/xg259qwpg_pg259qws_are_restocked_on_asus_eshop/",
+          "title": "XG259QWPG & PG259QWS are restocked on ASUS eshop!",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "k-nye"
+          ],
+          "locator": "主文及相關回覆",
+          "sourceExcerpt": "k-nye說兩款ASUS eshop重新開預購、預估12/11出貨，自己訂了XG259QWPG，尚未提供實機故障經驗。",
+          "specificReason": "這是海外預購及供貨消息；尚未到貨的購買期待不算PG259QWS Ace或XG259QWPG Ace的第一人稱硬體問題，也不移植海外供貨到台灣。",
+          "reason": "這是海外預購及供貨消息；尚未到貨的購買期待不算PG259QWS Ace或XG259QWPG Ace的第一人稱硬體問題，也不移植海外供貨到台灣。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1x0wgj2/pg259qws_xg259qwpg_launched/",
+          "title": "PG259QWS, XG259QWPG launched",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "ParkGGoki"
+          ],
+          "locator": "主文及相關回覆",
+          "sourceExcerpt": "ParkGGoki轉貼兩款發表資訊，內文提醒已有通路頁但當時似乎尚不可購買；回覆談發售地區與期待。",
+          "specificReason": "原文是產品消息、上市時間與上市前期待，沒有PG259QWS Ace或XG259QWPG Ace實機故障作者；不能把通路頁或新聞轉貼作使用者災情。",
+          "reason": "原文是產品消息、上市時間與上市前期待，沒有PG259QWS Ace或XG259QWPG Ace實機故障作者；不能把通路頁或新聞轉貼作使用者災情。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "ASUS ROG Forum",
+          "url": "https://rog-forum.asus.com/t5/news-announcements/rog-forum-newswire-august-30th/ta-p/1159912",
+          "title": "ROG FORUM // NEWSWIRE - August 30th",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Silent_Scone"
+          ],
+          "locator": "Silent_Scone文章DISPLAY // ROG ACE OLED區",
+          "sourceExcerpt": "Super Moderator Silent_Scone整理Gamescom新品，列PG259QWS ACE 720Hz、XG259QWPG ACE 540Hz及其他QD-OLED型號，沒有兩款使用者故障敘述。",
+          "specificReason": "這是品牌論壇管理員的新品介紹，沒有第一人稱失效回報，其他QD-OLED型號不借給PG259QWS Ace或XG259QWPG Ace。",
+          "reason": "這是品牌論壇管理員的新品介紹，沒有第一人稱失效回報，其他QD-OLED型號不借給PG259QWS Ace或XG259QWPG Ace。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "ASUS ROG Forum",
+          "url": "https://rog-forum.asus.com/t5/news-announcements/rog-forum-newswire-october/ta-p/1171233",
+          "title": "ASUS ROG November 2026: XG Station 3, Harpe II Ace Mini & OLED Deals",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "DISPLAY // ESPORTS，720HZ OLED MOVES FROM SHOW FLOOR TO AVAILABILITY",
+          "sourceExcerpt": "ROG論壇月刊回顧10月底宣布PG259QWS Ace與XG259QWPG Ace供應，介紹24.5吋WOLED、720Hz/540Hz與連接埠。",
+          "specificReason": "這是品牌新品月刊及功能說明，不是同型號使用者故障；未找到此頁有六名同一問題的第一人稱作者。",
+          "reason": "這是品牌新品月刊及功能說明，不是同型號使用者故障；未找到此頁有六名同一問題的第一人稱作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1ya7pdz/asus_rog_strix_oled_xg259qwpg_ace_any_infos/",
+          "title": "ASUS ROG Strix OLED XG259QWPG Ace any infos?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "xScofield1337"
+          ],
+          "locator": "u/xScofield1337主文及到貨時間回覆",
+          "sourceExcerpt": "xScofield1337在三個subreddit重貼同文：德國兩週買不到、兩個網站訂單被取消，詢問何時供貨；尚未說已收到或使用故障機。",
+          "specificReason": "三頁同一位xScofield1337的購買取消經驗去重；屬德國通路供貨而非同款硬體失效，不能當三位或三個網站的災情。",
+          "reason": "三頁同一位xScofield1337的購買取消經驗去重；屬德國通路供貨而非同款硬體失效，不能當三位或三個網站的災情。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review",
+          "crossPostKey": "xg259qwpg-xscofield1337-stock-inquiry"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1ya7qfx/asus_rog_strix_oled_xg259qwpg_ace_any_infos/",
+          "title": "ASUS ROG Strix OLED XG259QWPG Ace any infos?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "xScofield1337"
+          ],
+          "locator": "u/xScofield1337主文及到貨時間回覆",
+          "sourceExcerpt": "xScofield1337在三個subreddit重貼同文：德國兩週買不到、兩個網站訂單被取消，詢問何時供貨；尚未說已收到或使用故障機。",
+          "specificReason": "三頁同一位xScofield1337的購買取消經驗去重；屬德國通路供貨而非同款硬體失效，不能當三位或三個網站的災情。",
+          "reason": "三頁同一位xScofield1337的購買取消經驗去重；屬德國通路供貨而非同款硬體失效，不能當三位或三個網站的災情。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review",
+          "crossPostKey": "xg259qwpg-xscofield1337-stock-inquiry"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ASUSROG/comments/1yavubo/asus_rog_strix_oled_xg259qwpg_ace_any_infos/",
+          "title": "ASUS ROG Strix OLED XG259QWPG Ace any infos?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "xScofield1337"
+          ],
+          "locator": "u/xScofield1337主文及到貨時間回覆",
+          "sourceExcerpt": "xScofield1337在三個subreddit重貼同文：德國兩週買不到、兩個網站訂單被取消，詢問何時供貨；尚未說已收到或使用故障機。",
+          "specificReason": "三頁同一位xScofield1337的購買取消經驗去重；屬德國通路供貨而非同款硬體失效，不能當三位或三個網站的災情。",
+          "reason": "三頁同一位xScofield1337的購買取消經驗去重；屬德國通路供貨而非同款硬體失效，不能當三位或三個網站的災情。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review",
+          "crossPostKey": "xg259qwpg-xscofield1337-stock-inquiry"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1y3yhbo/asus_rog_strix_esports_oled_xg259qwpg_ace_245/",
+          "title": "ASUS ROG STRIX ESPORTS OLED XG259QWPG ACE (24.5” 540Hz TANDEM WOLED) WRITTEN REVIEW",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "civick5"
+          ],
+          "locator": "u/civick5主文：送測聲明、DSC與文字清晰度段落",
+          "sourceExcerpt": "civick5明示ASUS送測樣品，分享540Hz遊戲體驗；指出1080p文字較軟、HDMI關DSC後10-bit HDR最高500Hz，屬功能與使用取捨。",
+          "specificReason": "同作者跨subreddit重貼只是一篇送測心得；文字清晰度與傳輸條件取捨不是多位獨立壞點／黑屏故障，不把讚數或一般提問算人數。",
+          "reason": "同作者跨subreddit重貼只是一篇送測心得；文字清晰度與傳輸條件取捨不是多位獨立壞點／黑屏故障，不把讚數或一般提問算人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review",
+          "crossPostKey": "xg259qwpg-civick5-review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1y3yi4f/asus_rog_strix_esports_oled_xg259qwpg_ace_245/",
+          "title": "ASUS ROG STRIX ESPORTS OLED XG259QWPG ACE (24.5” 540Hz TANDEM WOLED) WRITTEN REVIEW",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "civick5"
+          ],
+          "locator": "u/civick5主文：送測聲明、DSC與文字清晰度段落",
+          "sourceExcerpt": "civick5明示ASUS送測樣品，分享540Hz遊戲體驗；指出1080p文字較軟、HDMI關DSC後10-bit HDR最高500Hz，屬功能與使用取捨。",
+          "specificReason": "同作者跨subreddit重貼只是一篇送測心得；文字清晰度與傳輸條件取捨不是多位獨立壞點／黑屏故障，不把讚數或一般提問算人數。",
+          "reason": "同作者跨subreddit重貼只是一篇送測心得；文字清晰度與傳輸條件取捨不是多位獨立壞點／黑屏故障，不把讚數或一般提問算人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review",
+          "crossPostKey": "xg259qwpg-civick5-review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1xopzw0/been_testing_out_asus_rog_new_1080p_540hz_esports/",
+          "title": "Been Testing Out ASUS ROG New 1080p 540Hz Esports OLED Gaming Monitor The ROG Strix XG259QWPG Ace",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "civick5"
+          ],
+          "locator": "u/civick5主文及DSC、banding詢問回覆",
+          "sourceExcerpt": "civick5明示ASUS送測、使用一週並貼初步影片；有人質疑鏡面、1080p及邊框，另有作者詢問banding而非自述故障。",
+          "specificReason": "同一位送測者的初步心得及重貼不增加故障人數；一般規格批評、詢問灰階條帶與同品牌不同型號回報不能算XG259QWPG Ace壞點／黑屏。",
+          "reason": "同一位送測者的初步心得及重貼不增加故障人數；一般規格批評、詢問灰階條帶與同品牌不同型號回報不能算XG259QWPG Ace壞點／黑屏。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review",
+          "crossPostKey": "xg259qwpg-civick5-review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1xoq1tq/been_testing_out_asus_rog_new_1080p_540hz_esports/",
+          "title": "Been Testing Out ASUS ROG New 1080p 540Hz Esports OLED Gaming Monitor The ROG Strix XG259QWPG Ace",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "civick5"
+          ],
+          "locator": "u/civick5主文及DSC、banding詢問回覆",
+          "sourceExcerpt": "civick5明示ASUS送測、使用一週並貼初步影片；有人質疑鏡面、1080p及邊框，另有作者詢問banding而非自述故障。",
+          "specificReason": "同一位送測者的初步心得及重貼不增加故障人數；一般規格批評、詢問灰階條帶與同品牌不同型號回報不能算XG259QWPG Ace壞點／黑屏。",
+          "reason": "同一位送測者的初步心得及重貼不增加故障人數；一般規格批評、詢問灰階條帶與同品牌不同型號回報不能算XG259QWPG Ace壞點／黑屏。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review",
+          "crossPostKey": "xg259qwpg-civick5-review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1tv3wth/recommendations_for_a_high_end_1080p_monitor/",
+          "title": "Recommendations for a high end 1080p monitor?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Disastrous_Hawktuah",
+            "kurinjifesto",
+            "Rare_Description3427"
+          ],
+          "locator": "主文及相關回覆",
+          "sourceExcerpt": "Disastrous_Hawktuah詢問高階1080p選擇；kurinjifesto提XG259QWPG Ace，Rare_Description3427更正只是發表、尚未開賣。",
+          "specificReason": "這是購前推薦與發表資訊更正，沒有XG259QWPG Ace已購使用故障，不能以上市前討論推定集中負評。",
+          "reason": "這是購前推薦與發表資訊更正，沒有XG259QWPG Ace已購使用故障，不能以上市前討論推定集中負評。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ASUSROG/comments/1ybfed5/asus_rog_strix_oled_xg259qdpg_ace_560_hz_any_new/",
+          "title": "ASUS ROG Strix OLED XG259QDPG Ace (560 Hz) – Any new information or product images?",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Ator_1"
+          ],
+          "locator": "主文及相關回覆",
+          "sourceExcerpt": "Ator_1比較XG259QWPG Ace 540Hz WOLED與未上市XG259QDPG Ace 560Hz QD-OLED，主問後者外觀與發售時間。",
+          "specificReason": "主題與負面外觀猜測針對不同XG259QDPG Ace，而且是購前比較；不能轉移為XG259QWPG Ace實機故障。",
+          "reason": "主題與負面外觀猜測針對不同XG259QDPG Ace，而且是購前比較；不能轉移為XG259QWPG Ace實機故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-09",
+          "reviewBasis": "manual_original_page_named_author_and_exact_model_boundary_review"
+        }
+      ],
+      "reviewerNote": "XG259QWPG Ace：逐頁人工讀取原文作者與型號。壞點僅knacks-nibbe一位、同台退貨與後續回覆去重；xScofield1337訂單取消與civick5送測重貼均不算多位故障。Mobile01/PTT未找到本款故障候選。各症狀均不足六位跨兩個原始網站，不等於沒有負評。",
+      "attestation": "manual_original_pages_reviewed",
+      "reports": []
     }
   ]
 }

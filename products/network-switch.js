@@ -526,9 +526,9 @@
       "currency": "TWD",
       "amount": 604,
       "converted": 604,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-30 PChome 同GS-108B v5公開價NT$604，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 PChome 同GS-108B v5公開價NT$604，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -653,9 +653,9 @@
       "currency": "TWD",
       "amount": 699,
       "converted": 699,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 PChome 同DGS-108公開價NT$699，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
+      "note": "2026-12-09 PChome 同DGS-108公開價NT$699，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -1044,9 +1044,9 @@
       "currency": "TWD",
       "amount": 1299,
       "converted": 1299,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 PChome 同DGS-1100-08V2公開價NT$1,299，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
+      "note": "2026-12-09 PChome 同DGS-1100-08V2公開價NT$1,299，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -1698,11 +1698,11 @@
     "type": "2_5g",
     "price": {
       "currency": "TWD",
-      "amount": 3012,
-      "converted": 3012,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 2861,
+      "converted": 2861,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同XMG-108公開價NT$3,012，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 PChome 同XMG-108公開價NT$2,861，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -2226,9 +2226,9 @@
       "currency": "TWD",
       "amount": 53760,
       "converted": 53760,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 瀚錸原主區完整XS508TM、53760與加入購物車／立即購買啟用，台灣公司貨五年保固，未採其他交換器價格。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 瀚錸原主區完整XS508TM、53760與加入購物車／立即購買啟用，台灣公司貨五年保固，未採其他交換器價格。 未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",

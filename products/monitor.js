@@ -208,8 +208,8 @@
       "currency": "TWD",
       "amount": 3980,
       "converted": 3980,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABRBA900JTLHW/000001_1773730777.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABRB-A900JTLHW",
@@ -308,9 +308,9 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABONA900JZ7RG/000001_1777952241.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900JCGXY",
@@ -510,8 +510,8 @@
       "currency": "TWD",
       "amount": 3690,
       "converted": 3690,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW6A900K63WS/000001_1782880934.jpg",
@@ -1416,8 +1416,8 @@
       "currency": "TWD",
       "amount": 8588,
       "converted": 8588,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8588保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8588保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTAA900IGUKX/000001_1742198541.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABTA-A900IGUKX",
@@ -1617,8 +1617,8 @@
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原商品頁本次回應HTTP 500，未以其他來源或舊頁推定當日現價。 本卡TWD 8490保留為先前參考價，實際價格與同版本供貨請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原商品頁本次回應HTTP 500，未以其他來源或舊頁推定當日現價。 本卡TWD 8490保留為先前參考價，實際價格與同版本供貨請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABHUA900J98GT/000001_1758009805.jpg",
@@ -1718,9 +1718,9 @@
       "currency": "TWD",
       "amount": 14888,
       "converted": 14888,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 14888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 14888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABF1A900HW6JB/000001_1754623836.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11264826",
@@ -2021,8 +2021,8 @@
       "currency": "TWD",
       "amount": 24888,
       "converted": 24888,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 24888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 24888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOLA900IIFQG/000001_1744702043.jpg",
@@ -2118,9 +2118,9 @@
       "currency": "TWD",
       "amount": 19888,
       "converted": 19888,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW5A900JNAEB/000001_1768452551.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900JNAEB",
@@ -2320,8 +2320,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1ZA900HE04M/000001_1757303897.jpg",
@@ -2897,8 +2897,8 @@
       "currency": "TWD",
       "amount": 16111,
       "converted": 16111,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 Yahoo 主賣場與完整型號未能互證。 本卡TWD 16111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 Yahoo 主賣場與完整型號未能互證。 本卡TWD 16111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABSLA900JNWTU/000001_1768983299.jpg",
@@ -2996,10 +2996,10 @@
     "name": "32 型 4K 240Hz OLED Alienware 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 33888,
-      "converted": 33888,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 PChome 同Alienware AW3225QF公開價NT$33,888，未另扣個人券、點數與信用卡回饋。",
+      "amount": 31212,
+      "converted": 31212,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 PChome 同Alienware AW3225QF公開價NT$31,212，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOKA900HB1B5/000001_1710325731.jpg",
@@ -3044,8 +3044,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-08",
-      "note": "2026-12-08 同SKU記錄最低NT$32,888，12/03原頁公開價與倉庫配送吻合；但11/26及11/29原頁公開單件95折NT$32,193更低且未入圖表，不能以較高追蹤點作史低。"
+      "checkedAt": "2026-12-09",
+      "note": "2026-12-09 同SKU記錄最低NT$32,888，12/03原頁公開價與倉庫配送吻合；但11/26及11/29原頁公開單件95折NT$32,193更低且未入圖表，不能以較高追蹤點作史低。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3085,9 +3085,9 @@
       "currency": "TWD",
       "amount": 5999,
       "converted": 5999,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTEA900JE4G6/000001_1761734629.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABTE-A900JE4G6",
@@ -3289,8 +3289,8 @@
       "currency": "TWD",
       "amount": 6588,
       "converted": 6588,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 6588保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 6588保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPFA900K0AJK/000001_1778658221.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/MSI%E5%BE%AE%E6%98%9FPRO-MP341CQW-E12-34%E5%9E%8B-VA-UWQHD-120Hz-%E6%9B%B2%E9%9D%A2%E8%9E%A2%E5%B9%95-1ms-12002868.html",
@@ -3390,8 +3390,8 @@
       "currency": "TWD",
       "amount": 6543,
       "converted": 6543,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 6543保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 6543保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900JPRWC/000001_1770367990.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABQR-A900JPRWC",
@@ -3899,8 +3899,8 @@
       "currency": "TWD",
       "amount": 22900,
       "converted": 22900,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 22900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 22900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW5A900K1VVE/000001_1779865665.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900K1VVE",
@@ -3998,11 +3998,11 @@
     "name": "49 型 Odyssey OLED G9 Dual QHD 240Hz 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 36900,
-      "converted": 36900,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "amount": 34800,
+      "converted": 34800,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 PChome 同S49DG932SCXZW公開價NT$36,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 PChome 同S49DG932SCXZW公開價NT$34,800，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900HZCPE/000001_1781766568.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900HZCPE",
@@ -4302,9 +4302,9 @@
       "currency": "TWD",
       "amount": 63990,
       "converted": 63990,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2027/01/15 - 2027/01/19；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 63990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2027/01/15 - 2027/01/19；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 63990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900GQLSE/000001_1783054239.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900GQLSE",
@@ -4706,13 +4706,13 @@
       "currency": "TWD",
       "amount": 3499,
       "converted": 3499,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 3499保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 Costco好市多同ED270 P0公開單品價NT$3,499（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h51/h54/386020452630558.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Monitors/Acer-Nitro-27-inch-Gaming-Curved-Monitor-ED270-P0/p/156545",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "27 吋 VA 曲面",
       "1920 x 1080",
@@ -4807,8 +4807,8 @@
       "currency": "TWD",
       "amount": 8199,
       "converted": 8199,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 8199保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 8199保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hac/h33/274515179241502.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Monitors/Samsung-ViewFinity-S7-32-inch-UHD-Monitor-S32D706EAC/p/147917",
@@ -4907,8 +4907,8 @@
       "currency": "TWD",
       "amount": 27900,
       "converted": 27900,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 27900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 27900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/ls40h850tacxzw/gallery/tw-viewfinity-s8-40s85th-ls40h850tacxzw-552039945?$624_468_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900K0BMC",
@@ -5445,9 +5445,9 @@
       "currency": "TWD",
       "amount": 26990,
       "converted": 26990,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 Sony台灣原主區機型SDM-27U9M2、優惠價26990、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 Sony台灣原主區機型SDM-27U9M2、優惠價26990、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/Primary_image_1200-42?$primaryshotPreset$&fmt=png-alpha",
     "buyUrl": "https://store.sony.com.tw/product/SDM-27U9M2",
@@ -5863,9 +5863,9 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/ls27hg806efxzw/gallery/tw-odyssey-g8-g80hf-ls27hg806efxzw-551950593?$1164_776_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900K2NJE",
@@ -6045,8 +6045,8 @@
       "amount": 5688,
       "converted": 5688,
       "basis": "retailer_current",
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原商品頁本次回應HTTP 連線失敗，未以其他來源或舊頁推定當日現價。 本卡TWD 5688保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原商品頁本次回應HTTP 連線失敗，未以其他來源或舊頁推定當日現價。 本卡TWD 5688保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/9DAD1A48-800C-48CF-B561-968F56200CAC/w717/h525/fwebp",
     "buyUrl": "https://www.sinya.com.tw/prod/227313",
@@ -6625,8 +6625,8 @@
       "amount": 19888,
       "converted": 19888,
       "basis": "retailer_current",
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 19888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 19888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/A547B09451-SP-17883815.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11255959",
@@ -6929,8 +6929,8 @@
     "amount": 6888,
     "converted": 6888,
     "basis": "retailer_current",
-    "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-08 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 6888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 6888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -7132,8 +7132,8 @@
     "amount": 37990,
     "converted": 37990,
     "basis": "retailer_current",
-    "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-08 Sony台灣原主區機型SDM-27Q102、優惠價37990、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
+    "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-09 Sony台灣原主區機型SDM-27Q102、優惠價37990、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -7319,6 +7319,206 @@
     "FHD 488Hz",
     "KVM",
     "台灣公司貨"
+  ]
+},
+{
+  "id": "monitor-asus-pg259qws-ace",
+  "category": "monitor",
+  "rank": 78,
+  "budget": "premium",
+  "channel": "tw",
+  "brand": "ASUS",
+  "model": "PG259QWS Ace",
+  "name": "ASUS ROG Swift OLED PG259QWS Ace 24.5吋電競螢幕",
+  "price": {
+    "currency": "TWD",
+    "amount": 36888,
+    "converted": 36888,
+    "basis": "retailer_current",
+    "confidence": "2026-12-09 人工核對PCHOT本型原商品主區公開價、可用購買動作及配送說明",
+    "note": "2026-12-09 PCHOT原商品主區公開價NT$36,888，可加入購物車。通路標示由原廠指定廠商寄出、約2–3個工作天；偏遠或外島運費另依店家確認。未扣會員VIP97折、150元購物金、個人券或回饋，贈品及交期以結帳前確認為準。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "完整螢幕含原廠底座；通路未明示到府組裝或壁掛施工，標示配送至1樓，無電梯搬運及VESA支架另行確認。"
+  },
+  "image": "https://dlcdnwebimgs.asus.com/gain/E0124AD7-4384-42B8-8F44-794124772F92",
+  "buyUrl": "https://www.pchot.com.tw/zh-hant/products/rog-swift-oled-pg259qws-ace-esports-%E9%9B%BB%E7%AB%B6%E8%9E%A2%E5%B9%95-25%E5%90%8B-720hz-002ms-%E9%9B%BB%E8%85%A6%E8%9E%A2%E5%B9%95-%E9%81%8A%E6%88%B2%E8%9E%A2%E5%B9%95-%E8%9E%A2%E5%B9%95",
+  "buyLabel": "PCHOT 電競館｜台灣新品",
+  "specs": [
+    "顯示：24.5吋16:9平面FHD 1920×1080 Tandem WOLED，TrueBlack Glossy鏡面；最高720Hz、0.02ms GTG",
+    "影像：HDR10；HDR峰值1700nits、典型390nits、99.5% DCI-P3、10bit；峰值亮度依畫面與設定而異",
+    "連接：DisplayPort 2.1 UHBR20、HDMI 2.1 FRL48Gbps×2、USB 3.2 Gen1 Type-A×3；無內建喇叭",
+    "同步／保護：FreeSync Premium Pro、G-SYNC相容、ELMB-Sync、OLED Care Pro與Neo近接感測器、位置感測器",
+    "支架：升降0–155mm、傾斜+33°至-5°、左右±45°、直立±90°；VESA100×100mm",
+    "尺寸：不含底座 寬56.6 x 高35.0 x 深6.0 cm；含底座 寬56.6 x 高53.0 x 深19.3 cm",
+    "重量：3.6 kg（不含底座）；5.8 kg（含底座）",
+    "供電／耗電：100–240V、50/60Hz；典型開機低於36W，省電低於0.5W、關機低於0.3W",
+    "配件：DP2.1 DP80線、HDMI超高速線、色彩預校正報告、USB-B轉A線、電源線、VESA壁掛套件、ROG收納袋與擦拭布",
+    "上市資訊：2026-10-28為ASUS官方全球供應公告日期，台灣各通路首次交貨日未確認"
+  ],
+  "description": "以24.5吋FHD、720Hz Tandem WOLED和DP2.1 UHBR20鎖定高幀率FPS競技，另有位置感測器便於調整螢幕高度與角度。這是速度取向的新選項；一般辦公、4K細節與大畫面需求應與其他螢幕比較。",
+  "pros": [
+    "720Hz與0.02ms GTG適合能穩定輸出高幀率的競技系統",
+    "台灣官方明示100–240V50/60Hz與3年含烙印保固",
+    "底座可升降旋轉，VESA掛載重量與規格明確"
+  ],
+  "cons": [
+    "FHD工作空間有限，鏡面需注意燈光反射；無內建喇叭",
+    "要發揮720Hz仍需顯卡、遊戲幀率與線材／連接埠配合，OLED固定畫面使用應維持保護功能",
+    "有一位原文使用者回報故障／無畫面，尚未達集中問題門檻；宜於退換期檢查"
+  ],
+  "bestFor": "以FPS競技為主、偏好24.5吋FHD且系統可支援高幀率輸出的玩家。",
+  "recommendation": "720Hz競技進階參考：優先評估遊戲實際幀率、DP2.1 UHBR20輸出與預算；不是一般辦公或大畫面用途的優先款。",
+  "releaseDate": "2026-10-28",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-09",
+    "note": "本輪查飛比與FindPrice exact PG259QWS Ace價格索引，以及原價屋與官方公告；只取得當期公開售價／上市建議售價，無可重現過去日期最低及原日供貨條件。不同PG/XG型號、海外版及配件不互借，現價不當史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-09",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"PG259QWS Ace\" site:reddit.com",
+        "queryUrl": "https://www.google.com/search?q=%22PG259QWS%20Ace%22%20site%3Areddit.com"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"PG259QWS Ace\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%22PG259QWS%20Ace%22%20site%3Amobile01.com"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "\"PG259QWS Ace\" site:ptt.cc",
+        "queryUrl": "https://www.google.com/search?q=%22PG259QWS%20Ace%22%20site%3Aptt.cc"
+      }
+    ]
+  },
+  "score": 88,
+  "voltage": "ASUS台灣本型規格：100–240V、50/60Hz；台灣110V/60Hz可用",
+  "warranty": "ASUS台灣本型技術規格明列3年（含面板烙印）；PCHOT本型原商品亦載3年保固，保留電子發票並透過PCHOT客服或ASUS台灣售後確認受理條件。",
+  "tags": [
+    "OLED",
+    "720Hz",
+    "FHD",
+    "FPS電競",
+    "台灣通路"
+  ]
+},
+{
+  "id": "monitor-asus-xg259qwpg-ace",
+  "category": "monitor",
+  "rank": 79,
+  "budget": "premium",
+  "channel": "tw",
+  "brand": "ASUS",
+  "model": "XG259QWPG Ace",
+  "name": "ASUS ROG Strix OLED XG259QWPG Ace 24.5吋電競螢幕",
+  "price": {
+    "currency": "TWD",
+    "amount": 25888,
+    "converted": 25888,
+    "basis": "retailer_current",
+    "confidence": "2026-12-09 人工核對PCHOT本型原商品主區公開價、可用購買動作及配送說明",
+    "note": "2026-12-09 PCHOT原商品主區公開價NT$25,888，可加入購物車。通路標示由原廠指定廠商寄出、約2–3個工作天；偏遠或外島運費另依店家確認。未扣會員VIP97折、150元購物金、個人券或回饋，贈品及交期以結帳前確認為準。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "完整螢幕含原廠底座；通路未明示到府組裝或壁掛施工，標示配送至1樓，無電梯搬運及VESA支架另行確認。"
+  },
+  "image": "https://dlcdnwebimgs.asus.com/gain/EFEF8560-2F9F-4540-9525-1BEACE4EE04D",
+  "buyUrl": "https://www.pchot.com.tw/zh-hant/products/rog-swift-oled-xg259qwpg-ace-esports-%E9%9B%BB%E7%AB%B6%E8%9E%A2%E5%B9%95-25%E5%90%8B-540hz-002ms-%E9%9B%BB%E8%85%A6%E8%9E%A2%E5%B9%95-%E9%81%8A%E6%88%B2%E8%9E%A2%E5%B9%95-%E8%9E%A2%E5%B9%95",
+  "buyLabel": "PCHOT 電競館｜台灣新品",
+  "specs": [
+    "顯示：24.5吋16:9平面FHD 1920×1080 Tandem WOLED，TrueBlack Glossy鏡面；最高540Hz、0.02ms GTG",
+    "影像：HDR10；HDR峰值1700nits、典型390nits、99.5% DCI-P3、10bit；峰值亮度依畫面與設定而異",
+    "連接：DisplayPort 1.4 DSC×1、HDMI 2.1 FRL48Gbps×2、USB 3.2 Gen1 Type-A×2；無內建喇叭",
+    "同步／保護：FreeSync Premium Pro、G-SYNC相容、ELMB-Sync、OLED Care Pro與Neo近接感測器",
+    "支架：升降0–155mm、傾斜+33°至-5°、左右±45°、直立±90°；VESA100×100mm",
+    "尺寸：不含底座 寬56.5 x 高34.8 x 深6.5 cm；含底座 寬56.5 x 高52.1 x 深18.8 cm",
+    "重量：3.2 kg（不含底座）；5.1 kg（含底座）",
+    "供電／耗電：100–240V、50/60Hz；典型開機低於25W，省電低於0.5W、關機低於0.3W",
+    "配件：DisplayPort線、USB-B轉A線、電源線、VESA壁掛套件、ROG收納袋與擦拭布",
+    "上市資訊：2026-10-28為ASUS官方全球供應公告日期，台灣各通路首次交貨日未確認"
+  ],
+  "description": "以24.5吋FHD、540Hz Tandem WOLED提供較低預算的OLED競技選項；相較PG259QWS Ace少了720Hz與DP2.1 UHBR20，仍具HDMI2.1、OLED Care Pro及可升降旋轉底座。",
+  "pros": [
+    "540Hz與0.02ms GTG適合能穩定輸出高幀率的競技系統",
+    "台灣官方明示100–240V50/60Hz與3年含烙印保固",
+    "底座可升降旋轉，VESA掛載重量與規格明確"
+  ],
+  "cons": [
+    "FHD工作空間有限，鏡面需注意燈光反射；無內建喇叭",
+    "要發揮540Hz仍需顯卡、遊戲幀率與線材／連接埠配合，OLED固定畫面使用應維持保護功能",
+    "有一位原文使用者回報壞點，尚未達集中問題門檻；宜於退換期檢查"
+  ],
+  "bestFor": "以FPS競技為主、偏好24.5吋FHD且系統可支援高幀率輸出的玩家。",
+  "recommendation": "540Hz OLED競技參考：重視小尺寸動態表現且不需720Hz/DP2.1時，可與PG259QWS Ace及高刷新LCD一起比較。",
+  "releaseDate": "2026-10-28",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-09",
+    "note": "本輪查飛比與FindPrice exact XG259QWPG Ace價格索引，以及原價屋與官方公告；只取得當期公開售價／上市建議售價，無可重現過去日期最低及原日供貨條件。不同PG/XG型號、海外版及配件不互借，現價不當史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-09",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"XG259QWPG Ace\" site:reddit.com",
+        "queryUrl": "https://www.google.com/search?q=%22XG259QWPG%20Ace%22%20site%3Areddit.com"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"XG259QWPG Ace\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%22XG259QWPG%20Ace%22%20site%3Amobile01.com"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "\"XG259QWPG Ace\" site:ptt.cc",
+        "queryUrl": "https://www.google.com/search?q=%22XG259QWPG%20Ace%22%20site%3Aptt.cc"
+      }
+    ]
+  },
+  "score": 87,
+  "voltage": "ASUS台灣本型規格：100–240V、50/60Hz；台灣110V/60Hz可用",
+  "warranty": "ASUS台灣本型技術規格明列3年（含面板烙印）；PCHOT本型原商品亦載3年保固，保留電子發票並透過PCHOT客服或ASUS台灣售後確認受理條件。",
+  "tags": [
+    "OLED",
+    "540Hz",
+    "FHD",
+    "FPS電競",
+    "台灣通路"
   ]
 }
 ]);

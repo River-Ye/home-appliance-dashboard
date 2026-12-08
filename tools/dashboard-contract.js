@@ -1,5 +1,5 @@
 const EXPECTED_CATEGORY_COUNT = 37;
-const EXPECTED_PRODUCT_COUNT = 1303;
+const EXPECTED_PRODUCT_COUNT = 1305;
 const MIN_PRODUCTS_PER_CATEGORY = 20;
 const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["tv", 49],
@@ -33,7 +33,7 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["network-switch", 20],
   ["standingdesk", 28],
   ["chair", 32],
-  ["monitor", 73],
+  ["monitor", 75],
   ["monitor-light", 20],
   ["monitorarm", 27],
   ["mouse", 46],

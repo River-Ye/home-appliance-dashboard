@@ -127,8 +127,8 @@
       "currency": "TWD",
       "amount": 17900,
       "converted": 17900,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 17900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 17900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -554,9 +554,9 @@
       "currency": "TWD",
       "amount": 19500,
       "converted": 19500,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 19500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 19500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -658,9 +658,9 @@
       "currency": "TWD",
       "amount": 16110,
       "converted": 16110,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 16110保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 16110保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -864,8 +864,8 @@
       "currency": "TWD",
       "amount": 14596,
       "converted": 14596,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 14596保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 14596保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -968,9 +968,9 @@
       "currency": "TWD",
       "amount": 26800,
       "converted": 26800,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 26800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 26800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1071,8 +1071,8 @@
       "currency": "TWD",
       "amount": 20990,
       "converted": 20990,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 20990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 20990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1381,8 +1381,8 @@
       "currency": "TWD",
       "amount": 27800,
       "converted": 27800,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 27800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 27800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1595,8 +1595,8 @@
       "currency": "TWD",
       "amount": 34000,
       "converted": 34000,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 34000保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 34000保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1FA900GSOLN/000001_1698896380.jpg",
@@ -1893,8 +1893,8 @@
       "currency": "TWD",
       "amount": 36810,
       "converted": 36810,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 36810保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 36810保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMCI0OA900JT66N/000001_1773306819.png",
@@ -2184,10 +2184,10 @@
     "price": {
       "currency": "USD",
       "amount": 314.99,
-      "converted": 10403,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
+      "converted": 10391,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-08 Brondell美國原Circle完整淨水整機主Sale Price 314.99USD；主商品form product_id=560有啟用的input submit Add to Cart，非推薦商品按鈕。公開30%折扣已直接反映314.99，449.99為原價；推薦299.99與HSA／FSA節稅不採。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "note": "2026-12-09 Brondell美國原Circle完整淨水整機主Sale Price 314.99USD；主商品form product_id=560有啟用的input submit Add to Cart，非推薦商品按鈕。公開30%折扣已直接反映314.99，449.99為原價；推薦299.99與HSA／FSA節稅不採。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "image": "https://cdn11.bigcommerce.com/s-mpfo2gcqca/images/stencil/1280x1280/products/560/5775/brondell-circle-rc100-reverse-osmosis-system-faucet.jpg__76718.1789593792.jpg?c=1",
     "buyUrl": "https://www.brondell.com/circle-reverse-osmosis-water-filter-system/",
@@ -2223,14 +2223,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9577,
+      "converted": 9566,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-07 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-08 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2585,8 +2585,8 @@
       "currency": "TWD",
       "amount": 28800,
       "converted": 28800,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 28800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 28800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAWHTA900JVB6I/000001_1775031754.jpg",
@@ -2793,8 +2793,8 @@
       "currency": "TWD",
       "amount": 44900,
       "converted": 44900,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原商品頁本次回應HTTP 403，未以其他來源或舊頁推定當日現價。 本卡TWD 44900保留為先前參考價，實際價格與同版本供貨請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原商品頁本次回應HTTP 403，未以其他來源或舊頁推定當日現價。 本卡TWD 44900保留為先前參考價，實際價格與同版本供貨請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a804134b3229c7ed3e5b867/original.jpg?1786790196=&owner_id=68a29a8bdcaaa0001d99fdb7",
@@ -2897,9 +2897,9 @@
       "currency": "TWD",
       "amount": 38500,
       "converted": 38500,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 Rewatt原YO-50搭配BRITA mypure P1淨水組公開38500，原機單獨30600與其他濾芯組不移轉為此組合價格。 未扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 Rewatt原YO-50搭配BRITA mypure P1淨水組公開38500，原機單獨30600與其他濾芯組不移轉為此組合價格。 未扣個人券、點數與信用卡回饋。"
     },
     "image": "https://www.rewatt.com.tw/wp-content/uploads/elementor/thumbs/BRITA-P1%E7%B5%84%E5%90%88-e1681435669237-q54roko68rk7f2dummzduob2l9dplaam21edwmtjnc.png",
     "buyUrl": "https://www.rewatt.com.tw/yo50/",
@@ -3105,8 +3105,8 @@
       "currency": "TWD",
       "amount": 28000,
       "converted": 28000,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-08 嘉儀KE原KEW-800U經典不銹鋼完整主機+龍頭主區特價28000與加入購物車已恢復，含安裝但石材鑽孔另計，需自行先備符合生飲等級前端軟水系統與220V插座。 未扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 嘉儀KE原KEW-800U經典不銹鋼完整主機+龍頭主區特價28000與加入購物車已恢復，含安裝但石材鑽孔另計，需自行先備符合生飲等級前端軟水系統與220V插座。 未扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://ketw.kenk.com.tw/archive/image/product1/images/1751011984578.jpg",
@@ -4758,8 +4758,8 @@
     "amount": 18810,
     "converted": 18810,
     "basis": "retailer_current",
-    "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 18810保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 18810保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "included_basic",
@@ -4860,8 +4860,8 @@
     "amount": 21510,
     "converted": 21510,
     "basis": "retailer_current",
-    "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 21510保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 21510保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
   },
   "installation": {
     "status": "included_basic",

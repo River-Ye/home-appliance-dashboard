@@ -19,8 +19,8 @@
       "currency": "TWD",
       "amount": 44900,
       "converted": 44900,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 44900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 44900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMDR5/000001_1773978957.jpg",
@@ -115,13 +115,13 @@
       "currency": "TWD",
       "amount": 32900,
       "converted": 32900,
-      "confidence": "PChome 2026-11-12 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-12 PChome 原 SKU 公開價 NT$32900，API Qty 1；個人券、點數、信用卡回饋及配送安裝費另計。"
+      "note": "2026-12-09 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 32900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900K53X0/000001_1782210112.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAOD-A900K53X0",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "5.1.2 聲道",
       "無線重低音",
@@ -315,9 +315,9 @@
       "currency": "TWD",
       "amount": 22900,
       "converted": 22900,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 22900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 22900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAN8-A900K0Y8L",
@@ -605,12 +605,13 @@
       "currency": "TWD",
       "amount": 49900,
       "converted": 49900,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡TWD 49900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 PChome 同HW-Q930H/ZW公開價NT$49,900，未另扣個人券、點數與信用卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900K3QSM/000001_1782969828.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAOD-A900K3QSM",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "9.1.4 聲道",
       "Dolby Atmos",
@@ -803,9 +804,9 @@
       "currency": "TWD",
       "amount": 23900,
       "converted": 23900,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 23900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 23900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAODA900JCHIM/000007_1769583526.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAOD-A900JCHIM",
@@ -1111,8 +1112,8 @@
       "currency": "TWD",
       "amount": 9016,
       "converted": 9016,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 9016保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 9016保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
@@ -1409,8 +1410,8 @@
       "currency": "TWD",
       "amount": 28590,
       "converted": 28590,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 28590保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 28590保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900J56OK/000001_1755250707.jpg",
@@ -1605,11 +1606,11 @@
     "name": "BRAVIA Theatre Bar 8 聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 26910,
-      "converted": 26910,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "amount": 29900,
+      "converted": 29900,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-05 PChome 同HT-A8000公開價NT$26,910，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 PChome 同HT-A8000公開價NT$29,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM1D-A900HTC64",
@@ -1707,9 +1708,9 @@
       "currency": "TWD",
       "amount": 42900,
       "converted": 42900,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 Sony台灣原主區HT-A9000、優惠價42900、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 Sony台灣原主區HT-A9000、優惠價42900、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1912,8 +1913,8 @@
       "currency": "TWD",
       "amount": 34930,
       "converted": 34930,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 34930保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 34930保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAF02A900H2G5R/000001_1704612188.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAF02-A900H2G5R",
@@ -2010,10 +2011,10 @@
     "price": {
       "currency": "USD",
       "amount": 999.99,
-      "converted": 33025,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
+      "converted": 32988,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-08 Marshall美國原HESTON120黑色完整Soundbar主區999.99USD、原1299.99與ADD TO BAG，未採HESTON60或其他喇叭價。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "note": "2026-12-09 Marshall美國原HESTON120黑色完整Soundbar主區999.99USD、原1299.99與ADD TO BAG，未採HESTON60或其他喇叭價。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
     },
     "image": "https://images.ctfassets.net/javen7msabdh/2C2sn9CKoKFdIyd94Gm9z5/f3019d4e721511167ebe5c229bf490dd/heston-120_plp.jpg",
     "buyUrl": "https://www.marshall.com/us/en/product/heston-120",
@@ -2112,10 +2113,10 @@
     "price": {
       "currency": "USD",
       "amount": 499.99,
-      "converted": 16512,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-07 匯率換算",
+      "converted": 16494,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-08 Marshall美國原HESTON60黑色主區499.99（原699.99）、ADD TO BAG與2個工作天預估配送；不將美國可配送推定為台灣可送。 未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險。"
+      "note": "2026-12-09 Marshall美國原HESTON60黑色主區499.99（原699.99）、ADD TO BAG與2個工作天預估配送；不將美國可配送推定為台灣可送。 未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險。"
     },
     "image": "https://images.ctfassets.net/javen7msabdh/3yitHqjPBTgQk5qRE72PSn/2788206646aa153f71f2c0ebefaff580/Heston-60-black_plp_800x800-v3.jpeg",
     "buyUrl": "https://www.marshall.com/us/en/product/heston-60?pid=1008949",
@@ -2415,8 +2416,8 @@
       "currency": "TWD",
       "amount": 633,
       "converted": 633,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 633保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 633保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h21/hac/367883491278878.jpg",
@@ -2560,14 +2561,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 36183,
+      "converted": 36225,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-07 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-08 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2840,8 +2841,8 @@
       "currency": "TWD",
       "amount": 14399,
       "converted": 14399,
-      "confidence": "2026-12-08 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-08 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 14399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-09 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 14399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3117,9 +3118,9 @@
       "currency": "TWD",
       "amount": 17300,
       "converted": 17300,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 PChome 同ROG Gjallar公開價NT$17,300，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-08T23:59:59+08:00。"
+      "note": "2026-12-09 PChome 同ROG Gjallar公開價NT$17,300，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -3337,9 +3338,9 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 Sony台灣原主區HT-S60、優惠價18900、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 Sony台灣原主區HT-S60、優惠價18900、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3638,10 +3639,10 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23085,
+      "converted": 23059,
       "basis": "retailer_current",
-      "confidence": "2026-12-08 同版本價格／供貨待確認；ExchangeRate-API 2026-12-07 匯率換算",
-      "note": "2026-12-08 原商品頁本輪HTTP 403，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 699保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-08 匯率換算",
+      "note": "2026-12-09 原商品頁本輪HTTP 403，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 699保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "installation": {
       "status": "not_stated",

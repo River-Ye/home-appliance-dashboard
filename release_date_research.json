@@ -1,12 +1,12 @@
 {
   "summary": {
-    "checkedAt": "2026-12-07T00:00:00+08:00",
-    "total": 1303,
+    "checkedAt": "2026-12-09T00:00:00+08:00",
+    "total": 1305,
     "researchedThisRun": 2,
-    "found": 379,
+    "found": 381,
     "missing": 924,
     "byConfidence": {
-      "official": 190,
+      "official": 192,
       "not_found": 921,
       "retailer_explicit": 26,
       "credible_article": 52,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-07 僅新增 Xiaomi H50、MOVA E50 Pro Ultra 的獨立逐型號研究；既有1301筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-09 僅新增 ASUS PG259QWS Ace、ASUS XG259QWPG Ace 的獨立逐型號研究；既有1303筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -40255,6 +40255,48 @@
         }
       ],
       "sourceKind": "official_launch"
+    },
+    {
+      "id": "monitor-asus-pg259qws-ace",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "PG259QWS Ace",
+      "name": "ASUS ROG Swift OLED PG259QWS Ace 24.5吋電競螢幕",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-10-28",
+      "sourceUrl": "https://press.asus.com/news/press-releases/rog-swift-oled-pg259qws-ace-720hz-gaming-monitor/",
+      "sourceTitle": "ASUS Republic of Gamers Announces Availability of ROG Swift OLED PG259QWS Ace and Strix OLED XG259QWPG Ace",
+      "evidenceSnippet": "ASUS官方2026年10月28日全球公告明確表示當日宣布Swift OLED PG259QWS Ace與Strix OLED XG259QWPG Ace開始供應，並分列兩款規格。",
+      "confidence": "official",
+      "sourceKind": "official_availability_announcement",
+      "query": "\"PG259QWS Ace\" (上市 OR 發售 OR available OR release)",
+      "auditQueries": [
+        "\"PG259QWS Ace\" (上市 OR 發售 OR available OR release)"
+      ],
+      "reason": "採官方明確的全球availability公告日期；台灣10/6文內是搶先展示，不能當作首次實際交貨日。此日期不宣稱台灣各通路同日供貨。",
+      "checkedAt": "2026-12-09",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "monitor-asus-xg259qwpg-ace",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "XG259QWPG Ace",
+      "name": "ASUS ROG Strix OLED XG259QWPG Ace 24.5吋電競螢幕",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-10-28",
+      "sourceUrl": "https://press.asus.com/news/press-releases/rog-swift-oled-pg259qws-ace-720hz-gaming-monitor/",
+      "sourceTitle": "ASUS Republic of Gamers Announces Availability of ROG Swift OLED PG259QWS Ace and Strix OLED XG259QWPG Ace",
+      "evidenceSnippet": "ASUS官方2026年10月28日全球公告明確表示當日宣布Swift OLED PG259QWS Ace與Strix OLED XG259QWPG Ace開始供應，並分列兩款規格。",
+      "confidence": "official",
+      "sourceKind": "official_availability_announcement",
+      "query": "\"XG259QWPG Ace\" (上市 OR 發售 OR available OR release)",
+      "auditQueries": [
+        "\"XG259QWPG Ace\" (上市 OR 發售 OR available OR release)"
+      ],
+      "reason": "採官方明確的全球availability公告日期；台灣10/6文內是搶先展示，不能當作首次實際交貨日。此日期不宣稱台灣各通路同日供貨。",
+      "checkedAt": "2026-12-09",
+      "auditDisposition": "newly_researched"
     }
   ]
 }

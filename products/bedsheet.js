@@ -1255,5 +1255,35 @@
     });
   }
 
+  {
+    const product = products.find(({ id }) => id === "bedsheet-nitori-7518868");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 899,
+        "converted": 899,
+        "basis": "retailer_current",
+        "confidence": "2026-12-09 同版本價格／供貨待確認",
+        "note": "2026-12-09 NITORI原7518868實際主頁顯示找不到商品，結構化809不能當作當日可購價；缺貨下架不是官方整型停產。 實際同版本金額與供貨請向原通路確認。"
+      },
+      "buyLabel": "NITORI 宜得利台灣官方商城（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "bedsheet-nitori-2115100119403");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 799,
+        "converted": 799,
+        "basis": "retailer_current",
+        "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-09 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/16 - 2026/12/18；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 799保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）"
+    });
+  }
+
   dashboard.registerProducts("bedsheet", products);
 })();
