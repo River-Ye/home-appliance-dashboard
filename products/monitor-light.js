@@ -232,7 +232,7 @@
       "converted": 3490,
       "basis": "retailer_current",
       "confidence": "2026-12-09 同版本價格／供貨待確認",
-      "note": "2026-12-09 原E1133完整掛燈主區3490，但明示預購商品、預計1月中旬到貨且只有立即購買；保留同完整掛燈方案先前參考價，不將預購當現貨。 實際同版本金額與供貨請向原通路確認。"
+      "note": "2026-12-09 下午重新覆核：原E1133完整掛燈主區3490，但明示預購商品、預計1月中旬到貨且只有立即購買；保留同完整掛燈方案先前參考價，不將預購當現貨。 實際同版本金額與供貨請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -424,7 +424,7 @@
       "converted": 2090,
       "basis": "retailer_current",
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 智選家原E1132灰色完整掛燈主價2090；不採其他燈型或490控制器配件。 未扣個人券、信用卡、點數或套組折算。"
+      "note": "2026-12-09 下午重新核對原購買頁同Elesense E1132／既有規格版本，主區公開TWD 2,090與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -910,7 +910,7 @@
       "converted": 2490,
       "basis": "retailer_current",
       "confidence": "2026-12-09 同版本價格／供貨待確認",
-      "note": "2026-12-09 智選家原E1129手動選單掛燈（掛燈1、無線控制器1、線材1）後主價2490，但同主區明示預購中、預計1月中旬到貨且只有現在預購／立即購買；不當即時現貨，不用預設雙燈組3490。 本卡TWD 2490保留先前參考價，同版本當日價格與供貨請向原通路確認。"
+      "note": "2026-12-09 下午重新覆核：智選家原E1129手動選單掛燈（掛燈1、無線控制器1、線材1）後主價2490，但同主區明示預購中、預計1月中旬到貨且只有現在預購／立即購買；不當即時現貨，不用預設雙燈組3490。 本卡TWD 2490保留先前參考價，同版本當日價格與供貨請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1175,10 +1175,10 @@
     "price": {
       "currency": "USD",
       "amount": 103.99,
-      "converted": 3430,
+      "converted": 3428,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 原商品頁本輪HTTP 404，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 103.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午原購買頁重新嘗試仍為HTTP 404，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 103.99保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "installation": {
       "status": "not_stated",
@@ -1272,10 +1272,10 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2309,
+      "converted": 2307,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 Quntis原同Variant Code主區仍可下單，但明示Ships Dec 15排定出貨，JSON available不等同即時現貨；不以一般In stock文案覆蓋具體出貨日期。 本卡USD 69.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午 Quntis 所選 F51BK 預計12月15日出貨，實際交期請向通路確認。本卡 USD 69.99 保留為先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "installation": {
       "status": "not_stated",
@@ -1369,10 +1369,10 @@
     "price": {
       "currency": "USD",
       "amount": 85.99,
-      "converted": 2837,
+      "converted": 2835,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 Quntis原FR52GY同款完整掛燈主區公開85.99USD；原頁Add to cart與同源當日JSON variant 45136574742594／SKU LI-HY-3003-GY-QU available=true同價互證。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午重新核對原購買頁同Quntis FR52GY／既有規格版本，主區公開USD 85.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "installation": {
       "status": "not_stated",
@@ -1466,10 +1466,10 @@
     "price": {
       "currency": "USD",
       "amount": 84.99,
-      "converted": 2804,
+      "converted": 2802,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 Quntis原F45BK同款完整掛燈主區公開84.99USD；原頁Add to cart與同源當日JSON variant 41588497449026／SKU LI-HY-3002-BK-QU available=true同價互證。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午重新核對原購買頁同Quntis F45BK／既有規格版本，主區公開USD 84.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "installation": {
       "status": "not_stated",
@@ -1563,10 +1563,10 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2309,
+      "converted": 2307,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 Quntis原I51GY同款完整掛燈主區公開69.99USD；原頁Add to cart與同源當日JSON variant 42099858702402／SKU LI-HY-2216-GY-QU available=true同價互證。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午重新核對原購買頁同Quntis I51GY／既有規格版本，主區公開USD 69.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "installation": {
       "status": "not_stated",
@@ -1660,10 +1660,10 @@
     "price": {
       "currency": "USD",
       "amount": 63.99,
-      "converted": 2111,
+      "converted": 2110,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 Quntis原同Variant Code主區仍可下單，但明示Ships Dec 15排定出貨，JSON available不等同即時現貨；不以一般In stock文案覆蓋具體出貨日期。 本卡USD 63.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午 Quntis 所選 G66BK 預計12月15日出貨，實際交期請向通路確認。本卡 USD 63.99 保留為先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "installation": {
       "status": "not_stated",
@@ -1757,10 +1757,10 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2309,
+      "converted": 2307,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 Quntis原I66BK同款完整掛燈主區公開69.99USD；原頁Add to cart與同源當日JSON variant 42284554616898／SKU LI-HY-2218-BK-US-QU available=true同價互證。保留US美規插頭，未轉用EU／UK／AU版本。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午重新核對原購買頁同Quntis I66BK／既有規格版本，主區公開USD 69.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "installation": {
       "status": "not_stated",
@@ -1854,10 +1854,10 @@
     "price": {
       "currency": "USD",
       "amount": 89.99,
-      "converted": 2969,
+      "converted": 2967,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 Quntis原IMS45BK同款完整掛燈主區公開89.99USD；原頁Add to cart與同源當日JSON variant 42696539144258／SKU LI-HY-3006-BK-QU available=true同價互證。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午重新核對原購買頁同Quntis IMS45BK／既有規格版本，主區公開USD 89.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "installation": {
       "status": "not_stated",

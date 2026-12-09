@@ -900,9 +900,9 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6862,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 UniFi同完整型號／原選定版本主區公開208，已含頁面附加費及主購買按鈕已核對，不採UI Care、PoE配件與其他型號；PoE電源與管理Gateway另備。未含國際運費、進口稅、電壓／插頭及台灣保固風險。",
+      "converted": 6857,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午重新核對原購買頁同UniFi U7 Pro／既有規格版本，主區公開USD 208與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。",
       "basis": "retailer_current"
     },
     "image": "https://cdn.ecomm.ui.com/products/fa8dd4e4-36c8-4c79-a928-22c7bff2ce29/ab5bc8a4-6135-402e-a695-e3ea5e16d3e6.png",
@@ -982,10 +982,10 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5773,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
+      "converted": 5769,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-09 UniFi同完整型號／原選定版本主區公開175，已含頁面附加費及主購買按鈕已核對，不採UI Care、PoE配件與其他型號；PoE電源與管理Gateway另備。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "note": "2026-12-09 下午重新核對原購買頁同UniFi U6 Pro／既有規格版本，主區公開USD 175與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://cdn.ecomm.ui.com/products/8e88b222-7a55-4cf0-8677-ae9b6347fe84/e16aa122-b5e5-4ffb-9f1a-27ee14d9ab3d.png",
     "buyUrl": "https://store.ui.com/us/en/category/all-wifi/products/u6-pro",
@@ -1101,10 +1101,10 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3596,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
+      "converted": 3593,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-09 UniFi同完整型號／原選定版本主區公開109，已含頁面附加費及主購買按鈕已核對，不採UI Care、PoE配件與其他型號；PoE電源與管理Gateway另備。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "note": "2026-12-09 下午重新核對原購買頁同UniFi U7 Lite／既有規格版本，主區公開USD 109與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://cdn.ecomm.ui.com/products/253cc208-4b09-4b2e-9d1a-7aa1e8f93507/49241c96-878f-4e40-8541-c2e89c1c5e6e.png",
     "buyUrl": "https://store.ui.com/us/en/category/all-wifi/products/u7-lite",
@@ -1587,10 +1587,10 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4684,
-      "confidence": "2026-12-09 同版本供貨條件已核對，金額保留先前參考價；ExchangeRate-API 2026-12-08 匯率換算",
+      "converted": 4681,
+      "confidence": "2026-12-09 同版本供貨條件已核對，金額保留先前參考價；ExchangeRate-API 2026-12-09 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-09 原美國U6+主區明示Sold out Dec1、Expected Restock Dec23且沒有Add to Cart；US$142保留先前參考價，12/23不是保證交期。未含國際運費、進口稅、電壓／插頭與台灣保固風險。"
+      "note": "2026-12-09 下午重新覆核：原美國U6+主區明示Sold out Dec1、Expected Restock Dec23且沒有Add to Cart；US$142保留先前參考價，12/23不是保證交期。未含國際運費、進口稅、電壓／插頭與台灣保固風險。"
     },
     "image": "https://cdn.ecomm.ui.com/products/6d5c6141-e2e9-416a-b789-53e59416bb1a/853bc73b-f65b-4e59-a171-75c9a4a4615e.png",
     "buyUrl": "https://store.ui.com/us/en/category/all-wifi/products/u6-plus",
@@ -1693,9 +1693,9 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10127,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 UniFi同完整型號／原選定版本主區公開307，已含頁面附加費及主購買按鈕已核對，不採UI Care、PoE配件與其他型號；PoE電源與管理Gateway另備。未含國際運費、進口稅、電壓／插頭及台灣保固風險。",
+      "converted": 10121,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午重新核對原購買頁同UniFi U7 Pro Max／既有規格版本，主區公開USD 307與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。",
       "basis": "retailer_current"
     },
     "image": "https://cdn.ecomm.ui.com/products/350070a0-ae43-431b-b052-8e849c3b0a75/bad94693-bc54-4ab4-b060-9b972401941c.png",
@@ -1789,15 +1789,15 @@
     "name": "BE6500 雙頻 Wi-Fi 7 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 4799,
-      "converted": 4799,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 4990,
+      "converted": 4990,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 4799保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 Yahoo購物中心同RT-BE82U公開價NT$4,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900IV4B6/000001_1783556530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心｜同型號新品",
     "specs": [
       "Wi-Fi 7",
       "BE6500 雙頻",
@@ -4800,13 +4800,13 @@
       "currency": "TWD",
       "amount": 27990,
       "converted": 27990,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 27990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 Yahoo購物中心同ROG Rapture GT-BE19000AI公開價NT$27,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/FF5DB299-9708-4259-ABF9-167FDC7166BD",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心｜同型號新品",
     "specs": [
       "Wi-Fi 7 / BE19000 三頻（2.4GHz 1376Mbps＋5GHz 5764Mbps＋6GHz 11529Mbps）",
       "運算：2.6GHz 四核心主處理器、4GB RAM／32GB Flash；獨立 AI 核心另有 4GB RAM／32GB Flash",
@@ -5216,7 +5216,7 @@
       "converted": 8484,
       "basis": "retailer_current",
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 UniFi同完整型號／原選定版本主區公開8484，已含頁面附加費與營業稅及主購買按鈕已核對，不採UI Care、PoE配件與其他型號；PoE電源與管理Gateway另備。 原URL固定variant=u7-pro-xg-b，當日主區同時顯示U7-Pro-XG-B、顏色黑色與可用加入購物車，已無舊11月26日補貨提示。"
+      "note": "2026-12-09 下午重新核對原購買頁同Ubiquiti U7 Pro XG／既有規格版本，主區公開TWD 8,484與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://cdn.ecomm.ui.com/products/a433b9e5-4dd1-4784-adf8-9d12bcba4c87/45a6a9f0-1596-46f3-bebd-9f98c0dfde21.png",
     "buyUrl": "https://tw.store.ui.com/tw/zh-tw/products/u7-pro-xg?variant=u7-pro-xg-b",
@@ -5442,7 +5442,7 @@
       "converted": 12782,
       "basis": "retailer_current",
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 UniFi同完整型號／原選定版本主區公開12782，已含頁面附加費與營業稅及主購買按鈕已核對，不採UI Care、PoE配件與其他型號；PoE電源與管理Gateway另備。"
+      "note": "2026-12-09 下午重新核對原購買頁同Ubiquiti U7 Pro XGS／既有規格版本，主區公開TWD 12,782與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://cdn.ecomm.ui.com/products/1604d78c-6e51-4fe8-a8e5-0110cc332ba0/9ab19ab5-f76f-4d66-b91f-b31062fae149.png",
     "buyUrl": "https://tw.store.ui.com/tw/en/category/wifi-flagship/products/u7-pro-xgs",
@@ -5556,8 +5556,8 @@
       "amount": 4999,
       "converted": 4999,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 4999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 Yahoo購物中心同M95公開價NT$4,999，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -5565,7 +5565,7 @@
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/0ABC7069C0-SP-22643432.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/D-Link%E5%8F%8B%E8%A8%8A-M95-BE9500-Wi-Fi-7-MESH%E7%84%A1%E7%B7%9A%E8%B7%AF%E7%94%B1%E5%99%A8-12093613.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "Wi-Fi 7：BE9500三頻2.4/5/6GHz，支援320MHz與MLO",
       "Mesh：支援AQUILA PRO AI Mesh，另購相容設備可擴充；相容範圍依官方清單",

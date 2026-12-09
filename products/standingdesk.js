@@ -2116,7 +2116,7 @@
       "amount": 5489,
       "converted": 5489,
       "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 5489保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 5489保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/h61/386020263100446.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015",

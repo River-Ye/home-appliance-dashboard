@@ -1189,11 +1189,11 @@
     "name": "18 公升一級能效 PuriCare 雙變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 17900,
-      "converted": 17900,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 16999,
+      "converted": 16999,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 Yahoo購物中心同DD181MWE0公開價NT$17,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 Yahoo購物中心同DD181MWE0公開價NT$16,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4NA900JCHFZ/000001_1783342859.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-PuriCare-18%E5%85%AC%E5%8D%87%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-%E7%99%BD%E8%89%B2-DD181MWE0-11971018.html",
@@ -2072,11 +2072,11 @@
     "name": "23 公升超變頻清淨除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 23575,
-      "converted": 23575,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 22771,
+      "converted": 22771,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同RD-460VC公開價NT$23,575，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 PChome 同RD-460VC公開價NT$22,771，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h2d/h02/421140862271518.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I752Z",
@@ -2939,7 +2939,7 @@
       "sourceKind": "not_found",
       "confidence": "not_found",
       "checkedAt": "2026-12-09",
-      "note": "2026-12-09 同SKU追蹤最低NT$9,396，初始圖表有11/11及12/02日期點；但28個已存原日批次無相同金額的完整供貨／公開單件價互證，不以圖表單獨建立史低。"
+      "note": "2026-12-09 同SKU追蹤最低NT$9,396，初始圖表有11/11及12/02日期點；但29個已存原日批次無相同金額的完整供貨／公開單件價互證，不以圖表單獨建立史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2989,7 +2989,7 @@
       "amount": 12540,
       "converted": 12540,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 全聯全電商SDH-V160N原主區公開單件94折後12540（13340×94%，通路取整），配送3工作天、主加入購物車可用；不另扣1003點數或登記贈點。 未扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同SANLUX SDH-V160N／既有規格版本，主區公開TWD 12,540與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "excluded",

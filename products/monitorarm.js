@@ -20,7 +20,7 @@
       "amount": 3099,
       "converted": 3099,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 Raymii原LS-116-M1主區3099與主加入購物車，未採其他支架價格。 未扣個人券、點數或信用卡回饋。",
+      "note": "2026-12-09 下午重新核對原購買頁同Raymii LS-116-M1／既有規格版本，主區公開TWD 3,099與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBBC5A900JM6ZN/000001_1767687719.jpg",
@@ -2158,14 +2158,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 12088,
+      "converted": 12091,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-08 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-09 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2431,7 +2431,7 @@
       "converted": 5990,
       "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-09 原商品頁本次回應HTTP 連線失敗，未以其他來源或舊頁推定當日現價。 本卡TWD 5990保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
+      "note": "2026-12-09 下午原購買頁重新嘗試仍為連線逾時，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 5990保留先前參考價。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/BB9364DD-2E84-41A8-B533-24BEFCE681DC",
     "buyUrl": "https://www.sinya.com.tw/prod/226165",
@@ -2626,7 +2626,7 @@
     "converted": 6690,
     "basis": "retailer_current",
     "confidence": "2026-12-09 預購／交期待確認，保留先前參考價",
-    "note": "2026-12-09 COFO台灣Eda上下雙臂黑色原主區6690、加入購物車與一年保固，但仍標預計11月下旬開始出貨的過期交期；不能由可下單視作現貨，保留預購參考及交期待確認。"
+    "note": "2026-12-09 下午重新覆核：COFO台灣Eda上下雙臂黑色原主區6690、加入購物車與一年保固，但仍標預計11月下旬開始出貨的過期交期；不能由可下單視作現貨，保留預購參考及交期待確認。"
   },
   "installation": {
     "status": "not_stated",

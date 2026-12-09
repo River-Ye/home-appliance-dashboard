@@ -18,7 +18,7 @@
       "amount": 20900,
       "converted": 20900,
       "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原商品頁本次回應HTTP 403，未以其他來源或舊頁推定當日現價。 本卡TWD 20900保留為先前參考價，實際價格與同版本供貨請向原通路確認。",
+      "note": "2026-12-09 下午原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 20900保留先前參考價。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -649,11 +649,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/88F364AB6B-SP-11096810.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 31900,
-      "converted": 31900,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "amount": 28312,
+      "converted": 28312,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 PChome 同WD-S13VDW公開價NT$31,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 PChome 同WD-S13VDW公開價NT$28,312，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -695,16 +695,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 29811,
+      "amount": 28312,
       "currency": "TWD",
-      "converted": 29811,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1L-A900EP6CY",
-      "sourceTitle": "Lowcast 比價趨勢：PChome LG 樂金 13公斤WiFi蒸洗脫烘變頻滾筒洗衣機(WD-S13VDW)(冰磁白)",
-      "evidenceSnippet": "Lowcast 同刊登 DPAI1L-A900EP6CY 逐日價格於 2026-11-14 收在 NT$29,811。同日 PChome 同 SKU 原商品公開價格相同，API Qty 13。",
-      "sourceKind": "price_history",
+      "converted": 28312,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900EP6CY",
+      "sourceTitle": "LG WD-S13VDW 原商品頁",
+      "evidenceSnippet": "2026-12-09 原商品主標題：13公斤WiFi蒸洗脫烘變頻滾筒洗衣機(WD-S13VDW)(冰磁白)；PChome DPAI1L-A900EP6CY 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 19；採公開價 NT$28,312。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-09",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1283,14 +1283,14 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1HA900AMJJK/000001_1761009175.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 21912,
-      "converted": 21912,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 22410,
+      "converted": 22410,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 21912保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 PChome 同NA-V120HDH公開價NT$22,410，未另扣個人券、點數與信用卡回饋。公開活動至2027-02-28T23:59:59+08:00。"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900AMJJK",
     "specs": [
       "洗烘衣機：Panasonic國際牌 12KG 變頻洗脫烘滾筒洗衣機 NA-V120HDH-G",
@@ -2650,14 +2650,14 @@
     "image": "https://pstw.panasonic.com.tw/shop/Upload/Product/20260514190222S44S2J5E.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 39512,
-      "converted": 39512,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 39512保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 40410,
+      "converted": 40410,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 PChome 同NA-SD10TB公開價NT$40,410，未另扣個人券、點數與信用卡回饋。公開活動至2027-02-28T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900JXCDB",
     "specs": [
       "洗/乾容量：10.5kg / 6kg",
@@ -2761,7 +2761,7 @@
       "converted": 85111,
       "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-09 原商品頁本次回應HTTP 403，先前預購或供貨條件未能重新確認。 本卡TWD 85111保留為先前參考價，實際價格與同版本供貨請向原通路確認。"
+      "note": "2026-12-09 下午原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 85111保留先前參考價。"
     },
     "channel": "tw",
     "buyLabel": "LG 台灣官方（預購／12月9日起出貨）（當日價格／供貨待確認）",
@@ -2866,15 +2866,15 @@
     "name": "17公斤 Heat Pump 智慧聯網洗脫烘（夜幕黑）",
     "price": {
       "currency": "TWD",
-      "amount": 58432,
-      "converted": 58432,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 59760,
+      "converted": 59760,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 58432保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 PChome 同NA-V170RPH-K公開價NT$59,760，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_2041/036/699/ECP0204103669957_1_20458150.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAIER-A900KLOGO",
-    "buyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h 購物",
     "installation": {
       "status": "included_basic",
       "note": "PChome 原頁明示標準安裝與符合廢四機範圍的舊機回收。約 3–7 個工作日內聯絡配送，偏遠及外島不送，特殊搬運與追加施工先確認。"
@@ -3161,11 +3161,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 64201,
-      "converted": 64201,
+      "amount": 67860,
+      "converted": 67860,
       "basis": "retailer_current",
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 myfone原NA-LX128EL左開式完整12/6kg主機網路限定價64201與主放入購物車可用；含基本安裝與舊機回收；此為主商品已顯示公開價，未自行扣算95折、原廠登錄送3000或回饋。 未扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同Panasonic NA-LX128EL／既有規格版本，主區公開TWD 67,860與主要購買入口可用。myfone兩次原頁均為網路限定價67,860，沒有再扣登錄3,000、個人券、結帳優惠、點數或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3967,7 +3967,7 @@
       "converted": 39900,
       "basis": "retailer_current",
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 全聯PXBox原997069同WS-H139WD完整機主區39900、含基本安裝及舊機回收，主加入購物車啟用；約配大家電由專人聯繫配送，額外500回饋不扣入。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同CHIMEI WS-H139WD／既有規格版本，主區公開TWD 39,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "buyUrl": "https://pxbox.es.pxmart.com.tw/product/997069",
     "buyLabel": "全聯全電商",

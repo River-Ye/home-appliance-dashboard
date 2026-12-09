@@ -19,13 +19,13 @@
       "currency": "TWD",
       "amount": 44900,
       "converted": 44900,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 44900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 Yahoo購物中心同HW-Q990F公開價NT$44,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMDR5/000001_1773978957.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Samsung-%E4%B8%89%E6%98%9F-11-1-4%E8%81%B2%E9%81%93-%E8%97%8D%E7%89%99%E8%81%B2%E9%9C%B8-HW-Q990F-ZW-11688500.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "11.1.4 聲道",
       "無線後環繞",
@@ -315,13 +315,13 @@
       "currency": "TWD",
       "amount": 22900,
       "converted": 22900,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 22900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 PChome 同HT-A7100公開價NT$22,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAN8-A900K0Y8L",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "5.0.2 聲道 / 9 單體",
       "360 Spatial Sound Mapping",
@@ -1112,13 +1112,13 @@
       "currency": "TWD",
       "amount": 9016,
       "converted": 9016,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 9016保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 Yahoo購物中心同HT-S40R公開價NT$9,016，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-09T19:58:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SONY-%E7%B4%A2%E5%B0%BC-5-1-%E8%81%B2%E9%81%93-SOUNDBAR-%E5%AE%B6%E5%BA%AD%E5%8A%87%E9%99%A2%E7%B5%84-HT-S40R-10067449.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "5.1 聲道",
       "後環繞",
@@ -1410,13 +1410,13 @@
       "currency": "TWD",
       "amount": 28590,
       "converted": 28590,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 28590保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 Yahoo購物中心同BAR 800 MK2公開價NT$28,590，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900J56OK/000001_1755250707.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/JBL-BAR800-MK2-7-1%E8%81%B2%E9%81%93%E5%AE%B6%E5%BA%AD%E5%8A%87%E9%99%A2%E5%96%87%E5%8F%AD-%E8%8B%B1%E5%A4%A7%E5%85%AC%E5%8F%B8%E8%B2%A8%E4%B8%80%E5%B9%B4%E4%BF%9D%E5%9B%BA-12156647.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "7.1 聲道",
       "無線後環繞",
@@ -1710,7 +1710,7 @@
       "converted": 42900,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 Sony台灣原主區HT-A9000、優惠價42900、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同Sony HT-A9000／既有規格版本，主區公開TWD 42,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2011,10 +2011,10 @@
     "price": {
       "currency": "USD",
       "amount": 999.99,
-      "converted": 32988,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
+      "converted": 32966,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-09 Marshall美國原HESTON120黑色完整Soundbar主區999.99USD、原1299.99與ADD TO BAG，未採HESTON60或其他喇叭價。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "note": "2026-12-09 下午重新核對原購買頁同Marshall Heston 120／既有規格版本，主區公開USD 999.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://images.ctfassets.net/javen7msabdh/2C2sn9CKoKFdIyd94Gm9z5/f3019d4e721511167ebe5c229bf490dd/heston-120_plp.jpg",
     "buyUrl": "https://www.marshall.com/us/en/product/heston-120",
@@ -2113,10 +2113,10 @@
     "price": {
       "currency": "USD",
       "amount": 499.99,
-      "converted": 16494,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
+      "converted": 16483,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-09 Marshall美國原HESTON60黑色主區499.99（原699.99）、ADD TO BAG與2個工作天預估配送；不將美國可配送推定為台灣可送。 未扣個人券、點數或信用卡回饋。未含國際運費、進口稅、電壓／插頭與台灣保固風險。"
+      "note": "2026-12-09 下午重新核對原購買頁同Marshall Heston 60／既有規格版本，主區公開USD 499.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://images.ctfassets.net/javen7msabdh/3yitHqjPBTgQk5qRE72PSn/2788206646aa153f71f2c0ebefaff580/Heston-60-black_plp_800x800-v3.jpeg",
     "buyUrl": "https://www.marshall.com/us/en/product/heston-60?pid=1008949",
@@ -2416,13 +2416,13 @@
       "currency": "TWD",
       "amount": 633,
       "converted": 633,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 633保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 Yahoo購物中心同SS0220-CS2000PBK公開價NT$633，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h21/hac/367883491278878.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Soodatek-2-0%E8%81%B2%E9%81%93%E4%BA%8C%E5%90%88%E4%B8%80Soundbar-SS0220-CS2000PBK-11633433.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "2.0 聲道",
       "二合一分離式設計",
@@ -2561,14 +2561,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 36225,
+      "converted": 36132,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-08 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-09 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3340,7 +3340,7 @@
       "converted": 18900,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 Sony台灣原主區HT-S60、優惠價18900、主加入購物車啟用。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同Sony HT-S60／既有規格版本，主區公開TWD 18,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -3639,10 +3639,10 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23059,
+      "converted": 23044,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 原商品頁本輪HTTP 403，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 699保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 699保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "installation": {
       "status": "not_stated",

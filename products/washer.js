@@ -15,11 +15,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/480af7b355-Gd-11679958.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 16900,
-      "converted": 16900,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "amount": 14946,
+      "converted": 14946,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 PChome 同WT-VDN12HM公開價NT$16,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 PChome 同WT-VDN12HM公開價NT$14,946，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h",
@@ -61,16 +61,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 15116,
+      "amount": 14946,
       "currency": "TWD",
-      "converted": 15116,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1254399827&cgp=15899",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：LG樂金 WT-VDN12HM 12KG 直驅變頻直立洗衣機 曜石黑 贈基本安裝 (獨家贈好禮)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Yahoo購物中心 / LG樂金 WT-VDN12HM 12KG 直驅變頻直立洗衣機 曜石黑 贈基本安裝 (獨家贈好禮)」最低價為 NT$15,116，最低點日期 2025-11-04。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "converted": 14946,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900KAQPU",
+      "sourceTitle": "LG WT-VDN12HM 原商品頁",
+      "evidenceSnippet": "2026-12-09 原商品主標題：12公斤AI DD 直驅變頻洗衣機(曜石黑)WT-VDN12HM；PChome DPAI1L-A900KAQPU 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 20；採公開價 NT$14,946。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-09",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -557,14 +557,14 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1HA900BRSFN/000001_1761009178.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 17512,
-      "converted": 17512,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 17910,
+      "converted": 17910,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 17512保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 PChome 同NA-V130LB-L公開價NT$17,910，未另扣個人券、點數與信用卡回饋。公開活動至2027-02-28T23:59:59+08:00。"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900BRSFN",
     "specs": [
       "洗衣機：Panasonic國際牌 13公斤 變頻直立式洗衣機 NA-V130LB-L 炫銀灰",
@@ -1198,12 +1198,12 @@
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 8490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 PChome 同HWM-1061V公開價NT$8,490，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAIB6-A900IM3H3",
     "specs": [
       "洗衣機：【HERAN 禾聯】10KG變頻 銀離子抗菌直立式洗衣機HWM-1061V",
@@ -2667,11 +2667,11 @@
     "name": "15kg DDM 變頻直立式洗衣機",
     "price": {
       "currency": "TWD",
-      "amount": 18905,
-      "converted": 18905,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "amount": 19490,
+      "converted": 19490,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 PChome 同AW-T26D1600XTA(MG)公開價NT$18,905，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 PChome 同AW-T26D1600XTA(MG)公開價NT$19,490，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAI1GA900K9EPD/000001_1785143567.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD",

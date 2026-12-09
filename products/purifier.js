@@ -309,13 +309,13 @@
       "currency": "TWD",
       "amount": 7199,
       "converted": 7199,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 7199保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 PChome 同AC2936公開價NT$7,199，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900GH5RL/000001_1781800112.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900GH5RL",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "specs": [
       "17 坪",
       "360 度進風",
@@ -1094,7 +1094,7 @@
       "amount": 24900,
       "converted": 24900,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 Dyson台灣原HP12白金546388-01主機特價24900、原29900、限量優惠單機下殺無贈品及主加入購物車；9999風扇和1888濾網為另購，未計入主機價。 未扣個人券、點數或信用卡回饋。",
+      "note": "2026-12-09 下午重新核對原購買頁同Dyson HP12／既有規格版本，主區公開TWD 24,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900I7ORK/000001_1782810487.jpg",
@@ -1387,13 +1387,13 @@
       "currency": "TWD",
       "amount": 4491,
       "converted": 4491,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 4491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 PChome 同MUJI AC0650公開價NT$4,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900GD1ZV/000001_1781800174.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900GD1ZV",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "specs": [
       "奈米級濾淨",
       "簡約外型",
@@ -1778,13 +1778,13 @@
       "currency": "TWD",
       "amount": 9891,
       "converted": 9891,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 9891保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 PChome 同AC3360/80公開價NT$9,891，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900J7SBO/000001_1781799851.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900J7SBO",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "specs": [
       "寵物抗敏",
       "空氣品質偵測",
@@ -2177,13 +2177,13 @@
       "currency": "TWD",
       "amount": 7191,
       "converted": 7191,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 7191保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 PChome 同AC0921/84公開價NT$7,191，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAUFVA900JZR3M/000001_1785203322.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUFV-A900JZR3M",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "specs": [
       "CADR 250 m³/h；建議適用 10–12 坪",
       "NanoProtect HEPA 雙層過濾；可濾除小至 PM0.003 微粒 99.97%",
@@ -2496,9 +2496,9 @@
       "currency": "TWD",
       "amount": 3111,
       "converted": 3111,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 3111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-09 PChome 同HPA-100APTW公開價NT$3,111，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2506,7 +2506,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU00A77331975/000001_1747044686.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU00-A77331975",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "specs": [
       "適用坪數：約 4–8 坪；CADR 100 cfm（約 170 m³/h）",
       "True HEPA 濾網搭配活性碳前置濾網",

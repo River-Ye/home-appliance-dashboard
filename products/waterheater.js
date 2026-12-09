@@ -2784,7 +2784,7 @@
       "confidence": "2026-12-09 官方建議售價／定價，非通路現價",
       "basis": "official_suggested",
       "scope": "single_unit",
-      "note": "2026-12-09 Haier台灣原VH1 15加侖主區公開12800明示建議售價，只有外部通路入口、沒有本頁購買按鈕；保留official_suggested及建議售價標示，不採隱藏10520或轉稱通路現價。"
+      "note": "2026-12-09 下午重新覆核：Haier台灣原VH1 15加侖主區公開12800明示建議售價，只有外部通路入口、沒有本頁購買按鈕；保留official_suggested及建議售價標示，不採隱藏10520或轉稱通路現價。"
     },
     "installation": {
       "status": "excluded",
@@ -4966,7 +4966,7 @@
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-09 大金安DJNHP-200L完整一體機原主區目前價49000、原70000與主加入購物車，含送貨不含安裝，標準安裝6000及樓層吊運另計。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同Dajinan 大金安 DJNHP-200L／既有規格版本，主區公開TWD 49,000與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "excluded",

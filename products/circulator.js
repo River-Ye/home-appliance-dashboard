@@ -1852,7 +1852,7 @@
       "amount": 3690,
       "converted": 3690,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 IRIS台灣原PCF-CDP18TEC主價3690、原3990、庫存8、主加入購物車／立即購買啟用。 未扣個人券、點數或信用卡回饋。",
+      "note": "2026-12-09 下午重新核對原購買頁同IRIS OHYAMA PCF-CDP18TEC／既有規格版本，主區公開TWD 3,690與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
       "basis": "retailer_current"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/69ccee7a1cf502b0b21ecdd0/original.jpg?1775038073=&owner_id=6976e3a5a39620001e911a08",

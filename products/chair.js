@@ -2368,7 +2368,7 @@
       "converted": 7290,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PCPARTY原T36單寧藍完整椅主價7290，主ADD TO CART可用；600/800是另購組裝配送，不採其他鍵盤結構化資料或95折折價券。 未扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同iRocks T36／既有規格版本，主區公開TWD 7,290與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a3bb7831f653f80a5328a3b/original.jpg?1782298499=&owner_id=58463ef36170691735790100",
     "buyUrl": "https://www.pcparty.com.tw/en/products/i-rocks-i-rocks-t36",
@@ -2784,7 +2784,7 @@
       "converted": 9999,
       "basis": "retailer_current",
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 SIDIZ原T50二代黑色variant46548627980484、同源JSON SKU T51HLDA0KT-5F6ABK、999900分available=true；原頁選定黑色9999及主CTA啟用。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同SIDIZ T51HLDA0KT-5F6ABK／既有規格版本，主區公開TWD 9,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2878,7 +2878,7 @@
       "converted": 10999,
       "basis": "retailer_current",
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 SIDIZ原T50 AIR二代黑色variant46552049778884、同源JSON SKU T53HLDA0KT-5H6BBK、1099900分available=true；原頁選定黑色10999及主CTA啟用。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同SIDIZ T53HLDA0KT-5H6BBK／既有規格版本，主區公開TWD 10,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",

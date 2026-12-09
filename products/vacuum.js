@@ -20,7 +20,7 @@
       "amount": 21900,
       "converted": 21900,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 Jarvis原商品2922 V12 Detect Slim Fluffy SV46主區21900與新增到購物車，保留原灰色HEPA標準配件版。 未扣個人券、點數或信用卡回饋。",
+      "note": "2026-12-09 下午重新核對原購買頁同Dyson V12 Detect Slim Fluffy SV46／既有規格版本，主區公開TWD 21,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900JVQDR/000001_1775552057.jpg",
@@ -1287,7 +1287,7 @@
       "amount": 2912,
       "converted": 2912,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 正負零台灣XJC-Y011原主區2912、原4990，12/1–12/13單機活動與白色可選、粉色無庫存及主加入購物車，未採下方其他吸塵器或耗材。 未扣個人券、點數或信用卡回饋。",
+      "note": "2026-12-09 下午重新核對原購買頁同Plus Minus Zero XJC-Y011／既有規格版本，主區公開TWD 2,912與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900J8H81/000001_1757576197.jpg",
@@ -1580,7 +1580,7 @@
       "amount": 19900,
       "converted": 19900,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 Dyson台灣原PencilVac黑色492694-01主機特價19900、原21900、全新現貨熱銷中及主加入購物車；未採過期16999或配件1888。 未扣個人券、點數或信用卡回饋。",
+      "note": "2026-12-09 下午重新核對原購買頁同Dyson SV50／既有規格版本，主區公開TWD 19,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX00A900JPJ7H/000001_1777291832.jpg",
@@ -2259,9 +2259,9 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26390,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 Dreame原Aero Ultra Steam完整單機主區公開799.99USD；原頁Add to cart與同源當日JSON variant 55101389898071／SKU 011110AA000043 available=true同價互證。不採Aero+N20套組849.99或單獨清潔劑／配件。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。",
+      "converted": 26373,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午重新核對原購買頁同Dreame HHR32F／既有規格版本，主區公開USD 799.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。",
       "basis": "retailer_current"
     },
     "image": "https://m.media-amazon.com/images/I/61Yuy5vtWFL._AC_SL1500_.jpg",
@@ -2301,14 +2301,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22432,
+      "converted": 22417,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-08 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-09 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2466,7 +2466,7 @@
       "converted": 4199,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 石頭台灣H60原主機4199、庫存9、主CTA啟用；同源當日JSON SKU H10A3A419900分available=true，未採990寵物套組。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同Roborock H10A3A／既有規格版本，主區公開TWD 4,199與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://i2.momoshop.com.tw/1781023801/goodsimg/0014/440/294/14440294_R_m.webp",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-h60",
@@ -3238,7 +3238,7 @@
       "converted": 17111,
       "basis": "retailer_current",
       "confidence": "2026-12-09 同版本供貨條件已核對，金額保留先前參考價",
-      "note": "2026-12-09 原F25 Ultra Steam Gen2主標仍預購，主價17112，當日原頁預計1月下旬依訂單出貨，不能延用11月中交期；仍保留17111先前參考價，預購非現貨／史低，實際交期需向通路確認。"
+      "note": "2026-12-09 下午重新覆核：原F25 Ultra Steam Gen2主標仍預購，主價17112，當日原頁預計1月下旬依訂單出貨，不能延用11月中交期；仍保留17111先前參考價，預購非現貨／史低，實際交期需向通路確認。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/F25_Ultra_Steam_Gen_2_1_1200x1200.png?v=1790784065",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2",
@@ -3428,8 +3428,8 @@
       "currency": "TWD",
       "amount": 6612,
       "converted": 6612,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 6612保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 PChome 同F204公開價NT$6,612，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -3437,7 +3437,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAXAZA900KCKGP/000001_1787816254.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAXAZ-A900KCKGP",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "乾式無線直立／手持式，內建智慧塵量偵測與 LCD 顯示",
       "最高吸力 280 AW、最大真空壓力 27,000 Pa，依原廠測試條件",
@@ -3628,7 +3628,7 @@
       "converted": 11999,
       "basis": "retailer_current",
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 石頭台灣H60 Hub Plus原主區11999、主加入購物車；下單後預計7個工作天出貨，原廠一年保固，不扣首單500或LINE100優惠。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同Roborock H9A4A／既有規格版本，主區公開TWD 11,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",

@@ -2022,10 +2022,10 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40579,
+      "converted": 40571,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 EasyLock香港原V7 Max深空灰主區HKD9638與加入購物車；未採網站橫幅V5 Max4888或EL800VF6888，安裝地區限香港，台灣安裝需另確認。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。"
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午重新核對原購買頁同Lockin V7 Max／既有規格版本，主區公開HKD 9,638與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "installation": {
       "status": "included_basic",
@@ -2599,7 +2599,7 @@
       "converted": 9500,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 樂買同MI-510F主商品ML01-MI510F-10、9500、庫存6、主加入購物車／立即購買，含基本安裝與三年保固；未採配件藍牙模組4700或感應卡220。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同Milre MI-510F／既有規格版本，主區公開TWD 9,500與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjE3NDQ0L3Byb2R1Y3RzLzMzMzg5MDQwLzE2MTgxMTM5NTFfMzJjNTU0OGExZGVmODgyYmYxNmYuanBlZyJdLFsicCIsInRodW1iIiwiNjAweDYwMCJdXQ.jpeg?sha=e30c25f2ec7d6014",
     "buyUrl": "https://www.lovebuyigo.com.tw/products/milre-mi510f",
@@ -5153,7 +5153,7 @@
       "converted": 33180,
       "basis": "retailer_current",
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 飛利浦台灣總代理原曜石黑variant43280997449937主區33180、現貨陸續寄出中、主CTA啟用；同源當日JSON同variant3318000分available=true。完整DDL902-MFVP-11HWS對應沿用既有同一variant證據，不移轉其他型號。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同Philips DDL902-MFVP-11HWS／既有規格版本，主區公開TWD 33,180與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "included_basic",
@@ -5251,7 +5251,7 @@
       "converted": 17121,
       "basis": "retailer_current",
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 FIBRE台灣原FB70K主區17121與加入購物車可用，門厚／門向／深紅古選項存在，安裝總額先確認。初次同URL逾時，成功重試紀錄另存。 未扣個人券、信用卡、點數或套組折算。"
+      "note": "2026-12-09 下午重新核對原購買頁同FIBRE FB70K／既有規格版本，主區公開TWD 17,121與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",

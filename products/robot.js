@@ -1380,9 +1380,9 @@
     "price": {
       "currency": "EUR",
       "amount": 949,
-      "converted": 34017,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 Narwal德國原Flow2手動選黑色完整基站＋Standardpaket後主價949EUR，In den Warenkorb可用；同源JSON原URL固定variant52366680523028、SKU CP-ZD-A00254-00-00_DTC_N_DE_YX_260416、available=true同價，未轉用白色、緊湊基站或1／2年耗材套組。 未扣個人券、信用卡、點數或套組折算。未含國際運費、進口稅、電壓／插頭與台灣保固風險；海外當地可配送不代表台灣可送。",
+      "converted": 33980,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午重新核對原購買頁同Narwal Flow 2／既有規格版本，主區公開EUR 949與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。",
       "basis": "retailer_current"
     },
     "image": "https://de.narwal.com/cdn/shop/files/narwal-flow-2-saugroboter-mit-selbstreinigung-9224922_1200x1200.png?v=1781597108",
@@ -1478,9 +1478,9 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18199,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 Geekbuying同528438灰色Freo Z10 Ultra原頁明示Currently out of stock，其他站EUR539／599只是外連替代選項，不移轉為此頁USD現價。 本卡USD 551.69保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 18187,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午重新覆核：Geekbuying同528438灰色Freo Z10 Ultra原頁明示Currently out of stock，其他站EUR539／599只是外連替代選項，不移轉為此頁USD現價。 本卡USD 551.69保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
     "buyUrl": "https://www.geekbuying.com/item/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438.html",
@@ -2641,10 +2641,10 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18143,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-08 匯率換算",
+      "converted": 18131,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-09 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-09 原商品頁本輪HTTP 403，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 549.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "note": "2026-12-09 下午原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 549.99保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/RV2820ZE_01.jpg",
     "buyUrl": "https://www.sharkninja.com/shark-powerdetect-2-in-1-robot-vacuum-and-mop-with-nevertouch-pro-base/RV2820ZE.html",
@@ -2839,9 +2839,9 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13195,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-08 匯率換算",
-      "note": "2026-12-09 原商品頁本輪HTTP undefined，不由推薦區、其他商品、快取摘要或舊價推定當日現價。 本卡USD 399.99保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 13186,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-09 下午原購買頁重新嘗試仍為HTTP 429，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 399.99保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
     "buyUrl": "https://www.costco.com/p/-/roborock-qx-revo-robot-vacuum-and-mop-with-multifunctional-dock/4000233271",
@@ -2922,15 +2922,15 @@
     "name": "Xiaomi 掃拖機器人 6 Max",
     "price": {
       "currency": "TWD",
-      "amount": 20680,
-      "converted": 20680,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 20680保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 21999,
+      "converted": 21999,
+      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-09 Yahoo購物中心同6 Max公開價NT$21,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/5A801ABE6A-SP-22823743.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E5%B0%8F%E7%B1%B3-Xiaomi-%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-6-Max-%E5%AE%98%E6%96%B9%E6%97%97%E8%89%A6%E9%A4%A8-12134974.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "35,000Pa 吸力",
       "滾刷活水洗地、貼邊拖布與外擴邊刷",
@@ -4069,7 +4069,7 @@
       "converted": 9900,
       "basis": "retailer_current",
       "confidence": "2026-12-09 原來源404，保留先前參考價",
-      "note": "2026-12-09 全國電子原2153296回傳404且查無商品；日立官方仍有RV-X20DPA，不把通路失效推定為停產。本卡NT$9,900保留先前參考價，當日價格與供貨待原通路確認。"
+      "note": "2026-12-09 下午原購買頁重新嘗試仍為HTTP 404，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 9900保留先前參考價。"
     },
     "installation": {
       "status": "not_stated",
@@ -5427,7 +5427,7 @@
     "sourceKind": "not_found",
     "confidence": "not_found",
     "checkedAt": "2026-12-09",
-    "note": "2026-12-09 同SKU追蹤摘要最低NT$9,499，但本輪初始圖表無同額日期點；28個已存原日批次亦無同額完整公開單件價與供貨互證，保留找不到可靠史低。"
+    "note": "2026-12-09 同SKU追蹤摘要最低NT$9,499，但本輪初始圖表無同額日期點；29個已存原日批次亦無同額完整公開單件價與供貨互證，保留找不到可靠史低。"
   },
   "issueResearch": {
     "status": "no_common_issue",

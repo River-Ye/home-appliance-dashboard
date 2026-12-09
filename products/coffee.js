@@ -129,7 +129,7 @@
       "converted": 15900,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 飛利浦台灣原EP3326/94主區15900、加入購物車／立即購買可用，28900是原價；結帳優惠、LINE POINTS、贈品及個人券不另扣。 未扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同Philips EP3326/94／既有規格版本，主區公開TWD 15,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_ac10e200_8033_4a0d_a1b1306abcbc18f8?$pnglarge$",
     "buyUrl": "https://www.philips-da.com.tw/products/ep3326",
@@ -452,7 +452,7 @@
       "converted": 26556,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 全國電子同EP3347/84金色、商品貨號2149579主價26556、出貨3工作天與主加入購物車／直接購買，未採31900原價。 未扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同Philips EP3347/84／既有規格版本，主區公開TWD 26,556與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_635dc934_7995_4bd3_9be963f05e9b68b4?$pnglarge$",
     "buyUrl": "https://www.elifemall.com.tw/product/2149579",
@@ -561,7 +561,7 @@
       "converted": 36900,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 飛利浦台灣原星光銀EP5547/90主價36900、商品編號EP5547/90及主加入購物車／立即購買；咖啡豆與贈品不折現，未採耗材加購價。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同Philips EP5547/90／既有規格版本，主區公開TWD 36,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_8236e6d7_84b6_4a40_a27587047fae427e?$pnglarge$",
     "buyUrl": "https://www.philips-da.com.tw/products/ep554790",
@@ -670,7 +670,7 @@
       "converted": 23900,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 欣格原ECAM290.43.SB/29043主機商品編號ECAM29043SB、23900及主加入購物車／立即購買，12/1–12/16現折2000，未採290.84推薦機或配件。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同DeLonghi ECAM290.43.SB／既有規格版本，主區公開TWD 23,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900GX8R8/000007_1700470715.jpg",
     "buyUrl": "https://www.idelonghi.com.tw/ja/products/ecam29043",
@@ -2176,7 +2176,7 @@
       "converted": 25900,
       "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 欣格原EC9255M/9255主機商品編號EC9255MEX2、25900及主加入購物車／立即購買，12/1–12/16現折2000，未採拉花杯或除鈣劑。 未扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-09 下午重新核對原購買頁同DeLonghi EC9255M／既有規格版本，主區公開TWD 25,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://www.stilusa.com.tw/zh-TW/products/ec9255m",
