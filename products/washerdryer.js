@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 下午原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 20900保留先前參考價。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 20900保留先前參考價。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -757,9 +757,9 @@
       "currency": "TWD",
       "amount": 43900,
       "converted": 43900,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-09 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 43900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-10 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 43900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -1180,8 +1180,8 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1285,12 +1285,12 @@
       "currency": "TWD",
       "amount": 22410,
       "converted": 22410,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同NA-V120HDH公開價NT$22,410，未另扣個人券、點數與信用卡回饋。公開活動至2027-02-28T23:59:59+08:00。"
+      "note": "2026-12-10 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 22410保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h｜同型號新品",
+    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900AMJJK",
     "specs": [
       "洗烘衣機：Panasonic國際牌 12KG 變頻洗脫烘滾筒洗衣機 NA-V120HDH-G",
@@ -2029,13 +2029,13 @@
       "currency": "TWD",
       "amount": 31999,
       "converted": 31999,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-09 Costco好市多同EWW1243R7WC公開單品價NT$31,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "2026-12-10 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 31999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h7b/h3c/346620867051550.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-12-kg-9-kg-UltimateCare-700-Washer-Dryer-EWW1243R7WC/p/152411",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "洗/乾容量：12kg / 9kg",
       "滾筒洗脫烘",
@@ -2652,12 +2652,12 @@
       "currency": "TWD",
       "amount": 40410,
       "converted": 40410,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 PChome 同NA-SD10TB公開價NT$40,410，未另扣個人券、點數與信用卡回饋。公開活動至2027-02-28T23:59:59+08:00。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 40410保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900JXCDB",
     "specs": [
       "洗/乾容量：10.5kg / 6kg",
@@ -2759,9 +2759,9 @@
       "currency": "TWD",
       "amount": 85111,
       "converted": 85111,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-09 下午原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 85111保留先前參考價。"
+      "note": "2026-12-10 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 85111保留先前參考價。"
     },
     "channel": "tw",
     "buyLabel": "LG 台灣官方（預購／12月9日起出貨）（當日價格／供貨待確認）",
@@ -2868,13 +2868,13 @@
       "currency": "TWD",
       "amount": 59760,
       "converted": 59760,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同NA-V170RPH-K公開價NT$59,760，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-10 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 59760保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_2041/036/699/ECP0204103669957_1_20458150.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAIER-A900KLOGO",
-    "buyLabel": "PChome 24h 購物",
+    "buyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
     "installation": {
       "status": "included_basic",
       "note": "PChome 原頁明示標準安裝與符合廢四機範圍的舊機回收。約 3–7 個工作日內聯絡配送，偏遠及外島不送，特殊搬運與追加施工先確認。"
@@ -3161,11 +3161,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 67860,
-      "converted": 67860,
+      "amount": 64201,
+      "converted": 64201,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 下午重新核對原購買頁同Panasonic NA-LX128EL／既有規格版本，主區公開TWD 67,860與主要購買入口可用。myfone兩次原頁均為網路限定價67,860，沒有再扣登錄3,000、個人券、結帳優惠、點數或信用卡回饋。"
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-10 重新核對原購買頁同Panasonic NA-LX128EL／既有規格版本，主區公開TWD 64,201與主要購買入口可用。myfone兩次原頁均為網路限定價64,201，沒有再扣登錄3,000、個人券、結帳優惠、點數或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3275,8 +3275,8 @@
       "amount": 34900,
       "converted": 34900,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 34900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 34900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3966,8 +3966,8 @@
       "amount": 39900,
       "converted": 39900,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 下午重新核對原購買頁同CHIMEI WS-H139WD／既有規格版本，主區公開TWD 39,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-10 重新核對原購買頁同CHIMEI WS-H139WD／既有規格版本，主區公開TWD 39,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "buyUrl": "https://pxbox.es.pxmart.com.tw/product/997069",
     "buyLabel": "全聯全電商",

@@ -313,9 +313,9 @@
       "currency": "TWD",
       "amount": 3699,
       "converted": 3699,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-09 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 3699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-10 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 3699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900JKWXK/000001_1783555436.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE58U-V2-BE3600-%E9%9B%99%E9%A0%BB-Wi-Fi-7-%E5%8F%AF%E6%93%B4%E5%85%85%E5%BC%8F%E8%B7%AF%E7%94%B1%E5%99%A8-12005854.html",
@@ -412,8 +412,8 @@
       "currency": "TWD",
       "amount": 11999,
       "converted": 11999,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 11999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 11999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN08A900H851Z/000001_1782099268.jpg",
@@ -509,11 +509,11 @@
     "name": "BE17000 三頻 10G Wi-Fi 7 真 Mesh 路由器一入組",
     "price": {
       "currency": "TWD",
-      "amount": 8099,
-      "converted": 8099,
-      "confidence": "2026-11-17 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 7099,
+      "converted": 7099,
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DRAN08-A900JHOFL 原商品主區公開價 NT$8,099，購買按鈕可用，API Qty 20。會員券、點數與卡回饋未計入。"
+      "note": "2026-12-10 PChome 同Deco BE77公開價NT$7,099，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN08A900JHOFL/000001_1782099138.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN08-A900JHOFL",
@@ -710,8 +710,8 @@
       "currency": "TWD",
       "amount": 2990,
       "converted": 2990,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 2990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 2990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFL7A900IJMF6/000001_1744352670.jpg",
@@ -901,8 +901,8 @@
       "currency": "USD",
       "amount": 208,
       "converted": 6857,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
-      "note": "2026-12-09 下午重新核對原購買頁同UniFi U7 Pro／既有規格版本，主區公開USD 208與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。",
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-10 重新核對原購買頁同UniFi U7 Pro／既有規格版本，主區公開USD 208與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。",
       "basis": "retailer_current"
     },
     "image": "https://cdn.ecomm.ui.com/products/fa8dd4e4-36c8-4c79-a928-22c7bff2ce29/ab5bc8a4-6135-402e-a695-e3ea5e16d3e6.png",
@@ -983,9 +983,9 @@
       "currency": "USD",
       "amount": 175,
       "converted": 5769,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-09 下午重新核對原購買頁同UniFi U6 Pro／既有規格版本，主區公開USD 175與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-10 重新核對原購買頁同UniFi U6 Pro／既有規格版本，主區公開USD 175與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://cdn.ecomm.ui.com/products/8e88b222-7a55-4cf0-8677-ae9b6347fe84/e16aa122-b5e5-4ffb-9f1a-27ee14d9ab3d.png",
     "buyUrl": "https://store.ui.com/us/en/category/all-wifi/products/u6-pro",
@@ -1102,9 +1102,9 @@
       "currency": "USD",
       "amount": 109,
       "converted": 3593,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-09 下午重新核對原購買頁同UniFi U7 Lite／既有規格版本，主區公開USD 109與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-10 重新核對原購買頁同UniFi U7 Lite／既有規格版本，主區公開USD 109與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://cdn.ecomm.ui.com/products/253cc208-4b09-4b2e-9d1a-7aa1e8f93507/49241c96-878f-4e40-8541-c2e89c1c5e6e.png",
     "buyUrl": "https://store.ui.com/us/en/category/all-wifi/products/u7-lite",
@@ -1288,8 +1288,8 @@
       "currency": "TWD",
       "amount": 21112,
       "converted": 21112,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 21112保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 21112保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJRA900JB5QX/000001_1759459286.jpg",
@@ -1388,8 +1388,8 @@
       "currency": "TWD",
       "amount": 19111,
       "converted": 19111,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJRA900JB5RW/000001_1759459789.jpg",
@@ -1488,8 +1488,8 @@
       "currency": "TWD",
       "amount": 9912,
       "converted": 9912,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 9912保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 9912保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJRA900JB6BU/000001_1759470005.jpg",
@@ -1590,7 +1590,7 @@
       "converted": 4681,
       "confidence": "2026-12-09 同版本供貨條件已核對，金額保留先前參考價；ExchangeRate-API 2026-12-09 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-09 下午重新覆核：原美國U6+主區明示Sold out Dec1、Expected Restock Dec23且沒有Add to Cart；US$142保留先前參考價，12/23不是保證交期。未含國際運費、進口稅、電壓／插頭與台灣保固風險。"
+      "note": "2026-12-10 重新覆核：原美國U6+主區明示Sold out Dec1、Expected Restock Dec23且沒有Add to Cart；US$142保留先前參考價，12/23不是保證交期。未含國際運費、進口稅、電壓／插頭與台灣保固風險。"
     },
     "image": "https://cdn.ecomm.ui.com/products/6d5c6141-e2e9-416a-b789-53e59416bb1a/853bc73b-f65b-4e59-a171-75c9a4a4615e.png",
     "buyUrl": "https://store.ui.com/us/en/category/all-wifi/products/u6-plus",
@@ -1694,8 +1694,8 @@
       "currency": "USD",
       "amount": 307,
       "converted": 10121,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
-      "note": "2026-12-09 下午重新核對原購買頁同UniFi U7 Pro Max／既有規格版本，主區公開USD 307與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。",
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "note": "2026-12-10 重新核對原購買頁同UniFi U7 Pro Max／既有規格版本，主區公開USD 307與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。",
       "basis": "retailer_current"
     },
     "image": "https://cdn.ecomm.ui.com/products/350070a0-ae43-431b-b052-8e849c3b0a75/bad94693-bc54-4ab4-b060-9b972401941c.png",
@@ -1791,13 +1791,13 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-09 Yahoo購物中心同RT-BE82U公開價NT$4,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-10 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900IV4B6/000001_1783556530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品",
+    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE6500 雙頻",
@@ -1890,8 +1890,8 @@
       "currency": "TWD",
       "amount": 5999,
       "converted": 5999,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJBA900I4F5A/000001_1780372394.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJB-A900I4F5A",
@@ -2087,8 +2087,8 @@
       "currency": "TWD",
       "amount": 5490,
       "converted": 5490,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAF02A900I473A/000001_1732699929.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAF02-A900I473A",
@@ -2284,8 +2284,8 @@
       "currency": "TWD",
       "amount": 2299,
       "converted": 2299,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 2299保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 2299保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DYANAIA900HNEUP/000001_1730700224.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DYANAI-A900HNEUP",
@@ -2368,9 +2368,9 @@
       "currency": "TWD",
       "amount": 2299,
       "converted": 2299,
-      "confidence": "PChome 2026-11-12 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-12 PChome 原 SKU 公開價 NT$2299，API Qty 20；個人券、點數、信用卡回饋及配送安裝費另計。"
+      "note": "2026-12-10 PChome 同Archer BE220公開價NT$2,299，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLVA900K13CR/000001_1779257487.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN09-A900IK1F1",
@@ -2566,8 +2566,8 @@
       "currency": "TWD",
       "amount": 1990,
       "converted": 1990,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJDA900JJ4D4/000001_1765268990.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJD-A900JJ4D4",
@@ -2664,8 +2664,8 @@
       "currency": "TWD",
       "amount": 2599,
       "converted": 2599,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 2599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 2599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ6A900JFC98/000001_1782210759.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ6-A900JFC98",
@@ -2861,8 +2861,8 @@
       "currency": "TWD",
       "amount": 10990,
       "converted": 10990,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 10990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 10990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFE5A900JUA8C/000001_1774227439.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8Linksys-MX5502-AH-AX5400-Velop-Mesh-WiFi-6%E9%9B%99%E9%A0%BB%E7%B6%B2-12019533.html",
@@ -2960,8 +2960,8 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4VA900JIQU0/000001_1764896894.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4V-A900JIQU0",
@@ -3143,9 +3143,9 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 12999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 12999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN5BA900HQT2A/000001_1780372414.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN5B-A900HQT2A",
@@ -3231,11 +3231,11 @@
     "name": "BE24000 四頻 10G Wi-Fi 7 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 16999,
-      "converted": 16999,
-      "confidence": "2026-11-14 核對原商品公開價及同型供貨條件",
+      "amount": 15787,
+      "converted": 15787,
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome 原商品主區及 SKU DRAN5B-A900HF2LS 公開價格 NT$16,999。API Qty 14，以通路配送、安裝條件為準。"
+      "note": "2026-12-10 PChome 同Archer BE900公開價NT$15,787，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN5BA900HF2LS/000001_1782099036.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN5B-A900HF2LS",
@@ -3269,16 +3269,16 @@
     "releaseDate": "2023-04-17",
     "historicalLow": {
       "status": "found",
-      "amount": 16111,
+      "amount": 15787,
       "currency": "TWD",
-      "converted": 16111,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAN5B-A900HF2LS",
-      "sourceTitle": "Lowcast 比價趨勢：PChome TP-Link Archer BE900 Wi-Fi 7 BE24000四頻16串流 雙10G路由器 wifi分享器 EasyMesh 支援MOD VPN",
-      "evidenceSnippet": "Lowcast 同一刊登 DRAN5B-A900HF2LS 於 2026-11-13 收盤價為 NT$16,111。當日 PChome 同 SKU 公開價格同值，API Qty 14。",
-      "sourceKind": "price_history",
+      "converted": 15787,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN5B-A900HF2LS",
+      "sourceTitle": "TP-Link Archer BE900 原商品頁",
+      "evidenceSnippet": "2026-12-10 原商品主標題：Archer BE900 Wi-Fi 7 BE24000四頻16串流 雙10G路由器 wifi分享器 EasyMesh 支援MOD VPN；PChome DRAN5B-A900HF2LS 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 7；採公開價 NT$15,787。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-16",
-      "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-10",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3338,8 +3338,8 @@
       "currency": "TWD",
       "amount": 7777,
       "converted": 7777,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 7777保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 7777保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJAA900IFBVA/000001_1780997121.jpg",
@@ -3735,8 +3735,8 @@
       "currency": "TWD",
       "amount": 1349,
       "converted": 1349,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1349保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1349保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DYANAIA900HNETW/000001_1730700267.jpg",
@@ -3917,8 +3917,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 7990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 7990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAG6JA900AUW3D/000001_1626400932.jpg",
@@ -4016,8 +4016,8 @@
       "currency": "TWD",
       "amount": 1720,
       "converted": 1720,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1720保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1720保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ8A900JX7UY/000001_1776333176.jpg",
@@ -4507,13 +4507,13 @@
       "currency": "TWD",
       "amount": 2199,
       "converted": 2199,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 Costco好市多同Deco X55公開單品價NT$2,199（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 2199保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h66/hc1/98612373651486.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/TP-Link-AX3000-Mesh-Wi-Fi-6-System-Deco-X55/p/134457",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 6 / AX3000",
       "Deco Mesh",
@@ -4607,13 +4607,13 @@
       "currency": "TWD",
       "amount": 2149,
       "converted": 2149,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 Costco好市多同Archer BE3600公開單品價NT$2,149（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 2149保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h75/h55/366793139191838.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/TP-Link-BE3600-Dual-Band-Wi-Fi-7-Router-Archer-BE3600/p/154268",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7 / BE3600",
       "雙頻",
@@ -4706,10 +4706,10 @@
     "name": "BE9300 三頻 Wi-Fi 7 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 5999,
-      "converted": 5999,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 原Costco Archer BE550刊登無法呈現，改用PChome同台灣Archer BE550 BE9300三頻單機新品DRAN5B-A900H2KB5，原主區公開NT$5,999、同PID API網路價5,999/Low空值/Qty20與主購買動作互證；未採其他型號、套組、加購品、會員券、信用卡或點數。台灣原廠3年保固。",
+      "amount": 5499,
+      "converted": 5499,
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-10 PChome 同Archer BE550公開價NT$5,499，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h31/h45/366793143058462.jpg",
@@ -4800,13 +4800,13 @@
       "currency": "TWD",
       "amount": 27990,
       "converted": 27990,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-09 Yahoo購物中心同ROG Rapture GT-BE19000AI公開價NT$27,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-10 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 27990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/FF5DB299-9708-4259-ABF9-167FDC7166BD",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品",
+    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7 / BE19000 三頻（2.4GHz 1376Mbps＋5GHz 5764Mbps＋6GHz 11529Mbps）",
       "運算：2.6GHz 四核心主處理器、4GB RAM／32GB Flash；獨立 AI 核心另有 4GB RAM／32GB Flash",
@@ -4907,11 +4907,11 @@
     "name": "BE9700 三頻 Wi-Fi 7 10G 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 6999,
-      "converted": 6999,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 6499,
+      "converted": 6499,
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同Archer BE600公開價NT$6,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-10 PChome 同Archer BE600公開價NT$6,499，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFKPA900JM7MV/000001_1782098969.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFKP-A900JM7MV",
@@ -5215,8 +5215,8 @@
       "amount": 8484,
       "converted": 8484,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 下午重新核對原購買頁同Ubiquiti U7 Pro XG／既有規格版本，主區公開TWD 8,484與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-10 重新核對原購買頁同Ubiquiti U7 Pro XG／既有規格版本，主區公開TWD 8,484與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://cdn.ecomm.ui.com/products/a433b9e5-4dd1-4784-adf8-9d12bcba4c87/45a6a9f0-1596-46f3-bebd-9f98c0dfde21.png",
     "buyUrl": "https://tw.store.ui.com/tw/zh-tw/products/u7-pro-xg?variant=u7-pro-xg-b",
@@ -5441,8 +5441,8 @@
       "amount": 12782,
       "converted": 12782,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 下午重新核對原購買頁同Ubiquiti U7 Pro XGS／既有規格版本，主區公開TWD 12,782與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-10 重新核對原購買頁同Ubiquiti U7 Pro XGS／既有規格版本，主區公開TWD 12,782與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://cdn.ecomm.ui.com/products/1604d78c-6e51-4fe8-a8e5-0110cc332ba0/9ab19ab5-f76f-4d66-b91f-b31062fae149.png",
     "buyUrl": "https://tw.store.ui.com/tw/en/category/wifi-flagship/products/u7-pro-xgs",
@@ -5556,8 +5556,8 @@
       "amount": 4999,
       "converted": 4999,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 Yahoo購物中心同M95公開價NT$4,999，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 4999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -5565,7 +5565,7 @@
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/0ABC7069C0-SP-22643432.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/D-Link%E5%8F%8B%E8%A8%8A-M95-BE9500-Wi-Fi-7-MESH%E7%84%A1%E7%B7%9A%E8%B7%AF%E7%94%B1%E5%99%A8-12093613.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7：BE9500三頻2.4/5/6GHz，支援320MHz與MLO",
       "Mesh：支援AQUILA PRO AI Mesh，另購相容設備可擴充；相容範圍依官方清單",

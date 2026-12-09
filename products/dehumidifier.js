@@ -409,8 +409,8 @@
       "currency": "TWD",
       "amount": 5690,
       "converted": 5690,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ34A900HD2SP/000001_1767074559.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ34-A900HD2SP",
@@ -800,9 +800,9 @@
       "currency": "TWD",
       "amount": 8125,
       "converted": 8125,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同F-Y18PN公開價NT$8,125，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-10 PChome 同F-Y18PN公開價NT$8,125，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-10T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ00A900JB38A/000001_1776329911.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
@@ -1094,8 +1094,8 @@
       "currency": "TWD",
       "amount": 15500,
       "converted": 15500,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900JBQP2/000001_1759892926.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4Y-A900JBQP2",
@@ -1387,8 +1387,8 @@
       "currency": "TWD",
       "amount": 3790,
       "converted": 3790,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900I7NSN/000001_1767929673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900I7NSN",
@@ -2591,8 +2591,8 @@
       "amount": 12999,
       "converted": 12999,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 Costco好市多同WDEE123HTW公開單品價NT$12,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 12999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2600,7 +2600,7 @@
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hca/h21/434451464323102.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Whirlpool-12-L-Air-Purifier-Dehumidifier-WDEE123HTW/p/158446",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "除濕能力：12L／日（27°C、RH60%）；原廠除濕適用15坪，實際依濕度與空間條件調整",
       "空氣清淨：可單獨運轉；HEPA等多重過濾與負離子；CASR 1.89cmm，原廠清淨適用3坪",
@@ -2887,9 +2887,9 @@
       "currency": "TWD",
       "amount": 9628,
       "converted": 9628,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同F-YV20QBH公開價NT$9,628，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-10 PChome 同F-YV20QBH公開價NT$9,628，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-10T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -2938,8 +2938,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-09",
-      "note": "2026-12-09 同SKU追蹤最低NT$9,396，初始圖表有11/11及12/02日期點；但29個已存原日批次無相同金額的完整供貨／公開單件價互證，不以圖表單獨建立史低。"
+      "checkedAt": "2026-12-10",
+      "note": "2026-12-10 同SKU追蹤最低NT$9,396，初始圖表有11/11及12/02日期點；但30個已存原日批次無相同金額的完整供貨／公開單件價互證，不以圖表單獨建立史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2988,8 +2988,8 @@
       "currency": "TWD",
       "amount": 12540,
       "converted": 12540,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 下午重新核對原購買頁同SANLUX SDH-V160N／既有規格版本，主區公開TWD 12,540與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-10 重新核對原購買頁同SANLUX SDH-V160N／既有規格版本，主區公開TWD 12,540與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "excluded",

@@ -274,8 +274,9 @@
       "currency": "TWD",
       "amount": 699,
       "converted": 699,
-      "confidence": "PChome 24h 2026-08-24 exact-model 台灣原廠保固新品公開價",
-      "basis": "retailer_current"
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-10 PChome 同TL-SG108公開價NT$699，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -400,8 +401,9 @@
       "currency": "TWD",
       "amount": 659,
       "converted": 659,
-      "confidence": "PChome 2026-10-19 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "basis": "retailer_current"
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-10 PChome 同LS108G公開價NT$659，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -1445,10 +1447,11 @@
     "type": "1g",
     "price": {
       "currency": "TWD",
-      "amount": 2999,
-      "converted": 2999,
-      "confidence": "PChome 24h 2026-08-24 exact-model 台灣原廠 5 年保固新品公開價",
-      "basis": "retailer_current"
+      "amount": 2787,
+      "converted": 2787,
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-10 PChome 同ES208G公開價NT$2,787，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -1516,16 +1519,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 2999,
+      "amount": 2787,
       "currency": "TWD",
-      "converted": 2999,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAN3C-A900JMZD8",
-      "sourceTitle": "Lowcast 比價趨勢：PChome TP-Link ES208G Omada 8埠 Gigabit 簡易管理型 乙太網路金屬交換器 隨插即用 交換器 swtich Hub MOD",
-      "evidenceSnippet": "Lowcast 同刊登 DRAN3C-A900JMZD8 逐日價格於 2026-11-14 收在 NT$2,999。同日 PChome 同 SKU 原商品公開價格相同，API Qty 3。",
-      "sourceKind": "price_history",
+      "converted": 2787,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN3C-A900JMZD8",
+      "sourceTitle": "TP-Link ES208G 原商品頁",
+      "evidenceSnippet": "2026-12-10 原商品主標題：ES208G Omada 8埠 Gigabit 簡易管理型 乙太網路金屬交換器 隨插即用 交換器 swtich Hub MOD；PChome DRAN3C-A900JMZD8 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 3；採公開價 NT$2,787。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-10",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1960,11 +1963,11 @@
     "type": "2_5g",
     "price": {
       "currency": "TWD",
-      "amount": 13999,
-      "converted": 13999,
-      "confidence": "2026-11-14 核對原商品公開價及同型供貨條件",
+      "amount": 12787,
+      "converted": 12787,
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome 原商品主區及 SKU DRAN4X-A900JA0J0 公開價格 NT$13,999。API Qty 2，以通路配送、安裝條件為準。"
+      "note": "2026-12-10 PChome 同SG3210X-M2公開價NT$12,787，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -2226,9 +2229,9 @@
       "currency": "TWD",
       "amount": 53760,
       "converted": 53760,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 下午重新核對原購買頁同NETGEAR XS508TM／既有規格版本，主區公開TWD 53,760與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-10 重新核對原購買頁同NETGEAR XS508TM／既有規格版本，主區公開TWD 53,760與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "excluded",

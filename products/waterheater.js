@@ -2784,7 +2784,7 @@
       "confidence": "2026-12-09 官方建議售價／定價，非通路現價",
       "basis": "official_suggested",
       "scope": "single_unit",
-      "note": "2026-12-09 下午重新覆核：Haier台灣原VH1 15加侖主區公開12800明示建議售價，只有外部通路入口、沒有本頁購買按鈕；保留official_suggested及建議售價標示，不採隱藏10520或轉稱通路現價。"
+      "note": "2026-12-10 重新覆核：Haier台灣原VH1 15加侖主區公開12800明示建議售價，只有外部通路入口、沒有本頁購買按鈕；保留建議售價標示，不採隱藏10520或轉稱通路現價。"
     },
     "installation": {
       "status": "excluded",
@@ -3702,10 +3702,10 @@
       "currency": "TWD",
       "amount": 58294,
       "converted": 58294,
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-09 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 58294保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-10 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 58294保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -4963,10 +4963,10 @@
       "currency": "TWD",
       "amount": 49000,
       "converted": 49000,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-09 下午重新核對原購買頁同Dajinan 大金安 DJNHP-200L／既有規格版本，主區公開TWD 49,000與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-10 重新核對原購買頁同Dajinan 大金安 DJNHP-200L／既有規格版本，主區公開TWD 49,000與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "excluded",
@@ -5195,8 +5195,8 @@
       "converted": 18990,
       "basis": "retailer_current",
       "scope": "single_unit",
-      "confidence": "2026-12-09 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-09 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 18990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-10 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 18990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "included_basic",
