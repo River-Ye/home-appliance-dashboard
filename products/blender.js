@@ -404,10 +404,10 @@
     "price": {
       "currency": "USD",
       "amount": 99.99,
-      "converted": 3296,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-09 匯率換算",
+      "converted": 3303,
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-10 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-10 重新核對原購買頁同Ninja BN701／既有規格版本，主區公開USD 99.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-11 重新核對原購買頁同Ninja BN701／既有規格版本，主區公開USD 99.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://ak1.ostkcdn.com/images/products/is/images/direct/d1c25153baa2aa99eae7831be826d2a51d87c485/Ninja-BN701-Professional-Plus-Blender-with-Auto-iQ.jpg",
     "buyUrl": "https://www.abt.com/Ninja-Professional-Plus-Blender-with-Auto-iQ-in-Gray-BN701/p/230106.html",
@@ -442,14 +442,14 @@
       "status": "found",
       "amount": 79.99,
       "currency": "USD",
-      "converted": 2637,
+      "converted": 2642,
       "sourceUrl": "https://deal.ai/p/ninja-bn701-professional-plus-blender-6aef3cebb87d9ffb97235f94",
       "sourceTitle": "Deal.ai – Ninja BN701 Professional Plus Blender price history (Abt Electronics)",
       "evidenceSnippet": "Deal.ai 的 BN701 72 oz 逐店紀錄於 2026-11-15 20:34 UTC 擷取 Abt Electronics 新品有貨 US$79.99。Abt 美國原商品頁同型 BN701、UPC 622356561884，11/18 仍為公開售價 US$79.99（原廠即時折讓至 11/21）。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-09 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-10 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -892,8 +892,8 @@
       "currency": "TWD",
       "amount": 49500,
       "converted": 49500,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 49500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 49500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY0HA9009QNF5/000001_1782873831.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY0H-A9009QNF5",
@@ -989,8 +989,8 @@
       "currency": "TWD",
       "amount": 28200,
       "converted": 28200,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 28200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 28200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/QBAO0GA900A6DWK/000001_1782719457.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAO0G-A900A6DWK",
@@ -1129,8 +1129,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-10",
-      "note": "2026-12-10 同SKU記錄最低NT$24,120；11/21–22原日公開價與出貨可證，但11/23–30另有單件公開NT$22,780未入圖表。較高追蹤低點不作史低。"
+      "checkedAt": "2026-12-11",
+      "note": "2026-12-11 同SKU記錄最低NT$24,120；11/21–22原日公開價與出貨可證，但11/23–30另有單件公開NT$22,780未入圖表。較高追蹤低點不作史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1378,8 +1378,8 @@
       "currency": "TWD",
       "amount": 3793,
       "converted": 3793,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 3793保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 3793保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900J7NYF/000001_1757141350.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY4Y-A900J7NYF",
@@ -1765,10 +1765,10 @@
     "name": "多功能變頻輕音冷熱調理機",
     "price": {
       "currency": "TWD",
-      "amount": 8990,
-      "converted": 8990,
-      "confidence": "2026-11-24 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-24 PChome 同L18M-Y6G公開價NT$8,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 8091,
+      "converted": 8091,
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-11 PChome 同L18M-Y6G公開價NT$8,091，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900I3ILD/000001_1783328441.jpg",
@@ -1863,11 +1863,11 @@
     "name": "多功能營養調理機",
     "price": {
       "currency": "TWD",
-      "amount": 3099,
-      "converted": 3099,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 2959,
+      "converted": 2959,
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同SMM55公開價NT$3,099，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-11 PChome 同SMM55公開價NT$2,959，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYGBA900IW311/000001_1767836506.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYGB-A900IW311",
@@ -1963,8 +1963,8 @@
       "currency": "TWD",
       "amount": 1899,
       "converted": 1899,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYFGA900IXDP8/000001_1749698286.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",
@@ -2062,9 +2062,9 @@
       "currency": "TWD",
       "amount": 1999,
       "converted": 1999,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 1999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 1999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hcd/he8/292858303643678.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/TECO-Blender-With-Variable-Speeds-XYFYS007W/p/149225",
@@ -2160,8 +2160,8 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-10 重新核對原購買頁同Ninja TB401TW／既有規格版本，主區公開TWD 9,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-11 重新核對原購買頁同Ninja TB401TW／既有規格版本，主區公開TWD 9,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/he0/hb8/400499548815390.jpg",
@@ -2259,13 +2259,13 @@
       "currency": "TWD",
       "amount": 15999,
       "converted": 15999,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 Costco好市多同E310公開單品價NT$15,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 15999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h26/h56/489268492075038.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Vitamix-Blender-E310-Black/p/162761",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "1.4L 容杯",
       "1200W",

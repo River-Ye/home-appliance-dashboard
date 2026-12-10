@@ -127,9 +127,9 @@
       "currency": "TWD",
       "amount": 15900,
       "converted": 15900,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-10 重新核對原購買頁同Philips EP3326/94／既有規格版本，主區公開TWD 15,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-11 重新核對原購買頁同Philips EP3326/94／既有規格版本，主區公開TWD 15,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_ac10e200_8033_4a0d_a1b1306abcbc18f8?$pnglarge$",
     "buyUrl": "https://www.philips-da.com.tw/products/ep3326",
@@ -450,9 +450,9 @@
       "currency": "TWD",
       "amount": 26556,
       "converted": 26556,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-10 重新核對原購買頁同Philips EP3347/84／既有規格版本，主區公開TWD 26,556與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-11 重新核對原購買頁同Philips EP3347/84／既有規格版本，主區公開TWD 26,556與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_635dc934_7995_4bd3_9be963f05e9b68b4?$pnglarge$",
     "buyUrl": "https://www.elifemall.com.tw/product/2149579",
@@ -559,9 +559,9 @@
       "currency": "TWD",
       "amount": 36900,
       "converted": 36900,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-10 重新核對原購買頁同Philips EP5547/90／既有規格版本，主區公開TWD 36,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-11 重新核對原購買頁同Philips EP5547/90／既有規格版本，主區公開TWD 36,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_8236e6d7_84b6_4a40_a27587047fae427e?$pnglarge$",
     "buyUrl": "https://www.philips-da.com.tw/products/ep554790",
@@ -668,9 +668,9 @@
       "currency": "TWD",
       "amount": 23900,
       "converted": 23900,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-10 重新核對原購買頁同DeLonghi ECAM290.43.SB／既有規格版本，主區公開TWD 23,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-11 重新核對原購買頁同DeLonghi ECAM290.43.SB／既有規格版本，主區公開TWD 23,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900GX8R8/000007_1700470715.jpg",
     "buyUrl": "https://www.idelonghi.com.tw/ja/products/ecam29043",
@@ -777,8 +777,8 @@
       "currency": "TWD",
       "amount": 30900,
       "converted": 30900,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 30900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 30900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT03A900J0QWV/000001_1779441345.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900J0QWV",
@@ -992,8 +992,8 @@
       "currency": "TWD",
       "amount": 63800,
       "converted": 63800,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 63800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 63800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT3GA900JFELW/000001_1762414552.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT3G-A900JFELW",
@@ -1415,8 +1415,8 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/69fb8a2ae4-Gd-11322933.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Philips-%E9%A3%9B%E5%88%A9%E6%B5%A6-Saeco%E5%8D%8A%E8%87%AA%E5%8B%95%E7%BE%A9%E5%BC%8F%E5%92%96%E5%95%A1%E6%A9%9F-EMS5110-02-11322933.html",
@@ -1848,8 +1848,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC4WA900H8QLE/000001_1786352320.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC4W-A900H8QLE",
@@ -2065,8 +2065,8 @@
       "currency": "TWD",
       "amount": 6565,
       "converted": 6565,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 6565保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 6565保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT09A900IXUVD/000001_1769478978.jpg",
@@ -2174,13 +2174,13 @@
       "currency": "TWD",
       "amount": 25900,
       "converted": 25900,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-11 原通路同款缺貨，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 重新核對原購買頁同DeLonghi EC9255M／既有規格版本，主區公開TWD 25,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-11 欣格家居原EC9255M／EC9255MEX2主區NT$25,900明示已售完、貨到通知；不將無法下單的刊登價當可購現價。 本卡TWD 25,900保留為先前參考價，實際補貨請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://www.stilusa.com.tw/zh-TW/products/ec9255m",
-    "buyLabel": "De'Longhi 台灣總代理官方商城",
+    "buyLabel": "欣格家居（已售完／到貨通知）",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",
@@ -2711,11 +2711,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 22900,
-    "converted": 22900,
+    "amount": 21755,
+    "converted": 21755,
     "basis": "retailer_current",
-    "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-10 Yahoo購物中心同NC-EA802公開價NT$22,900，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-11 Yahoo購物中心同NC-EA802公開價NT$21,755，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T02:59:59+08:00。"
   },
   "installation": {
     "status": "not_stated",

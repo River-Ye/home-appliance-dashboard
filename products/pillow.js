@@ -993,5 +993,50 @@
     });
   }
 
+  {
+    const product = products.find(({ id }) => id === "pillow-tempur-symphony-medium");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 8880,
+        "converted": 8880,
+        "basis": "retailer_current",
+        "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-11 重新核對原購買頁同TEMPUR TPILSYMM／既有規格版本，主區公開TWD 8,880與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      },
+      "buyLabel": "TEMPUR 台灣官方商城（MEDIUM）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-3m-mz600");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2690,
+        "converted": 2690,
+        "basis": "retailer_current",
+        "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-11 公開優惠的期限與單件適用條件無法完整互證。 本卡TWD 2690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      },
+      "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-emma-black-diamond");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 3199,
+        "converted": 3199,
+        "basis": "retailer_current",
+        "confidence": "2026-12-09 同版本供貨條件已核對，金額保留先前參考價",
+        "note": "2026-12-11 重新覆核：原主商品仍為40×70cm數量2、雙入總價5599；2799.5只是雙入平均，非單入可買價。保留單顆3199先前參考價，單入價格與供貨待確認。"
+      },
+      "buyLabel": "Emma 台灣官方（原頁雙入，單入價待確認）"
+    });
+  }
+
   dashboard.registerProducts("pillow", products);
 })();

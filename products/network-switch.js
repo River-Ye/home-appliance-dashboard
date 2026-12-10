@@ -655,9 +655,9 @@
       "currency": "TWD",
       "amount": 699,
       "converted": 699,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同DGS-108公開價NT$699，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-11 PChome 同DGS-108公開價NT$699，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -782,9 +782,9 @@
       "currency": "TWD",
       "amount": 1999,
       "converted": 1999,
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-06 PChome 同TL-SG108-M2公開價NT$1,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-11 PChome 同TL-SG108-M2公開價NT$1,999，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -2229,9 +2229,9 @@
       "currency": "TWD",
       "amount": 53760,
       "converted": 53760,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-10 重新核對原購買頁同NETGEAR XS508TM／既有規格版本，主區公開TWD 53,760與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-11 重新核對原購買頁同NETGEAR XS508TM／既有規格版本，主區公開TWD 53,760與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "excluded",

@@ -19,9 +19,9 @@
       "currency": "TWD",
       "amount": 5412,
       "converted": 5412,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 5412保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 5412保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3EA900AU9PA/000001_1782107657.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900AU9PA",
@@ -113,9 +113,9 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 9490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 9490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I5SSZ/000001_1780654673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I5SSZ",
@@ -156,8 +156,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-10",
-      "note": "2026-12-10 同SKU記錄最低NT$9,490且12/04下午原頁可證；但12/03及12/04早晨原頁另有公開單件88折NT$8,791、API庫存4與倉庫24小時配送，追蹤器漏收更低公開價，不以NT$9,490建立第一史低。"
+      "checkedAt": "2026-12-11",
+      "note": "2026-12-11 同SKU記錄最低NT$9,490且12/04下午原頁可證；但12/03及12/04早晨原頁另有公開單件88折NT$8,791、API庫存4與倉庫24小時配送，追蹤器漏收更低公開價，不以NT$9,490建立第一史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -410,8 +410,8 @@
       "currency": "TWD",
       "amount": 29800,
       "converted": 29800,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 29800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 29800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3EA900I6ITM/000001_1782876939.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900I6ITM",
@@ -507,9 +507,9 @@
       "currency": "TWD",
       "amount": 24990,
       "converted": 24990,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 24990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 24990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900IJCAP/000001_1780654528.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900IJCAP",
@@ -605,9 +605,9 @@
       "currency": "TWD",
       "amount": 17591,
       "converted": 17591,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 17591保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 17591保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900J9KNK/000001_1780654611.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J9KNK",
@@ -703,9 +703,9 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I7DJ1/000001_1780654701.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DJ1",
@@ -801,9 +801,9 @@
       "currency": "TWD",
       "amount": 7490,
       "converted": 7490,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 7490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 7490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I7DN1/000001_1780654653.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DN1",
@@ -844,8 +844,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-10",
-      "note": "2026-12-10 同SKU記錄最低NT$7,490且12/04下午原頁可證；但12/03及12/04早晨原頁另有公開單件88折NT$7,031、API庫存2與倉庫24小時配送，追蹤器漏收更低公開價，不以NT$7,490建立第一史低。"
+      "checkedAt": "2026-12-11",
+      "note": "2026-12-11 同SKU記錄最低NT$7,490且12/04下午原頁可證；但12/03及12/04早晨原頁另有公開單件88折NT$7,031、API庫存2與倉庫24小時配送，追蹤器漏收更低公開價，不以NT$7,490建立第一史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -899,9 +899,9 @@
       "currency": "TWD",
       "amount": 16490,
       "converted": 16490,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 16490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 16490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900J40NE/000001_1780654570.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J40NE",
@@ -1093,8 +1093,8 @@
       "currency": "TWD",
       "amount": 24900,
       "converted": 24900,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-10 重新核對原購買頁同Dyson HP12／既有規格版本，主區公開TWD 24,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-11 重新核對原購買頁同Dyson HP12／既有規格版本，主區公開TWD 24,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900I7ORK/000001_1782810487.jpg",
@@ -1289,8 +1289,8 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 20900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 20900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900HTKRG/000001_1767758629.jpg",
@@ -1583,8 +1583,8 @@
       "currency": "TWD",
       "amount": 11990,
       "converted": 11990,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 11990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 11990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU5EA900JYG87/000001_1782872232.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU5E-A900JYG87",
@@ -1678,10 +1678,10 @@
     "name": "10坪圓嘟嘟空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 5422,
-      "converted": 5422,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 Yahoo購物中心同FU-J41T-W公開價NT$5,422，未另扣個人券、點數與信用卡回饋。",
+      "amount": 5791,
+      "converted": 5791,
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-11 Yahoo購物中心同FU-J41T-W公開價NT$5,791，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU6TA900IVWE0/000001_1748922662.jpg",
@@ -1876,9 +1876,9 @@
       "currency": "TWD",
       "amount": 6512,
       "converted": 6512,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 6512保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 6512保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0BA900GI0Q1/000001_1763349087.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU0B-A900GI0Q1",
@@ -1974,9 +1974,9 @@
       "currency": "TWD",
       "amount": 19999,
       "converted": 19999,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 19999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 19999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h75/382511683305502.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Air-Purifiers-Filters-Accessories/Dyson-Purifier-BigQuiet-BP02-Filter-X-3-Pack/p/156487",
@@ -2496,9 +2496,9 @@
       "currency": "TWD",
       "amount": 3111,
       "converted": 3111,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 3111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 3111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2698,8 +2698,8 @@
       "amount": 12139,
       "converted": 12139,
       "basis": "retailer_current",
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 12139保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 12139保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",

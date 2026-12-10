@@ -217,8 +217,8 @@
       "currency": "TWD",
       "amount": 6990,
       "converted": 6990,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 6990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 6990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBE2LA900F8CX4/000001_1783563753.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBE2L-A900F8CX4",
@@ -801,9 +801,9 @@
       "currency": "TWD",
       "amount": 13410,
       "converted": 13410,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；獨立結帳；本商品無法與其他商品合併結帳；預購；預計出貨日 2026/12/12 - 2026/12/15；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 13410保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；獨立結帳；本商品無法與其他商品合併結帳；預購；預計出貨日 2026/12/13 - 2026/12/15；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 13410保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
@@ -891,8 +891,8 @@
       "currency": "TWD",
       "amount": 38900,
       "converted": 38900,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 38900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 38900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBV09A900IUC3Q/000001_1754552553.jpg",
@@ -990,8 +990,8 @@
       "currency": "TWD",
       "amount": 65900,
       "converted": 65900,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 65900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 65900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ1HA900ICP8J/000001_1739333373.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ1H-A900ICP8J",
@@ -1088,8 +1088,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/21 - 2026/12/23；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 7990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/22 - 2026/12/24；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 7990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
@@ -1132,8 +1132,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-10",
-      "note": "2026-12-10 同SKU最低NT$7,590；11/15原頁同價卻缺完整配送主區，12/03原頁明示預購12/14–16。不以後日預購回推舊日現貨，不作現貨史低。"
+      "checkedAt": "2026-12-11",
+      "note": "2026-12-11 同SKU最低NT$7,590；11/15原頁同價卻缺完整配送主區，12/03原頁明示預購12/14–16。不以後日預購回推舊日現貨，不作現貨史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1187,8 +1187,8 @@
       "currency": "TWD",
       "amount": 1699,
       "converted": 1699,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4TA900HIGB4/000001_1777429228.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4T-A900HIGB4",
@@ -1775,8 +1775,8 @@
       "currency": "TWD",
       "amount": 3880,
       "converted": 3880,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3880保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3880保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ2XA900K3I6A/000001_1781062288.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ2X-A900K3I6A",
@@ -1968,9 +1968,9 @@
       "currency": "TWD",
       "amount": 6899,
       "converted": 6899,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 6899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 6899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h31/haa/69411991388190.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Ergoking-Mesh-Chair-171-S-Plus/p/132324",
@@ -2066,8 +2066,8 @@
       "currency": "TWD",
       "amount": 4389,
       "converted": 4389,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 4389保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 4389保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h6a/hd8/384789238284318.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/True-Innovations-Insight-Gaming-Chair-Black-Red/p/1861987",
@@ -2166,8 +2166,8 @@
       "currency": "TWD",
       "amount": 6599,
       "converted": 6599,
-      "confidence": "2026-12-10 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-10 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 6599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 6599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hd2/h2a/344500471693342.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Anda-Seat-Fabric-Gaming-Chair-Gray/p/151433",
@@ -2366,9 +2366,9 @@
       "currency": "TWD",
       "amount": 7290,
       "converted": 7290,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-10 重新核對原購買頁同iRocks T36／既有規格版本，主區公開TWD 7,290與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-11 重新核對原購買頁同iRocks T36／既有規格版本，主區公開TWD 7,290與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a3bb7831f653f80a5328a3b/original.jpg?1782298499=&owner_id=58463ef36170691735790100",
     "buyUrl": "https://www.pcparty.com.tw/en/products/i-rocks-i-rocks-t36",
@@ -2783,8 +2783,8 @@
       "amount": 9999,
       "converted": 9999,
       "basis": "retailer_current",
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-10 重新核對原購買頁同SIDIZ T51HLDA0KT-5F6ABK／既有規格版本，主區公開TWD 9,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-11 重新核對原購買頁同SIDIZ T51HLDA0KT-5F6ABK／既有規格版本，主區公開TWD 9,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2877,8 +2877,8 @@
       "amount": 10999,
       "converted": 10999,
       "basis": "retailer_current",
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-10 重新核對原購買頁同SIDIZ T53HLDA0KT-5H6BBK／既有規格版本，主區公開TWD 10,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-11 重新核對原購買頁同SIDIZ T53HLDA0KT-5H6BBK／既有規格版本，主區公開TWD 10,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",
