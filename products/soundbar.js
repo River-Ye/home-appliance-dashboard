@@ -19,8 +19,8 @@
       "currency": "TWD",
       "amount": 44900,
       "converted": 44900,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 44900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 44900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMDR5/000001_1773978957.jpg",
@@ -313,15 +313,15 @@
     "name": "BRAVIA Theatre Bar 7 5.0.2 聲道 Soundbar",
     "price": {
       "currency": "TWD",
-      "amount": 22900,
-      "converted": 22900,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 20330,
+      "converted": 20330,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 22900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 PChome 同HT-A7100公開價NT$20,330，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAN8-A900K0Y8L",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "5.0.2 聲道 / 9 單體",
       "360 Spatial Sound Mapping",
@@ -804,9 +804,9 @@
       "currency": "TWD",
       "amount": 23900,
       "converted": 23900,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 23900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 23900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAODA900JCHIM/000007_1769583526.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAOD-A900JCHIM",
@@ -1110,15 +1110,15 @@
     "name": "5.1 聲道 Soundbar 家庭劇院組",
     "price": {
       "currency": "TWD",
-      "amount": 9016,
-      "converted": 9016,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 9016保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 8067,
+      "converted": 8067,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 Yahoo購物中心同HT-S40R公開價NT$8,067，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T07:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SONY-%E7%B4%A2%E5%B0%BC-5-1-%E8%81%B2%E9%81%93-SOUNDBAR-%E5%AE%B6%E5%BA%AD%E5%8A%87%E9%99%A2%E7%B5%84-HT-S40R-10067449.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "5.1 聲道",
       "後環繞",
@@ -1210,10 +1210,10 @@
     "name": "2.0 聲道單件式藍牙 Soundbar",
     "price": {
       "currency": "TWD",
-      "amount": 7990,
-      "converted": 7990,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 PChome 同HT-S100F公開價NT$7,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 6990,
+      "converted": 6990,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 PChome 同HT-S100F公開價NT$6,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAMTA900I5HHO/000001_1778661010.jpg",
@@ -1410,8 +1410,8 @@
       "currency": "TWD",
       "amount": 28590,
       "converted": 28590,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 28590保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 28590保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900J56OK/000001_1755250707.jpg",
@@ -1606,11 +1606,11 @@
     "name": "BRAVIA Theatre Bar 8 聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 29900,
-      "converted": 29900,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 28405,
+      "converted": 28405,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同HT-A8000公開價NT$29,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-12 PChome 同HT-A8000公開價NT$28,405，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-10T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM1D-A900HTC64",
@@ -1708,9 +1708,9 @@
       "currency": "TWD",
       "amount": 42900,
       "converted": 42900,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 重新核對原購買頁同Sony HT-A9000／既有規格版本，主區公開TWD 42,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-12 重新核對原購買頁同Sony HT-A9000／既有規格版本，主區公開TWD 42,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -1913,8 +1913,8 @@
       "currency": "TWD",
       "amount": 34930,
       "converted": 34930,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 34930保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 34930保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAF02A900H2G5R/000001_1704612188.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAF02-A900H2G5R",
@@ -2011,10 +2011,10 @@
     "price": {
       "currency": "USD",
       "amount": 999.99,
-      "converted": 33030,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-10 匯率換算",
+      "converted": 33074,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-11 重新核對原購買頁同Marshall Heston 120／既有規格版本，主區公開USD 999.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-12 重新核對原購買頁同Marshall Heston 120／既有規格版本，主區公開USD 999.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://images.ctfassets.net/javen7msabdh/2C2sn9CKoKFdIyd94Gm9z5/f3019d4e721511167ebe5c229bf490dd/heston-120_plp.jpg",
     "buyUrl": "https://www.marshall.com/us/en/product/heston-120",
@@ -2113,10 +2113,10 @@
     "price": {
       "currency": "USD",
       "amount": 499.99,
-      "converted": 16515,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-10 匯率換算",
+      "converted": 16537,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-11 重新核對原購買頁同Marshall Heston 60／既有規格版本，主區公開USD 499.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-12 重新核對原購買頁同Marshall Heston 60／既有規格版本，主區公開USD 499.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://images.ctfassets.net/javen7msabdh/3yitHqjPBTgQk5qRE72PSn/2788206646aa153f71f2c0ebefaff580/Heston-60-black_plp_800x800-v3.jpeg",
     "buyUrl": "https://www.marshall.com/us/en/product/heston-60?pid=1008949",
@@ -2416,8 +2416,8 @@
       "currency": "TWD",
       "amount": 633,
       "converted": 633,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 633保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 公開單件折扣即將截止，尚無發佈時可重現的價格證據；保留先前參考價，不把常態標價推定為將來可購價。 本卡TWD 633保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h21/hac/367883491278878.jpg",
@@ -2561,14 +2561,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 36100,
+      "converted": 36078,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-10 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-11 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2841,8 +2841,8 @@
       "currency": "TWD",
       "amount": 14399,
       "converted": 14399,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 14399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 14399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3338,9 +3338,9 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 重新核對原購買頁同Sony HT-S60／既有規格版本，主區公開TWD 18,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-12 重新核對原購買頁同Sony HT-S60／既有規格版本，主區公開TWD 18,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -3434,13 +3434,13 @@
       "currency": "TWD",
       "amount": 42000,
       "converted": 42000,
-      "confidence": "2026-11-23 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-23 PChome 同Lifestyle Ultra Soundbar公開價NT$42,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 42000保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAANJA900K048L/000001_1778571515.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAANJ-A900K048L",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "installation": {
       "status": "excluded",
       "note": "單機價格不含壁掛支架、壁掛施工、獨立重低音與後環繞。原廠要求頂部及兩側保持開放，不放封閉櫃內；壁掛於電視下方時至少留10cm。"
@@ -3535,8 +3535,8 @@
       "amount": 18999,
       "converted": 18999,
       "basis": "retailer_current",
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 Costco好市多同TAB8750/96公開單品價NT$18,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "installation": {
       "status": "not_stated",
@@ -3544,7 +3544,7 @@
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/8ded56f05d1a41cb879eb3950070ec96?$pnglarge$",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Soundbars-Home-Theater/Philips-714-Dolby-Atmos-Soundbar-TAB875096/p/159453",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "7.1.4 聲道；聲霸、6.5 吋無線重低音及 2 支無線後環繞",
       "Dolby Atmos／Dolby Digital Plus；485W RMS（THD ≤10%）／970W 最大輸出",
@@ -3639,10 +3639,10 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23088,
+      "converted": 23119,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 699保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 699保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "installation": {
       "status": "not_stated",
@@ -3739,11 +3739,11 @@
       "amount": 19900,
       "converted": 19900,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 人工核對PChome商品DMAANJ-A900HZBZV原頁h1、主價格19900元與可加入購物車／立即購買；規格明示Smart Soundbar，非600或Ultra。",
-      "note": "台灣官方授權賣場公司貨單機公開價，未扣會員券、信用卡或點數回饋。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAANJ-A900HZBZV",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：單件式智慧聲霸；2024無編號Smart Soundbar，非Smart Soundbar 600或Smart Ultra Soundbar",
       "音效：Dolby Atmos、Bose TrueSpace；五個發音單體含兩個向上發聲，支援A.I. Dialogue Mode",
@@ -3834,9 +3834,9 @@
       "currency": "TWD",
       "amount": 11949,
       "converted": 11949,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 11949保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 Costco好市多同HT-B500公開單品價NT$11,949（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "installation": {
       "status": "not_stated",
@@ -3844,7 +3844,7 @@
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h0d/hd1/504582150520862.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Soundbars-Home-Theater/Sony-31-Channel-BRAVIA-Theatre-Bar-5-Soundbar-with-Wireless-Subwoofer-HT-B500/p/162420",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "3.1 聲道／4 揚聲器單體，含專用中置與無線重低音",
       "Dolby Atmos／DTS:X；S-Force PRO／Vertical Surround Engine 虛擬環繞",

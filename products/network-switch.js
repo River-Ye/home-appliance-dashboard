@@ -274,9 +274,9 @@
       "currency": "TWD",
       "amount": 699,
       "converted": 699,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 PChome 同TL-SG108公開價NT$699，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
+      "note": "2026-12-12 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡TWD 699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -284,7 +284,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DRAF2JA75089227/000001_1768994123.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAF2J-A75089227",
-    "buyLabel": "PChome 24h",
+    "buyLabel": "PChome 24h（當日價格／供貨待確認）",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "1g",
@@ -401,9 +401,9 @@
       "currency": "TWD",
       "amount": 659,
       "converted": 659,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-10 PChome 同LS108G公開價NT$659，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
+      "note": "2026-12-12 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡TWD 659保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -411,7 +411,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN25A900AN2BW/000001_1775803975.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN25-A900AN2BW",
-    "buyLabel": "PChome 24h",
+    "buyLabel": "PChome 24h（當日價格／供貨待確認）",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "1g",
@@ -782,9 +782,9 @@
       "currency": "TWD",
       "amount": 1999,
       "converted": 1999,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 PChome 同TL-SG108-M2公開價NT$1,999，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
+      "note": "2026-12-12 下單再折的公開單件活動尚未能與 API 折扣價完整互證，保留參考價。 本卡TWD 1999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -792,7 +792,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN3CA900BI9V0/000001_1772767490.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN3C-A900BI9V0",
-    "buyLabel": "PChome 24h",
+    "buyLabel": "PChome 24h（當日價格／供貨待確認）",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "2_5g",
@@ -2229,9 +2229,9 @@
       "currency": "TWD",
       "amount": 53760,
       "converted": 53760,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 重新核對原購買頁同NETGEAR XS508TM／既有規格版本，主區公開TWD 53,760與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-12 重新核對原購買頁同NETGEAR XS508TM／既有規格版本，主區公開TWD 53,760與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "excluded",

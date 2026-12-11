@@ -648,8 +648,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-11",
-      "note": "2026-12-11 同SKU記錄最低NT$15,200；欠同額原日單件公開價與完整供貨條件，維持找不到可靠史低。"
+      "checkedAt": "2026-12-12",
+      "note": "2026-12-12 同SKU記錄最低NT$15,200；欠同額原日單件公開價與完整供貨條件，維持找不到可靠史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2022,10 +2022,10 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40666,
+      "converted": 40701,
       "basis": "retailer_current",
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 重新核對原購買頁同Lockin V7 Max／既有規格版本，主區公開HKD 9,638與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 重新核對原購買頁同Lockin V7 Max／既有規格版本，主區公開HKD 9,638與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "installation": {
       "status": "included_basic",
@@ -2400,13 +2400,13 @@
       "currency": "TWD",
       "amount": 20999,
       "converted": 20999,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 20999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 Costco好市多同ML770公開單品價NT$20,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/haa/hba/448868338237470.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Home-Safety/dormakaba-ML770-Wi-Fi-6-in-1-Digital-Door-Lock/p/156131",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "Wi-Fi APP",
       "指紋/卡片/密碼/鑰匙",
@@ -2597,9 +2597,9 @@
       "currency": "TWD",
       "amount": 9500,
       "converted": 9500,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 重新核對原購買頁同Milre MI-510F／既有規格版本，主區公開TWD 9,500與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-12 重新核對原購買頁同Milre MI-510F／既有規格版本，主區公開TWD 9,500與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjE3NDQ0L3Byb2R1Y3RzLzMzMzg5MDQwLzE2MTgxMTM5NTFfMzJjNTU0OGExZGVmODgyYmYxNmYuanBlZyJdLFsicCIsInRodW1iIiwiNjAweDYwMCJdXQ.jpeg?sha=e30c25f2ec7d6014",
     "buyUrl": "https://www.lovebuyigo.com.tw/products/milre-mi510f",
@@ -2895,8 +2895,8 @@
       "currency": "TWD",
       "amount": 10555,
       "converted": 10555,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 10555保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 10555保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I8ITU/000001_1753416985.jpg",
@@ -3382,8 +3382,8 @@
       "currency": "TWD",
       "amount": 36800,
       "converted": 36800,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 36800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 36800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2QWO/000001_1782963114.jpg",
@@ -3578,8 +3578,8 @@
       "currency": "TWD",
       "amount": 8990,
       "converted": 8990,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE36A900EXHPC/000001_1776403865.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE36-A900EXHPC",
@@ -3967,8 +3967,8 @@
       "currency": "TWD",
       "amount": 6165,
       "converted": 6165,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 6165保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 6165保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS3CA900HOV94/000001_1722063380.jpg",
@@ -4359,8 +4359,8 @@
       "currency": "TWD",
       "amount": 19890,
       "converted": 19890,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J5GYW/000001_1755762130.jpg",
@@ -4553,11 +4553,11 @@
     "name": "AI 智慧 A50 頂級電子門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 31160,
-      "converted": 31160,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "amount": 32800,
+      "converted": 32800,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 PChome 同A50公開價NT$31,160，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
+      "note": "2026-12-12 PChome 同A50公開價NT$32,800，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2WIC/000001_1783308785.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K2WIC",
@@ -4651,10 +4651,10 @@
     "name": "AI 智慧 A90 頂級電子門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 32110,
-      "converted": 32110,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 PChome 同A90公開價NT$32,110，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。",
+      "amount": 31800,
+      "converted": 31800,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 PChome 同A90公開價NT$31,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2STR/000001_1783309040.jpg",
@@ -4751,13 +4751,13 @@
       "currency": "TWD",
       "amount": 19095,
       "converted": 19095,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 19095保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 Costco好市多同AS701公開單品價NT$19,095（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hba/he5/63028705919006.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Home-Safety/dormakaba-4-in-1-Digital-Door-Lock-AS701/p/128973",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "四合一推拉式",
       "重量：約5.3公斤",
@@ -4852,13 +4852,13 @@
       "currency": "TWD",
       "amount": 21399,
       "converted": 21399,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 21399保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 Costco好市多同AS901公開單品價NT$21,399（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h4d/h33/118693275828254.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Home-Safety/dormakaba-AS901-4-in-1-Digital-Door-Lock/p/137465",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "四合一推拉式",
       "重量：3.5公斤",
@@ -5146,14 +5146,14 @@
     "channel": "tw",
     "brand": "Philips",
     "model": "DDL902-MFVP-11HWS",
-    "name": "DDL902-MFVP 掌靜脈人臉三鏡可視電子鎖（預購）",
+    "name": "DDL902-MFVP 掌靜脈人臉三鏡可視電子鎖",
     "price": {
       "currency": "TWD",
       "amount": 33180,
       "converted": 33180,
       "basis": "retailer_current",
-      "confidence": "2026-12-11 原通路同款缺貨，保留先前參考價",
-      "note": "2026-12-11 立傑原DDL902-MFVP曜石黑主區NT$33,180明示暫時缺貨且主要購買動作停用；頁面舊現貨文案不覆蓋目前所選商品缺貨狀態。 本卡TWD 33,180保留為先前參考價，實際補貨請向通路確認。"
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 立傑原DDL902-MFVP曜石黑主商品區公開NT$33,180，現貨陸續寄出中，主要加入購物車可用；未扣輸碼優惠、個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -5161,7 +5161,7 @@
     },
     "image": "https://shop.ljtwm.com/cdn/shop/files/DDL902-2.jpg?v=1788414392",
     "buyUrl": "https://shop.ljtwm.com/products/philips-ddl902-mfvp?variant=43280997449937",
-    "buyLabel": "立傑（暫時缺貨）",
+    "buyLabel": "立傑（曜石黑）",
     "specs": [
       "類型：全自動推拉式電子鎖；台灣總代理完整型號DDL902-MFVP-11HWS，曜石黑",
       "解鎖：掌靜脈、3D人臉、指紋、密碼、卡片、機械鑰匙與App遠端功能；雙重驗證與虛位密碼",
@@ -5173,21 +5173,21 @@
       "安裝：官方總規門厚38–120mm、左推／左拉／右推／右拉；手冊預設安裝套件只適60–90mm，其餘厚度需先確認適用套件；木門／銅門／防盜門需由技師評估",
       "隨附：台灣手冊列內外面板、鎖體、安裝配件、鋰聚合物電池、機械鑰匙與無線充電套裝；實際盒裝依出貨清單，不推定另附市電快充器",
       "售後：總代理立傑三年原廠保固，自安裝日起算；鋰電池六個月，第二至三年功能故障可依條款以整新機／零件更換；NCC CCAF26LP1270T4",
-      "交貨：預購，官方僅寫11月按下單順序陸續出貨，不保證指定到貨日或即時安裝"
+      "交貨：2026-12-12總代理主區明示現貨陸續寄出中；仍須完成門型評估並預約安裝，實際到貨與施工日期以原廠確認為準"
     ],
-    "description": "飛利浦台灣總代理新增的三鏡頭旗艦選擇，同時整合掌靜脈、3D人臉與磁吸充電，補足在冊DDL720辨識分型之外的功能帶。2026-11-04仍為預購，需等代理確認交期與門型，不據新品登場推定其他飛利浦電子鎖停產。",
+    "description": "飛利浦台灣總代理三鏡頭旗艦選擇，整合掌靜脈、3D人臉與磁吸充電，補足在冊DDL720辨識分型之外的功能帶。2026-12-12原購買頁已恢復現貨陸續寄出與可用購買入口；仍須先完成門型評估及安裝預約，不據新品登場推定其他飛利浦電子鎖停產。",
     "pros": [
       "掌靜脈與3D人臉雙辨識，搭配三鏡頭與4.7吋內螢幕",
       "台灣總代理中文手冊、含標準安裝與三年原廠保固",
       "磁吸充電及Type-C緊急供電，並保留機械鑰匙備援"
     ],
     "cons": [
-      "預購商品，僅公告11月依下單順序出貨，交付與安裝日期未保證",
+      "到貨與安裝日期仍須向原廠預約確認，不能由可下單保證指定日施工",
       "門厚38–120mm需選對安裝套件，預設盒裝只適60–90mm；天地栓與舊孔位需評估",
       "遠端攝影、雲端儲存及App功能依連線／服務條件；電池六個月保固，充電禁用快充"
     ],
-    "bestFor": "希望同時使用掌靜脈、人臉與門前／室內視訊監看，能等待預購並先完成原廠門型評估的家庭。",
-    "recommendation": "三鏡頭旗艦預購參考：功能與供電方式較在冊DDL720分型完整，但價格、室內攝影隱私、交期及門型相容性都需先確認；保留現售舊款供預算與使用需求比較，不列Top Pick。",
+    "bestFor": "希望同時使用掌靜脈、人臉與門前／室內視訊監看，並先完成原廠門型評估與安裝預約的家庭。",
+    "recommendation": "三鏡頭旗艦參考：功能與供電方式較在冊DDL720分型完整，原通路已恢復可購；價格、室內攝影隱私、交期及門型相容性仍需先確認。保留現售舊款供預算與使用需求比較，不列Top Pick。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "not_found",
@@ -5227,7 +5227,6 @@
     "warranty": "立傑台灣總代理三年原廠保固，自安裝日起算；第一年功能故障可換同款新機或零件，第二至三年依條款可換整新機或零件；鋰電池六個月。官方客服0800-777-378／LINE @lj27680817。",
     "tags": [
       "台灣公司貨",
-      "預購",
       "掌靜脈",
       "3D人臉",
       "三鏡頭",
@@ -5250,8 +5249,8 @@
       "amount": 17121,
       "converted": 17121,
       "basis": "retailer_current",
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 重新核對原購買頁同FIBRE FB70K／既有規格版本，主區公開TWD 17,121與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 重新核對原購買頁同FIBRE FB70K／既有規格版本，主區公開TWD 17,121與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",

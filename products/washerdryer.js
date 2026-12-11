@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 20900保留先前參考價。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 20900保留先前參考價。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -121,9 +121,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/A884B88BBA-SP-20734610.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 16900,
-      "converted": 16900,
-      "confidence": "PChome 2026-10-19 exact-model 公開價；有正值 Price.Low 時優先於 Price.P"
+      "amount": 15900,
+      "converted": 15900,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-12 PChome 同WWEB10701BS公開價NT$15,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -165,16 +167,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 16900,
+      "amount": 15900,
       "currency": "TWD",
-      "converted": 16900,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1P-A900E4O8Q",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Whirlpool 惠而浦 10.5公斤洗脫烘滾筒洗衣機 WWEB10701BS",
-      "evidenceSnippet": "Lowcast 同刊登 DPAI1P-A900E4O8Q 逐日價格於 2026-11-14 收在 NT$16,900。同日 PChome 同 SKU 原商品公開價格相同，API Qty 10。",
-      "sourceKind": "price_history",
+      "converted": 15900,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1P-A900E4O8Q",
+      "sourceTitle": "Whirlpool WWEB10701BS 原商品頁",
+      "evidenceSnippet": "2026-12-12 原商品主標題：10.5公斤洗脫烘滾筒洗衣機 WWEB10701BS；PChome DPAI1P-A900E4O8Q 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 9；採公開價 NT$15,900。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-12",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -545,9 +547,9 @@
       "currency": "TWD",
       "amount": 41328,
       "converted": 41328,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 41328保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 41328保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -757,9 +759,9 @@
       "currency": "TWD",
       "amount": 43900,
       "converted": 43900,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 43900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 43900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -967,10 +969,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/953C366DCA-SP-17994282.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 47900,
-      "converted": 47900,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-08 PChome 同WD-S18NDB公開價NT$47,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 46112,
+      "converted": 46112,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 PChome 同WD-S18NDB公開價NT$46,112，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1180,8 +1182,8 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1605,10 +1607,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/41046DB844-SP-12334280.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 37260,
-      "converted": 37260,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 Yahoo購物中心同NA-V150MDH公開價NT$37,260，未另扣個人券、點數與信用卡回饋。",
+      "amount": 34652,
+      "converted": 34652,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 Yahoo購物中心同NA-V150MDH公開價NT$34,652，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T07:00:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2029,13 +2031,13 @@
       "currency": "TWD",
       "amount": 31999,
       "converted": 31999,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 Costco好市多同EWW1243R7WC公開單品價NT$31,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "2026-12-12 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡TWD 31999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h7b/h3c/346620867051550.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-12-kg-9-kg-UltimateCare-700-Washer-Dryer-EWW1243R7WC/p/152411",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "洗/乾容量：12kg / 9kg",
       "滾筒洗脫烘",
@@ -2128,13 +2130,13 @@
       "currency": "TWD",
       "amount": 25599,
       "converted": 25599,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 25599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 Costco好市多同ES-FD13BT公開單品價NT$25,599（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hfb/h3d/420197074894878.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/SHARP-13-kg8-kg-Front-Load-Washer-and-Dryer-Combo-ES-FD13BT/p/155140",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "洗/乾容量：13kg / 8kg",
       "滾筒式洗脫烘",
@@ -2327,10 +2329,10 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900KAQP8/000007_1794412889.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 82900,
-      "converted": 82900,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-08 PChome 同WD-S1818PB公開價NT$82,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 79112,
+      "converted": 79112,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 PChome 同WD-S1818PB公開價NT$79,112，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2439,11 +2441,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPAI1LA900IXKBU/000007_1752484626.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 92900,
-      "converted": 92900,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "amount": 88112,
+      "converted": 88112,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 PChome 同WD-S2220B公開價NT$92,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-12 PChome 同WD-S2220B公開價NT$88,112，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -2759,9 +2761,9 @@
       "currency": "TWD",
       "amount": 85111,
       "converted": 85111,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 85111保留先前參考價。"
+      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 85111保留先前參考價。"
     },
     "channel": "tw",
     "buyLabel": "LG 台灣官方（預購／12月9日起出貨）（當日價格／供貨待確認）",
@@ -2978,11 +2980,11 @@
     "name": "10/7kg i-DOS 智慧聯網洗脫烘",
     "price": {
       "currency": "TWD",
-      "amount": 50000,
-      "converted": 50000,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "amount": 46000,
+      "converted": 46000,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 Yahoo購物中心同WNC554A0TC公開價NT$50,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-12 Yahoo購物中心同WNC554A0TC公開價NT$46,000，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T07:32:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAID7A900IHEVX/000001_1776657918.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/BOSCH%E5%8D%9A%E4%B8%96-10-7%E5%85%AC%E6%96%A4%E9%AB%98%E6%95%88%E6%99%BA%E6%85%A7%E6%BB%BE%E7%AD%92%E6%B4%97%E8%84%AB%E7%83%98-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-220V%E6%8B%89%E9%9B%BB-WNC554A0TC-11546320.html",
@@ -3164,8 +3166,8 @@
       "amount": 64201,
       "converted": 64201,
       "basis": "retailer_current",
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 重新核對原購買頁同Panasonic NA-LX128EL／既有規格版本，主區公開TWD 64,201與主要購買入口可用。myfone兩次原頁均為網路限定價64,201，沒有再扣登錄3,000、個人券、結帳優惠、點數或信用卡回饋。"
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 重新核對原購買頁同Panasonic NA-LX128EL／既有規格版本，主區公開TWD 64,201與主要購買入口可用。myfone兩次原頁均為網路限定價64,201，沒有再扣登錄3,000、個人券、結帳優惠、點數或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3275,8 +3277,8 @@
       "amount": 34900,
       "converted": 34900,
       "basis": "retailer_current",
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 34900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 34900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3560,11 +3562,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 20152,
-      "converted": 20152,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "amount": 19900,
+      "converted": 19900,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 PChome 同TWD-T33B135UWTA(WS)公開價NT$20,152，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-12 PChome 同TWD-T33B135UWTA(WS)公開價NT$19,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3966,8 +3968,8 @@
       "amount": 39900,
       "converted": 39900,
       "basis": "retailer_current",
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 重新核對原購買頁同CHIMEI WS-H139WD／既有規格版本，主區公開TWD 39,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 重新核對原購買頁同CHIMEI WS-H139WD／既有規格版本，主區公開TWD 39,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "buyUrl": "https://pxbox.es.pxmart.com.tw/product/997069",
     "buyLabel": "全聯全電商",

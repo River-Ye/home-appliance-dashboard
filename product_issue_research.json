@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-09T00:00:00+08:00",
-    "total": 1305,
+    "checkedAt": "2026-12-12T00:00:00+08:00",
+    "total": 1306,
     "commonIssueProducts": 55,
-    "noCommonIssueProducts": 1250,
+    "noCommonIssueProducts": 1251,
     "pendingManualReview": 0,
     "commonIssues": 56,
     "searchUnavailable": 610,
@@ -59,9 +59,11 @@
       "2026-12-03僅新增BPLDS12DM及90MP055F-BKTA30的逐型跨站人工負評覆核；既有1298筆研究與398筆逐人回報保留原日期。",
       "2026-12-06僅新增COFO Eda的逐型跨站人工負評覆核；一位加購交期詢問已揭露，其他Pro2椅背故障屬不同產品；既有1300筆研究與398筆逐人回報保留原日期。",
       "2026-12-07 僅新增 Xiaomi H50、MOVA E50 Pro Ultra 的獨立逐型號研究；既有1301筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
-      "2026-12-09 僅新增 ASUS PG259QWS Ace、ASUS XG259QWPG Ace 的獨立逐型號研究；既有1303筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+      "2026-12-09 僅新增 ASUS PG259QWS Ace、ASUS XG259QWPG Ace 的獨立逐型號研究；既有1303筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
+      "2026-12-12 僅新增 Whirlpool WDEV280STW 的獨立逐型號研究；既有1305筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
+      "本輪另依供貨覆核同步DDL902-MFVP名稱，僅移除預購標示，原始人工研究日期與證據保留。"
     ],
-    "researchedThisRun": 2
+    "researchedThisRun": 1
   },
   "results": [
     {
@@ -221611,7 +221613,7 @@
       "category": "smartlock",
       "brand": "Philips",
       "model": "DDL902-MFVP-11HWS",
-      "name": "DDL902-MFVP 掌靜脈人臉三鏡可視電子鎖（預購）",
+      "name": "DDL902-MFVP 掌靜脈人臉三鏡可視電子鎖",
       "identity": {
         "canonicalModel": "DDL902-MFVP-11HWS",
         "lookupLabel": "Philips DDL902-MFVP-11HWS",
@@ -221627,7 +221629,7 @@
         "category": "smartlock",
         "brand": "Philips",
         "model": "DDL902-MFVP-11HWS",
-        "name": "DDL902-MFVP 掌靜脈人臉三鏡可視電子鎖（預購）",
+        "name": "DDL902-MFVP 掌靜脈人臉三鏡可視電子鎖",
         "status": "completed",
         "reviewedAt": "2026-11-04",
         "reviewBatch": "smartlock",
@@ -245837,6 +245839,212 @@
       ],
       "reports": [],
       "evidence": []
+    },
+    {
+      "id": "dehumidifier-whirlpool-wdev280stw",
+      "category": "dehumidifier",
+      "brand": "Whirlpool",
+      "model": "WDEV280STW",
+      "name": "Coloris 28L 雙變頻清淨除濕機（大地棕）",
+      "identity": {
+        "canonicalModel": "WDEV280STW",
+        "lookupLabel": "Whirlpool WDEV280STW",
+        "aliases": [
+          "Whirlpool WDEV280STW",
+          "惠而浦 WDEV280STW"
+        ],
+        "evidenceUrl": "https://www.whirlpool.com.tw/product/small-appliances/dehumidifiers?id=4895120712317"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "dehumidifier-whirlpool-wdev280stw",
+        "category": "dehumidifier",
+        "brand": "Whirlpool",
+        "model": "WDEV280STW",
+        "name": "Coloris 28L 雙變頻清淨除濕機（大地棕）",
+        "status": "completed",
+        "reviewedAt": "2026-12-12",
+        "reviewBatch": "dehumidifier",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Reddit",
+          "Dcard"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"WDEV280STW\" site:mobile01.com",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Amobile01.com"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "\"WDEV280STW\" site:ptt.cc",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Aptt.cc"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"WDEV280STW\" site:reddit.com",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Areddit.com"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "\"WDEV280STW\" site:dcard.tw",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Adcard.tw"
+          }
+        ],
+        "candidateDisposition": "WDEV280STW：本輪人工檢視Mobile01、PTT、Reddit、Dcard完整型號的有／無問題詞查詢。搜尋工具兩組四站exact-model查詢均回報無結果；另讀八個Bing RSS原始結果，各站皆返回非本型號且非目標站的無關內容，逐項型號及網址邊界覆核後沒有原頁候選。Google四頁均為unusual-traffic，僅記錄存取限制，不把阻擋當作零負評證據。沒有可計入的本型號第一人稱同症狀回報，未達六人跨兩站門檻；不表示完全沒有負評，後續應隨實際使用者回報補查。",
+        "representativeSources": [],
+        "candidateReviews": [],
+        "reviewerNote": "WDEV280STW：本輪人工檢視Mobile01、PTT、Reddit、Dcard完整型號的有／無問題詞查詢。搜尋工具兩組四站exact-model查詢均回報無結果；另讀八個Bing RSS原始結果，各站皆返回非本型號且非目標站的無關內容，逐項型號及網址邊界覆核後沒有原頁候選。Google四頁均為unusual-traffic，僅記錄存取限制，不把阻擋當作零負評證據。沒有可計入的本型號第一人稱同症狀回報，未達六人跨兩站門檻；不表示完全沒有負評，後續應隨實際使用者回報補查。",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate"
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-12",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"WDEV280STW\" site:mobile01.com",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Amobile01.com"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "\"WDEV280STW\" site:ptt.cc",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Aptt.cc"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "\"WDEV280STW\" site:reddit.com",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Areddit.com"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "\"WDEV280STW\" site:dcard.tw",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Adcard.tw"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Whirlpool WDEV280STW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Whirlpool%20WDEV280STW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-11T23:36:42.423Z",
+          "rawResultCount": 10,
+          "note": "人工逐項檢查回傳標題與網址：均為非本型號及非目標站的無關結果，不視為本型號原頁候選；完整raw response保存於本輪artifacts。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Whirlpool WDEV280STW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Whirlpool%20WDEV280STW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-11T23:36:42.546Z",
+          "rawResultCount": 10,
+          "note": "人工逐項檢查回傳標題與網址：均為非本型號及非目標站的無關結果，不視為本型號原頁候選；完整raw response保存於本輪artifacts。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Whirlpool WDEV280STW\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Whirlpool%20WDEV280STW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-11T23:36:42.691Z",
+          "rawResultCount": 10,
+          "note": "人工逐項檢查回傳標題與網址：均為非本型號及非目標站的無關結果，不視為本型號原頁候選；完整raw response保存於本輪artifacts。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Whirlpool WDEV280STW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Whirlpool%20WDEV280STW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-11T23:36:42.818Z",
+          "rawResultCount": 10,
+          "note": "人工逐項檢查回傳標題與網址：均為非本型號及非目標站的無關結果，不視為本型號原頁候選；完整raw response保存於本輪artifacts。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"WDEV280STW\" site:mobile01.com",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Amobile01.com",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-11T23:37:44.795Z",
+          "rawResultCount": 10,
+          "note": "人工逐項檢查回傳標題與網址：均為非本型號及非目標站的無關結果，不視為本型號原頁候選；完整raw response保存於本輪artifacts。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"WDEV280STW\" site:ptt.cc",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Aptt.cc",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-11T23:37:44.909Z",
+          "rawResultCount": 7,
+          "note": "人工逐項檢查回傳標題與網址：均為非本型號及非目標站的無關結果，不視為本型號原頁候選；完整raw response保存於本輪artifacts。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"WDEV280STW\" site:reddit.com",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Areddit.com",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-11T23:37:45.004Z",
+          "rawResultCount": 10,
+          "note": "人工逐項檢查回傳標題與網址：均為非本型號及非目標站的無關結果，不視為本型號原頁候選；完整raw response保存於本輪artifacts。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "\"WDEV280STW\" site:dcard.tw",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Adcard.tw",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-11T23:37:45.114Z",
+          "rawResultCount": 10,
+          "note": "人工逐項檢查回傳標題與網址：均為非本型號及非目標站的無關結果，不視為本型號原頁候選；完整raw response保存於本輪artifacts。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [],
+      "reports": []
     }
   ]
 }

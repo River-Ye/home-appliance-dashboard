@@ -116,9 +116,9 @@
       "currency": "TWD",
       "amount": 31261,
       "converted": 31261,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 31261保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 31261保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JNELR/000001_1769062030.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JNELR",
@@ -598,8 +598,8 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原商品配送主區明示預購；新品預購中，到貨後依訂單順序依序發貨。保留先前參考價，不作為可購現價或史低。 本卡TWD 24700保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原商品配送主區明示預購；新品預購中，到貨後依訂單順序依序發貨。保留先前參考價，不作為可購現價或史低。 本卡TWD 24700保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JRDAS/000001_1771917633.jpg",
@@ -893,8 +893,8 @@
       "currency": "TWD",
       "amount": 14999,
       "converted": 14999,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 14999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 14999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900IDIPA/000001_1763087835.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900IDIPA",
@@ -990,8 +990,8 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 12999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 12999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J0KF3/000001_1765762606.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900J0KF3",
@@ -1087,8 +1087,8 @@
       "currency": "TWD",
       "amount": 31911,
       "converted": 31911,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 31911保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 31911保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL3EA900JZ3SP/000001_1780033309.jpg",
@@ -1185,8 +1185,8 @@
       "currency": "TWD",
       "amount": 9811,
       "converted": 9811,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL3EA900JY4G0/000001_1780033612.jpg",
@@ -1380,9 +1380,9 @@
     "price": {
       "currency": "EUR",
       "amount": 949,
-      "converted": 34106,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 重新核對原購買頁同Narwal Flow 2／既有規格版本，主區公開EUR 949與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。",
+      "converted": 33918,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 重新核對原購買頁同Narwal Flow 2／既有規格版本，主區公開EUR 949與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。",
       "basis": "retailer_current"
     },
     "image": "https://de.narwal.com/cdn/shop/files/narwal-flow-2-saugroboter-mit-selbstreinigung-9224922_1200x1200.png?v=1781597108",
@@ -1478,9 +1478,9 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18222,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 重新覆核：Geekbuying同528438灰色Freo Z10 Ultra原頁明示Currently out of stock，其他站EUR539／599只是外連替代選項，不移轉為此頁USD現價。 本卡USD 551.69保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 18247,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 重新覆核：Geekbuying同528438灰色Freo Z10 Ultra原頁明示Currently out of stock，其他站EUR539／599只是外連替代選項，不移轉為此頁USD現價。 本卡USD 551.69保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
     "buyUrl": "https://www.geekbuying.com/item/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438.html",
@@ -1576,13 +1576,13 @@
       "currency": "TWD",
       "amount": 21042,
       "converted": 21042,
-      "confidence": "2026-11-28 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-28 PChome 同Roomba Max 705 Combo公開價NT$21,042，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 21042保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900JCCJT/000001_1782802020.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900JCCJT",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "滾筒旗艦",
       "全能掃拖",
@@ -1675,8 +1675,8 @@
       "currency": "TWD",
       "amount": 13480,
       "converted": 13480,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 13480保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 13480保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900ITF7U/000001_1782802931.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900ITF7U",
@@ -1763,13 +1763,13 @@
       "currency": "TWD",
       "amount": 12912,
       "converted": 12912,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同Roomba Plus 405 Combo公開價NT$12,912，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 12912保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900ITF88/000001_1782803241.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900ITF88",
-    "buyLabel": "PChome 24h購物（廠商出貨）",
+    "buyLabel": "PChome 24h購物（廠商出貨）（當日價格／供貨待確認）",
     "specs": [
       "旋風清潔",
       "全能掃拖",
@@ -1861,8 +1861,8 @@
       "currency": "TWD",
       "amount": 12780,
       "converted": 12780,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 12780保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 12780保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900J02LR/000001_1782803287.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900J02LR",
@@ -2448,8 +2448,8 @@
       "currency": "TWD",
       "amount": 13290,
       "converted": 13290,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 13290保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 13290保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUC17/000001_1778123320.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM2Z-A900IUC17",
@@ -2545,8 +2545,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUC1E/000001_1768835646.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM2Z-A900IUC1E",
@@ -2641,10 +2641,10 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18166,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
+      "converted": 18190,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-11 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 549.99保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 549.99保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/RV2820ZE_01.jpg",
     "buyUrl": "https://www.sharkninja.com/shark-powerdetect-2-in-1-robot-vacuum-and-mop-with-nevertouch-pro-base/RV2820ZE.html",
@@ -2839,9 +2839,9 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13212,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 原購買頁重新嘗試仍為連線逾時，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 399.99保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 13229,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 原購買頁重新嘗試仍為連線逾時，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 399.99保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
     "buyUrl": "https://www.costco.com/p/-/roborock-qx-revo-robot-vacuum-and-mop-with-multifunctional-dock/4000233271",
@@ -3028,8 +3028,8 @@
       "currency": "TWD",
       "amount": 18999,
       "converted": 18999,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JWVON/000001_1776138874.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JWVON",
@@ -3137,8 +3137,8 @@
       "currency": "TWD",
       "amount": 24999,
       "converted": 24999,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 24999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 24999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JS61Y/000001_1772592930.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JS61Y",
@@ -3345,9 +3345,9 @@
       "currency": "TWD",
       "amount": 17800,
       "converted": 17800,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 17800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 17800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0PA900IW7Y7/yt000001_1749100214.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0P-A900IW7Y7",
@@ -3455,11 +3455,11 @@
     "name": "搖滾天王超薄活水滾筒掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 23912,
-      "converted": 23912,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 22999,
+      "converted": 22999,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同Qrevo Edge 2 Flow公開價NT$23,912，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-12 PChome 同Qrevo Edge 2 Flow公開價NT$22,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900K7R6R/000001_1785985365.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900K7R6R",
@@ -3676,9 +3676,9 @@
       "currency": "TWD",
       "amount": 16900,
       "converted": 16900,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 16900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 16900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3785,9 +3785,9 @@
       "currency": "TWD",
       "amount": 14999,
       "converted": 14999,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 14999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 14999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3877,9 +3877,9 @@
       "currency": "TWD",
       "amount": 18999,
       "converted": 18999,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -4070,7 +4070,7 @@
       "converted": 9900,
       "basis": "retailer_current",
       "confidence": "2026-12-09 原來源404，保留先前參考價",
-      "note": "2026-12-11 原購買頁重新嘗試仍為HTTP 404，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 9900保留先前參考價。"
+      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 404，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 9900保留先前參考價。"
     },
     "installation": {
       "status": "not_stated",
@@ -4605,13 +4605,13 @@
       "currency": "TWD",
       "amount": 21212,
       "converted": 21212,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同Roomba Plus 675 Combo公開價NT$21,212，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 21212保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900KIEP4/000001_1792650810.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900KKP0O",
-    "buyLabel": "PChome 24h 購物",
+    "buyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
     "specs": [
       "類型：掃拖機器人＋AutoWash多功能基座；Roomba Plus 675 Combo極夜黑",
       "30,000Pa吸力與SealForce地毯清潔；SprayForce高壓噴淋預處理乾硬污漬",
@@ -4697,10 +4697,10 @@
     "name": "Roomba 115 Combo 自動集塵纖薄延邊掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 10912,
-      "converted": 10912,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同Roomba 115 Combo公開價NT$10,912，未另扣個人券、點數與信用卡回饋。",
+      "amount": 8729,
+      "converted": 8729,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 PChome 同Roomba 115 Combo公開價NT$8,729，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900KG6A1/000001_1792650840.jpg",
@@ -4761,15 +4761,15 @@
     },
     "historicalLow": {
       "status": "found",
-      "amount": 9712,
+      "amount": 8729,
       "currency": "TWD",
-      "converted": 9712,
+      "converted": 8729,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900KG6A1",
       "sourceTitle": "iRobot Roomba 115 Combo 原商品頁",
-      "evidenceSnippet": "2026-11-28 PChome DMBL0J-A900KG6A1 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 19；採公開價 NT$9,712。 同一SKU較早API200來源列留存在initial-audit.json（本輪批次2026-11-27T23:34:14.390Z）；原商品主區另於2026-11-27T23:35:45.401Z核對完整型號、價格、購買動作及配送。稍後2026-11-27T23:40:44.234Z API回傳HTTP403，僅保留本輪較早成功來源，不稱為最新API成功或推定後續供貨。 低於原有同款紀錄。",
+      "evidenceSnippet": "2026-12-12 原商品主標題：【美國機器人】Roomba 115 Combo 自動集塵纖薄延邊掃拖機器人；PChome DMBL0J-A900KG6A1 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 16；採公開價 NT$8,729。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-12",
       "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     }
   },
@@ -4788,8 +4788,8 @@
       "amount": 14999,
       "converted": 14999,
       "basis": "retailer_current",
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 14999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 14999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -4888,8 +4888,8 @@
       "amount": 29999,
       "converted": 29999,
       "basis": "retailer_current",
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 29999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 29999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -5429,8 +5429,8 @@
     "evidenceSnippet": "",
     "sourceKind": "not_found",
     "confidence": "not_found",
-    "checkedAt": "2026-12-11",
-    "note": "2026-12-11 同SKU追蹤摘要最低NT$9,499，但本輪初始圖表無同額日期點；31個已存原日批次亦無同額完整公開單件價與供貨互證，保留找不到可靠史低。"
+    "checkedAt": "2026-12-12",
+    "note": "2026-12-12 同SKU追蹤摘要最低NT$9,499，但本輪初始圖表無同額日期點；32個已存原日批次亦無同額完整公開單件價與供貨互證，保留找不到可靠史低。"
   },
   "issueResearch": {
     "status": "no_common_issue",

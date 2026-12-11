@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-09T00:00:00+08:00",
-    "total": 1305,
-    "researchedThisRun": 2,
+    "checkedAt": "2026-12-12T00:00:00+08:00",
+    "total": 1306,
+    "researchedThisRun": 1,
     "found": 381,
-    "missing": 924,
+    "missing": 925,
     "byConfidence": {
       "official": 192,
-      "not_found": 921,
+      "not_found": 922,
       "retailer_explicit": 26,
       "credible_article": 52,
       "high": 87,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-09 僅新增 ASUS PG259QWS Ace、ASUS XG259QWPG Ace 的獨立逐型號研究；既有1303筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-12 僅新增 Whirlpool WDEV280STW 的獨立逐型號研究；既有1305筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。 另依本輪供貨覆核同步DDL902-MFVP名稱，僅移除預購標示，原始研究日期及證據保留。"
   },
   "results": [
     {
@@ -37697,7 +37697,7 @@
       "category": "smartlock",
       "brand": "Philips",
       "model": "DDL902-MFVP-11HWS",
-      "name": "DDL902-MFVP 掌靜脈人臉三鏡可視電子鎖（預購）",
+      "name": "DDL902-MFVP 掌靜脈人臉三鏡可視電子鎖",
       "previousReleaseDate": "找不到",
       "releaseDate": "找不到",
       "sourceUrl": "",
@@ -40297,6 +40297,45 @@
       "reason": "採官方明確的全球availability公告日期；台灣10/6文內是搶先展示，不能當作首次實際交貨日。此日期不宣稱台灣各通路同日供貨。",
       "checkedAt": "2026-12-09",
       "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dehumidifier-whirlpool-wdev280stw",
+      "category": "dehumidifier",
+      "brand": "Whirlpool",
+      "model": "WDEV280STW",
+      "name": "Coloris 28L 雙變頻清淨除濕機（大地棕）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.whirlpool.com.tw/product/small-appliances/dehumidifiers?id=4895120712317",
+      "sourceTitle": "台灣惠而浦Coloris WDEV280STW官方產品頁",
+      "evidenceSnippet": "本型官方產品頁明列28L、110V/60Hz與建議售價，但未明示上市／發售日期。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-12",
+      "reason": "原廠資料startDate與createdAt為上架欄位，不當上市；PChome有2026/11月新機上市標籤，未取得官方發表／可信媒體明確上市日互證，故保留找不到。",
+      "query": "\"Whirlpool WDEV280STW\" 上市 發售",
+      "auditQueries": [
+        "\"WDEV280STW\" \"上市\"",
+        "\"WDEV280STW\" \"發售\"",
+        "site.whirlpool.com.tw \"Coloris\" \"除濕\" \"2026\""
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://www.whirlpool.com.tw/product/small-appliances/dehumidifiers?id=4895120712317",
+          "title": "台灣惠而浦WDEV280STW",
+          "outcome": "產品及規格可讀，未見上市日。"
+        },
+        {
+          "url": "https://firestore.googleapis.com/v1/projects/whirlpool-master/databases/(default)/documents/tw/products/list/D6YSsxAd1A1zxfB7B1tD",
+          "title": "惠而浦官網本型公開產品資料",
+          "outcome": "startDate及createdAt為CMS欄位，不能當上市日。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBQ05-A900KQVOJ",
+          "title": "PChome WDEV280STW新品",
+          "outcome": "2026/11新機上市標籤未補足高優先級發售證據，不採為日期。"
+        }
+      ]
     }
   ]
 }

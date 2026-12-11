@@ -409,8 +409,8 @@
       "currency": "TWD",
       "amount": 5690,
       "converted": 5690,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ34A900HD2SP/000001_1767074559.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ34-A900HD2SP",
@@ -506,8 +506,8 @@
       "currency": "TWD",
       "amount": 15516,
       "converted": 15516,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 Yahoo購物中心同F-YV32NXK公開價NT$15,516，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T06:59:59+08:00。",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 Yahoo購物中心同F-YV32NXK公開價NT$15,516，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900IKOCC/000001_1744795213.jpg",
@@ -604,8 +604,8 @@
       "currency": "TWD",
       "amount": 18165,
       "converted": 18165,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 Yahoo購物中心同F-YV32MH公開價NT$18,165，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T06:59:59+08:00。",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 Yahoo購物中心同F-YV32MH公開價NT$18,165，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900GTPHC/000001_1699597155.jpg",
@@ -702,8 +702,8 @@
       "currency": "TWD",
       "amount": 10583,
       "converted": 10583,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 10583保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 10583保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0FA900B1HPU/000001_1782813379.jpg",
@@ -896,11 +896,11 @@
     "name": "PuriCare WiFi 變頻除濕機粉紅 16 公升",
     "price": {
       "currency": "TWD",
-      "amount": 13900,
-      "converted": 13900,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 13111,
+      "converted": 13111,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同MD161QPK3公開價NT$13,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-12 PChome 同MD161QPK3公開價NT$13,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ07A900HQ3L5/000001_1761827365.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ07-A900HQ3L5",
@@ -1094,8 +1094,8 @@
       "currency": "TWD",
       "amount": 15500,
       "converted": 15500,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900JBQP2/000001_1759892926.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4Y-A900JBQP2",
@@ -1387,8 +1387,8 @@
       "currency": "TWD",
       "amount": 3790,
       "converted": 3790,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900I7NSN/000001_1767929673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900I7NSN",
@@ -2497,10 +2497,10 @@
     "name": "乾淨方 Pro 雙氣流變頻美學 25L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 21900,
-      "converted": 21900,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 Yahoo購物中心同DW-UW25HT-W公開價NT$21,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 20805,
+      "converted": 20805,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 Yahoo購物中心同DW-UW25HT-W公開價NT$20,805，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T06:59:59+08:00。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -2938,8 +2938,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-11",
-      "note": "2026-12-11 同SKU追蹤最低NT$9,396，初始圖表有12/02日期點；但31個已存原日批次無相同金額的完整供貨／公開單件價互證，不以圖表單獨建立史低。"
+      "checkedAt": "2026-12-12",
+      "note": "2026-12-12 同SKU追蹤最低NT$9,396，初始圖表有12/02日期點；但32個已存原日批次無相同金額的完整供貨／公開單件價互證，不以圖表單獨建立史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2988,8 +2988,8 @@
       "currency": "TWD",
       "amount": 12540,
       "converted": 12540,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 重新核對原購買頁同SANLUX SDH-V160N／既有規格版本，主區公開TWD 12,540與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-12 原通路購買動作待確認，保留先前參考價",
+      "note": "2026-12-12 全聯線上原SDH-V160N主價12,540，但兩次原頁均未能重現本商品可用購買動作；保留先前參考價，當日供貨請向原通路確認，不推定停產。"
     },
     "installation": {
       "status": "excluded",
@@ -2997,7 +2997,7 @@
     },
     "image": "https://www.sanyo.com.tw/storage/app/uploads/public/686/5df/373/6865df373370d420892856.png",
     "buyUrl": "https://pxbox.es.pxmart.com.tw/product/641144",
-    "buyLabel": "全聯全電商",
+    "buyLabel": "全聯線上（當日供貨待確認）",
     "specs": [
       "除濕力：16 L／日（27°C／60% RH）；原廠建議 16–20 坪",
       "變頻除濕、能效一級；EF 2.98 L/kWh、額定 224 W",
@@ -3269,6 +3269,110 @@
         }
       ]
     }
-  }
+  },
+{
+  "id": "dehumidifier-whirlpool-wdev280stw",
+  "category": "dehumidifier",
+  "brand": "Whirlpool",
+  "model": "WDEV280STW",
+  "name": "Coloris 28L 雙變頻清淨除濕機（大地棕）",
+  "rank": 35,
+  "budget": "premium",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 25900,
+    "converted": 25900,
+    "basis": "retailer_current",
+    "confidence": "2026-12-12 核對PChome原商品公開價、正庫存與可用購買動作",
+    "note": "2026-12-12 PChome同型大地棕完整新品公開價NT$25,900，倉庫出貨24小時到貨；未另扣貨物稅退稅、個人券、點數、信用卡或登記回饋。原廠建議售價NT$28,900另供比較。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "移動式完整除濕機，售價未明示到府設定；請依原廠說明安排進排風及排水空間，水箱需自行傾倒。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ05A900KQVOJ/000001_1795597306.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ05-A900KQVOJ",
+  "buyLabel": "PChome｜28L大地棕新品",
+  "specs": [
+    "除濕：雙變頻，28L／日（27°C、60%RH）；官方標示適用35坪，實際依濕度與空間條件",
+    "能效：台灣1級能源效率，能源因數2.99 L／kWh；額定消耗功率390W",
+    "水箱：6.5L易拉式水箱；40–80%濕度設定、六種除濕模式、1–24小時定時",
+    "清淨：負離子、UVC及多重過濾濾網，濾網與機身需定期清潔",
+    "操作：LED觸控面板、三段出風、360度萬向輪與隱藏手把",
+    "尺寸：寬39 x 高62 x 深28 cm（官方原序寬x高x深）",
+    "重量：產品淨重17 kg",
+    "供電：台灣110V／60Hz，390W"
+  ],
+  "description": "Coloris 28L以較大的日除濕量與6.5L水箱補充Whirlpool既有15L、20L選項，適合較大空間或大量曬衣需求。台灣官方本型規格及PChome完整新品、公開價格與供貨已互證。",
+  "pros": [
+    "28L／日與6.5L水箱提供比15L、20L更大的容量選項",
+    "台灣1級能效與110V／60Hz規格明確",
+    "360度萬向輪與隱藏手把方便在同樓層移動"
+  ],
+  "cons": [
+    "本體17kg、寬39cm，搬運與收納前需量空間",
+    "公開價較既有15L、20L機種高，小房間需比較容量與預算",
+    "可信上市日期與可驗證歷史最低價尚未確認，集中負評查詢亦有搜尋存取限制"
+  ],
+  "bestFor": "有較大除濕容量或室內乾衣需求，接受17kg機身與較高預算的台灣家庭。",
+  "recommendation": "大容量參考：比較28L與既有20L價差、6.5L水箱傾倒頻率及實際擺放空間；官方35坪為參考，不取代現場濕度與通風評估。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "本輪重取飛比與FindPrice exact WDEV280STW，僅見同款當期NT$25,900；Lowcast同PChome SKU DMBQ05-A900KQVOJ只有自2026-12-11起1天NT$25,900記錄，無原日完整供貨、公開單件價及購買條件存證。不同容量、WDEV280MTW／其他尾碼、配件、折價券與會員回饋排除；現價及建議售價不建立第一史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-12",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"WDEV280STW\" site:mobile01.com",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Amobile01.com"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "\"WDEV280STW\" site:ptt.cc",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Aptt.cc"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"WDEV280STW\" site:reddit.com",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Areddit.com"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "\"WDEV280STW\" site:dcard.tw",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=%22WDEV280STW%22%20site%3Adcard.tw"
+      }
+    ]
+  },
+  "score": 83,
+  "voltage": "台灣110V／60Hz，額定390W",
+  "warranty": "PChome本SKU標示3年保固；保固範圍依原廠條款與購買憑證。台灣惠而浦客服0800-258-558／02-66211686。",
+  "tags": [
+    "28L大容量",
+    "雙變頻",
+    "1級能效",
+    "6.5L水箱",
+    "台灣公司貨"
+  ]
+}
 ]);
 })();

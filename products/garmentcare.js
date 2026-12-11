@@ -131,9 +131,9 @@
       "currency": "TWD",
       "amount": 26811,
       "converted": 26811,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 26811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 26811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900J8NAE/000001_1775034251.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900J8NAE",
@@ -241,11 +241,11 @@
     "name": "LG Styler 第二代蒸氣電子衣櫥 奢華鏡面",
     "price": {
       "currency": "TWD",
-      "amount": 52400,
-      "converted": 52400,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 51900,
+      "converted": 51900,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同R723MB公開價NT$52,400，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-12 PChome 同R723MB公開價NT$51,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900HWRR6/000001_1762826052.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRR6",
@@ -282,15 +282,15 @@
     "releaseDate": "2024-10-09",
     "historicalLow": {
       "status": "found",
-      "amount": 52400,
+      "amount": 51900,
       "currency": "TWD",
-      "converted": 52400,
+      "converted": 51900,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRR6",
       "sourceTitle": "LG R723MB 原商品頁",
-      "evidenceSnippet": "2026-12-09 原商品主標題：Styler蒸氣電子衣櫥Objet Collection R723MB 五件組 (手持蒸氣掛燙款 /掛燙機)；PChome DPAI1L-A900HWRR6 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 13；採公開價 NT$52,400。 低於原有同款紀錄。",
+      "evidenceSnippet": "2026-12-12 原商品主標題：Styler蒸氣電子衣櫥Objet Collection R723MB 五件組 (手持蒸氣掛燙款 /掛燙機)；PChome DPAI1L-A900HWRR6 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 13；採公開價 NT$51,900。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-12",
       "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
@@ -353,11 +353,11 @@
     "name": "LG Styler 第二代蒸氣電子衣櫥 雪霧白（HandySteamer）",
     "price": {
       "currency": "TWD",
-      "amount": 51400,
-      "converted": 51400,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 50900,
+      "converted": 50900,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同R723SB公開價NT$51,400，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-12 PChome 同R723SB公開價NT$50,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900HWRRX/000001_1762826053.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRRX",
@@ -394,15 +394,15 @@
     "releaseDate": "2024-10-09",
     "historicalLow": {
       "status": "found",
-      "amount": 51400,
+      "amount": 50900,
       "currency": "TWD",
-      "converted": 51400,
+      "converted": 50900,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRRX",
       "sourceTitle": "LG R723SB 原商品頁",
-      "evidenceSnippet": "2026-12-09 原商品主標題：Styler蒸氣電子衣櫥Objet Collection R723SB 五件組 (手持蒸氣掛燙款 /掛燙機)；PChome DPAI1L-A900HWRRX 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 2；採公開價 NT$51,400。 低於原有同款紀錄。",
+      "evidenceSnippet": "2026-12-12 原商品主標題：Styler蒸氣電子衣櫥Objet Collection R723SB 五件組 (手持蒸氣掛燙款 /掛燙機)；PChome DPAI1L-A900HWRRX 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 1；採公開價 NT$50,900。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-12",
       "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
@@ -575,13 +575,13 @@
       "currency": "TWD",
       "amount": 37799,
       "converted": 37799,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 37799保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 Costco好市多同E523IR公開單品價NT$37,799（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/ha6/h6b/81437973610526.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/LG-WiFi-Styler-Smart-Enabled-Steam-Closet-E523IR/p/133957",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "容量：3 件吊掛衣物＋褲管護理",
       "護理技術：TrueSteam 蒸氣護理與 Moving Hanger 動態衣架",
@@ -684,10 +684,10 @@
     "price": {
       "currency": "USD",
       "amount": 2199,
-      "converted": 72633,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-10 匯率換算",
+      "converted": 72730,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-11 重新核對原購買頁同LG SC5GMR80H／既有規格版本，主區公開USD 2,199與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-12 重新核對原購買頁同LG SC5GMR80H／既有規格版本，主區公開USD 2,199與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/80ff5e54-eada-4b61-a822-7b8e27555153/Styler-SC5GMR80H-gallery-01_5000x5000?io=transform:fill,width:1024",
     "buyUrl": "https://www.lg.com/us/washers-dryers/lg-sc5gmr80h-styler-steam-closet",
@@ -796,10 +796,10 @@
     "price": {
       "currency": "USD",
       "amount": 1999,
-      "converted": 66027,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-10 匯率換算",
+      "converted": 66115,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-11 重新核對原購買頁同LG SC5MAR4G／既有規格版本，主區公開USD 1,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-12 重新核對原購買頁同LG SC5MAR4G／既有規格版本，主區公開USD 1,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/98065e7a-bef7-4fef-9ab3-8354575893da/Styler-SC5MAR4G-gallery-01_5000x5000?io=transform:fill,width:1024",
     "buyUrl": "https://www.lg.com/us/washers-dryers/lg-sc5mar4g-styler-steam-closet",
@@ -908,10 +908,10 @@
     "price": {
       "currency": "USD",
       "amount": 1699,
-      "converted": 56118,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-10 匯率換算",
+      "converted": 56193,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-11 重新核對原購買頁同LG S3MFBN／既有規格版本，主區公開USD 1,699與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-12 重新核對原購買頁同LG S3MFBN／既有規格版本，主區公開USD 1,699與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/f09c059c-80e3-415a-afec-17d204454e7c/Styler-S3MFBN-gallery-01_5000x5000?io=transform:fill,width:1024",
     "buyUrl": "https://www.lg.com/us/washers-dryers/lg-s3mfbn-styler-steam-closet",
@@ -1020,10 +1020,10 @@
     "price": {
       "currency": "USD",
       "amount": 1499,
-      "converted": 49512,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-10 匯率換算",
+      "converted": 49578,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-11 重新核對原購買頁同LG S3WFBN／既有規格版本，主區公開USD 1,499與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-12 重新核對原購買頁同LG S3WFBN／既有規格版本，主區公開USD 1,499與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
     },
     "image": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/40e1eddc-4b4d-446b-afcf-fc792acdf3f8/Styler-S3WFBN-gallery-01_5000x5000?io=transform:fill,width:1024",
     "buyUrl": "https://www.lg.com/us/washers-dryers/lg-s3wfbn-styler-steam-closet",
@@ -1132,9 +1132,9 @@
     "price": {
       "currency": "USD",
       "amount": 1499,
-      "converted": 49512,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 重新覆核：LG美國原S3RFBN主區只顯示Other Model Available／Find a Retailer，1299為下方S3CW推薦機；未取得原型號可購現價，亦不把替代推薦視為停產證明。 本卡USD 1499保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 49578,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 重新覆核：LG美國原S3RFBN主區只顯示Other Model Available／Find a Retailer，1299為下方S3CW推薦機；未取得原型號可購現價，亦不把替代推薦視為停產證明。 本卡USD 1499保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/d0843109-3129-40be-b3b9-325bb4ef78de/Styler-S3RFBN-gallery-01_5000x5000?io=transform:fill,width:1024",
     "buyUrl": "https://www.lg.com/us/washers-dryers/lg-s3rfbn-styler-steam-closet",
@@ -1243,9 +1243,9 @@
     "price": {
       "currency": "KRW",
       "amount": 2327320,
-      "converted": 58269,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 2327320保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 58069,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 2327320保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/bcebeb93-4709-4c18-b685-e159e476dcfd.png",
     "buyUrl": "https://prod.danawa.com/info/?pcode=108410873",
@@ -1354,9 +1354,9 @@
     "price": {
       "currency": "KRW",
       "amount": 2061500,
-      "converted": 51613,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 2061500保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 51437,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 2061500保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/a5e2b9e4-2578-420b-a4e9-03f9af8a98a4.png",
     "buyUrl": "https://prod.danawa.com/info/?pcode=107770493",
@@ -1465,9 +1465,9 @@
     "price": {
       "currency": "KRW",
       "amount": 2061500,
-      "converted": 51613,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 2061500保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 51437,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 2061500保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/b79b910e-17e9-4844-b199-726f9a7a3810.png",
     "buyUrl": "https://prod.danawa.com/info/?pcode=107770475",
@@ -1576,9 +1576,9 @@
     "price": {
       "currency": "KRW",
       "amount": 1970600,
-      "converted": 49338,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 1970600保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 49169,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 1970600保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/76d4f74e-0c3a-42e1-89f8-426d5859c6d0.png",
     "buyUrl": "https://prod.danawa.com/info/?pcode=107770397",
@@ -1687,9 +1687,9 @@
     "price": {
       "currency": "KRW",
       "amount": 1919030,
-      "converted": 48046,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 1919030保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 47882,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 1919030保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/51d56ac5-a158-40ac-8c0a-40369bd7fd13.png",
     "buyUrl": "https://prod.danawa.com/info/?pcode=108411020",
@@ -1798,9 +1798,9 @@
     "price": {
       "currency": "KRW",
       "amount": 1694250,
-      "converted": 42419,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 1694250保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 42274,
+      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡KRW 1694250保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/a6dfd1ea-ae12-4bd7-b437-8fbbab8ccbe7.png",
     "buyUrl": "https://prod.danawa.com/info/?pcode=108411242",
@@ -1909,14 +1909,14 @@
     "price": {
       "currency": "JPY",
       "amount": 328680,
-      "converted": 67382,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 重新覆核：Sofmap原HCC-R600AL-X主價328680JPY但お取り寄せ、約三週間出貨，未確認主下單入口，不當即時現貨。 本卡JPY 328680保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。",
+      "converted": 67341,
+      "confidence": "2026-12-12 原通路需約1個半月訂貨，金額保留先前參考價；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 Sofmap原HCC-R600AL-X主區標示328680 JPY，但お取り寄せ、約1個半月出貨，沒有即時現貨證據；保留先前參考價，實際交期與當日金額請向原通路確認。 未含國際運費、進口稅、電壓／插頭與台灣保固風險。",
       "basis": "retailer_current"
     },
     "image": "https://panasonic.jp/content/experience-fragments/panasonic/jp/ja/content/smartcloset/products/HCC-R600AR/lp4_ind1_HCC-R600AR_cxf/master/_jcr_content/root/c_lay014/c_lay001_434717760_c_1343778137/c_lay011/c_gen003.coreimg.png/1743734842467/hcc-r600al-link-864x648-250403.png",
     "buyUrl": "https://www.sofmap.com/product_detail.aspx?sku=24993039",
-    "buyLabel": "Sofmap 日本（約兩週調貨）（當日價格／供貨待確認）",
+    "buyLabel": "Sofmap 日本（約1個半月調貨）（當日價格／供貨待確認）",
     "specs": [
       "容量：3 件吊掛衣物",
       "護理技術：nanoe X 除菌消臭與蒸氣皺褶伸展",

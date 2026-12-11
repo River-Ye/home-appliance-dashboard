@@ -19,8 +19,8 @@
       "currency": "TWD",
       "amount": 21900,
       "converted": 21900,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 重新核對原購買頁同Dyson V12 Detect Slim Fluffy SV46／既有規格版本，主區公開TWD 21,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 重新核對原購買頁同Dyson V12 Detect Slim Fluffy SV46／既有規格版本，主區公開TWD 21,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900JVQDR/000001_1775552057.jpg",
@@ -118,9 +118,9 @@
       "currency": "TWD",
       "amount": 17111,
       "converted": 17111,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-11 原商品配送主區明示預購；配送資訊；超大材積；PChome 倉庫出貨，本商品不受24h到貨限制；說明；預購；接單後陸續安排出貨，最晚出貨日為 2027/01/15；可宅配到府，滿 $490 起免運；。保留先前參考價，不作為可購現價或史低。 本卡TWD 17111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；超大材積；PChome 倉庫出貨，本商品不受24h到貨限制；說明；預購；接單後陸續安排出貨，最晚出貨日為 2027/01/15；可宅配到府，滿 $490 起免運；。保留先前參考價，不作為可購現價或史低。 本卡TWD 17111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLX9W/000001_1744871467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLX9W",
@@ -216,8 +216,8 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原商品配送主區明示預購；配送資訊；大材積；PChome 倉庫出貨，本商品不受24h到貨限制；說明；預購；接單後陸續安排出貨，最晚出貨日為 2027/01/15；可宅配到府，滿 $490 起免運；。保留先前參考價，不作為可購現價或史低。 本卡TWD 11111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；大材積；PChome 倉庫出貨，本商品不受24h到貨限制；說明；預購；接單後陸續安排出貨，最晚出貨日為 2027/01/15；可宅配到府，滿 $490 起免運；。保留先前參考價，不作為可購現價或史低。 本卡TWD 11111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900JI8XJ/000001_1764582934.jpg",
@@ -509,8 +509,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900I2DSH/000001_1780465775.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-1900I2DSH",
@@ -700,9 +700,11 @@
     "name": "V15 Detect Fluffy 智慧無線吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 17900,
-      "converted": 17900,
-      "confidence": "PChome 2026-10-23 exact-model 公開價；有正值 Price.Low 時優先於 Price.P"
+      "amount": 16688,
+      "converted": 16688,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-12 PChome 同V15 Detect Fluffy SV47公開價NT$16,688，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T09:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX00A900HC7B6/000001_1782183523.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900HC7B6",
@@ -735,16 +737,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 17363,
+      "amount": 16688,
       "currency": "TWD",
-      "converted": 17363,
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Dyson-%E6%88%B4%E6%A3%AEV15-Detect-Fluffy-SV47-%E5%BC%B7%E5%8B%81%E6%99%BA%E6%85%A7%E7%84%A1%E7%B7%9A%E5%90%B8%E5%A1%B5%E5%99%A8-%E9%9B%99%E4%B8%BB%E5%90%B8%E9%A0%AD%E7%B5%84-11097062.html",
-      "sourceTitle": "Yahoo購物中心 商品頁：Dyson 戴森V15 Detect Fluffy SV47 強勁智慧無線吸塵器 | 無線吸塵器 | Yahoo購物中心",
-      "evidenceSnippet": "Yahoo購物中心 原始商品頁／API 於 2026-07-11 顯示同型號新品公開價 17363 TWD，低於既有可驗證史低。",
+      "converted": 16688,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900HC7B6",
+      "sourceTitle": "Dyson V15 Detect Fluffy SV47 原商品頁",
+      "evidenceSnippet": "2026-12-12 原商品主標題：V15 Detect Fluffy SV47 智慧無線吸塵器(大容量0.77L/除螨機/寵物家庭/原廠公司貨)；PChome DMAX00-A900HC7B6 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 20；採公開價 NT$16,688。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
-      "confidence": "high",
-      "checkedAt": "2026-07-11",
-      "note": "採用同型號、同尺寸／容量／規格的可信新品公開價；排除會員個人化折扣、信用卡回饋、點數、二手、福利品、展示、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-12",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -798,9 +800,9 @@
       "currency": "TWD",
       "amount": 6990,
       "converted": 6990,
-      "confidence": "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-05 人工核對PChome原SKU/API型號、套組與公開價格；不含個人券、點數或信用卡回饋。"
+      "note": "2026-12-12 PChome 同V8 Focus Mattress HH15公開價NT$6,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T09:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX00A900HC5BZ/000001_1780458569.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900HC5BZ",
@@ -994,8 +996,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 7990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 7990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUKMI/000001_1768459978.jpg",
@@ -1286,8 +1288,8 @@
       "currency": "TWD",
       "amount": 2912,
       "converted": 2912,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 重新核對原購買頁同Plus Minus Zero XJC-Y011／既有規格版本，主區公開TWD 2,912與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 重新核對原購買頁同Plus Minus Zero XJC-Y011／既有規格版本，主區公開TWD 2,912與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900J8H81/000001_1757576197.jpg",
@@ -1384,8 +1386,8 @@
       "currency": "TWD",
       "amount": 3490,
       "converted": 3490,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900HA30V/000001_1709535798.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX3T-A900GYQP6",
@@ -1579,8 +1581,8 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 重新核對原購買頁同Dyson SV50／既有規格版本，主區公開TWD 19,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 重新核對原購買頁同Dyson SV50／既有規格版本，主區公開TWD 19,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX00A900JPJ7H/000001_1777291832.jpg",
@@ -2259,14 +2261,14 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26424,
-      "confidence": "2026-12-11 原通路同款缺貨，保留先前參考價；ExchangeRate-API 2026-12-10 匯率換算",
-      "note": "2026-12-11 Dreame美國原Aero Ultra Steam主區US$799.99明示Sold Out；同一規格資料也為不可供貨，不從其他推薦商品移轉價格。 本卡USD 799.99保留為先前參考價，實際補貨請向通路確認。未含國際運費、進口稅、電壓／插頭與台灣保固風險。",
+      "converted": 26459,
+      "confidence": "2026-12-12 原通路同款缺貨，保留先前參考價；ExchangeRate-API 2026-12-11 匯率換算",
+      "note": "2026-12-12 Dreame美國原Aero Ultra Steam主區US$799.99沒有主要加入購物車，目前只顯示外連購買入口；同一規格資料為不可供貨，不從推薦商品或外連移轉價格。 本卡USD 799.99保留為先前參考價，實際補貨請向通路確認。未含國際運費、進口稅、電壓／插頭與台灣保固風險。",
       "basis": "retailer_current"
     },
     "image": "https://m.media-amazon.com/images/I/61Yuy5vtWFL._AC_SL1500_.jpg",
     "buyUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
-    "buyLabel": "Dreame 美國（Sold Out）",
+    "buyLabel": "Dreame 美國（供貨待確認）",
     "specs": [
       "蒸氣／熱水／Smart／Eco／吸水／FoamWash 濕乾洗地模式",
       "30,000Pa 吸力；主機額定功率 400W",
@@ -2301,14 +2303,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22460,
+      "converted": 22490,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-10 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-11 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2360,9 +2362,11 @@
     "name": "V16 Piston Animal 強勁雙錐吸塵器（雙主吸頭組）",
     "price": {
       "currency": "TWD",
-      "amount": 30900,
-      "converted": 30900,
-      "confidence": "PChome 24h 2026-07-30 exact-model API 公開價；Price.Low 無正值時採 Price.P，Qty 19"
+      "amount": 29688,
+      "converted": 29688,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-12 PChome 同SV53-A公開價NT$29,688，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T09:59:59+08:00。"
     },
     "image": "https://dysonshop.blob.core.windows.net/products/dyson-v16-piston-animal-black-copper/hero-1781626080-480x480.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900K78B0",
@@ -2401,16 +2405,16 @@
     "releaseDate": "2026",
     "historicalLow": {
       "status": "found",
-      "amount": 30900,
+      "amount": 29688,
       "currency": "TWD",
-      "converted": 30900,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAX00-A900K78B0",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Dyson 戴森 V16 Piston Animal SV53-A 強勁雙錐吸塵器 (長達70分鐘續航力/雙錐無纏結吸頭/智慧光學吸頭/寵物家庭)",
-      "evidenceSnippet": "Lowcast 同刊登 DMAX00-A900K78B0 逐日價格於 2026-11-14 收在 NT$30,900。同日 PChome 同 SKU 原商品公開價格相同，API Qty 2。",
-      "sourceKind": "price_history",
+      "converted": 29688,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900K78B0",
+      "sourceTitle": "Dyson SV53-A 原商品頁",
+      "evidenceSnippet": "2026-12-12 原商品主標題：V16 Piston Animal SV53-A 強勁雙錐吸塵器 (長達70分鐘續航力/雙錐無纏結吸頭/智慧光學吸頭/寵物家庭)；PChome DMAX00-A900K78B0 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 19；採公開價 NT$29,688。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-12",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2464,9 +2468,9 @@
       "currency": "TWD",
       "amount": 4199,
       "converted": 4199,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 重新核對原購買頁同Roborock H10A3A／既有規格版本，主區公開TWD 4,199與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-12 重新核對原購買頁同Roborock H10A3A／既有規格版本，主區公開TWD 4,199與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "image": "https://i2.momoshop.com.tw/1781023801/goodsimg/0014/440/294/14440294_R_m.webp",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-h60",
@@ -3238,7 +3242,7 @@
       "converted": 17111,
       "basis": "retailer_current",
       "confidence": "2026-12-09 同版本供貨條件已核對，金額保留先前參考價",
-      "note": "2026-12-11 重新覆核：原F25 Ultra Steam Gen2主標仍預購，主價17112，當日原頁預計1月下旬依訂單出貨，不能延用11月中交期；仍保留17111先前參考價，預購非現貨／史低，實際交期需向通路確認。"
+      "note": "2026-12-12 重新覆核：原F25 Ultra Steam Gen2主標仍預購，主價17112，當日原頁預計1月下旬依訂單出貨，不能延用11月中交期；仍保留17111先前參考價，預購非現貨／史低，實際交期需向通路確認。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/F25_Ultra_Steam_Gen_2_1_1200x1200.png?v=1790784065",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2",
@@ -3426,10 +3430,10 @@
     "price": {
       "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 6612,
-      "converted": 6612,
-      "confidence": "2026-12-11 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-11 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 6612保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "amount": 6159,
+      "converted": 6159,
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 PChome 同F204公開價NT$6,159，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -3437,7 +3441,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAXAZA900KCKGP/000001_1787816254.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAXAZ-A900KCKGP",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "乾式無線直立／手持式，內建智慧塵量偵測與 LCD 顯示",
       "最高吸力 280 AW、最大真空壓力 27,000 Pa，依原廠測試條件",
@@ -3627,8 +3631,8 @@
       "amount": 11999,
       "converted": 11999,
       "basis": "retailer_current",
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 重新核對原購買頁同Roborock H9A4A／既有規格版本，主區公開TWD 11,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-12 重新核對原購買頁同Roborock H9A4A／既有規格版本，主區公開TWD 11,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
     },
     "installation": {
       "status": "not_stated",
