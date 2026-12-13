@@ -219,8 +219,8 @@
       "currency": "TWD",
       "amount": 22406,
       "converted": 22406,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 22406保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900IXED0/000001_1749708993.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900IXED0",
@@ -318,13 +318,13 @@
       "currency": "TWD",
       "amount": 28800,
       "converted": 28800,
-      "confidence": "2026-12-09 同版本價格／供貨待確認",
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新覆核：三井原URL回到其他商品首頁，沒有AX-XP10主商品區，HTTP200不足以證明同型號可買，未修復為已停售PChome或其他顏色商品。 本卡TWD 28800保留先前參考價，同版本當日價格與供貨請向原通路確認。"
+      "note": "2026-12-13 三井連結未顯示 AX-XP10T 商品，另查 PChome 紅白兩色合併頁已售完。 保留先前參考價 TWD 28,800，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ021900I5KFC/000001_1779346148.jpg",
     "buyUrl": "https://www.sanjing3c.com.tw/prod.php?id=UD10_AXXP10T",
-    "buyLabel": "三井3C（原刊登錯誤／價格待確認）（當日價格／供貨待確認）",
+    "buyLabel": "三井 3C（原頁失效，價格待確認）",
     "specs": [
       "30L",
       "尺寸：寬 50 x 深 46.5 x 高 42 cm",
@@ -422,9 +422,9 @@
       "currency": "USD",
       "amount": 499.95,
       "converted": 16535,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-13 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新核對原購買頁同Breville Joule Oven Air Fryer Pro／既有規格版本，主區公開USD 499.95與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-13 Breville Joule Oven Air Fryer Pro 同規格原購買頁公開價 USD 499.95，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/BOV950/BOV950BSS1BUS1/pdp3.png?pdp=",
     "buyUrl": "https://www.breville.com/en-us/product/bov950",
@@ -720,8 +720,8 @@
       "currency": "TWD",
       "amount": 29610,
       "converted": 29610,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 29610保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ7P1900HCI3E/000001_1782972848.jpg",
@@ -924,8 +924,8 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900HF91A/000001_1768545220.jpg",
@@ -1624,8 +1624,8 @@
       "currency": "TWD",
       "amount": 14900,
       "converted": 14900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 14900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ0FA900AEX9T/000001_1765349539.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ0F-A900AEX9T",
@@ -2333,10 +2333,10 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14883,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "converted": 14882,
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 449.99保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "note": "2026-12-13 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 449.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/MW101_01.jpg",
     "buyUrl": "https://www.sharkninja.com/ninja-crispi-microwave/MW101.html",
@@ -2441,9 +2441,9 @@
       "currency": "TWD",
       "amount": 9900,
       "converted": 9900,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新核對原購買頁同NINJA SFP701TW／既有規格版本，主區公開TWD 9,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-13 NINJA SFP701TW 同規格原購買頁公開價 TWD 9,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "image": "https://sharkninja.tw/cdn/shop/files/1_814ff1dc-2e54-41b6-84b8-bf2af373ecac.jpg?v=1769416258",
     "buyUrl": "https://sharkninja.tw/products/combi-sfp701tw",
@@ -2549,8 +2549,8 @@
       "amount": 7994,
       "converted": 7994,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 7994保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2744,8 +2744,8 @@
       "amount": 36900,
       "converted": 36900,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 同版本價格／供貨待確認",
-      "note": "2026-12-12 重新覆核：全國電子原NN-BS10EK主價32900與主購買入口仍有「預購商品10月中陸續出貨」說明，舊交期無法作為現貨證據，先保留36900參考價，需向通路確認實際交期。 實際同版本金額與供貨請向原通路確認。"
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-13 全國電子雖列 32,900 元，仍標示預購且 10 月中出貨日已過，交期未確認。 保留先前參考價 TWD 36,900，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -2753,7 +2753,7 @@
     },
     "image": "https://ecimg.elifemall.com.tw/App_Images/753/ERPItem/2026/1013/m_654bcbde-f878-46de-af3f-1d22ea36845b.jpg.webp",
     "buyUrl": "https://www.elifemall.com.tw/product/2166309",
-    "buyLabel": "全國電子（可訂購／交期待確認）（當日價格／供貨待確認）",
+    "buyLabel": "全國電子（預購交期待確認）",
     "specs": [
       "類型：30L蒸烘烤氣炸微波爐；蒸氣、烘烤、燒烤、氣炸與微波五合一，台灣完整型號NN-BS10EK",
       "加熱：64眼紅外線自動加熱感知、旋風微波加熱技術；微波輸出1000W、火力6段",

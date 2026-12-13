@@ -202,9 +202,9 @@
       "currency": "TWD",
       "amount": 4200,
       "converted": 4200,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 4200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLYA900EV5DV/000001_1649666306.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMABLY-A900EV5DV",
@@ -1066,9 +1066,9 @@
       "currency": "TWD",
       "amount": 1890,
       "converted": 1890,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 1890保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 此賣場已停止販售，原廠未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE18A900K5EJK/000001_1782367256.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/TECO%E6%9D%B1%E5%85%83-11%E5%90%8B%E6%99%BA%E8%83%BD%E8%81%B2%E6%8E%A7DC%E9%A6%AC%E9%81%943D%E5%BE%AA%E7%92%B0%E6%89%87-XYFXA1101CB-12063164.html",
@@ -1851,8 +1851,8 @@
       "currency": "TWD",
       "amount": 3690,
       "converted": 3690,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同IRIS OHYAMA PCF-CDP18TEC／既有規格版本，主區公開TWD 3,690與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 IRIS OHYAMA PCF-CDP18TEC 同規格原購買頁公開價 TWD 3,690，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
       "basis": "retailer_current"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/69ccee7a1cf502b0b21ecdd0/original.jpg?1775038073=&owner_id=6976e3a5a39620001e911a08",
@@ -1954,13 +1954,13 @@
       "currency": "TWD",
       "amount": 5690,
       "converted": 5690,
-      "confidence": "2026-11-02 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-02 momo 所選PK-18S03T主商品促銷價5690，原5290活動已不在主價；市售6990不採，數量1至20，1年保固。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://www.tw.sharp/sites/default/files/styles/resize_640x640/public/2026-05/PK-18S03T-H.png?itok=HVyf5ufH",
     "buyUrl": "https://www.momoshop.com.tw/product/15360868",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "Plasmacluster NEXT 自動除菌離子與抗菌扇葉",
       "10 段風量；最遠送風距離約 24m；適用約 15 坪",
@@ -2162,18 +2162,19 @@
     "name": "GreenFan Cirq 綠化循環扇",
     "price": {
       "currency": "TWD",
-      "amount": 4990,
-      "converted": 4990,
-      "confidence": "BALMUDA 台灣官方商城於 2026-08-20 的 exact-model 可購公開售價 NT$4,990",
-      "basis": "retailer_current"
+      "amount": 6990,
+      "converted": 6990,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-13 BALMUDA 台灣官方商城黑白款 EGF-3300-WK 單件售價 6,990 元，提供宅配。未扣登錄贈券或滿額贈品。"
     },
     "installation": {
       "status": "not_stated",
       "note": "台灣官方商城價格為可自行擺放使用的循環扇商品價，未標示含到府安裝；隨附交流電源線與遙控器。"
     },
     "image": "https://www.balmuda.com.tw/upload/products/b_2509151128590000001.jpg",
-    "buyUrl": "https://www.balmuda.com.tw/shop.php?cID=4",
-    "buyLabel": "BALMUDA 台灣官方商城 exact-model 新品",
+    "buyUrl": "https://www.balmuda.com.tw/item/13/GreenFan%20Cirq%20%E5%BE%AA%E7%92%B0%E6%89%87/?W=Shop",
+    "buyLabel": "BALMUDA 台灣官方商城",
     "specs": [
       "雙層 14 葉片 GreenFan 結構；4 段風量",
       "最大風量 52 m³/min；官方標示最遠送風 15m",

@@ -17,15 +17,15 @@
     "name": "16 吋 DC 微電腦定時電風扇",
     "price": {
       "currency": "TWD",
-      "amount": 3913,
-      "converted": 3913,
-      "confidence": "2026-11-17 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "原 PChome API 不再回傳該刊登。myfone 網路門市同型 F-H16GND 主商品，公開網路限定價 NT$3,913，放入購物車可用；登記贈與分期金額不計。",
+      "amount": 4590,
+      "converted": 4590,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 東隆電器 F-H16GND 科技灰 16 吋 DC 立扇，單件售價 4,590 元，可加入購物車。未採不同色號或分期月付金額。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB30A900EOQ24/000001_1753338098.png",
-    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203018419",
-    "buyLabel": "myfone 網路門市",
+    "buyUrl": "https://www.panashop.com.tw/prod/F-H16GND",
+    "buyLabel": "東隆電器",
     "specs": [
       "16 吋",
       "DC 變頻",
@@ -42,7 +42,7 @@
       "價格比入門 DC 扇高"
     ],
     "bestFor": "客廳、臥室日常長時間使用。",
-    "recommendation": "綜合推薦：Panasonic 售後維修穩，三千多元有 DC、遙控與足夠風量，長期使用 CP 最好。",
+    "recommendation": "綜合推薦：適合需要 16 吋風量、遙控與溫度感應，並重視台灣售後服務的人。",
     "score": 92,
     "voltage": "110V 台灣公司貨",
     "warranty": "台灣保固",
@@ -214,8 +214,8 @@
       "currency": "TWD",
       "amount": 9990,
       "converted": 9990,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900J971J/000001_1767758265.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J971J",
@@ -311,11 +311,12 @@
       "currency": "TWD",
       "amount": 1299,
       "converted": 1299,
-      "confidence": "momo購物 2026-07-11 頁面查核價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABP5A900HDZSK/000001_1760322125.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=12781787",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "16 吋",
       "DC 馬達",
@@ -407,8 +408,8 @@
       "currency": "TWD",
       "amount": 3050,
       "converted": 3050,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 3050保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLMA900EOROV/000001_1757038312.jpg",
@@ -897,12 +898,12 @@
       "currency": "TWD",
       "amount": 2152,
       "converted": 2152,
-      "confidence": "www.momoshop.com.tw 2026-09-05 人工核對 exact-model 公開單件價及可購狀態；非會員券、紅利或加購價",
-      "note": "2026-11-04 Chrome逐筆查核：Chrome原來源頁明示「商品目前無展售／網頁不存在」或「查無商品資料，商品不存在或已下架」；沒有可購主商品價格；不是原廠停產證據。 保留既有參考價，另查可信現售連結。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB1FA900JXKNN/000001_1776674767.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15180635",
-    "buyLabel": "momo（原來源無展售，查看供貨）",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "14 吋",
       "五片扇葉",
@@ -994,12 +995,12 @@
       "currency": "TWD",
       "amount": 1840,
       "converted": 1840,
-      "confidence": "momo購物 2026-07-11 頁面查核價",
-      "note": "2026-11-04 Chrome逐筆查核：Chrome原來源頁明示「商品目前無展售／網頁不存在」或「查無商品資料，商品不存在或已下架」；沒有可購主商品價格；不是原廠停產證據。 保留既有參考價，另查可信現售連結。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB1FA900JX6MJ/000001_1776674604.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15180637",
-    "buyLabel": "momo（原來源無展售，查看供貨）",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "12 吋",
       "五片扇葉",
@@ -1091,11 +1092,12 @@
       "currency": "TWD",
       "amount": 3290,
       "converted": 3290,
-      "confidence": "www.momoshop.com.tw 2026-09-06 exact-model 公開新品價人工覆核"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABPEA900JZZ0Q/000001_1778477239.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0001524/goodsDetail/TP00015240000436",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "16 吋",
       "DC 馬達",
@@ -1283,12 +1285,12 @@
       "currency": "TWD",
       "amount": 1407,
       "converted": 1407,
-      "confidence": "momo購物 2026-07-11 頁面查核價",
-      "note": "2026-11-04 Chrome逐筆查核：Chrome原來源頁明示「商品目前無展售／網頁不存在」或「查無商品資料，商品不存在或已下架」；沒有可購主商品價格；不是原廠停產證據。 保留既有參考價，另查可信現售連結。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABPMA900J334P/000001_1753932662.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14266032",
-    "buyLabel": "momo（原來源無展售，查看供貨）",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "14 吋",
       "DC 馬達",
@@ -1380,11 +1382,12 @@
       "currency": "TWD",
       "amount": 1341,
       "converted": 1341,
-      "confidence": "momo購物 2026-07-13 頁面查核價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMACAKA900G4VTV/000001_1779763282.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0006456/goodsDetail/TP00064560000408",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "時尚外型",
       "窄邊框",
@@ -1476,11 +1479,12 @@
       "currency": "TWD",
       "amount": 2961,
       "converted": 2961,
-      "confidence": "momo購物 2026-07-13 頁面查核價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABOWA900IUZ7V/000001_1780022324.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0006456/goodsDetail/TP00064560000573",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "DC",
       "渦輪循環",
@@ -1670,8 +1674,8 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 2999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hc9/h49/348867521806366.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/DeWALT-40-cm-Drum-Fan/p/9631000",
@@ -2090,8 +2094,8 @@
     "amount": 2899,
     "converted": 2899,
     "basis": "retailer_current",
-    "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 2899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
   },
   "installation": {
     "status": "not_stated",

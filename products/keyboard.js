@@ -42,8 +42,8 @@
       "amount": 8990,
       "converted": 8990,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同Sony KBD-G900／既有規格版本，主區公開TWD 8,990與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Sony KBD-G900 同規格原購買頁公開價 TWD 8,990，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "installation": {
       "status": "not_stated",
@@ -120,8 +120,8 @@
       "amount": 2690,
       "converted": 2690,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同K98M／SKU 920-013578（石墨黑）主商品區公開NT$2,690與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同K98M／SKU 920-013578（石墨黑）主商品區公開NT$2,690與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-ALTOKEYSK98MGraphite3QTRLCHT.jpg?v=1761497810",
     "buyUrl": "https://store.logitech.tw/products/k98m?variant=43052241354775",
@@ -218,8 +218,8 @@
       "amount": 349,
       "converted": 349,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同K120／SKU 920-002584（既有單一版本）主商品區公開NT$349與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同K120／SKU 920-002584（既有單一版本）主商品區公開NT$349與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -316,8 +316,8 @@
       "amount": 799,
       "converted": 799,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 同SKU版本售完，金額保留先前參考價",
-      "note": "2026-12-12 羅技台灣旗艦店同920-013497／SKU 920-013497（既有單一版本）選定頁主區明示售完；其他顏色、推薦商品與不同版本可購均不採。本卡NT$799保留為先前參考價，補貨與同版本金額請向通路確認，不推定整型停產。"
+      "confidence": "2026-12-13 同SKU版本售完，金額保留先前參考價",
+      "note": "2026-12-13 羅技台灣旗艦店同920-013497／SKU 920-013497（既有單一版本）選定頁主區明示售完；其他顏色、推薦商品與不同版本可購均不採。本卡NT$799保留為先前參考價，補貨與同版本金額請向通路確認，不推定整型停產。"
     },
     "installation": {
       "status": "not_stated",
@@ -414,8 +414,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同K380S／SKU 920-011745（石墨灰）主商品區公開NT$990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同K380S／SKU 920-011745（石墨灰）主商品區公開NT$990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -513,8 +513,8 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同K580／SKU 920-009212（黑）主商品區公開NT$1,290與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同K580／SKU 920-009212（黑）主商品區公開NT$1,290與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -611,8 +611,8 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同POP ICON KEYS／SKU 920-013091（潮玩黑）主商品區公開NT$1,290與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同POP ICON KEYS／SKU 920-013091（潮玩黑）主商品區公開NT$1,290與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -808,7 +808,8 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome核對台灣官方復古注音木星紅軸KBKCV6MR1、2990元及可加入購物車；真實variant網址可還原，不採靜音紅或茶軸圖片。"
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-13 Keychron 台灣官網已選定 KBKCV6MR1，本版本售罄，僅能登記到貨通知。 保留先前參考價 TWD 2,990，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -816,7 +817,7 @@
     },
     "image": "https://www.keychron.com.tw/cdn/shop/files/V6MR1.jpg?v=1748841113&width=1214",
     "buyUrl": "https://www.keychron.com.tw/products/keychron-v6-max-qmk-via-wireless-custom-mechanical-keyboard?variant=46398770544899",
-    "buyLabel": "Keychron Taiwan 官方商城",
+    "buyLabel": "Keychron 官方（所選版本售完）",
     "specs": [
       "類型：Gasket全尺寸三模機械鍵盤，完整成品非裸套",
       "配列：100%全尺寸，含數字區與旋鈕",
@@ -1301,7 +1302,8 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-08-31根代理Chrome核對注音深空灰KBKCB1PK1現價1290與可加入購物車；頁尾988其他版本最低價不採。"
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-13 Keychron 台灣官網已選定 KBKCB1PK1，本版本售罄，僅能登記到貨通知。 保留先前參考價 TWD 1,290，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -1309,7 +1311,7 @@
     },
     "image": "https://www.keychron.com.tw/cdn/shop/files/B1PK1.jpg?v=1733471480&width=1214",
     "buyUrl": "https://www.keychron.com.tw/products/keychron-b1-pro-ultra-slim-wireless-keyboard?variant=45786093617411",
-    "buyLabel": "Keychron Taiwan 官方商城",
+    "buyLabel": "Keychron 官方（所選版本售完）",
     "specs": [
       "類型：剪刀腳薄型三模鍵盤，完整成品非裸套",
       "配列：75% ANSI、77鍵，無独立數字區",
@@ -1536,8 +1538,8 @@
       "amount": 1490,
       "converted": 1490,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同920-010953／SKU 920-010953（黑）主商品區公開NT$1,490與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同920-010953／SKU 920-010953（黑）主商品區公開NT$1,490與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -1635,8 +1637,8 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同920-011596／SKU 920-011596（石墨灰）主商品區公開NT$2,990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同920-011596／SKU 920-011596（石墨灰）主商品區公開NT$2,990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -1833,8 +1835,8 @@
       "currency": "TWD",
       "converted": 1811,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2031,7 +2033,8 @@
       "currency": "TWD",
       "converted": 6437,
       "basis": "retailer_current",
-      "confidence": "2026-09-01 Chrome台灣地區官方海外商店直接報價TWD6437，非外幣換算；ANSI US／Black PCR ABS／預裝PBT成品可售，不含國際運費與進口稅，不扣個人優惠。"
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-13 原配置尚未選定外殼及配列，無法由起售價認定黑色 ANSI 完整成品價格。 保留先前參考價 TWD 6,437，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2039,7 +2042,7 @@
     },
     "image": "https://wooting.io/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F1008%2F0269%2F1355%2Ffiles%2FW80HE-PCR-Black-ANSI-US-PBT-Black.png%3Fv%3D1772142866&w=3840&q=75",
     "buyUrl": "https://wooting.io/configurator/wooting-80he?keycaps=none",
-    "buyLabel": "Wooting 官方海外商店",
+    "buyLabel": "Wooting 官方海外商店（規格待確認）",
     "specs": [
       "類型：霍爾效應磁軸有線鍵盤",
       "配列：80% ANSI US，具F列與方向鍵、無數字區",
@@ -2136,8 +2139,8 @@
       "amount": 1990,
       "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同920-012313／SKU 920-012313（石墨黑）主商品區公開NT$1,990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同920-012313／SKU 920-012313（石墨黑）主商品區公開NT$1,990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2235,8 +2238,8 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同920-010508／SKU 920-010508（石墨灰）主商品區公開NT$2,990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同920-010508／SKU 920-010508（石墨灰）主商品區公開NT$2,990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2332,8 +2335,8 @@
       "currency": "TWD",
       "amount": 3088,
       "converted": 3088,
-      "confidence": "2026-12-09 同版本供貨條件已核對，金額保留先前參考價",
-      "note": "2026-12-12 重新覆核：原同復古色矮紅軸KBKCK3MQ1T明示售罄／到貨通知，3490不能下單；保留3088先前參考價，不移轉其他軸體或顏色。"
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-13 原頁復古色矮紅軸 KBKCK3MQ1T 已售罄，未將其他軸體售價移用。 保留先前參考價 TWD 3,088，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -2530,8 +2533,8 @@
       "amount": 3990,
       "converted": 3990,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同920-010763／SKU 920-010763（既有單一版本）主商品區公開NT$3,990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同920-010763／SKU 920-010763（既有單一版本）主商品區公開NT$3,990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2628,8 +2631,8 @@
       "amount": 3990,
       "converted": 3990,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同920-012948／SKU 920-012948（觸感軸）主商品區公開NT$3,990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同920-012948／SKU 920-012948（觸感軸）主商品區公開NT$3,990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2726,8 +2729,8 @@
       "amount": 4490,
       "converted": 4490,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同920-013257／SKU 920-013257（桃紅）主商品區公開NT$4,490與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同920-013257／SKU 920-013257（桃紅）主商品區公開NT$4,490與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2824,8 +2827,8 @@
       "currency": "TWD",
       "converted": 2690,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同920-012578／SKU 920-012578（黑）主商品區公開NT$2,690與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同920-012578／SKU 920-012578（黑）主商品區公開NT$2,690與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -2924,8 +2927,8 @@
       "amount": 3990,
       "converted": 3990,
       "basis": "retailer_current",
-      "confidence": "2026-11-03 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。 2026-11-03 Keychron台灣所選完整成品/軸體版本3990元，可加車；不採其他軸體、顏色或配件價。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Keychron 台灣官網已選定 KBKCK2HF1，單件公開價 3,990 元。"
     },
     "installation": {
       "status": "not_stated",
@@ -2933,7 +2936,7 @@
     },
     "image": "https://www.keychron.com.tw/cdn/shop/files/Keychron-K2-HE-75-Percent-Layout-Wireless-Magnetic-Switch-Custom-Keyboard-Special-Edition-Wooden-Black-RGB-Backlight-Double-Shot-PBT-Keycaps.jpg?v=1760595199&width=1214",
     "buyUrl": "https://www.keychron.com.tw/products/keychron-k2-he-wireless-magnetic-switch-keyboard?variant=46813890674947",
-    "buyLabel": "Keychron 台灣官方商店（來源待確認）",
+    "buyLabel": "Keychron 台灣官方商店",
     "specs": [
       "類型：75%三模磁軸鍵盤，黑木飾邊特仕完整成品，非全木TMR新版",
       "配列：ANSI 75%，保留F列與方向鍵，無數字鍵區",
@@ -3023,8 +3026,8 @@
       "amount": 7290,
       "converted": 7290,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 羅技台灣旗艦店同920-014090／SKU 920-014090（黑）主商品區公開NT$7,290與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 羅技台灣旗艦店同920-014090／SKU 920-014090（黑）主商品區公開NT$7,290與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "image": "https://cdn.shopify.com/s/files/1/0568/7787/5223/files/High_Resolution_PNG-PRO_X2_Rapid_Black_TOP_DOWN_US_WH_1500x1500px_1.jpg?v=1789981115",
     "buyUrl": "https://store.logitech.tw/products/pro-x2-rapid?variant=45519401353239",
@@ -3226,7 +3229,8 @@
       "amount": 6609,
       "converted": 6609,
       "basis": "retailer_current",
-      "confidence": "2026-10-23 Chrome官方Taiwan區域配置實價TWD6609，非外幣換算。Prebuilt/ANSI/Plastic-Dark/No-knob原生model53821627760923、ReadyToUse、InStock1–2工作天出貨且可加車；未含國際運費、進口稅，結帳另計。"
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-13 官方台灣地區所選 ANSI 深色塑膠外殼無旋鈕成品為預購，顯示 6,718 元，預計 12 月 16 日起出貨。 保留先前參考價 TWD 6,609，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3234,7 +3238,7 @@
     },
     "image": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/80HE-plus/prebuilt-images/80he-plus-prebuilt-ANSI-plastic-dark.webp",
     "buyUrl": "https://wooting.io/configurator/wooting-80he-plus?path=prebuilt&model=53821627760923&knob=none",
-    "buyLabel": "Wooting 官方海外商店（ANSI ABS Dark完整成品）",
+    "buyLabel": "Wooting 官方海外商店（預購）",
     "specs": [
       "類型：完整成品霍爾磁軸鍵盤，WK5B-US1-TIK-BK2B；不是Module／裸殼",
       "配列：80% ANSI US、功能列與方向鍵、一般空白鍵，無旋鈕；分裂空白鍵僅Module另案",
@@ -3425,8 +3429,8 @@
       "currency": "TWD",
       "amount": 6990,
       "converted": 6990,
-      "confidence": "2026/10/29 Chrome重開官方variant49296165470467，確認KBKCQ11UM1黑色英文SilkPOM紅軸6990元、加車按鈕可用；台灣官方一般出貨說明1–2工作天，實際交期依原店。",
-      "note": "Keychron 台灣原商品頁已選定本版本，主購買按鈕停用並標示售完，保留先前參考價。"
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-13 Keychron 台灣官網已選定 KBKCQ11UM1，本版本售罄，僅能登記到貨通知。 保留先前參考價 TWD 6,990，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -3434,7 +3438,7 @@
     },
     "image": "https://www.keychron.com.tw/cdn/shop/files/Q11Ultra-1.jpg?v=1784714058&width=800",
     "buyUrl": "https://www.keychron.com.tw/products/keychron-q11-ultra-8k-wireless-custom-mechanical-keyboard?variant=49296165470467",
-    "buyLabel": "Keychron 官方（所選紅軸已售完）",
+    "buyLabel": "Keychron 官方（所選版本售完）",
     "specs": [
       "類型：75%分離式三模機械鍵盤，左右2.4GHz無線同步；完整組裝成品非裸套",
       "配列：英文75%分離式89鍵，左右旋鈕與M1–M5巨集鍵；無獨立數字區",
@@ -3524,10 +3528,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 3790,
-      "converted": 3790,
+      "amount": 3590,
+      "converted": 3590,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 Chrome核對台灣官方原頁selected variant 48471088234755：KBKCK3UH6、黑色、RGB熱插拔、K Pro靜音紅軸皆為選定狀態，主價3790元，加入購物車啟用。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Keychron 台灣原廠 K3 Ultra 黑色注音、靜音紅軸 KBKCK3UH6，單件特價 3,590 元。"
     },
     "installation": {
       "status": "not_stated",

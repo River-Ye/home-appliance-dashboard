@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-12T00:00:00+08:00",
-    "total": 1306,
+    "checkedAt": "2026-12-13T00:00:00+08:00",
+    "total": 1307,
     "commonIssueProducts": 55,
-    "noCommonIssueProducts": 1251,
+    "noCommonIssueProducts": 1252,
     "pendingManualReview": 0,
     "commonIssues": 56,
     "searchUnavailable": 610,
@@ -61,7 +61,8 @@
       "2026-12-07 僅新增 Xiaomi H50、MOVA E50 Pro Ultra 的獨立逐型號研究；既有1301筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "2026-12-09 僅新增 ASUS PG259QWS Ace、ASUS XG259QWPG Ace 的獨立逐型號研究；既有1303筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "2026-12-12 僅新增 Whirlpool WDEV280STW 的獨立逐型號研究；既有1305筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
-      "本輪另依供貨覆核同步DDL902-MFVP名稱，僅移除預購標示，原始人工研究日期與證據保留。"
+      "本輪另依供貨覆核同步DDL902-MFVP名稱，僅移除預購標示，原始人工研究日期與證據保留。",
+      "2026-12-13 僅新增 SHARP DW-UX22FT-W 的獨立逐型號研究；既有1306筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
     ],
     "researchedThisRun": 1
   },
@@ -246040,6 +246041,160 @@
           "inspectedAt": "2026-12-11T23:37:45.114Z",
           "rawResultCount": 10,
           "note": "人工逐項檢查回傳標題與網址：均為非本型號及非目標站的無關結果，不視為本型號原頁候選；完整raw response保存於本輪artifacts。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [],
+      "reports": []
+    },
+    {
+      "id": "dehumidifier-sharp-dw-ux22ft-w",
+      "category": "dehumidifier",
+      "brand": "SHARP",
+      "model": "DW-UX22FT-W",
+      "name": "乾淨方 MAX 22L 雙氣流變頻清淨除濕機（雪霧白）",
+      "identity": {
+        "canonicalModel": "DW-UX22FT-W",
+        "lookupLabel": "SHARP DW-UX22FT-W",
+        "aliases": [
+          "SHARP DW-UX22FT-W",
+          "夏普 DW-UX22FT-W"
+        ],
+        "evidenceUrl": "https://tw.sharp/pci/aiot-inverter-dehumidifier/lifestyle/index.html"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "dehumidifier-sharp-dw-ux22ft-w",
+        "category": "dehumidifier",
+        "brand": "SHARP",
+        "model": "DW-UX22FT-W",
+        "name": "乾淨方 MAX 22L 雙氣流變頻清淨除濕機（雪霧白）",
+        "status": "completed",
+        "reviewedAt": "2026-12-13",
+        "reviewBatch": "dehumidifier",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Reddit",
+          "Dcard"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"DW-UX22FT-W\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22DW-UX22FT-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ],
+        "candidateDisposition": "DW-UX22FT-W 完整尾碼在 Mobile01、PTT、Reddit、Dcard 的分站搜尋均未找到相符討論。另查 DW-UX22FT 系列未發現可歸到雪霧白款的回報。Bing 四組結果均為德國之聲、手錶等無關頁面，未得到目標站原文。Yahoo 自營 12364769 目前尚無評價。可見資料有限，未達跨兩站六位獨立使用者回報同一問題的門檻。",
+        "representativeSources": [],
+        "candidateReviews": [],
+        "reviewerNote": "DW-UX22FT-W 完整尾碼在 Mobile01、PTT、Reddit、Dcard 的分站搜尋均未找到相符討論。另查 DW-UX22FT 系列未發現可歸到雪霧白款的回報。Bing 四組結果均為德國之聲、手錶等無關頁面，未得到目標站原文。Yahoo 自營 12364769 目前尚無評價。可見資料有限，未達跨兩站六位獨立使用者回報同一問題的門檻。",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate"
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-13",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"DW-UX22FT-W\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22DW-UX22FT-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T12:41:11.458Z",
+          "rawResultCount": 10,
+          "note": "搜尋結果沒有目標網站的同型號原頁，排除 DW 同字首的無關網站。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T12:41:11.600Z",
+          "rawResultCount": 10,
+          "note": "搜尋結果沒有目標網站的同型號原頁，排除 DW 同字首的無關網站。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DW-UX22FT-W\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22DW-UX22FT-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T12:41:11.931Z",
+          "rawResultCount": 10,
+          "note": "搜尋結果沒有目標網站的同型號原頁，排除 DW 同字首的無關網站。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T12:41:12.261Z",
+          "rawResultCount": 10,
+          "note": "搜尋結果沒有目標網站的同型號原頁，排除 DW 同字首的無關網站。"
         }
       ],
       "evidence": [],

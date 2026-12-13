@@ -135,10 +135,10 @@
       "currency": "TWD",
       "amount": 33760,
       "converted": 33760,
-      "confidence": "台灣林內官方產品頁 2026-08-14 exact-model 建議售價／定價",
+      "confidence": "2026-12-13 台灣林內官方先前建議售價，供貨待確認",
       "basis": "official_suggested",
       "scope": "single_unit",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+      "note": "2026-12-13 台灣林內官方規格頁無法開啟。33,760 元為先前建議售價，實際售價與供貨請向通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -2781,10 +2781,10 @@
       "currency": "TWD",
       "amount": 12800,
       "converted": 12800,
-      "confidence": "2026-12-09 官方建議售價／定價，非通路現價",
+      "confidence": "2026-12-13 原廠建議售價，供貨待確認",
       "basis": "official_suggested",
       "scope": "single_unit",
-      "note": "2026-12-12 重新覆核：Haier台灣原VH1 15加侖主區公開12800明示建議售價，只有外部通路入口、沒有本頁購買按鈕；保留建議售價標示，不採隱藏10520或轉稱通路現價。"
+      "note": "2026-12-13 海爾台灣 15 加侖款標示 12,800 元為建議售價，通路現價與供貨另詢。"
     },
     "installation": {
       "status": "excluded",
@@ -3702,10 +3702,10 @@
       "currency": "TWD",
       "amount": 58294,
       "converted": 58294,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 58294保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 此賣場已停止販售，原廠未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -4963,10 +4963,10 @@
       "currency": "TWD",
       "amount": 49000,
       "converted": 49000,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-12 重新核對原購買頁同Dajinan 大金安 DJNHP-200L／既有規格版本，主區公開TWD 49,000與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-13 Dajinan 大金安 DJNHP-200L 同規格原購買頁公開價 TWD 49,000，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "installation": {
       "status": "excluded",
@@ -5195,8 +5195,8 @@
       "converted": 18990,
       "basis": "retailer_current",
       "scope": "single_unit",
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 18990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 無法確認本款的公開單件價格與供貨狀態。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "included_basic",

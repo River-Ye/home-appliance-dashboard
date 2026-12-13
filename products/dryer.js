@@ -224,10 +224,11 @@
       "currency": "TWD",
       "amount": 21900,
       "converted": 21900,
-      "confidence": "momo 2026-07-21 頁面公開價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0003952/goodsDetail/TP00039520000382",
     "specs": [
       "烘衣機：Whirlpool惠而浦 12公斤 快烘瓦斯型乾衣機 8TWGD5010PW 含基本安裝",
@@ -430,12 +431,12 @@
       "currency": "TWD",
       "amount": 38800,
       "converted": 38800,
-      "confidence": "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-05 人工覆核：原生Chrome主品號TP00015680001715 8TWGD8620HW公開38800元，主購買按鈕啟用、含標準安裝；預計2026/11/06出貨，非保證到貨。 不扣個人化折價券、點數、信用卡回饋或贈品價值。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0001568/goodsDetail/TP00015680001715",
     "specs": [
       "烘衣機：Whirlpool惠而浦 16公斤 快烘瓦斯型滾筒乾衣機 8TWGD8620HW 含基本安裝",
@@ -743,10 +744,11 @@
       "currency": "TWD",
       "amount": 8210,
       "converted": 8210,
-      "confidence": "momo購物 2026-07-15 晚間頁面查核價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940000990",
     "specs": [
       "烘衣機：【SANLUX 台灣三洋】7.5KG PTC加熱式乾衣機 SD-85UA",
@@ -945,8 +947,8 @@
       "currency": "TWD",
       "amount": 28490,
       "converted": 28490,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 28490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1781,10 +1783,11 @@
       "currency": "TWD",
       "amount": 9170,
       "converted": 9170,
-      "confidence": "momo購物 2026-07-15 晚間頁面查核價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940002822",
     "specs": [
       "烘衣機：SANLUX台灣三洋8公斤乾衣機ASD-80UA",
@@ -2091,13 +2094,13 @@
       "currency": "TWD",
       "amount": 27999,
       "converted": 27999,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 Costco好市多同DVG16CG8600WTW公開單品價NT$27,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h6d/h02/208447528140830.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Samsung-16-kg-Smart-Dial-Gas-Dryer-DVG16CG8600WTW/p/144425",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "16 公斤乾衣容量",
       "瓦斯型",
@@ -2190,13 +2193,13 @@
       "currency": "TWD",
       "amount": 52900,
       "converted": 52900,
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；條件及交期見註記。",
-      "note": "2026-10-31 原樂天頁404，改用momo皓藝家電同型號新品52900元，原頁庫存低於3組、可直接購買與加車，含標準安裝及1年保固；全聯另頁已完售52900及折5000均不採。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAI1NA900JUUYX/000001_1774598663.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940002685",
-    "buyLabel": "momo 皓藝家電（含標準安裝）",
+    "buyLabel": "momo 皓藝家電（含標準安裝）（價格與供貨待確認）",
     "specs": [
       "20 公斤乾衣容量",
       "智慧熱泵乾衣",
@@ -2298,9 +2301,9 @@
       "currency": "TWD",
       "amount": 38200,
       "converted": 38200,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 38200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://i1.momoshop.com.tw/1789385943/goodsimg/0013/574/805/13574805_R_m.webp",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM5L-A900FRSMX",

@@ -2295,10 +2295,10 @@
         "amount": 750,
         "converted": 750,
         "basis": "retailer_current",
-        "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-        "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 750保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-13 PChome 同DEAT3A-A900BFNYL公開價NT$750，未另扣個人券、點數與信用卡回饋。"
       },
-      "buyLabel": "PChome（當日價格／供貨待確認）"
+      "buyLabel": "PChome"
     });
   }
 
@@ -2307,13 +2307,13 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 5856,
-        "converted": 5856,
+        "amount": 5787,
+        "converted": 5787,
         "basis": "retailer_current",
-        "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-        "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 5856保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-13 PChome 同DEBCLL-A900JCC6A公開價NT$5,787，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
       },
-      "buyLabel": "PChome（當日價格／供貨待確認）"
+      "buyLabel": "PChome"
     });
   }
 
@@ -2325,8 +2325,8 @@
         "amount": 9231,
         "converted": 9231,
         "basis": "retailer_current",
-        "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-        "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 9231保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+        "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
       },
       "buyLabel": "PChome（當日價格／供貨待確認）"
     });
@@ -2340,10 +2340,10 @@
         "amount": 4980,
         "converted": 4980,
         "basis": "retailer_current",
-        "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-        "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 4980保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-13 PChome 同DEBCB6-A900GROPD公開價NT$4,980，未另扣個人券、點數與信用卡回饋。"
       },
-      "buyLabel": "PChome（當日價格／供貨待確認）"
+      "buyLabel": "PChome"
     });
   }
 
@@ -2352,13 +2352,13 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1415,
-        "converted": 1415,
+        "amount": 1341,
+        "converted": 1341,
         "basis": "retailer_current",
-        "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-        "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1415保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-13 PChome 同DEATIB-A900C15JX公開價NT$1,341，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
       },
-      "buyLabel": "PChome（當日價格／供貨待確認）"
+      "buyLabel": "PChome"
     });
   }
 
@@ -2367,13 +2367,13 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1510,
-        "converted": 1510,
+        "amount": 1436,
+        "converted": 1436,
         "basis": "retailer_current",
-        "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-        "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1510保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-13 PChome 同DEATIB-A900C15XV公開價NT$1,436，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
       },
-      "buyLabel": "PChome（當日價格／供貨待確認）"
+      "buyLabel": "PChome"
     });
   }
 
@@ -2382,13 +2382,43 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 2650,
-        "converted": 2650,
+        "amount": 2576,
+        "converted": 2576,
         "basis": "retailer_current",
-        "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-        "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 2650保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-13 PChome 同DEATIB-A900AYTRQ公開價NT$2,576，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
       },
-      "buyLabel": "PChome（當日價格／供貨待確認）"
+      "buyLabel": "PChome"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-muji-jaap6a6s");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 3590,
+        "converted": 3590,
+        "basis": "retailer_current",
+        "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-13 無印良品該規格網路商店已售完，門市庫存請另查。 保留先前參考價 TWD 3,590，購前請先確認供貨與實際金額。"
+      },
+      "buyLabel": "無印良品（線上售完）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-muji-jaap9a6s");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 4590,
+        "converted": 4590,
+        "basis": "retailer_current",
+        "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-13 無印良品該規格網路商店已售完，門市庫存請另查。 保留先前參考價 TWD 4,590，購前請先確認供貨與實際金額。"
+      },
+      "buyLabel": "無印良品（線上售完）"
     });
   }
 

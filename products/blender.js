@@ -405,9 +405,9 @@
       "currency": "USD",
       "amount": 99.99,
       "converted": 3307,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-13 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新核對原購買頁同Ninja BN701／既有規格版本，主區公開USD 99.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-13 Ninja BN701 同規格原購買頁公開價 USD 99.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://ak1.ostkcdn.com/images/products/is/images/direct/d1c25153baa2aa99eae7831be826d2a51d87c485/Ninja-BN701-Professional-Plus-Blender-with-Auto-iQ.jpg",
     "buyUrl": "https://www.abt.com/Ninja-Professional-Plus-Blender-with-Auto-iQ-in-Gray-BN701/p/230106.html",
@@ -449,7 +449,7 @@
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-11 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-13 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -592,13 +592,13 @@
       "currency": "TWD",
       "amount": 23375,
       "converted": 23375,
-      "confidence": "2026-11-04 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-05 人工覆核：momo原主品號公開限時折後價23375元，數量列可讀；實際選定規格、庫存與交期仍以下單前通路確認為準。 原頁明示：商品預計2026/11/06出貨 點點賺 我要推薦 熱門推薦 熱銷排行 購物車。 不扣個人化折價券、點數、信用卡回饋或贈品價值。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY9TA900G068X/000001_1782790517.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/622427",
-    "buyLabel": "momo",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "3 匹馬力",
       "高轉速",
@@ -892,8 +892,8 @@
       "currency": "TWD",
       "amount": 49500,
       "converted": 49500,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 49500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY0HA9009QNF5/000001_1782873831.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY0H-A9009QNF5",
@@ -989,8 +989,8 @@
       "currency": "TWD",
       "amount": 28200,
       "converted": 28200,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 28200保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/QBAO0GA900A6DWK/000001_1782719457.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAO0G-A900A6DWK",
@@ -1129,8 +1129,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-12",
-      "note": "2026-12-12 同SKU記錄最低NT$24,120；11/21–22原日公開價與出貨可證，但11/23–30另有單件公開NT$22,780未入圖表。較高追蹤低點不作史低。"
+      "checkedAt": "2026-12-13",
+      "note": "2026-12-13 同SKU記錄最低NT$24,120；11/21–22原日公開價與出貨可證，但11/23–30另有單件公開NT$22,780未入圖表。較高追蹤低點不作史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1184,12 +1184,12 @@
       "currency": "TWD",
       "amount": 17900,
       "converted": 17900,
-      "confidence": "2026-10-24人工核對www.momoshop.com.tw同型號同版本公開TWD 17900；未扣個人化券、信用卡或點數。",
-      "note": "頁面預計2026-10-27出貨；現價隨庫存變動，未實際下單。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYBBA900K3CZM/000001_1780982111.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0002925/goodsDetail/TP00029250000703",
-    "buyLabel": "momo",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "3 匹馬力",
       "數位控制",
@@ -1282,11 +1282,12 @@
       "currency": "TWD",
       "amount": 1099,
       "converted": 1099,
-      "confidence": "www.momoshop.com.tw 2026-09-05 人工核對 exact-model 公開單件價及可購狀態；非會員券、紅利或加購價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY7KA900JXOTJ/000001_1779933584.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14949449",
-    "buyLabel": "momo",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "1.2L",
       "高速調理",
@@ -1378,8 +1379,8 @@
       "currency": "TWD",
       "amount": 3793,
       "converted": 3793,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 3793保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900J7NYF/000001_1757141350.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY4Y-A900J7NYF",
@@ -1573,11 +1574,12 @@
       "currency": "TWD",
       "amount": 3290,
       "converted": 3290,
-      "confidence": "momo 2026-07-31 exact-model 公開價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYE4A900JTMQR/000001_1773730782.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/13713955",
-    "buyLabel": "momo",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "冷熱雙全",
       "一鍵清洗",
@@ -1963,8 +1965,8 @@
       "currency": "TWD",
       "amount": 1899,
       "converted": 1899,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 1899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYFGA900IXDP8/000001_1749698286.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",
@@ -2160,8 +2162,8 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同Ninja TB401TW／既有規格版本，主區公開TWD 9,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Ninja TB401TW 同規格原購買頁公開價 TWD 9,999，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/he0/hb8/400499548815390.jpg",

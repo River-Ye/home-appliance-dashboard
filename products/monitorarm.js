@@ -19,8 +19,8 @@
       "currency": "TWD",
       "amount": 3099,
       "converted": 3099,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同Raymii LS-116-M1／既有規格版本，主區公開TWD 3,099與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Raymii LS-116-M1 同規格原購買頁公開價 TWD 3,099，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBBC5A900JM6ZN/000001_1767687719.jpg",
@@ -120,8 +120,8 @@
       "currency": "TWD",
       "amount": 2849,
       "converted": 2849,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2849保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 無法確認本款的公開單件價格與供貨狀態。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900I6VLQ/000001_1734668162.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900I6VLQ",
@@ -220,8 +220,8 @@
       "currency": "TWD",
       "amount": 2279,
       "converted": 2279,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2279保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 無法確認本款的公開單件價格與供貨狀態。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JVFLM/000001_1775109563.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JVFLM",
@@ -320,13 +320,13 @@
       "currency": "TWD",
       "amount": 2749,
       "converted": 2749,
-      "confidence": "2026-11-02 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-04 午後人工覆核：momo選定主品號本輪公開價2749元，原生直接購買/放入購物車皆啟用。 原頁活動期間 : 11/01 00:00~11/08 23:59（來源精度到分鐘）。 不扣個人化回饋或贈品。"
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB69A900INQG2/000001_1745485048.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13989541",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "支援 24-57 吋",
       "承重 2-27kg",
@@ -421,8 +421,8 @@
       "currency": "TWD",
       "amount": 2459,
       "converted": 2459,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 2459保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JZFGW/000001_1778056158.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JZFGW",
@@ -620,8 +620,8 @@
       "currency": "TWD",
       "amount": 1019,
       "converted": 1019,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1019保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900IWS5L/000001_1749202897.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900IWS5L",
@@ -720,8 +720,8 @@
       "currency": "TWD",
       "amount": 1379,
       "converted": 1379,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 1379保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JVFY0/000001_1775114085.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JVFY0",
@@ -820,9 +820,9 @@
       "currency": "TWD",
       "amount": 1424,
       "converted": 1424,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1424保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB69A900IHPC0/000001_1742812418.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB69-A900IHPC0",
@@ -921,8 +921,8 @@
       "currency": "TWD",
       "amount": 2050,
       "converted": 2050,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁與正庫存 SKU 綁定無法完整互證。 本卡TWD 2050保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 無法確認本款的公開單件價格與供貨狀態。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGQ5A900JJ59E/000001_1769669615.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGQ5-A900JJ59E",
@@ -1021,8 +1021,8 @@
       "currency": "TWD",
       "amount": 3499,
       "converted": 3499,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3499保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1TA900HSZYL/000001_1727240766.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBC1T-A900HSZYL",
@@ -1121,13 +1121,13 @@
       "currency": "TWD",
       "amount": 6800,
       "converted": 6800,
-      "confidence": "2026-11-03 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-04 LX Pro主品號15317771原生促銷價6800，11/02–11/08滿1件折1280但仍下單再折，未重現最終5520或6450，不推算；數量1–20、10年保固、啟用購買/加車，預計11/05出貨。"
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DGBJPWA900IO3XY/000001_1745568644.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15317771",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "單螢幕支架",
       "LX 系列升級款",
@@ -1222,13 +1222,13 @@
       "currency": "TWD",
       "amount": 1890,
       "converted": 1890,
-      "confidence": "2026-09-07 人工覆核：Chrome當日09/01–09/12公開活動，選擇數量1，展開下單再折顯示1990、折扣100、折後1890；購買/購物車按鈕可用。依實際顯示金額，不自行計算四捨五入，也不扣會員券。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-04 Chrome逐筆查核：Chrome原來源頁明示「商品目前無展售／網頁不存在」或「查無商品資料，商品不存在或已下架」；沒有可購主商品價格；不是原廠停產證據。 保留既有參考價，另查可信現售連結。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAX3NA900HNTHZ/000001_1724123200.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13335412",
-    "buyLabel": "momo（原來源無展售，查看供貨）",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "支援 17-32 吋",
       "承重 8kg",
@@ -1323,13 +1323,13 @@
       "currency": "TWD",
       "amount": 2840,
       "converted": 2840,
-      "confidence": "2026-09-07 人工覆核：Chrome當日09/01–09/12公開活動，選擇數量1，展開下單再折顯示2990、折扣150、折後2840；同輪主頁購買/購物車按鈕可用、預計9/7到貨。依實際顯示金額，不自行推算折扣。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-04 Chrome逐筆查核：Chrome原來源頁明示「商品目前無展售／網頁不存在」或「查無商品資料，商品不存在或已下架」；沒有可購主商品價格；不是原廠停產證據。 保留既有參考價，另查可信現售連結。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAX3NA900HNTEF/000001_1724123227.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13335413",
-    "buyLabel": "momo（原來源無展售，查看供貨）",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "雙螢幕",
       "每臂承重 8kg",
@@ -1525,8 +1525,8 @@
       "currency": "TWD",
       "amount": 2901,
       "converted": 2901,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 PChome 同BSH01公開價NT$2,901，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同BSH01公開價NT$2,901，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGU1A900I6WCY/000001_1754374453.jpg",
@@ -1623,8 +1623,8 @@
       "currency": "TWD",
       "amount": 4791,
       "converted": 4791,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 PChome 同BDH01公開價NT$4,791，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同BDH01公開價NT$4,791，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGU1A900IX2MD/000001_1749518938.jpg",
@@ -1721,8 +1721,8 @@
       "currency": "TWD",
       "amount": 4780,
       "converted": 4780,
-      "confidence": "2026-11-05 Chrome人工核對LINDY台灣官方同40940+40693組合主價與啟用購買按鈕。",
-      "note": "2026-11-05 Chrome人工核對官方主商品AW-A00022明示原廠40940氣壓臂+40693 C夾70cm；主特價4780（刪除線市價5460），加入購物車/直接結帳可用。11/1–11/30滿千折百需結帳確認，未預扣；不借原692攝影臂或601單桿價格。原PChome購買頁已售完，本次改用可購官方同組合。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 LINDY 台灣官方商城 AW-A00022 含 40940 氣壓臂與 40693 夾桌支桿（70 cm）。滿千折百排除特價品，未另折抵。12/21 至 12/25 盤點暫停出貨，預計 12/28 起依序出貨。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABN2A900GINEE/000001_1690179981.jpg",
@@ -1830,8 +1830,8 @@
       "amount": 4288,
       "converted": 4288,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 Chrome人工核對momo原商品8806558：ErgoGrade EGTC743Q三螢幕支架，滿1件享8折，主區限時折後價4288元（促銷價5360、市售價6090）；數量1、直接購買及放入購物車可用、庫存低於2組。",
-      "note": "當日公開單件8折價NT$4,288，不扣會員券、信用卡或點數回饋；頁面預計2026/11/05出貨，實際供貨及運費以通路為準。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "installation": {
       "status": "not_stated",
@@ -1839,7 +1839,7 @@
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjE0MzA4L3Byb2R1Y3RzLzMwNTYwODYxLzE3MTE2MDQyNDJfYTFjYzRkOTNlZDJkMmE5NmFmYzUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=7ad1b76435f8ee0c",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=8806558",
-    "buyLabel": "momo購物網",
+    "buyLabel": "momo購物網（價格與供貨待確認）",
     "specs": [
       "類型：被動式三螢幕桌上支架；快拆、穿桌／夾桌兩用",
       "支援尺寸：每台24吋以內，共3台；不建議34吋以上寬螢幕或49／57吋超寬螢幕",
@@ -1923,11 +1923,12 @@
       "currency": "TWD",
       "amount": 850,
       "converted": 850,
-      "confidence": "momo購物 2026-07-11 頁面查核價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBAKFA900HAFJO/000001_1709791102.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0005046/goodsDetail/TP00050460002358",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "17-35吋",
       "承重 10kg",
@@ -2019,13 +2020,13 @@
       "currency": "TWD",
       "amount": 825,
       "converted": 825,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡TWD 825保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Costco好市多同DA-4550公開單品價NT$825（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hde/h28/102012466561054.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/IRIS-OHYAMA-Monitor-Arm-Clamp-Type-DA-4550/p/135869",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "支援 17-32 吋",
       "承重範圍 8kg",
@@ -2158,14 +2159,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 12099,
+      "converted": 12053,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-11 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-13 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2429,9 +2430,9 @@
       "currency": "TWD",
       "amount": 5990,
       "converted": 5990,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 500，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 5990保留先前參考價。"
+      "note": "2026-12-13 原購買頁回傳 HTTP 500，無法核實同版本價格及庫存。 保留先前參考價 TWD 5,990，購前請先確認供貨與實際金額。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/BB9364DD-2E84-41A8-B533-24BEFCE681DC",
     "buyUrl": "https://www.sinya.com.tw/prod/226165",
@@ -2625,8 +2626,8 @@
     "amount": 6690,
     "converted": 6690,
     "basis": "retailer_current",
-    "confidence": "2026-12-09 預購／交期待確認，保留先前參考價",
-    "note": "2026-12-12 重新覆核：COFO台灣Eda上下雙臂黑色原主區6690、加入購物車與一年保固，但仍標預計11月下旬開始出貨的過期交期；不能由可下單視作現貨，保留預購參考及交期待確認。"
+    "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+    "note": "2026-12-13 原頁黑色上下雙臂款仍列 11 月下旬出貨，日期已過，須重新確認交期。 保留先前參考價 TWD 6,690，購前請先確認供貨與實際金額。"
   },
   "installation": {
     "status": "not_stated",

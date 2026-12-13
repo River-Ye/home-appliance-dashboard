@@ -19,8 +19,8 @@
       "currency": "TWD",
       "amount": 21900,
       "converted": 21900,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同Dyson V12 Detect Slim Fluffy SV46／既有規格版本，主區公開TWD 21,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Dyson V12 Detect Slim Fluffy SV46 同規格原購買頁公開價 TWD 21,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900JVQDR/000001_1775552057.jpg",
@@ -118,9 +118,9 @@
       "currency": "TWD",
       "amount": 17111,
       "converted": 17111,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；超大材積；PChome 倉庫出貨，本商品不受24h到貨限制；說明；預購；接單後陸續安排出貨，最晚出貨日為 2027/01/15；可宅配到府，滿 $490 起免運；。保留先前參考價，不作為可購現價或史低。 本卡TWD 17111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLX9W/000001_1744871467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLX9W",
@@ -216,8 +216,8 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；大材積；PChome 倉庫出貨，本商品不受24h到貨限制；說明；預購；接單後陸續安排出貨，最晚出貨日為 2027/01/15；可宅配到府，滿 $490 起免運；。保留先前參考價，不作為可購現價或史低。 本卡TWD 11111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900JI8XJ/000001_1764582934.jpg",
@@ -412,12 +412,13 @@
       "currency": "TWD",
       "amount": 22900,
       "converted": 22900,
-      "confidence": "2026-08-31 人工查核：V12s Detect Slim Submarine SV46 雙主吸頭整機 NT$22,900、2 年保固，直接購買／購物車可用；贈品價值、點數及加購不抵減現價。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "basis": "retailer_current",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBF05A900GCL8W/000001_1780460543.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=11408347",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "乾吸 + 濕拖",
       "Submarine 洗地頭",
@@ -509,8 +510,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900I2DSH/000001_1780465775.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-1900I2DSH",
@@ -606,11 +607,12 @@
       "currency": "TWD",
       "amount": 16888,
       "converted": 16888,
-      "confidence": "2026-10-24 人工核對 www.momoshop.com.tw 同型號與所選版本公開價 TWD 16888，可下單；未扣會員、信用卡或點數。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900JRA9W/000001_1780465600.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=11954009",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "乾濕全能",
       "Submarine 洗地",
@@ -898,13 +900,13 @@
       "currency": "TWD",
       "amount": 25111,
       "converted": 25111,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同CordZero A9X-STEAM公開價NT$25,111，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLXAQ/000001_1744871444.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLXAQ",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "280W 吸力",
       "蒸氣濕拖",
@@ -996,8 +998,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 7990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUKMI/000001_1768459978.jpg",
@@ -1096,8 +1098,8 @@
       "amount": 6111,
       "converted": 6111,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 Chrome人工核對momo9861645主商品A7-LITEMOP雲朵白，數量1、主區限時折後價6111元，直接購買及放入購物車可用。",
-      "note": "11/01–11/12公開單件活動：促銷價11900元減5789元，主區折後價6111元；未另扣個人券、點數、信用卡或贈品。通路主摘要2年與詳細保固條款有差異，保固依產品註記向LG確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "installation": {
       "status": "not_stated",
@@ -1105,7 +1107,7 @@
     },
     "image": "https://i3.momoshop.com.tw/1794985107/goodsimg/0009/861/645/9861645_O_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=9861645",
-    "buyLabel": "momo（A7-LITEMOP 雲朵白；限時價至11/12）",
+    "buyLabel": "momo（A7-LITEMOP 雲朵白）（價格與供貨待確認）",
     "specs": [
       "類型：無線棒式／手持乾吸＋雙旋濕拖；不可吸入液體",
       "吸力：官方最大150W；標準／強／超強三段",
@@ -1288,8 +1290,8 @@
       "currency": "TWD",
       "amount": 2912,
       "converted": 2912,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同Plus Minus Zero XJC-Y011／既有規格版本，主區公開TWD 2,912與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Plus Minus Zero XJC-Y011 同規格原購買頁公開價 TWD 2,912，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900J8H81/000001_1757576197.jpg",
@@ -1386,8 +1388,8 @@
       "currency": "TWD",
       "amount": 3490,
       "converted": 3490,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900HA30V/000001_1709535798.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX3T-A900GYQP6",
@@ -1581,8 +1583,8 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同Dyson SV50／既有規格版本，主區公開TWD 19,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Dyson SV50 同規格原購買頁公開價 TWD 19,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX00A900JPJ7H/000001_1777291832.jpg",
@@ -1679,13 +1681,13 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-10-31 momo所選S9 Artist Pro單機主商品12999元，可購；14111元是另外S9全配組，15499元是Switch S7，不混用。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAXB5A900JCN6G/000001_1760586651.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14509178",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "22000Pa",
       "AI 助航",
@@ -1777,11 +1779,12 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "www.momoshop.com.tw 2026-09-06 exact-model 公開新品價人工覆核"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX0ZA900HIGMZ/000001_1716798929.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0005634/goodsDetail/TP00056340005189",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "自動集塵",
       "無線",
@@ -1971,12 +1974,13 @@
       "currency": "TWD",
       "amount": 8888,
       "converted": 8888,
-      "confidence": "2026-10-24 人工核對 www.momoshop.com.tw 同型號與所選版本公開價 TWD 8888，可下單；未扣會員、信用卡或點數。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "basis": "retailer_current",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h52/h5d/351316137377822.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13546308",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "無線吸塵器",
       "直立/手持使用",
@@ -2261,9 +2265,9 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26459,
-      "confidence": "2026-12-12 原通路同款缺貨，保留先前參考價；ExchangeRate-API 2026-12-11 匯率換算",
-      "note": "2026-12-12 Dreame美國原Aero Ultra Steam主區US$799.99沒有主要加入購物車，目前只顯示外連購買入口；同一規格資料為不可供貨，不從推薦商品或外連移轉價格。 本卡USD 799.99保留為先前參考價，實際補貨請向通路確認。未含國際運費、進口稅、電壓／插頭與台灣保固風險。",
+      "converted": 26458,
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
+      "note": "2026-12-13 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
     "image": "https://m.media-amazon.com/images/I/61Yuy5vtWFL._AC_SL1500_.jpg",
@@ -2303,14 +2307,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22490,
+      "converted": 22489,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-11 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-13 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2468,9 +2472,9 @@
       "currency": "TWD",
       "amount": 4199,
       "converted": 4199,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新核對原購買頁同Roborock H10A3A／既有規格版本，主區公開TWD 4,199與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-13 Roborock H10A3A 同規格原購買頁公開價 TWD 4,199，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "image": "https://i2.momoshop.com.tw/1781023801/goodsimg/0014/440/294/14440294_R_m.webp",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-h60",
@@ -2863,13 +2867,13 @@
       "currency": "TWD",
       "amount": 10924,
       "converted": 10924,
-      "confidence": "2026-11-04 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-04 午後人工覆核：momo選定主品號本輪公開價10924元，原生直接購買/放入購物車皆啟用。F302HW本輪95折10924為新活動11/04 00:00至11/05 23:59，不沿用今早09:00已到期活動；其他G20Lite2511/G30Max8074不是本商品。 原頁活動期間 : 11/04 00:00~11/05 23:59（來源精度到分鐘）。 不扣個人化回饋或贈品。"
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://i4.momoshop.com.tw/1786613003/goodsimg/0015/540/464/15540464_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/15540464",
-    "buyLabel": "momo購物（小米官方旗艦館）",
+    "buyLabel": "momo購物（小米官方旗艦館）（價格與供貨待確認）",
     "installation": {
       "status": "not_stated",
       "note": "官方與通路未列到府安裝；本品為手持洗地機，使用者需依原廠說明放置 F302HW-JZ 清潔基座、注水，並於每次使用後清理污水箱與固液分離件。"
@@ -3241,8 +3245,8 @@
       "amount": 17111,
       "converted": 17111,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 同版本供貨條件已核對，金額保留先前參考價",
-      "note": "2026-12-12 重新覆核：原F25 Ultra Steam Gen2主標仍預購，主價17112，當日原頁預計1月下旬依訂單出貨，不能延用11月中交期；仍保留17111先前參考價，預購非現貨／史低，實際交期需向通路確認。"
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-13 台灣官網列預購價 17,112 元，預計 1 月下旬依序出貨，尚未確認現貨。 保留先前參考價 TWD 17,111，購前請先確認供貨與實際金額。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/F25_Ultra_Steam_Gen_2_1_1200x1200.png?v=1790784065",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2",
@@ -3337,8 +3341,8 @@
       "amount": 4811,
       "converted": 4811,
       "basis": "retailer_current",
-      "confidence": "2026-11-03 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-04 午後人工覆核：momo選定主品號本輪公開價4811元，原生直接購買/放入購物車皆啟用。 原頁活動期間 : 11/01 00:00~11/15 23:59（來源精度到分鐘）。 不扣個人化回饋或贈品。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "installation": {
       "status": "not_stated",
@@ -3346,7 +3350,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX3NA900JT0RG/000001_1773215570.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14743779",
-    "buyLabel": "momo官方直營",
+    "buyLabel": "momo官方直營（價格與供貨待確認）",
     "specs": [
       "類型：充電式無線乾式吸塵器，可組合直立／手持；台灣公司貨XJC-G040",
       "馬達／吸頭：無刷直流馬達；地板吸頭可水平伸入家具下並轉向，並非濕拖或洗地機",
@@ -3430,10 +3434,10 @@
     "price": {
       "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 6159,
-      "converted": 6159,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 PChome 同F204公開價NT$6,159，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
+      "amount": 6649,
+      "converted": 6649,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同F204公開價NT$6,649，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -3631,8 +3635,8 @@
       "amount": 11999,
       "converted": 11999,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同Roborock H9A4A／既有規格版本，主區公開TWD 11,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Roborock H9A4A 同規格原購買頁公開價 TWD 11,999，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "installation": {
       "status": "not_stated",

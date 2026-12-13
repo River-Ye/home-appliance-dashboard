@@ -127,12 +127,12 @@
       "currency": "TWD",
       "amount": 17900,
       "converted": 17900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 17900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同HFRO 800G公開價NT$17,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMCI0L-A900KAGVT",
     "specs": [
       "櫥下飲水機：3M HFRO 直出式逆滲透純水機",
@@ -658,12 +658,12 @@
       "currency": "TWD",
       "amount": 16110,
       "converted": 16110,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 16110保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 PChome 同P0261 600G公開價NT$16,110，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMCI1I-A900ICM86",
     "specs": [
       "櫥下飲水機：SAKURA RO廚下逆滲透淨水器 P0261/P-0261(600G)",
@@ -1071,8 +1071,8 @@
       "currency": "TWD",
       "amount": 20990,
       "converted": 20990,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 20990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1174,12 +1174,12 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 20900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同UW-2262HW-1公開價NT$20,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h購物",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAWEM-A900GDIXH",
     "specs": [
       "櫥下飲水機：賀眾牌廚下型冷熱飲水機UW-2262HW-1",
@@ -1487,10 +1487,10 @@
     "image": "https://cs-a.ecimg.tw/items/DMCI1NA900J5L16/000001_1782878655.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 59800,
-      "converted": 59800,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 PChome 同NOBLE CHP-3140N公開價NT$59,800，未另扣個人券、點數與信用卡回饋。",
+      "amount": 55588,
+      "converted": 55588,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同NOBLE CHP-3140N公開價NT$55,588，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T07:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1691,11 +1691,11 @@
     "name": "聲控櫥下 RO 瞬熱飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 45800,
-      "converted": 45800,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "amount": 42594,
+      "converted": 42594,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 PChome 同US-201C-TW公開價NT$45,800，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-13 PChome 同US-201C-TW公開價NT$42,594，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMCI2FA900JBNK6/000001_1782095017.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMCI2F-A900JBNK6",
@@ -1991,11 +1991,12 @@
       "currency": "TWD",
       "amount": 41832,
       "converted": 41832,
-      "confidence": "2026-10-24 人工核對 www.momoshop.com.tw 同型號與所選版本公開價 TWD 41832，可下單；未扣會員、信用卡或點數。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMCI19A900IW2PM/000001_1756711258.png",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13743602",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "廚下 RO",
       "冷熱飲",
@@ -2185,9 +2186,9 @@
       "currency": "USD",
       "amount": 314.99,
       "converted": 10418,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-13 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新核對原購買頁同Brondell Circle Reverse Osmosis／既有規格版本，主區公開USD 314.99與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。"
+      "note": "2026-12-13 Brondell Circle Reverse Osmosis 同規格原購買頁公開價 USD 314.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn11.bigcommerce.com/s-mpfo2gcqca/images/stencil/1280x1280/products/560/5775/brondell-circle-rc100-reverse-osmosis-system-faucet.jpg__76718.1789593792.jpg?c=1",
     "buyUrl": "https://www.brondell.com/circle-reverse-osmosis-water-filter-system/",
@@ -2230,7 +2231,7 @@
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-11 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-13 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2375,13 +2376,13 @@
       "currency": "TWD",
       "amount": 36800,
       "converted": 36800,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 36800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同UR-3902AW-1公開價NT$36,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAWI0A900ITF3M/000001_1781688918.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAWI0-A900ITF3M",
-    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "600G RO／6 L 純水箱；純水製水量 1.5 L/min、純淨水流量 2.5 L/min",
       "厚膜瞬熱、無熱缸；9 段水溫、6 段定量",
@@ -2793,8 +2794,8 @@
       "currency": "TWD",
       "amount": 44900,
       "converted": 44900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 44900保留先前參考價。",
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-13 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 44,900，購前請先確認供貨與實際金額。",
       "basis": "retailer_current"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a804134b3229c7ed3e5b867/original.jpg?1786790196=&owner_id=68a29a8bdcaaa0001d99fdb7",
@@ -2897,9 +2898,9 @@
       "currency": "TWD",
       "amount": 38500,
       "converted": 38500,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新核對原購買頁同Rewatt × BRITA YO-50／既有規格版本，主區公開TWD 38,500與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-13 Rewatt × BRITA YO-50 同規格原購買頁公開價 TWD 38,500，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "image": "https://www.rewatt.com.tw/wp-content/uploads/elementor/thumbs/BRITA-P1%E7%B5%84%E5%90%88-e1681435669237-q54roko68rk7f2dummzduob2l9dplaam21edwmtjnc.png",
     "buyUrl": "https://www.rewatt.com.tw/yo50/",
@@ -3105,8 +3106,8 @@
       "currency": "TWD",
       "amount": 28000,
       "converted": 28000,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同嘉儀 KE KEW-800U／既有規格版本，主區公開TWD 28,000與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 嘉儀 KE KEW-800U 同規格原購買頁公開價 TWD 28,000，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
       "basis": "retailer_current"
     },
     "image": "https://ketw.kenk.com.tw/archive/image/product1/images/1751011984578.jpg",
@@ -3310,14 +3311,15 @@
     "name": "櫥下 RO 瞬熱雙溫飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 39800,
-      "converted": 39800,
-      "confidence": "川菱淨水 2026-08-08 exact-model 公開價與可加入購物車狀態；Yahoo、星泉通路交叉核對",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "amount": 30504,
+      "converted": 30504,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome AVE-T2800 公開單件折扣價 30,504 元，220V，原廠保固一年。台灣本島可預約原廠免費基本安裝，非標準配件、施工與耗材另計。",
+      "basis": "retailer_current"
     },
     "image": "https://www.clwater.com.tw/uploads/product/202603/202603041250139f66.png",
-    "buyUrl": "https://www.clwater.com.tw/product-661-127.html",
-    "buyLabel": "川菱淨水（來源待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMCI1N-A900HN4ST",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "五合一 RO／無熱缸瞬熱；25／45／95°C",
       "常溫水約 2.8 L/min；95°C 熱水約 0.4 L/min",
@@ -3399,6 +3401,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "台灣本島可預約原廠免費基本安裝，外島未提供。非標準配件、額外施工和耗材另計。"
     }
   },
   {

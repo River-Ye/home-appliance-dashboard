@@ -237,12 +237,12 @@
       "currency": "TWD",
       "amount": 19772,
       "converted": 19772,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 Yahoo購物中心同WT-TD18OB公開價NT$19,772，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T07:00:59+08:00。"
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心｜同型號新品",
+    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG-%E6%A8%82%E9%87%91-18%E5%85%AC%E6%96%A4-AI-DD-%E7%9B%B4%E9%A9%85%E8%AE%8A%E9%A0%BB%E6%B4%97%E8%A1%A3%E6%A9%9F-%E7%91%AA%E7%91%99%E9%BB%91-WT-TD18OB-11981706.html",
     "specs": [
       "洗衣機：LG 樂金 18公斤 AI DD 直驅變頻洗衣機-瑪瑙黑(WT-TD18OB)",
@@ -453,8 +453,8 @@
       "currency": "TWD",
       "amount": 20610,
       "converted": 20610,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 20610保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -881,8 +881,8 @@
       "currency": "TWD",
       "amount": 8910,
       "converted": 8910,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8910保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1198,12 +1198,12 @@
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 PChome 同HWM-1061V公開價NT$8,490，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAIB6-A900IM3H3",
     "specs": [
       "洗衣機：【HERAN 禾聯】10KG變頻 銀離子抗菌直立式洗衣機HWM-1061V",
@@ -1304,8 +1304,8 @@
       "currency": "TWD",
       "amount": 8990,
       "converted": 8990,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品配送主區明示預購；[預購12/10出貨]SAMPO聲寶 10公斤窄身變頻單槽直立式洗衣機ES- K10DF香檳金 含基本安裝+舊機回收。保留先前參考價，不作為可購現價或史低。 本卡TWD 8990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1516,8 +1516,8 @@
       "currency": "TWD",
       "amount": 8690,
       "converted": 8690,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1621,10 +1621,11 @@
       "currency": "TWD",
       "amount": 7590,
       "converted": 7590,
-      "confidence": "momo購物 2026-07-12 頁面查核價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940002025",
     "specs": [
       "洗衣機：Whirlpool惠而浦 10公斤 直立洗衣機 WM10GN",
@@ -1725,12 +1726,12 @@
       "currency": "TWD",
       "amount": 17420,
       "converted": 17420,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-01 momo 所選SW-13DVGS主商品17420元，數量1至3且可直接購買，含標準安裝；偏遠、跨區與特殊施工可能加價，交期由廠商聯繫。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940001011",
     "specs": [
       "洗衣機：【SANLUX 台灣三洋】13KG 變頻直立式超音波洗衣機 SW-13DVGS (內外不鏽鋼)",
@@ -1936,10 +1937,11 @@
       "currency": "TWD",
       "amount": 15000,
       "converted": 15000,
-      "confidence": "momo購物 2026-07-15 晚間頁面查核價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940001339",
     "specs": [
       "洗衣機：SAMSUNG三星 12KG BESPOKE AI 智慧蒸洗脫滾筒洗衣機(WW12BB744DGBTW)",
@@ -2147,13 +2149,13 @@
       "currency": "TWD",
       "amount": 12199,
       "converted": 12199,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 Costco好市多同ES-ASF10T公開單品價NT$12,199（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hab/h23/12352726728734.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/SHARP-10-kg-Top-Load-Washer-ES-ASF10T/p/122954",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "10 公斤洗衣容量",
       "直立式",
@@ -2247,8 +2249,8 @@
       "currency": "TWD",
       "amount": 15999,
       "converted": 15999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 15999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h82/h09/384281302630430.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Samsung-13-kg-AI-Top-Load-Washer-WA80F13S5LTW/p/155133",
@@ -2455,13 +2457,13 @@
       "currency": "TWD",
       "amount": 13674,
       "converted": 13674,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-01 momo 所選WA80F16B9BTW主商品單件86折後13674元，折前15900；可選數量1，含標準安裝，配送由專人約定；非推薦區其他型號價格。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/wa80f16b9btw/gallery/tw-wa80f25-wa80f16b9btw-547168133?$1164_776_PNG$",
     "buyUrl": "https://www.momoshop.com.tw/product/14090998",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "16 公斤 / 直立式",
       "尺寸：寬 63.7 x 深 70.1 x 高 109.3 cm",

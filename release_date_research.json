@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-12T00:00:00+08:00",
-    "total": 1306,
+    "checkedAt": "2026-12-13T00:00:00+08:00",
+    "total": 1307,
     "researchedThisRun": 1,
     "found": 381,
-    "missing": 925,
+    "missing": 926,
     "byConfidence": {
       "official": 192,
-      "not_found": 922,
+      "not_found": 923,
       "retailer_explicit": 26,
       "credible_article": 52,
       "high": 87,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-12 僅新增 Whirlpool WDEV280STW 的獨立逐型號研究；既有1305筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。 另依本輪供貨覆核同步DDL902-MFVP名稱，僅移除預購標示，原始研究日期及證據保留。"
+    "scopeNote": "2026-12-13 僅新增 SHARP DW-UX22FT-W 的獨立逐型號研究；既有1306筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -40334,6 +40334,44 @@
           "url": "https://24h.pchome.com.tw/prod/DMBQ05-A900KQVOJ",
           "title": "PChome WDEV280STW新品",
           "outcome": "2026/11新機上市標籤未補足高優先級發售證據，不採為日期。"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-sharp-dw-ux22ft-w",
+      "category": "dehumidifier",
+      "brand": "SHARP",
+      "model": "DW-UX22FT-W",
+      "name": "乾淨方 MAX 22L 雙氣流變頻清淨除濕機（雪霧白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://tw.sharp/pci/aiot-inverter-dehumidifier/lifestyle/index.html",
+      "sourceTitle": "台灣夏普乾淨方 MAX 產品規格",
+      "evidenceSnippet": "官方列出 DW-UX22FT-W 雪霧白和 DW-UX22FT-H 摩卡棕，未列雪霧白款上市日期。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-13",
+      "reason": "募資專案列出兩色和早鳥方案，活動與交貨時間無法確認本型正式發售日。",
+      "query": "\"DW-UX22FT-W\" \"上市\" 台灣",
+      "auditQueries": [
+        "\"DW-UX22FT-W\" \"上市\" 台灣",
+        "\"DW-UX22FT\" 乾淨方 開賣 上市 2026 正式發售"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://tw.sharp/pci/aiot-inverter-dehumidifier/lifestyle/index.html",
+          "title": "台灣夏普乾淨方 MAX",
+          "outcome": "官方規格表未列上市日期。"
+        },
+        {
+          "url": "https://tw.sharp/download",
+          "title": "台灣夏普下載中心",
+          "outcome": "現行產品使用手冊無法證明發售日期。"
+        },
+        {
+          "url": "https://www.myfeel-tw.com/projects/DW-UX22FT",
+          "title": "MYFEEL 乾淨方 MAX 專案",
+          "outcome": "不以募資期間或頁面年份推算。"
         }
       ]
     }

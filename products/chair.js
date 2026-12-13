@@ -17,10 +17,10 @@
     "name": "T07 Plus 人體工學電腦椅",
     "price": {
       "currency": "TWD",
-      "amount": 12825,
-      "converted": 12825,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 PChome 同T07 Plus公開價NT$12,825，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。",
+      "amount": 13500,
+      "converted": 13500,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同T07 Plus公開價NT$13,500，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900JM0HG/000001_1783562693.jpg",
@@ -118,8 +118,8 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；超大材積；PChome 倉庫出貨，本商品不受24h到貨限制；說明；預購；接單後陸續安排出貨，最晚出貨日為 2026/12/17；可宅配到府，滿 $490 起免運；。保留先前參考價，不作為可購現價或史低。 本卡TWD 9999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKHPA900HEQ4H/000001_1760581993.jpg",
@@ -217,8 +217,8 @@
       "currency": "TWD",
       "amount": 6990,
       "converted": 6990,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 6990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBE2LA900F8CX4/000001_1783563753.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBE2L-A900F8CX4",
@@ -313,11 +313,11 @@
     "name": "T03 NEO 人體工學椅",
     "price": {
       "currency": "TWD",
-      "amount": 8654,
-      "converted": 8654,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 8381,
+      "converted": 8381,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同T03 NEO公開價NT$8,654，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
+      "note": "2026-12-13 PChome 同T03 NEO公開價NT$8,381，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900HS19G/000001_1773036067.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900HS19G",
@@ -412,10 +412,10 @@
     "name": "T05 PLUS 人體工學辦公椅",
     "price": {
       "currency": "TWD",
-      "amount": 14891,
-      "converted": 14891,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 PChome 同T05 Plus公開價NT$14,891，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。",
+      "amount": 14421,
+      "converted": 14421,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同T05 Plus公開價NT$14,421，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/QABD80A900AS2SD/000001_1773039881.jpg",
@@ -511,10 +511,10 @@
     "name": "T27 雲岩網人體工學電腦椅",
     "price": {
       "currency": "TWD",
-      "amount": 14725,
-      "converted": 14725,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 PChome 同T27公開價NT$14,725，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。",
+      "amount": 15500,
+      "converted": 15500,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同T27公開價NT$15,500，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBE2LA900HA2WP/000001_1783563647.jpg",
@@ -610,11 +610,11 @@
     "name": "Fujin 風靈網狀人體工學電競椅",
     "price": {
       "currency": "TWD",
-      "amount": 11691,
-      "converted": 11691,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "amount": 11091,
+      "converted": 11091,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-05 PChome 同Fujin公開價NT$11,691，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-13 PChome 同Fujin公開價NT$11,091，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBT0KA900GSDTK/000001_1762771347.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBT0K-A900GSDTK",
@@ -648,16 +648,16 @@
     "releaseDate": "2023-09-21",
     "historicalLow": {
       "status": "found",
-      "amount": 11691,
+      "amount": 11091,
       "currency": "TWD",
-      "converted": 11691,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBT0K-A900GSDTK",
-      "sourceTitle": "Lowcast 比價趨勢：PChome RAZER 雷蛇 Fujin 風靈網狀人體工學電競椅",
-      "evidenceSnippet": "Lowcast 同一刊登 DCBT0K-A900GSDTK 於 2026-10-28 收盤價為 NT$11,691。當日 PChome 同 SKU 公開價格同值，API Qty 3。",
-      "sourceKind": "price_history",
+      "converted": 11091,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBT0K-A900GSDTK",
+      "sourceTitle": "Razer Fujin 原商品頁",
+      "evidenceSnippet": "2026-12-13 原商品主標題：Fujin 風靈網狀人體工學電競椅；PChome DCBT0K-A900GSDTK 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 1；採公開價 NT$11,091。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-16",
-      "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-13",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -801,9 +801,9 @@
       "currency": "TWD",
       "amount": 13410,
       "converted": 13410,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；獨立結帳；本商品無法與其他商品合併結帳；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 13410保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/15 - 2026/12/17。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
@@ -891,13 +891,13 @@
       "currency": "TWD",
       "amount": 38900,
       "converted": 38900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 38900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同Aeron C Size公開價NT$38,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBV09A900IUC3Q/000001_1754552553.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBV09-A900IUC3Q",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "人體工學",
       "C Size",
@@ -990,8 +990,8 @@
       "currency": "TWD",
       "amount": 65900,
       "converted": 65900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 65900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ1HA900ICP8J/000001_1739333373.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ1H-A900ICP8J",
@@ -1088,8 +1088,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/23 - 2026/12/28；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 7990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/24 - 2026/12/29。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
@@ -1132,8 +1132,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-12",
-      "note": "2026-12-12 同SKU最低NT$7,590；11/15原頁同價卻缺完整配送主區，12/03原頁明示預購12/14–16。不以後日預購回推舊日現貨，不作現貨史低。"
+      "checkedAt": "2026-12-13",
+      "note": "2026-12-13 同SKU最低NT$7,590；11/15原頁同價卻缺完整配送主區，12/03原頁明示預購12/14–16。不以後日預購回推舊日現貨，不作現貨史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1187,8 +1187,8 @@
       "currency": "TWD",
       "amount": 1699,
       "converted": 1699,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 1699保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4TA900HIGB4/000001_1777429228.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4T-A900HIGB4",
@@ -1283,11 +1283,11 @@
     "name": "OC2 SEAT SET 坐躺兩用電腦椅",
     "price": {
       "currency": "TWD",
-      "amount": 3499,
-      "converted": 3499,
-      "confidence": "2026-11-25 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 3299,
+      "converted": 3299,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-25 PChome 同OC2公開價NT$3,499，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-13 PChome 同OC2公開價NT$3,299，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEBHA6A9007ZPEF/000001_1768553712.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEBHA6-A9007ZPEF",
@@ -1384,9 +1384,9 @@
       "currency": "TWD",
       "amount": 13430,
       "converted": 13430,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 PChome 同TITAN PRO V2公開價NT$13,430，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
+      "note": "2026-12-13 PChome 同TITAN PRO V2公開價NT$13,430，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ6ZA900JIKKR/000001_1782824760.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ6Z-A900JIKKR",
@@ -1775,8 +1775,8 @@
       "currency": "TWD",
       "amount": 3880,
       "converted": 3880,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3880保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ2XA900K3I6A/000001_1781062288.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ2X-A900K3I6A",
@@ -1966,15 +1966,15 @@
     "name": "網布人體工學椅 171 S Plus系列",
     "price": {
       "currency": "TWD",
-      "amount": 6899,
-      "converted": 6899,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 8899,
+      "converted": 8899,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 6899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 Costco好市多同171 S Plus公開單品價NT$8,899（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h31/haa/69411991388190.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Ergoking-Mesh-Chair-171-S-Plus/p/132324",
-    "buyLabel": "Costco 好市多（選擇黑／灰色）（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多（選擇黑／灰色）",
     "specs": [
       "網布人體工學椅",
       "頭枕/腰靠取向",
@@ -2066,8 +2066,8 @@
       "currency": "TWD",
       "amount": 4389,
       "converted": 4389,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 4389保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h6a/hd8/384789238284318.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/True-Innovations-Insight-Gaming-Chair-Black-Red/p/1861987",
@@ -2166,8 +2166,8 @@
       "currency": "TWD",
       "amount": 6599,
       "converted": 6599,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 6599保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hd2/h2a/344500471693342.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Anda-Seat-Fabric-Gaming-Chair-Gray/p/151433",
@@ -2366,9 +2366,9 @@
       "currency": "TWD",
       "amount": 7290,
       "converted": 7290,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新核對原購買頁同iRocks T36／既有規格版本，主區公開TWD 7,290與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-13 iRocks T36 同規格原購買頁公開價 TWD 7,290，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a3bb7831f653f80a5328a3b/original.jpg?1782298499=&owner_id=58463ef36170691735790100",
     "buyUrl": "https://www.pcparty.com.tw/en/products/i-rocks-i-rocks-t36",
@@ -2469,9 +2469,9 @@
       "currency": "TWD",
       "amount": 6710,
       "converted": 6710,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 PChome 同CGR-STD-BLB公開價NT$6,710，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
+      "note": "2026-12-13 PChome 同CGR-STD-BLB公開價NT$6,710，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900JCVY5/000001_1785087796.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ0A-A900JCVY5",
@@ -2575,12 +2575,13 @@
       "currency": "TWD",
       "amount": 8999,
       "converted": 8999,
-      "confidence": "SIDIZ 台灣官方網站 2026-08-20 公開售價，頁面可選色並加入購物車",
-      "basis": "retailer_current"
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "basis": "retailer_current",
+      "note": "2026-12-13 SIDIZ 原 T50 產品連結回傳 404。T50 二代為不同款式。 保留先前參考價 TWD 8,999，購前請先確認供貨與實際金額。"
     },
     "image": "https://www.sidiz.com.tw/cdn/shop/files/SIDIZ_MOMO_T50_5_1200x1200.jpg?v=1699345664",
     "buyUrl": "https://www.sidiz.com.tw/products/sidiz-t50",
-    "buyLabel": "SIDIZ 台灣官方網站",
+    "buyLabel": "SIDIZ 台灣（原頁失效）",
     "installation": {
       "status": "excluded",
       "note": "SIDIZ 台灣官方頁提供組裝說明，商品需自行組裝；已組裝商品會影響退貨權益，頁面未把到府組裝列入售價。"
@@ -2783,8 +2784,8 @@
       "amount": 9999,
       "converted": 9999,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同SIDIZ T51HLDA0KT-5F6ABK／既有規格版本，主區公開TWD 9,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 SIDIZ T51HLDA0KT-5F6ABK 同規格原購買頁公開價 TWD 9,999，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "installation": {
       "status": "not_stated",
@@ -2877,8 +2878,8 @@
       "amount": 10999,
       "converted": 10999,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同SIDIZ T53HLDA0KT-5H6BBK／既有規格版本，主區公開TWD 10,999與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 SIDIZ T53HLDA0KT-5H6BBK 同規格原購買頁公開價 TWD 10,999，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "installation": {
       "status": "not_stated",
@@ -3073,11 +3074,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 16461,
-      "converted": 16461,
+      "amount": 15861,
+      "converted": 15861,
       "basis": "retailer_current",
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 PChome 同Soma Chroma公開價NT$16,461，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同Soma Chroma公開價NT$15,861，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -3112,16 +3113,16 @@
     "releaseDate": "2026-06",
     "historicalLow": {
       "status": "found",
-      "amount": 16461,
+      "amount": 15861,
       "currency": "TWD",
-      "converted": 16461,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBT0K-A900KA99K",
-      "sourceTitle": "Lowcast PChome 比價 — Razer Soma Chroma RZ38-04260100-R3CA（DCBT0K-A900KA99K）",
-      "evidenceSnippet": "同料號、同 PChome PID 的走勢列 2026-11-04 至 11-11 公開價 NT$16,461，與原通路 11/04–11/30 滿一件九折條款及 11/17 同 SKU 可購折扣價一致。",
-      "sourceKind": "price_history",
+      "converted": 15861,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBT0K-A900KA99K",
+      "sourceTitle": "Razer Soma Chroma 原商品頁",
+      "evidenceSnippet": "2026-12-13 原商品主標題：Soma Chroma RGB電競椅(RZ38-04260100-R3CA)；PChome DCBT0K-A900KA99K 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 10；採公開價 NT$15,861。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-17",
-      "note": "價格走勢個別早期日的庫存未獨立存檔。本日同通路、同一件即享九折活動可購，PChome API Qty 10，未扣點數、信用卡回饋或個人券。"
+      "checkedAt": "2026-12-13",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

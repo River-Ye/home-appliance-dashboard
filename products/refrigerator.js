@@ -227,9 +227,9 @@
       "currency": "TWD",
       "amount": 11900,
       "converted": 11900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 11900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -332,9 +332,9 @@
       "currency": "TWD",
       "amount": 14500,
       "converted": 14500,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 14500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -546,8 +546,8 @@
       "currency": "TWD",
       "amount": 36345,
       "converted": 36345,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 36345保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -655,8 +655,8 @@
       "currency": "TWD",
       "amount": 23100,
       "converted": 23100,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 23100保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -759,11 +759,11 @@
       "currency": "TWD",
       "amount": 33488,
       "converted": 33488,
-      "confidence": "2026-11-04 Chrome人工核對原商品exact型號及公開主價，購買CTA可用。",
-      "note": "2026-11-04 Chrome核momo mo店+ TP00068370000362完整RV41C主商品促銷33488元，直接購買及加入購物車可用；含基本安裝及舊機回收，搬運與特殊施工另按通路條款，未套市售價或扣會員回饋。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0006837/goodsDetail/TP00068370000362",
     "specs": [
       "冰箱：HITACHI日立394公升變頻三門冰箱RV41C_BBK星燦灰",
@@ -863,10 +863,11 @@
       "currency": "TWD",
       "amount": 20148,
       "converted": 20148,
-      "confidence": "2026-09-07 人工覆核：Chrome人工核對exact型號促銷價與數量選擇、直接購買/加入購物車；排除另領商店券、點數、信用卡回饋，不將標準配送約期當預購。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0006837/goodsDetail/TP00068370000381",
     "specs": [
       "冰箱：HITACHI日立275公升變頻兩門冰箱HRBN5303MF_BBKTW星燦灰",
@@ -966,8 +967,8 @@
       "currency": "TWD",
       "amount": 11900,
       "converted": 11900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 11900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -1280,8 +1281,8 @@
       "currency": "TWD",
       "amount": 11900,
       "converted": 11900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 11900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1385,8 +1386,8 @@
       "currency": "TWD",
       "amount": 12900,
       "converted": 12900,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同SANLUX SR-V150BF／既有規格版本，主區公開TWD 12,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 SANLUX SR-V150BF 同規格原購買頁公開價 TWD 12,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1490,8 +1491,8 @@
       "currency": "TWD",
       "amount": 9499,
       "converted": 9499,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 9499保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 此賣場已停止販售，原廠未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -1594,8 +1595,8 @@
       "currency": "TWD",
       "amount": 23490,
       "converted": 23490,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 23490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1698,8 +1699,8 @@
       "currency": "TWD",
       "amount": 17910,
       "converted": 17910,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 17910保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 此賣場已停止販售，原廠未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -2324,8 +2325,8 @@
       "currency": "TWD",
       "amount": 27899,
       "converted": 27899,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 Costco同一SKU主區顯示缺貨／到貨通知，沒有本商品購買動作；保留先前參考價，不推定整型停產。 本卡TWD 27899保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h27/h0a/121680122413086.jpg",
@@ -2427,11 +2428,12 @@
       "currency": "TWD",
       "amount": 52900,
       "converted": 52900,
-      "confidence": "Momo 2026-07-24 exact-model 新品頁公開價且庫存少於 3 台"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://tw.sharp/sites/default/files/uploads_marketing/product_info/REF/SJ-DF58G-BK/SJ-DF58G-BK.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0003952/goodsDetail/TP00039520007288",
-    "buyLabel": "Momo 購物網",
+    "buyLabel": "Momo 購物網（價格與供貨待確認）",
     "specs": [
       "總容量 575L（冷藏 366L / 冷凍 209L）",
       "四門十字對開；36% 大比例冷凍室",
@@ -2532,13 +2534,13 @@
       "currency": "TWD",
       "amount": 78900,
       "converted": 78900,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-01 全聯線上同型RHW620YJ主商品78900元、87900為原價，同商品結構化InStock；約配大家電由專人確認配送，不扣1222回饋。"
+      "note": "2026-12-13 全聯原連結轉向首頁，顯示商品不存在。保留先前參考價，供貨和實際售價待確認。"
     },
     "image": "https://b2eimg.pxec.com.tw/PX-PROD/Vendor/200290/a7bf9af630504e6aae7f3048b0b2ff2f",
     "buyUrl": "https://pxbox.es.pxmart.com.tw/product/803424",
-    "buyLabel": "全電商",
+    "buyLabel": "全聯（原頁失效，現價待確認）",
     "installation": {
       "status": "included_basic",
       "note": "全電商 exact-model 頁明載商品價格已含配送與基本安裝；偏遠地區、無電梯樓層搬運及其他加價由廠商聯繫時說明，並應先確認門寬、電梯／樓梯動線與舊機回收。"
@@ -2953,8 +2955,8 @@
       "amount": 27400,
       "converted": 27400,
       "basis": "official_suggested",
-      "confidence": "2026-10-20直接取回HITACHI台灣官方compare exact HRBN5366DF1：建議售價27400元右開／28400元左開／29400元琉璃鏡。採右開漸層琉璃黑，不採通路價。",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。 原廠建議售價，非通路現價；已見通路預購，可信現貨與交期未確認，請向原廠授權經銷確認。"
+      "confidence": "2026-12-13 核對原廠右開款建議售價，通路供貨待確認",
+      "note": "台灣日立標示右開款建議售價 27,400 元，左開款 28,400 元、琉璃鏡款 29,400 元。本卡採右開漸層琉璃黑，實際成交價與交期請洽經銷商。"
     },
     "installation": {
       "status": "not_stated",
@@ -2962,7 +2964,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAC95A900KJNL1/000001_1792123597.jpg",
     "buyUrl": "https://hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=HRBN5366DF1",
-    "buyLabel": "查看官方資料（建議售價）（來源待確認）",
+    "buyLabel": "查看官方資料（建議售價）",
     "specs": [
       "容量：330L；冷藏215L／冷凍115L，上冷藏下冷凍雙門，右開漸層琉璃黑XGRTW",
       "尺寸：寬 59.5 x 深 65 x 高 190 cm",
@@ -3328,12 +3330,12 @@
       "amount": 30600,
       "converted": 30600,
       "basis": "retailer_current",
-      "confidence": "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
-      "note": "2026-11-05 人工覆核：原生Chrome選定暖米灰(C) NR-C387HVLS-C，主價30600元、庫存1、直接購買與放入購物車可用；含標準安裝、交期需專人約定。 不扣個人化折價券、點數、信用卡回饋或贈品價值。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://i4.momoshop.com.tw/1792049388/goodsimg/0015/801/630/15801630_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/15801630",
-    "buyLabel": "momo購物網",
+    "buyLabel": "momo購物網（價格與供貨待確認）",
     "installation": {
       "status": "included_basic",
       "note": "momo明列含標準安裝；訂單確認後約配，樓層、偏遠區、拆門、吊運與特殊搬運可能加價。"
@@ -4817,8 +4819,8 @@
       "amount": 15700,
       "converted": 15700,
       "basis": "retailer_current",
-      "confidence": "2026-11-02原生Chrome核對myfone exact HRTN5275MF1XTW主價15700元、數量1及啟用放入購物車；原頁main prodSellingStock=3。未點擊加車或結帳。",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。 myfone公開網路限定價；未扣11/2前9折、信用卡、登記回饋、點數或節能補助。可訂購、約配：3至7工作天聯絡，不是保證到貨日。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 myfone 260 公升璀燦銀網路限定價含標準安裝與舊機回收。未預扣 12/21 前結帳 9 折或補助。通常於 3 至 7 個工作天內聯絡約配，實際到貨日另約。"
     },
     "installation": {
       "status": "included_basic",
@@ -4826,7 +4828,7 @@
     },
     "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_1088/037/784/ECP0108803778418_1_21128491.jpg",
     "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203778756",
-    "buyLabel": "台灣訂購／專人約配（來源待確認）",
+    "buyLabel": "台灣訂購／專人約配",
     "specs": [
       "容量：260L；冷藏204L／冷凍56L，雙門上冷凍，右開璀璨銀XTW",
       "尺寸：寬 56 x 深 63.5 x 高 168 cm",
@@ -4916,8 +4918,8 @@
       "amount": 14300,
       "converted": 14300,
       "basis": "retailer_current",
-      "confidence": "2026-11-03原生瀏覽獨立核對myfone exact HRTN5255MF1XTW主價14300及啟用放入購物車按鈕；原主SKU prodSellingStock=1，未加車或結帳。",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。 myfone公開網路限定價；未推算11/16前結帳9折、信用卡、登記回饋、點數或補助。可訂購、專人約配：3–7工作天為聯絡期而非保證到貨。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 myfone 240 公升璀燦銀網路限定價含標準安裝與舊機回收。未預扣 12/21 前結帳 9 折或補助。通常於 3 至 7 個工作天內聯絡約配，實際到貨日另約。"
     },
     "installation": {
       "status": "included_basic",
@@ -4925,7 +4927,7 @@
     },
     "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_1088/037/784/ECP0108803778415_1_21128471.jpg",
     "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203778755",
-    "buyLabel": "台灣訂購／專人約配（來源待確認）",
+    "buyLabel": "台灣訂購／專人約配",
     "specs": [
       "容量：240L；冷藏184L／冷凍56L，雙門上冷凍、右開璀璨銀XTW",
       "尺寸：寬 56 x 深 63.5 x 高 158 cm",
@@ -5215,8 +5217,8 @@
       "amount": 89608,
       "converted": 89608,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 89608保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "buyUrl": "https://24h.pchome.com.tw/prod/DPACEM-A900KNLS0",
     "buyLabel": "PChome（當日價格／供貨待確認）",

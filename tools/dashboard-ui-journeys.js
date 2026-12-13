@@ -78,6 +78,14 @@ const EXPECTED_NETWORK_SWITCH_1G_COUNT = NETWORK_SWITCH_PRODUCTS.filter((product
 const EXPECTED_NETWORK_SWITCH_25G_COUNT = NETWORK_SWITCH_PRODUCTS.filter((product) => product.type === "2_5g").length;
 const EXPECTED_NETWORK_SWITCH_10G_COUNT = NETWORK_SWITCH_PRODUCTS.filter((product) => product.type === "10g").length;
 
+async function removeOnlyComparison(page) {
+  const button = page.locator("#compareTable [data-compare-remove]");
+  // Keep the click clear of the sticky filters and fixed comparison tray.
+  await button.evaluate((node) => node.scrollIntoView({ block: "center", behavior: "instant" }));
+  await button.click();
+  await page.waitForFunction(() => document.querySelector("#compareCount")?.textContent?.trim() === "0");
+}
+
 function attachRuntimeIssueCollector(page) {
   page.__dashboardRuntime = collectRuntimeIssues(page, { firstPartyPrefix, consoleTypes: ["error", "warning"] });
 }
@@ -388,8 +396,7 @@ async function assertGarmentCareJourney(page, name) {
   await page.waitForFunction(() => document.querySelector("#compareCount")?.textContent?.trim() === "1");
   await assertIssueResearchCompareRow(page, `${name} garmentcare`);
   await assertHistoricalLowCompareLayout(page, `${name} garmentcare`);
-  await page.locator("[data-compare-remove]").first().click();
-  await page.waitForFunction(() => document.querySelector("#compareCount")?.textContent?.trim() === "0");
+  await removeOnlyComparison(page);
   await resetFilters(page);
 }
 
@@ -512,8 +519,7 @@ async function assertCoffeeJourney(page, name, { verifyAllImages = false } = {})
   await assertIssueResearchCompareRow(page, `${name} coffee`);
   await assertHistoricalLowCompareLayout(page, `${name} coffee`);
   await assertSingleCompareFitsViewport(page, `${name} coffee`);
-  await page.locator("[data-compare-remove]").first().click();
-  await page.waitForFunction(() => document.querySelector("#compareCount")?.textContent?.trim() === "0");
+  await removeOnlyComparison(page);
   await resetFilters(page);
 }
 
@@ -866,8 +872,7 @@ async function runExhaustiveViewport(browser, name, viewport) {
   await assertHistoricalLowCompareLayout(page, name);
   await assertSingleCompareFitsViewport(page, name);
   await assertCompareRowHeaders(page, name);
-  await page.locator("[data-compare-remove]").first().click();
-  await page.waitForFunction(() => document.querySelector("#compareCount")?.textContent?.trim() === "0");
+  await removeOnlyComparison(page);
 
   await page.getByRole("button", { name: "重設篩選" }).click();
   await waitForVisibleCount(page, EXPECTED_PRODUCT_COUNT);
@@ -1376,8 +1381,7 @@ async function runDesktopJourney(browser) {
     await assertCompareRowHeaders(page, name);
     await page.fill("#searchInput", "不存在的比較商品");
     await page.waitForFunction(() => document.querySelector("#visibleCount")?.textContent?.trim() === "0");
-    await page.locator("[data-compare-remove]").first().click();
-    await page.waitForFunction(() => document.querySelector("#compareCount")?.textContent?.trim() === "0");
+    await removeOnlyComparison(page);
     await page.waitForFunction(() => document.activeElement === document.querySelector("#comparePanel h2"));
     await resetFilters(page);
 
@@ -1446,8 +1450,7 @@ async function runMobileJourney(browser) {
     await assertHistoricalLowCompareLayout(page, name);
     await assertSingleCompareFitsViewport(page, name);
     await assertCompareRowHeaders(page, name);
-    await page.locator("[data-compare-remove]").first().click();
-    await page.waitForFunction(() => document.querySelector("#compareCount")?.textContent?.trim() === "0");
+    await removeOnlyComparison(page);
     await resetFilters(page);
 
     await assertCommonIssueJourney(page, name);

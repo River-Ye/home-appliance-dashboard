@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 20900保留先前參考價。",
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-13 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 20,900，購前請先確認供貨與實際金額。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -547,9 +547,9 @@
       "currency": "TWD",
       "amount": 41328,
       "converted": 41328,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 41328保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -759,9 +759,9 @@
       "currency": "TWD",
       "amount": 43900,
       "converted": 43900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 43900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -865,12 +865,12 @@
       "currency": "TWD",
       "amount": 34022,
       "converted": 34022,
-      "confidence": "2026-11-02 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-02 momo 所選BWDV100EJ主商品TP00068370000303公開34022，數量1至8、可直接購買，1年保固、含標準安裝與舊機回收；實際送貨由廠商約定。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0006837/goodsDetail/TP00068370000303",
     "specs": [
       "洗烘衣機：HITACHI日立10公斤日本原裝AI智慧直立式洗脫烘洗衣機BWDV100EJ",
@@ -1077,11 +1077,11 @@
       "currency": "TWD",
       "amount": 24900,
       "converted": 24900,
-      "confidence": "2026-09-06 人工覆核同型號原購買頁：促銷價 24,900 元；市售價40,680；數量1/2/3；庫存低於3組；直接購買、加入購物車可用；含基本安裝＋舊機回收；保固1年；收單後專人聯繫約配。 不需會員券或結帳折扣；24,900直接顯示於公開促銷價區，mo點3%另列且未折抵。僅基本安裝，不承諾進階施工；特殊商品配送可能有額外費用。本賣場不參與原廠好禮活動。",
-      "note": "2026-11-04 Chrome逐筆查核：Chrome原來源頁明示「商品目前無展售／網頁不存在」或「查無商品資料，商品不存在或已下架」；沒有可購主商品價格；不是原廠停產證據。 保留既有參考價，另查可信現售連結。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo（原來源無展售，查看供貨）",
+    "buyLabel": "momo（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0003952/goodsDetail/TP00039520005819",
     "specs": [
       "洗烘衣機：SAMSUNG三星 WD12DB9B84GNTW 蒸洗脫烘 12+7KG Bespoke AI智慧滾筒洗衣機",
@@ -1182,8 +1182,8 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 19900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1715,11 +1715,11 @@
       "currency": "TWD",
       "amount": 17970,
       "converted": 17970,
-      "confidence": "momo購物 2026-07-15 晚間頁面查核價",
-      "note": "2026-11-04 Chrome逐筆查核：Chrome原來源頁明示「商品目前無展售／網頁不存在」或「查無商品資料，商品不存在或已下架」；沒有可購主商品價格；不是原廠停產證據。 保留既有參考價，另查可信現售連結。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo（原來源無展售，查看供貨）",
+    "buyLabel": "momo（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940002480",
     "specs": [
       "洗烘衣機：SANLUX台灣三洋12公斤滾筒洗脫烘變頻洗衣機AWD-1260KA",
@@ -1820,10 +1820,11 @@
       "currency": "TWD",
       "amount": 19560,
       "converted": 19560,
-      "confidence": "momo購物 2026-07-15 晚間頁面查核價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940002821",
     "specs": [
       "洗烘衣機：SANLUX台灣三洋13公斤洗脫烘滾筒洗衣機AWD-1390HA",
@@ -1924,12 +1925,12 @@
       "currency": "TWD",
       "amount": 15888,
       "converted": 15888,
-      "confidence": "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-05 人工覆核：原生Chrome主品號TP00015680000982 ES-ND10DH公開15888元，數量1、直接購買啟用，含標準安裝；偏遠跨區費另計，配送需約定。 不扣個人化折價券、點數、信用卡回饋或贈品價值。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0001568/goodsDetail/TP00015680000982",
     "specs": [
       "洗烘衣機：SAMPO聲寶 10公斤抑菌蒸能洗脫烘變頻滾筒洗衣機ES-ND10DH含基本安裝+舊機回收",
@@ -2031,13 +2032,13 @@
       "currency": "TWD",
       "amount": 31999,
       "converted": 31999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 Costco同一SKU主區當日需登入顯示價格，沒有可重現公開單品價；保留先前參考價。 本卡TWD 31999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 Costco好市多同EWW1243R7WC公開單品價NT$31,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h7b/h3c/346620867051550.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-12-kg-9-kg-UltimateCare-700-Washer-Dryer-EWW1243R7WC/p/152411",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "洗/乾容量：12kg / 9kg",
       "滾筒洗脫烘",
@@ -2761,9 +2762,9 @@
       "currency": "TWD",
       "amount": 85111,
       "converted": 85111,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 85111保留先前參考價。"
+      "note": "2026-12-13 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 85,111，購前請先確認供貨與實際金額。"
     },
     "channel": "tw",
     "buyLabel": "LG 台灣官方（預購／12月9日起出貨）（當日價格／供貨待確認）",
@@ -3166,8 +3167,8 @@
       "amount": 64201,
       "converted": 64201,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同Panasonic NA-LX128EL／既有規格版本，主區公開TWD 64,201與主要購買入口可用。myfone兩次原頁均為網路限定價64,201，沒有再扣登錄3,000、個人券、結帳優惠、點數或信用卡回饋。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 myfone 左開式 NA-LX128EL 含基本安裝與舊機回收，公開網路限定價 64,201 元，未扣登錄贈品或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3277,8 +3278,8 @@
       "amount": 34900,
       "converted": 34900,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 34900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/14 - 2026/12/16。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3968,8 +3969,8 @@
       "amount": 39900,
       "converted": 39900,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同CHIMEI WS-H139WD／既有規格版本，主區公開TWD 39,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 CHIMEI WS-H139WD 同規格原購買頁公開價 TWD 39,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "buyUrl": "https://pxbox.es.pxmart.com.tw/product/997069",
     "buyLabel": "全聯全電商",

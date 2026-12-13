@@ -19,13 +19,13 @@
       "currency": "TWD",
       "amount": 8999,
       "converted": 8999,
-      "confidence": "2026-11-30 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-30 同F2二節式120x60圓弧桌面原頁仍可購，公開主區明示限時折後價8999元、促銷價9999元刪線；不是自行乘9折推算。活動說明11/23 00:00至11/30 23:59，滿1件享9折；不另扣券、點數、信用卡或贈品。廠商配送須專人約定，組裝方式自行組裝。最後結帳及配送加價依通路。公開活動至2026-11-30T23:59:00+08:00。"
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1TA900HSZZ8/000001_1738574919.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=12281947",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "電動升降",
       "高度記憶",
@@ -623,13 +623,13 @@
       "currency": "TWD",
       "amount": 7690,
       "converted": 7690,
-      "confidence": "2026-11-04 下午人工核對同型號原商品頁公開可訂報價；出貨與到貨時程待確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-04 午後人工覆核：momo選定主品號本輪公開價7690元，原生直接購買/放入購物車皆啟用。UP002 WH約寬120深60高71cm單件7690；未滿20000運費1350另計，專人約配、1年保固。 原頁活動期間 : 11/02 00:00~11/10 23:59（來源精度到分鐘）。 不扣個人化回饋或贈品。"
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900IW7RS/000001_1768543932.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14070530",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "電動升降",
       "白色桌面",
@@ -723,8 +723,8 @@
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 8490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15SP/000001_1779286467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15SP",
@@ -822,8 +822,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/15 - 2026/12/17；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 9490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/16 - 2026/12/18。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
@@ -1222,8 +1222,8 @@
       "currency": "TWD",
       "amount": 13491,
       "converted": 13491,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 13491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCBEMA900GJUOI/000001_1691116279.png",
@@ -1322,8 +1322,8 @@
       "currency": "TWD",
       "amount": 13491,
       "converted": 13491,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 13491保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEDD8CA900FK2JV/000001_1663900736.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEDD8C-A900FK2JV",
@@ -2012,15 +2012,15 @@
     "name": "Dyback Lite 電動升降桌 100 x 60 公分",
     "price": {
       "currency": "TWD",
-      "amount": 5299,
-      "converted": 5299,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 5299保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "amount": 6699,
+      "converted": 6699,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Costco好市多同Dyback Lite 100x60公開單品價NT$6,699（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h73/h6d/345529950470174.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Backbone-Dyback-Lite-Adjustable-Desk-100-cm-X-60-cm/p/149174",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "100 x 60 公分",
       "升降 72-118 公分",
@@ -2115,8 +2115,8 @@
       "currency": "TWD",
       "amount": 5489,
       "converted": 5489,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 Costco原刊登已無同一SKU主商品可購區；分類或推薦商品不採，保留先前參考價。 本卡TWD 5489保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/h61/386020263100446.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015",
@@ -2530,12 +2530,12 @@
       "currency": "TWD",
       "amount": 9980,
       "converted": 9980,
-      "confidence": "momo購物 2026-08-11 夜霧檀棕 exact-color 新品公開價；Backbone 官方 variant 對照確認 SKU 941.0 為夜霧檀棕、variant 49257578，同價 NT$9,980 且官方庫存 124。未混用 SKU 940.0 預購羊絨米灰",
-      "note": "2026-11-04 Chrome逐筆查核：Chrome原來源頁明示「商品目前無展售／網頁不存在」或「查無商品資料，商品不存在或已下架」；沒有可購主商品價格；不是原廠停產證據。 保留既有參考價，另查可信現售連結。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjExNTM0L3Byb2R1Y3RzLzQyMjY0ODcyLzE2OTQ3NjcwMzRfYWI3ODRhMzVhZTY3YTNjZjcxOTQucG5nIl0sWyJwIiwidGh1bWIiLCI2MDB4NjAwIl1d.png?sha=2abcf9cc505bac65",
     "buyUrl": "https://www.momoshop.com.tw/product/12726316",
-    "buyLabel": "momo（原來源無展售，查看供貨）",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "桌面：130 x 70 cm",
       "桌板厚度：1.8 cm",
@@ -2636,12 +2636,13 @@
       "currency": "TWD",
       "amount": 31300,
       "converted": 31300,
-      "confidence": "momo 2026-08-20 品號 13206513 公開促銷價，頁面可直接購買並選擇桌板及桌腳顏色",
-      "basis": "retailer_current"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "basis": "retailer_current",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://i2.momoshop.com.tw/1776874802/goodsimg/0013/206/513/13206513_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/13206513",
-    "buyLabel": "momo購物網",
+    "buyLabel": "momo購物網（價格與供貨待確認）",
     "installation": {
       "status": "excluded",
       "note": "FUNTE 官方頁將 Force 列為自行組裝，到府安裝需另加購，重型桌安裝服務為 NT$2,500 起；上樓費與特殊搬運另計。"
@@ -2741,11 +2742,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 19990,
-      "converted": 19990,
+      "amount": 22790,
+      "converted": 22790,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 19990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同CGR-E-ODYSSEY150公開價NT$22,790，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",
@@ -2753,7 +2754,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBB6OA900I85QU/000001_1793329105.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900I85QU",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "桌面：150×70cm；雙電動馬達",
       "桌板厚度：2.5cm",

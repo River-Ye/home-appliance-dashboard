@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-13",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -105494,6 +105494,54 @@
       "representativeSources": [],
       "candidateReviews": [],
       "reviewerNote": "WDEV280STW：本輪人工檢視Mobile01、PTT、Reddit、Dcard完整型號的有／無問題詞查詢。搜尋工具兩組四站exact-model查詢均回報無結果；另讀八個Bing RSS原始結果，各站皆返回非本型號且非目標站的無關內容，逐項型號及網址邊界覆核後沒有原頁候選。Google四頁均為unusual-traffic，僅記錄存取限制，不把阻擋當作零負評證據。沒有可計入的本型號第一人稱同症狀回報，未達六人跨兩站門檻；不表示完全沒有負評，後續應隨實際使用者回報補查。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "dehumidifier-sharp-dw-ux22ft-w",
+      "category": "dehumidifier",
+      "brand": "SHARP",
+      "model": "DW-UX22FT-W",
+      "name": "乾淨方 MAX 22L 雙氣流變頻清淨除濕機（雪霧白）",
+      "status": "completed",
+      "reviewedAt": "2026-12-13",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Reddit",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DW-UX22FT-W\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22DW-UX22FT-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        }
+      ],
+      "candidateDisposition": "DW-UX22FT-W 完整尾碼在 Mobile01、PTT、Reddit、Dcard 的分站搜尋均未找到相符討論。另查 DW-UX22FT 系列未發現可歸到雪霧白款的回報。Bing 四組結果均為德國之聲、手錶等無關頁面，未得到目標站原文。Yahoo 自營 12364769 目前尚無評價。可見資料有限，未達跨兩站六位獨立使用者回報同一問題的門檻。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "DW-UX22FT-W 完整尾碼在 Mobile01、PTT、Reddit、Dcard 的分站搜尋均未找到相符討論。另查 DW-UX22FT 系列未發現可歸到雪霧白款的回報。Bing 四組結果均為德國之聲、手錶等無關頁面，未得到目標站原文。Yahoo 自營 12364769 目前尚無評價。可見資料有限，未達跨兩站六位獨立使用者回報同一問題的門檻。",
       "attestation": "manual_cross_site_search_reviewed_no_candidate"
     }
   ]

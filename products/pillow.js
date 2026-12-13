@@ -666,15 +666,17 @@
 
   {
     const product = products.find(({ id }) => id === "pillow-hola-malaysia-latex-side");
-    Object.assign(product.price, {
-      "currency": "TWD",
-      "amount": 1608,
-      "converted": 1608,
-      "basis": "retailer_current",
-      "confidence": "2026-09-01 Chrome 已查核 016582346 確切新品頁與所選版本，頁面現價為 NT$1,608；不把其他尺寸、包數或贈品價套用。",
-      "note": "2026-11-04 Chrome核商品016582346正側睡型H8.5／12.5cm，頁面顯示1447元但補貨中、數量及配送停用，僅到貨通知；未採為可購現價，1608元保留先前參考，缺貨不代表停產。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1608,
+        "converted": 1608,
+        "basis": "retailer_current",
+        "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-13 HOLA 同規格乳膠枕補貨中，無法下單，暫不採用 1,447 元出清顯示價。 保留先前參考價 TWD 1,608，購前請先確認供貨與實際金額。"
+      },
+      "buyLabel": "HOLA（補貨中）"
     });
-    product.buyLabel = "HOLA 官方（補貨中，查看供貨）";
   }
 
 
@@ -1046,8 +1048,8 @@
         "amount": 8880,
         "converted": 8880,
         "basis": "retailer_current",
-        "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-12 重新核對原購買頁同TEMPUR TPILSYMM／既有規格版本，主區公開TWD 8,880與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-13 TEMPUR TPILSYMM 同規格原購買頁公開價 TWD 8,880，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
       },
       "buyLabel": "TEMPUR 台灣官方商城（MEDIUM）"
     });
@@ -1058,13 +1060,13 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 2690,
-        "converted": 2690,
+        "amount": 2578,
+        "converted": 2578,
         "basis": "retailer_current",
-        "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-        "note": "2026-12-12 公開優惠的期限與單件適用條件無法完整互證。 本卡TWD 2690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "Yahoo 購物中心單件 2,690 元，滿 1,212 元折 112 元，折後 2,578 元。活動至2026-12-14T09:59:59+08:00，未計點數或刷卡回饋。"
       },
-      "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）"
+      "buyLabel": "Yahoo購物中心"
     });
   }
 
@@ -1076,10 +1078,25 @@
         "amount": 3199,
         "converted": 3199,
         "basis": "retailer_current",
-        "confidence": "2026-12-09 同版本供貨條件已核對，金額保留先前參考價",
-        "note": "2026-12-12 重新覆核：原主商品仍為40×70cm數量2、雙入總價5599；2799.5只是雙入平均，非單入可買價。保留單顆3199先前參考價，單入價格與供貨待確認。"
+        "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-13 原頁兩顆合售 5,599 元，每顆均價不能用作單顆售價。 保留先前參考價 TWD 3,199，購前請先確認供貨與實際金額。"
       },
       "buyLabel": "Emma 台灣官方（原頁雙入，單入價待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-nitori-n-hotel3-std");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 494,
+        "converted": 494,
+        "basis": "retailer_current",
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-13 宜得利 N HOTEL3 STD 米白色，貨號 7550721，單顆 494 元，未扣滿額折價券。"
+      },
+      "buyLabel": "NITORI 宜得利台灣（7550721）"
     });
   }
 

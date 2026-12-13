@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 重新核對原購買頁同Panasonic NP-K1YWHR2TW／既有規格版本，主區公開TWD 19,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 Panasonic NP-K1YWHR2TW 同規格原購買頁公開價 TWD 19,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -125,9 +125,9 @@
       "currency": "TWD",
       "amount": 6711,
       "converted": 6711,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；大材積；PChome 倉庫出貨，本商品不受24h到貨限制；說明；預購；接單後陸續安排出貨，最晚出貨日為 2026/12/24；可宅配到府，滿 $490 起免運；。保留先前參考價，不作為可購現價或史低。 本卡TWD 6711保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -229,8 +229,8 @@
       "currency": "TWD",
       "amount": 10900,
       "converted": 10900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 10900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -332,9 +332,9 @@
       "currency": "TWD",
       "amount": 15111,
       "converted": 15111,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 15111保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -540,8 +540,8 @@
       "currency": "TWD",
       "amount": 28888,
       "converted": 28888,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 28888保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/14 - 2026/12/16。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -642,11 +642,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR0OA900IFXRC/000001_1780551938.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 29400,
-      "converted": 29400,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 25410,
+      "converted": 25410,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同DFB533FW公開價NT$29,400，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-13 PChome 同DFB533FW公開價NT$25,410，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -686,16 +686,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 26984,
+      "amount": 25410,
       "currency": "TWD",
-      "converted": 26984,
+      "converted": 25410,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR0O-A900IFXRC",
-      "sourceTitle": "PChome 24h 購物：LG 樂金 QuadWash™ Steam 四方洗蒸氣超潔凈洗碗機 雲朵白 DFB533FW",
-      "evidenceSnippet": "PChome 24h 購物於 2026-11-03 顯示同型號可信新品公開價 NT$26,984，低於既有史低 NT$28,255。",
+      "sourceTitle": "LG DFB533FW 原商品頁",
+      "evidenceSnippet": "2026-12-13 原商品主標題：14人份QuadWash Steam WIFI 四方洗蒸氣洗碗機(DFB533FW)；PChome DMBR0O-A900IFXRC 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 2；採公開價 NT$25,410。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-03",
-      "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "checkedAt": "2026-12-13",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -848,11 +848,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR25A900IUNDB/000001_1747970581.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 24320,
-      "converted": 24320,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "amount": 25600,
+      "converted": 25600,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-10 PChome 同H500公開價NT$24,320，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-13 PChome 同H500公開價NT$25,600，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1268,10 +1268,10 @@
     "image": "https://img.pchome.com.tw/cs/items/DMBR14A900G0F7J/000001_1779679396.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 47900,
-      "converted": 47900,
-      "confidence": "2026-11-26 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-26 PChome 同DFB335HS公開價NT$47,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 41610,
+      "converted": 41610,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同DFB335HS公開價NT$41,610，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1313,16 +1313,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 45505,
+      "amount": 41610,
       "currency": "TWD",
-      "converted": 45505,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBR14-A900G0F7J",
-      "sourceTitle": "Lowcast 比價趨勢：PChome DFB335HS",
-      "evidenceSnippet": "Lowcast 原頁列 DFB335HS 且原商品連結為 PChome DMBR14-A900G0F7J，逐日價格於 2026-11-12 至 2026-11-13 顯示 NT$45,505。",
-      "sourceKind": "price_history",
+      "converted": 41610,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR14-A900G0F7J",
+      "sourceTitle": "LG DFB335HS 原商品頁",
+      "evidenceSnippet": "2026-12-13 原商品主標題：14人份QuadWash Steam WIFI 四方洗蒸氣洗碗機(DFB335HS)；PChome DMBR14-A900G0F7J 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 4；採公開價 NT$41,610。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-14",
-      "note": "採同型與同 PChome SKU 的日期價格紀錄。個人折價券、信用卡回饋及點數未納入。"
+      "checkedAt": "2026-12-13",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1377,11 +1377,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR16A900HZZEG/000001_1763949344.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 68639,
-      "converted": 68639,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 67079,
+      "converted": 67079,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同DBI544ID.W.TW公開價NT$68,639，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-13 PChome 同DBI544ID.W.TW公開價NT$67,079，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T10:00:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1481,11 +1481,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR1WA900K4MYS/000001_1781748945.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 79000,
-      "converted": 79000,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 74260,
+      "converted": 74260,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同G5314 C SCI公開價NT$79,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-13 PChome 同G5314 C SCI公開價NT$74,260，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-11T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1886,13 +1886,13 @@
       "currency": "TWD",
       "amount": 14990,
       "converted": 14990,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 14990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同OKD06-M22公開價NT$14,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR0PA900IAMAC/000001_1770171922.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0P-A900IAMAC",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "6-8 人份",
       "尺寸：寬 55 x 深 50 x 高 43.8 cm",
@@ -1985,8 +1985,8 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；超大材積；PChome 倉庫出貨，本商品不受24h到貨限制；說明；預購；接單後陸續安排出貨，最晚出貨日為 2027/01/01；可宅配到府，滿 $490 起免運；。保留先前參考價，不作為可購現價或史低。 本卡TWD 12999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR24A900JFSR7/000001_1762761618.jpg",
@@ -2290,8 +2290,8 @@
       "currency": "TWD",
       "amount": 26999,
       "converted": 26999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 Costco原商品主標題未完整顯示選定型號／套組，沒有足夠當日獨立型號綁定證據；保留先前參考價。 本卡TWD 26999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/heb/hf0/379632229416990.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/Electrolux-60cm-UltimateCare-300-AirDry-Freestanding-Dishwasher/p/155128",
@@ -2497,11 +2497,12 @@
       "currency": "TWD",
       "amount": 84500,
       "converted": 84500,
-      "confidence": "momo 2026-07-31 exact-model 公開價；含基本安裝"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://media3.bsh-group.com/Product_Shots/13189725_SMV8ZCX00X_STP_def.webp",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0002980/goodsDetail/TP00029800000034?categoryCode=130000000000&sourcePageType=4",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "60cm 全嵌式 / 14 人份 / 全彩 TFT 繁體中文介面",
       "沸石烘乾 / Home Connect / 24 小時預約",
@@ -2707,9 +2708,9 @@
       "currency": "TWD",
       "amount": 49400,
       "converted": 49400,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 49400保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBM1KA900FRWDQ/000001_1669194535.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM1K-A900FRWDQ",
@@ -3033,8 +3034,8 @@
       "amount": 39468,
       "converted": 39468,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 39468保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR0NA900JXF2E/000001_1786589992.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0N-A900JXF2E",
@@ -3126,12 +3127,12 @@
       "amount": 22464,
       "converted": 22464,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 下午人工核對同型號原商品頁公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-04 下午覆核：momo14498165原商品HDWE16-58GY3TW明示11/03–11/30滿1件78折，限時折後22464、促銷28800；數量1起可選、不含安裝、保固1年。未推算個人券或回饋。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://www.haierpro.com.tw/wp-content/uploads/haier海爾變頻獨嵌兩用洗碗機-正面.png",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14498165",
-    "buyLabel": "momo（不含安裝）",
+    "buyLabel": "momo（不含安裝）（價格與供貨待確認）",
     "installation": {
       "status": "excluded",
       "note": "momo商品名稱明示不含安裝；官方基本安裝另NT$2000，220V接地插座、進排水、櫥櫃修改與追加材料另需現場評估報價。最低嵌入開孔寬60×深58×高76.8cm；加高腳粒時相應保留上方3mm，確認門前開啟及自動開門排濕空間。"
@@ -3342,8 +3343,8 @@
       "currency": "TWD",
       "amount": 37777,
       "converted": 37777,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 37777保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/14 - 2026/12/16。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3442,8 +3443,8 @@
       "currency": "TWD",
       "amount": 47777,
       "converted": 47777,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品配送主區明示預購；配送資訊；廠商出貨；本商品不受24h到貨限制；預購；預計出貨日 2026/12/14 - 2026/12/16；可宅配到府；。保留先前參考價，不作為可購現價或史低。 本卡TWD 47777保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/14 - 2026/12/16。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3544,11 +3545,12 @@
       "amount": 55620,
       "converted": 55620,
       "basis": "retailer_current",
-      "confidence": "2026-10-24實讀momo exact-model公開促銷價55,620；原始主商品goodsTypeInfo goodsNum為1，直接購買與加入購物車按鈕可見且無disabled，沒有預購或已售完文字。未扣信用卡、回饋或優惠券。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/27963853_SMI6ECS00X_STP_def.webp",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0002980/goodsDetail/TP00029800000364",
-    "buyLabel": "momo購物網 mo店+（廠商宅配／含標準安裝）",
+    "buyLabel": "momo購物網 mo店+（廠商宅配／含標準安裝）（價格與供貨待確認）",
     "installation": {
       "status": "included_basic",
       "note": "所選momo exact-model頁明示含標準安裝；半嵌需自備門板，門板施工非標準安裝、費用另計。提供免費到府場勘、約7工作天安排；如分次配送安裝或現場環境尚未備妥造成空趟，可能收取1,100元。櫃體、水電、排水、搬運與材料加價依原頁及場勘報價確認，配送限台灣本島。"
@@ -3647,11 +3649,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 23040,
-      "converted": 23040,
+      "amount": 24320,
+      "converted": 24320,
       "basis": "retailer_current",
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-10 PChome 同HDWE16-46SC6SA公開價NT$23,040，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同HDWE16-46SC6SA公開價NT$24,320，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -3743,11 +3745,11 @@
     "amount": 28350,
     "converted": 28350,
     "basis": "retailer_current",
-    "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 28350保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+    "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-13 PChome 同E7683公開價NT$28,350，未另扣個人券、點數與信用卡回饋。"
   },
   "channel": "tw",
-  "buyLabel": "PChome（當日價格／供貨待確認）",
+  "buyLabel": "PChome",
   "buyUrl": "https://24h.pchome.com.tw/prod/DPAL33-A900GOSS8",
   "specs": [
     "類型：60cm半嵌式洗碗機；不含門板與踢腳板",
@@ -3937,12 +3939,12 @@
     "amount": 44010,
     "converted": 44010,
     "basis": "retailer_current",
-    "confidence": "2026-11-04T15:58:32.102Z Native原始主購區：主品號15855420、完整NP-BXW1M6-1H；限時折後44010／促銷48900、滿1件享9折；數量1、庫存低於2組。截圖可見主購區直接購買與放入購物車按鈕啟用，非右側購物車結帳入口。主規格1年保固、含標準安裝，門片另購。",
-    "note": "公開單件9折已反映主價44010，庫存低於2組且主購買按鈕可用；含標準安裝、不含門板，約配依廠商。 只採已顯示於主價的單件9折；活動說明無固定截止日，依即時頁面。未扣mo卡、點數、折價券或分期回饋。"
+    "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
   },
   "image": "https://panasonic.scene7.com/is/image/Panasonic/ast-3092347?fmt=png-alpha&wid=644&hei=644",
   "buyUrl": "https://www.momoshop.com.tw/product/15855420",
-  "buyLabel": "momo（含標準安裝、不含門板）",
+  "buyLabel": "momo（含標準安裝、不含門板）（價格與供貨待確認）",
   "specs": [
     "類型：15人份60cm全嵌式洗碗機；門板另購",
     "容量：上中下三層碗籃，中層三段高度可調",

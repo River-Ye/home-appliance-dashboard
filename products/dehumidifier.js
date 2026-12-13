@@ -311,13 +311,13 @@
       "currency": "TWD",
       "amount": 20924,
       "converted": 20924,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 Yahoo購物中心同DD201MEE0公開價NT$20,924，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購，預計出貨日為 2026-12-16。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4OA900JX7GH/000001_1783563034.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-DD201MEE0-19-6%E5%85%AC%E5%8D%87-PuriCare-%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-11884613.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "19.6L 級",
       "雙變頻",
@@ -409,8 +409,8 @@
       "currency": "TWD",
       "amount": 5690,
       "converted": 5690,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 5690保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ34A900HD2SP/000001_1767074559.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ34-A900HD2SP",
@@ -702,8 +702,8 @@
       "currency": "TWD",
       "amount": 10583,
       "converted": 10583,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 10583保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0FA900B1HPU/000001_1782813379.jpg",
@@ -798,11 +798,11 @@
     "name": "9 公升除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 8125,
-      "converted": 8125,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "amount": 8811,
+      "converted": 8811,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 PChome 同F-Y18PN公開價NT$8,125，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-13 PChome 同F-Y18PN公開價NT$8,811，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ00A900JB38A/000001_1776329911.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
@@ -1094,8 +1094,8 @@
       "currency": "TWD",
       "amount": 15500,
       "converted": 15500,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 15500保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900JBQP2/000001_1759892926.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4Y-A900JBQP2",
@@ -1189,11 +1189,11 @@
     "name": "18 公升一級能效 PuriCare 雙變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 16999,
-      "converted": 16999,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 15660,
+      "converted": 15660,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 Yahoo購物中心同DD181MWE0公開價NT$16,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-13 Yahoo購物中心同DD181MWE0公開價NT$15,660，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4NA900JCHFZ/000001_1783342859.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-PuriCare-18%E5%85%AC%E5%8D%87%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-%E7%99%BD%E8%89%B2-DD181MWE0-11971018.html",
@@ -1226,16 +1226,16 @@
     "releaseDate": "2025-10-29",
     "historicalLow": {
       "status": "found",
-      "amount": 16118,
+      "amount": 15660,
       "currency": "TWD",
-      "converted": 16118,
+      "converted": 15660,
       "sourceUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-PuriCare-18%E5%85%AC%E5%8D%87%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-%E7%99%BD%E8%89%B2-DD181MWE0-11971018.html",
-      "sourceTitle": "Yahoo購物中心：LG 樂金 PuriCare 18公升雙變頻除濕機 白色 DD181MWE0 | 14.1L以上 | Yahoo購物中心",
-      "evidenceSnippet": "Yahoo購物中心於 2026-11-04 顯示同型號可信新品公開價 NT$16,118，低於既有史低 NT$16,856。",
+      "sourceTitle": "LG DD181MWE0 原商品頁",
+      "evidenceSnippet": "2026-12-13 原商品主標題：LG 樂金 PuriCare 18公升雙變頻除濕機 白色 DD181MWE0；Yahoo 原商品主區賣場 11971018 已核對同型號／選定組合、可用購買按鈕與公開價 NT$15,660。未計入個人券、點數及信用卡回饋。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-04",
-      "note": "採用 Yahoo購物中心當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "checkedAt": "2026-12-13",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1289,13 +1289,13 @@
       "currency": "TWD",
       "amount": 8541,
       "converted": 8541,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 Yahoo購物中心同WDEE20TW公開價NT$8,541，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T06:59:59+08:00。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購，預計出貨日為 2026-12-16。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900K13ZR/000001_1779265654.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-WDEE20TW-20L-%E7%AC%AC%E5%85%AD%E6%84%9F%E6%99%BA%E8%83%BD%E9%99%A4%E6%BF%95%E6%A9%9F-12132430.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "20 公升",
       "第六感智能",
@@ -1387,8 +1387,8 @@
       "currency": "TWD",
       "amount": 3790,
       "converted": 3790,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 3790保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900I7NSN/000001_1767929673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900I7NSN",
@@ -1482,11 +1482,11 @@
     "name": "6公升高效除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 3990,
-      "converted": 3990,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 4390,
+      "converted": 4390,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同DW-WL6NT-W公開價NT$3,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-13 PChome 同DW-WL6NT-W公開價NT$4,390，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ08A900IXL3K/000001_1753349026.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900IXL3K",
@@ -1580,11 +1580,11 @@
     "name": "6L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 5137,
-      "converted": 5137,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 5571,
+      "converted": 5571,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同F-Y12PS公開價NT$5,137，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-13 PChome 同F-Y12PS公開價NT$5,571，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J9FH9/000001_1776325410.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J9FH9",
@@ -1678,11 +1678,11 @@
     "name": "12公升 PCI 自動除菌離子除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 7911,
-      "converted": 7911,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 9499,
+      "converted": 9499,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同DW-PT12HT-W公開價NT$7,911，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。"
+      "note": "2026-12-13 PChome 同DW-PT12HT-W公開價NT$9,499，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ08A900JPCL1/000001_1770962000.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900JPCL1",
@@ -1778,11 +1778,12 @@
       "currency": "TWD",
       "amount": 9500,
       "converted": 9500,
-      "confidence": "momo購物 2026-07-11 頁面查核價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ01A900GSFGX/000001_1767322095.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0003952/goodsDetail/TP00039520005942",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "11L",
       "清淨型",
@@ -1874,13 +1875,13 @@
       "currency": "TWD",
       "amount": 20357,
       "converted": 20357,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-04 午後人工覆核：momo選定主品號本輪公開價20357元，原生直接購買/放入購物車皆啟用。 原頁活動期間 : 11/02 00:00~11/11 23:59（來源精度到分鐘）。 不扣個人化回饋或贈品。"
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h5d/ha9/421140861976606.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13553689",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "19 公升級",
       "超變頻",
@@ -2175,13 +2176,13 @@
       "currency": "TWD",
       "amount": 7690,
       "converted": 7690,
-      "confidence": "2026-11-04 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-04 午後人工覆核：momo選定主品號本輪公開價7690元，原生直接購買/放入購物車皆啟用。 原頁活動期間 : 11/03 00:00~11/09 23:59（來源精度到分鐘）。 不扣個人化回饋或贈品。"
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://i2.momoshop.com.tw/1781626760/goodsimg/0015/034/893/15034893_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15034893",
-    "buyLabel": "momo購物",
+    "buyLabel": "momo購物（價格與供貨待確認）",
     "specs": [
       "除濕能力：12L／日",
       "適用坪數：15 坪",
@@ -2688,11 +2689,11 @@
     "name": "乾淨方PRO+ 19L 雙氣流AIoT雙變頻除濕機（奶茶棕）",
     "price": {
       "currency": "TWD",
-      "amount": 18900,
-      "converted": 18900,
+      "amount": 19900,
+      "converted": 19900,
       "basis": "retailer_current",
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 PChome 同DW-UX19HT-C公開價NT$18,900，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同DW-UX19HT-C公開價NT$19,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2789,8 +2790,8 @@
       "amount": 20900,
       "converted": 20900,
       "basis": "retailer_current",
-      "confidence": "2026-10-31 人工核對同型號、同版本原商品頁公開報價與銷售狀態；優惠與交期見註記。",
-      "note": "2026-11-04 午後人工覆核：momo選定主品號本輪公開價20900元，原生直接購買/放入購物車皆啟用。 原頁活動期間 : 10/28 19:00~11/11 23:59（來源精度到分鐘）。 不扣個人化回饋或贈品。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "installation": {
       "status": "not_stated",
@@ -2798,7 +2799,7 @@
     },
     "image": "https://tw.sharp/sites/default/files/styles/resize_640x640/public/2026-10/DW-UX25HT-W.png?itok=u6feLZ_E",
     "buyUrl": "https://www.momoshop.com.tw/product/15585319",
-    "buyLabel": "momo（購買頁請選雪霧白）",
+    "buyLabel": "momo（購買頁請選雪霧白）（價格與供貨待確認）",
     "specs": [
       "類型：乾淨方PRO+雙變頻壓縮機＋變頻風扇馬達，DW-UX25HT-W 雪霧白",
       "除濕能力：25L／日（室溫27°C、相對濕度60%）；官方約31坪為測試參考，實際依濕度、格局與滲水調整",
@@ -2938,8 +2939,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-12",
-      "note": "2026-12-12 同SKU追蹤最低NT$9,396，初始圖表有12/02日期點；但32個已存原日批次無相同金額的完整供貨／公開單件價互證，不以圖表單獨建立史低。"
+      "checkedAt": "2026-12-13",
+      "note": "2026-12-13 同SKU追蹤最低NT$9,396，初始圖表有12/02日期點；但33個已存原日批次無相同金額的完整供貨／公開單件價互證，不以圖表單獨建立史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2988,8 +2989,8 @@
       "currency": "TWD",
       "amount": 12540,
       "converted": 12540,
-      "confidence": "2026-12-12 原通路購買動作待確認，保留先前參考價",
-      "note": "2026-12-12 全聯線上原SDH-V160N主價12,540，但兩次原頁均未能重現本商品可用購買動作；保留先前參考價，當日供貨請向原通路確認，不推定停產。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 全聯線上 SDH-V160N 公開單件折後價 12,540 元，可加入購物車。未扣個人折價券、支付或點數回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -2997,7 +2998,7 @@
     },
     "image": "https://www.sanyo.com.tw/storage/app/uploads/public/686/5df/373/6865df373370d420892856.png",
     "buyUrl": "https://pxbox.es.pxmart.com.tw/product/641144",
-    "buyLabel": "全聯線上（當日供貨待確認）",
+    "buyLabel": "全聯線上",
     "specs": [
       "除濕力：16 L／日（27°C／60% RH）；原廠建議 16–20 坪",
       "變頻除濕、能效一級；EF 2.98 L/kWh、額定 224 W",
@@ -3372,6 +3373,110 @@
     "1級能效",
     "6.5L水箱",
     "台灣公司貨"
+  ]
+},
+{
+  "id": "dehumidifier-sharp-dw-ux22ft-w",
+  "category": "dehumidifier",
+  "brand": "SHARP",
+  "model": "DW-UX22FT-W",
+  "name": "乾淨方 MAX 22L 雙氣流變頻清淨除濕機（雪霧白）",
+  "rank": 36,
+  "budget": "premium",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 20900,
+    "converted": 20900,
+    "basis": "retailer_current",
+    "confidence": "2026-12-13 核對 Yahoo 自營商品頁、庫存與購買按鈕",
+    "note": "Yahoo 自營雪霧白單機價，未扣點數、登記或刷卡回饋。賣場標示通常 3 至 7 個工作天，由物流聯絡約定配送，偏遠地區及外島不送。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "移動式機種，賣場未列到府設定。使用連續排水前須確認排水路徑，另購管材或施工費用請洽通路。"
+  },
+  "image": "https://img.yec.tw/zp/MerchandiseImages/668686F7C8-SP-23920019.jpg",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364769",
+  "buyLabel": "Yahoo 自營｜22L 雪霧白",
+  "specs": [
+    "除濕：22L／日（27°C、相對濕度 60%），原廠標示最大 28 坪",
+    "清淨：參考面積 28 平方公尺，配備 nanoHD 集塵與活性碳脫臭濾網，可偵測 PM2.5 和 TVOC",
+    "水箱：約 5.8L，支援連續排水與滿水提示",
+    "操作：Wi-Fi、濕度設定 40% 至 70%、衣物乾燥與下烘",
+    "噪音：除濕低風量 36dB、高風量 47dB",
+    "尺寸：寬 37.4 x 高 69.3 x 深 31.5 cm",
+    "重量：約 20.1 kg",
+    "供電：110V／60Hz，強力除濕 300W，除濕效率 3.06 L/kWh"
+  ],
+  "description": "乾淨方 MAX 把除濕、乾衣和濾網清淨整合在同一台。選購時先看房間大小，原廠的最大 28 坪是除濕範圍，空氣清淨的參考面積只有 28 平方公尺。",
+  "pros": [
+    "可用下烘功能吹乾地面附近的鞋子，晾衣時也能調整出風方向",
+    "提供水箱與連續排水兩種方式",
+    "螢幕能顯示濕度、溫度及 PM2.5 濃度"
+  ],
+  "cons": [
+    "機身約 20.1 kg，跨樓層搬動較費力",
+    "強風除濕達 47dB，夜間使用需留意噪音",
+    "集塵和脫臭濾網需保養，換新成本應計入預算"
+  ],
+  "bestFor": "在室內晾衣，也希望同一台機器能過濾灰塵與異味的家庭。",
+  "recommendation": "若家裡已有清淨機，可先和同系列 25L 款比較除濕量。需要兼顧清淨時，再按 28 平方公尺的清淨參考面積評估擺放位置。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-13",
+    "note": "飛比和 FindPrice 的雪霧白款報價為當期刊登，另有分期月付金與贈品方案。未查到可核對日期和供貨條件的同款單機史低，Yahoo 自營現價僅供本次比較。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-13",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"DW-UX22FT-W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22DW-UX22FT-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"DW-UX22FT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22DW-UX22FT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      }
+    ]
+  },
+  "score": 84,
+  "voltage": "台灣 110V／60Hz，強力除濕 300W",
+  "warranty": "台灣夏普本體保固 3 年、壓縮機 5 年。DW-UX22FT-W 列入指定機型，依原廠期限與條款完成登錄後，壓縮機可延長至 10 年。",
+  "tags": [
+    "22L 除濕",
+    "濾網清淨",
+    "連續排水",
+    "Wi-Fi",
+    "室內乾衣"
   ]
 }
 ]);

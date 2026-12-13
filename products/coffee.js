@@ -127,9 +127,9 @@
       "currency": "TWD",
       "amount": 15900,
       "converted": 15900,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新核對原購買頁同Philips EP3326/94／既有規格版本，主區公開TWD 15,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-13 Philips EP3326/94 同規格原購買頁公開價 TWD 15,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_ac10e200_8033_4a0d_a1b1306abcbc18f8?$pnglarge$",
     "buyUrl": "https://www.philips-da.com.tw/products/ep3326",
@@ -236,11 +236,12 @@
       "currency": "TWD",
       "amount": 21900,
       "converted": 21900,
-      "confidence": "ECAM220.22.SB 官方商品頁 2026-09-05 人工核對 exact-model 公開現價及可購狀態；非會員券、紅利或加購價"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原商品頁標示已售完，僅提供到貨通知。金額保留為先前參考價。"
     },
     "image": "https://i3.momoshop.com.tw/1787104171/goodsimg/0013/120/356/13120356_R4_m.webp",
     "buyUrl": "https://www.idelonghi.com.tw/id/products/ecam22022",
-    "buyLabel": "De'Longhi Taiwan 官方網站",
+    "buyLabel": "De'Longhi Taiwan 官方網站（已售完）",
     "specs": [
       "類型：全自動",
       "使用原料：咖啡豆；另設咖啡粉槽",
@@ -341,9 +342,11 @@
     "name": "Gaggia 佳吉亞 ANIMA CMF 星耀型全自動咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 27900,
-      "converted": 27900,
-      "confidence": "PChome 2026-09-14 exact-model 公開價；有正值 Price.Low 時優先於 Price.P"
+      "amount": 24552,
+      "converted": 24552,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-13 PChome 同ANIMA CMF公開價NT$24,552，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT01A900GG8P0/000001_1777224847.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT01-A900GG8P0",
@@ -450,13 +453,13 @@
       "currency": "TWD",
       "amount": 26556,
       "converted": 26556,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新核對原購買頁同Philips EP3347/84／既有規格版本，主區公開TWD 26,556與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-13 Philips EP3347/84 同規格原購買頁公開價 TWD 26,556，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_635dc934_7995_4bd3_9be963f05e9b68b4?$pnglarge$",
     "buyUrl": "https://www.elifemall.com.tw/product/2149579",
-    "buyLabel": "全國電子（預購，依排單順序出貨）",
+    "buyLabel": "全國電子",
     "specs": [
       "類型：全自動",
       "使用原料：咖啡豆；另設咖啡粉槽",
@@ -559,9 +562,9 @@
       "currency": "TWD",
       "amount": 36900,
       "converted": 36900,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新核對原購買頁同Philips EP5547/90／既有規格版本，主區公開TWD 36,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-13 Philips EP5547/90 同規格原購買頁公開價 TWD 36,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_8236e6d7_84b6_4a40_a27587047fae427e?$pnglarge$",
     "buyUrl": "https://www.philips-da.com.tw/products/ep554790",
@@ -668,9 +671,9 @@
       "currency": "TWD",
       "amount": 23900,
       "converted": 23900,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 重新核對原購買頁同DeLonghi ECAM290.43.SB／既有規格版本，主區公開TWD 23,900與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。"
+      "note": "2026-12-13 DeLonghi ECAM290.43.SB 同規格原購買頁公開價 TWD 23,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900GX8R8/000007_1700470715.jpg",
     "buyUrl": "https://www.idelonghi.com.tw/ja/products/ecam29043",
@@ -777,8 +780,8 @@
       "currency": "TWD",
       "amount": 30900,
       "converted": 30900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 30900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT03A900J0QWV/000001_1779441345.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900J0QWV",
@@ -885,11 +888,12 @@
       "currency": "TWD",
       "amount": 49800,
       "converted": 49800,
-      "confidence": "momo 購物網｜台灣公司貨新品 2026-08-04 exact-model 公開新品價；台灣公司貨／原廠通路"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://www.gaggia.com/app/uploads/2023/10/Gaggia-Magenta-Glazed-Grey-Still-life-sito-e1761825760161.png",
     "buyUrl": "https://www.momoshop.com.tw/product/11041230",
-    "buyLabel": "momo 購物網｜台灣公司貨新品",
+    "buyLabel": "momo 購物網｜台灣公司貨新品（價格與供貨待確認）",
     "specs": [
       "類型：全自動",
       "使用原料：咖啡豆；另設咖啡粉槽",
@@ -992,8 +996,8 @@
       "currency": "TWD",
       "amount": 63800,
       "converted": 63800,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 63800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT3GA900JFELW/000001_1762414552.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT3G-A900JFELW",
@@ -1415,8 +1419,8 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品主區未能重現可用購買動作，保留參考價。 本卡TWD 4990保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 此賣場已停止販售，原廠未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/69fb8a2ae4-Gd-11322933.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Philips-%E9%A3%9B%E5%88%A9%E6%B5%A6-Saeco%E5%8D%8A%E8%87%AA%E5%8B%95%E7%BE%A9%E5%BC%8F%E5%92%96%E5%95%A1%E6%A9%9F-EMS5110-02-11322933.html",
@@ -1632,11 +1636,12 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "momo購物網 2026-08-04 exact-model 公開新品價；台灣公司貨／原廠通路"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_8fcb89a37f563817f34e4329e9054edf32f33cc3?wid=700&hei=700&$pnglarge$",
     "buyUrl": "https://www.momoshop.com.tw/product/12830517",
-    "buyLabel": "momo購物網",
+    "buyLabel": "momo購物網（價格與供貨待確認）",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",
@@ -1739,13 +1744,13 @@
       "currency": "TWD",
       "amount": 8500,
       "converted": 8500,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-04 momo14547707 BES450XL金屬銀主價8500、qty1–20、1年保固，預計11/05出貨，不轉借其他版本。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://storage.googleapis.com/uni-splendor.appspot.com/images/p/4ef71aab-221e-42be-80b7-67676515bb0d.png",
     "buyUrl": "https://www.momoshop.com.tw/product/14547707",
-    "buyLabel": "momo（11/1開賣／保留舊參考價）",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",
@@ -1848,8 +1853,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 18900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC4WA900H8QLE/000001_1786352320.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC4W-A900H8QLE",
@@ -2065,8 +2070,8 @@
       "currency": "TWD",
       "amount": 6565,
       "converted": 6565,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 6565保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT09A900IXUVD/000001_1769478978.jpg",
@@ -2174,9 +2179,9 @@
       "currency": "TWD",
       "amount": 25900,
       "converted": 25900,
-      "confidence": "2026-12-12 原通路同款缺貨，保留先前參考價",
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 欣格家居原EC9255M／EC9255MEX2主區NT$25,900明示已售完、貨到通知；不將無法下單的刊登價當可購現價。 本卡TWD 25,900保留為先前參考價，實際補貨請向通路確認。"
+      "note": "2026-12-13 欣格家居 EC9255M 原刊登顯示售完，僅能登記到貨通知。 保留先前參考價 TWD 25,900，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://www.stilusa.com.tw/zh-TW/products/ec9255m",
@@ -2283,13 +2288,13 @@
       "currency": "TWD",
       "amount": 28500,
       "converted": 28500,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-04 momo14956869 BES878XL雪花白主價28500、qty1–17、1年保固，預計11/05出貨，不轉借其他版本。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "image": "https://storage.googleapis.com/uni-splendor.appspot.com/images/p/6cf71d58-a653-465a-a6c3-7089f7f37314.png",
     "buyUrl": "https://www.momoshop.com.tw/product/14956869",
-    "buyLabel": "momo（11/1開賣／保留舊參考價）",
+    "buyLabel": "momo（價格與供貨待確認）",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",

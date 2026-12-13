@@ -16,10 +16,10 @@
     "name": "全能機械手臂旗艦掃拖王者",
     "price": {
       "currency": "TWD",
-      "amount": 31612,
-      "converted": 31612,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 PChome 同Saros Z70公開價NT$31,612，未另扣個人券、點數與信用卡回饋。",
+      "amount": 30111,
+      "converted": 30111,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同Saros Z70公開價NT$30,111，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900IGHHM/000001_1782870336.jpg",
@@ -53,16 +53,16 @@
     "releaseDate": "2025-05-09",
     "historicalLow": {
       "status": "found",
-      "amount": 31124,
+      "amount": 30111,
       "currency": "TWD",
-      "converted": 31124,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBL1C-A900IGHHM",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Roborock 石頭科技 Saros Z70 全能機械手臂旗艦掃拖王者(機械手臂/零纏繞/22000Pa/7.98超薄/80度高溫洗)",
-      "evidenceSnippet": "Lowcast 同一刊登 DMBL1C-A900IGHHM 於 2026-11-01 收盤價為 NT$31,124。當日 PChome 同 SKU 公開價格同值，API Qty 20。",
-      "sourceKind": "price_history",
+      "converted": 30111,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900IGHHM",
+      "sourceTitle": "Roborock Saros Z70 原商品頁",
+      "evidenceSnippet": "2026-12-13 原商品主標題：Saros Z70 全能機械手臂旗艦掃拖王者(機械手臂/零纏繞/22000Pa/7.98超薄/80度高溫洗)；PChome DMBL1C-A900IGHHM 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 20；採公開價 NT$30,111。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-16",
-      "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-13",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -116,9 +116,9 @@
       "currency": "TWD",
       "amount": 31261,
       "converted": 31261,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 31261保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JNELR/000001_1769062030.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JNELR",
@@ -214,9 +214,9 @@
       "currency": "TWD",
       "amount": 31111,
       "converted": 31111,
-      "confidence": "2026-10-27 人工覆核同型號同版本公開價與銷售狀態；價格條件與保留參考價原因見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-10-27 momo同型號單件公開折後31111元（促銷36980、10/24–11/13滿1件折5869）；每人限1組／限下單1次，可下單且由專人約定送貨時間，未承諾立即出貨。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "installation": {
       "status": "excluded",
@@ -224,7 +224,7 @@
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/Saros20_Sonic_album_pic1_asia_web.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/15103194",
-    "buyLabel": "momo 購買",
+    "buyLabel": "momo 購買（價格與供貨待確認）",
     "specs": [
       "36000Pa HyperForce 吸力",
       "VibraRise 5.0 聲波拖地：每分鐘 4000 次、14N 下壓力",
@@ -301,11 +301,11 @@
     "name": "跨越奇兵旗艦越障掃拖王者",
     "price": {
       "currency": "TWD",
-      "amount": 29912,
-      "converted": 29912,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "amount": 28000,
+      "converted": 28000,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同Saros 20公開價NT$29,912，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-13 PChome 同Saros 20公開價NT$28,000，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JMMCO/000001_1769061975.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JMMCO",
@@ -338,16 +338,16 @@
     "releaseDate": "2026-03-23",
     "historicalLow": {
       "status": "found",
-      "amount": 28116,
+      "amount": 28000,
       "currency": "TWD",
-      "converted": 28116,
+      "converted": 28000,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JMMCO",
-      "sourceTitle": "PChome 24h 購物：Roborock 石頭科技 Saros 20 跨越奇兵旗艦越障掃拖王者(雙門檻越障8.8cm/36000Pa/障礙物識別300+)",
-      "evidenceSnippet": "PChome 24h 購物於 2026-11-01 顯示同型號可信新品公開價 NT$28,116，低於既有史低 NT$29,111。",
+      "sourceTitle": "Roborock Saros 20 原商品頁",
+      "evidenceSnippet": "2026-12-13 原商品主標題：Saros 20 跨越奇兵旗艦越障掃拖王者(100度高溫洗/4.5+4.3cm雙門檻越障/36000Pa/障礙物識別300+)；PChome DMBL1C-A900JMMCO 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 20；採公開價 NT$28,000。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-01",
-      "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "checkedAt": "2026-12-13",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -399,11 +399,11 @@
     "name": "雙越野高智商旗艦級掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 23919,
-      "converted": 23919,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "amount": 23911,
+      "converted": 23911,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 PChome 同Qrevo Edge 2 Pro公開價NT$23,919，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-13 PChome 同Qrevo Edge 2 Pro公開價NT$23,911，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JPHOP/000001_1782870240.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JPHOP",
@@ -598,8 +598,8 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原商品配送主區明示預購；新品預購中，到貨後依訂單順序依序發貨。保留先前參考價，不作為可購現價或史低。 本卡TWD 24700保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JRDAS/000001_1771917633.jpg",
@@ -694,22 +694,22 @@
     "name": "無限續航滾筒洗地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 20999,
-      "converted": 20999,
+      "amount": 14999,
+      "converted": 14999,
       "basis": "retailer_current",
-      "confidence": "2026-10-28 人工覆核同型號同版本公開價與銷售狀態；價格條件與保留參考價原因見註記。",
-      "note": "2026-10-31 原頁同型號主商品公開價，可購；不把參考刪除價、相關商品、加價配件、個人券、點數或信用卡回饋扣入。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome DEEBOT X11 PRO 全能基站款，單件折扣價 14,999 元，活動至 12 月 14 日。未採上下水版本或另扣點數。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J5HJ0/000001_1766715791.jpg",
-    "buyUrl": "https://storetw.ecovacs.com/zh-tw/products/deebot-x11-pro?variant=48145109549271",
-    "buyLabel": "ECOVACS台灣官方商城",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JU2MC",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "滾筒洗地",
       "氮化鎵瞬時閃充",
       "GPT 級語音",
       "全能基站"
     ],
-    "description": "Ecovacs DEEBOT X11 PRO 是旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "DEEBOT X11 PRO 採滾筒洗地、氮化鎵瞬時閃充與全能基站，這筆為標準款。",
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -794,13 +794,13 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-01 momo 所選T80 OMNI主商品11/01–11/15活動已開始，單件折12801後12999元，折前25800；goodsStock1，可選數量1，不再沿用尚未開賣標籤。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900IT3IU/000001_1763087795.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14001201",
-    "buyLabel": "momo 官方旗艦館",
+    "buyLabel": "momo 官方旗艦館（價格與供貨待確認）",
     "specs": [
       "滾筒活水洗地",
       "16 倍壓強",
@@ -893,8 +893,8 @@
       "currency": "TWD",
       "amount": 14999,
       "converted": 14999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 14999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900IDIPA/000001_1763087835.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900IDIPA",
@@ -990,8 +990,8 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 12999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J0KF3/000001_1765762606.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900J0KF3",
@@ -1087,8 +1087,8 @@
       "currency": "TWD",
       "amount": 31911,
       "converted": 31911,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 31911保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL3EA900JZ3SP/000001_1780033309.jpg",
@@ -1185,8 +1185,8 @@
       "currency": "TWD",
       "amount": 9811,
       "converted": 9811,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9811保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL3EA900JY4G0/000001_1780033612.jpg",
@@ -1380,9 +1380,9 @@
     "price": {
       "currency": "EUR",
       "amount": 949,
-      "converted": 33918,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-11 匯率換算",
-      "note": "2026-12-12 重新核對原購買頁同Narwal Flow 2／既有規格版本，主區公開EUR 949與主要購買入口可用。未扣個人券、點數、信用卡回饋或套組折算。未含國際運費、進口稅、電壓／插頭及台灣保固風險；海外配送條件不等於台灣可送。",
+      "converted": 33878,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-13 匯率換算",
+      "note": "2026-12-13 德國官網已選黑色標準基站套裝，公開價 949 歐元，可加入購物車。未選配件組合。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
     "image": "https://de.narwal.com/cdn/shop/files/narwal-flow-2-saugroboter-mit-selbstreinigung-9224922_1200x1200.png?v=1781597108",
@@ -1478,9 +1478,9 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18247,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
-      "note": "2026-12-12 重新覆核：Geekbuying同528438灰色Freo Z10 Ultra原頁明示Currently out of stock，其他站EUR539／599只是外連替代選項，不移轉為此頁USD現價。 本卡USD 551.69保留先前參考價，同版本當日價格與供貨請向原通路確認。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "converted": 18246,
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
+      "note": "2026-12-13 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
     "buyUrl": "https://www.geekbuying.com/item/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438.html",
@@ -1576,9 +1576,9 @@
       "currency": "TWD",
       "amount": 21042,
       "converted": 21042,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 21042保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900JCCJT/000001_1782802020.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900JCCJT",
@@ -1675,8 +1675,8 @@
       "currency": "TWD",
       "amount": 13480,
       "converted": 13480,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 13480保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900ITF7U/000001_1782802931.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900ITF7U",
@@ -1763,8 +1763,8 @@
       "currency": "TWD",
       "amount": 12912,
       "converted": 12912,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 12912保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900ITF88/000001_1782803241.jpg",
@@ -1861,8 +1861,8 @@
       "currency": "TWD",
       "amount": 12780,
       "converted": 12780,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 12780保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900J02LR/000001_1782803287.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900J02LR",
@@ -1956,11 +1956,11 @@
     "name": "12 合 1 自清潔 AI 掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 27912,
-      "converted": 27912,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 26747,
+      "converted": 26747,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同Omni S2公開價NT$27,912，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-13 PChome 同Omni S2公開價NT$26,747，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900JOEN3/000001_1782120334.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900JOEN3",
@@ -1993,16 +1993,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 27111,
+      "amount": 26747,
       "currency": "TWD",
-      "converted": 27111,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBL2D-A900JOEN3",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Anker eufy Omni S2 12合1自清潔AI掃拖機器人",
-      "evidenceSnippet": "Lowcast 同刊登 DMBL2D-A900JOEN3 逐日價格於 2026-11-12 收在 NT$27,111。同日 PChome 同 SKU 原商品公開價格相同，API Qty 7。",
-      "sourceKind": "price_history",
+      "converted": 26747,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900JOEN3",
+      "sourceTitle": "eufy Omni S2 原商品頁",
+      "evidenceSnippet": "2026-12-13 原商品主標題：Omni S2 12合1自清潔AI掃拖機器人；PChome DMBL2D-A900JOEN3 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 15；採公開價 NT$26,747。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-13",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2448,8 +2448,8 @@
       "currency": "TWD",
       "amount": 13290,
       "converted": 13290,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 13290保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUC17/000001_1778123320.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM2Z-A900IUC17",
@@ -2545,8 +2545,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 9490保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUC1E/000001_1768835646.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM2Z-A900IUC1E",
@@ -2642,9 +2642,9 @@
       "currency": "USD",
       "amount": 549.99,
       "converted": 18190,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 403，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 549.99保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "note": "2026-12-13 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/RV2820ZE_01.jpg",
     "buyUrl": "https://www.sharkninja.com/shark-powerdetect-2-in-1-robot-vacuum-and-mop-with-nevertouch-pro-base/RV2820ZE.html",
@@ -2840,12 +2840,12 @@
       "currency": "USD",
       "amount": 399.99,
       "converted": 13229,
-      "confidence": "2026-12-09 同版本價格／供貨待確認；ExchangeRate-API 2026-12-11 匯率換算",
-      "note": "2026-12-12 原購買頁重新嘗試仍為連線逾時，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡USD 399.99保留先前參考價。未含國際運費、進口稅、電壓／插頭及台灣保固風險。"
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
+      "note": "2026-12-13 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
     "buyUrl": "https://www.costco.com/p/-/roborock-qx-revo-robot-vacuum-and-mop-with-multifunctional-dock/4000233271",
-    "buyLabel": "Costco 美國（原頁失效，現價待確認）（當日價格／供貨待確認）",
+    "buyLabel": "Costco 美國（價格與供貨待確認）",
     "specs": [
       "掃拖機器人",
       "多功能基站",
@@ -3028,12 +3028,13 @@
       "currency": "TWD",
       "amount": 18999,
       "converted": 18999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同DEEBOT T90 PRO OMNI公開價NT$18,999，未另扣個人券、點數與信用卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JWVON/000001_1776138874.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JWVON",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "27cm OZMO Roller 3.0；32 孔活水、200rpm",
       "30,000Pa 吸力；16L/s 風量",
@@ -3137,8 +3138,8 @@
       "currency": "TWD",
       "amount": 24999,
       "converted": 24999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 24999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JS61Y/000001_1772592930.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JS61Y",
@@ -3343,15 +3344,15 @@
     "name": "LEGEE-Q10 PRO 雷姬掃拖地機器人＋LuLu 洗布座",
     "price": {
       "currency": "TWD",
-      "amount": 17800,
-      "converted": 17800,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 18800,
+      "converted": 18800,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 原頁未能獨立核對選定完整官方 SKU／版本，保留參考價。 本卡TWD 17800保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 PChome 同LEGEE-Q10 PRO公開價NT$18,800，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0PA900IW7Y7/yt000001_1749100214.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0P-A900IW7Y7",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "installation": {
       "status": "not_stated",
       "note": "PChome exact-model 頁僅列廠商出貨與宅配到府，未標示安裝服務；LuLu 洗布座為水箱式自動清洗／補水／烘乾／充電座，應依原廠說明置於平坦乾燥處並預留插座與含導板深 48.6cm 的空間。"
@@ -3455,11 +3456,11 @@
     "name": "搖滾天王超薄活水滾筒掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 22999,
-      "converted": 22999,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "amount": 22000,
+      "converted": 22000,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 PChome 同Qrevo Edge 2 Flow公開價NT$22,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-13 PChome 同Qrevo Edge 2 Flow公開價NT$22,000，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900K7R6R/000001_1785985365.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900K7R6R",
@@ -3502,16 +3503,16 @@
     "releaseDate": "2026-07-22",
     "historicalLow": {
       "status": "found",
-      "amount": 22476,
+      "amount": 22000,
       "currency": "TWD",
-      "converted": 22476,
+      "converted": 22000,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900K7R6R",
-      "sourceTitle": "PChome 24h 購物：Roborock 石頭科技掃地機器人Qrevo Edge 2 Flow",
-      "evidenceSnippet": "PChome 24h 購物於 2026-11-01 顯示同型號可信新品公開價 NT$22,476，低於既有史低 NT$23,911。",
+      "sourceTitle": "Roborock Qrevo Edge 2 Flow 原商品頁",
+      "evidenceSnippet": "2026-12-13 原商品主標題：Qrevo Edge 2 Flow搖滾天王掃拖機器人(升級16個出水孔/活水滾筒拖布/8.98cm超薄機身)；PChome DMBL1C-A900K7R6R 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 20；採公開價 NT$22,000。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-01",
-      "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "checkedAt": "2026-12-13",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3566,9 +3567,9 @@
       "currency": "TWD",
       "amount": 7999,
       "converted": 7999,
-      "confidence": "2026-11-03 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-11-03 momo 所選TapoRV30MaxPlus主商品7999，數量1至9、1年保固；相關RV50ProOmni12511及VIP12999不是本商品價。"
+      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
     },
     "installation": {
       "status": "not_stated",
@@ -3576,7 +3577,7 @@
     },
     "image": "https://i4.momoshop.com.tw/1769046836/goodsimg/0013/838/076/13838076_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/13838076",
-    "buyLabel": "momo exact-model 台灣公司貨新品",
+    "buyLabel": "momo 台灣公司貨新品（價格與供貨待確認）",
     "specs": [
       "最大吸力 5300Pa；LiDAR + IMU 導航",
       "Plus 自動集塵座 3L 集塵袋；集塵吸力 17000Pa",
@@ -3676,9 +3677,9 @@
       "currency": "TWD",
       "amount": 16900,
       "converted": 16900,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 原刊登已無同一SKU主商品可購區；頁面其他商品與促銷不採用，保留先前參考價。 本卡TWD 16900保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3783,11 +3784,11 @@
     "name": "Xiaomi 掃拖機器人 6",
     "price": {
       "currency": "TWD",
-      "amount": 14999,
-      "converted": 14999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 14887,
+      "converted": 14887,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 14999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 PChome 同PV32GL公開價NT$14,887，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3795,7 +3796,7 @@
     },
     "image": "https://i02.appmifile.com/518_operatorx_operatorx_xm/01/06/2026/2f6dd7e2204db8a3e0090a511888fff7.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL53-A900KAFM1",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "吸力：30,000Pa；主動活水滾筒拖布",
       "AI 避障可辨識 220 種以上物體；機身高度 9cm",
@@ -3877,9 +3878,9 @@
       "currency": "TWD",
       "amount": 18999,
       "converted": 18999,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 18999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "note": "2026-12-13 PChome 同PV21GL公開價NT$18,999，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3887,7 +3888,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBL53A900KAFL2/000001_1786094362.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL53-A900KAFL2",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "吸力：30,000Pa；主動活水滾筒拖布",
       "AI 可辨識 47 種污漬與 280 種以上障礙物，支援污漬複拖與遠端鏡頭",
@@ -3970,16 +3971,16 @@
       "amount": 6990,
       "converted": 6990,
       "basis": "retailer_current",
-      "confidence": "2026-11-16 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "原信源電器單品連結轉回首頁。遠東百貨 182262 原頁訂購代碼 RV-X20P，公開特惠價 NT$6,990、可下單宅配，未扣卡回饋。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 遠東百貨原商品頁轉回首頁，改採特力屋線上獨賣 026018668。日立 RV-X20P（RVX20PBKCG）單件 6,990 元，可加入購物車，限台灣本島由廠商宅配。未計會員折價券或點數回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "含原廠充電底座與電源供應器；通路未明列到府設定服務。底座置於硬質水平地面，前方保留1.5m、左右各0.5m，使用獨立110V插座，水箱與拖布由使用者手動維護。"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/691575d90fcefd9c855f48f0/original.png?1763014105=&owner_id=660818d6bfec170041bd5ec5",
-    "buyUrl": "https://aws.feds.com.tw/tw/1/Shop/Detail/182262",
-    "buyLabel": "遠東百貨線上購物",
+    "buyUrl": "https://www.trplus.com.tw/p/026018668?cateCode=EC_20120077",
+    "buyLabel": "特力屋線上購物（廠商宅配）",
     "specs": [
       "LDS 雷射導航；HomeDirect App，最多保存5張地圖",
       "最高吸力5,000Pa、4段吸力；電子水量控制，越障最高2cm",
@@ -4045,7 +4046,7 @@
     },
     "score": 80,
     "voltage": "原廠電源供應器100–240V／50–60Hz，輸出24V DC／1A；台灣說明書指定獨立110V插座",
-    "warranty": "台灣信源電器通路；依隨附原廠保證書，商品頁未明載本型號保固年限，下單前須確認",
+    "warranty": "台灣通路，依隨附原廠保證書為準。特力屋商品頁未明載本型號保固年限，下單前須確認。",
     "tags": [
       "日系品牌",
       "LDS雷射導航",
@@ -4066,19 +4067,19 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 9900,
-      "converted": 9900,
+      "amount": 9800,
+      "converted": 9800,
       "basis": "retailer_current",
-      "confidence": "2026-12-09 原來源404，保留先前參考價",
-      "note": "2026-12-12 原購買頁重新嘗試仍為HTTP 404，當日同版本價格與供貨無法覆核，不由舊頁或推薦商品推定。 本卡TWD 9900保留先前參考價。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 玉明電器同款香檳金 RV-X20DPA 含 4L 自動集塵站，公開特價 9,800 元。下單前須用 LINE 或電話確認貨源及價格，部分地區另報價。"
     },
     "installation": {
       "status": "not_stated",
       "note": "附自動集塵與充電站；通路未明載到府設定服務。底座放於硬質水平地面，前方保留1.5m、左右各0.5m，依台灣說明書使用獨立110V插座，不用延長線；水箱與拖布須手動維護。"
     },
     "image": "https://cdn1-next.cybassets.com/media/W1siZiIsIjI3Njc0L3Byb2R1Y3RzLzU4MDIxNDA0LzE3NTM5NDk5NzNfZWUyODg4NmIxYTg2Y2FhODAzM2MucG5nIl0sWyJwIiwidGh1bWIiLCI2MDB4NjAwIl1d.png?sha=5790e10d1db1f9b6",
-    "buyUrl": "https://www.elifemall.com.tw/product/2153296",
-    "buyLabel": "全國電子（當日價格／供貨待確認）",
+    "buyUrl": "https://www.3uo.tw/ecommerce/RV-X20DPA/",
+    "buyLabel": "玉明電器（須先確認供貨）",
     "specs": [
       "LDS 雷射導航；HomeDirect App，最多保存5張地圖",
       "最高吸力5,000Pa、4段吸力；App 調整水量，越障最高2cm",
@@ -4089,7 +4090,7 @@
       "附自動集塵與充電站、拖地工具、拖布x2、邊刷x2、濾網x2、清潔刷與集塵袋x3",
       "集塵座輸入100–120V／50–60Hz，充電狀態0.6A、集塵狀態9A，輸出24V DC／1.5A；台灣說明書指定獨立110V插座"
     ],
-    "description": "HITACHI RV-X20DPA 是台灣官方仍列示的自動集塵雷射掃拖款，4 L 集塵站是與 RV-X20P 的主要差異。拖布仍須手洗晾乾。全國電子同型號刊登提供宅配或門市取貨，可依地址和門市確認出貨。",
+    "description": "HITACHI RV-X20DPA 配備 4L 自動集塵站，與需要手動倒塵的 RV-X20P 不同。拖布仍須手洗晾乾。",
     "pros": [
       "自動回收集塵盒灰塵，可減少手動倒塵頻率",
       "LDS 地圖、分區及App吸力／水量調整適合基本日常掃拖",
@@ -4098,10 +4099,10 @@
     "cons": [
       "仍需自行加水、拆洗拖布；拖地後應即時移除濕拖布，不在地毯上拖地",
       "最高250分鐘僅是安靜模式，超強模式約65分鐘；集塵袋仍是消耗品",
-      "通路要求購前電話確認庫存，且未單列本型保固年限；耗材型號與供應也應先問清楚"
+      "下單前須用 LINE 或電話向玉明確認貨源及價格，中南部及特殊偏遠山區另議。"
     ],
-    "bestFor": "偏好日立台灣公司貨、希望減少倒塵但可接受手洗拖布，且可先向門市確認供貨與保固的家庭。",
-    "recommendation": "適合想減少倒塵次數、可接受手洗拖布的人。下單前向全國電子確認交付、隨附原廠保證書與集塵袋供應。重視拖地自動化可比較有自動洗布／烘布的型號。",
+    "bestFor": "偏好日立台灣公司貨、希望減少倒塵次數，且可接受手洗拖布的家庭。",
+    "recommendation": "適合想減少倒塵次數、可接受手洗拖布的人。先向玉明確認供貨與集塵袋供應。重視拖地自動化可比較有自動洗布或烘布的機型。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "not_found",
@@ -4144,7 +4145,7 @@
     },
     "score": 82,
     "voltage": "集塵座100–120V／50–60Hz，充電0.6A／集塵9A，輸出24V DC／1.5A；台灣說明書指定獨立110V插座",
-    "warranty": "日立台灣公司貨。全國電子同型號商品主頁未明載保固年限，請以隨附原廠保證書及通路確認為準。",
+    "warranty": "玉明電器標示原廠公司貨、全機一年保固，請保留原廠保證書及發票。",
     "tags": [
       "日系品牌",
       "LDS雷射導航",
@@ -4168,8 +4169,8 @@
       "amount": 27911,
       "converted": 27911,
       "basis": "retailer_current",
-      "confidence": "2026-10-24人工核對www.dreametech.com.tw同型號同版本公開TWD 27911；未扣個人化券、信用卡或點數。",
-      "note": "2026-10-24台灣官方原頁黑色主機公開27911元，未扣券/點數；上下水模組另購，其10月底預購交期不套用主機。"
+      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-13 追覓原購買頁轉往首頁，未確認黑色 Aqua 10 Pro Track 售價與供貨。 保留先前參考價 TWD 27,911，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -4177,7 +4178,7 @@
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a86657d2846513637771f54/original.jpg?1787192700=&owner_id=61dbf2e6069266001658ea21",
     "buyUrl": "https://www.dreametech.com.tw/products/dreame-aqua-10-pro-track",
-    "buyLabel": "Dreame 追覓台灣官方商城",
+    "buyLabel": "追覓台灣（原頁失效）",
     "specs": [
       "主機型號 RLR81CE；基站型號 RCZE0308；履帶式拖布以 45°C 活熱水洗地，主機內置清／污水箱並邊拖邊自清潔",
       "最高吸力 25,000Pa；雙滾刷宣稱可處理最長 30cm 毛髮；升降 LDS 與 AI 雙鏡頭，官方宣稱辨識 280 種物品",
@@ -4605,8 +4606,8 @@
       "currency": "TWD",
       "amount": 21212,
       "converted": 21212,
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 同一SKU原刊登主區顯示已售完或有貨通知，無可用購買動作；保留先前參考價，不推定整型停產。 本卡TWD 21212保留為先前參考價，實際金額、選定版本與交期請向原通路確認。",
+      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900KIEP4/000001_1792650810.jpg",
@@ -4697,10 +4698,10 @@
     "name": "Roomba 115 Combo 自動集塵纖薄延邊掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 8729,
-      "converted": 8729,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 PChome 同Roomba 115 Combo公開價NT$8,729，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-12T23:59:59+08:00。",
+      "amount": 10912,
+      "converted": 10912,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同Roomba 115 Combo公開價NT$10,912，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900KG6A1/000001_1792650840.jpg",
@@ -4788,8 +4789,8 @@
       "amount": 14999,
       "converted": 14999,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 14999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同T80S PLUS公開價NT$14,999，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -4797,7 +4798,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBL0LA900KL31S/000007_1792142984.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900KL31S",
-    "buyLabel": "PChome 24h｜台灣水箱版（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜台灣水箱版",
     "specs": [
       "類型：台灣完整掃拖機器人＋水箱版多功能基站，非配件或上下水套件",
       "40,000Pa吸力、32路增壓滾筒活洗；測試條件與實際地面效果有差異",
@@ -4888,8 +4889,8 @@
       "amount": 29999,
       "converted": 29999,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-12 公開單件折扣將於查核後三小時內截止，尚無發佈時可重現的價格證據；保留先前參考價，不把網路標價推定為將來可購價。 本卡TWD 29999保留為先前參考價，實際金額、選定版本與交期請向原通路確認。"
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-13 PChome 同X12S PRO公開價NT$29,999，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -4897,7 +4898,7 @@
     },
     "image": "https://storetw.ecovacs.com/cdn/shop/files/X12S_-01.jpg?v=1787713270&width=3840",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900KDK7Y",
-    "buyLabel": "PChome 24h｜台灣水箱版（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜台灣水箱版",
     "specs": [
       "類型：台灣完整掃拖機器人＋水箱版多功能基站，非配件或上下水套件",
       "27,000Pa真空度、27L/s風量與53AW吸力；150W風機，指標分開理解",
@@ -4989,8 +4990,8 @@
     "amount": 11111,
     "converted": 11111,
     "basis": "retailer_current",
-    "confidence": "2026-11-04 root Chrome Native已核exact15505763主11111與啟用直接購買/加入購物車；非schema。",
-    "note": "未扣mo卡、mo幣、折價券或舊換新；15506779是不同VIP列表不採。"
+    "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
   },
   "installation": {
     "status": "included_basic",
@@ -4998,7 +4999,7 @@
   },
   "image": "https://us.store.tapo.com/cdn/shop/files/tapo-rv50-pro-omni-main-image-side.jpg?v=1782945017",
   "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15505763",
-  "buyLabel": "momo購物網（台灣公司貨）",
+  "buyLabel": "momo購物網（台灣公司貨）（價格與供貨待確認）",
   "specs": [
     "清潔：15000Pa；dToF導航、前/側雙雷射避障、2cm越障",
     "拖地：DeepEdge伸縮拖臂、自動拆卸拖布；官方列12mm抬升",
@@ -5081,8 +5082,8 @@
     "amount": 9999,
     "converted": 9999,
     "basis": "retailer_current",
-    "confidence": "ECOVACS 台灣商城主商品可購 NT$9,999、選定變體 48602180157655 的商品 JSON 為 available。",
-    "note": "2026-11-16 查核主商品公開在售價 NT$9,999。同期雙 11 活動至當日 23:59，未扣新人折扣、登錄贈品或點數。"
+    "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-13 ECOVACS 台灣官方商城單機公開促銷價，未扣新會員優惠或點數。"
   },
   "installation": {
     "status": "not_stated",
@@ -5429,8 +5430,8 @@
     "evidenceSnippet": "",
     "sourceKind": "not_found",
     "confidence": "not_found",
-    "checkedAt": "2026-12-12",
-    "note": "2026-12-12 同SKU追蹤摘要最低NT$9,499，但本輪初始圖表無同額日期點；32個已存原日批次亦無同額完整公開單件價與供貨互證，保留找不到可靠史低。"
+    "checkedAt": "2026-12-13",
+    "note": "2026-12-13 同SKU追蹤摘要最低NT$9,499，但本輪初始圖表無同額日期點；33個已存原日批次亦無同額完整公開單件價與供貨互證，保留找不到可靠史低。"
   },
   "issueResearch": {
     "status": "no_common_issue",
