@@ -843,8 +843,8 @@
       "currency": "TWD",
       "amount": 1980,
       "converted": 1980,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 此賣場已停止販售，原廠未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -1049,11 +1049,11 @@
       "amount": 968,
       "converted": 968,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Yahoo購物中心同饗樂系列不沾鍋具4件組公開價NT$968，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T08:00:59+08:00。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心｜同型號新品",
+    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Tefal%E6%B3%95%E5%9C%8B%E7%89%B9%E7%A6%8F-%E9%A5%97%E6%A8%82%E7%B3%BB%E5%88%97%E4%B8%8D%E6%B2%BE%E9%8D%8B%E5%85%B74%E4%BB%B6%E7%B5%84-28cm%E7%82%92%E9%8D%8B-16cm%E6%B9%AF%E9%8D%8B-16cm%E9%8D%8B%E8%93%8B-%E9%8D%8B%E9%8F%9F-10238240.html",
     "specs": [
       "鍋具：Tefal法國特福 饗樂系列不沾鍋具4件組",
@@ -1460,8 +1460,8 @@
       "currency": "TWD",
       "amount": 5125,
       "converted": 5125,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1661,8 +1661,8 @@
       "currency": "TWD",
       "amount": 6864,
       "converted": 6864,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 此賣場已停止販售，原廠未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900JMZA5/000001_1768290148.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/WMF%E5%BE%B7%E5%9C%8B%E8%A3%BDFusiontecMineral%E5%A3%BA%E5%9E%8B%E9%8D%8B12-5cm1-7L%E9%89%91%E9%87%91%E8%89%B2%E9%99%B6%E6%99%B6%E9%8D%8B-11964316.html",
@@ -1758,8 +1758,8 @@
       "currency": "TWD",
       "amount": 6850,
       "converted": 6850,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同TNS 雙耳醬汁鍋 28cm公開價NT$6,850，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同TNS 雙耳醬汁鍋 28cm公開價NT$6,850，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWTGA900FCHLZ/000001_1745980849.jpg",
@@ -1854,10 +1854,10 @@
     "name": "醇火系列不沾炒鍋",
     "price": {
       "currency": "TWD",
-      "amount": 1439,
-      "converted": 1439,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-08 PChome 同Espresso 34cm公開價NT$1,439，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
+      "amount": 1599,
+      "converted": 1599,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同Espresso 34cm公開價NT$1,599，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEES01A900IQ6X3/000001_1764832269.jpg",
@@ -1954,8 +1954,8 @@
       "currency": "TWD",
       "amount": 1946,
       "converted": 1946,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMLA900JSTI6/000001_1773108785.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWML-A900JSTI6",
@@ -2250,8 +2250,8 @@
       "currency": "TWD",
       "amount": 3999,
       "converted": 3999,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h61/h4b/367883333861406.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Tefal-Ingenio-Non-Stick-Cookware-with-Lid-6-Piece-Set-Milk-Tea-Pink/p/141472",
@@ -2454,8 +2454,8 @@
       "currency": "TWD",
       "amount": 3680,
       "converted": 3680,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原商品頁標示已售完，僅提供到貨通知。金額保留為先前參考價。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 3,680，購前請先確認供貨與實際金額。"
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjI5NjAzL3Byb2R1Y3RzLzY3NjAyNjc1LzE3Nzk2OTE2NDdfYzA4M2RlYzExYmIzMDgzNmVkOTMuanBlZyJdLFsicCIsInRodW1iIiwiMTAyNHgxMDI0Il1d.jpeg?sha=cdda42555954fd10",
     "buyUrl": "https://www.zwilling.com.tw/products/1027801",
@@ -2860,11 +2860,11 @@
   "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjczODIvcHJvZHVjdHMvNjY5MjYyMjUvMTc3NzI2NzkzNF85MzZjZTA4ZjJjMDJkMjEwNjkzOC5qcGVnIl0sWyJwIiwidGh1bWIiLCIyNDB4MjQwIl1d.jpeg?sha=688491b13cb5f87d",
   "price": {
     "currency": "TWD",
-    "amount": 5550,
-    "converted": 5550,
+    "amount": 4884,
+    "converted": 4884,
     "basis": "retailer_current",
-    "confidence": "2026-11-04 Pinkoi俊欣行Sambonet台灣獨家代理exact Pro Green單柄28cm主價5550、數量僅可選1，主放入購物車/立刻結帳active，原頁數量input data-stock=1；非schema或推薦商品。",
-    "note": "採Pinkoi同代理商該款公開新品主價。IUSE官網同商品102026雖主價5550/文案即將售完，但同頁實際variants_info庫存0+deny且控制程式隱藏購買按鈕，已排除；不把其靜態button當可購。Pinkoi未操作加車，不扣券/點數。"
+    "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-14 Pinkoi 俊欣行 Sambonet Titan Pro Green 28cm 單柄平底鍋，原價 5,550 元，品牌 88 折至 12 月 25 日，折後單件 4,884 元。"
   },
   "channel": "tw",
   "buyLabel": "Pinkoi俊欣行Sambonet台灣獨家代理",

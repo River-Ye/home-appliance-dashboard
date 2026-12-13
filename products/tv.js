@@ -65,8 +65,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-13",
-      "note": "2026-12-13 同SKU記錄最低NT$49,911；33個已保存完整原日批次仍無同額單件公開價及完整供貨條件互證，維持找不到可靠史低。"
+      "checkedAt": "2026-12-14",
+      "note": "2026-12-14 11/15 至 11/17 的 NT$49,911 缺同日原商品公開價與供貨互證。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -219,15 +219,15 @@
     "name": "BRAVIA 7 65 型 Mini LED 4K Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 53910,
-      "converted": 53910,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "amount": 56899,
+      "converted": 56899,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 自營 65 吋單機價，由出貨廠商聯絡約定送貨時間。聲霸與壁掛費用未計入。未扣點數、登記或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADFNA900K7VQ8/000001_1784011502.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPAD06-A900HKBUL",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11208098",
+    "buyLabel": "Yahoo 自營｜Y-65XR70",
     "specs": [
       "尺寸：不含底座 約 寬 144.5 x 深 5.7 x 高 83.2 cm；含底座 約 寬 144.5 x 深 34.5 x 高 85.6 cm",
       "重量：不含底座 約 27.1 kg；含底座 約 28.3 kg",
@@ -326,9 +326,9 @@
       "currency": "TWD",
       "amount": 74900,
       "converted": 74900,
-      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 74,900，購前請先確認供貨與實際金額。"
+      "note": "2026-12-14 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 74,900，購前請先確認供貨與實際金額。"
     },
     "image": "https://i6.momoshop.com.tw/1781278602/goodsimg/TP000/9148/0000/554/TP00091480000554_L.webp",
     "buyUrl": "https://www.lg.com/tw/tv-soundbars/oled-evo/oled65c6pta/",
@@ -736,11 +736,11 @@
     "name": "65 型 4K 120Hz 量子點護眼 Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 25900,
-      "converted": 25900,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "amount": 26900,
+      "converted": 26900,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-07 PChome 同E65-760公開價NT$25,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
+      "note": "2026-12-14 PChome 同E65-760公開價NT$26,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD0O1900IEK5W/000001_1761401167.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAD0O-1900IEK5W",
@@ -1045,8 +1045,8 @@
       "currency": "TWD",
       "amount": 79900,
       "converted": 79900,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADIKA900HJGF2/000001_1782900149.jpg",
@@ -1150,8 +1150,8 @@
       "currency": "TWD",
       "amount": 94900,
       "converted": 94900,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900IXJZG/000001_1772871053.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900IXJZG",
@@ -1250,9 +1250,9 @@
       "currency": "TWD",
       "amount": 51291,
       "converted": 51291,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K2L4V/000001_1784823240.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K2L4V",
@@ -1351,8 +1351,8 @@
       "currency": "TWD",
       "amount": 30990,
       "converted": 30990,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 通路標示預購，預計出貨日為 2027/02/11 - 2027/02/15。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K39X4/000001_1781238906.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K39X4",
@@ -1762,8 +1762,8 @@
       "currency": "TWD",
       "amount": 13999,
       "converted": 13999,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADB2A900JGKQB/000001_1764820202.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADB2-A900JGKQB",
@@ -2068,8 +2068,8 @@
       "currency": "TWD",
       "amount": 21500,
       "converted": 21500,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/16 - 2026/12/18。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD0WA900I9LNS/000001_1769648262.jpg",
@@ -2173,9 +2173,9 @@
       "currency": "TWD",
       "amount": 19710,
       "converted": 19710,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADW5A900JHKJS/000001_1763963052.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADW5-A900JHKJS",
@@ -2693,8 +2693,8 @@
       "currency": "TWD",
       "amount": 16999,
       "converted": 16999,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADB2A900J8K60/000001_1757578880.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADB2-A900J8K60",
@@ -2797,8 +2797,8 @@
       "currency": "TWD",
       "amount": 18888,
       "converted": 18888,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADK9A900HY2CU/000001_1761921890.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADK9-A900HY2CU",
@@ -2901,8 +2901,8 @@
       "currency": "TWD",
       "amount": 25999,
       "converted": 25999,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADIKA900JFCPA/000001_1762407157.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADIK-A900JFCPA",
@@ -3005,8 +3005,8 @@
       "currency": "TWD",
       "amount": 22999,
       "converted": 22999,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-b.ecimg.tw/items/DPADIKA900K0GIF/000001_1778751319.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADIK-A900K0GIF",
@@ -3107,14 +3107,15 @@
     "name": "70 吋 4K Google TV 5.0 聯網智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 19710,
-      "converted": 19710,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 全聯原連結轉向首頁，顯示商品不存在。保留先前參考價，供貨和實際售價待確認。"
+      "amount": 19700,
+      "converted": 19700,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 雅光電器 EM-70RF130 單台公開價 19,700 元，查核時顯示尚有庫存 1 台。配送、安裝與舊機回收請先向通路確認。",
+      "basis": "retailer_current"
     },
     "image": "https://b2eimg.pxec.com.tw/00436932/256f3e4f2c5144148f03302472792872.jpg",
-    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/667166",
-    "buyLabel": "全聯（原頁失效，現價待確認）",
+    "buyUrl": "https://www.yk01.com.tw/products/em-70rf130",
+    "buyLabel": "雅光電器",
     "specs": [
       "尺寸：查不到",
       "重量：含底座 20.35 kg",
@@ -3122,20 +3123,20 @@
       "Google TV 5.0 / Dolby Vision / Dolby Atmos",
       "MEMC / ALLM / 30W 喇叭",
       "手機投影：Chromecast / iOS 智慧傳屏",
-      "Yahoo 已停售 exact-model 頁仍可重現 5.0 / 1 則；現售全聯頁無公開評價"
+      "Yahoo 原刊登已停售，僅留 1 則同型號評價，樣本有限"
     ],
-    "description": "SAMPO 是台灣老牌家電品牌，EM-70RF130 有 Google TV、雙 Dolby 與三年保固；Yahoo 已停售 exact-model 頁仍可重現 5.0／1，現售全聯頁無公開評價，應視為小樣本。",
+    "description": "SAMPO EM-70RF130 搭載 Google TV 5.0，支援 Dolby Vision 與 Dolby Atmos。原 Yahoo 刊登已停售，單一評價的參考性有限。",
     "pros": [
-      "台灣品牌、三年保固與含基本安裝",
+      "台灣品牌與三年保固",
       "Dolby Vision／Atmos、MEMC 與 ALLM 規格實用",
       "Chromecast 與 iOS 智慧傳屏都有明確標示"
     ],
     "cons": [
-      "僅已停售 Yahoo 頁留有 1 則 exact-model 評價，現售頁沒有公開評價",
+      "公開同型號評價樣本很小，安裝費及配送範圍須先確認",
       "原生 60Hz，ALLM 不代表高更新率",
       "iOS 智慧傳屏未標示為 AirPlay，不能視為相同功能"
     ],
-    "bestFor": "偏好台灣品牌、三年保固與到府安裝，主要觀看串流與第四台的家庭。",
+    "bestFor": "偏好台灣品牌、三年保固，主要觀看串流與第四台的家庭。",
     "recommendation": "本批在地售後優先：Google TV、雙 Dolby 與三年保固完整；評價樣本很小，建議把實機與安裝服務列為購買前重點。",
     "score": 81,
     "voltage": "台灣通路公司貨；安裝前依產品銘牌確認電壓",
@@ -3214,9 +3215,9 @@
       "currency": "TWD",
       "amount": 104900,
       "converted": 104900,
-      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 104,900，購前請先確認供貨與實際金額。"
+      "note": "2026-12-14 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 104,900，購前請先確認供貨與實際金額。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPADZ5A900K4XRO/l000002_1784204502.jpg",
     "buyUrl": "https://www.lg.com/tw/tv-soundbars/oled-evo/oled65g6pta/",
@@ -3423,9 +3424,9 @@
       "currency": "TWD",
       "amount": 42900,
       "converted": 42900,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -3931,9 +3932,9 @@
       "currency": "TWD",
       "amount": 33999,
       "converted": 33999,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 Costco好市多同65U7Q公開單品價NT$33,999（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
+      "note": "2026-12-14 原賣場需登入才能確認售價。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3941,7 +3942,7 @@
     },
     "image": "https://www.hisense.com.tw/wp-content/uploads/2025/08/65U7Q_3Y.jpeg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/Hisense-65-inch-4K-Mini-LED-QLED-Voice-Control-AI-Smart-Monitor-SolarCell-Remote-65U7Q/p/155012",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "尺寸：不含底座 寬 144.6 x 深 7.5 x 高 83.7 cm；含底座 寬 144.6 x 深 32.6 x 高 89.6 cm",
       "重量：不含底座 19.6 kg；含底座 20.7 kg",
@@ -4030,11 +4031,11 @@
     "name": "65 型 S-960 Mini LED 量子點 144Hz 遊戲 Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 39112,
-      "converted": 39112,
+      "amount": 44900,
+      "converted": 44900,
       "basis": "retailer_current",
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 PChome 同S65-960公開價NT$39,112，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同S65-960公開價NT$44,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -4908,8 +4909,8 @@
     "amount": 39999,
     "converted": 39999,
     "basis": "retailer_current",
-    "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+    "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
   },
   "installation": {
     "status": "included_basic",

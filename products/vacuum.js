@@ -118,9 +118,9 @@
       "currency": "TWD",
       "amount": 17111,
       "converted": 17111,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLX9W/000001_1744871467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLX9W",
@@ -216,8 +216,8 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900JI8XJ/000001_1764582934.jpg",
@@ -412,9 +412,9 @@
       "currency": "TWD",
       "amount": 22900,
       "converted": 22900,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 22,900，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBF05A900GCL8W/000001_1780460543.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=11408347",
@@ -510,8 +510,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900I2DSH/000001_1780465775.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-1900I2DSH",
@@ -607,8 +607,8 @@
       "currency": "TWD",
       "amount": 16888,
       "converted": 16888,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 16,888，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900JRA9W/000001_1780465600.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=11954009",
@@ -900,9 +900,9 @@
       "currency": "TWD",
       "amount": 25111,
       "converted": 25111,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLXAQ/000001_1744871444.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLXAQ",
@@ -998,8 +998,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUKMI/000001_1768459978.jpg",
@@ -1098,8 +1098,8 @@
       "amount": 6111,
       "converted": 6111,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 6,111，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -1288,10 +1288,10 @@
     "name": "正負零 XJC-Y011 無線手持吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 2912,
-      "converted": 2912,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Plus Minus Zero XJC-Y011 同規格原購買頁公開價 TWD 2,912，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
+      "amount": 3280,
+      "converted": 3280,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 正負零官網 XJC-Y011 白色單機 3,280 元，活動期間為 12 月 14 日至 31 日，粉色缺貨。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900J8H81/000001_1757576197.jpg",
@@ -1388,8 +1388,8 @@
       "currency": "TWD",
       "amount": 3490,
       "converted": 3490,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900HA30V/000001_1709535798.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX3T-A900GYQP6",
@@ -1681,9 +1681,9 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 12,999，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAXB5A900JCN6G/000001_1760586651.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14509178",
@@ -1779,8 +1779,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,490，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX0ZA900HIGMZ/000001_1716798929.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0005634/goodsDetail/TP00056340005189",
@@ -1974,9 +1974,9 @@
       "currency": "TWD",
       "amount": 8888,
       "converted": 8888,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,888，購前請先確認供貨與實際金額。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h52/h5d/351316137377822.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13546308",
@@ -2266,8 +2266,8 @@
       "currency": "USD",
       "amount": 799.99,
       "converted": 26458,
-      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
-      "note": "2026-12-13 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
+      "note": "2026-12-14 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
     "image": "https://m.media-amazon.com/images/I/61Yuy5vtWFL._AC_SL1500_.jpg",
@@ -2867,9 +2867,9 @@
       "currency": "TWD",
       "amount": 10924,
       "converted": 10924,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 10,924，購前請先確認供貨與實際金額。"
     },
     "image": "https://i4.momoshop.com.tw/1786613003/goodsimg/0015/540/464/15540464_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/15540464",
@@ -3245,8 +3245,8 @@
       "amount": 17111,
       "converted": 17111,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-13 台灣官網列預購價 17,112 元，預計 1 月下旬依序出貨，尚未確認現貨。 保留先前參考價 TWD 17,111，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 台灣官網列預購價 17,112 元，預計 1 月下旬依序出貨，尚未確認現貨。 保留先前參考價 TWD 17,111，購前請先確認供貨與實際金額。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/F25_Ultra_Steam_Gen_2_1_1200x1200.png?v=1790784065",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2",
@@ -3341,8 +3341,8 @@
       "amount": 4811,
       "converted": 4811,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 4,811，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -3436,8 +3436,8 @@
       "currency": "TWD",
       "amount": 6649,
       "converted": 6649,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同F204公開價NT$6,649，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -3445,7 +3445,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAXAZA900KCKGP/000001_1787816254.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAXAZ-A900KCKGP",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "乾式無線直立／手持式，內建智慧塵量偵測與 LCD 顯示",
       "最高吸力 280 AW、最大真空壓力 27,000 Pa，依原廠測試條件",

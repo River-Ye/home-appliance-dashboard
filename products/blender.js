@@ -592,9 +592,9 @@
       "currency": "TWD",
       "amount": 23375,
       "converted": 23375,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 23,375，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY9TA900G068X/000001_1782790517.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/622427",
@@ -892,8 +892,8 @@
       "currency": "TWD",
       "amount": 49500,
       "converted": 49500,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY0HA9009QNF5/000001_1782873831.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY0H-A9009QNF5",
@@ -989,8 +989,8 @@
       "currency": "TWD",
       "amount": 28200,
       "converted": 28200,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/QBAO0GA900A6DWK/000001_1782719457.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAO0G-A900A6DWK",
@@ -1129,8 +1129,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-13",
-      "note": "2026-12-13 同SKU記錄最低NT$24,120；11/21–22原日公開價與出貨可證，但11/23–30另有單件公開NT$22,780未入圖表。較高追蹤低點不作史低。"
+      "checkedAt": "2026-12-14",
+      "note": "2026-12-14 圖表低點 NT$24,120 高於 11/25 同款公開單件 85 折的 NT$22,780，較低金額缺圖表互證。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1184,8 +1184,8 @@
       "currency": "TWD",
       "amount": 17900,
       "converted": 17900,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,900，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYBBA900K3CZM/000001_1780982111.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0002925/goodsDetail/TP00029250000703",
@@ -1282,8 +1282,8 @@
       "currency": "TWD",
       "amount": 1099,
       "converted": 1099,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,099，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY7KA900JXOTJ/000001_1779933584.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14949449",
@@ -1379,8 +1379,8 @@
       "currency": "TWD",
       "amount": 3793,
       "converted": 3793,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900J7NYF/000001_1757141350.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY4Y-A900J7NYF",
@@ -1574,8 +1574,8 @@
       "currency": "TWD",
       "amount": 3290,
       "converted": 3290,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 3,290，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYE4A900JTMQR/000001_1773730782.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/13713955",
@@ -1965,8 +1965,8 @@
       "currency": "TWD",
       "amount": 1899,
       "converted": 1899,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYFGA900IXDP8/000001_1749698286.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",

@@ -214,8 +214,8 @@
       "currency": "TWD",
       "amount": 9990,
       "converted": 9990,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900J971J/000001_1767758265.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J971J",
@@ -311,8 +311,8 @@
       "currency": "TWD",
       "amount": 1299,
       "converted": 1299,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,299，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABP5A900HDZSK/000001_1760322125.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=12781787",
@@ -408,8 +408,8 @@
       "currency": "TWD",
       "amount": 3050,
       "converted": 3050,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLMA900EOROV/000001_1757038312.jpg",
@@ -898,8 +898,8 @@
       "currency": "TWD",
       "amount": 2152,
       "converted": 2152,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,152，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB1FA900JXKNN/000001_1776674767.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15180635",
@@ -995,8 +995,8 @@
       "currency": "TWD",
       "amount": 1840,
       "converted": 1840,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,840，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB1FA900JX6MJ/000001_1776674604.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15180637",
@@ -1092,8 +1092,8 @@
       "currency": "TWD",
       "amount": 3290,
       "converted": 3290,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 3,290，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABPEA900JZZ0Q/000001_1778477239.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0001524/goodsDetail/TP00015240000436",
@@ -1285,8 +1285,8 @@
       "currency": "TWD",
       "amount": 1407,
       "converted": 1407,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,407，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABPMA900J334P/000001_1753932662.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14266032",
@@ -1382,8 +1382,8 @@
       "currency": "TWD",
       "amount": 1341,
       "converted": 1341,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,341，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMACAKA900G4VTV/000001_1779763282.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0006456/goodsDetail/TP00064560000408",
@@ -1479,8 +1479,8 @@
       "currency": "TWD",
       "amount": 2961,
       "converted": 2961,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,961，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABOWA900IUZ7V/000001_1780022324.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0006456/goodsDetail/TP00064560000573",
@@ -1674,8 +1674,8 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hc9/h49/348867521806366.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/DeWALT-40-cm-Drum-Fan/p/9631000",
@@ -2094,8 +2094,8 @@
     "amount": 2899,
     "converted": 2899,
     "basis": "retailer_current",
-    "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+    "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
   },
   "installation": {
     "status": "not_stated",

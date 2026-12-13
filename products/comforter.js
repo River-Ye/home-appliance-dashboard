@@ -1163,11 +1163,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 4428,
-        "converted": 4428,
+        "amount": 4674,
+        "converted": 4674,
         "basis": "retailer_current",
-        "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-01 PChome 同DEATIW-A900AYFMU公開價NT$4,428，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
+        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-14 PChome 同DEATIW-A900AYFMU公開價NT$4,674，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T23:59:59+08:00。"
       },
       "buyLabel": "PChome 24h"
     });
@@ -1253,26 +1253,34 @@
   // 2026-11-04 HOLA exact-SKU official-shop price updates.
   {
     const product = products.find(({ id }) => id === "comforter-hola-wool-016788505");
-    Object.assign(product.price, {
-      "amount": 2232,
-      "converted": 2232,
-      "confidence": "2026-11-04 Chrome人工核對HOLA台灣官方同SKU、選定尺寸主價與啟用購買按鈕。",
-      "note": "官方公開全館限時9折已反映主價；不扣新會員200券、信用卡、點數或其他結帳優惠。單品價格，並非組合或其他尺寸起價。 長210×寬180cm；2.45kg；填充1400g"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2480,
+        "converted": 2480,
+        "basis": "retailer_current",
+        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-14 HOLA 100%可水洗法國羊毛防蟎冬被雙人（016788505）單件售價 2,480 元。未另扣滿額優惠或個人折價券。"
+      },
+      "buyLabel": "HOLA 台灣官方商城",
+      "buyUrl": "https://www.hola.com.tw/p/016788505"
     });
-    product.buyUrl = "https://www.hola.com.tw/p/016788505";
-    product.buyLabel = "HOLA 台灣官方商城";
   }
 
   {
     const product = products.find(({ id }) => id === "comforter-hola-wool-016788504");
-    Object.assign(product.price, {
-      "amount": 1962,
-      "converted": 1962,
-      "confidence": "2026-11-04 Chrome人工核對HOLA台灣官方同SKU、選定尺寸主價與啟用購買按鈕。",
-      "note": "官方公開全館限時9折已反映主價；不扣新會員200券、信用卡、點數或其他結帳優惠。單品價格，並非組合或其他尺寸起價。 長210×寬150cm；2.0kg；填充1100g"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2180,
+        "converted": 2180,
+        "basis": "retailer_current",
+        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-14 HOLA 100%可水洗法國羊毛防蟎冬被單人（016788504）單件售價 2,180 元。未另扣滿額優惠或個人折價券。"
+      },
+      "buyLabel": "HOLA 台灣官方商城",
+      "buyUrl": "https://www.hola.com.tw/p/016788504"
     });
-    product.buyUrl = "https://www.hola.com.tw/p/016788504";
-    product.buyLabel = "HOLA 台灣官方商城";
   }
 
   {
@@ -1289,26 +1297,34 @@
 
   {
     const product = products.find(({ id }) => id === "comforter-hola-down-014381508");
-    Object.assign(product.price, {
-      "amount": 9882,
-      "converted": 9882,
-      "confidence": "2026-11-04 Chrome人工核對HOLA台灣官方同SKU、選定尺寸主價與啟用購買按鈕。",
-      "note": "官方公開全館限時9折已反映主價；不扣新會員200券、信用卡、點數或其他結帳優惠。單品價格，並非組合或其他尺寸起價。 長240×寬210cm；2.98kg；填充原頁寫1200kg疑似單位誤植，不採此填充數"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 10980,
+        "converted": 10980,
+        "basis": "retailer_current",
+        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-14 HOLA 90/10可水洗長效防蟎羽絨冬被加大（014381508）單件售價 10,980 元。未另扣滿額優惠或個人折價券。"
+      },
+      "buyLabel": "HOLA 台灣官方商城",
+      "buyUrl": "https://www.hola.com.tw/p/014381508"
     });
-    product.buyUrl = "https://www.hola.com.tw/p/014381508";
-    product.buyLabel = "HOLA 台灣官方商城";
   }
 
   {
     const product = products.find(({ id }) => id === "comforter-hola-real-014408625");
-    Object.assign(product.price, {
-      "amount": 1332,
-      "converted": 1332,
-      "confidence": "2026-11-04 Chrome人工核對HOLA台灣官方同SKU、選定尺寸主價與啟用購買按鈕。",
-      "note": "官方公開全館限時9折已反映主價；不扣新會員200券、信用卡、點數或其他結帳優惠。單品價格，並非組合或其他尺寸起價。原頁標出清，但當前可購；不作停產判定。 長213×寬183cm；2.36kg；填充1350g"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1480,
+        "converted": 1480,
+        "basis": "retailer_current",
+        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-14 HOLA REAL極親膚科技蠶絲防螨冬被雙人（014408625）單件售價 1,480 元。未另扣滿額優惠或個人折價券。"
+      },
+      "buyLabel": "HOLA 台灣官方商城",
+      "buyUrl": "https://www.hola.com.tw/p/014408625"
     });
-    product.buyUrl = "https://www.hola.com.tw/p/014408625";
-    product.buyLabel = "HOLA 台灣官方商城";
   }
 
   {
@@ -1361,11 +1377,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 3312,
-        "converted": 3312,
+        "amount": 3680,
+        "converted": 3680,
         "basis": "retailer_current",
-        "confidence": "2026-11-04 Chrome人工核對HOLA台灣官方同SKU、選定尺寸主價與啟用購買按鈕。",
-        "note": "官方公開全館限時9折已反映主價；不扣新會員200券、信用卡、點數或其他結帳優惠。單品價格，並非組合或其他尺寸起價。 長210×寬150cm；1.35kg；填充300g"
+        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-14 HOLA 90/10可水洗長效防蟎羽絨薄被單人（014301109）單件售價 3,680 元。未另扣滿額優惠或個人折價券。"
       },
       "buyLabel": "HOLA 台灣官方商城",
       "image": "https://pcm.trplus.com.tw/1000x1000/sys-master/productImages/h99/h33/12829537697822/000000000014301109-gallery-01-20261015150522967.jpg"
@@ -2325,8 +2341,8 @@
         "amount": 9231,
         "converted": 9231,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-        "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+        "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
       },
       "buyLabel": "PChome（當日價格／供貨待確認）"
     });
@@ -2352,11 +2368,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1341,
-        "converted": 1341,
+        "amount": 1412,
+        "converted": 1412,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-13 PChome 同DEATIB-A900C15JX公開價NT$1,341，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
+        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-14 PChome 同DEATIB-A900C15JX公開價NT$1,412，未另扣個人券、點數與信用卡回饋。"
       },
       "buyLabel": "PChome"
     });
@@ -2367,11 +2383,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1436,
-        "converted": 1436,
+        "amount": 1512,
+        "converted": 1512,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-13 PChome 同DEATIB-A900C15XV公開價NT$1,436，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
+        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-14 PChome 同DEATIB-A900C15XV公開價NT$1,512，未另扣個人券、點數與信用卡回饋。"
       },
       "buyLabel": "PChome"
     });
@@ -2382,11 +2398,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 2576,
-        "converted": 2576,
+        "amount": 2712,
+        "converted": 2712,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-13 PChome 同DEATIB-A900AYTRQ公開價NT$2,576，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
+        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-14 PChome 同DEATIB-A900AYTRQ公開價NT$2,712，未另扣個人券、點數與信用卡回饋。"
       },
       "buyLabel": "PChome"
     });
@@ -2400,8 +2416,8 @@
         "amount": 3590,
         "converted": 3590,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
-        "note": "2026-12-13 無印良品該規格網路商店已售完，門市庫存請另查。 保留先前參考價 TWD 3,590，購前請先確認供貨與實際金額。"
+        "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-14 無印良品該規格網路商店已售完，門市庫存請另查。 保留先前參考價 TWD 3,590，購前請先確認供貨與實際金額。"
       },
       "buyLabel": "無印良品（線上售完）"
     });
@@ -2415,10 +2431,38 @@
         "amount": 4590,
         "converted": 4590,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
-        "note": "2026-12-13 無印良品該規格網路商店已售完，門市庫存請另查。 保留先前參考價 TWD 4,590，購前請先確認供貨與實際金額。"
+        "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-14 無印良品該規格網路商店已售完，門市庫存請另查。 保留先前參考價 TWD 4,590，購前請先確認供貨與實際金額。"
       },
       "buyLabel": "無印良品（線上售完）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-shikoku-washable-debclla900jcc6a");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 5787,
+        "converted": 5787,
+        "basis": "retailer_current",
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-13 PChome 同DEBCLL-A900JCC6A公開價NT$5,787，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      },
+      "buyLabel": "PChome",
+      "historicalLow": {
+        "status": "found",
+        "amount": 5787,
+        "currency": "TWD",
+        "converted": 5787,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DEBCLL-A900JCC6A",
+        "sourceTitle": "Lowcast 期間價格記錄｜【四國纖維】雙人可水洗好眠四季被 (中棉0.8kg)(鈴木太太公司貨)",
+        "evidenceSnippet": "2026-12-13 同一 PChome 商品 DEBCLL-A900JCC6A 的當日最低與收盤價均為 NT$5,787，原頁單件價相符且可加入購物車，當日庫存 1 件。四國纖維雙人可水洗四季被 180×210 cm、中棉 0.8 kg 版，任選一件 84 折，預計 12/14 出貨。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-14",
+        "note": "限 Lowcast 64 天記錄中可核實的價格。採雙人中棉版的單件公開價，排除其他厚薄或尺寸、個人券、點數及刷卡回饋。"
+      }
     });
   }
 

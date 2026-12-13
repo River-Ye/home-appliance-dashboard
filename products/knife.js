@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 2890,
       "converted": 2890,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -120,8 +120,8 @@
       "currency": "TWD",
       "amount": 2580,
       "converted": 2580,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -222,9 +222,9 @@
       "currency": "TWD",
       "amount": 1510,
       "converted": 1510,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -635,8 +635,8 @@
       "currency": "TWD",
       "amount": 3080,
       "converted": 3080,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 3,080，購前請先確認供貨與實際金額。"
     },
     "channel": "tw",
     "buyLabel": "momo（價格與供貨待確認）",
@@ -735,10 +735,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900HK440/000001_1718174769.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 621,
-      "converted": 621,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-08 PChome 同Ice Force 15cm公開價NT$621，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
+      "amount": 690,
+      "converted": 690,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同Ice Force 15cm公開價NT$690，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -839,8 +839,8 @@
       "currency": "TWD",
       "amount": 2480,
       "converted": 2480,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1248,10 +1248,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900IWZUQ/000001_1749456278.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1439,
-      "converted": 1439,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-08 PChome 同Ice Force 三件組公開價NT$1,439，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
+      "amount": 1599,
+      "converted": 1599,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同Ice Force 三件組公開價NT$1,599，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1353,8 +1353,8 @@
       "currency": "TWD",
       "amount": 3453,
       "converted": 3453,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1458,8 +1458,8 @@
       "currency": "TWD",
       "amount": 3360,
       "converted": 3360,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE0MA900JD4AD/000001_1761016741.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBE0M-A900JD4AD",
@@ -1555,8 +1555,8 @@
       "currency": "TWD",
       "amount": 13440,
       "converted": 13440,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEBM2CA900J9CYP/000001_1758097012.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEBM2C-A900J9CYP",
@@ -1652,8 +1652,8 @@
       "currency": "TWD",
       "amount": 599,
       "converted": 599,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 599，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAG16A900IJI66/000001_1744270563.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0000709/goodsDetail/TP00007090001024",
@@ -1749,8 +1749,8 @@
       "currency": "TWD",
       "amount": 1185,
       "converted": 1185,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,185，購前請先確認供貨與實際金額。"
     },
     "image": "https://i1.momoshop.com.tw/1726895174/goodsimg/0007/379/268/7379268_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/7379268",
@@ -1846,8 +1846,8 @@
       "currency": "TWD",
       "amount": 697,
       "converted": 697,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWRUA900HDKXQ/000001_1712727942.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWRU-A900HDKXQ",
@@ -2041,8 +2041,8 @@
       "currency": "TWD",
       "amount": 559,
       "converted": 559,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hc6/had/255946337517598.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/3M-Scotch-Titanium-Wide-Handle-Kitchen-Scissors-2-Piece-Set/p/144921",

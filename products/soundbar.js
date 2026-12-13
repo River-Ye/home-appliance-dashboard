@@ -215,9 +215,9 @@
       "currency": "TWD",
       "amount": 11305,
       "converted": 11305,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 11,305，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMC1Q/000001_1781726516.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14864179",
@@ -507,8 +507,8 @@
       "currency": "TWD",
       "amount": 21296,
       "converted": 21296,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 21,296，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900JCY9J/000001_1760777146.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14610686",
@@ -706,8 +706,8 @@
       "currency": "TWD",
       "amount": 17900,
       "converted": 17900,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,900，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMDR4/000001_1776914225.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0003952/goodsDetail/TP00039520006676",
@@ -805,9 +805,9 @@
       "currency": "TWD",
       "amount": 23900,
       "converted": 23900,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAODA900JCHIM/000007_1769583526.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAOD-A900JCHIM",
@@ -1113,13 +1113,13 @@
       "currency": "TWD",
       "amount": 8067,
       "converted": 8067,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 Yahoo購物中心同HT-S40R公開價NT$8,067，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T07:59:59+08:00。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SONY-%E7%B4%A2%E5%B0%BC-5-1-%E8%81%B2%E9%81%93-SOUNDBAR-%E5%AE%B6%E5%BA%AD%E5%8A%87%E9%99%A2%E7%B5%84-HT-S40R-10067449.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "5.1 聲道",
       "後環繞",
@@ -1211,10 +1211,10 @@
     "name": "2.0 聲道單件式藍牙 Soundbar",
     "price": {
       "currency": "TWD",
-      "amount": 6990,
-      "converted": 6990,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 PChome 同HT-S100F公開價NT$6,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 7990,
+      "converted": 7990,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同HT-S100F公開價NT$7,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAMTA900I5HHO/000001_1778661010.jpg",
@@ -1313,8 +1313,8 @@
       "currency": "TWD",
       "amount": 13795,
       "converted": 13795,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 13,795，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900JCY2V/000001_1760766812.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14610154",
@@ -1412,13 +1412,13 @@
       "currency": "TWD",
       "amount": 27161,
       "converted": 27161,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Yahoo購物中心同BAR 800 MK2公開價NT$27,161，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T07:59:59+08:00。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900J56OK/000001_1755250707.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/JBL-BAR800-MK2-7-1%E8%81%B2%E9%81%93%E5%AE%B6%E5%BA%AD%E5%8A%87%E9%99%A2%E5%96%87%E5%8F%AD-%E8%8B%B1%E5%A4%A7%E5%85%AC%E5%8F%B8%E8%B2%A8%E4%B8%80%E5%B9%B4%E4%BF%9D%E5%9B%BA-12156647.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "7.1 聲道",
       "無線後環繞",
@@ -1915,8 +1915,8 @@
       "currency": "TWD",
       "amount": 34930,
       "converted": 34930,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAF02A900H2G5R/000001_1704612188.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAF02-A900H2G5R",
@@ -2418,13 +2418,13 @@
       "currency": "TWD",
       "amount": 602,
       "converted": 602,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Yahoo購物中心同SS0220-CS2000PBK公開價NT$602，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T07:59:59+08:00。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h21/hac/367883491278878.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Soodatek-2-0%E8%81%B2%E9%81%93%E4%BA%8C%E5%90%88%E4%B8%80Soundbar-SS0220-CS2000PBK-11633433.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "2.0 聲道",
       "二合一分離式設計",
@@ -2843,8 +2843,8 @@
       "currency": "TWD",
       "amount": 14399,
       "converted": 14399,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2937,9 +2937,9 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,999，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -3028,9 +3028,9 @@
       "currency": "TWD",
       "amount": 39936,
       "converted": 39936,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 39,936，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -3120,9 +3120,9 @@
       "currency": "TWD",
       "amount": 17300,
       "converted": 17300,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同ROG Gjallar公開價NT$17,300，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
+      "note": "2026-12-14 PChome 同ROG Gjallar公開價NT$17,300，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -3244,8 +3244,9 @@
       "currency": "TWD",
       "amount": 68900,
       "converted": 68900,
-      "confidence": "Sony Store 台灣 2026-09-02 exact-model 官方公開現售價；購買須洽專屬展售店",
-      "basis": "retailer_current"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "basis": "retailer_current",
+      "note": "2026-12-14 Sony 台灣 HT-A8 顯示請洽專屬展售店，無法確認官網可直接購買。 保留先前參考價 TWD 68,900，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -3643,8 +3644,8 @@
       "amount": 699,
       "converted": 23118,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
-      "note": "2026-12-13 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
+      "note": "2026-12-14 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",

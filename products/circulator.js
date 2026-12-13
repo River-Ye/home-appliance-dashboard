@@ -200,15 +200,15 @@
     "name": "10 吋 DC 直流遙控空氣循環扇",
     "price": {
       "currency": "TWD",
-      "amount": 4200,
-      "converted": 4200,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 4310,
+      "converted": 4310,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "Yahoo 自營滿一件 87 折，活動至 2027-06-30T23:59:59+08:00。約 3 至 7 個工作天內聯絡配送，偏遠地區及外島不送。未扣點數、登記或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLYA900EV5DV/000001_1649666306.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMABLY-A900EV5DV",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9844648",
+    "buyLabel": "Yahoo 自營｜F-E10HMD",
     "specs": [
       "10 吋",
       "DC 馬達",
@@ -1066,9 +1066,9 @@
       "currency": "TWD",
       "amount": 1890,
       "converted": 1890,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 此賣場已停止販售，原廠未確認停產。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE18A900K5EJK/000001_1782367256.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/TECO%E6%9D%B1%E5%85%83-11%E5%90%8B%E6%99%BA%E8%83%BD%E8%81%B2%E6%8E%A7DC%E9%A6%AC%E9%81%943D%E5%BE%AA%E7%92%B0%E6%89%87-XYFXA1101CB-12063164.html",
@@ -1954,9 +1954,9 @@
       "currency": "TWD",
       "amount": 5690,
       "converted": 5690,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 5,690，購前請先確認供貨與實際金額。"
     },
     "image": "https://www.tw.sharp/sites/default/files/styles/resize_640x640/public/2026-05/PK-18S03T-H.png?itok=HVyf5ufH",
     "buyUrl": "https://www.momoshop.com.tw/product/15360868",

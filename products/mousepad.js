@@ -22,8 +22,8 @@
       "amount": 499,
       "converted": 499,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 羅技台灣旗艦店同DESK MAT - Studio Series／SKU 956-000045（玫瑰粉）主商品區公開NT$499與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 羅技台灣旗艦店同DESK MAT - Studio Series／SKU 956-000045（玫瑰粉）主商品區公開NT$499與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -119,8 +119,8 @@
       "amount": 999,
       "converted": 999,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 羅技台灣旗艦店同G740／SKU 943-000809（既有單一版本）主商品區公開NT$999與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 羅技台灣旗艦店同G740／SKU 943-000809（既有單一版本）主商品區公開NT$999與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -216,8 +216,8 @@
       "amount": 1190,
       "converted": 1190,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 羅技台灣旗艦店同G840／SKU 943-000781（既有單一版本）主商品區公開NT$1,190與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 羅技台灣旗艦店同G840／SKU 943-000781（既有單一版本）主商品區公開NT$1,190與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -313,8 +313,8 @@
       "amount": 599,
       "converted": 599,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 羅技台灣旗艦店同G440／SKU 943-000795（既有單一版本）主商品區公開NT$599與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 羅技台灣旗艦店同G440／SKU 943-000795（既有單一版本）主商品區公開NT$599與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -506,8 +506,8 @@
       "amount": 199,
       "converted": 199,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 羅技台灣旗艦店同MOUSE PAD - Studio Series／SKU 956-000031（石墨黑）主商品區公開NT$199與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 羅技台灣旗艦店同MOUSE PAD - Studio Series／SKU 956-000031（石墨黑）主商品區公開NT$199與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -603,8 +603,8 @@
       "amount": 1190,
       "converted": 1190,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 羅技台灣旗艦店同943-000735／SKU 943-000735（粉）主商品區公開NT$1,190與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 羅技台灣旗艦店同943-000735／SKU 943-000735（粉）主商品區公開NT$1,190與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -892,8 +892,8 @@
       "amount": 399,
       "converted": 399,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 羅技台灣旗艦店同G240／SKU 943-000788（既有單一版本）主商品區公開NT$399與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 羅技台灣旗艦店同G240／SKU 943-000788（既有單一版本）主商品區公開NT$399與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",
@@ -989,8 +989,8 @@
       "amount": 330,
       "converted": 330,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 無法確認本款的公開單件價格與供貨狀態。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1086,8 +1086,8 @@
       "amount": 3390,
       "converted": 3390,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1280,8 +1280,8 @@
       "amount": 899,
       "converted": 899,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同RZ02-03332300-R3M1公開價NT$899，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1289,7 +1289,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0PA900C1ABF/000001_1639473258.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBF0P-A900C1ABF",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "類型：布面長桌墊；Pro Glide XXL RZ02-03332300-R3M1",
       "表面材質：超細緻編織紋理布料",
@@ -1318,17 +1318,17 @@
     "recommendation": "辦公長桌墊候選；先確認桌深與厚度，對氣味敏感者優先確認退換貨條件。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 899,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "已查BigGo同RZ02-03332300-R3M1原頁90天低點737元（2026-08-24 21:46），但舊促銷條件未還原；其他追蹤混入M尺寸雙入、顏色誤植或信用卡優惠。未以當前899元推定史低。"
+      "converted": 899,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBF0P-A900C1ABF",
+      "sourceTitle": "Lowcast 期間價格記錄｜RAZER 雷蛇 PRO GLIDE 商務PRO 滑鼠墊 XXL 特大",
+      "evidenceSnippet": "2026-12-13 同一 PChome 商品 DCBF0P-A900C1ABF 的當日最低與收盤價均為 NT$899，原頁單件價相符且可加入購物車，當日庫存 2 件。Razer Pro Glide XXL 規格欄明列 RZ02-03332300-R3M1、940 × 410 mm，廠商出貨可宅配。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-14",
+      "note": "限 Lowcast 85 天記錄中可核實的價格。BigGo 8/24 的 NT$737 缺原日優惠及供貨條件，保留為未核實低點。採同款 XXL 新品單件價，不含個人券、點數及刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1377,8 +1377,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同RZ02-03330400-R3M1公開價NT$990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -1386,7 +1386,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0PA900HPP42/000001_1722929979.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBF0P-A900HPP42",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "類型：布面長桌墊；Gigantus V2 XXL RZ02-03330400-R3M1",
       "表面材質：超細緻微織紋布料；黑面綠底標準版",
@@ -1474,8 +1474,8 @@
       "amount": 690,
       "converted": 690,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1571,8 +1571,8 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 無法確認本款的公開單件價格與供貨狀態。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1668,8 +1668,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1765,8 +1765,8 @@
       "amount": 1790,
       "converted": 1790,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1862,8 +1862,8 @@
       "amount": 3399,
       "converted": 3399,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1959,8 +1959,8 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 無法確認本款的公開單件價格與供貨狀態。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2056,8 +2056,8 @@
       "amount": 247,
       "converted": 247,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2153,8 +2153,8 @@
       "amount": 99,
       "converted": 99,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同MP-30公開價NT$99，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同MP-30公開價NT$99，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2249,8 +2249,8 @@
       "currency": "TWD",
       "amount": 1039,
       "converted": 1039,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同8X597AA公開價NT$1,039，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。",
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同8X597AA公開價NT$1,039，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -2444,8 +2444,8 @@
       "amount": 999,
       "converted": 999,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 無法確認本款的公開單件價格與供貨狀態。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2541,8 +2541,8 @@
       "amount": 1150,
       "converted": 1150,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 無法確認本款的公開單件價格與供貨狀態。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2638,8 +2638,8 @@
       "amount": 1090,
       "converted": 1090,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同G-SR-SE Rouge II公開價NT$1,090，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-13T23:59:59+08:00。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同G-SR-SE Rouge II公開價NT$1,090，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -2735,8 +2735,8 @@
       "amount": 1088,
       "converted": 1088,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2833,8 +2833,8 @@
       "amount": 1390,
       "converted": 1390,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -2930,8 +2930,8 @@
       "amount": 2290,
       "converted": 2290,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 羅技台灣旗艦店同943-001617／SKU 943-001617（既有單一版本）主商品區公開NT$2,290與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 羅技台灣旗艦店同943-001617／SKU 943-001617（既有單一版本）主商品區公開NT$2,290與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
     },
     "installation": {
       "status": "not_stated",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-14",
   "sourcePolicy": "本站共 21 類尺寸、13 類重量研究，尺寸涵蓋 電視、Soundbar、冷氣、洗衣機、烘衣機、洗烘衣機(多功能型)、電子衣櫥（衣物護理機）、床包、棉被、枕頭、冰箱、咖啡機、多功能氣炸烤箱／微波爐、洗碗機、熱水器、免治馬桶、網路交換器、螢幕燈、滑鼠、鍵盤、滑鼠墊。優先採 exact-model／相同版本的官方產品頁、官方規格表或官方 PDF，其次為可信新品通路。只採本體／機身／明確組件的尺寸與淨重，排除包裝、外箱尺寸與毛重；來源沒有明示軸序時不自行推定。既有家電與床包、棉被、枕頭維持 cm／kg，滑鼠、鍵盤與滑鼠墊使用 mm／g 並保留來源軸序。滑鼠墊厚度、床包可包覆高度另列；棉被的填充重量與整件淨重分開記錄。冷氣分列室內機與室外機，熱泵複合熱水器分列主機與儲槽。generatedAt 為最新證據批次日期，既有逐筆 checkedAt 與 weightCheckedAt 保留原查核日期，不表示重新查核。",
   "results": [
     {
@@ -11777,6 +11777,27 @@
       "weightConfidence": "high",
       "weightIsOfficialSource": true,
       "weightCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "mouse-logitech-g304-x-lightspeed",
+      "category": "mouse",
+      "brand": "Logitech",
+      "model": "G304 X LIGHTSPEED",
+      "name": "G304 X LIGHTSPEED 黑色 910-007884 輕量充電式電競滑鼠",
+      "dimension": "尺寸：高 38.2 x 寬 62.1 x 長 116.6 mm",
+      "sourceUrl": "https://www.logitechg.com/zh-tw/shop/p/g304x-lightspeed-wireless-gaming-mouse.910-007884",
+      "sourceTitle": "Logitech G 台灣 G304 X LIGHTSPEED 黑色 910-007884 規格與相容性",
+      "evidenceSnippet": "原廠 910-007884 產品尺寸欄按高度、寬、長度列示滑鼠本體尺寸：高 38.2 x 寬 62.1 x 長 116.6 mm。",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "checkedAt": "2026-12-14",
+      "weight": "重量：57 g",
+      "weightSourceUrl": "https://www.logitechg.com/zh-tw/shop/p/g304x-lightspeed-wireless-gaming-mouse.910-007884",
+      "weightSourceTitle": "Logitech G 台灣 G304 X LIGHTSPEED 黑色 910-007884 規格與相容性",
+      "weightEvidenceSnippet": "羅技台灣黑色 910-007884 原廠規格列滑鼠本體重量：57 g。",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true,
+      "weightCheckedAt": "2026-12-14"
     }
   ]
 }

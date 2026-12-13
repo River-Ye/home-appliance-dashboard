@@ -311,8 +311,8 @@
       "currency": "TWD",
       "amount": 20924,
       "converted": 20924,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 通路標示預購，預計出貨日為 2026-12-16。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4OA900JX7GH/000001_1783563034.jpg",
@@ -409,8 +409,8 @@
       "currency": "TWD",
       "amount": 5690,
       "converted": 5690,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ34A900HD2SP/000001_1767074559.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ34-A900HD2SP",
@@ -702,8 +702,8 @@
       "currency": "TWD",
       "amount": 10583,
       "converted": 10583,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0FA900B1HPU/000001_1782813379.jpg",
@@ -1094,8 +1094,8 @@
       "currency": "TWD",
       "amount": 15500,
       "converted": 15500,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本款目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900JBQP2/000001_1759892926.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4Y-A900JBQP2",
@@ -1289,8 +1289,8 @@
       "currency": "TWD",
       "amount": 8541,
       "converted": 8541,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 通路標示預購，預計出貨日為 2026-12-16。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900K13ZR/000001_1779265654.jpg",
@@ -1387,8 +1387,8 @@
       "currency": "TWD",
       "amount": 3790,
       "converted": 3790,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900I7NSN/000001_1767929673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900I7NSN",
@@ -1778,8 +1778,8 @@
       "currency": "TWD",
       "amount": 9500,
       "converted": 9500,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,500，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ01A900GSFGX/000001_1767322095.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0003952/goodsDetail/TP00039520005942",
@@ -1875,9 +1875,9 @@
       "currency": "TWD",
       "amount": 20357,
       "converted": 20357,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,357，購前請先確認供貨與實際金額。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h5d/ha9/421140861976606.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13553689",
@@ -2176,9 +2176,9 @@
       "currency": "TWD",
       "amount": 7690,
       "converted": 7690,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,690，購前請先確認供貨與實際金額。"
     },
     "image": "https://i2.momoshop.com.tw/1781626760/goodsimg/0015/034/893/15034893_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15034893",
@@ -2498,10 +2498,10 @@
     "name": "乾淨方 Pro 雙氣流變頻美學 25L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 20805,
-      "converted": 20805,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 Yahoo購物中心同DW-UW25HT-W公開價NT$20,805，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T06:59:59+08:00。",
+      "amount": 21900,
+      "converted": 21900,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 Yahoo購物中心同DW-UW25HT-W公開價NT$21,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -2790,8 +2790,8 @@
       "amount": 20900,
       "converted": 20900,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,900，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -2939,8 +2939,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-13",
-      "note": "2026-12-13 同SKU追蹤最低NT$9,396，初始圖表有12/02日期點；但33個已存原日批次無相同金額的完整供貨／公開單件價互證，不以圖表單獨建立史低。"
+      "checkedAt": "2026-12-14",
+      "note": "2026-12-14 12/02 圖表最低 NT$9,396，缺同日商品頁單件價與供貨互證。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3329,8 +3329,8 @@
     "evidenceSnippet": "",
     "sourceKind": "not_found",
     "confidence": "not_found",
-    "checkedAt": "2026-12-12",
-    "note": "本輪重取飛比與FindPrice exact WDEV280STW，僅見同款當期NT$25,900；Lowcast同PChome SKU DMBQ05-A900KQVOJ只有自2026-12-11起1天NT$25,900記錄，無原日完整供貨、公開單件價及購買條件存證。不同容量、WDEV280MTW／其他尾碼、配件、折價券與會員回饋排除；現價及建議售價不建立第一史低。"
+    "checkedAt": "2026-12-14",
+    "note": "2026-12-14 PChome 三天記錄與 12/13 原頁均為 NT$25,900。金亞同型號另列 NT$20,000，未核實原日成交條件及大地棕版本，暫不採較高價為史低。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -3477,6 +3477,108 @@
     "連續排水",
     "Wi-Fi",
     "室內乾衣"
+  ]
+},
+{
+  "id": "dehumidifier-3m-fd-y200l-plus",
+  "category": "dehumidifier",
+  "brand": "3M",
+  "model": "FD-Y200L Plus",
+  "name": "淨呼吸 20L 雙效空氣清淨除濕機（珍珠白）",
+  "rank": 37,
+  "budget": "mid",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 17999,
+    "converted": 17999,
+    "basis": "retailer_current",
+    "confidence": "2026-12-14 核對好市多 157136 主商品、庫存及購買按鈕",
+    "note": "好市多會員線上含運價，未扣貨物稅退稅、聯名卡或黑鑽會員回饋。配送時段及地區以結帳頁為準。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "移動式機種，通路提供配送，未載明到府安裝。若需另設排水管線，請先確認施工費用。"
+  },
+  "image": "https://www.costco.com.tw/medias/sys_master/images/h9c/h91/421140992098334.jpg",
+  "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/3M-Filtrete-20-L-Air-Purifier-Dehumidifier-FD-Y200L-Plus/p/157136",
+  "buyLabel": "Costco 好市多｜20L Plus 含運",
+  "specs": [
+    "除濕：20L／日（27°C、相對濕度 60%），原廠標示適用 25 坪",
+    "水箱：容量 6.2L，滿水水位 5.1L",
+    "清淨：CADR 126 CFM，適用 4 至 10.5 坪，替換濾網 Y200-F",
+    "功能：乾衣、空氣品質指示燈與 PM2.5 顯示",
+    "尺寸：寬 38.4 x 深 28.3 x 高 65.9 cm",
+    "重量：19.1 kg（原廠手冊本體重量）",
+    "供電：110V／60Hz，除濕 275W、清淨 42W，能源因數 3.03 L/kWh"
+  ],
+  "description": "Plus 版與舊款同為每日 20 公升，能源因數由 2.67 提高到 3.03 L/kWh。想用同一台機器兼顧除濕和過濾空氣，擺放時要看較小的清淨適用坪數。",
+  "pros": [
+    "相同額定除濕量下，能源因數比舊款高",
+    "可查看 PM2.5，手冊列有替換濾網型號"
+  ],
+  "cons": [
+    "水箱在 5.1L 就會提示滿水，長時間使用要留意倒水頻率",
+    "好市多規格列 18.7 kg，搬運按原廠手冊較重的 19.1 kg 估算",
+    "需另計濾網成本及好市多會員資格"
+  ],
+  "bestFor": "在臥室或小客廳同時需要除濕、乾衣和空氣過濾的好市多會員。",
+  "recommendation": "與 FD-Y200L 比價時請確認 Plus 後綴。若主要為了空氣清淨，先按 10.5 坪上限評估，較大空間可分開配置清淨機。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "found",
+    "amount": 14399,
+    "currency": "TWD",
+    "converted": 14399,
+    "sourceUrl": "https://bijia.tw/p/9f8107fe-f99c-40c4-8194-57f9da27117e",
+    "sourceTitle": "price-compass｜3M FD-Y200L Plus 20L 好市多歷史價格",
+    "evidenceSnippet": "好市多 157136 的逐日有貨價格在 2026-10-12 至 10-24 共 13 天記錄 NT$14,399，10-30 回到 NT$17,999。熱門連鎖比價相同貨號也記錄最低 NT$14,399。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-14",
+    "note": "限台灣好市多線上購物同款 Plus 版可查紀錄，需會員資格，未扣點數、信用卡回饋或退稅。追蹤期間有缺日，未涵蓋所有通路與上市以來每一天。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-14",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"FD-Y200L Plus\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FD-Y200L%20Plus%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      }
+    ]
+  },
+  "score": 86,
+  "voltage": "台灣 110V／60Hz，除濕 275W",
+  "warranty": "台灣好市多商品頁標示保固 1 年，請保留購買證明，依 3M 保固條款辦理。",
+  "tags": [
+    "20L 除濕",
+    "空氣清淨",
+    "室內乾衣",
+    "好市多",
+    "一級能效"
   ]
 }
 ]);

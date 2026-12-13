@@ -125,9 +125,9 @@
       "currency": "TWD",
       "amount": 6711,
       "converted": 6711,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -229,8 +229,8 @@
       "currency": "TWD",
       "amount": 10900,
       "converted": 10900,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -332,9 +332,9 @@
       "currency": "TWD",
       "amount": 15111,
       "converted": 15111,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -540,8 +540,8 @@
       "currency": "TWD",
       "amount": 28888,
       "converted": 28888,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/14 - 2026/12/16。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -642,11 +642,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR0OA900IFXRC/000001_1780551938.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 25410,
-      "converted": 25410,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 29900,
+      "converted": 29900,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同DFB533FW公開價NT$25,410，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-14 PChome 同DFB533FW公開價NT$29,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1268,10 +1268,10 @@
     "image": "https://img.pchome.com.tw/cs/items/DMBR14A900G0F7J/000001_1779679396.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 41610,
-      "converted": 41610,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同DFB335HS公開價NT$41,610，未另扣個人券、點數與信用卡回饋。",
+      "amount": 47900,
+      "converted": 47900,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同DFB335HS公開價NT$47,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1587,11 +1587,11 @@
     "name": "桌上型洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 8654,
-      "converted": 8654,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "amount": 11000,
+      "converted": 11000,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 PChome 同KDW-156W公開價NT$8,654，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-14 PChome 同KDW-156W公開價NT$11,000，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR0PA900JBV02/000001_1762938951.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0P-A900JBV02",
@@ -1985,8 +1985,8 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 通路標示預購。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR24A900JFSR7/000001_1762761618.jpg",
@@ -2290,8 +2290,8 @@
       "currency": "TWD",
       "amount": 26999,
       "converted": 26999,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/heb/hf0/379632229416990.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/Electrolux-60cm-UltimateCare-300-AirDry-Freestanding-Dishwasher/p/155128",
@@ -2497,8 +2497,8 @@
       "currency": "TWD",
       "amount": 84500,
       "converted": 84500,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 84,500，購前請先確認供貨與實際金額。"
     },
     "image": "https://media3.bsh-group.com/Product_Shots/13189725_SMV8ZCX00X_STP_def.webp",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0002980/goodsDetail/TP00029800000034?categoryCode=130000000000&sourcePageType=4",
@@ -2708,9 +2708,9 @@
       "currency": "TWD",
       "amount": 49400,
       "converted": 49400,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBM1KA900FRWDQ/000001_1669194535.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM1K-A900FRWDQ",
@@ -3034,8 +3034,8 @@
       "amount": 39468,
       "converted": 39468,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR0NA900JXF2E/000001_1786589992.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0N-A900JXF2E",
@@ -3127,8 +3127,8 @@
       "amount": 22464,
       "converted": 22464,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 22,464，購前請先確認供貨與實際金額。"
     },
     "image": "https://www.haierpro.com.tw/wp-content/uploads/haier海爾變頻獨嵌兩用洗碗機-正面.png",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14498165",
@@ -3343,8 +3343,8 @@
       "currency": "TWD",
       "amount": 37777,
       "converted": 37777,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/14 - 2026/12/16。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3443,8 +3443,8 @@
       "currency": "TWD",
       "amount": 47777,
       "converted": 47777,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/14 - 2026/12/16。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3545,8 +3545,8 @@
       "amount": 55620,
       "converted": 55620,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 55,620，購前請先確認供貨與實際金額。"
     },
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/27963853_SMI6ECS00X_STP_def.webp",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0002980/goodsDetail/TP00029800000364",
@@ -3939,8 +3939,8 @@
     "amount": 44010,
     "converted": 44010,
     "basis": "retailer_current",
-    "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+    "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+    "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 44,010，購前請先確認供貨與實際金額。"
   },
   "image": "https://panasonic.scene7.com/is/image/Panasonic/ast-3092347?fmt=png-alpha&wid=644&hei=644",
   "buyUrl": "https://www.momoshop.com.tw/product/15855420",

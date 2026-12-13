@@ -19,9 +19,9 @@
       "currency": "TWD",
       "amount": 8999,
       "converted": 8999,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,999，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1TA900HSZZ8/000001_1738574919.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=12281947",
@@ -623,9 +623,9 @@
       "currency": "TWD",
       "amount": 7690,
       "converted": 7690,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 先前活動已結束。本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,690，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900IW7RS/000001_1768543932.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14070530",
@@ -723,8 +723,8 @@
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15SP/000001_1779286467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15SP",
@@ -822,8 +822,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 通路標示預購，預計出貨日為 2026/12/16 - 2026/12/18。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
@@ -1220,15 +1220,15 @@
     "name": "LUMI 落地型鋼化玻璃電動升降桌 白色",
     "price": {
       "currency": "TWD",
-      "amount": 13491,
-      "converted": 13491,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。",
+      "amount": 12816,
+      "converted": 12816,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同LUMI 白色公開價NT$12,816，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCBEMA900GJUOI/000001_1691116279.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCBEM-A900GJUOI",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "電動升降",
       "鋼化玻璃桌面",
@@ -1259,16 +1259,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 13491,
+      "amount": 12816,
       "currency": "TWD",
-      "converted": 13491,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DQCBEM-A900GJUOI",
-      "sourceTitle": "Lowcast — Apexgaming LUMI 同PChome SKU價格記錄",
-      "evidenceSnippet": "2026-11-30 重查同SKU DQCBEM-A900GJUOI 的Lowcast價格記錄，69天期間最低NT$13,491，11/29日點同額。11/29原商品主區同SKU公開單件9折價NT$13,491、加入購物車可用、付款後預計11/30出貨；當日主商品prodDetail與API皆明示白色，API庫存5。",
-      "sourceKind": "price_history",
+      "converted": 12816,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQCBEM-A900GJUOI",
+      "sourceTitle": "Apexgaming LUMI 白色 原商品頁",
+      "evidenceSnippet": "2026-12-14 原商品主標題：LUMI 落地型 時尚鋼化玻璃版 電動升降桌；PChome DQCBEM-A900GJUOI 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 5；採公開價 NT$12,816。 以同號 API 白色品名及單一規格原頁確認版本。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-30",
-      "note": "採2026-11-29同型號白色新品的公開單件價，未計個人券、點數或卡回饋。Lowcast記錄期間69天；不宣稱全網或上市以來最低。原11/21版本缺口未回推，改用11/29具白色與交期存證的獨立日期。"
+      "checkedAt": "2026-12-14",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1322,8 +1322,8 @@
       "currency": "TWD",
       "amount": 13491,
       "converted": 13491,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 未能確認原頁所售型號與選定版本完全相符。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEDD8CA900FK2JV/000001_1663900736.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEDD8C-A900FK2JV",
@@ -1366,8 +1366,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：BigGo DEDD8C-A900FK2JV: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DEDD8C-A900FK2JV/product?p=1；BigGo Apexgaming LUMI 深色: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/Apexgaming%20LUMI%20%E6%B7%B1%E8%89%B2/product?p=1。"
+      "checkedAt": "2026-12-14",
+      "note": "2026-12-14 追蹤低點 NT$12,816，但原日主商品名稱與規格均未確認為深色版。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2115,8 +2115,8 @@
       "currency": "TWD",
       "amount": 5489,
       "converted": 5489,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/h61/386020263100446.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015",
@@ -2530,8 +2530,8 @@
       "currency": "TWD",
       "amount": 9980,
       "converted": 9980,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,980，購前請先確認供貨與實際金額。"
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjExNTM0L3Byb2R1Y3RzLzQyMjY0ODcyLzE2OTQ3NjcwMzRfYWI3ODRhMzVhZTY3YTNjZjcxOTQucG5nIl0sWyJwIiwidGh1bWIiLCI2MDB4NjAwIl1d.png?sha=2abcf9cc505bac65",
     "buyUrl": "https://www.momoshop.com.tw/product/12726316",
@@ -2636,9 +2636,9 @@
       "currency": "TWD",
       "amount": 31300,
       "converted": 31300,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 31,300，購前請先確認供貨與實際金額。"
     },
     "image": "https://i2.momoshop.com.tw/1776874802/goodsimg/0013/206/513/13206513_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/13206513",

@@ -313,8 +313,8 @@
       "currency": "TWD",
       "amount": 28000,
       "converted": 28000,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 本次無法確認 momo 的售價與供貨，保留先前參考價。購買前請核對商品規格、售價和配送條件。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 28,000，購前請先確認供貨與實際金額。"
     },
     "image": "https://i2.momoshop.com.tw/1783611612/goodsimg/0015/024/130/15024130_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/15024130",
@@ -649,8 +649,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-13",
-      "note": "2026-12-13 同SKU記錄最低NT$15,200；欠同額原日單件公開價與完整供貨條件，維持找不到可靠史低。"
+      "checkedAt": "2026-12-14",
+      "note": "2026-12-14 最低摘要 NT$15,200 缺同額日期點及原日可購條件。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2894,10 +2894,10 @@
     "name": "FB63M 精簡電子智慧門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 11514,
-      "converted": 11514,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同FB63M公開價NT$11,514，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。",
+      "amount": 14500,
+      "converted": 14500,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-14 PChome 同FB63M公開價NT$14,500，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I8ITU/000001_1753416985.jpg",
@@ -2994,8 +2994,8 @@
       "currency": "TWD",
       "amount": 16255,
       "converted": 16255,
-      "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-13 原頁為 FB70X 產品講習文章，未提供可直接下單的價格。 保留先前參考價 TWD 16,255，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-14 原頁為 FB70X 產品講習文章，未提供可直接下單的價格。 保留先前參考價 TWD 16,255，購前請先確認供貨與實際金額。"
     },
     "image": "https://firenews.com.tw/wp-content/uploads/2023/07/%E9%8A%80%E9%9B%A2%E5%AD%90%E6%8A%97%E8%8F%8CFB70X-1.jpg",
     "buyUrl": "https://www.fibrekey.com/tw/BlogDetail/7/FIBREF-B70X",
@@ -3089,11 +3089,11 @@
     "name": "FB90 築韻掌靜脈貓眼電子門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 31464,
-      "converted": 31464,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 42000,
+      "converted": 42000,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同FB90公開價NT$31,464，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
+      "note": "2026-12-14 PChome 同FB90公開價NT$42,000，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J43AP/000001_1764829802.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900J43AP",
@@ -3383,8 +3383,8 @@
       "currency": "TWD",
       "amount": 36800,
       "converted": 36800,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2QWO/000001_1782963114.jpg",
@@ -3579,8 +3579,8 @@
       "currency": "TWD",
       "amount": 8990,
       "converted": 8990,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE36A900EXHPC/000001_1776403865.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE36-A900EXHPC",

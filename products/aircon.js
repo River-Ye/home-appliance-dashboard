@@ -24,20 +24,20 @@
     "name": "HITACHI RAS-22NTB / RAC-22NP 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 33800,
-      "converted": 33800,
-      "confidence": "玉明電器 exact-pair 完整室內外機新品公開價 2026-08-14 可公開重現現價；型號與室內外機完整組合已核對",
+      "amount": 35999,
+      "converted": 35999,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "note": "2026-12-14 信源電器 RAS-22NTB 與 RAC-22NP 完整冷暖機組 35,999 元，含雙北標準安裝及 5 公尺銅管。"
     },
     "installation": {
       "status": "included_basic",
-      "note": "玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
+      "note": "信源電器雙北提供標準安裝，含 5 公尺銅管。樓梯搬運及外縣市配送另收費，超長配管、支架及其他施工先詢價。"
     },
     "image": "https://www.3uo.tw/wp-content/uploads/RAS-22NTB.png",
-    "buyUrl": "https://www.3uo.tw/ecommerce/RAS-22NTB/",
-    "buyLabel": "玉明電器 exact-pair 完整室內外機新品公開價（來源待確認）",
+    "buyUrl": "https://www.3cu.com.tw/products/ras22ntbrac22np",
+    "buyLabel": "信源電器（安裝限雙北）",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 RAS-22NTB；室外機 RAC-22NP",
@@ -52,7 +52,7 @@
       "冷媒：R32",
       "運轉音：查不到（公開 exact-model 規格未列完整室內／室外 dB）",
       "智慧功能：內建雲端智慧模組，可遠端控制",
-      "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
+      "安裝／配管：液管 2 分／氣管 3 分。信源電器雙北提供標準安裝，含 5 公尺銅管。樓梯搬運及外縣市配送另收費，超長配管、支架及其他施工先詢價。"
     ],
     "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 3 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
     "pros": [
@@ -402,12 +402,12 @@
     "name": "Panasonic CS-VX40FA2 / CU-UX40FHA2 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 44200,
-      "converted": 44200,
-      "confidence": "2026-10-24人工核對www.3uo.tw同型號同版本公開TWD 44200；未扣個人化券、信用卡或點數。",
+      "amount": 53700,
+      "converted": 53700,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-10-24原頁未登入公開價，含完整室內/室外機與基本安裝（銅管控制線5米內）、安全範圍舊機回收；追加施工另計，不採會員折扣。"
+      "note": "2026-12-14 玉明電器 CS-VX40FA2 / CU-UX40FHA2 完整機組公開售價 53,700 元，含基本安裝與 5 公尺內銅管及控制線，其他施工另計。下單前須確認供貨。"
     },
     "installation": {
       "status": "included_basic",
@@ -528,12 +528,12 @@
     "name": "Panasonic CS-VX50FA2 / CU-UX50FHA2 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 50100,
-      "converted": 50100,
-      "confidence": "2026-10-24人工核對www.3uo.tw同型號同版本公開TWD 50100；未扣個人化券、信用卡或點數。",
+      "amount": 60400,
+      "converted": 60400,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-10-24原頁未登入公開價，含完整室內/室外機與基本安裝（銅管控制線5米內）、安全範圍舊機回收；追加施工另計，不採會員折扣。"
+      "note": "2026-12-14 玉明電器 CS-VX50FA2 / CU-UX50FHA2 完整機組公開售價 60,400 元，含基本安裝與 5 公尺內銅管及控制線，其他施工另計。下單前須確認供貨。"
     },
     "installation": {
       "status": "included_basic",
@@ -654,12 +654,12 @@
     "name": "Panasonic CS-VX80FA2 / CU-UX80FHA2 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 78200,
-      "converted": 78200,
-      "confidence": "2026-10-24人工核對www.3uo.tw同型號同版本公開TWD 78200；未扣個人化券、信用卡或點數。",
+      "amount": 86700,
+      "converted": 86700,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-10-24原頁未登入公開價，含完整室內/室外機與基本安裝（銅管控制線5米內）、安全範圍舊機回收；追加施工另計，不採會員折扣。"
+      "note": "2026-12-14 玉明電器 CS-VX80FA2 / CU-UX80FHA2 完整機組公開售價 86,700 元，含基本安裝與 5 公尺內銅管及控制線，其他施工另計。下單前須確認供貨。"
     },
     "installation": {
       "status": "included_basic",
@@ -3035,10 +3035,10 @@
       "currency": "TWD",
       "amount": 21900,
       "converted": 21900,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -3161,10 +3161,10 @@
       "currency": "TWD",
       "amount": 52475,
       "converted": 52475,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -3287,10 +3287,10 @@
       "currency": "TWD",
       "amount": 59660,
       "converted": 59660,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-13 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "excluded",

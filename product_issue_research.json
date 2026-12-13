@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-13T00:00:00+08:00",
-    "total": 1307,
+    "checkedAt": "2026-12-14T00:00:00+08:00",
+    "total": 1309,
     "commonIssueProducts": 55,
-    "noCommonIssueProducts": 1252,
+    "noCommonIssueProducts": 1254,
     "pendingManualReview": 0,
     "commonIssues": 56,
     "searchUnavailable": 610,
@@ -62,9 +62,10 @@
       "2026-12-09 僅新增 ASUS PG259QWS Ace、ASUS XG259QWPG Ace 的獨立逐型號研究；既有1303筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "2026-12-12 僅新增 Whirlpool WDEV280STW 的獨立逐型號研究；既有1305筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "本輪另依供貨覆核同步DDL902-MFVP名稱，僅移除預購標示，原始人工研究日期與證據保留。",
-      "2026-12-13 僅新增 SHARP DW-UX22FT-W 的獨立逐型號研究；既有1306筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+      "2026-12-13 僅新增 SHARP DW-UX22FT-W 的獨立逐型號研究；既有1306筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
+      "2026-12-14 僅新增 3M FD-Y200L Plus、Logitech G304 X LIGHTSPEED 的獨立逐型號研究；既有1307筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
     ],
-    "researchedThisRun": 1
+    "researchedThisRun": 2
   },
   "results": [
     {
@@ -246199,6 +246200,670 @@
       ],
       "evidence": [],
       "rejectedCandidates": [],
+      "reports": []
+    },
+    {
+      "id": "dehumidifier-3m-fd-y200l-plus",
+      "category": "dehumidifier",
+      "brand": "3M",
+      "model": "FD-Y200L Plus",
+      "name": "淨呼吸 20L 雙效空氣清淨除濕機（珍珠白）",
+      "identity": {
+        "canonicalModel": "FD-Y200L Plus",
+        "lookupLabel": "3M FD-Y200L Plus",
+        "aliases": [
+          "3M FD-Y200L Plus",
+          "3M 淨呼吸 FD-Y200L Plus"
+        ],
+        "evidenceUrl": "https://www.costco.com.tw/mediapermalink/157136_pdf_01-260114"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "dehumidifier-3m-fd-y200l-plus",
+        "category": "dehumidifier",
+        "brand": "3M",
+        "model": "FD-Y200L Plus",
+        "name": "淨呼吸 20L 雙效空氣清淨除濕機（珍珠白）",
+        "status": "completed",
+        "reviewedAt": "2026-12-14",
+        "reviewBatch": "dehumidifier",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Reddit",
+          "Dcard"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"FD-Y200L Plus\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FD-Y200L%20Plus%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ],
+        "candidateDisposition": "以 FD-Y200L Plus 分站搜尋，Mobile01 另見 2019 年舊版 FD-Y200L 媒體評測，缺 Plus 後綴。PTT、Dcard 和 Reddit 未找到同款討論。Bing 分站結果混入非目標網站的無關內容。好市多 157136 顯示 14 則評分，未載入可供核對的逐人原文，不以星等推論。未取得兩站合計六位獨立使用者回報同一問題的證據。",
+        "representativeSources": [],
+        "candidateReviews": [],
+        "reviewerNote": "以 FD-Y200L Plus 分站搜尋，Mobile01 另見 2019 年舊版 FD-Y200L 媒體評測，缺 Plus 後綴。PTT、Dcard 和 Reddit 未找到同款討論。Bing 分站結果混入非目標網站的無關內容。好市多 157136 顯示 14 則評分，未載入可供核對的逐人原文，不以星等推論。未取得兩站合計六位獨立使用者回報同一問題的證據。",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate"
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-14",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"FD-Y200L Plus\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FD-Y200L%20Plus%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:32:09.055Z",
+          "rawResultCount": 10,
+          "note": "分站結果未見目標站的 Plus 版原文，無關網站不列為候選。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:32:09.259Z",
+          "rawResultCount": 7,
+          "note": "分站結果未見目標站的 Plus 版原文，無關網站不列為候選。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"FD-Y200L Plus\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FD-Y200L%20Plus%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:32:09.449Z",
+          "rawResultCount": 7,
+          "note": "分站結果未見目標站的 Plus 版原文，無關網站不列為候選。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"FD-Y200L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FD-Y200L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:32:09.584Z",
+          "rawResultCount": 10,
+          "note": "分站結果未見目標站的 Plus 版原文，無關網站不列為候選。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [],
+      "reports": []
+    },
+    {
+      "id": "mouse-logitech-g304-x-lightspeed",
+      "category": "mouse",
+      "brand": "Logitech",
+      "model": "G304 X LIGHTSPEED",
+      "name": "G304 X LIGHTSPEED 黑色 910-007884 輕量充電式電競滑鼠",
+      "identity": {
+        "canonicalModel": "G304 X LIGHTSPEED",
+        "lookupLabel": "Logitech G304 X LIGHTSPEED 台灣黑色 910-007884",
+        "aliases": [
+          "Logitech G304 X LIGHTSPEED",
+          "G304X LIGHTSPEED",
+          "910-007884"
+        ],
+        "evidenceUrl": "https://www.logitechg.com/zh-tw/shop/p/g304x-lightspeed-wireless-gaming-mouse.910-007884"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "mouse-logitech-g304-x-lightspeed",
+        "category": "mouse",
+        "brand": "Logitech",
+        "model": "G304 X LIGHTSPEED",
+        "name": "G304 X LIGHTSPEED 黑色 910-007884 輕量充電式電競滑鼠",
+        "status": "completed",
+        "reviewedAt": "2026-12-14",
+        "reviewBatch": "mouse",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Reddit",
+          "Dcard",
+          "PChome",
+          "iOPEN Mall"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"G304 X LIGHTSPEED\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22G304%20X%20LIGHTSPEED%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"G304 X LIGHTSPEED\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22G304%20X%20LIGHTSPEED%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"G304 X LIGHTSPEED\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22G304%20X%20LIGHTSPEED%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"G304 X LIGHTSPEED\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22G304%20X%20LIGHTSPEED%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"G304 X LIGHTSPEED\" \"910-007884\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22G304%20X%20LIGHTSPEED%22%20%22910-007884%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"G304 X LIGHTSPEED\" \"910-007884\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22G304%20X%20LIGHTSPEED%22%20%22910-007884%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"G304 X LIGHTSPEED\" \"910-007884\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22G304%20X%20LIGHTSPEED%22%20%22910-007884%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"G304 X LIGHTSPEED\" \"910-007884\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22G304%20X%20LIGHTSPEED%22%20%22910-007884%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ],
+        "candidateDisposition": "G304 X LIGHTSPEED 台灣黑色 910-007884 已核對 PTT、Reddit 原文及兩個通路的可見評價。境外購買者有誤連點及漏點個案，但未核實台灣料號。舊 G304、G305、SUPERLIGHT 和中國先行版的討論不互用。Bing 四站的限定查詢只傳回通路或原廠頁，另用網頁搜尋開啟原文；可見資料未達跨兩站六位可辨識使用者回報同一問題的門檻。",
+        "representativeSources": [
+          {
+            "platform": "PTT",
+            "title": "[滑鼠] 時隔八年的改款：羅技 G304 X",
+            "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1768745129.A.914.html"
+          },
+          {
+            "platform": "Reddit",
+            "title": "Logitech G304 X LIGHTSPEED vs G304 X SUPERLIGHT",
+            "url": "https://www.reddit.com/r/LogitechG/comments/1x5zqa2/logitech_g304_x_lightspeed_vs_g304_x_superlight/"
+          },
+          {
+            "platform": "Reddit",
+            "title": "logitech g304x",
+            "url": "https://www.reddit.com/r/MouseReview/comments/1pulfpp/logitech_g304x/"
+          },
+          {
+            "platform": "Reddit",
+            "title": "All Roads Lead to G304",
+            "url": "https://www.reddit.com/r/MouseReview/comments/1syvq2g/all_roads_lead_to_g304/"
+          },
+          {
+            "platform": "Reddit",
+            "title": "Finally i have a sweet setup",
+            "url": "https://www.reddit.com/r/LogitechG/comments/1urf4yg/finally_i_have_a_sweet_setup/"
+          },
+          {
+            "platform": "PChome",
+            "title": "Logitech G 羅技 G304 X LIGHTSPEED 無線遊戲滑鼠 - PChome 24h購物",
+            "url": "https://24h.pchome.com.tw/prod/DSARBJ-A900KGCKA"
+          },
+          {
+            "platform": "iOPEN Mall",
+            "title": "G304 X LIGHTSPEED 無線遊戲滑鼠 - 羅技 Logitech 官方旗艦館 - iOPEN Mall",
+            "url": "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405319039571"
+          }
+        ],
+        "candidateReviews": [
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1768745129.A.914.html",
+            "title": "[滑鼠] 時隔八年的改款：羅技 G304 X",
+            "exactModel": false,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "parislove3"
+            ],
+            "locator": "主文中國官網連結及規格比較後的說明",
+            "sourceExcerpt": "parislove3 引中國官方頁與開箱資料討論滾輪、微動和電池，當時尚無台灣販售資訊。",
+            "specificReason": "文中針對中國先行版的設計評論，沒有足以識別台灣黑色 910-007884 使用後故障的證據。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-14",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/LogitechG/comments/1x5zqa2/logitech_g304_x_lightspeed_vs_g304_x_superlight/",
+            "title": "Logitech G304 X LIGHTSPEED vs G304 X SUPERLIGHT",
+            "exactModel": false,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "bloddycorpse",
+              "PipsiSpite",
+              "power1x1"
+            ],
+            "locator": "主貼及 PipsiSpite 與 power1x1 的回覆",
+            "sourceExcerpt": "原作者要汰換已連點的 G Pro X SUPERLIGHT，回覆另談 G305 和可換電池的舊 G304。",
+            "specificReason": "這是新款二選一的詢問，實際連點的是其他型號。泛稱按鍵可能故障的推測不計為本型使用者回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-14",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/MouseReview/comments/1pulfpp/logitech_g304x/",
+            "title": "logitech g304x",
+            "exactModel": false,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "EmilMR",
+              "lo0u"
+            ],
+            "locator": "EmilMR 提及 57 克的留言串",
+            "sourceExcerpt": "EmilMR 討論 57 克版本的微動設計，lo0u 描述的是自己的舊 G305 發生連點。",
+            "specificReason": "回覆沒有台灣料號，其他型號的使用經驗和對新微動的預期分開處理，均不列入本款統計。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-14",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/MouseReview/comments/1syvq2g/all_roads_lead_to_g304/",
+            "title": "All Roads Lead to G304",
+            "exactModel": false,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "Legirion",
+              "Gloomy_Dare2716"
+            ],
+            "locator": "原貼及 Legirion 詢問 G304 X 的回覆串",
+            "sourceExcerpt": "主文敘述舊 G304 數年後連點，留言比較 X 版重量和感應器。",
+            "specificReason": "留言只是詢問改版差異，連點回報所指為第一代滑鼠，沒有黑色充電款使用後故障證據。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-14",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/LogitechG/comments/1urf4yg/finally_i_have_a_sweet_setup/",
+            "title": "Finally i have a sweet setup",
+            "exactModel": false,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "jmapagchema"
+            ],
+            "locator": "jmapagchema 提到 AliExpress 購入及改用 G305X 的回覆",
+            "sourceExcerpt": "同一作者提到 G304X LIGHTSPEED 從 AliExpress 購入後有誤連點和漏點，另稱 G305X 使用正常。",
+            "specificReason": "有一位原作者描述實際問題，但無黑色 910-007884 或台灣版本證明。同作者多次發言不重複計人，也不推成在台版災情。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-14",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DSARBJ-A900KGCKA",
+            "title": "Logitech G 羅技 G304 X LIGHTSPEED 無線遊戲滑鼠 - PChome 24h購物",
+            "exactModel": true,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "柯**",
+              "張**",
+              "陳**"
+            ],
+            "locator": "商品評價，預設排序可見 3 則，規格標籤為黑或白",
+            "sourceExcerpt": "黑色款柯** 肯定續航，提到缺少連點功能，張** 未見故障文字。白色款陳** 談重心變化。",
+            "specificReason": "缺少連點功能與按一次卻觸發兩次是不同現象。評價顯示名稱經遮罩，無法可靠去重，未檢閱其他分頁，白色款另排除。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-14",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "iOPEN Mall",
+            "url": "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405319039571",
+            "title": "G304 X LIGHTSPEED 無線遊戲滑鼠 - 羅技 Logitech 官方旗艦館 - iOPEN Mall",
+            "exactModel": true,
+            "independentAuthors": 0,
+            "reviewedAuthors": [],
+            "locator": "原始貨號 910-007884，商品評價分頁",
+            "sourceExcerpt": "羅技官方旗艦館列 910-007884，商品評價區顯示 0 則。",
+            "specificReason": "沒有可核對的消費者原文或作者。商店整體評分不代表本款評價，不能納入故障人數。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-14",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "reviewerNote": "G304 X LIGHTSPEED 台灣黑色 910-007884 已核對 PTT、Reddit 原文及兩個通路的可見評價。境外購買者有誤連點及漏點個案，但未核實台灣料號。舊 G304、G305、SUPERLIGHT 和中國先行版的討論不互用。Bing 四站的限定查詢只傳回通路或原廠頁，另用網頁搜尋開啟原文；可見資料未達跨兩站六位可辨識使用者回報同一問題的門檻。",
+        "attestation": "manual_original_pages_reviewed"
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-14",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"G304 X LIGHTSPEED\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22G304%20X%20LIGHTSPEED%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"G304 X LIGHTSPEED\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22G304%20X%20LIGHTSPEED%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"G304 X LIGHTSPEED\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22G304%20X%20LIGHTSPEED%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"G304 X LIGHTSPEED\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22G304%20X%20LIGHTSPEED%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"G304 X LIGHTSPEED\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22G304%20X%20LIGHTSPEED%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:38:43.023Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 結果均不屬指定原站。另以相同型號網頁搜尋及通路評價取得的原文，逐頁判讀結果詳 candidateReviews。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"G304 X LIGHTSPEED\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22G304%20X%20LIGHTSPEED%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:38:43.153Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 結果均不屬指定原站。另以相同型號網頁搜尋及通路評價取得的原文，逐頁判讀結果詳 candidateReviews。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"G304 X LIGHTSPEED\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22G304%20X%20LIGHTSPEED%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:38:43.264Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 結果均不屬指定原站。另以相同型號網頁搜尋及通路評價取得的原文，逐頁判讀結果詳 candidateReviews。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"G304 X LIGHTSPEED\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22G304%20X%20LIGHTSPEED%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:38:43.392Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 結果均不屬指定原站。另以相同型號網頁搜尋及通路評價取得的原文，逐頁判讀結果詳 candidateReviews。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"G304 X LIGHTSPEED\" \"910-007884\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22G304%20X%20LIGHTSPEED%22%20%22910-007884%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:41:55.635Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 結果均不屬指定原站。另以相同型號網頁搜尋及通路評價取得的原文，逐頁判讀結果詳 candidateReviews。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"G304 X LIGHTSPEED\" \"910-007884\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22G304%20X%20LIGHTSPEED%22%20%22910-007884%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:41:55.769Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 結果均不屬指定原站。另以相同型號網頁搜尋及通路評價取得的原文，逐頁判讀結果詳 candidateReviews。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"G304 X LIGHTSPEED\" \"910-007884\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22G304%20X%20LIGHTSPEED%22%20%22910-007884%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:41:55.878Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 結果均不屬指定原站。另以相同型號網頁搜尋及通路評價取得的原文，逐頁判讀結果詳 candidateReviews。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"G304 X LIGHTSPEED\" \"910-007884\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22G304%20X%20LIGHTSPEED%22%20%22910-007884%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-13T23:41:55.989Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 結果均不屬指定原站。另以相同型號網頁搜尋及通路評價取得的原文，逐頁判讀結果詳 candidateReviews。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1768745129.A.914.html",
+          "title": "[滑鼠] 時隔八年的改款：羅技 G304 X",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "parislove3"
+          ],
+          "locator": "主文中國官網連結及規格比較後的說明",
+          "sourceExcerpt": "parislove3 引中國官方頁與開箱資料討論滾輪、微動和電池，當時尚無台灣販售資訊。",
+          "specificReason": "文中針對中國先行版的設計評論，沒有足以識別台灣黑色 910-007884 使用後故障的證據。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-14",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "文中針對中國先行版的設計評論，沒有足以識別台灣黑色 910-007884 使用後故障的證據。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/LogitechG/comments/1x5zqa2/logitech_g304_x_lightspeed_vs_g304_x_superlight/",
+          "title": "Logitech G304 X LIGHTSPEED vs G304 X SUPERLIGHT",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "bloddycorpse",
+            "PipsiSpite",
+            "power1x1"
+          ],
+          "locator": "主貼及 PipsiSpite 與 power1x1 的回覆",
+          "sourceExcerpt": "原作者要汰換已連點的 G Pro X SUPERLIGHT，回覆另談 G305 和可換電池的舊 G304。",
+          "specificReason": "這是新款二選一的詢問，實際連點的是其他型號。泛稱按鍵可能故障的推測不計為本型使用者回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-14",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "這是新款二選一的詢問，實際連點的是其他型號。泛稱按鍵可能故障的推測不計為本型使用者回報。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1pulfpp/logitech_g304x/",
+          "title": "logitech g304x",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "EmilMR",
+            "lo0u"
+          ],
+          "locator": "EmilMR 提及 57 克的留言串",
+          "sourceExcerpt": "EmilMR 討論 57 克版本的微動設計，lo0u 描述的是自己的舊 G305 發生連點。",
+          "specificReason": "回覆沒有台灣料號，其他型號的使用經驗和對新微動的預期分開處理，均不列入本款統計。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-14",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "回覆沒有台灣料號，其他型號的使用經驗和對新微動的預期分開處理，均不列入本款統計。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MouseReview/comments/1syvq2g/all_roads_lead_to_g304/",
+          "title": "All Roads Lead to G304",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Legirion",
+            "Gloomy_Dare2716"
+          ],
+          "locator": "原貼及 Legirion 詢問 G304 X 的回覆串",
+          "sourceExcerpt": "主文敘述舊 G304 數年後連點，留言比較 X 版重量和感應器。",
+          "specificReason": "留言只是詢問改版差異，連點回報所指為第一代滑鼠，沒有黑色充電款使用後故障證據。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-14",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "留言只是詢問改版差異，連點回報所指為第一代滑鼠，沒有黑色充電款使用後故障證據。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/LogitechG/comments/1urf4yg/finally_i_have_a_sweet_setup/",
+          "title": "Finally i have a sweet setup",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "jmapagchema"
+          ],
+          "locator": "jmapagchema 提到 AliExpress 購入及改用 G305X 的回覆",
+          "sourceExcerpt": "同一作者提到 G304X LIGHTSPEED 從 AliExpress 購入後有誤連點和漏點，另稱 G305X 使用正常。",
+          "specificReason": "有一位原作者描述實際問題，但無黑色 910-007884 或台灣版本證明。同作者多次發言不重複計人，也不推成在台版災情。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-14",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "有一位原作者描述實際問題，但無黑色 910-007884 或台灣版本證明。同作者多次發言不重複計人，也不推成在台版災情。"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DSARBJ-A900KGCKA",
+          "title": "Logitech G 羅技 G304 X LIGHTSPEED 無線遊戲滑鼠 - PChome 24h購物",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "柯**",
+            "張**",
+            "陳**"
+          ],
+          "locator": "商品評價，預設排序可見 3 則，規格標籤為黑或白",
+          "sourceExcerpt": "黑色款柯** 肯定續航，提到缺少連點功能，張** 未見故障文字。白色款陳** 談重心變化。",
+          "specificReason": "缺少連點功能與按一次卻觸發兩次是不同現象。評價顯示名稱經遮罩，無法可靠去重，未檢閱其他分頁，白色款另排除。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-14",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "缺少連點功能與按一次卻觸發兩次是不同現象。評價顯示名稱經遮罩，無法可靠去重，未檢閱其他分頁，白色款另排除。"
+        },
+        {
+          "platform": "iOPEN Mall",
+          "url": "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405319039571",
+          "title": "G304 X LIGHTSPEED 無線遊戲滑鼠 - 羅技 Logitech 官方旗艦館 - iOPEN Mall",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "原始貨號 910-007884，商品評價分頁",
+          "sourceExcerpt": "羅技官方旗艦館列 910-007884，商品評價區顯示 0 則。",
+          "specificReason": "沒有可核對的消費者原文或作者。商店整體評分不代表本款評價，不能納入故障人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-14",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "沒有可核對的消費者原文或作者。商店整體評分不代表本款評價，不能納入故障人數。"
+        }
+      ],
       "reports": []
     }
   ]

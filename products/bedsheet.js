@@ -1079,15 +1079,17 @@
 
   {
     const product = products.find(({ id }) => id === "bedsheet-hola-014366794");
-    Object.assign(product.price, {
-      "currency": "TWD",
-      "amount": 3042,
-      "converted": 3042,
-      "basis": "retailer_current",
-      "confidence": "2026-11-04 Chrome人工核對同SKU完整尺寸／顏色版本公開主價與購買CTA。",
-      "note": "2026-11-04 Chrome核商品014366794，雙人暮灰亞麻床包主價3042元（原3380），加入購物車與立即購買可用；不扣新會員200券。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 3380,
+        "converted": 3380,
+        "basis": "retailer_current",
+        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-14 HOLA 查莉100%亞麻床包雙人 暮灰（014366794）單件售價 3,380 元。未另扣滿額優惠或個人折價券。"
+      },
+      "buyLabel": "HOLA 官方（雙人暮灰）"
     });
-    product.buyLabel = "HOLA 官方（雙人暮灰）";
   }
 
   {
@@ -1368,8 +1370,8 @@
         "amount": 899,
         "converted": 899,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
-        "note": "2026-12-13 宜得利台灣商城顯示找不到商品，無法確認貨號 7518868 雙人白色款供貨。 保留先前參考價 TWD 899，購前請先確認供貨與實際金額。"
+        "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-14 宜得利台灣商城顯示找不到商品，無法確認貨號 7518868 雙人白色款供貨。 保留先前參考價 TWD 899，購前請先確認供貨與實際金額。"
       },
       "buyLabel": "NITORI 宜得利台灣官方商城（當日價格／供貨待確認）"
     });
@@ -1398,8 +1400,8 @@
         "amount": 719,
         "converted": 719,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
-        "note": "2026-12-13 宜得利台灣原頁找不到貨號 2115100006703，無法確認該尺寸與顏色的床包供貨。 保留先前參考價 TWD 719，購前請先確認供貨與實際金額。"
+        "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-14 宜得利台灣原頁找不到貨號 2115100006703，無法確認該尺寸與顏色的床包供貨。 保留先前參考價 TWD 719，購前請先確認供貨與實際金額。"
       },
       "buyLabel": "宜得利台灣（原品項待確認）"
     });
@@ -1413,10 +1415,38 @@
         "amount": 599,
         "converted": 599,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 同版本購買條件待確認，保留先前參考價",
-        "note": "2026-12-13 宜得利台灣原頁找不到貨號 2115100053264，無法確認該尺寸與顏色的床包供貨。 保留先前參考價 TWD 599，購前請先確認供貨與實際金額。"
+        "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-14 宜得利台灣原頁找不到貨號 2115100053264，無法確認該尺寸與顏色的床包供貨。 保留先前參考價 TWD 599，購前請先確認供貨與實際金額。"
       },
       "buyLabel": "宜得利台灣（原品項待確認）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "bedsheet-nitori-2115100119403");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 799,
+        "converted": 799,
+        "basis": "retailer_current",
+        "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）",
+      "historicalLow": {
+        "status": "not_found",
+        "amount": null,
+        "currency": "TWD",
+        "converted": null,
+        "sourceUrl": "",
+        "sourceTitle": "",
+        "evidenceSnippet": "",
+        "sourceKind": "not_found",
+        "confidence": "not_found",
+        "checkedAt": "2026-12-14",
+        "note": "2026-12-14 11/24 圖表與原商品單件價均為 NT$719，但原頁為預購，出貨日 12/01 至 12/03，不作現貨史低。"
+      }
     });
   }
 

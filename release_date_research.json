@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-13T00:00:00+08:00",
-    "total": 1307,
-    "researchedThisRun": 1,
-    "found": 381,
-    "missing": 926,
+    "checkedAt": "2026-12-14T00:00:00+08:00",
+    "total": 1309,
+    "researchedThisRun": 2,
+    "found": 382,
+    "missing": 927,
     "byConfidence": {
       "official": 192,
-      "not_found": 923,
+      "not_found": 924,
       "retailer_explicit": 26,
       "credible_article": 52,
-      "high": 87,
+      "high": 88,
       "medium": 24,
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-13 僅新增 SHARP DW-UX22FT-W 的獨立逐型號研究；既有1306筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-14 僅新增 3M FD-Y200L Plus、Logitech G304 X LIGHTSPEED 的獨立逐型號研究；既有1307筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -40372,6 +40372,83 @@
           "url": "https://www.myfeel-tw.com/projects/DW-UX22FT",
           "title": "MYFEEL 乾淨方 MAX 專案",
           "outcome": "不以募資期間或頁面年份推算。"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-3m-fd-y200l-plus",
+      "category": "dehumidifier",
+      "brand": "3M",
+      "model": "FD-Y200L Plus",
+      "name": "淨呼吸 20L 雙效空氣清淨除濕機（珍珠白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.costco.com.tw/mediapermalink/157136_pdf_01-260114",
+      "sourceTitle": "3M 雙效空氣清淨除濕機 FD-Y200L Plus 產品使用說明書",
+      "evidenceSnippet": "手冊封面與第 18 頁規格表均明列 Plus，未列發售日期。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-14",
+      "reason": "未找到台灣正式發售公告，文件日期與價格追蹤起點都不能證明上市日。",
+      "query": "\"FD-Y200L Plus\" 上市 產品手冊 3M 台灣 官方 20L 新版",
+      "auditQueries": [
+        "\"FD-Y200L Plus\" 上市 產品手冊 3M 台灣 官方 20L 新版",
+        "\"FD-Y200L Plus\" 台灣 3M site:3m.com.tw 除濕機"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://www.costco.com.tw/mediapermalink/157136_pdf_01-260114",
+          "title": "3M FD-Y200L Plus 產品使用說明書",
+          "outcome": "封面與規格頁未列上市日期。"
+        },
+        {
+          "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/3M-Filtrete-20-L-Air-Purifier-Dehumidifier-FD-Y200L-Plus/p/157136",
+          "title": "3M 淨呼吸 20公升雙效空氣清淨除濕機 FD-Y200L Plus",
+          "outcome": "原商品頁可確認現售，未列正式發售日期。"
+        }
+      ]
+    },
+    {
+      "id": "mouse-logitech-g304-x-lightspeed",
+      "category": "mouse",
+      "brand": "Logitech",
+      "model": "G304 X LIGHTSPEED",
+      "name": "G304 X LIGHTSPEED 黑色 910-007884 輕量充電式電競滑鼠",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-09-24",
+      "sourceUrl": "https://game.udn.com/game/story/122089/9773681",
+      "sourceTitle": "Logitech G十周年推出14款新品！PRO X3 SUPERSTRIKE 粉、黑新色登場 | 新聞資訊 | udn遊戲角落",
+      "evidenceSnippet": "聯合新聞網報導 Logitech G PLAY 2026，明示 CORE 系列 9 月 24 日在台正式上市，逐款列出 57 克、HERO 25K 的 G304 X LIGHTSPEED，另列 SUPERLIGHT 紫色。",
+      "confidence": "high",
+      "sourceKind": "media_launch",
+      "reason": "採台灣媒體內文明示開賣日。另以台灣官方黑色料號、第二篇發表報導及 PChome 新品標示比對，排除中國先行版本與 59 克 SUPERLIGHT。",
+      "query": "\"G304 X LIGHTSPEED\" \"上市\" 台灣 57g 羅技 2026 910-007884",
+      "auditQueries": [
+        "\"G304 X LIGHTSPEED\" \"上市\" 台灣 57g 羅技 2026 910-007884",
+        "\"G304 X\" \"WirForce\" 羅技 14款 G304 X LIGHTSPEED 9 月 24 日 上市 57g 1,590 2026 9 月"
+      ],
+      "checkedAt": "2026-12-14",
+      "auditDisposition": "confirmed",
+      "checkedSources": [
+        {
+          "url": "https://www.logitechg.com/zh-tw/shop/p/g304x-lightspeed-wireless-gaming-mouse.910-007884",
+          "title": "Logitech G 台灣 G304 X LIGHTSPEED 黑色 910-007884 規格與相容性",
+          "outcome": "確認台灣黑色 910-007884 的 HERO 25K 感應器及 57 克本體。"
+        },
+        {
+          "url": "https://game.udn.com/game/story/122089/9773681",
+          "title": "Logitech G十周年推出14款新品！PRO X3 SUPERSTRIKE 粉、黑新色登場 | 新聞資訊 | udn遊戲角落",
+          "outcome": "明列 2026 系列上市日及本型。"
+        },
+        {
+          "url": "https://news.para-daily.com/2026/09/24/logitech-g-play-2026-wirforce-0924/",
+          "title": "Logitech G PLAY 2026 火力全開！14 款重磅新品打造全方位制勝裝備 PRO、CORE 系列強勢擴編 從滑鼠、鍵盤到耳機全面升級 - Paradaily - 遊戲｜動漫｜3C科技",
+          "outcome": "2026 系列 9 月 24 日登場，列有 57 克的 LIGHTSPEED。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DSARBJ-A900KGCKA",
+          "title": "Logitech G 羅技 G304 X LIGHTSPEED 無線遊戲滑鼠 - PChome 24h購物",
+          "outcome": "9/24 新品上市，無單獨年份，僅交叉核對。"
         }
       ]
     }

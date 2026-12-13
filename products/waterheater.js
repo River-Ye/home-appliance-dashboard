@@ -133,20 +133,20 @@
     "name": "Rinnai RUA-UC1628WF 瓦斯瞬熱式（屋內強制排氣）",
     "price": {
       "currency": "TWD",
-      "amount": 33760,
-      "converted": 33760,
-      "confidence": "2026-12-13 台灣林內官方先前建議售價，供貨待確認",
-      "basis": "official_suggested",
+      "amount": 28600,
+      "converted": 28600,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-13 台灣林內官方規格頁無法開啟。33,760 元為先前建議售價，實際售價與供貨請向通路確認。"
+      "note": "2026-12-14 高雄永興照明同款 RUA-UC1628WF 新品，桶裝瓦斯與天然瓦斯選項均顯示有庫存，單台 28,600 元。全聯較低的活動價未明示可選瓦斯別，未採用。"
     },
     "installation": {
-      "status": "excluded",
-      "note": "定價未含現場耗材；先確認排氣孔、管長與瓦斯別"
+      "status": "not_stated",
+      "note": "通路提供宅配和到府安裝選項，未明示報價是否含基本安裝。請先核對瓦斯別、排氣施工、耗材及加價範圍。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAL48A900HJKFZ/000001_1717664058.jpg",
-    "buyUrl": "https://www.rinnai.com.tw/Product/V3/395",
-    "buyLabel": "台灣林內官方產品頁（來源待確認）",
+    "buyUrl": "https://www.168-lighting.com/products/uc1628",
+    "buyLabel": "高雄永興照明（請選瓦斯別）",
     "specs": [
       "類型：瓦斯瞬熱式（屋內強制排氣）",
       "能源／氣源：LPG／NG，購買時須選定氣源",
@@ -159,7 +159,7 @@
       "排氣／給排水：FE 強制排氣；下置式馬達",
       "安全裝置：熄火、過熱、空燒與連續使用 60 分鐘自動停止",
       "溫控／操作：35–60°C 數位恆溫；可外接浴室／廚房遙控器",
-      "安裝／加價：定價未含現場耗材；先確認排氣孔、管長與瓦斯別"
+      "安裝／加價：基本安裝及耗材是否含在售價內須另詢，先確認排氣孔、管長與瓦斯別"
     ],
     "description": "台灣住宅瓦斯瞬熱機；氣源、安裝位置與排氣方式必須在下單前逐項核對。 本表價格採公開新品價或 exact-model 官方建議售價，實際施工總價仍以現場報價為準。",
     "pros": [
@@ -2781,10 +2781,10 @@
       "currency": "TWD",
       "amount": 12800,
       "converted": 12800,
-      "confidence": "2026-12-13 原廠建議售價，供貨待確認",
+      "confidence": "2026-12-14 原廠建議售價，供貨待確認",
       "basis": "official_suggested",
       "scope": "single_unit",
-      "note": "2026-12-13 海爾台灣 15 加侖款標示 12,800 元為建議售價，通路現價與供貨另詢。"
+      "note": "2026-12-14 海爾台灣 15 加侖款標示 12,800 元為建議售價，通路現價與供貨另詢。"
     },
     "installation": {
       "status": "excluded",
@@ -3702,10 +3702,10 @@
       "currency": "TWD",
       "amount": 58294,
       "converted": 58294,
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-13 此賣場已停止販售，原廠未確認停產。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-14 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -4501,12 +4501,12 @@
     "name": "A.O. Smith CAHP-1.5DT-80 一體式空氣源熱泵熱水器",
     "price": {
       "currency": "TWD",
-      "amount": 151800,
-      "converted": 151800,
-      "confidence": "2026-11-17 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 134364,
+      "converted": 134364,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "台灣總代理原頁同型整機現售 NT$151,800，購買控制可用；基本安裝另計 NT$8,300，吊運、搬運及追加材料另計，交期須問通路。"
+      "note": "2026-12-14 A.O. Smith 台灣官網 CAHP-1.5DT-80 熱泵整機折後價 134,364 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。"
     },
     "installation": {
       "status": "excluded",
@@ -4616,12 +4616,12 @@
     "name": "A.O. Smith CAHP-1.5DT-120 一體式空氣源熱泵熱水器",
     "price": {
       "currency": "TWD",
-      "amount": 162800,
-      "converted": 162800,
-      "confidence": "2026-11-17 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 144364,
+      "converted": 144364,
+      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "台灣總代理原頁同型整機現售 NT$162,800，購買控制可用；基本安裝另計 NT$8,300，吊運、搬運及追加材料另計，交期須問通路。"
+      "note": "2026-12-14 A.O. Smith 台灣官網 CAHP-1.5DT-120 熱泵整機折後價 144,364 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。"
     },
     "installation": {
       "status": "excluded",
@@ -5195,8 +5195,8 @@
       "converted": 18990,
       "basis": "retailer_current",
       "scope": "single_unit",
-      "confidence": "2026-12-13 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-13 無法確認本款的公開單件價格與供貨狀態。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-14 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "included_basic",
