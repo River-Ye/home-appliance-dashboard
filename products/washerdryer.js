@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 20,900，購前請先確認供貨與實際金額。",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 20,900，購前請先確認供貨與實際金額。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -333,11 +333,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/16E678AC30-SP-17622644.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 11111,
-      "converted": 11111,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 12490,
+      "converted": 12490,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同WEHC10BBS公開價NT$12,490，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -547,9 +547,9 @@
       "currency": "TWD",
       "amount": 41328,
       "converted": 41328,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -651,11 +651,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/88F364AB6B-SP-11096810.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 28312,
-      "converted": 28312,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 31900,
+      "converted": 31900,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同WD-S13VDW公開價NT$28,312，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同WD-S13VDW公開價NT$31,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -759,9 +759,9 @@
       "currency": "TWD",
       "amount": 43900,
       "converted": 43900,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -865,9 +865,9 @@
       "currency": "TWD",
       "amount": 34022,
       "converted": 34022,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 34,022，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 34,022，購前請先確認供貨與實際金額。"
     },
     "channel": "tw",
     "buyLabel": "momo購物（價格與供貨待確認）",
@@ -969,10 +969,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/953C366DCA-SP-17994282.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 46112,
-      "converted": 46112,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 PChome 同WD-S18NDB公開價NT$46,112，未另扣個人券、點數與信用卡回饋。",
+      "amount": 47900,
+      "converted": 47900,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 PChome 同WD-S18NDB公開價NT$47,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1077,8 +1077,8 @@
       "currency": "TWD",
       "amount": 24900,
       "converted": 24900,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 24,900，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 24,900，購前請先確認供貨與實際金額。"
     },
     "channel": "tw",
     "buyLabel": "momo（價格與供貨待確認）",
@@ -1182,8 +1182,8 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1287,9 +1287,9 @@
       "currency": "TWD",
       "amount": 21912,
       "converted": 21912,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T08:59:59+08:00。"
+      "note": "2026-12-15 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T08:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -1715,8 +1715,8 @@
       "currency": "TWD",
       "amount": 17970,
       "converted": 17970,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,970，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,970，購前請先確認供貨與實際金額。"
     },
     "channel": "tw",
     "buyLabel": "momo（價格與供貨待確認）",
@@ -1820,8 +1820,8 @@
       "currency": "TWD",
       "amount": 19560,
       "converted": 19560,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 19,560，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 19,560，購前請先確認供貨與實際金額。"
     },
     "channel": "tw",
     "buyLabel": "momo購物（價格與供貨待確認）",
@@ -1925,9 +1925,9 @@
       "currency": "TWD",
       "amount": 15888,
       "converted": 15888,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 15,888，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 15,888，購前請先確認供貨與實際金額。"
     },
     "channel": "tw",
     "buyLabel": "momo購物（價格與供貨待確認）",
@@ -2330,10 +2330,10 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900KAQP8/000007_1794412889.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 79112,
-      "converted": 79112,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 PChome 同WD-S1818PB公開價NT$79,112，未另扣個人券、點數與信用卡回饋。",
+      "amount": 82900,
+      "converted": 82900,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 PChome 同WD-S1818PB公開價NT$82,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2442,11 +2442,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPAI1LA900IXKBU/000007_1752484626.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 88112,
-      "converted": 88112,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "amount": 92900,
+      "converted": 92900,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 PChome 同WD-S2220B公開價NT$88,112，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-15 PChome 同WD-S2220B公開價NT$92,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -2655,8 +2655,8 @@
       "currency": "TWD",
       "amount": 39512,
       "converted": 39512,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 PChome 同NA-SD10TB公開價NT$39,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T08:59:59+08:00。",
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 PChome 同NA-SD10TB公開價NT$39,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2762,9 +2762,9 @@
       "currency": "TWD",
       "amount": 85111,
       "converted": 85111,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 85,111，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 85,111，購前請先確認供貨與實際金額。"
     },
     "channel": "tw",
     "buyLabel": "LG 台灣官方（價格與供貨待確認）",
@@ -2869,11 +2869,11 @@
     "name": "17公斤 Heat Pump 智慧聯網洗脫烘（夜幕黑）",
     "price": {
       "currency": "TWD",
-      "amount": 58432,
-      "converted": 58432,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "amount": 59760,
+      "converted": 59760,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 PChome 同NA-V170RPH-K公開價NT$58,432，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T08:59:59+08:00。"
+      "note": "2026-12-15 PChome 同NA-V170RPH-K公開價NT$59,760，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_2041/036/699/ECP0204103669957_1_20458150.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAIER-A900KLOGO",
@@ -3164,11 +3164,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 64201,
-      "converted": 64201,
+      "amount": 67860,
+      "converted": 67860,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 myfone 左開式 NA-LX128EL 含基本安裝與舊機回收，公開網路限定價 64,201 元，未扣登錄贈品或信用卡回饋。"
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 myfone 左開式 NA-LX128EL 含基本安裝與舊機回收，公開網路限定價 67,860 元，未扣結帳折扣、登錄贈品或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3278,8 +3278,8 @@
       "amount": 34900,
       "converted": 34900,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 PChome 同EWW1143R7WC公開價NT$34,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3287,7 +3287,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBH1RA900IQMPQ/000001_1746415086.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH1R-A900IQMPQ",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "類型：獨立式滾筒洗脫烘；左開門",
       "洗/乾容量：11kg / 7kg",
@@ -3864,8 +3864,8 @@
       "amount": 64210,
       "converted": 64210,
       "basis": "retailer_current",
-      "confidence": "商品主頁、主價、下單按鈕與同一右開 SKU 結構化 InStock 一致。",
-      "note": "2026-11-18 樂天市場家電生活館右開整機公開 NT$64,210，含基本安裝和舊機回收。配送處理及最終運費依通路顯示。未扣樂天點數、信用卡回饋、個人折券或贈品。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 樂天商品頁僅顯示安全驗證，無法核實同款售價與供貨。 保留先前參考價 TWD 64,210，購前請先確認供貨與實際金額。"
     },
     "buyUrl": "https://www.rakuten.com.tw/shop/dianqilife/product/fu0uxriv4/",
     "buyLabel": "樂天市場 家電生活館",

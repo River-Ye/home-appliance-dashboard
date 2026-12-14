@@ -2781,10 +2781,10 @@
       "currency": "TWD",
       "amount": 12800,
       "converted": 12800,
-      "confidence": "2026-12-14 原廠建議售價，供貨待確認",
+      "confidence": "2026-12-15 原廠建議售價，供貨待確認",
       "basis": "official_suggested",
       "scope": "single_unit",
-      "note": "2026-12-14 海爾台灣 15 加侖款標示 12,800 元為建議售價，通路現價與供貨另詢。"
+      "note": "2026-12-15 海爾台灣 15 加侖款標示 12,800 元為建議售價，通路現價與供貨另詢。"
     },
     "installation": {
       "status": "excluded",
@@ -3588,9 +3588,10 @@
       "currency": "TWD",
       "amount": 71250,
       "converted": 71250,
-      "confidence": "Rakuten 樂天市場 KW廚房世界 HMT-010200 exact-model 新品公開價 2026-08-14 exact-model 公開新品價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "scope": "single_unit"
+      "scope": "single_unit",
+      "note": "2026-12-15 樂天商品頁僅顯示安全驗證，無法核實同款售價與供貨。 保留先前參考價 TWD 71,250，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -3598,7 +3599,7 @@
     },
     "image": "https://tshop.r10s.com/35d/eef/c3cd/329a/f0ab/6fdf/64c2/1161ecb3a50242ac110003.jpg",
     "buyUrl": "https://www.rakuten.com.tw/shop/pokitchen/product/9916923197/",
-    "buyLabel": "Rakuten 樂天市場 KW廚房世界 HMT-010200 exact-model 新品公開價",
+    "buyLabel": "樂天市場 KW 廚房世界（供貨待確認）",
     "specs": [
       "類型：一體式空氣源熱泵熱水器",
       "能源／氣源：電力；R134a；內建 170 L 儲槽",
@@ -3702,10 +3703,10 @@
       "currency": "TWD",
       "amount": 58294,
       "converted": 58294,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-14 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -5076,12 +5077,12 @@
     "name": "A.O. Smith HPI-50D1.0BT 一體式空氣源熱泵熱水器",
     "price": {
       "currency": "TWD",
-      "amount": 71364,
-      "converted": 71364,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 75000,
+      "converted": 75000,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-01 Yahoo購物中心同HPI-50D1.0BT公開價NT$71,364，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-15 Yahoo購物中心同HPI-50D1.0BT公開價NT$75,000，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -5195,8 +5196,8 @@
       "converted": 18990,
       "basis": "retailer_current",
       "scope": "single_unit",
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
     },
     "installation": {
       "status": "included_basic",

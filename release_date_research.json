@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-14T00:00:00+08:00",
-    "total": 1309,
+    "checkedAt": "2026-12-15T00:00:00+08:00",
+    "total": 1311,
     "researchedThisRun": 2,
     "found": 382,
-    "missing": 927,
+    "missing": 929,
     "byConfidence": {
       "official": 192,
-      "not_found": 924,
+      "not_found": 926,
       "retailer_explicit": 26,
       "credible_article": 52,
       "high": 88,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-14 僅新增 3M FD-Y200L Plus、Logitech G304 X LIGHTSPEED 的獨立逐型號研究；既有1307筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-15 僅新增 3M FD-Y180L Plus、Dyson AM15 的獨立逐型號研究；既有1309筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -40449,6 +40449,72 @@
           "url": "https://24h.pchome.com.tw/prod/DSARBJ-A900KGCKA",
           "title": "Logitech G 羅技 G304 X LIGHTSPEED 無線遊戲滑鼠 - PChome 24h購物",
           "outcome": "9/24 新品上市，無單獨年份，僅交叉核對。"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-3m-fd-y180l-plus",
+      "category": "dehumidifier",
+      "brand": "3M",
+      "model": "FD-Y180L Plus",
+      "name": "18 公升雙效空氣清淨除濕機",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://shop.3m.com.tw/SalePage/Index/10816948",
+      "sourceTitle": "3M 18 公升雙效空氣清淨除濕機 FD-Y180L Plus 台灣官方商城",
+      "evidenceSnippet": "台灣官網有同款產品規格與單機售價，未明列正式上市日。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-15",
+      "reason": "未查得台灣上市公告，不以評價或比價起始日推定。",
+      "query": "\"FD-Y180L Plus\" 3M 台灣 上市 發售",
+      "auditQueries": [
+        "\"FD-Y180L Plus\" 3M 台灣 上市 發售",
+        "\"FD-Y180L Plus\" 3M 台灣 新品 開賣"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://shop.3m.com.tw/SalePage/Index/10816948",
+          "title": "3M FD-Y180L Plus",
+          "outcome": "官網有販售資訊，未列明上市日期。"
+        },
+        {
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11701261",
+          "title": "3M FD-Y180L Plus 18公升雙效空氣清淨除溼機 | 20坪以上 | Yahoo購物中心",
+          "outcome": "賣場評價日期不作為發售日。"
+        }
+      ]
+    },
+    {
+      "id": "fan-dyson-am15",
+      "category": "fan",
+      "brand": "Dyson",
+      "model": "AM15",
+      "name": "Hot+Cool HF1 智能涼暖風扇（銀白色）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://shop.dyson.tw/fans-and-heaters/fan-heaters/dyson-am15-hf1-hot-cool-fan-white-silver-586352-01",
+      "sourceTitle": "Dyson Hot+Cool HF1 智能涼暖風扇（銀白色） AM15 台灣官方商城",
+      "evidenceSnippet": "台灣官網有同款產品規格與單機售價，未明列正式上市日。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-15",
+      "reason": "未查得台灣上市公告，不以評價或比價起始日推定。",
+      "query": "\"AM15\" Dyson 台灣 上市 發售",
+      "auditQueries": [
+        "\"AM15\" Dyson 台灣 上市 發售",
+        "\"AM15\" Dyson 台灣 新品 開賣"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://shop.dyson.tw/fans-and-heaters/fan-heaters/dyson-am15-hf1-hot-cool-fan-white-silver-586352-01",
+          "title": "Dyson AM15",
+          "outcome": "官網有販售資訊，未列明上市日期。"
+        },
+        {
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11843588",
+          "title": "Dyson戴森 Hot+Cool HF1 智能涼暖風扇 氣流倍增器 AM15 銀白色 | 空氣清淨機 | Yahoo購物中心",
+          "outcome": "賣場評價日期不作為發售日。"
         }
       ]
     }

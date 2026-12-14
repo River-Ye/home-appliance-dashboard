@@ -19,13 +19,13 @@
       "currency": "TWD",
       "amount": 5218,
       "converted": 5218,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-14 myfone 原刊登無法取得，未將 XG27ACSR 後繼款價格套用。 保留先前參考價 TWD 5,218，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 光華商場德寶資訊 ROG Strix XG27ACS 27 吋 180Hz 標價 5,218 元，可加入購物車。店家提醒上架數量不代表實際庫存，下單前請確認現貨、價格及運費。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABKBA900JZ3CV/000001_1777866944.jpg",
-    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203635660?prodSortUid=34953",
-    "buyLabel": "myfone（原頁失效）",
+    "buyUrl": "https://www.gh3c.com.tw/index.php?app=goods&id=39319",
+    "buyLabel": "光華商場德寶資訊（先確認庫存）",
     "specs": [
       "27 吋",
       "2K/QHD",
@@ -48,7 +48,7 @@
     "recommendation": "本類 Top Pick：2K 高刷新、IPS、USB-C、品牌售後與價格最均衡。",
     "score": 94,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "購前向光華商場德寶資訊確認台灣保固與送修方式，保留發票。",
     "tags": [
       "2K",
       "180Hz",
@@ -208,8 +208,8 @@
       "currency": "TWD",
       "amount": 3980,
       "converted": 3980,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABRBA900JTLHW/000001_1773730777.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABRB-A900JTLHW",
@@ -308,9 +308,9 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABONA900JZ7RG/000001_1777952241.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900JCGXY",
@@ -611,8 +611,8 @@
       "currency": "TWD",
       "amount": 2988,
       "converted": 2988,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,988，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,988，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOIA900IC2G2/000001_1738836667.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0002973/goodsDetail/TP00029730001792",
@@ -1216,8 +1216,8 @@
       "currency": "TWD",
       "amount": 7988,
       "converted": 7988,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,988，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,988，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW6A900K6A95/000001_1783555579.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/13254194",
@@ -1316,8 +1316,8 @@
       "currency": "TWD",
       "amount": 10999,
       "converted": 10999,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABELA900IX8MS/000001_1754810956.jpg",
@@ -1417,8 +1417,8 @@
       "currency": "TWD",
       "amount": 8588,
       "converted": 8588,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTAA900IGUKX/000001_1742198541.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABTA-A900IGUKX",
@@ -1719,9 +1719,9 @@
       "currency": "TWD",
       "amount": 13697,
       "converted": 13697,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABF1A900HW6JB/000001_1754623836.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11264826",
@@ -2119,9 +2119,9 @@
       "currency": "TWD",
       "amount": 19888,
       "converted": 19888,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW5A900JNAEB/000001_1768452551.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900JNAEB",
@@ -2220,9 +2220,9 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,999，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,999，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABKBA900K092J/000001_1778642752.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14831560",
@@ -2321,8 +2321,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1ZA900HE04M/000001_1757303897.jpg",
@@ -2898,8 +2898,8 @@
       "currency": "TWD",
       "amount": 16111,
       "converted": 16111,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABSLA900JNWTU/000001_1768983299.jpg",
@@ -2999,8 +2999,8 @@
       "currency": "TWD",
       "amount": 31212,
       "converted": 31212,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOKA900HB1B5/000001_1710325731.jpg",
@@ -3086,9 +3086,9 @@
       "currency": "TWD",
       "amount": 5999,
       "converted": 5999,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTEA900JE4G6/000001_1761734629.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABTE-A900JE4G6",
@@ -3290,8 +3290,8 @@
       "currency": "TWD",
       "amount": 6588,
       "converted": 6588,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPFA900K0AJK/000001_1778658221.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/MSI%E5%BE%AE%E6%98%9FPRO-MP341CQW-E12-34%E5%9E%8B-VA-UWQHD-120Hz-%E6%9B%B2%E9%9D%A2%E8%9E%A2%E5%B9%95-1ms-12002868.html",
@@ -3391,8 +3391,8 @@
       "currency": "TWD",
       "amount": 6543,
       "converted": 6543,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900JPRWC/000001_1770367990.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABQR-A900JPRWC",
@@ -3900,8 +3900,8 @@
       "currency": "TWD",
       "amount": 22900,
       "converted": 22900,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW5A900K1VVE/000001_1779865665.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900K1VVE",
@@ -3999,11 +3999,11 @@
     "name": "49 型 Odyssey OLED G9 Dual QHD 240Hz 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 34800,
-      "converted": 34800,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "amount": 36900,
+      "converted": 36900,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-10 PChome 同S49DG932SCXZW公開價NT$34,800，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-15 PChome 同S49DG932SCXZW公開價NT$36,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900HZCPE/000001_1781766568.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900HZCPE",
@@ -4103,8 +4103,8 @@
       "currency": "TWD",
       "amount": 38888,
       "converted": 38888,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 38,888，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 38,888，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW9A900K5BHI/000001_1782298284.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0001232/goodsDetail/TP00012320000398",
@@ -4304,9 +4304,9 @@
       "currency": "TWD",
       "amount": 63990,
       "converted": 63990,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 賣場標示預購，預計出貨日 2027/01/15 至 2027/01/19。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900GQLSE/000001_1783054239.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900GQLSE",
@@ -4406,9 +4406,9 @@
       "currency": "TWD",
       "amount": 39888,
       "converted": 39888,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOMA900HIJN3/000001_1716881117.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABOM-A900HIJN3",
@@ -4610,8 +4610,8 @@
       "currency": "TWD",
       "amount": 2699,
       "converted": 2699,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,699，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,699，購前請先確認供貨與實際金額。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h19/hcf/277970938331166.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0001232/goodsDetail/TP00012320000478",
@@ -4810,8 +4810,8 @@
       "currency": "TWD",
       "amount": 8199,
       "converted": 8199,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hac/h33/274515179241502.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Monitors/Samsung-ViewFinity-S7-32-inch-UHD-Monitor-S32D706EAC/p/147917",
@@ -4910,8 +4910,8 @@
       "currency": "TWD",
       "amount": 27900,
       "converted": 27900,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/ls40h850tacxzw/gallery/tw-viewfinity-s8-40s85th-ls40h850tacxzw-552039945?$624_468_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900K0BMC",
@@ -5016,9 +5016,9 @@
       "currency": "TWD",
       "amount": 26888,
       "converted": 26888,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 26,888，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 26,888，購前請先確認供貨與實際金額。"
     },
     "image": "https://image.benq.com/is/image/benqco/pd2732u-front-hotkey-1000?$ResponsivePreset$&fmt=png-alpha",
     "buyUrl": "https://www.momoshop.com.tw/product/15419037",
@@ -5230,9 +5230,9 @@
       "currency": "TWD",
       "amount": 56111,
       "converted": 56111,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 56,111，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 56,111，購前請先確認供貨與實際金額。"
     },
     "image": "https://image.benq.com/is/image/benqco/1pd2770u-front-hood-hotkey-2?$ResponsivePreset$",
     "buyUrl": "https://www.momoshop.com.tw/product/15221341",
@@ -5446,11 +5446,11 @@
     "name": "INZONE M9 II 27 吋 4K 160Hz 全陣列背光電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 26990,
-      "converted": 26990,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 19990,
+      "converted": 19990,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 SONY SDM-27U9M2 同規格原購買頁公開價 TWD 26,990，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "note": "2026-12-15 Sony 台灣官網 SDM-27U9M2 公開限時優惠價 19,990 元，原價 26,990 元。主商品可加入購物車，未扣滿額禮或點數。"
     },
     "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/Primary_image_1200-42?$primaryshotPreset$&fmt=png-alpha",
     "buyUrl": "https://store.sony.com.tw/product/SDM-27U9M2",
@@ -5775,9 +5775,9 @@
       "currency": "TWD",
       "amount": 106603,
       "converted": 106603,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 106,603，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 106,603，購前請先確認供貨與實際金額。"
     },
     "image": "https://www.apple.com/v/studio-display-xdr/b/images/meta/studio_display_xdr__dvvwjvcv36uu_og.png?202607062342",
     "buyUrl": "https://www.momoshop.com.tw/product/15103887",
@@ -5866,9 +5866,9 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/ls27hg806efxzw/gallery/tw-odyssey-g8-g80hf-ls27hg806efxzw-551950593?$1164_776_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900K2NJE",
@@ -6048,8 +6048,8 @@
       "amount": 5688,
       "converted": 5688,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 原購買頁回傳 HTTP 500，無法核實同版本價格及庫存。 保留先前參考價 TWD 5,688，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 原購買頁回傳 HTTP 500，無法核實同版本價格及庫存。 保留先前參考價 TWD 5,688，購前請先確認供貨與實際金額。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/9DAD1A48-800C-48CF-B561-968F56200CAC/w717/h525/fwebp",
     "buyUrl": "https://www.sinya.com.tw/prod/227313",
@@ -6629,8 +6629,8 @@
       "amount": 18894,
       "converted": 18894,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/A547B09451-SP-17883815.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11255959",
@@ -6835,8 +6835,8 @@
     "amount": 8990,
     "converted": 8990,
     "basis": "retailer_current",
-    "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-14 三星台灣官網 32 吋型號仍為預購，預購價 8,990 元，預計 2027 年 1 月 15 日起陸續出貨。 保留先前參考價 TWD 8,990，購前請先確認供貨與實際金額。"
+    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+    "note": "2026-12-15 三星台灣官網 32 吋型號仍為預購，預購價 8,990 元，預計 2027 年 1 月 15 日起陸續出貨。 保留先前參考價 TWD 8,990，購前請先確認供貨與實際金額。"
   },
   "installation": {
     "status": "not_stated",
@@ -6933,8 +6933,8 @@
     "amount": 6888,
     "converted": 6888,
     "basis": "retailer_current",
-    "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+    "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -7011,8 +7011,8 @@
     "evidenceSnippet": "",
     "sourceKind": "not_found",
     "confidence": "not_found",
-    "checkedAt": "2026-12-14",
-    "note": "2026-12-14 同一刊登 NT$6,888 有日期及供貨記錄，原頁型號僅列 CU34G4H，未核對完整 /96 尾碼。"
+    "checkedAt": "2026-12-15",
+    "note": "2026-12-15 同一刊登 NT$6,888 有日期及供貨記錄，原頁型號僅列 CU34G4H，未核對完整 /96 尾碼。"
   }
 },
 {
@@ -7029,8 +7029,8 @@
     "amount": 22888,
     "converted": 22888,
     "basis": "retailer_current",
-    "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 22,888，購前請先確認供貨與實際金額。"
+    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+    "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 22,888，購前請先確認供貨與實際金額。"
   },
   "installation": {
     "status": "not_stated",
@@ -7133,11 +7133,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 37990,
-    "converted": 37990,
+    "amount": 33990,
+    "converted": 33990,
     "basis": "retailer_current",
-    "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-13 Sony SDM-27Q102 同規格原購買頁公開價 TWD 37,990，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+    "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-15 Sony 台灣官網 SDM-27Q102 公開限時優惠價 33,990 元，原價 37,990 元。主商品可加入購物車，未扣滿額禮或點數。"
   },
   "installation": {
     "status": "not_stated",
@@ -7339,8 +7339,8 @@
     "amount": 36888,
     "converted": 36888,
     "basis": "retailer_current",
-    "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-13 ASUS PG259QWS Ace 同規格原購買頁公開價 TWD 36,888，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+    "note": "2026-12-15 原頁標明會員券後價，未確認一般公開單台價格。 保留先前參考價 TWD 36,888，購前請先確認供貨與實際金額。"
   },
   "installation": {
     "status": "not_stated",
@@ -7348,7 +7348,7 @@
   },
   "image": "https://dlcdnwebimgs.asus.com/gain/E0124AD7-4384-42B8-8F44-794124772F92",
   "buyUrl": "https://www.pchot.com.tw/zh-hant/products/rog-swift-oled-pg259qws-ace-esports-%E9%9B%BB%E7%AB%B6%E8%9E%A2%E5%B9%95-25%E5%90%8B-720hz-002ms-%E9%9B%BB%E8%85%A6%E8%9E%A2%E5%B9%95-%E9%81%8A%E6%88%B2%E8%9E%A2%E5%B9%95-%E8%9E%A2%E5%B9%95",
-  "buyLabel": "PCHOT 電競館｜台灣新品",
+  "buyLabel": "PCHOT 電競館（會員券後價，公開價待確認）",
   "specs": [
     "顯示：24.5吋16:9平面FHD 1920×1080 Tandem WOLED，TrueBlack Glossy鏡面；最高720Hz、0.02ms GTG",
     "影像：HDR10；HDR峰值1700nits、典型390nits、99.5% DCI-P3、10bit；峰值亮度依畫面與設定而異",
@@ -7439,8 +7439,8 @@
     "amount": 25888,
     "converted": 25888,
     "basis": "retailer_current",
-    "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-13 ASUS XG259QWPG Ace 同規格原購買頁公開價 TWD 25,888，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+    "note": "2026-12-15 原頁標明會員券後價，未確認一般公開單台價格。 保留先前參考價 TWD 25,888，購前請先確認供貨與實際金額。"
   },
   "installation": {
     "status": "not_stated",
@@ -7448,7 +7448,7 @@
   },
   "image": "https://dlcdnwebimgs.asus.com/gain/EFEF8560-2F9F-4540-9525-1BEACE4EE04D",
   "buyUrl": "https://www.pchot.com.tw/zh-hant/products/rog-swift-oled-xg259qwpg-ace-esports-%E9%9B%BB%E7%AB%B6%E8%9E%A2%E5%B9%95-25%E5%90%8B-540hz-002ms-%E9%9B%BB%E8%85%A6%E8%9E%A2%E5%B9%95-%E9%81%8A%E6%88%B2%E8%9E%A2%E5%B9%95-%E8%9E%A2%E5%B9%95",
-  "buyLabel": "PCHOT 電競館｜台灣新品",
+  "buyLabel": "PCHOT 電競館（會員券後價，公開價待確認）",
   "specs": [
     "顯示：24.5吋16:9平面FHD 1920×1080 Tandem WOLED，TrueBlack Glossy鏡面；最高540Hz、0.02ms GTG",
     "影像：HDR10；HDR峰值1700nits、典型390nits、99.5% DCI-P3、10bit；峰值亮度依畫面與設定而異",

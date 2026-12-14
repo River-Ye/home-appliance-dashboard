@@ -17,10 +17,10 @@
     "name": "WASHLET 溫水洗淨便座",
     "price": {
       "currency": "TWD",
-      "amount": 9111,
-      "converted": 9111,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同TCF8342TW S2公開價NT$9,111，未另扣個人券、點數與信用卡回饋。",
+      "amount": 9900,
+      "converted": 9900,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 PChome 同TCF8342TW S2公開價NT$9,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAL2NA900HYYVV/000001_1732173829.jpg",
@@ -217,8 +217,8 @@
       "currency": "TWD",
       "amount": 8090,
       "converted": 8090,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,090，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,090，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL8LA900H03A0/000001_1760407099.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0005935/goodsDetail/TP00059350002059",
@@ -414,8 +414,8 @@
       "currency": "TWD",
       "amount": 22911,
       "converted": 22911,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JNQF2/000001_1783412715.jpg",
@@ -513,8 +513,8 @@
       "currency": "TWD",
       "amount": 14300,
       "converted": 14300,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6IA900JEWPS/000001_1765348841.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6I-A900JEWPS",
@@ -609,10 +609,10 @@
     "name": "S5 除菌溫水洗淨便座",
     "price": {
       "currency": "TWD",
-      "amount": 17005,
-      "converted": 17005,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同TCF34461GTW S5公開價NT$17,005，未另扣個人券、點數與信用卡回饋。",
+      "amount": 17900,
+      "converted": 17900,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 PChome 同TCF34461GTW S5公開價NT$17,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JVX5O/000001_1775638184.jpg",
@@ -710,8 +710,8 @@
       "currency": "TWD",
       "amount": 11300,
       "converted": 11300,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JW0LW/000001_1775705407.jpg",
@@ -809,8 +809,8 @@
       "currency": "TWD",
       "amount": 34900,
       "converted": 34900,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6IA900JEKAD/000001_1783410655.jpg",
@@ -908,8 +908,8 @@
       "currency": "TWD",
       "amount": 14900,
       "converted": 14900,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 14,900，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 14,900，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JVWI8/000001_1775634174.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14834662",
@@ -1105,8 +1105,8 @@
       "currency": "TWD",
       "amount": 15752,
       "converted": 15752,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900I0L73/000001_1729761324.jpg",
@@ -1208,8 +1208,8 @@
       "currency": "TWD",
       "amount": 13900,
       "converted": 13900,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 賣場標示預購，預計出貨日 2027/01/09 至 2027/01/12。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JEEZE/000001_1776140283.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JEEZE",
@@ -1306,8 +1306,8 @@
       "currency": "TWD",
       "amount": 14900,
       "converted": 14900,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 14,900，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 14,900，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMALE4A900FW2KJ/000001_1752829867.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0007866/goodsDetail/TP00078660000269",
@@ -1600,8 +1600,8 @@
       "currency": "TWD",
       "amount": 8145,
       "converted": 8145,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,145，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,145，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMALCCA900J0YBZ/000001_1752215704.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0009253/goodsDetail/TP00092530000302",
@@ -1891,8 +1891,8 @@
     "price": {
       "currency": "USD",
       "amount": 479.99,
-      "converted": 15875,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-13 匯率換算",
+      "converted": 15870,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Swash CL1700 同規格原購買頁公開價 USD 479.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1931,14 +1931,14 @@
       "status": "found",
       "amount": 383.99,
       "currency": "USD",
-      "converted": 12700,
+      "converted": 12696,
       "sourceUrl": "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/",
       "sourceTitle": "Brondell US：Swash CL1700 Advanced Bidet Seat",
       "evidenceSnippet": "Brondell US 官方 exact-model 頁於 2026-08-28 顯示 Swash CL1700 sale price US$383.99。",
       "sourceKind": "official_sale",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-13 USD/TWD 匯率換算。"
+      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-14 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1993,9 +1993,9 @@
       "currency": "TWD",
       "amount": 17501,
       "converted": 17501,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,501，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,501，購前請先確認供貨與實際金額。"
     },
     "image": "https://i1.momoshop.com.tw/1752761457/goodsimg/0014/229/297/14229297_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/14229297",
@@ -2087,8 +2087,8 @@
       "amount": 21032,
       "converted": 21032,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAL8LA900J5KLF/000001_1777432730.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900J5KLF",

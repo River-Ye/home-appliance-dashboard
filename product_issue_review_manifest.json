@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -105817,6 +105817,196 @@
         }
       ],
       "reviewerNote": "G304 X LIGHTSPEED 台灣黑色 910-007884 已核對 PTT、Reddit 原文及兩個通路的可見評價。境外購買者有誤連點及漏點個案，但未核實台灣料號。舊 G304、G305、SUPERLIGHT 和中國先行版的討論不互用。Bing 四站的限定查詢只傳回通路或原廠頁，另用網頁搜尋開啟原文；可見資料未達跨兩站六位可辨識使用者回報同一問題的門檻。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "dehumidifier-3m-fd-y180l-plus",
+      "category": "dehumidifier",
+      "brand": "3M",
+      "model": "FD-Y180L Plus",
+      "name": "18 公升雙效空氣清淨除濕機",
+      "status": "completed",
+      "reviewedAt": "2026-12-15",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Reddit",
+        "Dcard",
+        "Yahoo購物中心"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"FD-Y180L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FD-Y180L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"FD-Y180L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FD-Y180L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"FD-Y180L Plus\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FD-Y180L%20Plus%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"FD-Y180L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FD-Y180L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        }
+      ],
+      "candidateDisposition": "四站搜尋未見明列 FD-Y180L Plus 的故障原文。Yahoo 姈的單則正向短評未指出故障。舊款 FD-Y180L 和 20 公升版不合併。",
+      "representativeSources": [
+        {
+          "platform": "Yahoo購物中心",
+          "title": "3M FD-Y180L Plus 18 公升 11701261",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11701261"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11701261",
+          "title": "3M FD-Y180L Plus 18 公升 11701261",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "姈"
+          ],
+          "locator": "商品評價 2026/09/09",
+          "sourceExcerpt": "唯一附文評價表達肯定，未提及除濕、排水或機身故障。",
+          "specificReason": "這則評價沒有產品問題敘述，不能推論其餘消費者的經驗。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-15",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "reviewerNote": "四站搜尋未見明列 FD-Y180L Plus 的故障原文。Yahoo 姈的單則正向短評未指出故障。舊款 FD-Y180L 和 20 公升版不合併。 Bing 分站結果混入非目標網站。已讀的原頁未取得跨站六位不同使用者回報同一問題的證據。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "fan-dyson-am15",
+      "category": "fan",
+      "brand": "Dyson",
+      "model": "AM15",
+      "name": "Hot+Cool HF1 智能涼暖風扇（銀白色）",
+      "status": "completed",
+      "reviewedAt": "2026-12-15",
+      "reviewBatch": "fan",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Reddit",
+        "Dcard",
+        "PChome",
+        "Yahoo購物中心"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com Dyson \"AM15\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dyson%20%22AM15%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc Dyson \"AM15\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dyson%20%22AM15%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com Dyson \"AM15\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dyson%20%22AM15%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw Dyson \"AM15\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dyson%20%22AM15%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        }
+      ],
+      "candidateDisposition": "以 Dyson AM15 查詢並核對 Dcard 原文，主題為選購比較，噪音轉述指 HP11。PChome 兩筆與 Yahoo 一筆評分無可核對的故障描述。",
+      "representativeSources": [
+        {
+          "platform": "Dcard",
+          "title": "問 Dyson HP11、AM15",
+          "url": "https://www.dcard.tw/f/house/p/260627939"
+        },
+        {
+          "platform": "PChome",
+          "title": "Dyson 戴森 Hot+Cool HF1 智能涼暖風扇 AM15（銀白色）",
+          "url": "https://24h.pchome.com.tw/prod/DMAU3C-A900JNN3E"
+        },
+        {
+          "platform": "Yahoo購物中心",
+          "title": "Dyson AM15 銀白色 11843588",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11843588"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/260627939",
+          "title": "問 Dyson HP11、AM15",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "OwO",
+            "東吳大學",
+            "miserymisery"
+          ],
+          "locator": "居家生活板主文、B1 與 B2",
+          "sourceExcerpt": "主文比較兩款，提到的噪音和暖房疑慮來自他人對 HP11 的描述。B1 未指明購入型號，B2 詢問 AM15 的聲音。",
+          "specificReason": "未見能辨識為 AM15 的第一人稱故障描述。摺疊回覆未列入。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-15",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMAU3C-A900JNN3E",
+          "title": "Dyson 戴森 Hot+Cool HF1 智能涼暖風扇 AM15（銀白色）",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "陳**",
+            "賴**"
+          ],
+          "locator": "商品評價 2026/12/13、2026/08/26",
+          "sourceExcerpt": "商品頁有兩筆評分，兩位作者的名稱經遮罩，主區未見問題敘述。",
+          "specificReason": "星等及日期不能辨認故障經驗或核對跨站作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-15",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11843588",
+          "title": "Dyson AM15 銀白色 11843588",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "慟"
+          ],
+          "locator": "商品評價 2026/02/09",
+          "sourceExcerpt": "顯示一則評分，附文字評論為零。",
+          "specificReason": "這位作者只給星等，沒有描述 AM15 使用狀況或故障的文字。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-15",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "reviewerNote": "以 Dyson AM15 查詢並核對 Dcard 原文，主題為選購比較，噪音轉述指 HP11。PChome 兩筆與 Yahoo 一筆評分無可核對的故障描述。 Bing 分站結果混入非目標網站。已讀的原頁未取得跨站六位不同使用者回報同一問題的證據。",
       "attestation": "manual_original_pages_reviewed"
     }
   ]

@@ -231,8 +231,8 @@
       "amount": 3490,
       "converted": 3490,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 原頁 E1133 掛燈 3,490 元仍為預購，預計 1 月中旬到貨。 保留先前參考價 TWD 3,490，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 原頁 E1133 掛燈單品 2,990 元仍為預購，預計 1 月中旬到貨。 保留先前參考價 TWD 3,490，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -240,7 +240,7 @@
     },
     "image": "https://shoplineimg.com/5a238dc8080f0658ad003280/682d7caff11f630011504b64/800x.webp?source_format=jpg",
     "buyUrl": "https://www.witsper.com/products/elesense-gemini-light-ultra-e1133",
-    "buyLabel": "WitsPer 智選家（E1133掛燈單品）（當日價格／供貨待確認）",
+    "buyLabel": "智選家（掛燈單品預購）",
     "specs": [
       "類型：50cm 前後補光桌機螢幕掛燈",
       "配光：非對稱定向投光 3.0、隱藏式光源；DC 調光",
@@ -420,11 +420,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 2090,
-      "converted": 2090,
+      "amount": 1890,
+      "converted": 1890,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Elesense E1132 同規格原購買頁公開價 TWD 2,090，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 智選家 E1132 灰色單品公開價 1,890 元，可直接加入購物車。未扣會員、滿額或加購折抵。"
     },
     "installation": {
       "status": "not_stated",
@@ -696,8 +696,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 990，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 990，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -793,8 +793,8 @@
       "amount": 1180,
       "converted": 1180,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 1,180，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 1,180，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -910,8 +910,8 @@
       "amount": 2490,
       "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 已選單掛燈含無線控制器與線材，2,490 元為預購價，預計 1 月中旬到貨。 保留先前參考價 TWD 2,490，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 已選單掛燈含無線控制器與線材，2,199 元為預購價，預計 1 月中旬到貨。 保留先前參考價 TWD 2,490，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -919,7 +919,7 @@
     },
     "image": "https://shoplineimg.com/5a238dc8080f0658ad003280/63455214160ac5001ff0b78d/800x.webp?source_format=jpg",
     "buyUrl": "https://www.witsper.com/products/elesense-uni-light-e1129",
-    "buyLabel": "WitsPer 智選家（請選單掛燈）（當日價格／供貨待確認）",
+    "buyLabel": "智選家（單掛燈預購）",
     "specs": [
       "類型：45cm 桌機螢幕掛燈；採單燈，不以雙燈套裝重複計數",
       "配光：非對稱前向桌面光，PWM 調光",
@@ -1176,10 +1176,10 @@
     "price": {
       "currency": "USD",
       "amount": 103.99,
-      "converted": 3439,
+      "converted": 3438,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
-      "note": "2026-12-14 原購買頁回傳 HTTP 404，無法核實同版本價格及庫存。 保留先前參考價 USD 103.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-14 匯率換算",
+      "note": "2026-12-15 原購買頁回傳 HTTP 404，無法核實同版本價格及庫存。 保留先前參考價 USD 103.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1273,10 +1273,10 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2315,
+      "converted": 2314,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
-      "note": "2026-12-14 F51BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 69.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-14 匯率換算",
+      "note": "2026-12-15 F51BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 69.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1370,9 +1370,9 @@
     "price": {
       "currency": "USD",
       "amount": 85.99,
-      "converted": 2844,
+      "converted": 2843,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-13 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
       "note": "2026-12-13 Quntis FR52GY 同規格原購買頁公開價 USD 85.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1467,9 +1467,9 @@
     "price": {
       "currency": "USD",
       "amount": 84.99,
-      "converted": 2811,
+      "converted": 2810,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-13 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
       "note": "2026-12-13 Quntis F45BK 同規格原購買頁公開價 USD 84.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1564,9 +1564,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2315,
+      "converted": 2314,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-13 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
       "note": "2026-12-13 Quntis I51GY 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1663,8 +1663,8 @@
       "amount": 63.99,
       "converted": 2116,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-13 匯率換算",
-      "note": "2026-12-14 G66BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 63.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-14 匯率換算",
+      "note": "2026-12-15 G66BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 63.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1758,9 +1758,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2315,
+      "converted": 2314,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-13 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
       "note": "2026-12-13 Quntis I66BK 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1855,9 +1855,9 @@
     "price": {
       "currency": "USD",
       "amount": 89.99,
-      "converted": 2976,
+      "converted": 2975,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-13 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
       "note": "2026-12-13 Quntis IMS45BK 同規格原購買頁公開價 USD 89.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {

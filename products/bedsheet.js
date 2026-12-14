@@ -1450,5 +1450,118 @@
     });
   }
 
+  {
+    const product = products.find(({ id }) => id === "bedsheet-nitori-7518868");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 899,
+        "converted": 899,
+        "basis": "retailer_current",
+        "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-15 宜得利雙人白色床包 7518868 原頁重新可查，明示目前無庫存，進貨時間未定。 保留先前參考價 TWD 899，購前請先確認供貨與實際金額。"
+      },
+      "buyLabel": "宜得利台灣（雙人白色無庫存）",
+      "pros": [
+        "保留宜得利官方貨號、尺寸及顏色，可向門市確認同款供貨",
+        "純棉緞面條紋與約 38 cm 深口袋，兼顧觸感及厚床墊相容性。",
+        "尺寸與包覆高度分列，避免把床包成品高度當成床墊適用厚度"
+      ]
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "bedsheet-nitori-2115100004365");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 949,
+        "converted": 949,
+        "basis": "retailer_current",
+        "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-15 宜得利台灣原頁找不到貨號 2115100004365，無法確認該尺寸與顏色的床包供貨。 保留先前參考價 TWD 949，購前請先確認供貨與實際金額。"
+      },
+      "buyLabel": "宜得利台灣（原品項待確認）",
+      "pros": [
+        "保留宜得利官方貨號、尺寸及顏色，可向門市確認同款供貨",
+        "高比例莫代爾帶來柔滑觸感，伸縮設計與深口袋也有實用性。",
+        "尺寸與包覆高度分列，避免把床包成品高度當成床墊適用厚度"
+      ]
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "bedsheet-nitori-2115100006703");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 719,
+        "converted": 719,
+        "basis": "retailer_current",
+        "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-15 宜得利台灣原頁找不到貨號 2115100006703，無法確認該尺寸與顏色的床包供貨。 保留先前參考價 TWD 719，購前請先確認供貨與實際金額。"
+      },
+      "buyLabel": "宜得利台灣（原品項待確認）",
+      "pros": [
+        "保留宜得利官方貨號、尺寸及顏色，可向門市確認同款供貨",
+        "雙人伸縮床包可減少鋪床皺褶，約 38 cm 深口袋對厚床墊友善。",
+        "尺寸與包覆高度分列，避免把床包成品高度當成床墊適用厚度"
+      ]
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "bedsheet-nitori-2115100119403");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 799,
+        "converted": 799,
+        "basis": "retailer_current",
+        "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-15 賣場標示預購，預計出貨日 2026/12/22 至 2026/12/24。保留先前參考價，實際售價及交期請向通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）",
+      "pros": [
+        "可用宜得利品號 2115100119403 核對單人床包的版本與圖片",
+        "N COOL 極冷接觸涼感布料、抗菌防臭與除臭加工，並以伸縮設計涵蓋小型單人至一般單人床墊。",
+        "尺寸與包覆高度分列，避免把床包成品高度當成床墊適用厚度"
+      ],
+      "historicalLow": {
+        "status": "not_found",
+        "amount": null,
+        "currency": "TWD",
+        "converted": null,
+        "sourceUrl": "",
+        "sourceTitle": "",
+        "evidenceSnippet": "",
+        "sourceKind": "not_found",
+        "confidence": "not_found",
+        "checkedAt": "2026-12-15",
+        "note": "2026-12-15 11/24 圖表與原商品單件價均為 NT$719，但原頁為預購，出貨日 12/01 至 12/03，不作現貨史低。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "bedsheet-nitori-2115100053264");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 599,
+        "converted": 599,
+        "basis": "retailer_current",
+        "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+        "note": "2026-12-15 宜得利台灣原頁找不到貨號 2115100053264，無法確認該尺寸與顏色的床包供貨。 保留先前參考價 TWD 599，購前請先確認供貨與實際金額。"
+      },
+      "buyLabel": "宜得利台灣（原品項待確認）",
+      "pros": [
+        "保留宜得利官方貨號、尺寸及顏色，可向門市確認同款供貨",
+        "多纖維涼感表面與伸縮設計，價格低於 WSP 等級。",
+        "尺寸與包覆高度分列，避免把床包成品高度當成床墊適用厚度"
+      ]
+    });
+  }
+
   dashboard.registerProducts("bedsheet", products);
 })();

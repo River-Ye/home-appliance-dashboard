@@ -738,10 +738,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMQA900JO5Y3/000001_1769140380.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 13276,
-      "converted": 13276,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 Yahoo購物中心同圓形鑄鐵鍋 26cm公開價NT$13,276，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T09:59:59+08:00。",
+      "amount": 13616,
+      "converted": 13616,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 Yahoo購物中心同圓形鑄鐵鍋 26cm公開價NT$13,616，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T09:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -843,8 +843,8 @@
       "currency": "TWD",
       "amount": 1980,
       "converted": 1980,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -1049,8 +1049,8 @@
       "amount": 968,
       "converted": 968,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
@@ -1460,8 +1460,8 @@
       "currency": "TWD",
       "amount": 5125,
       "converted": 5125,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1661,8 +1661,8 @@
       "currency": "TWD",
       "amount": 6864,
       "converted": 6864,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900JMZA5/000001_1768290148.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/WMF%E5%BE%B7%E5%9C%8B%E8%A3%BDFusiontecMineral%E5%A3%BA%E5%9E%8B%E9%8D%8B12-5cm1-7L%E9%89%91%E9%87%91%E8%89%B2%E9%99%B6%E6%99%B6%E9%8D%8B-11964316.html",
@@ -1954,8 +1954,8 @@
       "currency": "TWD",
       "amount": 1946,
       "converted": 1946,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMLA900JSTI6/000001_1773108785.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWML-A900JSTI6",
@@ -2250,8 +2250,8 @@
       "currency": "TWD",
       "amount": 3999,
       "converted": 3999,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h61/h4b/367883333861406.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Tefal-Ingenio-Non-Stick-Cookware-with-Lid-6-Piece-Set-Milk-Tea-Pink/p/141472",
@@ -2454,8 +2454,8 @@
       "currency": "TWD",
       "amount": 3680,
       "converted": 3680,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 3,680，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 3,680，購前請先確認供貨與實際金額。"
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjI5NjAzL3Byb2R1Y3RzLzY3NjAyNjc1LzE3Nzk2OTE2NDdfYzA4M2RlYzExYmIzMDgzNmVkOTMuanBlZyJdLFsicCIsInRodW1iIiwiMTAyNHgxMDI0Il1d.jpeg?sha=cdda42555954fd10",
     "buyUrl": "https://www.zwilling.com.tw/products/1027801",
@@ -2481,7 +2481,7 @@
       "官方非電器類商品目前不提供保固"
     ],
     "bestFor": "想找義大利製、電磁爐可用、重視無 PFAS 陶瓷塗層與再生材質的家庭。",
-    "recommendation": "永續陶瓷不沾補強：LEDRO 1027801 的 28cm 尺寸、義大利產地、材質、爐具相容與官方現貨均可核對；適合和現有不沾鍋比較塗層照護與價格。",
+    "recommendation": "永續陶瓷不沾補強：LEDRO 1027801 的 28cm 尺寸、義大利產地、材質、爐具相容性均可核對，官方商城目前售完；適合和現有不沾鍋比較塗層照護與價格。",
     "score": 87,
     "voltage": "不適用（非電器；瓦斯爐、電磁爐等爐具適用）",
     "warranty": "非電器類商品目前無保固；產品問題可聯繫台灣雙人客服（依 ZWILLING 台灣官方政策）",

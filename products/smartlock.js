@@ -313,8 +313,8 @@
       "currency": "TWD",
       "amount": 28000,
       "converted": 28000,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 28,000，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 28,000，購前請先確認供貨與實際金額。"
     },
     "image": "https://i2.momoshop.com.tw/1783611612/goodsimg/0015/024/130/15024130_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/15024130",
@@ -649,8 +649,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-14",
-      "note": "2026-12-14 最低摘要 NT$15,200 缺同額日期點及原日可購條件。"
+      "checkedAt": "2026-12-15",
+      "note": "2026-12-15 最低摘要 NT$15,200 缺同額日期點及原日可購條件。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -702,11 +702,11 @@
     "name": "DDL610 防潑水五合一電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 17765,
-      "converted": 17765,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 18700,
+      "converted": 18700,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同DDL610公開價NT$17,765，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同DDL610公開價NT$18,700，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JPZMY/000001_1770615435.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JPZMY",
@@ -800,11 +800,11 @@
     "name": "ALPHA VP 貓眼推拉電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 22325,
-      "converted": 22325,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 23500,
+      "converted": 23500,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同ALPHA VP公開價NT$22,325，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同ALPHA VP公開價NT$23,500，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I7PXH/000001_1782804290.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900I7PXH",
@@ -898,11 +898,11 @@
     "name": "702 FVP 人臉貓眼智能門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 23750,
-      "converted": 23750,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 25000,
+      "converted": 25000,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同702 FVP公開價NT$23,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同702 FVP公開價NT$25,000，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IZX3T/000001_1782804390.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IZX3T",
@@ -996,11 +996,11 @@
     "name": "709-FVP 人臉貓眼七合一電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 30875,
-      "converted": 30875,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 32500,
+      "converted": 32500,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同709-FVP公開價NT$30,875，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同709-FVP公開價NT$32,500，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I7PXE/000001_1779064763.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900I7PXE",
@@ -1094,11 +1094,11 @@
     "name": "EASYKEY DDL801 推拉式智能門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 20852,
-      "converted": 20852,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "amount": 21950,
+      "converted": 21950,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-10 PChome 同DDL801公開價NT$20,852，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同DDL801公開價NT$21,950，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JBQF3/000001_1782804231.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JBQF3",
@@ -2023,9 +2023,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40706,
+      "converted": 40693,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-13 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
       "note": "2026-12-13 Lockin V7 Max 同規格原購買頁公開價 HKD 9,638，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -2798,13 +2798,13 @@
       "currency": "TWD",
       "amount": 18050,
       "converted": 18050,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同MI-7150+公開價NT$18,050，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IOJ43/000001_1766741547.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IOJ43",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "指紋/卡片/密碼/鑰匙",
       "含基本安裝",
@@ -2994,8 +2994,8 @@
       "currency": "TWD",
       "amount": 16255,
       "converted": 16255,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 原頁為 FB70X 產品講習文章，未提供可直接下單的價格。 保留先前參考價 TWD 16,255，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 原頁為 FB70X 產品講習文章，未提供可直接下單的價格。 保留先前參考價 TWD 16,255，購前請先確認供貨與實際金額。"
     },
     "image": "https://firenews.com.tw/wp-content/uploads/2023/07/%E9%8A%80%E9%9B%A2%E5%AD%90%E6%8A%97%E8%8F%8CFB70X-1.jpg",
     "buyUrl": "https://www.fibrekey.com/tw/BlogDetail/7/FIBREF-B70X",
@@ -3383,8 +3383,8 @@
       "currency": "TWD",
       "amount": 36800,
       "converted": 36800,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2QWO/000001_1782963114.jpg",
@@ -3579,8 +3579,8 @@
       "currency": "TWD",
       "amount": 8990,
       "converted": 8990,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE36A900EXHPC/000001_1776403865.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE36-A900EXHPC",
@@ -5150,11 +5150,11 @@
     "name": "DDL902-MFVP 掌靜脈人臉三鏡可視電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 33180,
-      "converted": 33180,
+      "amount": 33600,
+      "converted": 33600,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Philips DDL902-MFVP-11HWS 同規格原購買頁公開價 TWD 33,180，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 台灣通路 DDL902-MFVP 曜石黑現貨陸續寄出，公開價 33,600 元。安裝條件與額外施工須另確認。"
     },
     "installation": {
       "status": "included_basic",

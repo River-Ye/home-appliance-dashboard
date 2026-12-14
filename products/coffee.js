@@ -125,11 +125,11 @@
     "name": "Philips 飛利浦 EP3326/94 雙溫萃取全自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 15900,
-      "converted": 15900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 14900,
+      "converted": 14900,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 Philips EP3326/94 同規格原購買頁公開價 TWD 15,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "note": "2026-12-15 飛利浦台灣家電商城 EP3326/94 單台公開價 14,900 元，可直接購買。未扣會員回饋或折算贈品。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_ac10e200_8033_4a0d_a1b1306abcbc18f8?$pnglarge$",
     "buyUrl": "https://www.philips-da.com.tw/products/ep3326",
@@ -236,8 +236,8 @@
       "currency": "TWD",
       "amount": 21900,
       "converted": 21900,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 21,900，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 21,900，購前請先確認供貨與實際金額。"
     },
     "image": "https://i3.momoshop.com.tw/1787104171/goodsimg/0013/120/356/13120356_R4_m.webp",
     "buyUrl": "https://www.idelonghi.com.tw/id/products/ecam22022",
@@ -560,11 +560,11 @@
     "name": "Philips 飛利浦 EP5547/90 LatteGo 雙溫萃取全自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 36900,
-      "converted": 36900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 33900,
+      "converted": 33900,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 Philips EP5547/90 同規格原購買頁公開價 TWD 36,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "note": "2026-12-15 飛利浦台灣家電商城 EP5547/90 單台公開價 33,900 元，可直接購買。未扣會員回饋或折算贈品。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_8236e6d7_84b6_4a40_a27587047fae427e?$pnglarge$",
     "buyUrl": "https://www.philips-da.com.tw/products/ep554790",
@@ -780,8 +780,8 @@
       "currency": "TWD",
       "amount": 30900,
       "converted": 30900,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT03A900J0QWV/000001_1779441345.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900J0QWV",
@@ -888,8 +888,8 @@
       "currency": "TWD",
       "amount": 49800,
       "converted": 49800,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 49,800，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 49,800，購前請先確認供貨與實際金額。"
     },
     "image": "https://www.gaggia.com/app/uploads/2023/10/Gaggia-Magenta-Glazed-Grey-Still-life-sito-e1761825760161.png",
     "buyUrl": "https://www.momoshop.com.tw/product/11041230",
@@ -996,8 +996,8 @@
       "currency": "TWD",
       "amount": 63800,
       "converted": 63800,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT3GA900JFELW/000001_1762414552.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT3G-A900JFELW",
@@ -1419,8 +1419,8 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/69fb8a2ae4-Gd-11322933.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Philips-%E9%A3%9B%E5%88%A9%E6%B5%A6-Saeco%E5%8D%8A%E8%87%AA%E5%8B%95%E7%BE%A9%E5%BC%8F%E5%92%96%E5%95%A1%E6%A9%9F-EMS5110-02-11322933.html",
@@ -1636,8 +1636,8 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,999，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,999，購前請先確認供貨與實際金額。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_8fcb89a37f563817f34e4329e9054edf32f33cc3?wid=700&hei=700&$pnglarge$",
     "buyUrl": "https://www.momoshop.com.tw/product/12830517",
@@ -1744,9 +1744,9 @@
       "currency": "TWD",
       "amount": 8500,
       "converted": 8500,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,500，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,500，購前請先確認供貨與實際金額。"
     },
     "image": "https://storage.googleapis.com/uni-splendor.appspot.com/images/p/4ef71aab-221e-42be-80b7-67676515bb0d.png",
     "buyUrl": "https://www.momoshop.com.tw/product/14547707",
@@ -1853,8 +1853,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC4WA900H8QLE/000001_1786352320.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC4W-A900H8QLE",
@@ -2070,8 +2070,8 @@
       "currency": "TWD",
       "amount": 6565,
       "converted": 6565,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT09A900IXUVD/000001_1769478978.jpg",
@@ -2179,9 +2179,9 @@
       "currency": "TWD",
       "amount": 25900,
       "converted": 25900,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 欣格家居 EC9255M 原刊登顯示售完，僅能登記到貨通知。 保留先前參考價 TWD 25,900，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 欣格家居 EC9255M 原刊登顯示售完，僅能登記到貨通知。 保留先前參考價 TWD 25,900，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://www.stilusa.com.tw/zh-TW/products/ec9255m",
@@ -2204,7 +2204,7 @@
     "pros": [
       "8 段磨豆、40 段份量與三段萃取溫度，保留手動調整空間",
       "熱萃、冷萃與 My LatteArt 蒸汽棒整合在同一台機器",
-      "台灣總代理官方現貨、一年保固與到府服務資訊完整"
+      "台灣總代理提供一年保固與到府服務資訊"
     ],
     "cons": [
       "一體式磨豆機限制後續獨立升級，並需反覆校正研磨與粉量",
@@ -2288,9 +2288,9 @@
       "currency": "TWD",
       "amount": 28500,
       "converted": 28500,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 28,500，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 28,500，購前請先確認供貨與實際金額。"
     },
     "image": "https://storage.googleapis.com/uni-splendor.appspot.com/images/p/6cf71d58-a653-465a-a6c3-7089f7f37314.png",
     "buyUrl": "https://www.momoshop.com.tw/product/14956869",
@@ -2719,8 +2719,8 @@
     "amount": 21755,
     "converted": 21755,
     "basis": "retailer_current",
-    "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-11 Yahoo購物中心同NC-EA802公開價NT$21,755，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T02:59:59+08:00。"
+    "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-15 Yahoo購物中心同NC-EA802公開價NT$21,755，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T02:59:59+08:00。"
   },
   "installation": {
     "status": "not_stated",

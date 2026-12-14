@@ -20,9 +20,9 @@
       "currency": "TWD",
       "amount": 2199,
       "converted": 2199,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 D-Link 台灣官方商城 DMS-108 主頁公開特價 2,199 元，未扣紅利點數。"
+      "note": "2026-12-15 D-Link 台灣商城 DMS-108 標價 2,199 元，頁面同時顯示可預購與貨到通知。即時庫存及交貨日期尚待確認。 保留先前參考價 TWD 2,199，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "excluded",
@@ -30,7 +30,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC0ZA900I86JK/000001_1781783508.jpg",
     "buyUrl": "https://dshop.dlink.com.tw/goods/details/14585",
-    "buyLabel": "D-Link DShop 官方商城",
+    "buyLabel": "D-Link 官方商城（交期待確認）",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "2_5g",
@@ -1310,17 +1310,17 @@
       "currency": "TWD",
       "amount": 14800,
       "converted": 14800,
-      "confidence": "QNAP 台灣官方商城 2026-08-27 exact-model 公開價；頁面顯示有庫存、可加入購物車，預計 2 至 4 週內出貨",
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-04 QNAP台灣商城同型號14800元，主頁有庫存與預購2–4週文案並列，不稱立即現貨。"
+      "note": "2026-12-15 QNAP 台灣商城 QSW-M2108R-2C 公開價 14,800 元，該規格有庫存，可加入購物車。未扣會員折價券，實際交期請向原廠確認。"
     },
     "installation": {
       "status": "excluded",
       "note": "通路價格只含交換器本體，不含弱電箱施工、機架固定、網路配線、插座增設或通風改造。"
     },
     "image": "https://www.qnap.com/i/_attach_file/product/photo/1000_625/526_1611813498_E794A2E59381E59C96_QSW-M2108R-2C_1SET_without20supportpsd_front.png",
-    "buyUrl": "https://store.qnap.com.tw/products/qsw-m2108r-2c",
-    "buyLabel": "QNAP 台灣官方商城",
+    "buyUrl": "https://store.qnap.com.tw/products/qsw-m2108r-2c?variant=43377091018889",
+    "buyLabel": "QNAP 台灣官方商店",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "2_5g",
@@ -2100,11 +2100,11 @@
     "type": "10g",
     "price": {
       "currency": "TWD",
-      "amount": 12590,
-      "converted": 12590,
-      "confidence": "QNAP 台灣官方商店 2026-08-24 exact-model 台灣原廠保固新品公開價",
+      "amount": 14500,
+      "converted": 14500,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-04 QNAP台灣商城同型號12590元，主頁有庫存與預購2–4週文案並列，不稱立即現貨。"
+      "note": "2026-12-15 QNAP 台灣商城 QSW-L3208-2C6T 公開價 14,500 元，該規格有庫存，可加入購物車。未扣會員折價券，實際交期請向原廠確認。"
     },
     "installation": {
       "status": "excluded",
@@ -2504,18 +2504,18 @@
     "type": "10g",
     "price": {
       "currency": "TWD",
-      "amount": 22500,
-      "converted": 22500,
-      "confidence": "QNAP 台灣官方商店 2026-08-24 exact-model 台灣原廠保固新品公開價",
+      "amount": 26800,
+      "converted": 26800,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-04 QNAP台灣商城同型號22500元，主頁缺貨與預購2–4週文案並列，不稱立即現貨。"
+      "note": "2026-12-15 QNAP 台灣商城 QSW-M3216R-8S8T 公開價 26,800 元，該規格有庫存，可加入購物車。未扣會員折價券，實際交期請向原廠確認。"
     },
     "installation": {
       "status": "excluded",
       "note": "通路價格只含交換器本體，不含弱電箱施工、機架固定、網路配線、插座增設或通風改造。"
     },
     "image": "https://store.qnap.com.tw/cdn/shop/files/748_1686280311_E794A2E59381E59C96_QSW-M3216R-8S8T_Front_38db5254-ddcd-463e-9a96-765d68ad07f2_grande.png?v=1756372663",
-    "buyUrl": "https://store.qnap.com.tw/qsw-m3216r-8s8t.html",
+    "buyUrl": "https://store.qnap.com.tw/products/qsw-m3216r-8s8t?variant=43377099931785",
     "buyLabel": "QNAP 台灣官方商店",
     "switchProfile": {
       "rj45PortCount": 8,

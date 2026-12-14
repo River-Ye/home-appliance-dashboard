@@ -214,8 +214,8 @@
       "currency": "TWD",
       "amount": 9990,
       "converted": 9990,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900J971J/000001_1767758265.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J971J",
@@ -311,8 +311,8 @@
       "currency": "TWD",
       "amount": 1299,
       "converted": 1299,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,299，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,299，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABP5A900HDZSK/000001_1760322125.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=12781787",
@@ -406,15 +406,15 @@
     "name": "16 吋 DC 變頻電風扇",
     "price": {
       "currency": "TWD",
-      "amount": 3050,
-      "converted": 3050,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "amount": 3051,
+      "converted": 3051,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 自營單件9折，活動至2026-12-31T23:59:59+08:00。不計點數、贈品、個人券及刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLMA900EOROV/000001_1757038312.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBM3G-A900G8DK5",
-    "buyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9935801",
+    "buyLabel": "Yahoo 自營｜F-S16LMD",
     "specs": [
       "16 吋",
       "DC 變頻",
@@ -434,7 +434,7 @@
     "recommendation": "同類推薦：用不同尺寸、DC 馬達與遙控/溫控功能做價格帶比較。",
     "score": 87,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 自營此賣場列 1 年保固，範圍依原廠條款，請保留購買證明。",
     "tags": [
       "DC",
       "16 吋",
@@ -898,8 +898,8 @@
       "currency": "TWD",
       "amount": 2152,
       "converted": 2152,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,152，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,152，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB1FA900JXKNN/000001_1776674767.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15180635",
@@ -995,8 +995,8 @@
       "currency": "TWD",
       "amount": 1840,
       "converted": 1840,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,840，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,840，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB1FA900JX6MJ/000001_1776674604.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15180637",
@@ -1092,8 +1092,8 @@
       "currency": "TWD",
       "amount": 3290,
       "converted": 3290,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 3,290，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 3,290，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABPEA900JZZ0Q/000001_1778477239.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0001524/goodsDetail/TP00015240000436",
@@ -1285,8 +1285,8 @@
       "currency": "TWD",
       "amount": 1407,
       "converted": 1407,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,407，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,407，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABPMA900J334P/000001_1753932662.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14266032",
@@ -1382,8 +1382,8 @@
       "currency": "TWD",
       "amount": 1341,
       "converted": 1341,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,341，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,341，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMACAKA900G4VTV/000001_1779763282.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0006456/goodsDetail/TP00064560000408",
@@ -1479,8 +1479,8 @@
       "currency": "TWD",
       "amount": 2961,
       "converted": 2961,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,961，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,961，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABOWA900IUZ7V/000001_1780022324.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0006456/goodsDetail/TP00064560000573",
@@ -1674,8 +1674,8 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hc9/h49/348867521806366.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/DeWALT-40-cm-Drum-Fan/p/9631000",
@@ -2094,8 +2094,8 @@
     "amount": 2899,
     "converted": 2899,
     "basis": "retailer_current",
-    "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-14 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+    "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -2180,6 +2180,106 @@
     "DC直流",
     "米家App"
   ]
+},
+{
+  "id": "fan-dyson-am15",
+  "category": "fan",
+  "brand": "Dyson",
+  "model": "AM15",
+  "name": "Hot+Cool HF1 智能涼暖風扇（銀白色）",
+  "rank": 26,
+  "budget": "premium",
+  "specs": [
+    "類型：無葉片涼暖風扇，陶瓷加熱，無空氣過濾功能",
+    "風量：最高 214 L/s，可左右擺動並手動調整傾角",
+    "控制：遙控器、MyDyson App 排程、睡眠模式，15 分鐘至 9 小時定時關機",
+    "暖風：恆溫設定 12 至 32°C，附兒童鎖與傾倒斷電",
+    "尺寸：原廠列 58.5 x 20.4 x 15.2 cm，底座直徑 20.4 cm",
+    "重量：2.59 kg，電源線長 1.8 m"
+  ],
+  "description": "這款風扇可在夏天送風、冬天輔助暖房。相較上一代 AM09，AM15 加入 MyDyson 排程控制，睡眠模式會調暗顯示。",
+  "pros": [
+    "一台兼顧涼風和恆溫暖房",
+    "附遙控器，調整風向與定時不必拿手機"
+  ],
+  "cons": [
+    "涼風靠空氣流動，無法像冷氣降低室溫",
+    "沒有過濾空氣的功能，與 HP11 用途不同",
+    "Yahoo 標示的機寬與官網尺寸不同，擺放至少要容納直徑 20.4 cm 的底座並預留擺動空間"
+  ],
+  "bestFor": "希望小房間減少換季收納，且不需要額外空氣清淨功能的人。",
+  "recommendation": "只要夏天送風可先比較 AM12。常需在兩季之間切換、重視遙控與排程，可考慮 AM15。比價請確認銀白色新品和兩年保固。",
+  "score": 85,
+  "voltage": "台灣 110V／60Hz，Yahoo 標示涼風 30W、暖風 1200W。",
+  "warranty": "台灣 Yahoo 自營列原廠保固 2 年，保固範圍為產品故障，請保留購買證明。",
+  "tags": [
+    "無葉片",
+    "涼暖風扇",
+    "智慧排程",
+    "遙控器"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 9999,
+    "converted": 9999,
+    "basis": "retailer_current",
+    "confidence": "2026-12-15 Yahoo 自營同款主商品價格與供貨確認",
+    "note": "Yahoo 自營銀白色新品單機價，Dyson 台灣官網同價。未扣領券或滿額贈品價值。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "獨立放置使用，通路未列到府安裝。如需額外施工或定位服務，費用另詢。"
+  },
+  "image": "https://img.yec.tw/zp/MerchandiseImages/f43b7fae6a-Gd-11843588.jpg",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11843588",
+  "buyLabel": "Yahoo 自營｜AM15",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "found",
+    "amount": 9999,
+    "currency": "TWD",
+    "converted": 9999,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAU3C-A900JNN3E",
+    "sourceTitle": "Lowcast｜Dyson Hot+Cool HF1 AM15 銀白色 DMAU3C-A900JNN3E",
+    "evidenceSnippet": "Lowcast 的 87 天紀錄最低 9,999 元，12 月 1 日起再見此價。12 月 15 日同貨號單件活動、PChome 庫存及 price-compass 東森逐日紀錄皆可核對。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-15",
+    "note": "僅計同款台灣銀白色新品的公開報價，未計入福利品、領券與刷卡回饋。資料限可查期間。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-15",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com Dyson \"AM15\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dyson%20%22AM15%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc Dyson \"AM15\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dyson%20%22AM15%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com Dyson \"AM15\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dyson%20%22AM15%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw Dyson \"AM15\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dyson%20%22AM15%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      }
+    ]
+  }
 }
 ]);
 })();

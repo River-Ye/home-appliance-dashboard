@@ -17,11 +17,11 @@
     "name": "16 公升高效型變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 14608,
-      "converted": 14608,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "amount": 15840,
+      "converted": 15840,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 PChome 同F-YV32NN公開價NT$14,608，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同F-YV32NN公開價NT$15,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J0L88/000001_1776323540.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
@@ -311,13 +311,13 @@
       "currency": "TWD",
       "amount": 20924,
       "converted": 20924,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 Yahoo購物中心同DD201MEE0公開價NT$20,924，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4OA900JX7GH/000001_1783563034.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-DD201MEE0-19-6%E5%85%AC%E5%8D%87-PuriCare-%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-11884613.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "19.6L 級",
       "雙變頻",
@@ -409,8 +409,8 @@
       "currency": "TWD",
       "amount": 5690,
       "converted": 5690,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ34A900HD2SP/000001_1767074559.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ34-A900HD2SP",
@@ -702,8 +702,8 @@
       "currency": "TWD",
       "amount": 10583,
       "converted": 10583,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0FA900B1HPU/000001_1782813379.jpg",
@@ -800,9 +800,9 @@
       "currency": "TWD",
       "amount": 8811,
       "converted": 8811,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同F-Y18PN公開價NT$8,811，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同F-Y18PN公開價NT$8,811，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ00A900JB38A/000001_1776329911.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
@@ -896,11 +896,11 @@
     "name": "PuriCare WiFi 變頻除濕機粉紅 16 公升",
     "price": {
       "currency": "TWD",
-      "amount": 13111,
-      "converted": 13111,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "amount": 13900,
+      "converted": 13900,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 PChome 同MD161QPK3公開價NT$13,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同MD161QPK3公開價NT$13,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ07A900HQ3L5/000001_1761827365.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ07-A900HQ3L5",
@@ -1092,14 +1092,15 @@
     "name": "PuriCare 雙變頻除濕機經典款白",
     "price": {
       "currency": "TWD",
-      "amount": 15500,
-      "converted": 15500,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "amount": 14900,
+      "converted": 14900,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 自營同款單機價。未扣貨物稅退稅。不計點數、贈品、個人券及刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900JBQP2/000001_1759892926.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4Y-A900JBQP2",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12249929",
+    "buyLabel": "Yahoo 自營｜DD141QWE0",
     "specs": [
       "14 公升級",
       "雙變頻",
@@ -1119,7 +1120,7 @@
     "recommendation": "同類推薦：補入不同公升數與清淨除濕款，方便依坪數和耗能取捨。",
     "score": 81,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 自營此賣場列 3 年保固，範圍依原廠條款，請保留購買證明。",
     "tags": [
       "LG",
       "變頻",
@@ -1289,13 +1290,13 @@
       "currency": "TWD",
       "amount": 8541,
       "converted": 8541,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原賣場仍標示預購，出貨時間請向通路確認。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 Yahoo購物中心同WDEE20TW公開價NT$8,541，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T06:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900K13ZR/000001_1779265654.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-WDEE20TW-20L-%E7%AC%AC%E5%85%AD%E6%84%9F%E6%99%BA%E8%83%BD%E9%99%A4%E6%BF%95%E6%A9%9F-12132430.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "20 公升",
       "第六感智能",
@@ -1387,8 +1388,8 @@
       "currency": "TWD",
       "amount": 3790,
       "converted": 3790,
-      "confidence": "2026-12-14 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-14 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900I7NSN/000001_1767929673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900I7NSN",
@@ -1582,9 +1583,9 @@
       "currency": "TWD",
       "amount": 5571,
       "converted": 5571,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同F-Y12PS公開價NT$5,571，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-14T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同F-Y12PS公開價NT$5,571，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J9FH9/000001_1776325410.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J9FH9",
@@ -1678,11 +1679,11 @@
     "name": "12公升 PCI 自動除菌離子除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 9499,
-      "converted": 9499,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 7999,
+      "converted": 7999,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同DW-PT12HT-W公開價NT$9,499，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-15 PChome 同DW-PT12HT-W公開價NT$7,999，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ08A900JPCL1/000001_1770962000.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900JPCL1",
@@ -1778,8 +1779,8 @@
       "currency": "TWD",
       "amount": 9500,
       "converted": 9500,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,500，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,500，購前請先確認供貨與實際金額。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ01A900GSFGX/000001_1767322095.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0003952/goodsDetail/TP00039520005942",
@@ -1875,9 +1876,9 @@
       "currency": "TWD",
       "amount": 20357,
       "converted": 20357,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,357，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,357，購前請先確認供貨與實際金額。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h5d/ha9/421140861976606.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13553689",
@@ -2176,9 +2177,9 @@
       "currency": "TWD",
       "amount": 7690,
       "converted": 7690,
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,690，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,690，購前請先確認供貨與實際金額。"
     },
     "image": "https://i2.momoshop.com.tw/1781626760/goodsimg/0015/034/893/15034893_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15034893",
@@ -2790,8 +2791,8 @@
       "amount": 20900,
       "converted": 20900,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-14 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,900，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,900，購前請先確認供貨與實際金額。"
     },
     "installation": {
       "status": "not_stated",
@@ -2886,11 +2887,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 9628,
-      "converted": 9628,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "amount": 10440,
+      "converted": 10440,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 PChome 同F-YV20QBH公開價NT$9,628，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-15 PChome 同F-YV20QBH公開價NT$10,440，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -2939,8 +2940,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-12-14",
-      "note": "2026-12-14 12/02 圖表最低 NT$9,396，缺同日商品頁單件價與供貨互證。"
+      "checkedAt": "2026-12-15",
+      "note": "2026-12-15 12/02 圖表最低 NT$9,396，缺同日商品頁單件價與供貨互證。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3329,8 +3330,8 @@
     "evidenceSnippet": "",
     "sourceKind": "not_found",
     "confidence": "not_found",
-    "checkedAt": "2026-12-14",
-    "note": "2026-12-14 PChome 三天記錄與 12/13 原頁均為 NT$25,900。金亞同型號另列 NT$20,000，未核實原日成交條件及大地棕版本，暫不採較高價為史低。"
+    "checkedAt": "2026-12-15",
+    "note": "2026-12-15 PChome 三天記錄與 12/13 原頁均為 NT$25,900。金亞同型號另列 NT$20,000，未核實原日成交條件及大地棕版本，暫不採較高價為史低。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -3580,6 +3581,107 @@
     "好市多",
     "一級能效"
   ]
+},
+{
+  "id": "dehumidifier-3m-fd-y180l-plus",
+  "category": "dehumidifier",
+  "brand": "3M",
+  "model": "FD-Y180L Plus",
+  "name": "18 公升雙效空氣清淨除濕機",
+  "rank": 38,
+  "budget": "mid",
+  "specs": [
+    "除濕：18L／日（27°C、相對濕度 60%），適用 22 坪",
+    "清淨：CADR 126 CFM，適用 4 至 10.5 坪，濾網 Y200-F",
+    "水箱：容量 6.2L，滿水水位 5.1L，可連續排水",
+    "模式：獨立清淨、自動除濕、乾衣與睡眠，可顯示 PM2.5",
+    "尺寸：寬 38.4 x 深 28.3 x 高 65.9 cm",
+    "重量：19.1 kg",
+    "供電：110V／60Hz，除濕 246W、清淨 38W"
+  ],
+  "description": "18 公升款與 20 公升 Plus 款的機身尺寸相同，清淨風量也同為 126 CFM。選購時可按除濕需求、單機報價與保固比較。",
+  "pros": [
+    "除濕和清淨能分開使用",
+    "可連續排水，適合長時間室內晾衣"
+  ],
+  "cons": [
+    "清淨適用面積比除濕小，濾網另計",
+    "3M 旗艦店文字列能源因數 2.77，規格圖與能效標示列 3.05 L/kWh，請以實機標籤為準",
+    "其他通路有較低報價，但保固條件不同，建議先向賣家確認。"
+  ],
+  "bestFor": "臥室或小客廳需要除濕和清淨，希望一台機器兼顧兩種用途的人。",
+  "recommendation": "先看清淨需求是否在 10.5 坪內，再比較 18L 與 20L Plus 的價差和保固。選購時確認型號含 Plus，並向賣家核對機身能效標籤。",
+  "score": 81,
+  "voltage": "3M 台灣旗艦店規格圖列 AC 110V／60Hz，除濕 246W。",
+  "warranty": "3M 台灣原廠維修表可選 FD-Y180L Plus。保固資格憑購買證明或保證書認定，旗艦店未明列期限。momo 另列一年，不適用於其他賣場。",
+  "tags": [
+    "18L 除濕",
+    "空氣清淨",
+    "室內乾衣",
+    "連續排水"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 18990,
+    "converted": 18990,
+    "basis": "retailer_current",
+    "confidence": "2026-12-15 核對 3M 台灣官方旗艦店單機在售價",
+    "note": "採 3M 旗艦店未加購濾網的單機價，未扣退稅、點數或信用卡回饋。查核當天 Yahoo 自營另有 14,241 元單件優惠，但賣場明列無保固。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "獨立放置使用，通路未列到府安裝。如需另設排水管線，施工費須另詢。"
+  },
+  "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10816948/0/639216244622670000?v=1",
+  "buyUrl": "https://shop.3m.com.tw/SalePage/Index/10816948",
+  "buyLabel": "3M 台灣官方旗艦店｜18L Plus",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-15",
+    "note": "price-compass 近 65 天僅追蹤 3M 旗艦店，最低 18,990 元，高於 Yahoo 現價。飛比列出當期商品和替換濾網，未查得可驗證日期、版本與供貨的跨通路低點。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-15",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"FD-Y180L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FD-Y180L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"FD-Y180L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FD-Y180L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"FD-Y180L Plus\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FD-Y180L%20Plus%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"FD-Y180L Plus\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FD-Y180L%20Plus%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      }
+    ]
+  }
 }
 ]);
 })();
