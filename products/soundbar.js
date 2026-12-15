@@ -19,13 +19,13 @@
       "currency": "TWD",
       "amount": 44900,
       "converted": 44900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Yahoo購物中心同HW-Q990F公開價NT$44,900，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMDR5/000001_1773978957.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Samsung-%E4%B8%89%E6%98%9F-11-1-4%E8%81%B2%E9%81%93-%E8%97%8D%E7%89%99%E8%81%B2%E9%9C%B8-HW-Q990F-ZW-11688500.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "11.1.4 聲道",
       "無線後環繞",
@@ -315,13 +315,13 @@
       "currency": "TWD",
       "amount": 20330,
       "converted": 20330,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 PChome 同HT-A7100公開價NT$20,330，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-16 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAAN8-A900K0Y8L",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "5.0.2 聲道 / 9 單體",
       "360 Spatial Sound Mapping",
@@ -805,13 +805,13 @@
       "currency": "TWD",
       "amount": 21900,
       "converted": 21900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "Yahoo 自營同款單機價。不扣頁面另列的 NT$500 折價券，安裝條件另詢。不計點數、贈品、個人券及刷卡回饋。"
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAODA900JCHIM/000007_1769583526.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12197746",
-    "buyLabel": "Yahoo 自營｜S80TR",
+    "buyLabel": "Yahoo 自營｜S80TR（當日價格／供貨待確認）",
     "specs": [
       "5.1.3 聲道",
       "Dolby Atmos",
@@ -1113,13 +1113,13 @@
       "currency": "TWD",
       "amount": 9016,
       "converted": 9016,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Yahoo購物中心同HT-S40R公開價NT$9,016，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T19:58:59+08:00。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SONY-%E7%B4%A2%E5%B0%BC-5-1-%E8%81%B2%E9%81%93-SOUNDBAR-%E5%AE%B6%E5%BA%AD%E5%8A%87%E9%99%A2%E7%B5%84-HT-S40R-10067449.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "5.1 聲道",
       "後環繞",
@@ -1412,13 +1412,13 @@
       "currency": "TWD",
       "amount": 28590,
       "converted": 28590,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Yahoo購物中心同BAR 800 MK2公開價NT$28,590，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900J56OK/000001_1755250707.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/JBL-BAR800-MK2-7-1%E8%81%B2%E9%81%93%E5%AE%B6%E5%BA%AD%E5%8A%87%E9%99%A2%E5%96%87%E5%8F%AD-%E8%8B%B1%E5%A4%A7%E5%85%AC%E5%8F%B8%E8%B2%A8%E4%B8%80%E5%B9%B4%E4%BF%9D%E5%9B%BA-12156647.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "7.1 聲道",
       "無線後環繞",
@@ -1610,13 +1610,13 @@
       "currency": "TWD",
       "amount": 28405,
       "converted": 28405,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-12 PChome 同HT-A8000公開價NT$28,405，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-10T23:59:59+08:00。"
+      "note": "2026-12-16 原頁已無此商品的購買按鈕。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM1D-A900HTC64",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "11 單體",
       "Dolby Atmos",
@@ -2418,13 +2418,13 @@
       "currency": "TWD",
       "amount": 633,
       "converted": 633,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Yahoo購物中心同SS0220-CS2000PBK公開價NT$633，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h21/hac/367883491278878.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Soodatek-2-0%E8%81%B2%E9%81%93%E4%BA%8C%E5%90%88%E4%B8%80Soundbar-SS0220-CS2000PBK-11633433.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "2.0 聲道",
       "二合一分離式設計",
@@ -3545,7 +3545,7 @@
       "status": "not_stated",
       "note": "商品價含一般包裹運送；未明示到府安裝。壁掛施工、喇叭腳架、延長線與隱藏配線費用須另確認。"
     },
-    "image": "https://images.philips.com/is/image/philipsconsumer/8ded56f05d1a41cb879eb3950070ec96?$pnglarge$",
+    "image": "https://images.philips.com/is/image/philipsconsumer/tpv_78184?$png$&wid=920&hei=920&fit=constrain",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Soundbars-Home-Theater/Philips-714-Dolby-Atmos-Soundbar-TAB875096/p/159453",
     "buyLabel": "Costco 好市多",
     "specs": [

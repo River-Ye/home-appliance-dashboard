@@ -399,11 +399,11 @@
     "name": "雙越野高智商旗艦級掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 24912,
-      "converted": 24912,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 26980,
+      "converted": 26980,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同Qrevo Edge 2 Pro公開價NT$24,912，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-16 PChome 同Qrevo Edge 2 Pro公開價NT$26,980，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JPHOP/000001_1782870240.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JPHOP",
@@ -990,13 +990,13 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營同款單機價。不計點數、贈品、個人券及刷卡回饋。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J0KF3/000001_1765762606.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11812772",
-    "buyLabel": "Yahoo 自營｜DEEBOT N50",
+    "buyLabel": "Yahoo 自營｜DEEBOT N50（當日價格／供貨待確認）",
     "specs": [
       "20000Pa",
       "雙恆貼邊",
@@ -1575,15 +1575,15 @@
     "name": "全能滾筒旗艦機皇掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 21042,
-      "converted": 21042,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 24681,
+      "converted": 24681,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "Yahoo 購物中心自營，Roomba Max 705 Combo 單件公開價 NT$24,681。滿1件享95折，活動至 2027-03-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900JCCJT/000001_1782802020.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900JCCJT",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11897921",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "滾筒旗艦",
       "全能掃拖",
@@ -1603,7 +1603,7 @@
     "recommendation": "同類推薦：列入 iRobot 旗艦代表機種，適合和同品牌下一階機型一起比較。",
     "score": 90,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。",
     "tags": [
       "旗艦",
       "滾筒",
@@ -1674,14 +1674,15 @@
     "name": "熱旋風延邊避障全能掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 13480,
-      "converted": 13480,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 12999,
+      "converted": 12999,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營，Roomba Plus 505 Combo 單件公開價 NT$12,999。未另扣個人券、點數或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900ITF7U/000001_1782802931.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900ITF7U",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12225717",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "熱旋風",
       "延邊避障",
@@ -1701,7 +1702,7 @@
     "recommendation": "同類推薦：列入 iRobot 次旗艦代表機種，適合和同品牌下一階機型一起比較。",
     "score": 87,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。",
     "tags": [
       "次旗艦",
       "延邊清潔",
@@ -2740,11 +2741,11 @@
     "name": "AI 汙漬偵測濕乾掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 17900,
-      "converted": 17900,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 19900,
+      "converted": 19900,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-14 Dyson 台灣商城 Spot+Scrub Ai RB05 黑色 217994-01，單機方案特價 17,900 元。未扣贈品價值，另有不同配件組合。"
+      "note": "Dyson 台灣商城 RB05 黑色 217994-01 單機特價，未折算贈品或加購方案。採公開單件售價，未計入會員券、點數或信用卡回饋。"
     },
     "image": "https://dysonshop.blob.core.windows.net/products/dyson-spot-scrub-ai-black/hero-1780338742-480x480.jpg",
     "buyUrl": "https://shop.dyson.tw/robot-vacuums/robot/dyson-spot-scrub-ai-black-217994-01",
@@ -3243,13 +3244,13 @@
       "currency": "TWD",
       "amount": 9299,
       "converted": 9299,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-08 Yahoo購物中心同H50 Pro公開價NT$9,299，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/DBA14833A1-SP-22450109.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E5%B0%8F%E7%B1%B3-Xiaomi-%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-H50-Pro-12052496.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "15,000Pa 吸力",
       "掃／拖雙機械臂；主刷與邊刷雙抗纏繞",
@@ -3458,11 +3459,11 @@
     "name": "搖滾天王超薄活水滾筒掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 23912,
-      "converted": 23912,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 25980,
+      "converted": 25980,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同Qrevo Edge 2 Flow公開價NT$23,912，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-16 PChome 同Qrevo Edge 2 Flow公開價NT$25,980，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900K7R6R/000001_1785985365.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900K7R6R",
@@ -3786,11 +3787,11 @@
     "name": "Xiaomi 掃拖機器人 6",
     "price": {
       "currency": "TWD",
-      "amount": 14887,
-      "converted": 14887,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 14999,
+      "converted": 14999,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同PV32GL公開價NT$14,887，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-16 PChome 同PV32GL公開價NT$14,999，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -4606,15 +4607,15 @@
     "name": "Roomba Plus 675 Combo AI高壓噴灑滾筒掃拖機器人（極夜黑）",
     "price": {
       "currency": "TWD",
-      "amount": 21212,
-      "converted": 21212,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "amount": 21831,
+      "converted": 21831,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營，Roomba Plus 675 Combo 單件公開價 NT$21,831。滿1件享95折，活動至 2027-03-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900KIEP4/000001_1792650810.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900KKP0O",
-    "buyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12288937",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "類型：掃拖機器人＋AutoWash多功能基座；Roomba Plus 675 Combo極夜黑",
       "30,000Pa吸力與SealForce地毯清潔；SprayForce高壓噴淋預處理乾硬污漬",
@@ -4625,7 +4626,7 @@
       "主機長35.4 × 寬35.5 × 高9.98cm、4.95kg；基座深48.4 × 寬35 × 高47.5cm、8.15kg（PChome文字規格）",
       "5200mAh電池；Wi-Fi僅2.4GHz；通路標示隨附110V變壓器；頻率未標示"
     ],
-    "description": "Plus 675把既有405/505的雙旋轉拖布路線改為噴淋預處理與熱水滾筒，並增加30,000Pa吸力與主動割毛設計；比較用型號為極夜黑，供貨依同色原通路頁核對。",
+    "description": "Plus 675把既有405/505的雙旋轉拖布路線改為噴淋預處理與熱水滾筒，並增加30,000Pa吸力與主動割毛設計；比較用型號為極夜黑，供貨以 Yahoo 極夜黑單機賣場為準。",
     "pros": [
       "高壓噴淋加滾筒刷洗，適合廚房餐區乾硬污漬",
       "割毛主刷、滾筒延伸及完整基座維護，補足既有505的清潔選項",

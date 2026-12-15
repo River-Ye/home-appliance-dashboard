@@ -57,17 +57,17 @@
     "recommendation": "綜合推薦：R723WG 在第二代 5 件容量、雙蒸氣、台灣售後與價格之間最均衡。",
     "releaseDate": "2024-10-09",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 42811,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-23",
-      "note": "已查核 R723WG 的官方產品頁、可信新品通路與公開比價入口；未找到可重現、符合 exact-model 且排除會員個人化折扣、信用卡回饋、點數、福利品、展示機、拆封品、二手及整新品的歷史最低價，因此不以本輪現價推定史低。"
+      "converted": 42811,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1L-A900HWRUQ",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome LG 樂金 Styler蒸氣電子衣櫥第二代R723WG 五件組 (雲霧白)",
+      "evidenceSnippet": "Lowcast 85 天記錄中，11/1～11/15 的 R723WG（雲霧白）最低為 NT$42,811。2026-11-01 PChome DPAI1L-A900HWRUQ 的網路價相同，當次庫存 5 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -801,13 +801,13 @@
       "currency": "TWD",
       "amount": 13410,
       "converted": 13410,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 賣場標示預購，預計出貨日 2026/12/17 至 2026/12/21。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-16 賣場標示預購，預計出貨日 2026/12/18 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
     "specs": [
       "電競椅",
       "高背",
@@ -889,10 +889,10 @@
     "name": "Aeron 全功能人體工學椅 C Size",
     "price": {
       "currency": "TWD",
-      "amount": 38900,
-      "converted": 38900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同Aeron C Size公開價NT$38,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 36900,
+      "converted": 36900,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 PChome 同Aeron C Size公開價NT$36,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBV09A900IUC3Q/000001_1754552553.jpg",
@@ -927,16 +927,16 @@
     "releaseDate": "1994",
     "historicalLow": {
       "status": "found",
-      "amount": 38900,
+      "amount": 36900,
       "currency": "TWD",
-      "converted": 38900,
+      "converted": 36900,
       "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBV09-A900IUC3Q",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Herman Miller 【世代家具】Aeron 人體工學椅 - 全功能｜石墨黑｜C SIZE｜原廠授權代理商",
-      "evidenceSnippet": "Lowcast 同一 PChome SKU DCBV09-A900IUC3Q 的67天記錄摘要最低為 NT$38,900，2026-11-21歷史點同額；當日原主頁同Aeron C Size公開單件價38,900、可宅配與可用購買動作，API Qty 1。",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Herman Miller 【世代家具】Aeron 人體工學椅 - 全功能｜石墨黑｜C SIZE｜原廠授權代理商",
+      "evidenceSnippet": "Lowcast 86 天記錄中，2026-12-15 的石墨黑全功能 C SIZE 收盤價為 NT$36,900。12/16 PChome DCBV09-A900IUC3Q 同額，可宅配與加入購物車，API 庫存 1 件。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-27",
-      "note": "僅為同型號同規格、同一PChome新品刊登67天可驗證價格記錄最低，不保證全網或上市以來最低；67天為來源摘要明示範圍，初始圖表載入29天。未扣個人券、點數、信用卡回饋、贈品或會員個人優惠。"
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1088,13 +1088,13 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 賣場標示預購，預計出貨日 2026/12/26 至 2026/12/29。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 賣場標示預購，預計出貨日 2026/12/27 至 2026/12/29。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ0A-A900IGLW6",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
     "specs": [
       "人體工學",
       "透氣網椅",
@@ -2575,9 +2575,9 @@
       "currency": "TWD",
       "amount": 8999,
       "converted": 8999,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 SIDIZ 原 T50 產品連結回傳 404。T50 二代為不同款式。 保留先前參考價 TWD 8,999，購前請先確認供貨與實際金額。"
+      "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。T50 二代規格不同，保留一代參考價，供貨待確認。"
     },
     "image": "https://www.sidiz.com.tw/cdn/shop/files/SIDIZ_MOMO_T50_5_1200x1200.jpg?v=1699345664",
     "buyUrl": "https://www.sidiz.com.tw/products/sidiz-t50",

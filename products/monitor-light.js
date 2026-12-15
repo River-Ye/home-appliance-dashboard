@@ -133,10 +133,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 5290,
-      "converted": 5290,
+      "amount": 5790,
+      "converted": 5790,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 人工核對官方台灣商城／代理商單品選項公開價格，不扣會員折抵、信用卡回饋或加購優惠。"
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "BenQ 台灣商城 ScreenBar Halo 2 無線旋鈕版。採公開單件售價，未計入會員券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -612,10 +613,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 2990,
-      "converted": 2990,
+      "amount": 3290,
+      "converted": 3290,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 人工核對官方台灣商城／代理商單品選項公開價格，不扣會員折抵、信用卡回饋或加購優惠。"
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "BenQ 台灣商城 ScreenBar 標準款。採公開單件售價，未計入會員券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1178,8 +1180,8 @@
       "amount": 103.99,
       "converted": 3440,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
-      "note": "2026-12-15 原購買頁回傳 HTTP 404，無法核實同版本價格及庫存。 保留先前參考價 USD 103.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
+      "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。同版本供貨待確認，保留先前參考價。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1187,7 +1189,7 @@
     },
     "image": "https://store.yeelight.com/cdn/shop/files/01.jpg?v=1745911254",
     "buyUrl": "https://store.yeelight.com/products/yeelight-monitor-light-bar-pro-flagship-edition",
-    "buyLabel": "Yeelight 美國官方商店（當日價格／供貨待確認）",
+    "buyLabel": "Yeelight 美國官方商店（原頁失效）",
     "specs": [
       "類型：桌機螢幕磁吸夾掛式前照＋RGB 工作燈",
       "配光：前方工作照明與後方氣氛光；磁吸燈體可調25°",

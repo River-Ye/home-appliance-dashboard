@@ -2221,11 +2221,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 9999,
-    "converted": 9999,
+    "amount": 15900,
+    "converted": 15900,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 Yahoo 自營同款主商品價格與供貨確認",
-    "note": "Yahoo 自營銀白色新品單機價，Dyson 台灣官網同價。未扣領券或滿額贈品價值。"
+    "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-16 Yahoo購物中心同AM15公開價NT$15,900，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",

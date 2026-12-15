@@ -1004,11 +1004,11 @@
     "name": "儲熱式溫水洗淨便座含原廠基本安裝",
     "price": {
       "currency": "TWD",
-      "amount": 6990,
-      "converted": 6990,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 6190,
+      "converted": 6190,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-14 PChome 同DL-F610RTWS公開價NT$6,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-16 PChome 同DL-F610RTWS公開價NT$6,190，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL8LA900GH6F4/000001_1724400418.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900GH6F4",
@@ -1103,15 +1103,15 @@
     "name": "纖薄美型瞬熱式溫水洗淨便座",
     "price": {
       "currency": "TWD",
-      "amount": 15752,
-      "converted": 15752,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "amount": 16110,
+      "converted": 16110,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營，DL-RT30TWWS 單件公開價 NT$16,110。滿1件享9折，活動至 2027-04-06T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。安裝費另確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900I0L73/000001_1729761324.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900JB2RC",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11368762",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "瞬熱式",
       "纖薄設計",
@@ -1132,7 +1132,7 @@
     "recommendation": "同類推薦：補入 TOTO、Panasonic、KOHLER 不同功能帶，方便看安裝與保固。",
     "score": 80,
     "voltage": "110V 台灣通路，浴廁需有安全插座",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。",
     "tags": [
       "Panasonic",
       "瞬熱",
@@ -1191,8 +1191,8 @@
       ]
     },
     "installation": {
-      "status": "included_basic",
-      "note": "含基本安裝，通路先配送再約安裝，約 14 至 21 個工作天；額外管線、插座另計。"
+      "status": "not_stated",
+      "note": "此賣場未明列含基本安裝，請先確認安裝費、馬桶孔距與形狀、進水及接地插座，特殊施工另計。"
     }
   },
   {
@@ -1208,12 +1208,12 @@
       "currency": "TWD",
       "amount": 13900,
       "converted": 13900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 賣場標示預購，預計出貨日 2027/01/09 至 2027/01/12。保留先前參考價，實際售價及交期請向通路確認。"
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 賣場標示預購，預計出貨日 2027/01/10 至 2027/01/12。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JEEZE/000001_1776140283.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JEEZE",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
     "specs": [
       "瞬熱式",
       "溫水洗淨",
@@ -2087,15 +2087,15 @@
       "amount": 21032,
       "converted": 21032,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營，DL-RU60TWWS 單件公開價 NT$21,032。滿711享88折，活動至 2027-04-01T02:59:59+08:00。未另扣個人券、點數或信用卡回饋。安裝費另確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAL8LA900J5KLF/000001_1777432730.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900J5KLF",
-    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12293624",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "installation": {
       "status": "not_stated",
-      "note": "選定PChome DMAL8L-A900J5KLF頁未明載含基本安裝；不可套用同型號其他通路含安裝方案。先確認安裝費、馬桶孔距與形狀、進水及有接地的110V浴廁安全插座，特殊施工另計。"
+      "note": "此賣場未明列含基本安裝，請先確認安裝費、馬桶孔距與形狀、進水及接地插座，特殊施工另計。"
     },
     "specs": [
       "瞬熱式溫水洗淨便座；智慧雙溫控與 nanoe X",
@@ -2121,7 +2121,7 @@
     "recommendation": "進階瞬熱推薦：與既有DL-PSTK09／DL-PU30並列比較，以實際需求衡量功能價差，下單前確認所選優惠方案安裝費。",
     "score": 90,
     "voltage": "110V／60Hz、870W；浴廁需接地安全插座並避開直接淋水。",
-    "warranty": "台灣公司貨原廠保固1年；同型號PChome DMAL6W-A900JEF7V頁明示，所選賣場服務與安裝另洽確認。",
+    "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。",
     "tags": [
       "Panasonic",
       "瞬熱式",

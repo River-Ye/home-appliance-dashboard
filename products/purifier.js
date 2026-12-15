@@ -54,16 +54,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 4762,
+      "amount": 4761,
       "currency": "TWD",
-      "converted": 4762,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900AU9PA",
-      "sourceTitle": "Coway AP-1019C 原商品頁",
-      "evidenceSnippet": "2026-12-03 原商品主標題：5-10坪 綠淨力玩美雙禦空氣清淨機 AP-1019C(純淨白)(贈活性碳濾網)；PChome DMAU3E-A900AU9PA 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 12；採公開價 NT$4,762。 低於原有同款紀錄。",
-      "sourceKind": "retailer_page",
+      "converted": 4761,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAU3E-A900AU9PA",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Coway 5-10坪 綠淨力玩美雙禦空氣清淨機 AP-1019C(純淨白)(贈活性碳濾網)",
+      "evidenceSnippet": "Lowcast 82 天記錄中，11/1～11/2 的 AP-1019C（純淨白主機）最低為 NT$4,761。2026-11-02 PChome DMAU3E-A900AU9PA 的公開折扣價相同，當次庫存 7 件。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-03",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -541,17 +541,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 23751,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Blueair ClassicPro CP9i: 蝦皮商城 - 淨博-外銷歐美日專業空氣清淨濾網 適用Blueair ClassicPro CP7i 6700i CP9i 6900i空氣清淨機替換用高效HEPA濾網濾芯 型號/規格不相符；LBJ Blueair ClassicPro CP9i: Momo富邦購物 (店+)【Blueair】ClassicPro 空氣清淨機 CP9i(最大適用44坪) 型號/規格不相符；LBJ Blueair ClassicPro CP9i: 樂天市場 - 歐洲精品家電團購生活館 歐洲精品家電團購生活館 Blueair ClassicPro空氣清淨機 CP9i 型號/規格不相符。"
+      "converted": 23751,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAUE4-A900IJCAP",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Blueair HINSPure紫藍光 高效抑菌空氣清淨機CP9i(適用22-43坪)",
+      "evidenceSnippet": "Lowcast 74 天記錄中，11/2 的 CP9i（ClassicPro 主機）最低為 NT$23,751。2026-11-02 PChome DMAUE4-A900IJCAP 的公開折扣價相同，當次庫存 8 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1190,10 +1190,10 @@
     "name": "Purifier Hot+Cool 三合一涼暖智能空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 13688,
-      "converted": 13688,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 PChome 同HP11公開價NT$13,688，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T09:59:59+08:00。",
+      "amount": 14900,
+      "converted": 14900,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 PChome 同HP11公開價NT$14,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900J2MV6/000001_1767758338.jpg",

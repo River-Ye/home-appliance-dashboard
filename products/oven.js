@@ -1022,11 +1022,11 @@
     "name": "25 公升獨立式蒸烤爐",
     "price": {
       "currency": "TWD",
-      "amount": 9599,
-      "converted": 9599,
+      "amount": 10800,
+      "converted": 10800,
       "basis": "retailer_current",
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 PChome 同WSO2500B公開價NT$9,599，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 PChome 同WSO2500B公開價NT$10,800，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ6QA900EO5DH/000001_1704094465.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO5DH",
@@ -1424,13 +1424,13 @@
       "currency": "TWD",
       "amount": 12112,
       "converted": 12112,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同WSO322EB公開價NT$12,112，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026/12/16 07:59:59。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBJ6QA900EO9M8/000001_1716271473.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "32L",
       "尺寸：寬 53 x 深 45.7 x 高 40.5 cm",
@@ -1923,13 +1923,13 @@
       "currency": "TWD",
       "amount": 43920,
       "converted": 43920,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同VE8966公開價NT$43,920，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026/12/16 07:59:59。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "蒸烘烤",
       "尺寸：寬 59.5 x 深 49.5 x 高 45.7 cm",

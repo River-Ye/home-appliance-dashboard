@@ -2792,17 +2792,17 @@
     "recommendation": "可與既有 MR-WX53C 比較容量、SMART AI 及新水箱布局；適合重視六門分區與65cm寬機身的家庭，選購前確認配送安裝總價和散熱空間。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 64515,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-06",
-      "note": "已查 MR-WZ54N exact-model 價格搜尋、FindPrice 與飛比，並檢視 PChome、momo、全聯現售頁；只取得當下售價或比價索引，未取得附日期的可信新品歷史價格。MR-WZ54K、分期每期金額、個人券與回饋均不採。"
+      "converted": 64515,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAC34-A900KEBDC",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome MITSUBISHI 三菱 543公升變頻SMART AI日本製六門電冰箱MR-WZ54N-W-C星光白",
+      "evidenceSnippet": "Lowcast 85 天記錄中，11/1～11/12 的 MR-WZ54N-W-C（543 公升星光白）最低為 NT$64,515。2026-11-01 PChome DPAC34-A900KEBDC 的網路價相同，當次庫存 5 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -5017,8 +5017,8 @@
       "amount": 68490,
       "converted": 68490,
       "basis": "retailer_current",
-      "confidence": "2026-11-14 核對 PChome 主商品名稱、圖片、公開價及商品 API（同 PID、Qty 2）。",
-      "note": "PChome 原商品公開價 NT$68,490，可下單由廠商約配。官方登錄贈品、個人優惠券與信用卡回饋未折入。"
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 原頁已無此商品的購買按鈕。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -5026,7 +5026,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DPACHEA900KO2J4/000001_1793948265.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPACHE-A900KO2J4",
-    "buyLabel": "PChome 24h購物（可下單／廠商約配）",
+    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
     "specs": [
       "容量：550L。冷藏室 267L、冷凍室 103L、蔬果室 115L，日本製六門。",
       "尺寸：寬 68.5 x 深 69.9 x 高 182.8 cm",

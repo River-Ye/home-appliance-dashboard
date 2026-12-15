@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15",
+  "checkedAt": "2026-12-16",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -106251,6 +106251,537 @@
       "candidateReviews": [],
       "reviewerNote": "以 AS301GW10 分站查詢、比對四站完整型號與故障關鍵字，並查 PTT 家電板標題。分站 RSS 結果離題，Dcard 與 Reddit 站內頁取得受限。所查資料無法證明同一問題有跨兩站六位獨立作者回報。",
       "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "wifi-asus-rt-be58-go",
+      "brand": "ASUS",
+      "category": "wifi",
+      "model": "RT-BE58 Go",
+      "name": "BE3600 雙頻 Wi-Fi 7 迷你旅行路由器",
+      "status": "completed",
+      "reviewedAt": "2026-12-16",
+      "reviewBatch": "wifi",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "RT-BE58 Go 有一位回報 AP 模式偶爾斷網，另一位提到 iPad 在指定網路卡住，兩者都在 Mobile01。其餘串文包括主路由設定、電視串流速度和購前詢問，分開處理。",
+      "reviewerNote": "RT-BE58 Go 的兩則連線回報情境不同，且同站，未達兩站六人。沒有把原作者更新、純詢問、不同路由器的故障或沒有描述故障的評分當個案。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=110&t=7276578",
+          "title": "RT-BE58 Go WiFi 不穩定",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "tsengmark"
+          ],
+          "locator": "文章 93325919、93329618、93359325",
+          "sourceExcerpt": "樓主描述 AP 模式下筆電與手機使用十多分鐘後斷網，後續留言稱換韌體後趨於穩定。",
+          "specificReason": "同一帳號前後更新只算一位，其他回覆談別款或建議送修。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7260639",
+          "title": "ASUS BE58 go輸給上一代AX57 go???",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "william123qwe",
+            "S2323060"
+          ],
+          "locator": "文章 93162603、93469824",
+          "sourceExcerpt": "樓主比較兩機測速，第 7 樓回報 iPad 使用關閉 Wi-Fi 7 的 IoT 網路時卡住，需重新連線。",
+          "specificReason": "iPad 症狀只看到一位用戶親述，樓主的測速比較不算另一例。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&p=1&t=7252115",
+          "title": "使用華碩 路由器 如何 設置 mod觀看",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "萱萱伺服日記"
+          ],
+          "locator": "文章 93058684",
+          "sourceExcerpt": "文中 RT-BE58 Go 是旁路由，使用者描述主路由 RT-BE82U 更新後 MOD 無法連線。",
+          "specificReason": "發生變動的是另一型號主機，未能確認故障出在旁路由。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&t=7284352",
+          "title": "用手機分享網路給電視看NETFLEX被降速?",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "k.feng"
+          ],
+          "locator": "文章 93410314 第 2 至 5 點",
+          "sourceExcerpt": "電視觀看串流影片時速度偏低，筆電正常，改用手機直接分享熱點也遇到相同狀況。",
+          "specificReason": "繞過路由器仍出現同一情形，無法歸因於這台路由器。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7230854",
+          "title": "ASUS RT-BE58 GO簡單開箱",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "orangeroad"
+          ],
+          "locator": "文章 92867244",
+          "sourceExcerpt": "樓主介紹購買原因及機身，並將規格與 RT-AX57 Go 比較。",
+          "specificReason": "文中所述過去收訊不理想的機器是另一品牌的行動路由器。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&p=2&t=7230854",
+          "title": "ASUS RT-BE58 GO簡單開箱（第 2 頁）",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "aru"
+          ],
+          "locator": "文章 92919881",
+          "sourceExcerpt": "回覆者提供 USB 實測，提醒使用手機網路分享時輸出功率可能不夠替手機快速充電。",
+          "specificReason": "這是對 USB 外接手機的供電觀察，沒有回報 AP 模式斷網。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&p=7&t=7255628",
+          "title": "ASUS RT-BE58 Go 雙頻迷你路由器開箱（第 7 頁）",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "高頻維度"
+          ],
+          "locator": "文章 93108332",
+          "sourceExcerpt": "第 62 樓討論商務用途、手機熱點與 WISP 模式。",
+          "specificReason": "該回覆談及適用情境，沒有描述自己遇到的設備故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&p=8&t=7255628",
+          "title": "ASUS RT-BE58 Go 雙頻迷你路由器開箱（第 8 頁）",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "littleb7140",
+            "tonywong1108"
+          ],
+          "locator": "第 72 樓及其回覆",
+          "sourceExcerpt": "兩款路由器的比較留言提到價格、外觀與供電方式。",
+          "specificReason": "比較兩款的購買意見，沒有描述這款華碩路由器連線失敗。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/3c/p/261084592",
+          "title": "路由器與 MOD 連接問題",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "3C 板 261084592 本文與更新",
+          "sourceExcerpt": "發文者在購買前詢問如何讓 MOD 及電腦共用唯一 LAN 埠，之後決定改買 BE58U。",
+          "specificReason": "未購入這款 Go 路由器，無法支持任何實際故障的判斷。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DRAF01-A900JLSIG",
+          "title": "ASUS 華碩 RT-BE58 Go BE3600 AiMesh 雙頻WiFi 7無線Gigabit迷你型路由器(分享器) - PChome 24h購物",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "王**",
+            "施**",
+            "黃**"
+          ],
+          "locator": "最相關評價第一頁，2026/11/20 至 12/07",
+          "sourceExcerpt": "三則可見評價談攜帶、操作及手機連接，其中一位提醒留意散熱。",
+          "specificReason": "散熱提醒未附故障經過，星等與其他分頁不計入回報人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12171355",
+          "title": "華碩 RT-BE58 GO 迷你型路由器",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "賣場 12171355 商品評價",
+          "sourceExcerpt": "此賣場顯示尚無任何評價，列有顧客諮詢入口。",
+          "specificReason": "商品規格和店家保固文字都無法作為使用者經驗的證據。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Reddit",
+        "Dcard",
+        "PChome 24h",
+        "Yahoo購物中心"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com ASUS \"RT-BE58 Go\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20ASUS%20%22RT-BE58%20Go%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc ASUS \"RT-BE58 Go\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20ASUS%20%22RT-BE58%20Go%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com ASUS \"RT-BE58 Go\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20ASUS%20%22RT-BE58%20Go%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw ASUS \"RT-BE58 Go\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20ASUS%20%22RT-BE58%20Go%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RT-BE58 Go\" 災情 問題 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RT-BE58%20Go%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RT-BE58 Go\" 災情 問題 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RT-BE58%20Go%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RT-BE58 Go\" 災情 問題 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RT-BE58%20Go%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RT-BE58 Go\" issue problem failure",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RT-BE58%20Go%22%20issue%20problem%20failure"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=110&t=7276578",
+          "title": "RT-BE58 Go WiFi 不穩定"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7260639",
+          "title": "ASUS BE58 go輸給上一代AX57 go???"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&p=1&t=7252115",
+          "title": "使用華碩 路由器 如何 設置 mod觀看"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&t=7284352",
+          "title": "用手機分享網路給電視看NETFLEX被降速?"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7230854",
+          "title": "ASUS RT-BE58 GO簡單開箱"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&p=2&t=7230854",
+          "title": "ASUS RT-BE58 GO簡單開箱（第 2 頁）"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&p=7&t=7255628",
+          "title": "ASUS RT-BE58 Go 雙頻迷你路由器開箱（第 7 頁）"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&p=8&t=7255628",
+          "title": "ASUS RT-BE58 Go 雙頻迷你路由器開箱（第 8 頁）"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/3c/p/261084592",
+          "title": "路由器與 MOD 連接問題"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DRAF01-A900JLSIG",
+          "title": "ASUS 華碩 RT-BE58 Go BE3600 AiMesh 雙頻WiFi 7無線Gigabit迷你型路由器(分享器) - PChome 24h購物"
+        },
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12171355",
+          "title": "華碩 RT-BE58 GO 迷你型路由器"
+        }
+      ]
+    },
+    {
+      "id": "wifi-tp-link-tl-wr3602be",
+      "brand": "TP-Link",
+      "category": "wifi",
+      "model": "TL-WR3602BE",
+      "name": "BE3600 雙頻 Wi-Fi 7 便攜式路由器",
+      "status": "completed",
+      "reviewedAt": "2026-12-16",
+      "reviewBatch": "wifi",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "TL-WR3602BE 一位使用者回報搭配 AC340U 外接數據機無法連線。另兩篇 Reddit 討論及台灣論壇與通路原頁未見相同搭配的跨站故障回報。",
+      "reviewerNote": "TL-WR3602BE 的 USB 數據機相容性案例僅一位。Mobile01 斷線串的主機是 ASUS，五樓才提到這款 TP-Link，未混用兩款問題。購前詢問及分享收納袋均未當成故障。",
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/TpLink/comments/1tcd5no/be3600_wifi_7_router_and_340u_usb_modem/",
+          "title": "BE3600 WiFi 7 router and 340u USB modem",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "thereallyredone"
+          ],
+          "locator": "r/TpLink 1tcd5no，主文列明 TL-WR3602BE v1.0",
+          "sourceExcerpt": "一位使用者描述 AC340U 接筆電能上網，但接這台路由器時數據機留在飛航模式。",
+          "specificReason": "只查到單一組合個案，回文提供技術建議，並非其他人也有相同故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/TpLink/comments/1obmufw/tlwr3602be_router_in_usb_modem_mode/",
+          "title": "TL-WR3602BE router in USB modem mode",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Mallow_Argon"
+          ],
+          "locator": "r/TpLink 1obmufw 主文",
+          "sourceExcerpt": "作者想為公寓找路由器，詢問搭配哪款 USB 數據機可用 SIM 卡上網。",
+          "specificReason": "尚在評估購買，未實際回報數據機連線失敗的情況。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/TpLink/comments/1y1unvb/nice_addition_to_my_tlwr3602be_travel_set/",
+          "title": "Nice addition to my TL-WR3602BE travel set",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "RonaldM01"
+          ],
+          "locator": "r/TpLink 1y1unvb 主文",
+          "sourceExcerpt": "作者展示另行添購的收納袋，談到攜帶路由器與配件。",
+          "specificReason": "期待附送收納袋是配件意見，沒有反映路由器運作故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=110&t=7276578",
+          "title": "RT-BE58 Go WiFi 不穩定",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "ken_1971"
+          ],
+          "locator": "文章 93339379，僅第 5 樓為此型號",
+          "sourceExcerpt": "第 5 樓提到買了 TL-WR3602BE 並肯定便利性。",
+          "specificReason": "本串樓主的連線問題發生在 RT-BE58 Go，不能移給回覆者使用的 TP-Link。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&p=8&t=7255628",
+          "title": "ASUS RT-BE58 Go 雙頻迷你路由器開箱（第 8 頁）",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "littleb7140"
+          ],
+          "locator": "文章 93193126",
+          "sourceExcerpt": "第 72 樓將 TL-WR3602BE 列為可選機型，提到行動供電與儲存裝置分享。",
+          "specificReason": "這是購機比較意見，沒有回報外接數據機或其他故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7069463",
+          "title": "TP-Link在CES展出的WiFi 7產品",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "23701851"
+          ],
+          "locator": "文章 90936260",
+          "sourceExcerpt": "文章列舉 CES 展出網通產品，包含旅行路由器 TL-WR3602BE。",
+          "specificReason": "彙整發表資訊並引用原廠新聞稿，無個人實機問題經驗。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DRAN34-A900JISXY",
+          "title": "TP-Link TL-WR3602BE Wi-Fi 7 BE3600 雙頻 2.5G 可攜式 隨身迷你路由器 wifi分享器 VPN 行動電源充電 - PChome 24h購物",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "王**",
+            "李**",
+            "林**"
+          ],
+          "locator": "最相關評價第一頁，2026/03/13 至 11/21",
+          "sourceExcerpt": "可見三則評價談網路來源、連線與攜帶，王** 提醒本機不能直接插 SIM 卡。",
+          "specificReason": "沒有 SIM 卡槽是介面限制，與外接數據機相容性個案不同。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-16",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Reddit",
+        "Dcard",
+        "PChome 24h"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com TP-Link \"TL-WR3602BE\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20TP-Link%20%22TL-WR3602BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc TP-Link \"TL-WR3602BE\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20TP-Link%20%22TL-WR3602BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com TP-Link \"TL-WR3602BE\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20TP-Link%20%22TL-WR3602BE%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw TP-Link \"TL-WR3602BE\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20TP-Link%20%22TL-WR3602BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"TL-WR3602BE\" 災情 問題 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22TL-WR3602BE%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"TL-WR3602BE\" 災情 問題 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22TL-WR3602BE%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"TL-WR3602BE\" 災情 問題 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22TL-WR3602BE%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "\"TL-WR3602BE\" site:reddit.com",
+          "queryUrl": "https://www.google.com/search?q=%22TL-WR3602BE%22%20site%3Areddit.com"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/TpLink/comments/1tcd5no/be3600_wifi_7_router_and_340u_usb_modem/",
+          "title": "BE3600 WiFi 7 router and 340u USB modem"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/TpLink/comments/1obmufw/tlwr3602be_router_in_usb_modem_mode/",
+          "title": "TL-WR3602BE router in USB modem mode"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/TpLink/comments/1y1unvb/nice_addition_to_my_tlwr3602be_travel_set/",
+          "title": "Nice addition to my TL-WR3602BE travel set"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=110&t=7276578",
+          "title": "RT-BE58 Go WiFi 不穩定"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&p=8&t=7255628",
+          "title": "ASUS RT-BE58 Go 雙頻迷你路由器開箱（第 8 頁）"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7069463",
+          "title": "TP-Link在CES展出的WiFi 7產品"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DRAN34-A900JISXY",
+          "title": "TP-Link TL-WR3602BE Wi-Fi 7 BE3600 雙頻 2.5G 可攜式 隨身迷你路由器 wifi分享器 VPN 行動電源充電 - PChome 24h購物"
+        }
+      ]
     }
   ]
 }

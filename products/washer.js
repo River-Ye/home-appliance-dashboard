@@ -559,12 +559,12 @@
       "currency": "TWD",
       "amount": 17512,
       "converted": 17512,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 限時優惠至上午 8:59，保留活動期間的參考價。活動後售價請向通路確認。"
+      "note": "2026-12-16 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T08:59:59+08:00。"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900BRSFN",
     "specs": [
       "洗衣機：Panasonic國際牌 13公斤 變頻直立式洗衣機 NA-V130LB-L 炫銀灰",
@@ -1198,13 +1198,13 @@
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營，HWM-1061V 單件公開價 NT$8,490。任選1件8490，活動至 2026-12-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPAIB6-A900IM3H3",
+    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11587728",
     "specs": [
       "洗衣機：【HERAN 禾聯】10KG變頻 銀離子抗菌直立式洗衣機HWM-1061V",
       "容量：10kg",
@@ -1213,7 +1213,7 @@
       "變頻：有標示",
       "溫水洗：依商品頁標示",
       "需確認進排水、插座、門向與安裝空間",
-      "PChome 24h 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
+      "Yahoo 自營同型號新品，配送、安裝與舊機回收請先確認"
     ],
     "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
     "pros": [
@@ -1227,9 +1227,9 @@
       "容量標示需對照棉被與家庭人口需求"
     ],
     "bestFor": "想依家庭人口、衣物量與空間限制挑選單洗功能的人。",
-    "recommendation": "洗衣機第 12 推薦：HERAN HWM-1061V 以 10kg 直立變頻、PChome 可購買價格與台灣售後風險綜合評估，適合納入比較。",
+    "recommendation": "洗衣機第 12 推薦：HERAN HWM-1061V 以 10kg 直立變頻、Yahoo 自營售價與台灣售後風險綜合評估，適合納入比較。",
     "voltage": "110V 台灣通路；需確認進排水、專用插座、地面水平與安裝空間",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
+    "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。",
     "score": 85,
     "budget": "value",
     "tags": [
@@ -2670,11 +2670,11 @@
     "name": "15kg DDM 變頻直立式洗衣機",
     "price": {
       "currency": "TWD",
-      "amount": 19490,
-      "converted": 19490,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 18905,
+      "converted": 18905,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同AW-T26D1600XTA(MG)公開價NT$19,490，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-16 PChome 同AW-T26D1600XTA(MG)公開價NT$18,905，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAI1GA900K9EPD/000001_1785143567.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD",

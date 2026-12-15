@@ -117,10 +117,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWN3A900JOVE3/000001_1783576740.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 759,
-      "converted": 759,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同小牛石英陶瓷 26cm公開價NT$759，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。",
+      "amount": 799,
+      "converted": 799,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 PChome 同小牛石英陶瓷 26cm公開價NT$799，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -221,11 +221,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMWA900JMZB6/000001_1768290450.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1189,
-      "converted": 1189,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 1399,
+      "converted": 1399,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同KFM-030D-R 30cm公開價NT$1,189，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同KFM-030D-R 30cm公開價NT$1,399，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -428,11 +428,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWN3A900JSN52/000001_1772965996.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 2116,
-      "converted": 2116,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 2490,
+      "converted": 2490,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同Cianmic 28cm公開價NT$2,116，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同Cianmic 28cm公開價NT$2,490，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -531,11 +531,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMWA900J5MY9/000001_1756189443.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 3021,
-      "converted": 3021,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 3180,
+      "converted": 3180,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同Joy Plus 24cm公開價NT$3,021，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同Joy Plus 24cm公開價NT$3,180，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1049,11 +1049,11 @@
       "amount": 1099,
       "converted": 1099,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Yahoo購物中心同饗樂系列不沾鍋具4件組公開價NT$1,099，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心｜同型號新品",
+    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Tefal%E6%B3%95%E5%9C%8B%E7%89%B9%E7%A6%8F-%E9%A5%97%E6%A8%82%E7%B3%BB%E5%88%97%E4%B8%8D%E6%B2%BE%E9%8D%8B%E5%85%B74%E4%BB%B6%E7%B5%84-28cm%E7%82%92%E9%8D%8B-16cm%E6%B9%AF%E9%8D%8B-16cm%E9%8D%8B%E8%93%8B-%E9%8D%8B%E9%8F%9F-10238240.html",
     "specs": [
       "鍋具：Tefal法國特福 饗樂系列不沾鍋具4件組",
@@ -1355,11 +1355,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWGAA900B4V1I/000001_1670815636.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1341,
-      "converted": 1341,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 1490,
+      "converted": 1490,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同OG-42BK公開價NT$1,341，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同OG-42BK公開價NT$1,490，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",

@@ -323,11 +323,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGRWA900JUUQL/000001_1774596210.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 729,
-      "converted": 729,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 811,
+      "converted": 811,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同關孫六若竹 16.5cm公開價NT$729，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同關孫六若竹 16.5cm公開價NT$811，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -427,11 +427,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGY1A900JBVOD/000001_1759990405.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 2166,
-      "converted": 2166,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 2280,
+      "converted": 2280,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同陶瓷刀具廚房三件組公開價NT$2,166，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同陶瓷刀具廚房三件組公開價NT$2,280，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -530,11 +530,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWRUA900HDL2T/000001_1712729313.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 3559,
-      "converted": 3559,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 3747,
+      "converted": 3747,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同卓越三德刀 18cm公開價NT$3,559，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同卓越三德刀 18cm公開價NT$3,747，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -938,11 +938,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGRWA900GMT17/000001_1714111453.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1539,
-      "converted": 1539,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 1711,
+      "converted": 1711,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同關孫六槌目紋 18cm公開價NT$1,539，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同關孫六槌目紋 18cm公開價NT$1,711，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1145,11 +1145,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGRUA900K5DX6/000001_1782358818.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1104,
-      "converted": 1104,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 1163,
+      "converted": 1163,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同5.2000.15公開價NT$1,104，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同5.2000.15公開價NT$1,163，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",

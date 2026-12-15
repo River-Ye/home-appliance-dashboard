@@ -1563,5 +1563,38 @@
     });
   }
 
+  {
+    const product = products.find(({ id }) => id === "bedsheet-nitori-2115100119403");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 799,
+        "converted": 799,
+        "basis": "retailer_current",
+        "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-16 賣場標示預購，預計出貨日 2026/12/23 至 2026/12/28。保留先前參考價，實際售價及交期請向通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
+      "pros": [
+        "可用宜得利品號 2115100119403 核對單人床包的版本與圖片",
+        "N COOL 極冷接觸涼感布料、抗菌防臭與除臭加工，並以伸縮設計涵蓋小型單人至一般單人床墊。",
+        "尺寸與包覆高度分列，避免把床包成品高度當成床墊適用厚度"
+      ],
+      "historicalLow": {
+        "status": "not_found",
+        "amount": null,
+        "currency": "TWD",
+        "converted": null,
+        "sourceUrl": "",
+        "sourceTitle": "",
+        "evidenceSnippet": "",
+        "sourceKind": "not_found",
+        "confidence": "not_found",
+        "checkedAt": "2026-12-15",
+        "note": "2026-12-15 11/24 圖表與原商品單件價均為 NT$719，但原頁為預購，出貨日 12/01 至 12/03，不作現貨史低。"
+      }
+    });
+  }
+
   dashboard.registerProducts("bedsheet", products);
 })();

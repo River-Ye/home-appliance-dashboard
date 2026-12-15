@@ -1288,12 +1288,12 @@
       "currency": "TWD",
       "amount": 21912,
       "converted": 21912,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 限時優惠至上午 8:59，保留活動期間的參考價。活動後售價請向通路確認。"
+      "note": "2026-12-16 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T08:59:59+08:00。"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900AMJJK",
     "specs": [
       "洗烘衣機：Panasonic國際牌 12KG 變頻洗脫烘滾筒洗衣機 NA-V120HDH-G",
@@ -2487,17 +2487,17 @@
     "category": "washerdryer",
     "releaseDate": "2025-07-08",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 85611,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-22",
-      "note": "已查 LG 台灣官方頁、PChome exact-model 新品頁、雅光現貨頁與其他零售頁；NT$92,900 可驗證為本輪可信新品現價，但仍缺少完整期間的可重現價格曲線。更低頁面含需詢問貨源或庫存不明條件，因此不直接宣稱為歷史最低價。"
+      "converted": 85611,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1L-A900IXKBU",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome LG 樂金 22公斤+20公斤 WashTower AI 智控熱泵除濕洗乾衣機WD-S2220B(尊爵黑)",
+      "evidenceSnippet": "Lowcast 85 天記錄中，11/3 的 WD-S2220B（尊爵黑 22 公斤＋20 公斤）最低為 NT$85,611。2026-11-03 PChome DPAI1L-A900IXKBU 的網路價相同，當次庫存 5 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2656,12 +2656,12 @@
       "currency": "TWD",
       "amount": 39512,
       "converted": 39512,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 限時優惠至上午 8:59，保留活動期間的參考價。活動後售價請向通路確認。",
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 PChome 同NA-SD10TB公開價NT$39,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900JXCDB",
     "specs": [
       "洗/乾容量：10.5kg / 6kg",
@@ -2700,17 +2700,17 @@
     "category": "washerdryer",
     "releaseDate": "2026",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 38614,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-26",
-      "note": "已查 BigGo、FindPrice、LBJ、Panasonic 官方商城、PChome 與 momo；PChome NT$39,900 是本次現價，未找到可公開重現的 exact-model 可信新品歷史價格，因此不推定史低。"
+      "converted": 38614,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1H-A900JXCDB",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic 國際牌 10.5公斤日本製洗劑自投低溫柔護烘乾洗脫烘滾筒洗衣機NA-SD10TB(雪霧白)",
+      "evidenceSnippet": "Lowcast 85 天記錄中，11/4 的 NA-SD10TB（10.5 公斤雪霧白）最低為 NT$38,614。2026-11-04 PChome DPAI1H-A900JXCDB 的公開折扣價相同，當次庫存 20 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",

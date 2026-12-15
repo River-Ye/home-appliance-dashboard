@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-15T00:00:00+08:00",
-    "total": 1314,
-    "researchedThisRun": 3,
+    "checkedAt": "2026-12-16T00:00:00+08:00",
+    "total": 1316,
+    "researchedThisRun": 2,
     "found": 383,
-    "missing": 931,
+    "missing": 933,
     "byConfidence": {
       "official": 192,
-      "not_found": 928,
+      "not_found": 930,
       "retailer_explicit": 26,
       "credible_article": 52,
       "high": 89,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-15 僅新增 Xiaomi BPLDS10DM、Xiaomi BPLDS11DM、LG AS301GW10 的獨立逐型號研究；既有1311筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-16 僅新增 ASUS RT-BE58 Go、TP-Link TL-WR3602BE 的獨立逐型號研究；既有1314筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -40630,6 +40630,82 @@
           "url": "https://zeekmagazine.com/archives/263156",
           "title": "ZEEK 玩家誌｜LG PuriCare AeroMini 與 WallFit",
           "outcome": "逐色列出機型及保固，未提正式開賣日期。"
+        }
+      ]
+    },
+    {
+      "id": "wifi-asus-rt-be58-go",
+      "brand": "ASUS",
+      "category": "wifi",
+      "model": "RT-BE58 Go",
+      "name": "BE3600 雙頻 Wi-Fi 7 迷你旅行路由器",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.asus.com/tw/networking-iot-servers/wifi-7/all-series/rt-be58-go/techspec/",
+      "sourceTitle": "華碩台灣 RT-BE58 Go 產品規格",
+      "evidenceSnippet": "可辨識 Go 版與雙頻規格，沒有台灣正式發售日期。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-16",
+      "reason": "未找到明示這款台灣版正式上市或開賣日期的資料。",
+      "query": "\"RT-BE58 Go\" \"上市\" 台灣 新品 開賣 迷你路由器",
+      "auditQueries": [
+        "\"RT-BE58 Go\" \"上市\" 台灣 新品 開賣 迷你路由器",
+        "\"RT-BE58 Go\" \"開賣\" 台灣 2026 華碩 WiFi7"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://www.asus.com/tw/networking-iot-servers/wifi-7/all-series/rt-be58-go/techspec/",
+          "title": "華碩台灣 RT-BE58 Go 產品規格",
+          "outcome": "可辨識 Go 版與雙頻規格，沒有台灣正式發售日期。"
+        },
+        {
+          "url": "https://shop.asus.com/tw/90ig09q0-mt1c00-rt-be58-go.html",
+          "title": "ASUS Store 台灣 RT-BE58 Go",
+          "outcome": "查到料號 90IG09Q0-MT1C00 及三年保固，未標首賣日。"
+        },
+        {
+          "url": "https://www.asus.com/news/a5oqdvu5mrbqqvn5/",
+          "title": "華碩全球新聞中心",
+          "outcome": "原新聞網址現導向新聞首頁，搜尋中的海外發表日期不作台灣上市證據。"
+        }
+      ]
+    },
+    {
+      "id": "wifi-tp-link-tl-wr3602be",
+      "brand": "TP-Link",
+      "category": "wifi",
+      "model": "TL-WR3602BE",
+      "name": "BE3600 雙頻 Wi-Fi 7 便攜式路由器",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.tp-link.com/tw/press/news/21561/",
+      "sourceTitle": "TP-Link 台灣 CES 2025 Wi-Fi 7 新品",
+      "evidenceSnippet": "展會介紹首款 Wi-Fi 7 旅行路由器，未明列台灣開賣日。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-16",
+      "reason": "未找到明示這款台灣版正式上市或開賣日期的資料。",
+      "query": "\"TL-WR3602BE\" \"上市\" 台灣 正式 開賣 路由器",
+      "auditQueries": [
+        "\"TL-WR3602BE\" \"上市\" 台灣 正式 開賣 路由器",
+        "\"TL-WR3602BE\" \"上市\" site:tp-link.com/tw/"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://www.tp-link.com/tw/press/news/21561/",
+          "title": "TP-Link 台灣 CES 2025 Wi-Fi 7 新品",
+          "outcome": "展會介紹首款 Wi-Fi 7 旅行路由器，未明列台灣開賣日。"
+        },
+        {
+          "url": "https://www.tp-link.com/tw/home-networking/wifi-router/tl-wr3602be/",
+          "title": "TP-Link 台灣 TL-WR3602BE 產品頁",
+          "outcome": "可確認規格與型號，沒有台灣正式上市日期。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DRAN34-A900JISXY",
+          "title": "PChome 24h 單機 DRAN34-A900JISXY",
+          "outcome": "有評價和供貨資訊，不以評論日期代替上市日。"
         }
       ]
     }

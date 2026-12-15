@@ -828,17 +828,17 @@
     ],
     "releaseDate": "2017-01-04",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 26048,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：BigGo QBAO0F-A900AS2DJ: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/QBAO0F-A900AS2DJ/product?p=1；BigGo Vitamix A2500i White: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/Vitamix%20A2500i%20White/product?p=1。"
+      "converted": 26048,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/QBAO0F-A900AS2DJ",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Vitamix 維他美仕 Ascent領航者全食物調理機 渦流科技 智能x果汁機 食尚綠拿鐵 A2500i-白色",
+      "evidenceSnippet": "Lowcast 82 天記錄中，11/6～11/13 的 A2500i-白色（Ascent 白色版）最低為 NT$26,048。2026-11-12 PChome QBAO0F-A900AS2DJ 的網路價相同，當次庫存 1 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1767,10 +1767,10 @@
     "name": "多功能變頻輕音冷熱調理機",
     "price": {
       "currency": "TWD",
-      "amount": 8091,
-      "converted": 8091,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 PChome 同L18M-Y6G公開價NT$8,091，未另扣個人券、點數與信用卡回饋。",
+      "amount": 8990,
+      "converted": 8990,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 PChome 同L18M-Y6G公開價NT$8,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900I3ILD/000001_1783328441.jpg",
@@ -1965,12 +1965,13 @@
       "currency": "TWD",
       "amount": 1899,
       "converted": 1899,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "PChome 同款單機公開售價，未另扣個人折價券、點數與信用卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYFGA900IXDP8/000001_1749698286.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "1.75L 冷飲 / 1.4L 熱飲",
       "混拌 500W / 加熱 800W",
@@ -2001,16 +2002,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 1860,
+      "amount": 1747,
       "currency": "TWD",
-      "converted": 1860,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1260248195&cgp=2149",
-      "sourceTitle": "LBJ 比價撿便宜歷史價格：Yahoo購物中心 Xiaomi 小米破壁調理機官方旗艦館",
-      "evidenceSnippet": "LBJ pid=1260248195 price_data shows NT$1,860 on 2025-07-09, 2025-09-17, and 2025-09-24.",
+      "converted": 1747,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAYFG-A900IXDP8",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Xiaomi 小米 破壁調理機 冷熱調理機",
+      "evidenceSnippet": "2026-12-13 PChome DMAYFG-A900IXDP8 任選1件享92折，活動期間原頁折扣價與同貨號 API 均為 NT$1,747，庫存 20 件，可加入購物車。小米官方旗艦館同一刊登的規格圖標示 MJPBJ01DEMTW、110V。Lowcast 同日亦記錄此低點。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "已由 worker 查核 BigGo、FindPrice、LBJ 與 Xiaomi 官方規格；採 LBJ Yahoo 官方旗艦館歷史最低 NT$1,860。低於此價的福利品、二手、再生工場或非 MJPBJ01DEMTW 候選均排除。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",

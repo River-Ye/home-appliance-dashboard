@@ -822,13 +822,13 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 賣場標示預購，預計出貨日 2026/12/18 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 賣場標示預購，預計出貨日 2026/12/19 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15T1",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
     "specs": [
       "電動升降",
       "146cm 級桌面",

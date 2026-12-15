@@ -702,11 +702,11 @@
     "name": "V15 Detect Fluffy 智慧無線吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 16688,
-      "converted": 16688,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "amount": 17900,
+      "converted": 17900,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 PChome 同V15 Detect Fluffy SV47公開價NT$16,688，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T09:59:59+08:00。"
+      "note": "2026-12-16 PChome 同V15 Detect Fluffy SV47公開價NT$17,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX00A900HC7B6/000001_1782183523.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900HC7B6",
@@ -802,9 +802,9 @@
       "currency": "TWD",
       "amount": 6990,
       "converted": 6990,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 PChome 同V8 Focus Mattress HH15公開價NT$6,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T09:59:59+08:00。"
+      "note": "2026-12-16 PChome 同V8 Focus Mattress HH15公開價NT$6,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX00A900HC5BZ/000001_1780458569.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900HC5BZ",
@@ -996,15 +996,15 @@
     "name": "CordZero A9 Air 快清式無線吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 7990,
-      "converted": 7990,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "amount": 7381,
+      "converted": 7381,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營，CordZero A9 Air A7-LITE 單件公開價 NT$7,381。滿1件享95折，活動至 2027-03-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUKMI/000001_1768459978.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBM2Z-A900IUKMI",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11970968",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "無線吸塵",
       "輕量",
@@ -1024,7 +1024,7 @@
     "recommendation": "同類推薦：補齊旗艦、洗地、除螨與入門無線吸塵器價格帶。",
     "score": 82,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 自營賣場標示 2 年保固，範圍依原廠及通路條款，請保留購買證明。",
     "tags": [
       "LG",
       "輕量",
@@ -1033,16 +1033,16 @@
     "releaseDate": "2024-06-11",
     "historicalLow": {
       "status": "found",
-      "amount": 7990,
+      "amount": 7381,
       "currency": "TWD",
-      "converted": 7990,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBM2Z-A900IUKMI",
-      "sourceTitle": "Lowcast 比價趨勢：PChome LG 樂金 CordZero A9 Air快清式無線吸塵器 A7-LITE",
-      "evidenceSnippet": "Lowcast 同一 PChome SKU DMBM2Z-A900IUKMI 的 63 天價格記錄最低為 NT$7,990，2026-11-23 歷史點同額；當日原頁同款主商品公開價、可購動作及配送可重現，API Qty 3。",
-      "sourceKind": "price_history",
+      "converted": 7381,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11970968",
+      "sourceTitle": "LG CordZero A9 Air A7-LITE 原商品頁",
+      "evidenceSnippet": "2026-12-16 原商品主標題：LG 樂金 CordZero A9 Air 快清式無線吸塵器 A7-LITE；PChome 原商品無可用下單按鈕。Yahoo 自營 11970968 原頁已確認同型號新品、單件售價、庫存及可購買狀態。Yahoo 購物中心自營，CordZero A9 Air A7-LITE 單件公開價 NT$7,381。滿1件享95折，活動至 2027-03-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-24",
-      "note": "同型號同規格新品、同一PChome SKU過往公開單件價，未扣個人券、點數、刷卡回饋或贈品；屬可驗證記錄最低，非保證全網或上市以來最低。"
+      "checkedAt": "2026-12-16",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2366,11 +2366,11 @@
     "name": "V16 Piston Animal 強勁雙錐吸塵器（雙主吸頭組）",
     "price": {
       "currency": "TWD",
-      "amount": 29688,
-      "converted": 29688,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "amount": 30900,
+      "converted": 30900,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 PChome 同SV53-A公開價NT$29,688，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T09:59:59+08:00。"
+      "note": "2026-12-16 PChome 同SV53-A公開價NT$30,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://dysonshop.blob.core.windows.net/products/dyson-v16-piston-animal-black-copper/hero-1781626080-480x480.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900K78B0",

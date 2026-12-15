@@ -1,15 +1,15 @@
 {
   "summary": {
-    "checkedAt": "2026-12-15T00:00:00.000+08:00",
-    "sourcePolicy": "2026-12-15 重取購買來源、圖片與既有史低來源；新史低核對同款公開售價、供貨及具日期的歷史紀錄，無法重現的條件不補列。",
-    "total": 1314,
-    "researchedThisRun": 1314,
-    "found": 680,
-    "missing": 634,
+    "checkedAt": "2026-12-16T00:00:00.000+08:00",
+    "sourcePolicy": "2026-12-16 重取購買來源、圖片與既有史低來源；新史低核對同款公開售價、供貨及具日期的歷史紀錄，無法重現的條件不補列。",
+    "total": 1316,
+    "researchedThisRun": 1316,
+    "found": 691,
+    "missing": 625,
     "byConfidence": {
-      "not_found": 634,
-      "medium": 412,
-      "high": 268
+      "medium": 427,
+      "high": 264,
+      "not_found": 625
     },
     "exchange": {
       "USD_TWD": 33.080403,
@@ -21,19 +21,19 @@
       "HKD_TWD": 4.22329668719094,
       "KRW_TWD": 0.02497066288568132
     },
-    "lastMaintenanceCheckAt": "2026-12-15T00:38:32.856Z",
-    "currentPriceChanged": 27,
-    "currentBuyLinkChanged": 36,
-    "currentPriceDrops": 2,
-    "currentPriceRises": 25,
+    "lastMaintenanceCheckAt": "2026-12-15T23:43:51.511Z",
+    "currentPriceChanged": 64,
+    "currentBuyLinkChanged": 61,
+    "currentPriceDrops": 11,
+    "currentPriceRises": 53,
     "currentPriceFallbacks": 0,
-    "historicalLowUpdated": 1,
+    "historicalLowUpdated": 19,
     "historicalLowInvalidated": 0,
     "catalogEntriesReplaced": 0,
     "catalogReplacementNotes": [],
-    "currentImageChanged": 0,
+    "currentImageChanged": 2,
     "discontinuedRemoved": 0,
-    "newProductsAdded": 3,
+    "newProductsAdded": 2,
     "discontinuedRemovalNotes": [],
     "catalogEntriesRemoved": 0,
     "catalogRemovalNotes": [],
@@ -77,17 +77,17 @@
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPADYE-A900JC4MY",
       "currentBuyLabel": "PChome",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 49911,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-12-15",
-        "note": "2026-12-15 11/16、11/17 的 NT$49,911 缺同日原商品公開價與供貨互證。"
+        "converted": 49911,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DPADYE-A900JC4MY",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome LG 樂金 65型 4K OLED 120Hz C5極緻系列 智慧聯網顯示器(OLED65C5PTA)",
+        "evidenceSnippet": "Lowcast 56 天記錄中，11/9～11/17 的 OLED65C5PTA（65 型 C5）最低為 NT$49,911。2026-11-12 PChome DPADYE-A900JC4MY 的公開折扣價相同，當次庫存 20 件。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=DPADYE-1900JG394",
@@ -102,7 +102,8 @@
         "https://24h.pchome.com.tw/prod/DPADYE-1900JZUR5",
         "https://24h.pchome.com.tw/prod/DPADYE-1900JZUR4",
         "https://www.tomsguide.com/tvs/oled-tvs/not-a-typo-the-65-inch-lg-c5-oled-tv-just-crashed-to-usd1-099-on-the-last-day-of-prime-day",
-        "https://price.shhwa.cc/product/pchome/DPADYE-A900JC4MY"
+        "https://price.shhwa.cc/product/pchome/DPADYE-A900JC4MY",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/66c2ebf88252e02dc82af689a69fa68c676ef9f0/products/tv.js"
       ],
       "rejectedCandidates": [
         "11/16、11/17 的 NT$49,911 缺同日原商品公開價與供貨互證。"
@@ -181,7 +182,7 @@
       "brand": "Sony",
       "model": "Y-65XR70",
       "name": "BRAVIA 7 65 型 Mini LED 4K Google TV",
-      "currentPrice": 54055,
+      "currentPrice": 56899,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11208098",
       "currentBuyLabel": "Yahoo 自營｜Y-65XR70",
@@ -351,16 +352,16 @@
       "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
-        "amount": 28159,
+        "amount": 27199,
         "currency": "TWD",
-        "converted": 28159,
-        "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1261089769&cgp=31999",
-        "sourceTitle": "LBJ 比價撿便宜 歷史價格：【Hisense】65型 4K 原生144Hz QD MiniLED AirPlay2 雙杜比連網液晶電視(65U7N)",
-        "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【Hisense】65型 4K 原生144Hz QD MiniLED AirPlay2 雙杜比連網液晶電視(65U7N)」最低價為 NT$28,159，最低點日期 2026-04-11。",
-        "sourceKind": "price_history",
-        "confidence": "high",
-        "checkedAt": "2026-07-09",
-        "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+        "converted": 27199,
+        "sourceUrl": "https://24h.pchome.com.tw/prod/DPAD98-A900JV2CC",
+        "sourceTitle": "PChome 24h 購物｜Hisense 海信 65型 4K 原生144Hz QD MiniLED AirPlay2 雙杜比連網液晶電視(65U7N)",
+        "evidenceSnippet": "2026-12-08 PChome DPAD98-A900JV2CC 任選1件享85折，活動期間原頁折扣價與同貨號 API 均為 NT$27,199，庫存 7 件，可加入購物車。65 型 MiniLED。Lowcast 未收錄這次短期促銷，採賣場活動期間的主商品實價。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。活動已結束。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=DPAD98-A900I5166",
@@ -371,7 +372,8 @@
         "https://www.findprice.com.tw/g/Hisense%2065U7N",
         "https://24h.pchome.com.tw/prod/DPAD98-A900JV2CC",
         "https://24h.pchome.com.tw/prod/DPAD98-A900I5166",
-        "https://24h.pchome.com.tw/prod/DPAD98-A900JXJL7"
+        "https://24h.pchome.com.tw/prod/DPAD98-A900JXJL7",
+        "https://price.shhwa.cc/product/pchome/DPAD98-A900JV2CC"
       ],
       "rejectedCandidates": [
         "LBJ Hisense 65U7N: 百利市購物中心 【百利市購物中心】Hisense海信 65吋4K QLED量子點連網智慧顯示器(標準安裝)【65U7N】 非採用通路或含排除條件",
@@ -946,7 +948,7 @@
       "currentPrice": 12880,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPADTO-A900JNMOP",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
         "amount": 12591,
@@ -990,7 +992,7 @@
       "currentPrice": 21500,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900IFXK7",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 16489,
@@ -1185,16 +1187,16 @@
       "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
-        "amount": 34704,
+        "amount": 33999,
         "currency": "TWD",
-        "converted": 34704,
-        "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1260718332&cgp=38560",
-        "sourceTitle": "LBJ 比價撿便宜 歷史價格：Hisense海信 75型 4K QLED 144HZ雙杜比連網液晶顯示器 75Q7N 送桌上安裝",
-        "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Yahoo購物中心 / Hisense海信 75型 4K QLED 144HZ雙杜比連網液晶顯示器 75Q7N 送桌上安裝」最低價為 NT$34,704，最低點日期 2026-06-24。",
-        "sourceKind": "price_history",
-        "confidence": "high",
-        "checkedAt": "2026-07-09",
-        "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+        "converted": 33999,
+        "sourceUrl": "https://24h.pchome.com.tw/prod/DPAD98-A900JV2AT",
+        "sourceTitle": "PChome 24h 購物｜Hisense 海信 75型 4K 原生144Hz QLED 雙杜比連網液晶電視(75Q7N)",
+        "evidenceSnippet": "2026-12-08 PChome DPAD98-A900JV2AT 任選1件享85折，活動期間原頁折扣價與同貨號 API 均為 NT$33,999，庫存 9 件，可加入購物車。75 型 QLED 同一商品，Lowcast 12/7 記錄同額。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。活動已結束。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=Hisense%2075Q7N",
@@ -1208,7 +1210,8 @@
         "https://24h.pchome.com.tw/prod/DPAD98-A900I51RY",
         "https://24h.pchome.com.tw/prod/DPAD98-A900JXJNR",
         "https://tw.buy.yahoo.com/gdsale/Hisense%E6%B5%B7%E4%BF%A1-75%E5%9E%8B-4K-QLED-144HZ%E9%9B%99%E6%9D%9C%E6%AF%94%E9%80%A3%E7%B6%B2%E6%B6%B2%E6%99%B6%E9%A1%AF%E7%A4%BA%E5%99%A8-75Q7N-%E9%80%81%E6%A1%8C%E4%B8%8A%E5%AE%89%E8%A3%9D-11794251.html?co_servername=oeya_446eu1rC3U",
-        "https://tw.buy.yahoo.com/gdsale/Hisense%E6%B5%B7%E4%BF%A1-75%E5%9E%8B-Q7-%E7%B3%BB%E5%88%97-Mini-LED-ULED-4K-Google-TV-%E9%A1%AF%E7%A4%BA%E5%99%A8-11530514.html?co_servername=oeya_PsVHZy8MJc"
+        "https://tw.buy.yahoo.com/gdsale/Hisense%E6%B5%B7%E4%BF%A1-75%E5%9E%8B-Q7-%E7%B3%BB%E5%88%97-Mini-LED-ULED-4K-Google-TV-%E9%A1%AF%E7%A4%BA%E5%99%A8-11530514.html?co_servername=oeya_PsVHZy8MJc",
+        "https://price.shhwa.cc/product/pchome/DPAD98-A900JV2AT"
       ],
       "rejectedCandidates": [
         "LBJ Hisense 75Q7N: 百利市購物中心 【百利市購物中心】Hisense海信 75吋4K QLED量子點連網智慧顯示器(含標準安裝)【75Q7N】 非採用通路或含排除條件",
@@ -1629,7 +1632,7 @@
       "currentPrice": 44900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/Samsung-%E4%B8%89%E6%98%9F-11-1-4%E8%81%B2%E9%81%93-%E8%97%8D%E7%89%99%E8%81%B2%E9%9C%B8-HW-Q990F-ZW-11688500.html",
-      "currentBuyLabel": "Yahoo購物中心",
+      "currentBuyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -1768,7 +1771,7 @@
       "currentPrice": 20330,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAAN8-A900K0Y8L",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 19260,
@@ -2014,7 +2017,7 @@
       "currentPrice": 21900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12197746",
-      "currentBuyLabel": "Yahoo 自營｜S80TR",
+      "currentBuyLabel": "Yahoo 自營｜S80TR（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 19111,
@@ -2206,7 +2209,7 @@
       "currentPrice": 9016,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/SONY-%E7%B4%A2%E5%B0%BC-5-1-%E8%81%B2%E9%81%93-SOUNDBAR-%E5%AE%B6%E5%BA%AD%E5%8A%87%E9%99%A2%E7%B5%84-HT-S40R-10067449.html",
-      "currentBuyLabel": "Yahoo購物中心",
+      "currentBuyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 7751,
@@ -2364,7 +2367,7 @@
       "currentPrice": 28590,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/JBL-BAR800-MK2-7-1%E8%81%B2%E9%81%93%E5%AE%B6%E5%BA%AD%E5%8A%87%E9%99%A2%E5%96%87%E5%8F%AD-%E8%8B%B1%E5%A4%A7%E5%85%AC%E5%8F%B8%E8%B2%A8%E4%B8%80%E5%B9%B4%E4%BF%9D%E5%9B%BA-12156647.html",
-      "currentBuyLabel": "Yahoo購物中心",
+      "currentBuyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 27161,
@@ -2457,7 +2460,7 @@
       "currentPrice": 28405,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBM1D-A900HTC64",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 20900,
@@ -2858,7 +2861,7 @@
       "currentPrice": 633,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/Soodatek-2-0%E8%81%B2%E9%81%93%E4%BA%8C%E5%90%88%E4%B8%80Soundbar-SS0220-CS2000PBK-11633433.html",
-      "currentBuyLabel": "Yahoo購物中心",
+      "currentBuyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 589,
@@ -5397,7 +5400,7 @@
       "brand": "Panasonic",
       "model": "F-YV32NN",
       "name": "16 公升高效型變頻除濕機",
-      "currentPrice": 15840,
+      "currentPrice": 14608,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
       "currentBuyLabel": "PChome",
@@ -5556,7 +5559,7 @@
       "brand": "LG",
       "model": "DD201MEE0",
       "name": "19.6 公升 PuriCare 雙變頻除濕機",
-      "currentPrice": 20924,
+      "currentPrice": 25900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-DD201MEE0-19-6%E5%85%AC%E5%8D%87-PuriCare-%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-11884613.html",
       "currentBuyLabel": "Yahoo購物中心",
@@ -5778,7 +5781,7 @@
       "currentPrice": 10583,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-8L-HEPA%E6%B8%85%E6%B7%A8%E9%99%A4%E6%BF%95-7996517.html",
-      "currentBuyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+      "currentBuyLabel": "Yahoo購物中心",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -5829,7 +5832,7 @@
       "brand": "Panasonic",
       "model": "F-Y18PN",
       "name": "9 公升除濕機",
-      "currentPrice": 8811,
+      "currentPrice": 8231,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
       "currentBuyLabel": "PChome",
@@ -5878,26 +5881,28 @@
       "brand": "LG",
       "model": "MD161QPK3",
       "name": "PuriCare WiFi 變頻除濕機粉紅 16 公升",
-      "currentPrice": 13900,
+      "currentPrice": 14900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBQ07-A900HQ3L5",
       "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
-        "amount": 13110,
+        "amount": 13011,
         "currency": "TWD",
-        "converted": 13110,
+        "converted": 13011,
         "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ07-A900HQ3L5",
-        "sourceTitle": "Lowcast 比價趨勢：PChome LG 樂金 PuriCare WiFi變頻除濕機-粉紅/16公升(MD161QPK3)",
-        "evidenceSnippet": "Lowcast 同一刊登 DMBQ07-A900HQ3L5 於 2026-11-04 收盤價為 NT$13,110。當日 PChome 同 SKU 公開價格同值，API Qty 20。",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome LG 樂金 PuriCare WiFi變頻除濕機-粉紅/16公升(MD161QPK3)",
+        "evidenceSnippet": "Lowcast 80 天記錄中，11/11～11/12 的 MD161QPK3（粉紅 16 公升）最低為 NT$13,011。2026-11-12 PChome DMBQ07-A900HQ3L5 的公開折扣價相同，當次庫存 20 件。",
         "sourceKind": "price_history",
         "confidence": "medium",
-        "checkedAt": "2026-11-16",
-        "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=DMBQ07-A900HQ3L5&fields=Id,Name,Nick,Pic,Price,Qty",
-        "https://price.shhwa.cc/product/pchome/DMBQ07-A900HQ3L5"
+        "https://price.shhwa.cc/product/pchome/DMBQ07-A900HQ3L5",
+        "https://24h.pchome.com.tw/prod/DMBQ07-A900HQ3L5",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/66c2ebf88252e02dc82af689a69fa68c676ef9f0/products/dehumidifier.js"
       ],
       "rejectedCandidates": [
         "LBJ LG MD161QPK3: Momo富邦購物 【Have Green Days 綠綠好日】6片組_適用 LG 除濕機 MD161QBK3 MD161QPK3 MD171QPK3 HEPA抗菌濾網*6(濾芯) 最低價 NT$443 低於現價合理比例，疑似月付/配件/錯類",
@@ -5931,7 +5936,7 @@
           "query": "MD161QPK3 DMBQ07-A900HQ3L5",
           "url": "https://price.shhwa.cc/product/pchome/DMBQ07-A900HQ3L5",
           "purpose": "同一 PChome SKU 的日期歷史價格",
-          "outcome": "採用：Lowcast 同一刊登 DMBQ07-A900HQ3L5 於 2026-11-04 收盤價為 NT$13,110。當日 PChome 同 SKU 公開價格同值，API Qty 20。"
+          "outcome": "採用：exact-model 公開新品促銷價 TWD 13,011，於 2026-12-16 覆核。"
         }
       ]
     },
@@ -6054,7 +6059,7 @@
       "currentPrice": 15660,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-PuriCare-18%E5%85%AC%E5%8D%87%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-%E7%99%BD%E8%89%B2-DD181MWE0-11971018.html",
-      "currentBuyLabel": "Yahoo購物中心",
+      "currentBuyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 15660,
@@ -6115,7 +6120,7 @@
       "currentPrice": 8541,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-WDEE20TW-20L-%E7%AC%AC%E5%85%AD%E6%84%9F%E6%99%BA%E8%83%BD%E9%99%A4%E6%BF%95%E6%A9%9F-12132430.html",
-      "currentBuyLabel": "Yahoo購物中心",
+      "currentBuyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -6750,16 +6755,16 @@
       "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
-        "amount": 4762,
+        "amount": 4761,
         "currency": "TWD",
-        "converted": 4762,
-        "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900AU9PA",
-        "sourceTitle": "Coway AP-1019C 原商品頁",
-        "evidenceSnippet": "2026-12-03 原商品主標題：5-10坪 綠淨力玩美雙禦空氣清淨機 AP-1019C(純淨白)(贈活性碳濾網)；PChome DMAU3E-A900AU9PA 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 12；採公開價 NT$4,762。 低於原有同款紀錄。",
-        "sourceKind": "retailer_page",
+        "converted": 4761,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAU3E-A900AU9PA",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome Coway 5-10坪 綠淨力玩美雙禦空氣清淨機 AP-1019C(純淨白)(贈活性碳濾網)",
+        "evidenceSnippet": "Lowcast 82 天記錄中，11/1～11/2 的 AP-1019C（純淨白主機）最低為 NT$4,761。2026-11-02 PChome DMAU3E-A900AU9PA 的公開折扣價相同，當次庫存 7 件。",
+        "sourceKind": "price_history",
         "confidence": "medium",
-        "checkedAt": "2026-12-03",
-        "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=DMAU3E-A900AU9PA",
@@ -6771,7 +6776,8 @@
         "https://24h.pchome.com.tw/prod/DMAU7W-A900BMWSG",
         "https://tw.buy.yahoo.com/gdsale/Coway-玩美雙禦空氣清淨機-二年份濾網-適用-綠淨力-AP-1019C-9412537.html",
         "https://price.shhwa.cc/product/pchome/DMAU3E-A900AU9PA",
-        "https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=DMAU3E-A900AU9PA&fields=Id,Name,Nick,Pic,Price,Qty"
+        "https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=DMAU3E-A900AU9PA&fields=Id,Name,Nick,Pic,Price,Qty",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/ccee71e710da4586157df7e332c5af59eb866ff6/products/purifier.js"
       ],
       "rejectedCandidates": [
         "LBJ Coway AP-1019C: 蝦皮商城 - Coway 台灣官方商店 Coway 濾網 原廠耗材 蜂巢式活性碳濾網 適用 AP 1019 C 空氣清淨機 AP-1019C 免運 非採用通路或含排除條件",
@@ -6800,7 +6806,7 @@
           "query": "AP-1019C DMAU3E-A900AU9PA",
           "url": "https://price.shhwa.cc/product/pchome/DMAU3E-A900AU9PA",
           "purpose": "同一 PChome SKU 的日期歷史價格",
-          "outcome": "採用：exact-model 公開新品促銷價 TWD 5,411，於 2026-11-16 覆核。"
+          "outcome": "採用：exact-model 公開新品促銷價 TWD 4,761，於 2026-12-16 覆核。"
         },
         {
           "query": "AP-1019C DMAU3E-A900AU9PA",
@@ -7063,24 +7069,26 @@
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900IJCAP",
       "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 23751,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-09",
-        "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Blueair ClassicPro CP9i: 蝦皮商城 - 淨博-外銷歐美日專業空氣清淨濾網 適用Blueair ClassicPro CP7i 6700i CP9i 6900i空氣清淨機替換用高效HEPA濾網濾芯 型號/規格不相符；LBJ Blueair ClassicPro CP9i: Momo富邦購物 (店+)【Blueair】ClassicPro 空氣清淨機 CP9i(最大適用44坪) 型號/規格不相符；LBJ Blueair ClassicPro CP9i: 樂天市場 - 歐洲精品家電團購生活館 歐洲精品家電團購生活館 Blueair ClassicPro空氣清淨機 CP9i 型號/規格不相符。"
+        "converted": 23751,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAUE4-A900IJCAP",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome Blueair HINSPure紫藍光 高效抑菌空氣清淨機CP9i(適用22-43坪)",
+        "evidenceSnippet": "Lowcast 74 天記錄中，11/2 的 CP9i（ClassicPro 主機）最低為 NT$23,751。2026-11-02 PChome DMAUE4-A900IJCAP 的公開折扣價相同，當次庫存 8 件。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=DMAUE4-A900IJCAP",
         "https://www.lbj.tw/BJ/Query.aspx?k=Blueair%20ClassicPro%20CP9i",
         "https://www.findprice.com.tw/g/Blueair%20ClassicPro%20CP9i",
         "https://24h.pchome.com.tw/prod/DMAUE4-A900IJCAP",
-        "https://biggo.com.tw/s/Blueair%20ClassicPro%20CP9i/"
+        "https://biggo.com.tw/s/Blueair%20ClassicPro%20CP9i/",
+        "https://price.shhwa.cc/product/pchome/DMAUE4-A900IJCAP",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/ccee71e710da4586157df7e332c5af59eb866ff6/products/purifier.js"
       ],
       "rejectedCandidates": [
         "LBJ Blueair ClassicPro CP9i: 蝦皮商城 - 淨博-外銷歐美日專業空氣清淨濾網 適用Blueair ClassicPro CP7i 6700i CP9i 6900i空氣清淨機替換用高效HEPA濾網濾芯 型號/規格不相符",
@@ -7398,7 +7406,7 @@
       "brand": "Dyson",
       "model": "HP11",
       "name": "Purifier Hot+Cool 三合一涼暖智能空氣清淨機",
-      "currentPrice": 13688,
+      "currentPrice": 14900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J2MV6",
       "currentBuyLabel": "PChome 24h 購物",
@@ -9817,7 +9825,7 @@
       "brand": "Roborock",
       "model": "Qrevo Edge 2 Pro",
       "name": "雙越野高智商旗艦級掃拖機器人",
-      "currentPrice": 24912,
+      "currentPrice": 26980,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JPHOP",
       "currentBuyLabel": "PChome",
@@ -10137,7 +10145,7 @@
       "currentPrice": 12999,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11812772",
-      "currentBuyLabel": "Yahoo 自營｜DEEBOT N50",
+      "currentBuyLabel": "Yahoo 自營｜DEEBOT N50（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 12999,
@@ -10458,10 +10466,10 @@
       "brand": "iRobot",
       "model": "Roomba Max 705 Combo",
       "name": "全能滾筒旗艦機皇掃拖機器人",
-      "currentPrice": 21042,
+      "currentPrice": 24681,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900JCCJT",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11897921",
+      "currentBuyLabel": "Yahoo 購物中心（自營）",
       "historicalLow": {
         "status": "found",
         "amount": 18991,
@@ -10482,7 +10490,8 @@
         "https://24h.pchome.com.tw/prod/DMBL0J-A900JCCJT",
         "https://biggo.com.tw/api/v1/spa/search/iRobot%20Roomba%20Max%20705%20Combo/product?p=1",
         "https://price.shhwa.cc/product/pchome/DMBL0J-A900JCCJT",
-        "https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=DMBL0J-A900JCCJT&fields=Id,Name,Nick,Pic,Price,Qty"
+        "https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=DMBL0J-A900JCCJT&fields=Id,Name,Nick,Pic,Price,Qty",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11897921"
       ],
       "rejectedCandidates": [
         "LBJ iRobot Roomba Max 705 Combo: Yahoo購物中心 美國iRobot Roomba Max 705 Combo 掃拖機器人原廠濾網3片 型號/規格不相符",
@@ -10523,10 +10532,10 @@
       "brand": "iRobot",
       "model": "Roomba Plus 505 Combo",
       "name": "熱旋風延邊避障全能掃拖機器人",
-      "currentPrice": 13480,
+      "currentPrice": 12999,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900ITF7U",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12225717",
+      "currentBuyLabel": "Yahoo 購物中心（自營）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -10546,7 +10555,8 @@
         "https://www.findprice.com.tw/g/iRobot%20Roomba%20Plus%20505%20Combo",
         "https://24h.pchome.com.tw/prod/DMBL0J-A900ITF7U",
         "https://biggo.com.tw/api/v1/spa/search/iRobot%20Roomba%20Plus%20505%20Combo/product?p=1",
-        "https://www.lbj.tw/BJ/rd.ashx?ck=FY7JCQRBDANTcvv202f%2BIe3sQ1AgKCkf8FXXW%2FFbPoxDczhvtZcWYhxw2mdqYhlgeyHBVCK7NfWodnyAOZoQjL%2Fe2vytj%2BqEjYtBJyYigD4ZXxs1xC8jn7kvBmHwUPS%2Fzjp%2B%2BimpRx597%2FpWMHmYlhWXQFPi091UQ2RJk9QRa%2FaHEJV1%2ByQlp66nCkbIu8PwBw%3D%3D"
+        "https://www.lbj.tw/BJ/rd.ashx?ck=FY7JCQRBDANTcvv202f%2BIe3sQ1AgKCkf8FXXW%2FFbPoxDczhvtZcWYhxw2mdqYhlgeyHBVCK7NfWodnyAOZoQjL%2Fe2vytj%2BqEjYtBJyYigD4ZXxs1xC8jn7kvBmHwUPS%2Fzjp%2B%2BimpRx597%2FpWMHmYlhWXQFPi091UQ2RJk9QRa%2FaHEJV1%2ByQlp66nCkbIu8PwBw%3D%3D",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12225717"
       ],
       "rejectedCandidates": [
         "LBJ iRobot Roomba Plus 505 Combo: 樂天市場 - 玉山最低比價網 玉山最低比價網 [4美國直購] iRobot Roomba Plus 505 405 205 105 Combo Essential 原廠 掃拖機器人 邊刷 3入 #4837322 _TD44 型號/規格不相符",
@@ -10560,8 +10570,8 @@
         "[2026-07-11] 微風精品線上：LBJ candidate is not a trusted PChome/Yahoo/momo/Costco/official source；【BreezeOnline 微風精品線上】iRobot Roomba Plus 505 Combo 熱旋掃拖機器人 https://www.lbj.tw/BJ/rd.ashx?ck=DcxJAcAwCARAS5yBPIGw%2FiW1AmaKydDTvJ5YgwFnhn2oySqQWypvXJTpsvVVVORlzggoBHw4F1P0fiXp4%2F90sPpM4sgH",
         "[2026-07-11] Yahoo購物中心：fetch failed；【官方直營】美國iRobot Roomba Plus 505 Combo 全能熱旋風延邊掃拖機器人 總代理保固1+1年 https://www.lbj.tw/BJ/rd.ashx?ck=FY7JCQRBDANTcvv202f%2BIe3sQ1AgKCkf8FXXW%2FFbPoxDczhvtZcWYhxw2mdqYhlgeyHBVCK7NfWodnyAOZoQjL%2Fe2vytj%2BqEjYtBJyYigD4ZXxs1xC8jn7kvBmHwUPS%2Fzjp%2B%2BimpRx597%2FpWMHmYlhWXQFPi091UQ2RJk9QRa%2FaHEJV1%2ByQlp66nCkbIu8PwBw%3D%3D"
       ],
-      "priceBasis": "not_stated",
-      "priceLabel": "價格基準未標示"
+      "priceBasis": "retailer_current",
+      "priceLabel": "通路現價"
     },
     {
       "id": "robot-irobot-plus-405",
@@ -11103,7 +11113,7 @@
       "brand": "Dyson",
       "model": "Spot+Scrub Ai",
       "name": "AI 汙漬偵測濕乾掃拖機器人",
-      "currentPrice": 17900,
+      "currentPrice": 19900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://shop.dyson.tw/robot-vacuums/robot/dyson-spot-scrub-ai-black-217994-01",
       "currentBuyLabel": "Dyson 台灣官方商城",
@@ -11294,7 +11304,7 @@
       "currentPrice": 9299,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/%E5%B0%8F%E7%B1%B3-Xiaomi-%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-H50-Pro-12052496.html",
-      "currentBuyLabel": "Yahoo購物中心",
+      "currentBuyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -11366,7 +11376,7 @@
       "brand": "Roborock",
       "model": "Qrevo Edge 2 Flow",
       "name": "搖滾天王超薄活水滾筒掃拖機器人",
-      "currentPrice": 23912,
+      "currentPrice": 25980,
       "currentCurrency": "TWD",
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
@@ -11505,7 +11515,7 @@
       "brand": "Xiaomi",
       "model": "PV32GL",
       "name": "Xiaomi 掃拖機器人 6",
-      "currentPrice": 14887,
+      "currentPrice": 14999,
       "currentCurrency": "TWD",
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
@@ -12119,7 +12129,7 @@
       "brand": "Dyson",
       "model": "V15 Detect Fluffy SV47",
       "name": "V15 Detect Fluffy 智慧無線吸塵器",
-      "currentPrice": 16688,
+      "currentPrice": 17900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900HC7B6",
       "currentBuyLabel": "PChome",
@@ -12247,27 +12257,28 @@
       "brand": "LG",
       "model": "CordZero A9 Air A7-LITE",
       "name": "CordZero A9 Air 快清式無線吸塵器",
-      "currentPrice": 7990,
+      "currentPrice": 7381,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBM2Z-A900IUKMI",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11970968",
+      "currentBuyLabel": "Yahoo 購物中心（自營）",
       "historicalLow": {
         "status": "found",
-        "amount": 7990,
+        "amount": 7381,
         "currency": "TWD",
-        "converted": 7990,
-        "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBM2Z-A900IUKMI",
-        "sourceTitle": "Lowcast 比價趨勢：PChome LG 樂金 CordZero A9 Air快清式無線吸塵器 A7-LITE",
-        "evidenceSnippet": "Lowcast 同一 PChome SKU DMBM2Z-A900IUKMI 的 63 天價格記錄最低為 NT$7,990，2026-11-23 歷史點同額；當日原頁同款主商品公開價、可購動作及配送可重現，API Qty 3。",
-        "sourceKind": "price_history",
+        "converted": 7381,
+        "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11970968",
+        "sourceTitle": "LG CordZero A9 Air A7-LITE 原商品頁",
+        "evidenceSnippet": "2026-12-16 原商品主標題：LG 樂金 CordZero A9 Air 快清式無線吸塵器 A7-LITE；PChome 原商品無可用下單按鈕。Yahoo 自營 11970968 原頁已確認同型號新品、單件售價、庫存及可購買狀態。Yahoo 購物中心自營，CordZero A9 Air A7-LITE 單件公開價 NT$7,381。滿1件享95折，活動至 2027-03-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。 低於原有同款紀錄。",
+        "sourceKind": "retailer_page",
         "confidence": "medium",
-        "checkedAt": "2026-11-24",
-        "note": "同型號同規格新品、同一PChome SKU過往公開單件價，未扣個人券、點數、刷卡回饋或贈品；屬可驗證記錄最低，非保證全網或上市以來最低。"
+        "checkedAt": "2026-12-16",
+        "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
       },
       "checkedSources": [
         "https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=DMBM2Z-A900IUKMI&fields=Id,Name,Nick,Pic,Price,Qty",
         "https://price.shhwa.cc/product/pchome/DMBM2Z-A900IUKMI",
-        "https://24h.pchome.com.tw/prod/DMBM2Z-A900IUKMI"
+        "https://24h.pchome.com.tw/prod/DMBM2Z-A900IUKMI",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11970968"
       ],
       "rejectedCandidates": [
         "LBJ LG CordZero A9 Air A7-LITE: Momo富邦購物 【LG 樂金】CordZero A9 Air濕拖無線吸塵器/乾吸濕拖x超輕盈x超美型xmomo獨家(A7-LITEMOP 雲朵白) 型號/規格不相符",
@@ -12835,7 +12846,7 @@
       "brand": "Dyson",
       "model": "SV53-A",
       "name": "V16 Piston Animal 強勁雙錐吸塵器（雙主吸頭組）",
-      "currentPrice": 29688,
+      "currentPrice": 30900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900K78B0",
       "currentBuyLabel": "PChome",
@@ -13372,7 +13383,7 @@
       "currentPrice": 17512,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900BRSFN",
-      "currentBuyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome 24h｜同型號新品",
       "historicalLow": {
         "status": "found",
         "amount": 15490,
@@ -13642,8 +13653,8 @@
       "name": "HERAN HWM-1061V",
       "currentPrice": 8490,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPAIB6-A900IM3H3",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11587728",
+      "currentBuyLabel": "Yahoo 購物中心（自營）",
       "historicalLow": {
         "status": "found",
         "amount": 7800,
@@ -13663,7 +13674,8 @@
         "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1247899074&cgp=8233",
         "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1261770786&cgp=9250",
         "https://www.findprice.com.tw/g/HERAN%20HWM-1061V",
-        "https://24h.pchome.com.tw/prod/DPAIB6-A900IM3H3"
+        "https://24h.pchome.com.tw/prod/DPAIB6-A900IM3H3",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11587728"
       ],
       "rejectedCandidates": [
         "LBJ HERAN HWM-1061V: 蝦皮商城 - SuperCheap 超級便宜 福利品【HERAN禾聯】10KG 銀離子洗護 變頻直立洗衣機 HWM-1061V 非採用通路或含排除條件",
@@ -14297,7 +14309,7 @@
       "brand": "Toshiba",
       "model": "AW-T26D1600XTA(MG)",
       "name": "15kg DDM 變頻直立式洗衣機",
-      "currentPrice": 19490,
+      "currentPrice": 18905,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD",
       "currentBuyLabel": "PChome 24h購物",
@@ -14351,19 +14363,19 @@
       "currentPrice": 9143,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900I7ZB7",
-      "currentBuyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome 24h｜同型號新品",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 8935,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-09",
-        "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Panasonic NH-80RZ-W: Momo富邦購物 【Panasonic 國際牌】8公斤電子式乾衣機-釉光白(NH-80RZ-W) 型號/規格不相符；LBJ Panasonic NH-80RZ-W: Momo富邦購物 【Panasonic 國際牌】8公斤電子式乾衣機 (NH-80RZ-W) 型號/規格不相符；LBJ Panasonic NH-80RZ-W: Momo富邦購物 【Panasonic 國際牌】家電快配★8公斤乾衣機-釉光白(NH-80RZ-W) 型號/規格不相符。"
+        "converted": 8935,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1H-A900I7ZB7",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic 國際牌 8公斤電子式乾衣機NH-80RZ-W(釉光白)",
+        "evidenceSnippet": "Lowcast 85 天記錄中，11/4 的 NH-80RZ-W（8 公斤釉光白）最低為 NT$8,935。2026-11-04 PChome DPAI1H-A900I7ZB7 的公開折扣價相同，當次庫存 20 件。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=Panasonic%20NH-80RZ-W",
@@ -14374,7 +14386,9 @@
         "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0830264879025",
         "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13783332&Area=search&mdiv=403&oid=1_1&cid=index&kw=Panasonic+NH-80RZ-W&ecTagNos=",
         "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13743404&Area=search&mdiv=403&oid=1_2&cid=index&kw=Panasonic+NH-80RZ-W&ecTagNos=",
-        "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14975090&Area=search&mdiv=403&oid=1_3&cid=index&kw=Panasonic+NH-80RZ-W&ecTagNos="
+        "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14975090&Area=search&mdiv=403&oid=1_3&cid=index&kw=Panasonic+NH-80RZ-W&ecTagNos=",
+        "https://price.shhwa.cc/product/pchome/DPAI1H-A900I7ZB7",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/53bab57f577d9293a2a92f053997b5b244eb326b/products/dryer.js"
       ],
       "rejectedCandidates": [
         "LBJ Panasonic NH-80RZ-W: Momo富邦購物 【Panasonic 國際牌】8公斤電子式乾衣機-釉光白(NH-80RZ-W) 型號/規格不相符",
@@ -15444,12 +15458,12 @@
       "brand": "Rinnai",
       "model": "RDT-90-TR-W",
       "name": "9kg 日製瓦斯乾衣機",
-      "currentPrice": 38200,
+      "currentPrice": 39300,
       "currentCurrency": "TWD",
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
-      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBM5L-A900FRSMX",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11929479",
+      "currentBuyLabel": "Yahoo 購物中心（自營）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -15465,7 +15479,8 @@
       },
       "checkedSources": [
         "https://www.rinnai.com.tw/Product/V3/179",
-        "https://24h.pchome.com.tw/prod/DMBM5L-A900FRSMX"
+        "https://24h.pchome.com.tw/prod/DMBM5L-A900FRSMX",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11929479"
       ],
       "rejectedCandidates": [
         "本輪通路現價只代表查核當下，沒有具日期價格歷史時不直接當作史低。",
@@ -16134,7 +16149,7 @@
       "currentPrice": 21912,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900AMJJK",
-      "currentBuyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome 24h｜同型號新品",
       "historicalLow": {
         "status": "found",
         "amount": 21390,
@@ -16653,23 +16668,25 @@
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900IXKBU",
       "currentBuyLabel": "PChome",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 85611,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-22",
-        "note": "已查 LG 台灣官方頁、PChome exact-model 新品頁、雅光現貨頁與其他零售頁；NT$92,900 可驗證為本輪可信新品現價，但仍缺少完整期間的可重現價格曲線。更低頁面含需詢問貨源或庫存不明條件，因此不直接宣稱為歷史最低價。"
+        "converted": 85611,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1L-A900IXKBU",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome LG 樂金 22公斤+20公斤 WashTower AI 智控熱泵除濕洗乾衣機WD-S2220B(尊爵黑)",
+        "evidenceSnippet": "Lowcast 85 天記錄中，11/3 的 WD-S2220B（尊爵黑 22 公斤＋20 公斤）最低為 NT$85,611。2026-11-03 PChome DPAI1L-A900IXKBU 的網路價相同，當次庫存 5 件。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://24h.pchome.com.tw/prod/DPAI1L-A900IXKBU",
         "https://www.lg.com/tw/washer-dryers/washtower/wd-s2220b/",
         "https://www.tk3c.com/product/259365",
-        "https://www.jinda.com.tw/product/detail/2272536/WD-S2220B"
+        "https://www.jinda.com.tw/product/detail/2272536/WD-S2220B",
+        "https://price.shhwa.cc/product/pchome/DPAI1L-A900IXKBU",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/d5769b689cd0a0e9e727fef50139acc716b79947/products/washerdryer.js"
       ],
       "rejectedCandidates": [
         "燦坤 NT$92,900 頁面明示預購，未當作可購現價或史低寫回。",
@@ -16721,19 +16738,19 @@
       "currentPrice": 39512,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900JXCDB",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 38614,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-26",
-        "note": "已查 BigGo、FindPrice、LBJ、Panasonic 官方商城、PChome 與 momo；PChome NT$39,900 是本次現價，未找到可公開重現的 exact-model 可信新品歷史價格，因此不推定史低。"
+        "converted": 38614,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1H-A900JXCDB",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic 國際牌 10.5公斤日本製洗劑自投低溫柔護烘乾洗脫烘滾筒洗衣機NA-SD10TB(雪霧白)",
+        "evidenceSnippet": "Lowcast 85 天記錄中，11/4 的 NA-SD10TB（10.5 公斤雪霧白）最低為 NT$38,614。2026-11-04 PChome DPAI1H-A900JXCDB 的公開折扣價相同，當次庫存 20 件。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://biggo.com.tw/s/NA-SD10TB",
@@ -16741,7 +16758,9 @@
         "https://www.lbj.tw/BJ/Query.aspx?k=NA-SD10TB",
         "https://pmst.panasonic.com.tw/Shop/product/roller",
         "https://24h.pchome.com.tw/prod/DPAI1H-A900JXCDB",
-        "https://www.momoshop.com.tw/product/15236249"
+        "https://www.momoshop.com.tw/product/15236249",
+        "https://price.shhwa.cc/product/pchome/DPAI1H-A900JXCDB",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/53bab57f577d9293a2a92f053997b5b244eb326b/products/washerdryer.js"
       ],
       "rejectedCandidates": [
         "本輪查到的 NT$39,900 為 PChome exact-model 當日公開現價，缺乏更早可重現價格歷史，不能直接宣稱為史低。",
@@ -16927,21 +16946,23 @@
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRUQ",
       "currentBuyLabel": "PChome 24h",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 42811,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-23",
-        "note": "已查核 R723WG 的官方產品頁、可信新品通路與公開比價入口；未找到可重現、符合 exact-model 且排除會員個人化折扣、信用卡回饋、點數、福利品、展示機、拆封品、二手及整新品的歷史最低價，因此不以本輪現價推定史低。"
+        "converted": 42811,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1L-A900HWRUQ",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome LG 樂金 Styler蒸氣電子衣櫥第二代R723WG 五件組 (雲霧白)",
+        "evidenceSnippet": "Lowcast 85 天記錄中，11/1～11/15 的 R723WG（雲霧白）最低為 NT$42,811。2026-11-01 PChome DPAI1L-A900HWRUQ 的網路價相同，當次庫存 5 件。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRUQ",
-        "https://www.lg.com/tw/washer-dryers/styler/r723wg/"
+        "https://www.lg.com/tw/washer-dryers/styler/r723wg/",
+        "https://price.shhwa.cc/product/pchome/DPAI1L-A900HWRUQ",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/6ee571d38fa90000673d4719d30578bb2823497a/products/garmentcare.js"
       ],
       "rejectedCandidates": [
         "R723WG：本輪公開現價不等於歷史最低價；未取得符合 exact-model、同地區規格與可信新品條件的可重現史低證據。"
@@ -18927,7 +18948,7 @@
       "brand": "Buffalo",
       "model": "小牛石英陶瓷 26cm",
       "name": "Buffalo 小牛石英陶瓷 26cm",
-      "currentPrice": 759,
+      "currentPrice": 799,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEAWN3-A900JOVE3",
       "currentBuyLabel": "PChome",
@@ -18963,7 +18984,7 @@
       "brand": "THERMOS",
       "model": "KFM-030D-R 30cm",
       "name": "THERMOS KFM-030D-R 30cm",
-      "currentPrice": 1189,
+      "currentPrice": 1399,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEAWMW-A900JMZB6",
       "currentBuyLabel": "PChome",
@@ -19043,7 +19064,7 @@
       "brand": "Fissler",
       "model": "Cianmic 28cm",
       "name": "Fissler Cianmic 28cm",
-      "currentPrice": 2116,
+      "currentPrice": 2490,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEAWN3-A900JSN52",
       "currentBuyLabel": "PChome",
@@ -19080,7 +19101,7 @@
       "brand": "ZWILLING",
       "model": "Joy Plus 24cm",
       "name": "ZWILLING Joy Plus 24cm",
-      "currentPrice": 3021,
+      "currentPrice": 3180,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEAWMW-A900J5MY9",
       "currentBuyLabel": "PChome",
@@ -19300,7 +19321,7 @@
       "currentPrice": 1099,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/Tefal%E6%B3%95%E5%9C%8B%E7%89%B9%E7%A6%8F-%E9%A5%97%E6%A8%82%E7%B3%BB%E5%88%97%E4%B8%8D%E6%B2%BE%E9%8D%8B%E5%85%B74%E4%BB%B6%E7%B5%84-28cm%E7%82%92%E9%8D%8B-16cm%E6%B9%AF%E9%8D%8B-16cm%E9%8D%8B%E8%93%8B-%E9%8D%8B%E9%8F%9F-10238240.html",
-      "currentBuyLabel": "Yahoo購物中心｜同型號新品",
+      "currentBuyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 890,
@@ -19432,7 +19453,7 @@
       "brand": "CookPower",
       "model": "OG-42BK",
       "name": "CookPower OG-42BK",
-      "currentPrice": 1341,
+      "currentPrice": 1490,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEAWGA-A900B4V1I",
       "currentBuyLabel": "PChome",
@@ -20164,7 +20185,7 @@
       "brand": "Kai",
       "model": "關孫六若竹 16.5cm",
       "name": "Kai 關孫六若竹 16.5cm",
-      "currentPrice": 729,
+      "currentPrice": 811,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEAGRW-A900JUUQL",
       "currentBuyLabel": "PChome",
@@ -20208,7 +20229,7 @@
       "brand": "Kyocera",
       "model": "陶瓷刀具廚房三件組",
       "name": "Kyocera 陶瓷刀具廚房三件組",
-      "currentPrice": 2166,
+      "currentPrice": 2280,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEAGY1-A900JBVOD",
       "currentBuyLabel": "PChome",
@@ -20248,7 +20269,7 @@
       "brand": "WMF",
       "model": "卓越三德刀 18cm",
       "name": "WMF 卓越三德刀 18cm",
-      "currentPrice": 3559,
+      "currentPrice": 3747,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEAWRU-A900HDL2T",
       "currentBuyLabel": "PChome",
@@ -20441,7 +20462,7 @@
       "brand": "Kai",
       "model": "關孫六槌目紋 18cm",
       "name": "Kai 關孫六槌目紋 18cm",
-      "currentPrice": 1539,
+      "currentPrice": 1711,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEAGRW-A900GMT17",
       "currentBuyLabel": "PChome",
@@ -20525,7 +20546,7 @@
       "brand": "Victorinox",
       "model": "5.2000.15",
       "name": "Victorinox 5.2000.15",
-      "currentPrice": 1104,
+      "currentPrice": 1163,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEAGRU-A900K5DX6",
       "currentBuyLabel": "PChome",
@@ -21427,23 +21448,25 @@
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/QBAO0F-A900AS2DJ",
       "currentBuyLabel": "PChome",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 26048,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-09",
-        "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：BigGo QBAO0F-A900AS2DJ: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/QBAO0F-A900AS2DJ/product?p=1；BigGo Vitamix A2500i White: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/Vitamix%20A2500i%20White/product?p=1。"
+        "converted": 26048,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/QBAO0F-A900AS2DJ",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome Vitamix 維他美仕 Ascent領航者全食物調理機 渦流科技 智能x果汁機 食尚綠拿鐵 A2500i-白色",
+        "evidenceSnippet": "Lowcast 82 天記錄中，11/6～11/13 的 A2500i-白色（Ascent 白色版）最低為 NT$26,048。2026-11-12 PChome QBAO0F-A900AS2DJ 的網路價相同，當次庫存 1 件。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=QBAO0F-A900AS2DJ",
         "https://www.lbj.tw/BJ/Query.aspx?k=Vitamix%20A2500i%20White",
         "https://www.findprice.com.tw/g/Vitamix%20A2500i%20White",
-        "https://24h.pchome.com.tw/prod/QBAO0F-A900AS2DJ"
+        "https://24h.pchome.com.tw/prod/QBAO0F-A900AS2DJ",
+        "https://price.shhwa.cc/product/pchome/QBAO0F-A900AS2DJ",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/66c2ebf88252e02dc82af689a69fa68c676ef9f0/products/blender.js"
       ],
       "rejectedCandidates": [
         "BigGo QBAO0F-A900AS2DJ: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/QBAO0F-A900AS2DJ/product?p=1",
@@ -21847,7 +21870,7 @@
       "brand": "Joyoung",
       "model": "L18M-Y6G",
       "name": "多功能變頻輕音冷熱調理機",
-      "currentPrice": 8091,
+      "currentPrice": 8990,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAY4Y-A900I3ILD",
       "currentBuyLabel": "PChome 24h購物",
@@ -21939,19 +21962,19 @@
       "currentPrice": 1899,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
-        "amount": 1860,
+        "amount": 1747,
         "currency": "TWD",
-        "converted": 1860,
-        "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1260248195&cgp=2149",
-        "sourceTitle": "LBJ 比價撿便宜歷史價格：Yahoo購物中心 Xiaomi 小米破壁調理機官方旗艦館",
-        "evidenceSnippet": "LBJ pid=1260248195 price_data shows NT$1,860 on 2025-07-09, 2025-09-17, and 2025-09-24.",
+        "converted": 1747,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAYFG-A900IXDP8",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome Xiaomi 小米 破壁調理機 冷熱調理機",
+        "evidenceSnippet": "2026-12-13 PChome DMAYFG-A900IXDP8 任選1件享92折，活動期間原頁折扣價與同貨號 API 均為 NT$1,747，庫存 20 件，可加入購物車。小米官方旗艦館同一刊登的規格圖標示 MJPBJ01DEMTW、110V。Lowcast 同日亦記錄此低點。",
         "sourceKind": "price_history",
-        "confidence": "high",
-        "checkedAt": "2026-07-09",
-        "note": "已由 worker 查核 BigGo、FindPrice、LBJ 與 Xiaomi 官方規格；採 LBJ Yahoo 官方旗艦館歷史最低 NT$1,860。低於此價的福利品、二手、再生工場或非 MJPBJ01DEMTW 候選均排除。"
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=%E7%A0%B4%E5%A3%81%E8%AA%BF%E7%90%86%E6%A9%9F",
@@ -21959,7 +21982,9 @@
         "https://biggo.com.tw/s/Xiaomi%20%E7%A0%B4%E5%A3%81%E8%AA%BF%E7%90%86%E6%A9%9F",
         "https://www.findprice.com.tw/g/xiaomi%20%E7%A0%B4%E5%A3%81%E8%AA%BF%E7%90%86%E6%A9%9F",
         "https://www.mi.com/tw/product/xiaomi-blender-pro/specs/",
-        "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8"
+        "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",
+        "https://price.shhwa.cc/product/pchome/DMAYFG-A900IXDP8",
+        "https://img.pchome.com.tw/cs/items/DMAYFGA900IXDP8/i010016_1750818310.jpg"
       ],
       "rejectedCandidates": [
         "NT$1,450、NT$1,300、NT$1,080 低價候選含福利品、二手或外觀九成新，未採用。",
@@ -21970,8 +21995,8 @@
         "[2026-07-11] PChome：Authoritative page title did not match the canonical model boundary. https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",
         "[2026-07-11] 整合品質閘門：完整型號邊界不符：小米 Xiaomi 破壁調理機"
       ],
-      "priceBasis": "not_stated",
-      "priceLabel": "價格基準未標示"
+      "priceBasis": "retailer_current",
+      "priceLabel": "通路現價"
     },
     {
       "id": "blender-costco-teco-xyfys007w",
@@ -24048,7 +24073,7 @@
       "brand": "Whirlpool",
       "model": "WSO2500B",
       "name": "25 公升獨立式蒸烤爐",
-      "currentPrice": 9599,
+      "currentPrice": 10800,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO5DH",
       "currentBuyLabel": "PChome 24h購物",
@@ -24284,7 +24309,7 @@
       "currentPrice": 12112,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 11869,
@@ -24576,7 +24601,7 @@
       "currentPrice": 43920,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 36453,
@@ -24859,7 +24884,7 @@
       "brand": "3M",
       "model": "S301",
       "name": "3M S301",
-      "currentPrice": 7999,
+      "currentPrice": 8120,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMCI0L-A900KAHPO",
       "currentBuyLabel": "PChome（3M官方直營，同型號新刊登）",
@@ -25122,7 +25147,7 @@
       "currentPrice": 19500,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/QFAX6B-A9009Y2C3",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 16554,
@@ -25271,7 +25296,7 @@
       "currentPrice": 17800,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMCI24-A900K16I2",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 14596,
@@ -25329,7 +25354,7 @@
       "currentPrice": 26800,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/QFAX6B-A9009Y2E9",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 23584,
@@ -25508,7 +25533,7 @@
       "currentPrice": 27800,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAWFM-A900H55UK",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 24464,
@@ -25623,7 +25648,7 @@
       "currentPrice": 34000,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMCI17-A900I6OFW",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 30600,
@@ -25772,7 +25797,7 @@
       "currentPrice": 36810,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMCI0O-A900JI1JA",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 33129,
@@ -26076,7 +26101,7 @@
       "currentPrice": 28800,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAWHT-A900JVB6I",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 25920,
@@ -26337,7 +26362,7 @@
       "currentPrice": 39800,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMCI1N-A900HN4ST",
-      "currentBuyLabel": "PChome 24h 購物",
+      "currentBuyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 30504,
@@ -27256,23 +27281,25 @@
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBR16-A900HZZEG",
       "currentBuyLabel": "PChome",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 67079,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-09",
-        "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ ASKO DBI544ID.W.TW: Momo富邦購物 【ASKO 雅士高】14人份洗碗機 DBI544ID.W.TW(嵌入型/典雅白/110V/含安裝) 型號/規格不相符；LBJ ASKO DBI544ID.W.TW: 蝦皮商城 - Celinda賽寧家電旗艦館 【瑞典雅士高ASKO】14人份洗碗機DBI544ID.W.TW(白色/110V/嵌入型/含安裝) 型號/規格不相符；LBJ ASKO DBI544ID.W.TW: Momo富邦購物 (店+)【ASKO 雅士高】14人份洗碗機DBI544ID.W.TW(典雅白/110V) 型號/規格不相符。"
+        "converted": 67079,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBR16-A900HZZEG",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome ASKO 雅士高 14人份洗碗機DBI544ID.W.TW(白色/110V)",
+        "evidenceSnippet": "Lowcast 83 天記錄中，11/12 的 DBI544ID.W.TW（14 人份白色 110V）最低為 NT$67,079。2026-11-12 PChome DMBR16-A900HZZEG 的公開折扣價相同，當次庫存 3 件。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=DMBR16-A900HZZEG",
         "https://www.lbj.tw/BJ/Query.aspx?k=ASKO%20DBI544ID.W.TW",
         "https://www.findprice.com.tw/g/ASKO%20DBI544ID.W.TW",
-        "https://24h.pchome.com.tw/prod/DMBR16-A900HZZEG"
+        "https://24h.pchome.com.tw/prod/DMBR16-A900HZZEG",
+        "https://price.shhwa.cc/product/pchome/DMBR16-A900HZZEG",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/66c2ebf88252e02dc82af689a69fa68c676ef9f0/products/dishwasher.js"
       ],
       "rejectedCandidates": [
         "LBJ ASKO DBI544ID.W.TW: Momo富邦購物 【ASKO 雅士高】14人份洗碗機 DBI544ID.W.TW(嵌入型/典雅白/110V/含安裝) 型號/規格不相符",
@@ -27817,12 +27844,12 @@
       "brand": "Rinnai",
       "model": "RKW-601C-SV-TR",
       "name": "8 人份抽屜式洗碗機",
-      "currentPrice": 49400,
+      "currentPrice": 50800,
       "currentCurrency": "TWD",
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
-      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBM1K-A900FRWDQ",
-      "currentBuyLabel": "PChome 24h購物（含標準安裝）（當日價格／供貨待確認）",
+      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9674563",
+      "currentBuyLabel": "Yahoo 購物中心（自營）",
       "historicalLow": {
         "status": "found",
         "amount": 41990,
@@ -27841,7 +27868,8 @@
         "https://www.momoshop.com.tw/product/13272372",
         "https://price.shhwa.cc/product/pchome/DMBM1K-A900FRWDQ",
         "https://24h.pchome.com.tw/prod/DMBM1K-A900FRWDQ",
-        null
+        null,
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9674563"
       ],
       "rejectedCandidates": [
         "本輪通路現價只代表查核當下，沒有具日期價格歷史時不直接當作史低。",
@@ -30876,7 +30904,7 @@
       "brand": "Panasonic",
       "model": "DL-F610RTWS",
       "name": "儲熱式溫水洗淨便座含原廠基本安裝",
-      "currentPrice": 6990,
+      "currentPrice": 6190,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900GH6F4",
       "currentBuyLabel": "PChome",
@@ -30923,10 +30951,10 @@
       "brand": "Panasonic",
       "model": "DL-RT30TWWS",
       "name": "纖薄美型瞬熱式溫水洗淨便座",
-      "currentPrice": 15752,
+      "currentPrice": 16110,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900JB2RC",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11368762",
+      "currentBuyLabel": "Yahoo 購物中心（自營）",
       "historicalLow": {
         "status": "found",
         "amount": 15111,
@@ -30949,7 +30977,8 @@
         "https://www.findprice.com.tw/g/Panasonic%20DL-RT30TWWS",
         "https://24h.pchome.com.tw/prod/DMAL6W-A900I0L73",
         "https://biggo.com.tw/api/v1/spa/search/Panasonic%20DL-RT30TWWS/product?p=1",
-        "https://www.lbj.tw/BJ/rd.ashx?ck=DcnLAQAxBAXAlgTP50hC%2FyXtznXqkG7fPoPY0VVHVonE1s2idej%2FzBVJ8Vxm2pMGvvFycKVxpJ%2FxM2GrvNR6YP4I7FZ4CJiZogbW8aj2SLq2D8aDiOuazrhI3mH%2FAA%3D%3D"
+        "https://www.lbj.tw/BJ/rd.ashx?ck=DcnLAQAxBAXAlgTP50hC%2FyXtznXqkG7fPoPY0VVHVonE1s2idej%2FzBVJ8Vxm2pMGvvFycKVxpJ%2FxM2GrvNR6YP4I7FZ4CJiZogbW8aj2SLq2D8aDiOuazrhI3mH%2FAA%3D%3D",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11368762"
       ],
       "rejectedCandidates": [
         "BigGo DMAL6W-A900I0L73: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DMAL6W-A900I0L73/product?p=1",
@@ -30978,7 +31007,7 @@
       "currentPrice": 13900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JEEZE",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 11954,
@@ -31477,7 +31506,7 @@
       "brand": "Yale",
       "model": "ByYou Pro Apple",
       "name": "ByYou Pro Apple 認證智能電子鎖",
-      "currentPrice": 24129,
+      "currentPrice": 25399,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS40-A900ITUBT",
       "currentBuyLabel": "PChome",
@@ -32215,7 +32244,7 @@
       "brand": "Lockin",
       "model": "Halo",
       "name": "Halo 指靜脈人臉辨識電子鎖",
-      "currentPrice": 25175,
+      "currentPrice": 26500,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JUBVW",
       "currentBuyLabel": "PChome",
@@ -32441,7 +32470,7 @@
       "brand": "dormakaba",
       "model": "ML660",
       "name": "ML660 四合一智能電子鎖",
-      "currentPrice": 23750,
+      "currentPrice": 25000,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DECE4E-A900DXNUC",
       "currentBuyLabel": "PChome",
@@ -32532,7 +32561,7 @@
       "brand": "dormakaba",
       "model": "FA9000",
       "name": "FA9000 五合一人臉辨識電子鎖",
-      "currentPrice": 27540,
+      "currentPrice": 28990,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IAVXZ",
       "currentBuyLabel": "PChome",
@@ -32613,7 +32642,7 @@
       "brand": "Milre",
       "model": "MI-6450",
       "name": "MI-6450 三合一電子鎖",
-      "currentPrice": 14250,
+      "currentPrice": 15000,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900ILR3T",
       "currentBuyLabel": "PChome",
@@ -32665,10 +32694,10 @@
       "brand": "Milre",
       "model": "MI-7150+",
       "name": "MI-7150+ 四合一電子鎖",
-      "currentPrice": 18050,
+      "currentPrice": 19000,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IOJ43",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
         "amount": 15291,
@@ -32950,7 +32979,7 @@
       "brand": "Lockly",
       "model": "Latch Plus",
       "name": "Latch Plus 指紋款智慧電子門鎖",
-      "currentPrice": 11400,
+      "currentPrice": 12000,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DECE2S-A900B5V4Y",
       "currentBuyLabel": "PChome",
@@ -33173,7 +33202,7 @@
       "brand": "3E",
       "model": "Z",
       "name": "3E 小島快鎖 Z 電子鎖",
-      "currentPrice": 6165,
+      "currentPrice": 6490,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS3C-A900HOV94",
       "currentBuyLabel": "PChome",
@@ -33217,7 +33246,7 @@
       "brand": "3E",
       "model": "T9 Plus+",
       "name": "T9 Plus+ 掌靜脈九合一電子鎖",
-      "currentPrice": 23750,
+      "currentPrice": 25000,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K03FM",
       "currentBuyLabel": "PChome",
@@ -33260,7 +33289,7 @@
       "brand": "3E",
       "model": "TK",
       "name": "TK 九合一電子鎖",
-      "currentPrice": 30248,
+      "currentPrice": 31840,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JG66I",
       "currentBuyLabel": "PChome",
@@ -33303,7 +33332,7 @@
       "brand": "moorgen",
       "model": "T12",
       "name": "T12 五合一把手式電子鎖",
-      "currentPrice": 14155,
+      "currentPrice": 14900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IDEPI",
       "currentBuyLabel": "PChome",
@@ -33386,7 +33415,7 @@
       "brand": "arpha",
       "model": "Z2",
       "name": "Z2 指靜脈貓眼智慧靜音電子鎖",
-      "currentPrice": 32138,
+      "currentPrice": 33830,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JISCM",
       "currentBuyLabel": "PChome",
@@ -33427,7 +33456,7 @@
       "brand": "Chatlock",
       "model": "A50",
       "name": "AI 智慧 A50 頂級電子門鎖",
-      "currentPrice": 31160,
+      "currentPrice": 32800,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K2WIC",
       "currentBuyLabel": "PChome",
@@ -33468,7 +33497,7 @@
       "brand": "Chatlock",
       "model": "A90",
       "name": "AI 智慧 A90 頂級電子門鎖",
-      "currentPrice": 30210,
+      "currentPrice": 31800,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K2STR",
       "currentBuyLabel": "PChome",
@@ -34419,7 +34448,7 @@
       "currentPrice": 4990,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
-      "currentBuyLabel": "Yahoo購物中心｜同型號新品",
+      "currentBuyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -34822,7 +34851,7 @@
       "currentPrice": 1990,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11911072",
-      "currentBuyLabel": "Yahoo 自營｜BE5",
+      "currentBuyLabel": "Yahoo 自營｜BE5（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 1791,
@@ -35503,7 +35532,7 @@
       "currentPrice": 9999,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11779542",
-      "currentBuyLabel": "Yahoo 自營｜QHora-301W",
+      "currentBuyLabel": "Yahoo 自營｜QHora-301W（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 7490,
@@ -35985,7 +36014,7 @@
       "currentPrice": 27990,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
-      "currentBuyLabel": "Yahoo購物中心｜同型號新品",
+      "currentBuyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -36120,7 +36149,7 @@
       "brand": "NETGEAR",
       "model": "GS308",
       "name": "NETGEAR GS308 8 埠 Gigabit 無網管交換器",
-      "currentPrice": 1260,
+      "currentPrice": 1120,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DRAFBY-A900KAR24",
       "currentBuyLabel": "PChome 24h 購物",
@@ -36563,7 +36592,7 @@
       "brand": "Zyxel",
       "model": "XMG-108",
       "name": "Zyxel XMG-108 8 埠 2.5G＋10G SFP+ 交換器",
-      "currentPrice": 2861,
+      "currentPrice": 3568,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DRAF0I-A900H07T7",
       "currentBuyLabel": "PChome 24h",
@@ -37125,7 +37154,7 @@
       "currentPrice": 9490,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15T1",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -38367,7 +38396,7 @@
       "currentPrice": 13410,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 13410,
@@ -38424,22 +38453,22 @@
       "brand": "Herman Miller",
       "model": "Aeron C Size",
       "name": "Aeron 全功能人體工學椅 C Size",
-      "currentPrice": 38900,
+      "currentPrice": 36900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DCBV09-A900IUC3Q",
       "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
-        "amount": 38900,
+        "amount": 36900,
         "currency": "TWD",
-        "converted": 38900,
+        "converted": 36900,
         "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBV09-A900IUC3Q",
-        "sourceTitle": "Lowcast 比價趨勢：PChome Herman Miller 【世代家具】Aeron 人體工學椅 - 全功能｜石墨黑｜C SIZE｜原廠授權代理商",
-        "evidenceSnippet": "Lowcast 同一 PChome SKU DCBV09-A900IUC3Q 的67天記錄摘要最低為 NT$38,900，2026-11-21歷史點同額；當日原主頁同Aeron C Size公開單件價38,900、可宅配與可用購買動作，API Qty 1。",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome Herman Miller 【世代家具】Aeron 人體工學椅 - 全功能｜石墨黑｜C SIZE｜原廠授權代理商",
+        "evidenceSnippet": "Lowcast 86 天記錄中，2026-12-15 的石墨黑全功能 C SIZE 收盤價為 NT$36,900。12/16 PChome DCBV09-A900IUC3Q 同額，可宅配與加入購物車，API 庫存 1 件。",
         "sourceKind": "price_history",
         "confidence": "medium",
-        "checkedAt": "2026-11-27",
-        "note": "僅為同型號同規格、同一PChome新品刊登67天可驗證價格記錄最低，不保證全網或上市以來最低；67天為來源摘要明示範圍，初始圖表載入29天。未扣個人券、點數、信用卡回饋、贈品或會員個人優惠。"
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=DCBV09-A900IUC3Q",
@@ -38475,7 +38504,7 @@
           "query": "Aeron C Size DCBV09-A900IUC3Q",
           "url": "https://price.shhwa.cc/product/pchome/DCBV09-A900IUC3Q",
           "purpose": "同SKU全記錄最低摘要及過去日期點",
-          "outcome": "採用：Lowcast 同一 PChome SKU DCBV09-A900IUC3Q 的67天記錄摘要最低為 NT$38,900，2026-11-21歷史點同額；當日原主頁同Aeron C Size公開單件價38,900、可宅配與可用購買動作，API Qty 1。"
+          "outcome": "採用：exact-model 公開新品促銷價 TWD 36,900，於 2026-12-16 覆核。"
         }
       ]
     },
@@ -38532,7 +38561,7 @@
       "currentPrice": 7990,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQBJ0A-A900IGLW6",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -39284,7 +39313,7 @@
       "brand": "Acer",
       "model": "VG270U P6",
       "name": "27 吋 QHD 144Hz IPS 電競螢幕",
-      "currentPrice": 3599,
+      "currentPrice": 3888,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DSABTC-A900K0ABK",
       "currentBuyLabel": "PChome",
@@ -40060,7 +40089,7 @@
       "currentPrice": 14888,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11264826",
-      "currentBuyLabel": "Yahoo購物中心",
+      "currentBuyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 13697,
@@ -40257,7 +40286,7 @@
       "currentPrice": 21212,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12278209",
-      "currentBuyLabel": "Yahoo 自營｜XG32UCWG",
+      "currentBuyLabel": "Yahoo 自營｜XG32UCWG（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 19888,
@@ -40450,7 +40479,7 @@
       "currentPrice": 7799,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DSABEZ-A900K0W5Y",
-      "currentBuyLabel": "PChome 24h 購物",
+      "currentBuyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 6890,
@@ -40680,10 +40709,10 @@
       "brand": "Dell",
       "model": "Alienware AW3225QF",
       "name": "32 型 4K 240Hz OLED Alienware 電競螢幕",
-      "currentPrice": 31212,
+      "currentPrice": 33888,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DSABOK-A900HB1B5",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
         "amount": 29651,
@@ -40862,7 +40891,7 @@
       "currentPrice": 6888,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12265368",
-      "currentBuyLabel": "Yahoo 自營｜CU34G4",
+      "currentBuyLabel": "Yahoo 自營｜CU34G4（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 6488,
@@ -41055,22 +41084,22 @@
       "brand": "AOC",
       "model": "PD34",
       "name": "34 型 Porsche Design 240Hz QD-OLED 曲面螢幕",
-      "currentPrice": 28800,
+      "currentPrice": 23800,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DSABQR-A900K5BI4",
       "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
-        "amount": 27360,
+        "amount": 23800,
         "currency": "TWD",
-        "converted": 27360,
+        "converted": 23800,
         "sourceUrl": "https://24h.pchome.com.tw/prod/DSABQR-A900K5BI4",
-        "sourceTitle": "PChome 24h 購物：AOC PD34 PORSCHE DESIGN 曲面電競螢幕(34型/WQHD/HDR/240Hz/0.03ms/QD-OLED)",
-        "evidenceSnippet": "PChome 24h 購物於 2026-10-23 顯示同型號可信新品公開價 NT$27,360，低於既有史低 NT$28,488。",
+        "sourceTitle": "AOC PD34 原商品頁",
+        "evidenceSnippet": "2026-12-16 原商品主標題：AGON Pro PD34 PORSCHE DESIGN 曲面電競螢幕(34型/WQHD/HDR/240Hz/0.03ms/QD-OLED)；PChome DSABQR-A900K5BI4 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 1；採公開價 NT$23,800。 低於原有同款紀錄。",
         "sourceKind": "retailer_page",
         "confidence": "medium",
-        "checkedAt": "2026-10-23",
-        "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+        "checkedAt": "2026-12-16",
+        "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=DSABQR-A900K5BI4",
@@ -41921,29 +41950,31 @@
       "brand": "Samsung",
       "model": "Odyssey G8 G80HF LS27HG806EFXZW",
       "name": "27 吋 5K 180Hz／QHD 360Hz 雙模式電競螢幕",
-      "currentPrice": 19900,
+      "currentPrice": 17900,
       "currentCurrency": "TWD",
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900K2NJE",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
-        "amount": 17900,
+        "amount": 16900,
         "currency": "TWD",
-        "converted": 17900,
-        "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1282228385&cgp=18900",
-        "sourceTitle": "LBJ 比價撿便宜歷史價格：Samsung S27HG806EF Odyssey G8 G80HF",
-        "evidenceSnippet": "LBJ 的 momo exact-model 歷史曲線記錄 2026-08-18 與 08-23 最低 NT$17,900。",
+        "converted": 16900,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DSABON-A900K2NJE",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome Samsung 三星 S27HG806EF 雙模電競螢幕(27型/5K/180Hz/1ms/HDMI2.1/DP2.1/IPS)",
+        "evidenceSnippet": "2026-12-03 PChome DSABON-A900K2NJE 滿 NT$15,000 折 NT$1,000，單台符合門檻，活動期間原頁折扣價與同貨號 API 均為 NT$16,900，庫存 8 件，可加入購物車。三星台灣明列 S27HG806EF 對應 LS27HG806EFXZW，27 型 5K 180Hz。Lowcast 同日亦記錄此低點。",
         "sourceKind": "price_history",
-        "confidence": "high",
-        "checkedAt": "2026-08-28",
-        "note": "採台灣 S27HG806EF／LS27HG806EFXZW 同型號新品公開價；未計聊天議價、信用卡回饋、點數或贈品折現。"
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://24h.pchome.com.tw/prod/DSABON-A900K2NJE",
         "https://www.lbj.tw/BJ/Query.aspx?k=S27HG806EF",
-        "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1282228385&cgp=18900"
+        "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1282228385&cgp=18900",
+        "https://price.shhwa.cc/product/pchome/DSABON-A900K2NJE",
+        "https://www.samsung.com/tw/monitors/gaming/odyssey-g8-g80hf-27-inch-dual-mode-5k-180hz-qhd-360hz-ls27hg806efxzw/"
       ],
       "rejectedCandidates": [
         "Q 哥蝦皮商城 NT$19,400-19,900 為區間價且未能從原頁確認最低選項必為完整新品，不採。",
@@ -43066,7 +43097,7 @@
       "brand": "BenQ",
       "model": "ScreenBar Halo 2",
       "name": "ScreenBar Halo 2 無線旋鈕雙光源螢幕掛燈",
-      "currentPrice": 5290,
+      "currentPrice": 5790,
       "currentBuyUrl": "https://www.benq.com/zh-tw/lighting/monitor-light/screenbar-halo2/buy.html",
       "currentBuyLabel": "BenQ 台灣官方商城",
       "category": "monitor-light",
@@ -43121,7 +43152,7 @@
       "brand": "BenQ",
       "model": "ScreenBar",
       "name": "ScreenBar 經典螢幕掛燈",
-      "currentPrice": 2990,
+      "currentPrice": 3290,
       "currentBuyUrl": "https://www.benq.com/zh-tw/lighting/monitor-light/screenbar/buy.html",
       "currentBuyLabel": "BenQ 台灣官方商城",
       "category": "monitor-light",
@@ -43677,7 +43708,7 @@
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "currentBuyUrl": "https://store.yeelight.com/products/yeelight-monitor-light-bar-pro-flagship-edition",
-      "currentBuyLabel": "Yeelight 美國官方商店（當日價格／供貨待確認）",
+      "currentBuyLabel": "Yeelight 美國官方商店（原頁失效）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -50429,7 +50460,7 @@
       "currentPrice": 799,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQCI0J-A900JTB2E",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "historicalLow": {
@@ -53750,24 +53781,26 @@
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPAC34-A900KEBDC",
       "currentBuyLabel": "PChome",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 64515,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-06",
-        "note": "已查 MR-WZ54N exact-model 價格搜尋、FindPrice 與飛比，並檢視 PChome、momo、全聯現售頁；只取得當下售價或比價索引，未取得附日期的可信新品歷史價格。MR-WZ54K、分期每期金額、個人券與回饋均不採。"
+        "converted": 64515,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAC34-A900KEBDC",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome MITSUBISHI 三菱 543公升變頻SMART AI日本製六門電冰箱MR-WZ54N-W-C星光白",
+        "evidenceSnippet": "Lowcast 85 天記錄中，11/1～11/12 的 MR-WZ54N-W-C（543 公升星光白）最低為 NT$64,515。2026-11-01 PChome DPAC34-A900KEBDC 的網路價相同，當次庫存 5 件。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
       },
       "checkedSources": [
         "https://www.findprice.com.tw/g/mr-wz54n",
         "https://feebee.com.tw/all/mitsubishi%20543/",
         "https://24h.pchome.com.tw/prod/DPAC34-A900KEBDC",
         "https://www.momoshop.com.tw/TP/TP0003734/goodsDetail/TP00037340003155",
-        "https://pxbox.es.pxmart.com.tw/product/910649"
+        "https://pxbox.es.pxmart.com.tw/product/910649",
+        "https://price.shhwa.cc/product/pchome/DPAC34-A900KEBDC",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/6ee571d38fa90000673d4719d30578bb2823497a/products/refrigerator.js"
       ],
       "rejectedCandidates": [
         "FindPrice索引MR-WZ54N-C-C 64,030是另一顏色當下報價；1,466是48期每期金額，不能當全額或史低；原頁此次502。",
@@ -55297,8 +55330,8 @@
       "name": "nanoe X 智慧雙溫控瞬熱式洗淨便座",
       "currentPrice": 21032,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900J5KLF",
-      "currentBuyLabel": "PChome 24h購物（當日價格／供貨待確認）",
+      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12293624",
+      "currentBuyLabel": "Yahoo 購物中心（自營）",
       "historicalLow": {
         "status": "found",
         "amount": 21032,
@@ -55314,7 +55347,8 @@
       },
       "checkedSources": [
         "https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=DMAL8L-A900J5KLF&fields=Id,Name,Nick,Pic,Price,Qty",
-        "https://price.shhwa.cc/product/pchome/DMAL8L-A900J5KLF"
+        "https://price.shhwa.cc/product/pchome/DMAL8L-A900J5KLF",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12293624"
       ],
       "rejectedCandidates": [
         "LINE購物23160歷史低價沒有原始最低點日期與完整序列，不足認定同條件史低。",
@@ -55441,16 +55475,16 @@
       "priceLabel": "通路現價",
       "historicalLow": {
         "status": "found",
-        "amount": 4780,
+        "amount": 4750,
         "currency": "TWD",
-        "converted": 4780,
+        "converted": 4750,
         "sourceUrl": "https://tw.buy.yahoo.com/gdsale/D-Link%E5%8F%8B%E8%A8%8A-M95-BE9500-Wi-Fi-7-MESH%E7%84%A1%E7%B7%9A%E8%B7%AF%E7%94%B1%E5%99%A8-12093613.html",
-        "sourceTitle": "Yahoo購物中心：D-Link友訊 M95 BE9500 Wi-Fi 7 MESH無線路由器 | 分享器/路由器 | Yahoo購物中心",
-        "evidenceSnippet": "Yahoo購物中心於 2026-11-03 顯示同型號可信新品公開價 NT$4,780，低於既有史低 NT$5,046。",
+        "sourceTitle": "Yahoo 購物中心｜D-Link 友訊 M95 BE9500 Wi-Fi 7 MESH 無線路由器",
+        "evidenceSnippet": "2026/12/05、12/09、12/12 及 12/16 上午，Yahoo 自營賣場 12093613、商品 40042005 的單件 95 折價均為 NT$4,750。各次核價皆在活動期限內，立即購買與加入購物車均可使用。",
         "sourceKind": "retailer_page",
         "confidence": "medium",
-        "checkedAt": "2026-11-03",
-        "note": "採用 Yahoo購物中心當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+        "checkedAt": "2026-12-16",
+        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。此為歷次限時活動紀錄。"
       },
       "checkedSources": [
         "https://www.dlink.com/tw/zh/press-centre/press-releases/2025/november/13/taiwan-excellence-2026-m95",
@@ -56861,7 +56895,7 @@
       "brand": "Electrolux",
       "model": "EFF5581SXA",
       "name": "極淨呵護500系列15人份獨立式洗碗機",
-      "currentPrice": 36388,
+      "currentPrice": 37816,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBH1Q-A900I2KMQ",
       "currentBuyLabel": "PChome",
@@ -56930,7 +56964,7 @@
       "brand": "Electrolux",
       "model": "EFF7591SXA",
       "name": "極淨呵護700系列15人份獨立式洗碗機",
-      "currentPrice": 46388,
+      "currentPrice": 47816,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBH1Q-A900I20R4",
       "currentBuyLabel": "PChome",
@@ -57023,10 +57057,10 @@
       "brand": "iRobot",
       "model": "Roomba Plus 675 Combo",
       "name": "Roomba Plus 675 Combo AI高壓噴灑滾筒掃拖機器人（極夜黑）",
-      "currentPrice": 21212,
+      "currentPrice": 21831,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900KKP0O",
-      "currentBuyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
+      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12288937",
+      "currentBuyLabel": "Yahoo 購物中心（自營）",
       "historicalLow": {
         "status": "found",
         "amount": 19999,
@@ -57043,7 +57077,8 @@
       "checkedSources": [
         "https://price.shhwa.cc/product/pchome/DMBL0J-A900KKP0O",
         "https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=DMBL0J-A900KKP0O&fields=Id,Name,Nick,Pic,Price,Qty",
-        "https://24h.pchome.com.tw/prod/DMBL0J-A900KKP0O"
+        "https://24h.pchome.com.tw/prod/DMBL0J-A900KKP0O",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12288937"
       ],
       "rejectedCandidates": [
         "未知比價站現價/近30天標籤未完整核實台灣同配置歷史曲線，未採為史低",
@@ -58502,7 +58537,7 @@
       "currentPrice": 19888,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11255959",
-      "currentBuyLabel": "Yahoo購物中心",
+      "currentBuyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 18894,
@@ -58559,7 +58594,7 @@
       "brand": "Haier",
       "model": "HDWE16-46SC6SA",
       "name": "H600 16人份自動開門變頻獨嵌兩用洗碗機",
-      "currentPrice": 24320,
+      "currentPrice": 25600,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBR25-A900IUN3O",
       "currentBuyLabel": "PChome 24h購物（不含安裝／約配）",
@@ -59602,7 +59637,7 @@
       "brand": "FIBRE",
       "model": "FB70K",
       "name": "FB70K 樸實六合一把手式指紋電子鎖",
-      "currentPrice": 17121,
+      "currentPrice": 24000,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://www.fibrekey.com/tw/ProductDetail/2/FB70K",
       "currentBuyLabel": "FIBRE台灣官方商城（門型／安裝先確認）",
@@ -60476,7 +60511,7 @@
       "currentPrice": 23999,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TOSHIBA-65-inch-4K-QLED-VIDAA-Smart-Monitor-65M450RP/p/162412",
-      "currentBuyLabel": "Costco 好市多（當日價格／供貨待確認）",
+      "currentBuyLabel": "Costco 好市多",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -61293,7 +61328,7 @@
       "currentPrice": 18810,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMCI0O-A900KIEKX",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 16553,
@@ -61353,7 +61388,7 @@
       "currentPrice": 21510,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMCI0O-A900KIEP3",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 19359,
@@ -61532,7 +61567,7 @@
       "currentPrice": 68490,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPACHE-A900KO2J4",
-      "currentBuyLabel": "PChome 24h購物（可下單／廠商約配）",
+      "currentBuyLabel": "PChome 24h購物（當日價格／供貨待確認）",
       "historicalLow": {
         "status": "found",
         "amount": 68490,
@@ -62026,7 +62061,7 @@
       "brand": "Sony",
       "model": "Y-65XR30M2",
       "name": "BRAVIA 3 II 65 型 4K 120Hz Google TV",
-      "currentPrice": 33190,
+      "currentPrice": 31334,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12159447",
       "currentBuyLabel": "Yahoo 購物中心",
@@ -64285,7 +64320,7 @@
           "title": "DW-UX22FT-W - FindPrice 價格網 2026年12月 精選購物推薦"
         }
       ],
-      "currentPrice": 20900,
+      "currentPrice": 24900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364769",
       "currentBuyLabel": "Yahoo 自營｜22L 雪霧白"
@@ -64502,7 +64537,7 @@
           "outcome": "採用台灣銀白色新品 9,999 元，同日 PChome 單件活動與庫存互證。"
         }
       ],
-      "currentPrice": 9999,
+      "currentPrice": 15900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11843588",
       "currentBuyLabel": "Yahoo 自營｜AM15"
@@ -64678,6 +64713,148 @@
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://www.lg.com/tw/air-care/air-purifiers/as301gw10/",
       "currentBuyLabel": "LG 台灣官方商城｜極淨白"
+    },
+    {
+      "id": "wifi-asus-rt-be58-go",
+      "brand": "ASUS",
+      "category": "wifi",
+      "model": "RT-BE58 Go",
+      "name": "BE3600 雙頻 Wi-Fi 7 迷你旅行路由器",
+      "historicalLow": {
+        "status": "found",
+        "amount": 2899,
+        "currency": "TWD",
+        "converted": 2899,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAF01-A900JLSIG",
+        "sourceTitle": "Lowcast｜PChome 華碩 RT-BE58 Go BE3600 迷你型路由器",
+        "evidenceSnippet": "Lowcast 的 PChome DRAF01-A900JLSIG 單機紀錄涵蓋 84 天，9 月 23 日至 12 月 2 日為 2,899 元，12 月 3 日升至 3,299 元。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "僅採同型號單機公開價格紀錄，momo 14852811 追蹤頁的區間低點也是 2,899 元。未計會員券、刷卡或贈品折價。"
+      },
+      "priceBasis": "retailer_current",
+      "priceLabel": "通路現價",
+      "checkedSources": [
+        "https://price.shhwa.cc/product/pchome/DRAF01-A900JLSIG",
+        "https://price.shhwa.cc/product/momo/14852811",
+        "https://feebee.com.tw/s/RT-BE58%20Go/",
+        "https://www.findprice.com.tw/g/RT-BE58%20Go",
+        "https://24h.pchome.com.tw/prod/DRAF01-A900JLSIG",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12171355"
+      ],
+      "rejectedCandidates": [
+        "論壇個人折扣及比價網站未核對庫存、保固的報價不計入。Yahoo 12171355 的單件 95 折活動 3,135 元至 2026-12-16 08:00:59，未低於追蹤紀錄。"
+      ],
+      "priceChecks": [
+        {
+          "kind": "price_history",
+          "query": "RT-BE58 Go",
+          "url": "https://price.shhwa.cc/product/pchome/DRAF01-A900JLSIG",
+          "title": "Lowcast｜PChome 華碩 RT-BE58 Go BE3600 迷你型路由器",
+          "checkedAt": "2026-12-15T23:31:37.201428+00:00",
+          "outcome": "採用：exact-model 公開新品促銷價 TWD 2,899，於 2026-12-16 覆核。"
+        },
+        {
+          "kind": "price_history",
+          "query": "RT-BE58 Go",
+          "url": "https://price.shhwa.cc/product/momo/14852811",
+          "title": "Lowcast｜momo 14852811 RT-BE58 Go",
+          "checkedAt": "2026-12-15T23:33:11.390688+00:00",
+          "outcome": "83 天內最低價亦為 2,899 元，排除不同型號 RT-BE58U。"
+        },
+        {
+          "kind": "price_comparison",
+          "query": "RT-BE58 Go",
+          "url": "https://feebee.com.tw/s/RT-BE58%20Go/",
+          "title": "RT-BE58 Go的價格推薦- 2026年12月|飛比價格",
+          "checkedAt": "2026-12-15T23:28:49.887Z",
+          "outcome": "核對同型號當期比價，未將跨賣場報價當成歷史最低價。"
+        },
+        {
+          "kind": "price_comparison",
+          "query": "RT-BE58 Go",
+          "url": "https://www.findprice.com.tw/g/RT-BE58%20Go",
+          "title": "RT-BE58 Go - FindPrice 價格網 2026年12月 精選購物推薦",
+          "checkedAt": "2026-12-15T23:28:52.209Z",
+          "outcome": "核對同型號當期比價，未將跨賣場報價當成歷史最低價。"
+        }
+      ],
+      "currentPrice": 3299,
+      "currentCurrency": "TWD",
+      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DRAF01-A900JLSIG",
+      "currentBuyLabel": "PChome 24h購物"
+    },
+    {
+      "id": "wifi-tp-link-tl-wr3602be",
+      "brand": "TP-Link",
+      "category": "wifi",
+      "model": "TL-WR3602BE",
+      "name": "BE3600 雙頻 Wi-Fi 7 便攜式路由器",
+      "historicalLow": {
+        "status": "found",
+        "amount": 2499,
+        "currency": "TWD",
+        "converted": 2499,
+        "sourceUrl": "https://price.shhwa.cc/product/momo/14869768",
+        "sourceTitle": "Lowcast｜momo 14869768 TP-Link TL-WR3602BE 隨身迷你路由器",
+        "evidenceSnippet": "Lowcast 追蹤 momo 14869768 的 66 天中，11 月 2 日單機報價 2,499 元，11 月 3 日回到 2,999 元。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-16",
+        "note": "採同型號 momo 單機公開紀錄，PChome 同款可查區間低點為 2,699 元。排除個人優惠、點數及多入組拆價。"
+      },
+      "priceBasis": "retailer_current",
+      "priceLabel": "通路現價",
+      "checkedSources": [
+        "https://price.shhwa.cc/product/momo/14869768",
+        "https://price.shhwa.cc/product/pchome/DRAN34-A900JISXY",
+        "https://feebee.com.tw/s/TL-WR3602BE/",
+        "https://www.findprice.com.tw/g/TL-WR3602BE",
+        "https://24h.pchome.com.tw/prod/DRAN34-A900JISXY",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11972698"
+      ],
+      "rejectedCandidates": [
+        "不以雙入組拆價、不同型號 TL-WR3002X、P 幣或信用卡折抵計算。比價網站上的酷澎報價缺可重現的歷史低點。"
+      ],
+      "priceChecks": [
+        {
+          "kind": "price_history",
+          "query": "TL-WR3602BE",
+          "url": "https://price.shhwa.cc/product/momo/14869768",
+          "title": "Lowcast｜momo 14869768 TP-Link TL-WR3602BE 隨身迷你路由器",
+          "checkedAt": "2026-12-15T23:32:35.581790+00:00",
+          "outcome": "採用：exact-model 公開新品促銷價 TWD 2,499，於 2026-12-16 覆核。"
+        },
+        {
+          "kind": "price_history",
+          "query": "TL-WR3602BE",
+          "url": "https://price.shhwa.cc/product/pchome/DRAN34-A900JISXY",
+          "title": "Lowcast｜PChome DRAN34-A900JISXY TL-WR3602BE",
+          "checkedAt": "2026-12-15T23:31:37.117765+00:00",
+          "outcome": "PChome 主商品 82 天內低點 2,699 元，高於 momo 同型號單機的低點。"
+        },
+        {
+          "kind": "price_comparison",
+          "query": "TL-WR3602BE",
+          "url": "https://feebee.com.tw/s/TL-WR3602BE/",
+          "title": "TL-WR3602BE的價格推薦- 2026年12月|飛比價格",
+          "checkedAt": "2026-12-15T23:28:49.880Z",
+          "outcome": "核對同型號當期比價，未將跨賣場報價當成歷史最低價。"
+        },
+        {
+          "kind": "price_comparison",
+          "query": "TL-WR3602BE",
+          "url": "https://www.findprice.com.tw/g/TL-WR3602BE",
+          "title": "TL-WR3602BE - FindPrice 價格網 2026年12月 精選購物推薦",
+          "checkedAt": "2026-12-15T23:28:51.842Z",
+          "outcome": "核對同型號當期比價，未將跨賣場報價當成歷史最低價。"
+        }
+      ],
+      "currentPrice": 2999,
+      "currentCurrency": "TWD",
+      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DRAN34-A900JISXY",
+      "currentBuyLabel": "PChome 24h購物"
     }
   ]
 }

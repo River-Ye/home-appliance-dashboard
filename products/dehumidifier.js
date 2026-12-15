@@ -17,11 +17,11 @@
     "name": "16 公升高效型變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 15840,
-      "converted": 15840,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 14608,
+      "converted": 14608,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同F-YV32NN公開價NT$15,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同F-YV32NN公開價NT$14,608，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T08:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J0L88/000001_1776323540.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
@@ -309,10 +309,10 @@
     "name": "19.6 公升 PuriCare 雙變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 20924,
-      "converted": 20924,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Yahoo購物中心同DD201MEE0公開價NT$20,924，未另扣個人券、點數與信用卡回饋。",
+      "amount": 25900,
+      "converted": 25900,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 Yahoo購物中心同DD201MEE0公開價NT$25,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4OA900JX7GH/000001_1783563034.jpg",
@@ -702,13 +702,13 @@
       "currency": "TWD",
       "amount": 10583,
       "converted": 10583,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 Yahoo購物中心同F-Y16FH公開價NT$10,583，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0FA900B1HPU/000001_1782813379.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-8L-HEPA%E6%B8%85%E6%B7%A8%E9%99%A4%E6%BF%95-7996517.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "8 公升",
       "清淨除濕",
@@ -798,11 +798,11 @@
     "name": "9 公升除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 8811,
-      "converted": 8811,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 8231,
+      "converted": 8231,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同F-Y18PN公開價NT$8,811，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同F-Y18PN公開價NT$8,231，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ00A900JB38A/000001_1776329911.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
@@ -896,11 +896,11 @@
     "name": "PuriCare WiFi 變頻除濕機粉紅 16 公升",
     "price": {
       "currency": "TWD",
-      "amount": 13900,
-      "converted": 13900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 14900,
+      "converted": 14900,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同MD161QPK3公開價NT$13,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-16 PChome 同MD161QPK3公開價NT$14,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ07A900HQ3L5/000001_1761827365.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ07-A900HQ3L5",
@@ -933,16 +933,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 13110,
+      "amount": 13011,
       "currency": "TWD",
-      "converted": 13110,
+      "converted": 13011,
       "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ07-A900HQ3L5",
-      "sourceTitle": "Lowcast 比價趨勢：PChome LG 樂金 PuriCare WiFi變頻除濕機-粉紅/16公升(MD161QPK3)",
-      "evidenceSnippet": "Lowcast 同一刊登 DMBQ07-A900HQ3L5 於 2026-11-04 收盤價為 NT$13,110。當日 PChome 同 SKU 公開價格同值，API Qty 20。",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome LG 樂金 PuriCare WiFi變頻除濕機-粉紅/16公升(MD161QPK3)",
+      "evidenceSnippet": "Lowcast 80 天記錄中，11/11～11/12 的 MD161QPK3（粉紅 16 公升）最低為 NT$13,011。2026-11-12 PChome DMBQ07-A900HQ3L5 的公開折扣價相同，當次庫存 20 件。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-16",
-      "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1192,13 +1192,13 @@
       "currency": "TWD",
       "amount": 15660,
       "converted": 15660,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 Yahoo購物中心同DD181MWE0公開價NT$15,660，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-16 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4NA900JCHFZ/000001_1783342859.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-PuriCare-18%E5%85%AC%E5%8D%87%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-%E7%99%BD%E8%89%B2-DD181MWE0-11971018.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "18 公升",
       "雙變頻",
@@ -1290,13 +1290,13 @@
       "currency": "TWD",
       "amount": 8541,
       "converted": 8541,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Yahoo購物中心同WDEE20TW公開價NT$8,541，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T06:59:59+08:00。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900K13ZR/000001_1779265654.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-WDEE20TW-20L-%E7%AC%AC%E5%85%AD%E6%84%9F%E6%99%BA%E8%83%BD%E9%99%A4%E6%BF%95%E6%A9%9F-12132430.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "20 公升",
       "第六感智能",
@@ -3387,11 +3387,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 20900,
-    "converted": 20900,
+    "amount": 24900,
+    "converted": 24900,
     "basis": "retailer_current",
-    "confidence": "2026-12-13 核對 Yahoo 自營商品頁、庫存與購買按鈕",
-    "note": "Yahoo 自營雪霧白單機價，未扣點數、登記或刷卡回饋。賣場標示通常 3 至 7 個工作天，由物流聯絡約定配送，偏遠地區及外島不送。"
+    "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-16 Yahoo購物中心同DW-UX22FT-W公開價NT$24,900，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",

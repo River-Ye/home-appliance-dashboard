@@ -56,17 +56,17 @@
     ],
     "releaseDate": "2025",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 49911,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-12-15",
-      "note": "2026-12-15 11/16、11/17 的 NT$49,911 缺同日原商品公開價與供貨互證。"
+      "converted": 49911,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPADYE-A900JC4MY",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome LG 樂金 65型 4K OLED 120Hz C5極緻系列 智慧聯網顯示器(OLED65C5PTA)",
+      "evidenceSnippet": "Lowcast 56 天記錄中，11/9～11/17 的 OLED65C5PTA（65 型 C5）最低為 NT$49,911。2026-11-12 PChome DPADYE-A900JC4MY 的公開折扣價相同，當次庫存 20 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -219,10 +219,10 @@
     "name": "BRAVIA 7 65 型 Mini LED 4K Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 54055,
-      "converted": 54055,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Yahoo購物中心同Y-65XR70公開價NT$54,055，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T14:29:59+08:00。",
+      "amount": 56899,
+      "converted": 56899,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 Yahoo購物中心同Y-65XR70公開價NT$56,899，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADFNA900K7VQ8/000001_1784011502.jpg",
@@ -675,16 +675,16 @@
     "releaseDate": "2024-05",
     "historicalLow": {
       "status": "found",
-      "amount": 28159,
+      "amount": 27199,
       "currency": "TWD",
-      "converted": 28159,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1261089769&cgp=31999",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【Hisense】65型 4K 原生144Hz QD MiniLED AirPlay2 雙杜比連網液晶電視(65U7N)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【Hisense】65型 4K 原生144Hz QD MiniLED AirPlay2 雙杜比連網液晶電視(65U7N)」最低價為 NT$28,159，最低點日期 2026-04-11。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "converted": 27199,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAD98-A900JV2CC",
+      "sourceTitle": "PChome 24h 購物｜Hisense 海信 65型 4K 原生144Hz QD MiniLED AirPlay2 雙杜比連網液晶電視(65U7N)",
+      "evidenceSnippet": "2026-12-08 PChome DPAD98-A900JV2CC 任選1件享85折，活動期間原頁折扣價與同貨號 API 均為 NT$27,199，庫存 7 件，可加入購物車。65 型 MiniLED。Lowcast 未收錄這次短期促銷，採賣場活動期間的主商品實價。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。活動已結束。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1250,9 +1250,9 @@
       "currency": "TWD",
       "amount": 54141,
       "converted": 54141,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 自營單件95折，活動至2026-12-15T14:38:59+08:00。請先確認配送及安裝範圍，壁掛與額外施工另詢。不計點數、贈品、個人券及刷卡回饋。"
+      "note": "2026-12-16 Yahoo購物中心同65C8L公開價NT$54,141，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T14:38:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K2L4V/000001_1784823240.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12177125",
@@ -1351,8 +1351,8 @@
       "currency": "TWD",
       "amount": 29441,
       "converted": 29441,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營單件95折，活動至2026-12-15T14:38:59+08:00。請先確認配送及安裝範圍，壁掛與額外施工另詢。不計點數、贈品、個人券及刷卡回饋。",
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 Yahoo購物中心同65A400M公開價NT$29,441，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T14:38:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K39X4/000001_1781238906.jpg",
@@ -1968,13 +1968,13 @@
       "currency": "TWD",
       "amount": 12880,
       "converted": 12880,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 限時優惠至上午 8:59，保留活動期間的參考價。活動後售價請向通路確認。",
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 PChome 同CQ-65QX250公開價NT$12,880，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADTO-A900JNMOP",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "尺寸：不含底座 寬 144.53 x 深 6.73 x 高 83.15 cm；含底座 寬 144.53 x 深 27.7 x 高 89 cm",
       "重量：查不到",
@@ -2069,13 +2069,13 @@
       "currency": "TWD",
       "amount": 21500,
       "converted": 21500,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 賣場標示預購，預計出貨日 2026/12/18 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 賣場標示預購，預計出貨日 2026/12/19 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD0WA900I9LNS/000001_1769648262.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900IFXK7",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
     "specs": [
       "尺寸：不含底座 寬 144.53 x 深 9.17 x 高 83.19 cm；含底座 寬 144.53 x 深 30.09 x 高 89.47 cm",
       "重量：查不到",
@@ -2527,16 +2527,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 34704,
+      "amount": 33999,
       "currency": "TWD",
-      "converted": 34704,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1260718332&cgp=38560",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：Hisense海信 75型 4K QLED 144HZ雙杜比連網液晶顯示器 75Q7N 送桌上安裝",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Yahoo購物中心 / Hisense海信 75型 4K QLED 144HZ雙杜比連網液晶顯示器 75Q7N 送桌上安裝」最低價為 NT$34,704，最低點日期 2026-06-24。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "converted": 33999,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAD98-A900JV2AT",
+      "sourceTitle": "PChome 24h 購物｜Hisense 海信 75型 4K 原生144Hz QLED 雙杜比連網液晶電視(75Q7N)",
+      "evidenceSnippet": "2026-12-08 PChome DPAD98-A900JV2AT 任選1件享85折，活動期間原頁折扣價與同貨號 API 均為 NT$33,999，庫存 9 件，可加入購物車。75 型 QLED 同一商品，Lowcast 12/7 記錄同額。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。活動已結束。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4436,8 +4436,8 @@
     "amount": 23999,
     "converted": 23999,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-15 原賣場需登入才能確認售價。保留先前參考價，購買前請向通路確認。"
+    "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-16 Costco好市多同65M450RP公開單品價NT$23,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
   },
   "installation": {
     "status": "included_basic",
@@ -4445,7 +4445,7 @@
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hba/h81/504582071123998.jpg",
   "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TOSHIBA-65-inch-4K-QLED-VIDAA-Smart-Monitor-65M450RP/p/162412",
-  "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+  "buyLabel": "Costco 好市多",
   "specs": [
     "尺寸：不含底座 寬 145.2 x 深 7.2 x 高 83.7 cm；含底座 寬 145.2 x 深 31.8 x 高 89.3 cm",
     "重量：不含底座 13.1 kg；含底座 13.3 kg",
@@ -4806,11 +4806,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 33190,
-    "converted": 33190,
+    "amount": 31334,
+    "converted": 31334,
     "basis": "retailer_current",
-    "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-12 Yahoo購物中心同Y-65XR30M2公開價NT$33,190，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+    "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-16 Yahoo購物中心同Y-65XR30M2公開價NT$31,334，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
   },
   "installation": {
     "status": "included_basic",

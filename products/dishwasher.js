@@ -1420,17 +1420,17 @@
     "category": "dishwasher",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 67079,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ ASKO DBI544ID.W.TW: Momo富邦購物 【ASKO 雅士高】14人份洗碗機 DBI544ID.W.TW(嵌入型/典雅白/110V/含安裝) 型號/規格不相符；LBJ ASKO DBI544ID.W.TW: 蝦皮商城 - Celinda賽寧家電旗艦館 【瑞典雅士高ASKO】14人份洗碗機DBI544ID.W.TW(白色/110V/嵌入型/含安裝) 型號/規格不相符；LBJ ASKO DBI544ID.W.TW: Momo富邦購物 (店+)【ASKO 雅士高】14人份洗碗機DBI544ID.W.TW(典雅白/110V) 型號/規格不相符。"
+      "converted": 67079,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBR16-A900HZZEG",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome ASKO 雅士高 14人份洗碗機DBI544ID.W.TW(白色/110V)",
+      "evidenceSnippet": "Lowcast 83 天記錄中，11/12 的 DBI544ID.W.TW（14 人份白色 110V）最低為 NT$67,079。2026-11-12 PChome DMBR16-A900HZZEG 的公開折扣價相同，當次庫存 3 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2707,18 +2707,18 @@
     "name": "8 人份抽屜式洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 49400,
-      "converted": 49400,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 50800,
+      "converted": 50800,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "Yahoo 購物中心自營，RKW-601C-SV-TR 單件公開價 NT$50,800。未另扣個人券、點數或信用卡回饋。含標準安裝。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBM1KA900FRWDQ/000001_1669194535.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBM1K-A900FRWDQ",
-    "buyLabel": "PChome 24h購物（含標準安裝）（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9674563",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "installation": {
       "status": "included_basic",
-      "note": "PChome 主商品明示含標準安裝，現場改櫃、改管或加料另確認。"
+      "note": "Yahoo 賣場報價含標準安裝，改櫃、改管或特殊工料費另詢。"
     },
     "specs": [
       "抽屜式、8 人份；6 種洗程",
@@ -2731,7 +2731,7 @@
     "pros": [
       "8 人份與抽屜式操作比小型桌上機有更大裝載彈性",
       "110V 台灣規格，不必直接假設需 220V",
-      "官方明列本體與安裝開口尺寸，PChome 標示含標準安裝"
+      "官方明列本體與安裝開口尺寸，Yahoo 賣場 標示含標準安裝"
     ],
     "cons": [
       "必須預留 60cm 櫃寬與足夠 63.9cm 機身深度",
@@ -3342,10 +3342,10 @@
     "name": "極淨呵護500系列15人份獨立式洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 36388,
-      "converted": 36388,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同EFF5581SXA公開價NT$36,388，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "amount": 37816,
+      "converted": 37816,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 PChome 同EFF5581SXA公開價NT$37,816，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3442,10 +3442,10 @@
     "name": "極淨呵護700系列15人份獨立式洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 46388,
-      "converted": 46388,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同EFF7591SXA公開價NT$46,388，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "amount": 47816,
+      "converted": 47816,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 PChome 同EFF7591SXA公開價NT$47,816，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3650,11 +3650,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 24320,
-      "converted": 24320,
+      "amount": 25600,
+      "converted": 25600,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同HDWE16-46SC6SA公開價NT$24,320，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 PChome 同HDWE16-46SC6SA公開價NT$25,600，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",

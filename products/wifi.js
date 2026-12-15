@@ -1792,13 +1792,13 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 Yahoo購物中心同RT-BE82U公開價NT$4,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900IV4B6/000001_1783556530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品",
+    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE6500 雙頻",
@@ -2568,13 +2568,13 @@
       "currency": "TWD",
       "amount": 1990,
       "converted": 1990,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營同款單機價。不計點數、贈品、個人券及刷卡回饋。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJDA900JJ4D4/000001_1765268990.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11911072",
-    "buyLabel": "Yahoo 自營｜BE5",
+    "buyLabel": "Yahoo 自營｜BE5（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE5100 雙頻",
@@ -3921,13 +3921,13 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營同款單機價。原頁分類列「交換器」，主商品標題及規格均指向 QHora-301W 無線路由器。不計點數、贈品、個人券及刷卡回饋。",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAG6JA900AUW3D/000001_1626400932.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11779542",
-    "buyLabel": "Yahoo 自營｜QHora-301W",
+    "buyLabel": "Yahoo 自營｜QHora-301W（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 6",
       "AX3600 雙頻",
@@ -4804,13 +4804,13 @@
       "currency": "TWD",
       "amount": 27990,
       "converted": 27990,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 Yahoo購物中心同ROG Rapture GT-BE19000AI公開價NT$27,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/FF5DB299-9708-4259-ABF9-167FDC7166BD",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品",
+    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7 / BE19000 三頻（2.4GHz 1376Mbps＋5GHz 5764Mbps＋6GHz 11529Mbps）",
       "運算：2.6GHz 四核心主處理器、4GB RAM／32GB Flash；獨立 AI 核心另有 4GB RAM／32GB Flash",
@@ -5604,16 +5604,16 @@
     "releaseDate": "2025-07-03",
     "historicalLow": {
       "status": "found",
-      "amount": 4780,
+      "amount": 4750,
       "currency": "TWD",
-      "converted": 4780,
+      "converted": 4750,
       "sourceUrl": "https://tw.buy.yahoo.com/gdsale/D-Link%E5%8F%8B%E8%A8%8A-M95-BE9500-Wi-Fi-7-MESH%E7%84%A1%E7%B7%9A%E8%B7%AF%E7%94%B1%E5%99%A8-12093613.html",
-      "sourceTitle": "Yahoo購物中心：D-Link友訊 M95 BE9500 Wi-Fi 7 MESH無線路由器 | 分享器/路由器 | Yahoo購物中心",
-      "evidenceSnippet": "Yahoo購物中心於 2026-11-03 顯示同型號可信新品公開價 NT$4,780，低於既有史低 NT$5,046。",
+      "sourceTitle": "Yahoo 購物中心｜D-Link 友訊 M95 BE9500 Wi-Fi 7 MESH 無線路由器",
+      "evidenceSnippet": "2026/12/05、12/09、12/12 及 12/16 上午，Yahoo 自營賣場 12093613、商品 40042005 的單件 95 折價均為 NT$4,750。各次核價皆在活動期限內，立即購買與加入購物車均可使用。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-03",
-      "note": "採用 Yahoo購物中心當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。此為歷次限時活動紀錄。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -5772,6 +5772,258 @@
       "雙10G",
       "前瞻參考"
     ]
+  },
+{
+  "id": "wifi-asus-rt-be58-go",
+  "brand": "ASUS",
+  "category": "wifi",
+  "model": "RT-BE58 Go",
+  "name": "BE3600 雙頻 Wi-Fi 7 迷你旅行路由器",
+  "rank": 59,
+  "budget": "mid",
+  "score": 84,
+  "specs": [
+    "Wi-Fi 7 雙頻，2.4 GHz 最高 688 Mbps、5 GHz 最高 2,882 Mbps，無 6 GHz 頻段",
+    "有線連接：2.5 Gbps WAN 與 1 Gbps LAN 各一埠",
+    "Mesh：支援 ASUS AiMesh 主路由與節點，可另購相容機種擴充為 2 至 3 台",
+    "模式：無線路由、基地台、公共 Wi-Fi（WISP）、中繼、媒體橋接，USB-A 可接手機分享網路",
+    "處理器與記憶體：2.0 GHz 四核心，1 GB RAM、256 MB Flash",
+    "尺寸：原廠列 99 x 111 x 36 mm，淨重 232 g",
+    "USB-C 供電，隨附電源供應器及 1 公尺網路線"
+  ],
+  "description": "出差時可用飯店網路或手機網路讓多台裝置上線。回家後也能加入相容的華碩 AiMesh 網路，補強書房或客房的訊號。",
+  "pros": [
+    "支援 AiMesh 主機與節點，方便沿用既有華碩設備",
+    "機身重 232 公克，支援 USB-C PD 供電"
+  ],
+  "cons": [
+    "只有一個 1 Gbps LAN 埠，要同時接電腦和電視需另備交換器",
+    "手機透過 USB 分享網路時，需另留意手機剩餘電量",
+    "個別使用者提及 AP 模式斷網或 iPad 連線卡住，尚未達集中回報門檻"
+  ],
+  "bestFor": "常出差，家中已用華碩 AiMesh，希望旅行路由器平日也能當節點的人。",
+  "recommendation": "先確認家中的主機支援 AiMesh。若主要使用固定有線設備，選有多個 LAN 埠的桌上型機種可省下交換器。",
+  "voltage": "USB-C 供電，原廠列 DC 12V／2A 或 9V／2A，支援 18W PD。台灣通路列本機 BSMI D33005，隨附變壓器的交流輸入範圍依銘牌確認。",
+  "warranty": "華碩台灣官方商城列三年保固。保留購買憑證，送修及配件保固可洽華碩皇家俱樂部。",
+  "tags": [
+    "Wi-Fi 7",
+    "AiMesh",
+    "旅行路由器",
+    "USB-C PD",
+    "WISP"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 3299,
+    "converted": 3299,
+    "basis": "retailer_current",
+    "confidence": "2026-12-16 核對 PChome 單機購買頁及商品 API 庫存",
+    "note": "PChome 台灣單機公開價，未抵贈品與點數。部分通路頻段標示有誤，請以華碩台灣雙頻規格為準。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "單機需自行接線與設定，通路未列到府安裝。多台設備和額外網路線另購。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DRAF01A900JLSIG/000001_1767839985.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DRAF01-A900JLSIG",
+  "buyLabel": "PChome 24h購物",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "found",
+    "amount": 2899,
+    "currency": "TWD",
+    "converted": 2899,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAF01-A900JLSIG",
+    "sourceTitle": "Lowcast｜PChome 華碩 RT-BE58 Go BE3600 迷你型路由器",
+    "evidenceSnippet": "Lowcast 的 PChome DRAF01-A900JLSIG 單機紀錄涵蓋 84 天，9 月 23 日至 12 月 2 日為 2,899 元，12 月 3 日升至 3,299 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-16",
+    "note": "僅採同型號單機公開價格紀錄，momo 14852811 追蹤頁的區間低點也是 2,899 元。未計會員券、刷卡或贈品折價。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-16",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com ASUS \"RT-BE58 Go\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20ASUS%20%22RT-BE58%20Go%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc ASUS \"RT-BE58 Go\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20ASUS%20%22RT-BE58%20Go%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com ASUS \"RT-BE58 Go\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20ASUS%20%22RT-BE58%20Go%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw ASUS \"RT-BE58 Go\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20ASUS%20%22RT-BE58%20Go%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RT-BE58 Go\" 災情 問題 故障",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RT-BE58%20Go%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RT-BE58 Go\" 災情 問題 故障",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RT-BE58%20Go%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RT-BE58 Go\" 災情 問題 故障",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RT-BE58%20Go%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RT-BE58 Go\" issue problem failure",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RT-BE58%20Go%22%20issue%20problem%20failure"
+      }
+    ]
   }
+},
+{
+  "id": "wifi-tp-link-tl-wr3602be",
+  "brand": "TP-Link",
+  "category": "wifi",
+  "model": "TL-WR3602BE",
+  "name": "BE3600 雙頻 Wi-Fi 7 便攜式路由器",
+  "rank": 60,
+  "budget": "value",
+  "score": 83,
+  "specs": [
+    "Wi-Fi 7 雙頻，2.4 GHz 最高 688 Mbps、5 GHz 最高 2,882 Mbps，無 6 GHz 頻段",
+    "有線連接：2.5 Gbps WAN 與 1 Gbps LAN 各一埠",
+    "Mesh：台灣原廠本型號規格未標示 EasyMesh。基地台及延伸器模式無法證明可組 Mesh",
+    "模式：路由器、USB 網路分享、USB 數據機、熱點（WISP）、基地台、訊號延伸器、用戶端",
+    "USB 3.0 一埠，可供外接儲存裝置分享檔案或連接相容的手機、數據機",
+    "尺寸：原廠列 126 x 93.5 x 36 mm",
+    "管理：Tether App 或網頁。隨附電源供應器、網路線及 USB 線"
+  ],
+  "description": "可將飯店網路或手機分享的連線提供給同行者，也能接上 USB 儲存裝置分享檔案。外出可用合規格的行動電源供電。",
+  "pros": [
+    "USB-C 供電，可搭配支援 5V／3A 的 PD 或 QC 行動電源",
+    "有線、熱點和手機網路分享可依住宿環境選用"
+  ],
+  "cons": [
+    "只有一個 USB 3.0 埠，手機網路分享和隨身碟會占用同一埠",
+    "沒有直接插入 SIM 卡的插槽，外接數據機須先確認相容性",
+    "原廠未明列 EasyMesh，規劃多台串接時要另核對"
+  ],
+  "bestFor": "常住旅館或短期租屋，希望多台裝置共用網路、偶爾分享檔案的人。",
+  "recommendation": "需要透過手機或外接數據機上網，先核對相容性。若想買兩三台做家中 Mesh，優先選明列支援同一 Mesh 系統的型號。",
+  "voltage": "USB-C DC 5V／3A，附電源供應器。原廠也列可用 5V／3A PD 或 QC 行動電源，變壓器交流輸入依銘牌確認。",
+  "warranty": "PChome 台灣單機標示原廠三年保固，保留發票並依 TP-Link 台灣保固條款辦理，配件期限另確認。",
+  "tags": [
+    "Wi-Fi 7",
+    "旅行路由器",
+    "USB 3.0",
+    "WISP",
+    "USB-C 供電"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 2999,
+    "converted": 2999,
+    "basis": "retailer_current",
+    "confidence": "2026-12-16 核對 PChome 單機購買頁及商品 API 庫存",
+    "note": "PChome 台灣單機售價。排除雙入組、折價券及 P 幣回饋。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "單機需自行接線與設定，通路未列到府安裝。多台設備和額外網路線另購。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DRAN34A900JISXY/000001_1793933338.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DRAN34-A900JISXY",
+  "buyLabel": "PChome 24h購物",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "found",
+    "amount": 2499,
+    "currency": "TWD",
+    "converted": 2499,
+    "sourceUrl": "https://price.shhwa.cc/product/momo/14869768",
+    "sourceTitle": "Lowcast｜momo 14869768 TP-Link TL-WR3602BE 隨身迷你路由器",
+    "evidenceSnippet": "Lowcast 追蹤 momo 14869768 的 66 天中，11 月 2 日單機報價 2,499 元，11 月 3 日回到 2,999 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-16",
+    "note": "採同型號 momo 單機公開紀錄，PChome 同款可查區間低點為 2,699 元。排除個人優惠、點數及多入組拆價。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-16",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com TP-Link \"TL-WR3602BE\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20TP-Link%20%22TL-WR3602BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc TP-Link \"TL-WR3602BE\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20TP-Link%20%22TL-WR3602BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com TP-Link \"TL-WR3602BE\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20TP-Link%20%22TL-WR3602BE%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw TP-Link \"TL-WR3602BE\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20TP-Link%20%22TL-WR3602BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"TL-WR3602BE\" 災情 問題 故障",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22TL-WR3602BE%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"TL-WR3602BE\" 災情 問題 故障",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22TL-WR3602BE%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"TL-WR3602BE\" 災情 問題 故障",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22TL-WR3602BE%22%20%E7%81%BD%E6%83%85%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "\"TL-WR3602BE\" site:reddit.com",
+        "queryUrl": "https://www.google.com/search?q=%22TL-WR3602BE%22%20site%3Areddit.com"
+      }
+    ]
+  }
+}
 ]);
 })();

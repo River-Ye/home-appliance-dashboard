@@ -17,12 +17,12 @@
       "currency": "TWD",
       "amount": 9143,
       "converted": 9143,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 限時優惠至上午 8:59，保留活動期間的參考價。活動後售價請向通路確認。",
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-16 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h｜同型號新品",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900I7ZB7",
     "specs": [
       "烘衣機：Panasonic國際牌8公斤乾衣機NH-80RZ-W",
@@ -57,17 +57,17 @@
     "category": "dryer",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 8935,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Panasonic NH-80RZ-W: Momo富邦購物 【Panasonic 國際牌】8公斤電子式乾衣機-釉光白(NH-80RZ-W) 型號/規格不相符；LBJ Panasonic NH-80RZ-W: Momo富邦購物 【Panasonic 國際牌】8公斤電子式乾衣機 (NH-80RZ-W) 型號/規格不相符；LBJ Panasonic NH-80RZ-W: Momo富邦購物 【Panasonic 國際牌】家電快配★8公斤乾衣機-釉光白(NH-80RZ-W) 型號/規格不相符。"
+      "converted": 8935,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1H-A900I7ZB7",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic 國際牌 8公斤電子式乾衣機NH-80RZ-W(釉光白)",
+      "evidenceSnippet": "Lowcast 85 天記錄中，11/4 的 NH-80RZ-W（8 公斤釉光白）最低為 NT$8,935。2026-11-04 PChome DPAI1H-A900I7ZB7 的公開折扣價相同，當次庫存 20 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-16",
+      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2299,18 +2299,18 @@
     "name": "9kg 日製瓦斯乾衣機",
     "price": {
       "currency": "TWD",
-      "amount": 38200,
-      "converted": 38200,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 39300,
+      "converted": 39300,
+      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "Yahoo 購物中心自營，RDT-90-TR-W 單件公開價 NT$39,300。未另扣個人券、點數或信用卡回饋。此報價為天然氣版，桶裝瓦斯版需另查。"
     },
     "image": "https://i1.momoshop.com.tw/1789385943/goodsimg/0013/574/805/13574805_R_m.webp",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBM5L-A900FRSMX",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11929479",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "installation": {
       "status": "not_stated",
-      "note": "PChome 頁說明由安裝單位聯繫並可能另收跨區、樓層與特殊施工費，但未清楚界定現價包含的基本工料；瓦斯種類、排氣管、壁掛／層架、通風與管線須先由合格人員場勘。"
+      "note": "此賣場列全台安裝，基本工料與加價範圍請先確認。瓦斯種類、排氣管、支架、通風與管線須由合格人員場勘。"
     },
     "specs": [
       "乾衣容量 9kg；日製瓦斯型",
@@ -2335,7 +2335,7 @@
     "recommendation": "Rinnai 日系乾衣補強：乾衣效率高，但安裝安全條件比售價更重要；務必由合格人員場勘。",
     "score": 88,
     "voltage": "110V / 60Hz、300W；另需符合瓦斯種類及排氣規範",
-    "warranty": "台灣林內官方 3 年保固（依原廠登錄與條款）",
+    "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。林內台灣另有 3 年保固說明，適用資格請依原廠登錄條款確認。",
     "tags": [
       "9kg",
       "瓦斯乾衣",
