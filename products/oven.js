@@ -421,8 +421,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16530,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
+      "converted": 16539,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Breville Joule Oven Air Fryer Pro 同規格原購買頁公開價 USD 499.95，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1422,15 +1422,15 @@
     "name": "32 公升獨立式萬用蒸烤爐",
     "price": {
       "currency": "TWD",
-      "amount": 11869,
-      "converted": 11869,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。",
+      "amount": 12112,
+      "converted": 12112,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 PChome 同WSO322EB公開價NT$12,112，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBJ6QA900EO9M8/000001_1716271473.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "32L",
       "尺寸：寬 53 x 深 45.7 x 高 40.5 cm",
@@ -1921,15 +1921,15 @@
     "name": "蒸烘烤變頻微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 41724,
-      "converted": 41724,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 43920,
+      "converted": 43920,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 PChome 同VE8966公開價NT$43,920，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "蒸烘烤",
       "尺寸：寬 59.5 x 深 49.5 x 高 45.7 cm",
@@ -2333,8 +2333,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14878,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-14 匯率換算",
+      "converted": 14886,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 449.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },

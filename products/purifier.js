@@ -2891,6 +2891,106 @@
       "Wi-Fi",
       "台灣公司貨"
     ]
+  },
+{
+  "id": "purifier-lg-as301gw10",
+  "category": "purifier",
+  "brand": "LG",
+  "model": "AS301GW10",
+  "name": "PuriCare AeroMini 8 坪空氣清淨機（極淨白）",
+  "rank": 31,
+  "budget": "value",
+  "specs": [
+    "清淨能力：CASR 3.50 CMM，原廠建議適用 8 坪",
+    "濾網：Aero Series H 濾網 1 顆，H13 等級",
+    "感測：PM1.0 粉塵感應器、四色燈號，LG ThinQ 可查看 PM1.0、PM2.5 和 PM10 濃度",
+    "噪音：低速 26 dB、高速 48 dB",
+    "尺寸：寬 25 x 高 36 x 深 25 cm",
+    "重量：2.8 kg",
+    "供電：100–240V／50–60Hz，輸入功率 25W，能源效率第 1 級"
+  ],
+  "description": "機身寬、深各 25 公分，適合床邊或書房。四周進氣，放在家具旁仍要留出空間。機身燈號能快速看出空氣品質，想查懸浮微粒濃度可用手機。",
+  "pros": [
+    "機身重 2.8 公斤，方便在書房與臥室間搬動",
+    "低速運轉 26 dB，可用睡眠模式和濾網更換提醒"
+  ],
+  "cons": [
+    "高速噪音升至 48 dB，大客廳宜另比較更高風量的機種",
+    "提帶、桌板和置物架需另購，日後還有濾網費用"
+  ],
+  "bestFor": "臥室或書房在 8 坪以內，擺放空間有限，希望透過手機查看粉塵濃度的人。",
+  "recommendation": "睡前可先開高風速，休息時再調低。若常開門連通客廳，建議按實際連通面積重新估算所需風量。",
+  "score": 83,
+  "voltage": "LG 台灣規格列電源供應器 100–240V／50–60Hz，涵蓋台灣 110V／60Hz。",
+  "warranty": "LG 台灣空氣清淨機全機保固 2 年。新品規格資料列本款馬達 2 年，與官網一般變頻馬達條款不同，延長保固請向 LG 確認。濾網為耗材。",
+  "tags": [
+    "小空間",
+    "臥室",
+    "LG ThinQ",
+    "H13 濾網"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 4990,
+    "converted": 4990,
+    "basis": "retailer_current",
+    "confidence": "2026-12-15 核對 LG 台灣官方商城及 LINE 購物同款報價",
+    "note": "採極淨白單機公開售價，未扣 LINE POINTS 或會員優惠。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "獨立擺放，商城未列到府安裝。請預留進出風空間，選購配件另計。"
+  },
+  "image": "https://shopping.line-scdn.net/0hHLfsEeLPF2NbCgs02wtoNANXCxIzfE50JDINQSxPVwEtOxVKDhxbeiF9DCw9bxdmOzZcejZhAjIQexZKPwdZZBhqFQYTOxlmEhMFehd-TTh1eFBdZD4efiJQQS8G",
+  "buyUrl": "https://www.lg.com/tw/air-care/air-purifiers/as301gw10/",
+  "buyLabel": "LG 台灣官方商城｜極淨白",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "found",
+    "amount": 4990,
+    "currency": "TWD",
+    "converted": 4990,
+    "sourceUrl": "https://buy.line.me/product/436/AS301GW10.ATT.EATT.TW.C",
+    "sourceTitle": "LINE 購物｜LG 官方線上商城 AS301GW10 極淨白價格趨勢",
+    "evidenceSnippet": "LG 官方線上商城的 AS301GW10 單機價格圖標示歷史低價 4,990 元。6 月 18 日與 12 月 15 日兩端的價格均為 4,990 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-15",
+    "note": "限 LINE 購物可查的台灣官方商城極淨白單機紀錄，未扣點數回饋。白綠雙入組與替換濾網價格另計。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-15",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AS301GW10\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS301GW10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      }
+    ]
   }
+}
 ]);
 })();

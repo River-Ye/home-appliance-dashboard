@@ -1176,9 +1176,9 @@
     "price": {
       "currency": "USD",
       "amount": 103.99,
-      "converted": 3438,
+      "converted": 3440,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-14 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 404，無法核實同版本價格及庫存。 保留先前參考價 USD 103.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1273,9 +1273,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2314,
+      "converted": 2315,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-14 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
       "note": "2026-12-15 F51BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 69.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1370,9 +1370,9 @@
     "price": {
       "currency": "USD",
       "amount": 85.99,
-      "converted": 2843,
+      "converted": 2845,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
       "note": "2026-12-13 Quntis FR52GY 同規格原購買頁公開價 USD 85.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1467,9 +1467,9 @@
     "price": {
       "currency": "USD",
       "amount": 84.99,
-      "converted": 2810,
+      "converted": 2812,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
       "note": "2026-12-13 Quntis F45BK 同規格原購買頁公開價 USD 84.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1564,9 +1564,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2314,
+      "converted": 2315,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
       "note": "2026-12-13 Quntis I51GY 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1661,9 +1661,9 @@
     "price": {
       "currency": "USD",
       "amount": 63.99,
-      "converted": 2116,
+      "converted": 2117,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-14 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
       "note": "2026-12-15 G66BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 63.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1758,9 +1758,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2314,
+      "converted": 2315,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
       "note": "2026-12-13 Quntis I66BK 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1855,9 +1855,9 @@
     "price": {
       "currency": "USD",
       "amount": 89.99,
-      "converted": 2975,
+      "converted": 2977,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-14 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
       "note": "2026-12-13 Quntis IMS45BK 同規格原購買頁公開價 USD 89.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {

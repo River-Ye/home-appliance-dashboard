@@ -1,9 +1,9 @@
 {
   "summary": {
     "checkedAt": "2026-12-15T00:00:00+08:00",
-    "total": 1311,
+    "total": 1314,
     "commonIssueProducts": 55,
-    "noCommonIssueProducts": 1256,
+    "noCommonIssueProducts": 1259,
     "pendingManualReview": 0,
     "commonIssues": 56,
     "searchUnavailable": 610,
@@ -64,9 +64,10 @@
       "本輪另依供貨覆核同步DDL902-MFVP名稱，僅移除預購標示，原始人工研究日期與證據保留。",
       "2026-12-13 僅新增 SHARP DW-UX22FT-W 的獨立逐型號研究；既有1306筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "2026-12-14 僅新增 3M FD-Y200L Plus、Logitech G304 X LIGHTSPEED 的獨立逐型號研究；既有1307筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
-      "2026-12-15 僅新增 3M FD-Y180L Plus、Dyson AM15 的獨立逐型號研究；既有1309筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+      "2026-12-15 僅新增 3M FD-Y180L Plus、Dyson AM15 的獨立逐型號研究；既有1309筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
+      "2026-12-15 僅新增 Xiaomi BPLDS10DM、Xiaomi BPLDS11DM、LG AS301GW10 的獨立逐型號研究；既有1311筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
     ],
-    "researchedThisRun": 2
+    "researchedThisRun": 3
   },
   "results": [
     {
@@ -247340,6 +247341,646 @@
           "reason": "這位作者只給星等，沒有描述 AM15 使用狀況或故障的文字。"
         }
       ],
+      "reports": []
+    },
+    {
+      "id": "circulator-xiaomi-bplds10dm",
+      "category": "circulator",
+      "brand": "Xiaomi",
+      "model": "BPLDS10DM",
+      "name": "智慧直流變頻循環扇（桌上型）",
+      "identity": {
+        "canonicalModel": "BPLDS10DM",
+        "lookupLabel": "Xiaomi BPLDS10DM",
+        "aliases": [
+          "Xiaomi BPLDS10DM",
+          "Xiaomi 智慧直流變頻循環扇（桌上型） BPLDS10DM"
+        ],
+        "evidenceUrl": "https://www.mi.com/tw/product/xiaomi-smart-desktop-air-circulation-fan/specs/"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "circulator-xiaomi-bplds10dm",
+        "category": "circulator",
+        "brand": "Xiaomi",
+        "model": "BPLDS10DM",
+        "name": "智慧直流變頻循環扇（桌上型）",
+        "status": "completed",
+        "reviewedAt": "2026-12-15",
+        "reviewBatch": "circulator",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Reddit",
+          "Dcard",
+          "Yahoo購物中心"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Xiaomi \"BPLDS10DM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Xiaomi%20%22BPLDS10DM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ],
+        "candidateDisposition": "BPLDS10DM 四站型號查詢未取得同款問題原文。Yahoo 的兩筆文字評價談物流和清潔便利性，另四則無附文。不合併 ZLXHS01ZM 或座地式。",
+        "representativeSources": [
+          {
+            "platform": "Yahoo購物中心",
+            "title": "小米 Xiaomi 智慧直流變頻循環扇 官方旗艦館 | 循環扇 | Yahoo購物中心",
+            "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11778796"
+          }
+        ],
+        "candidateReviews": [
+          {
+            "platform": "Yahoo購物中心",
+            "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11778796",
+            "title": "小米 Xiaomi 智慧直流變頻循環扇 官方旗艦館 | 循環扇 | Yahoo購物中心",
+            "exactModel": true,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "小**",
+              "たかはし",
+              "goodess",
+              "CHIU",
+              "政",
+              "Zak"
+            ],
+            "locator": "11778796 商品評價 2025/11/14 至 2026/05/29",
+            "sourceExcerpt": "六則評價有兩則附文，小** 談物流，goodess 認為較前代容易清理並肯定行動電源供電的便利性。",
+            "specificReason": "四則無附文，另兩則沒有描述同一使用問題，無法作為故障回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-15",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "reviewerNote": "BPLDS10DM 四站型號查詢未取得同款問題原文。Yahoo 的兩筆文字評價談物流和清潔便利性，另四則無附文。不合併 ZLXHS01ZM 或座地式。 Bing 分站結果混入非目標網站。已讀的原頁未取得跨站六位不同使用者回報同一問題的證據。",
+        "attestation": "manual_original_pages_reviewed"
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-15",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Xiaomi \"BPLDS10DM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Xiaomi%20%22BPLDS10DM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:14.082Z",
+          "rawResultCount": 10,
+          "note": "分站 RSS 未回傳指定站的同款原文。另以網頁搜尋及賣場取得的原文詳逐頁判讀。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:14.229Z",
+          "rawResultCount": 10,
+          "note": "分站 RSS 未回傳指定站的同款原文。另以網頁搜尋及賣場取得的原文詳逐頁判讀。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com Xiaomi \"BPLDS10DM\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Xiaomi%20%22BPLDS10DM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:14.383Z",
+          "rawResultCount": 10,
+          "note": "分站 RSS 未回傳指定站的同款原文。另以網頁搜尋及賣場取得的原文詳逐頁判讀。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:14.578Z",
+          "rawResultCount": 10,
+          "note": "分站 RSS 未回傳指定站的同款原文。另以網頁搜尋及賣場取得的原文詳逐頁判讀。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11778796",
+          "title": "小米 Xiaomi 智慧直流變頻循環扇 官方旗艦館 | 循環扇 | Yahoo購物中心",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "小**",
+            "たかはし",
+            "goodess",
+            "CHIU",
+            "政",
+            "Zak"
+          ],
+          "locator": "11778796 商品評價 2025/11/14 至 2026/05/29",
+          "sourceExcerpt": "六則評價有兩則附文，小** 談物流，goodess 認為較前代容易清理並肯定行動電源供電的便利性。",
+          "specificReason": "四則無附文，另兩則沒有描述同一使用問題，無法作為故障回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-15",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "四則無附文，另兩則沒有描述同一使用問題，無法作為故障回報。"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "circulator-xiaomi-bplds11dm",
+      "category": "circulator",
+      "brand": "Xiaomi",
+      "model": "BPLDS11DM",
+      "name": "智慧直流變頻循環扇 座地式",
+      "identity": {
+        "canonicalModel": "BPLDS11DM",
+        "lookupLabel": "Xiaomi BPLDS11DM",
+        "aliases": [
+          "Xiaomi BPLDS11DM",
+          "Xiaomi 智慧直流變頻循環扇 座地式 BPLDS11DM"
+        ],
+        "evidenceUrl": "https://www.mi.com/tw/product/xiaomi-smart-standing-air-circulation-fan/specs/"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "circulator-xiaomi-bplds11dm",
+        "category": "circulator",
+        "brand": "Xiaomi",
+        "model": "BPLDS11DM",
+        "name": "智慧直流變頻循環扇 座地式",
+        "status": "completed",
+        "reviewedAt": "2026-12-15",
+        "reviewBatch": "circulator",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Reddit",
+          "Dcard",
+          "Yahoo購物中心"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Xiaomi \"BPLDS11DM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Xiaomi%20%22BPLDS11DM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ],
+        "candidateDisposition": "BPLDS11DM 四站查詢未取得同款問題原文。Yahoo 三個賣場只見一位作者提及卡頓；提把建議與無故障敘述的評分分開判讀。",
+        "representativeSources": [
+          {
+            "platform": "Yahoo購物中心",
+            "title": "小米 Xiaomi 智慧直流變頻循環扇 座地式 官方旗艦館 | 循環扇 | Yahoo購物中心",
+            "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11772612"
+          },
+          {
+            "platform": "Yahoo購物中心",
+            "title": "小米Xiaomi 智慧直流變頻循環扇 座地式 | 其他電風扇 | Yahoo購物中心",
+            "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11716331"
+          },
+          {
+            "platform": "Yahoo購物中心",
+            "title": "小米Xiaomi 智慧直流變頻循環扇 座地式 [限時優惠] | 其他電風扇 | Yahoo購物中心",
+            "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11752447"
+          }
+        ],
+        "candidateReviews": [
+          {
+            "platform": "Yahoo購物中心",
+            "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11772612",
+            "title": "小米 Xiaomi 智慧直流變頻循環扇 座地式 官方旗艦館 | 循環扇 | Yahoo購物中心",
+            "exactModel": true,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "Grace"
+            ],
+            "locator": "11772612 商品評價 2026/05/13",
+            "sourceExcerpt": "Grace 希望能加裝搬動用的提把，對機身質感持正面看法。",
+            "specificReason": "單一設計建議，沒有描述機身運轉卡頓或其他第一人稱故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-15",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Yahoo購物中心",
+            "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11716331",
+            "title": "小米Xiaomi 智慧直流變頻循環扇 座地式 | 其他電風扇 | Yahoo購物中心",
+            "exactModel": true,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "Y2983165319",
+              "Y9033012716",
+              "黃琪琪",
+              "Caspar"
+            ],
+            "locator": "11716331 商品評價 2026/09/23 黃琪琪及同頁其他三則",
+            "sourceExcerpt": "黃琪琪描述運作卡頓與換貨須經檢測的困擾，其餘三則談出貨速度、使用感受或簡短肯定。",
+            "specificReason": "只有一位可辨識作者描述卡頓，賣家回覆不計數，查無另一平台足夠同型同問題原文。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-15",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Yahoo購物中心",
+            "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11752447",
+            "title": "小米Xiaomi 智慧直流變頻循環扇 座地式 [限時優惠] | 其他電風扇 | Yahoo購物中心",
+            "exactModel": true,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "ryan",
+              "輕鬆自在的風"
+            ],
+            "locator": "11752447 商品評價 2025/09/16、09/30、11/10",
+            "sourceExcerpt": "ryan 在不同日期留下相同的出貨和品質肯定，另一位僅評星。",
+            "specificReason": "重複作者不計兩人，三筆均無同型故障描述，不能合入卡頓回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-15",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "reviewerNote": "BPLDS11DM 四站查詢未取得同款問題原文。Yahoo 三個賣場只見一位作者提及卡頓；提把建議與無故障敘述的評分分開判讀。 Bing 分站結果混入非目標網站。已讀的原頁未取得跨站六位不同使用者回報同一問題的證據。",
+        "attestation": "manual_original_pages_reviewed"
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-15",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Xiaomi \"BPLDS11DM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Xiaomi%20%22BPLDS11DM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:14.070Z",
+          "rawResultCount": 10,
+          "note": "分站 RSS 未回傳指定站的同款原文。另以網頁搜尋及賣場取得的原文詳逐頁判讀。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:14.250Z",
+          "rawResultCount": 10,
+          "note": "分站 RSS 未回傳指定站的同款原文。另以網頁搜尋及賣場取得的原文詳逐頁判讀。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com Xiaomi \"BPLDS11DM\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Xiaomi%20%22BPLDS11DM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:14.382Z",
+          "rawResultCount": 10,
+          "note": "分站 RSS 未回傳指定站的同款原文。另以網頁搜尋及賣場取得的原文詳逐頁判讀。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:14.580Z",
+          "rawResultCount": 10,
+          "note": "分站 RSS 未回傳指定站的同款原文。另以網頁搜尋及賣場取得的原文詳逐頁判讀。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11772612",
+          "title": "小米 Xiaomi 智慧直流變頻循環扇 座地式 官方旗艦館 | 循環扇 | Yahoo購物中心",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Grace"
+          ],
+          "locator": "11772612 商品評價 2026/05/13",
+          "sourceExcerpt": "Grace 希望能加裝搬動用的提把，對機身質感持正面看法。",
+          "specificReason": "單一設計建議，沒有描述機身運轉卡頓或其他第一人稱故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-15",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "單一設計建議，沒有描述機身運轉卡頓或其他第一人稱故障。"
+        },
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11716331",
+          "title": "小米Xiaomi 智慧直流變頻循環扇 座地式 | 其他電風扇 | Yahoo購物中心",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "Y2983165319",
+            "Y9033012716",
+            "黃琪琪",
+            "Caspar"
+          ],
+          "locator": "11716331 商品評價 2026/09/23 黃琪琪及同頁其他三則",
+          "sourceExcerpt": "黃琪琪描述運作卡頓與換貨須經檢測的困擾，其餘三則談出貨速度、使用感受或簡短肯定。",
+          "specificReason": "只有一位可辨識作者描述卡頓，賣家回覆不計數，查無另一平台足夠同型同問題原文。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-15",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "只有一位可辨識作者描述卡頓，賣家回覆不計數，查無另一平台足夠同型同問題原文。"
+        },
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11752447",
+          "title": "小米Xiaomi 智慧直流變頻循環扇 座地式 [限時優惠] | 其他電風扇 | Yahoo購物中心",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "ryan",
+            "輕鬆自在的風"
+          ],
+          "locator": "11752447 商品評價 2025/09/16、09/30、11/10",
+          "sourceExcerpt": "ryan 在不同日期留下相同的出貨和品質肯定，另一位僅評星。",
+          "specificReason": "重複作者不計兩人，三筆均無同型故障描述，不能合入卡頓回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-15",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "重複作者不計兩人，三筆均無同型故障描述，不能合入卡頓回報。"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "id": "purifier-lg-as301gw10",
+      "category": "purifier",
+      "brand": "LG",
+      "model": "AS301GW10",
+      "name": "PuriCare AeroMini 8 坪空氣清淨機（極淨白）",
+      "identity": {
+        "canonicalModel": "AS301GW10",
+        "lookupLabel": "LG AS301GW10",
+        "aliases": [
+          "LG AS301GW10",
+          "LG PuriCare AeroMini AS301GW10 極淨白"
+        ],
+        "evidenceUrl": "https://www.lg.com/tw/air-care/air-purifiers/as301gw10/"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "id": "purifier-lg-as301gw10",
+        "category": "purifier",
+        "brand": "LG",
+        "model": "AS301GW10",
+        "name": "PuriCare AeroMini 8 坪空氣清淨機（極淨白）",
+        "status": "completed",
+        "reviewedAt": "2026-12-15",
+        "reviewBatch": "purifier",
+        "decision": "no_common_issue",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Reddit",
+          "Dcard"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AS301GW10\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS301GW10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ],
+        "candidateDisposition": "AS301GW10 四站查詢未找到可辨識的同型號第一人稱故障原文。與薄荷綠 AS301GG10 及其他 Aero 系列分開判讀。",
+        "representativeSources": [],
+        "candidateReviews": [],
+        "reviewerNote": "以 AS301GW10 分站查詢、比對四站完整型號與故障關鍵字，並查 PTT 家電板標題。分站 RSS 結果離題，Dcard 與 Reddit 站內頁取得受限。所查資料無法證明同一問題有跨兩站六位獨立作者回報。",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate"
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-15",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AS301GW10\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS301GW10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:06.127Z",
+          "rawResultCount": 10,
+          "note": "分站結果為影音網站，另查 Mobile01 型號及問題關鍵字，未見本機回報。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:06.399Z",
+          "rawResultCount": 10,
+          "note": "分站結果為車商資訊。另查 PTT 家電板標題及全站型號，未找到本機討論。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"AS301GW10\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS301GW10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:06.612Z",
+          "rawResultCount": 10,
+          "note": "分站結果為星座頁，另查 Reddit 完整型號未見結果。站內搜尋僅載入頁面框架。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-15T00:30:06.897Z",
+          "rawResultCount": 10,
+          "note": "分站結果為信用卡與債務討論，另查 Dcard 完整型號未見結果。站內搜尋回應 403。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [],
       "reports": []
     }
   ]

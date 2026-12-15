@@ -17,12 +17,12 @@
       "currency": "TWD",
       "amount": 9143,
       "converted": 9143,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T08:59:59+08:00。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 限時優惠至上午 8:59，保留活動期間的參考價。活動後售價請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h｜同型號新品",
+    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900I7ZB7",
     "specs": [
       "烘衣機：Panasonic國際牌8公斤乾衣機NH-80RZ-W",

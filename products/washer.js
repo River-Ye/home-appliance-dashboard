@@ -559,12 +559,12 @@
       "currency": "TWD",
       "amount": 17512,
       "converted": 17512,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T08:59:59+08:00。"
+      "note": "2026-12-15 限時優惠至上午 8:59，保留活動期間的參考價。活動後售價請向通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h｜同型號新品",
+    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900BRSFN",
     "specs": [
       "洗衣機：Panasonic國際牌 13公斤 變頻直立式洗衣機 NA-V130LB-L 炫銀灰",
@@ -2670,11 +2670,11 @@
     "name": "15kg DDM 變頻直立式洗衣機",
     "price": {
       "currency": "TWD",
-      "amount": 18905,
-      "converted": 18905,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
+      "amount": 19490,
+      "converted": 19490,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-10 PChome 同AW-T26D1600XTA(MG)公開價NT$18,905，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-15 PChome 同AW-T26D1600XTA(MG)公開價NT$19,490，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAI1GA900K9EPD/000001_1785143567.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD",

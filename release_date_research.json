@@ -1,21 +1,21 @@
 {
   "summary": {
     "checkedAt": "2026-12-15T00:00:00+08:00",
-    "total": 1311,
-    "researchedThisRun": 2,
-    "found": 382,
-    "missing": 929,
+    "total": 1314,
+    "researchedThisRun": 3,
+    "found": 383,
+    "missing": 931,
     "byConfidence": {
       "official": 192,
-      "not_found": 926,
+      "not_found": 928,
       "retailer_explicit": 26,
       "credible_article": 52,
-      "high": 88,
+      "high": 89,
       "medium": 24,
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-15 僅新增 3M FD-Y180L Plus、Dyson AM15 的獨立逐型號研究；既有1309筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-15 僅新增 Xiaomi BPLDS10DM、Xiaomi BPLDS11DM、LG AS301GW10 的獨立逐型號研究；既有1311筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -40515,6 +40515,121 @@
           "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11843588",
           "title": "Dyson戴森 Hot+Cool HF1 智能涼暖風扇 氣流倍增器 AM15 銀白色 | 空氣清淨機 | Yahoo購物中心",
           "outcome": "賣場評價日期不作為發售日。"
+        }
+      ]
+    },
+    {
+      "id": "circulator-xiaomi-bplds10dm",
+      "category": "circulator",
+      "brand": "Xiaomi",
+      "model": "BPLDS10DM",
+      "name": "智慧直流變頻循環扇（桌上型）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2025-08-15",
+      "sourceUrl": "https://www.sogi.com.tw/articles/xiaomi/6266189",
+      "sourceTitle": "支援100段風速、Type-C充電！小米智慧直流變頻循環扇8月中開賣- SOGI 手機王",
+      "evidenceSnippet": "SOGI 明列桌上款於 2025 年 8 月 15 日上午 10 點在小米商城開賣。報導的 Type-C、1,180 m³/h、10 m 與小米台灣同型規格對應。",
+      "confidence": "high",
+      "sourceKind": "credible_media_release_report",
+      "checkedAt": "2026-12-15",
+      "reason": "以台灣正式開賣日為準，不使用 8 月 14 日文章刊登日。",
+      "query": "\"BPLDS10DM\" 小米 台灣 上市 開賣",
+      "auditQueries": [
+        "\"BPLDS10DM\" 小米 台灣 上市 開賣",
+        "小米 智慧直流變頻循環扇 桌上型 台灣 開賣"
+      ],
+      "auditDisposition": "confirmed_explicit_release_date",
+      "checkedSources": [
+        {
+          "url": "https://www.mi.com/tw/product/xiaomi-smart-desktop-air-circulation-fan/specs/",
+          "title": "Xiaomi 智慧直流變頻循環扇 規格與功能 | 小米台灣",
+          "outcome": "核對台灣型號與產品名稱，規格頁未列發售日。"
+        },
+        {
+          "url": "https://www.mi.com/tw/product/xiaomi-smart-desktop-air-circulation-fan/faq/",
+          "title": "Xiaomi 智慧直流變頻循環扇 FAQs 規格、優惠及更多 | 小米台灣",
+          "outcome": "台灣售後資料，未列發售日。"
+        },
+        {
+          "url": "https://www.sogi.com.tw/articles/xiaomi/6266189",
+          "title": "支援100段風速、Type-C充電！小米智慧直流變頻循環扇8月中開賣- SOGI 手機王",
+          "outcome": "明示 2025 年 8 月 15 日開賣。"
+        }
+      ]
+    },
+    {
+      "id": "circulator-xiaomi-bplds11dm",
+      "category": "circulator",
+      "brand": "Xiaomi",
+      "model": "BPLDS11DM",
+      "name": "智慧直流變頻循環扇 座地式",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.mi.com/tw/product/xiaomi-smart-standing-air-circulation-fan/faq/",
+      "sourceTitle": "Xiaomi 智慧直流變頻循環扇 座地式 FAQs 規格、優惠及更多 | 小米台灣",
+      "evidenceSnippet": "小米台灣 FAQ 第 14 題稱座地式於 2024 年上市，但 SOGI 報導 2025 年 7 月 8 日台灣商城開賣。兩者時間不一致。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-15",
+      "reason": "未確認座地式初次在台發售時間，不採推估日期。",
+      "query": "\"BPLDS11DM\" 小米 台灣 上市 開賣",
+      "auditQueries": [
+        "\"BPLDS11DM\" 小米 台灣 上市 開賣",
+        "小米 智慧直流變頻循環扇 座地式 台灣 開賣"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://www.mi.com/tw/product/xiaomi-smart-standing-air-circulation-fan/specs/",
+          "title": "Xiaomi 智慧直流變頻循環扇 座地式 規格與功能 | 小米台灣",
+          "outcome": "核對台灣型號與產品名稱，規格頁未列發售日。"
+        },
+        {
+          "url": "https://www.mi.com/tw/product/xiaomi-smart-standing-air-circulation-fan/faq/",
+          "title": "Xiaomi 智慧直流變頻循環扇 座地式 FAQs 規格、優惠及更多 | 小米台灣",
+          "outcome": "第 14 題稱 2024 年在台上市，與台灣開賣報導不符。"
+        },
+        {
+          "url": "https://www.sogi.com.tw/articles/xiaomi/6265794",
+          "title": "小米夏季清涼新品！智慧直流變頻循環扇座地式7/8上架- SOGI 手機王",
+          "outcome": "報導 2025 年 7 月 8 日於小米商城開賣。"
+        }
+      ]
+    },
+    {
+      "id": "purifier-lg-as301gw10",
+      "category": "purifier",
+      "brand": "LG",
+      "model": "AS301GW10",
+      "name": "PuriCare AeroMini 8 坪空氣清淨機（極淨白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.lg.com/tw/about-lg/press-and-media/lg-new-air-care-solutions-for-small-space-20260901/",
+      "sourceTitle": "LG 台灣｜AeroMini 與 WallFit 小宅空氣照護新品",
+      "evidenceSnippet": "9 月新聞稿介紹 AeroMini 極淨白，未明列台灣單機首賣日。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-15",
+      "reason": "發稿日和比價紀錄起始日均不能證明正式發售時間。",
+      "query": "\"AS301GW10\" LG 台灣 上市 發售 正式開賣",
+      "auditQueries": [
+        "\"AS301GW10\" LG 台灣 上市 發售 正式開賣",
+        "LG AeroMini \"AS301GW10\" \"上市\" 台灣 正式開賣"
+      ],
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://www.lg.com/tw/about-lg/press-and-media/lg-new-air-care-solutions-for-small-space-20260901/",
+          "title": "LG 台灣小宅雙新品新聞稿",
+          "outcome": "介紹 AeroMini 極淨白，未明示台灣首賣日期。"
+        },
+        {
+          "url": "https://www.lg.com/tw/air-care/air-purifiers/as301gw10/",
+          "title": "LG 台灣 AS301GW10 極淨白",
+          "outcome": "提供型號規格與報價，未列上市日期。"
+        },
+        {
+          "url": "https://zeekmagazine.com/archives/263156",
+          "title": "ZEEK 玩家誌｜LG PuriCare AeroMini 與 WallFit",
+          "outcome": "逐色列出機型及保固，未提正式開賣日期。"
         }
       ]
     }

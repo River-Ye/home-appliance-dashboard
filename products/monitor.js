@@ -1717,15 +1717,15 @@
     "name": "27 型 4K Mac 外接護眼螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 13697,
-      "converted": 13697,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 14888,
+      "converted": 14888,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 Yahoo購物中心同MA270U公開價NT$14,888，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABF1A900HW6JB/000001_1754623836.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11264826",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "27 吋",
       "4K/UHD",
@@ -2117,15 +2117,15 @@
     "name": "32 型 OLED 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 19888,
-      "converted": 19888,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 21212,
+      "converted": 21212,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "Yahoo 自營同款單機價。不計點數、贈品、個人券及刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW5A900JNAEB/000001_1768452551.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900JNAEB",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12278209",
+    "buyLabel": "Yahoo 自營｜XG32UCWG",
     "specs": [
       "32 吋",
       "OLED",
@@ -2148,7 +2148,7 @@
     "recommendation": "32 吋 OLED 推薦：價格比頂級款低，畫質升級感仍明顯。",
     "score": 84,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 自營此賣場列 3 年保固，範圍依原廠條款，請保留購買證明。",
     "tags": [
       "OLED",
       "32吋",
@@ -3389,14 +3389,15 @@
     "name": "34 型 WQHD 180Hz 1500R 曲面電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 6543,
-      "converted": 6543,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 6888,
+      "converted": 6888,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 自營同款單機價。不計點數、贈品、個人券及刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900JPRWC/000001_1770367990.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABQR-A900JPRWC",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12265368",
+    "buyLabel": "Yahoo 自營｜CU34G4",
     "specs": [
       "34 吋",
       "3440x1440 / 21:9",
@@ -3419,7 +3420,7 @@
     "recommendation": "寬螢幕 CP 推薦：價格、刷新率與尺寸最均衡，是多數人先看的 34 吋選項。",
     "score": 90,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 自營此賣場列 3 年保固，範圍依原廠條款，請保留購買證明。",
     "tags": [
       "寬螢幕",
       "21:9",
@@ -6626,15 +6627,15 @@
     "name": "31.5 吋 4K Nano Matte 程式設計護眼螢幕（含 MoonHalo）",
     "price": {
       "currency": "TWD",
-      "amount": 18894,
-      "converted": 18894,
+      "amount": 19888,
+      "converted": 19888,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 查核時的限時優惠即將結束，未列入常態報價。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-15 Yahoo購物中心同RD320U公開價NT$19,888，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/A547B09451-SP-17883815.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11255959",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "installation": {
       "status": "not_stated",
       "note": "含官方桌面腳架，自行組裝；VESA支架或安裝服務另購，採面板7.3kg核對支架承重與桌深。"

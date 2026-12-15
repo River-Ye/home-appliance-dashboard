@@ -1968,13 +1968,13 @@
       "currency": "TWD",
       "amount": 12880,
       "converted": 12880,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同CQ-65QX250公開價NT$12,880，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-15T08:59:59+08:00。",
+      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-15 限時優惠至上午 8:59，保留活動期間的參考價。活動後售價請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADTO-A900JNMOP",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "尺寸：不含底座 寬 144.53 x 深 6.73 x 高 83.15 cm；含底座 寬 144.53 x 深 27.7 x 高 89 cm",
       "重量：查不到",
@@ -3214,15 +3214,15 @@
     "name": "65 型 OLED evo G6 4K 智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 104900,
-      "converted": 104900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 99655,
+      "converted": 99655,
+      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 104,900，購前請先確認供貨與實際金額。"
+      "note": "Yahoo 自營單件 95 折，原價 NT$104,900，活動至 2027-01-01T06:59:59+08:00。含桌上型基本安裝及舊機回收，壁掛與其他施工須另確認。不計點數、贈品、個人券及刷卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPADZ5A900K4XRO/l000002_1784204502.jpg",
-    "buyUrl": "https://www.lg.com/tw/tv-soundbars/oled-evo/oled65g6pta/",
-    "buyLabel": "LG 官方商城（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12139356",
+    "buyLabel": "Yahoo 自營｜OLED65G6PTA",
     "specs": [
       "尺寸：不含底座 寬 144.1 x 深 2.43 x 高 82.6 cm；含底座 寬 144.1 x 深 26.3 x 高 86.5–91 cm",
       "重量：不含底座 22 kg；含底座 27.3 kg",
@@ -3239,7 +3239,7 @@
       "60W 4.2 聲道比多數薄型電視完整"
     ],
     "cons": [
-      "售價超過十一萬元，入手門檻高",
+      "旗艦 OLED 價位較高，另須留意施工費用",
       "藝廊式貼牆安裝需先確認牆面、線路與施工條件"
     ],
     "bestFor": "追求 2026 旗艦 OLED、明亮客廳抗反光、電影黑位與 165Hz 遊戲規格的高預算使用者。",
@@ -3256,16 +3256,16 @@
     "releaseDate": "2026-07-08",
     "historicalLow": {
       "status": "found",
-      "amount": 106765,
+      "amount": 99655,
       "currency": "TWD",
-      "converted": 106765,
-      "sourceUrl": "https://www.lg.com/tw/tv-soundbars/oled-evo/oled65g6pta/",
-      "sourceTitle": "LG 官方商城：OLED65G6PTA 指定商品結帳 92 折",
-      "evidenceSnippet": "LG 官方商城商品頁顯示 OLED65G6PTA 公開價 NT$116,049；2026-07-27 至 2026-08-09 指定商品結帳 92 折，計得 NT$106,765，低於既有史低 NT$114,900。",
+      "converted": 99655,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12139356",
+      "sourceTitle": "LG OLED65G6PTA 原商品頁",
+      "evidenceSnippet": "2026-12-15 原商品主標題：LG樂金 65吋 OLED evo AI 4K 智慧顯示器 OLED65G6PTA | 電視 | Yahoo購物中心；LG 台灣原頁結構化資料含 NT$104,900 與 NT$114,900，Chrome 覆核回傳 HTTP 403，改採可直接確認且價格較低的同型號通路。Yahoo 自營 12139356 同款 OLED65G6PTA 公開價 NT$99,655，頁面與結構化價格一致，主商品可下單。Yahoo 自營單件 95 折，原價 NT$104,900，活動至 2027-01-01T06:59:59+08:00。含桌上型基本安裝及舊機回收，壁掛與其他施工須另確認。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
-      "confidence": "high",
-      "checkedAt": "2026-07-28",
-      "note": "採 LG 官方商城 exact-model 商品頁與活動辦法；92 折不要求會員、優惠碼、指定支付、點數或信用卡回饋，企業客戶與員購除外。活動頁：https://www.lg.com/tw/obs/promotion/"
+      "confidence": "medium",
+      "checkedAt": "2026-12-15",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3304,6 +3304,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "此賣場列桌上型基本安裝及舊機回收，壁掛、特殊牆面與其他施工須先確認並可能加價。"
     }
   },
   {
@@ -4525,8 +4529,8 @@
     "amount": 47999,
     "converted": 47999,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-15 原賣場需登入才能確認售價。保留先前參考價，購買前請向通路確認。"
+    "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-15 Costco好市多同75Z770ST公開單品價NT$47,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
   },
   "installation": {
     "status": "included_basic",
@@ -4534,7 +4538,7 @@
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hcb/h76/504582057230366.jpg",
   "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TOSHIBA-75-inch-4K-165Hz-QD-Mini-LED-VIDAA-Smart-Monitor-75Z770ST/p/162406",
-  "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+  "buyLabel": "Costco 好市多",
   "specs": [
     "尺寸：不含底座 寬 166.8 x 深 7.4 x 高 97.4 cm；含底座 寬 166.8 x 深 35.9 x 高 100.4 cm",
     "重量：不含底座 29.5 kg；含底座 31 kg",

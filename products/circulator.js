@@ -2258,6 +2258,206 @@
       "遙控",
       "設計家電"
     ]
+  },
+{
+  "id": "circulator-xiaomi-bplds10dm",
+  "category": "circulator",
+  "brand": "Xiaomi",
+  "model": "BPLDS10DM",
+  "name": "智慧直流變頻循環扇（桌上型）",
+  "rank": 26,
+  "budget": "value",
+  "score": 87,
+  "specs": [
+    "桌上型 DC 循環扇，底座直徑 20 cm，附後把手",
+    "風量 1,180 m³/h，原廠測試送風最遠 10 m",
+    "水平 120°、垂直 100° 自動擺動，米家 App 可調 100 段風速",
+    "尺寸：原廠列 32.4 x 20 x 33.4 cm，淨重 2 kg",
+    "額定 18W，Type-C 供電，線長 1.8 m",
+    "2.4 GHz Wi-Fi，NCC CCAO25LP0510T0"
+  ],
+  "description": "桌面只有一小塊空間時，可用直徑 20 公分的底座節省位置。後把手方便在房間之間移動，離開插座也可改接相容的行動電源。",
+  "pros": [
+    "可搭配支援 QC 或 PD 的行動電源",
+    "米家 App 可調整風量及擺頭角度"
+  ],
+  "cons": [
+    "行動電源須支援 9V 或 12V 且至少 18W，供電不足會限制風速與模式",
+    "送風高度固定，落地使用時需考慮家具遮擋"
+  ],
+  "bestFor": "桌面空間有限，想搭配冷氣或除濕機加速空氣循環的人。",
+  "recommendation": "需要提著走或搭配行動電源時選桌上款。若要越過沙發送風，可比較同系列座地式。",
+  "voltage": "本體 DC 12V，附 100–240V 電源供應器。小米台灣 FAQ 確認符合台灣電壓與頻率，規格頁未列輸入頻率數值。",
+  "warranty": "小米台灣官方旗艦館原廠保固一年，保留購買憑證，可洽原廠客服或授權維修站。",
+  "tags": [
+    "桌上型",
+    "DC",
+    "Type-C 供電",
+    "3D 擺頭",
+    "米家 App"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 1749,
+    "converted": 1749,
+    "basis": "retailer_current",
+    "confidence": "2026-12-15 Yahoo 自營官方旗艦館單機售價與供貨確認",
+    "note": "Yahoo 自營 11778796 桌上型新品價，未扣點數或信用卡回饋。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "桌上型自行擺放，含電源供應器，通路未列到府安裝。"
+  },
+  "image": "https://img.yec.tw/zp/MerchandiseImages/FB0CF85BE5-SP-21006853.jpg",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11778796",
+  "buyLabel": "Yahoo 自營｜小米官方旗艦館",
+  "releaseDate": "2025-08-15",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-15",
+    "note": "飛比、FindPrice 顯示 BPLDS10DM 不同賣家當期報價，缺乏帶日期且可重現的台灣新品低點。Yahoo 的牌價及現價不作史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-15",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com Xiaomi \"BPLDS10DM\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Xiaomi%20%22BPLDS10DM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw Xiaomi \"BPLDS10DM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      }
+    ]
   }
+},
+{
+  "id": "circulator-xiaomi-bplds11dm",
+  "category": "circulator",
+  "brand": "Xiaomi",
+  "model": "BPLDS11DM",
+  "name": "智慧直流變頻循環扇 座地式",
+  "rank": 27,
+  "budget": "mid",
+  "score": 88,
+  "specs": [
+    "DC 循環扇，支架可拆，桌上與落地兩用",
+    "風量 1,440 m³/h，原廠測試送風最遠 13 m",
+    "水平 120°、垂直 100° 自動擺動",
+    "機身 4 段，米家 App 直吹模式可調 100 段及排程",
+    "尺寸：原廠列 32.6 x 31 x 88.6 cm，淨重 2.7 kg",
+    "額定 18W，線長 1.5 m，2.4 GHz Wi-Fi，NCC CCAB25LP0250T0"
+  ],
+  "description": "裝上支架可在客廳落地送風，拆下支架可放桌上。相較桌上款，送風距離較長，適合把冷氣送往房間另一側。",
+  "pros": [
+    "能依擺放位置調整送風高度",
+    "可透過米家 App 排程及設定直吹風速"
+  ],
+  "cons": [
+    "電源線長 1.5 公尺，擺放位置受插座限制",
+    "溫濕度連動需另購相容設備，機身按鍵只有四段風速"
+  ],
+  "bestFor": "需要桌上與落地兩種擺法，希望配合空調改善室內對流的人。",
+  "recommendation": "客廳有沙發或低櫃時，可用座地式提高送風位置。若常搬到不同房間，建議也比較較輕的桌上款。",
+  "voltage": "台灣版 AD-D0521200150TW01 電源供應器輸入 100–240V／50–60Hz，輸出 DC 12V／1.5A。",
+  "warranty": "小米台灣官方旗艦館原廠保固一年，可洽小米客服或授權維修中心。",
+  "tags": [
+    "桌地兩用",
+    "DC",
+    "3D 擺頭",
+    "米家 App",
+    "排程"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 2299,
+    "converted": 2299,
+    "basis": "retailer_current",
+    "confidence": "2026-12-15 Yahoo 自營官方旗艦館單機售價與供貨確認",
+    "note": "Yahoo 自營 11772612 座地式新品價。另兩個低價賣場為售完或停售，不採用其報價。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "隨附支架、底座和電源供應器，需自行組裝。通路未列到府安裝。"
+  },
+  "image": "https://img.yec.tw/zp/MerchandiseImages/58ABD2CF6F-SP-20861895.jpg",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11772612",
+  "buyLabel": "Yahoo 自營｜小米官方旗艦館",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-15",
+    "note": "飛比與 FindPrice 有 BPLDS11DM 當期報價，缺少可核實的歷史低點。Yahoo 11716331 已售完，11752447 已停售，都不能當作供貨中的新品低價。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-15",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com Xiaomi \"BPLDS11DM\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Xiaomi%20%22BPLDS11DM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw Xiaomi \"BPLDS11DM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      }
+    ]
+  }
+}
 ]);
 })();
