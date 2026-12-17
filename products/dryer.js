@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 9143,
       "converted": 9143,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T08:59:59+08:00。",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2094,13 +2094,13 @@
       "currency": "TWD",
       "amount": 27999,
       "converted": 27999,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 Costco好市多同DVG16CG8600WTW公開單品價NT$27,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h6d/h02/208447528140830.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Samsung-16-kg-Smart-Dial-Gas-Dryer-DVG16CG8600WTW/p/144425",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "16 公斤乾衣容量",
       "瓦斯型",

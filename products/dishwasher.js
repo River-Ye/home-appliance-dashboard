@@ -2088,7 +2088,7 @@
       "basis": "retailer_current",
       "note": "2026-12-03 原Costco SPS2IKW00X刊登無法呈現，改用老王電器同白色45cm/9人份/110V完整SPS2IKW00X新品，公開價NT$32,200；同主商品325832數量1與可見啟用submit、MPN及同SKU InStock結構價互證。原主區列含標準安裝與舊機回收、可訂購約3–7天；地區、交期與特殊施工先確認，不採登入價、貸款月付或福利品。"
     },
-    "image": "https://www.costco.com.tw/medias/sys_master/images/h3d/h7a/66317147242526.jpg",
+    "image": "https://www.unbox.tw/wp-content/uploads/norm1130_b_325832.jpg",
     "buyUrl": "https://www.unbox.tw/product/%E3%80%90bosch%E3%80%91%E7%8D%A8%E7%AB%8B%E5%BC%8F%E6%B4%97%E7%A2%97%E6%A9%9F-45cm-%E7%99%BD%E8%89%B2-sps2ikw00x",
     "buyLabel": "老王電器（同白色／含標準安裝）",
     "specs": [
@@ -3342,10 +3342,10 @@
     "name": "極淨呵護500系列15人份獨立式洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 37816,
-      "converted": 37816,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同EFF5581SXA公開價NT$37,816，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "amount": 39888,
+      "converted": 39888,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同EFF5581SXA公開價NT$39,888，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3442,10 +3442,10 @@
     "name": "極淨呵護700系列15人份獨立式洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 47816,
-      "converted": 47816,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同EFF7591SXA公開價NT$47,816，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "amount": 49888,
+      "converted": 49888,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同EFF7591SXA公開價NT$49,888，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "installation": {

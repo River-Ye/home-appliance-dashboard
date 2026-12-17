@@ -3581,17 +3581,17 @@
     "recommendation": "冷專推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 45900,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 45900,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12339265",
+      "sourceTitle": "Yahoo 購物中心｜TECO MS63IC-HS8 / MA63IC-HS8 含標準安裝的室內外機組",
+      "evidenceSnippet": "2026-11-29、2026-11-30 在 Yahoo 自營賣場 12339265、商品 41280159 查得 TECO MS63IC-HS8 / MA63IC-HS8（含標準安裝的室內外機組）的單件公開價為 NT$45,900，當時可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -1717,15 +1717,15 @@
     "name": "27 型 4K Mac 外接護眼螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 14888,
-      "converted": 14888,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 16888,
+      "converted": 16888,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-17 Yahoo購物中心同MA270U公開價NT$16,888，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABF1A900HW6JB/000001_1754623836.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11264826",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "27 吋",
       "4K/UHD",
@@ -2119,13 +2119,13 @@
       "currency": "TWD",
       "amount": 21212,
       "converted": 21212,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-17 Yahoo購物中心同XG32UCWG公開價NT$21,212，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW5A900JNAEB/000001_1768452551.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12278209",
-    "buyLabel": "Yahoo 自營｜XG32UCWG（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo 自營｜XG32UCWG",
     "specs": [
       "32 吋",
       "OLED",
@@ -2321,13 +2321,13 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 自營單件公開價 NT$18,900。未扣會員點數、個人券或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1ZA900HE04M/000001_1757303897.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/MSI%E5%BE%AE%E6%98%9F-MPG-271QRX-QD-OLED-27%E5%9E%8B-2K-360Hz-HDR%E9%9B%BB%E7%AB%B6%E8%9E%A2%E5%B9%95-10958143.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12317370",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "27 吋",
       "2K/QHD",
@@ -2351,7 +2351,7 @@
     "recommendation": "360Hz OLED 推薦：比 240Hz 更進一步，適合高階玩家；購買後應在退換貨期內以實際顯卡、線材與更新率長時間測試。",
     "score": 88,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 自營賣場標示 3 年保固，範圍依原廠及通路條款，請保留購買證明。",
     "tags": [
       "OLED",
       "360Hz",
@@ -2508,13 +2508,13 @@
       "currency": "TWD",
       "amount": 7799,
       "converted": 7799,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 自營單件公開價 NT$7,799。未扣會員點數、個人券或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABEZA900K1N6R/000001_1782816950.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABEZ-A900K0W5Y",
-    "buyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12115260",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "27 吋",
       "4K/UHD",
@@ -2537,7 +2537,7 @@
     "recommendation": "4K CP 推薦：想要便宜 4K USB-C 工作螢幕，可以優先看它。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 自營賣場標示 3 年保固，範圍依原廠及通路條款，請保留購買證明。",
     "tags": [
       "4K",
       "USB-C",
@@ -3391,13 +3391,13 @@
       "currency": "TWD",
       "amount": 6888,
       "converted": 6888,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 Yahoo購物中心同CU34G4公開價NT$6,888，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900JPRWC/000001_1770367990.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12265368",
-    "buyLabel": "Yahoo 自營｜CU34G4（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo 自營｜CU34G4",
     "specs": [
       "34 吋",
       "3440x1440 / 21:9",
@@ -4407,9 +4407,9 @@
       "currency": "TWD",
       "amount": 39888,
       "converted": 39888,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-17 賣場標示預購，最晚出貨日為 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOMA900HIJN3/000001_1716881117.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABOM-A900HIJN3",
@@ -4609,40 +4609,41 @@
     "name": "27吋 FHD IPS 100Hz 電腦螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 2699,
-      "converted": 2699,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,699，購前請先確認供貨與實際金額。"
+      "amount": 2999,
+      "converted": 2999,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 自營單件公開價 NT$2,999。未扣會員點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
-    "image": "https://www.costco.com.tw/medias/sys_master/images/h19/hcf/277970938331166.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0001232/goodsDetail/TP00012320000478",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "image": "https://images.philips.com/is/image/philipsconsumer/tpv_177952?$png$&wid=410&hei=410&fit=constrain",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12003807",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
-      "27 吋 IPS",
-      "1920 x 1080",
-      "100Hz",
-      "HDMI 1.4 / DVI / VGA",
-      "重量：3.57 kg（不含底座）；3.99 kg（含底座）",
-      "Costco 評價 4.5 / 79 則"
+      "27 吋 IPS，1920 x 1080",
+      "HDMI 1.4 最高 100 Hz，DVI 與 VGA 最高 60 Hz",
+      "HDMI 1.4、DVI、VGA 各一埠，另有音訊輸出",
+      "VESA 100 x 100 mm",
+      "重量：3.57 kg（不含底座）、3.99 kg（含底座）"
     ],
-    "description": "Philips 27E1N1100D 是 Costco 低價 27 吋 IPS 螢幕，適合文書、雙螢幕與基本居家辦公。",
+    "description": "Philips 27E1N1100D 保留 DVI 與 VGA，可接舊桌機。換成 HDMI 連線可在 Full HD 解析度下使用 100 Hz。",
     "pros": [
-      "價格低",
-      "Costco 79 則評論、4.5 分"
+      "同時保留新舊主機常用的三種影像輸入",
+      "不含底座重 3.57 公斤，可搭配符合承重範圍的 VESA 支架"
     ],
     "cons": [
       "FHD 解析度在 27 吋較粗",
       "非高階色彩或電競定位"
     ],
     "bestFor": "文書、視訊、雙螢幕與預算優先的人。",
-    "recommendation": "好市多補充推薦：27E1N1100D 是 Costco 低價文書螢幕代表，重量資訊也清楚。",
+    "recommendation": "文書與雙螢幕用途可優先比較。先確認桌深和觀看距離，若想使用 100 Hz，請確認電腦能以 HDMI 輸出 1920 x 1080、100 Hz。",
     "score": 83,
     "voltage": "100-240VAC 50-60Hz；台灣通路",
-    "warranty": "依 Costco 好市多商品頁、品牌 3 年保固與退貨政策",
+    "warranty": "Yahoo 購物中心自營標示原廠保固，飛利浦台灣顯示器官網列三年，請保留購買憑證。",
     "tags": [
-      "Costco",
       "27吋",
-      "文書"
+      "文書",
+      "IPS",
+      "HDMI 100Hz"
     ],
     "releaseDate": "找不到",
     "historicalLow": {
@@ -6630,12 +6631,12 @@
       "amount": 19888,
       "converted": 19888,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 Yahoo購物中心同RD320U公開價NT$19,888，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/A547B09451-SP-17883815.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11255959",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "installation": {
       "status": "not_stated",
       "note": "含官方桌面腳架，自行組裝；VESA支架或安裝服務另購，採面板7.3kg核對支架承重與桌深。"
@@ -6934,8 +6935,8 @@
     "amount": 6888,
     "converted": 6888,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+    "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-17 賣場標示預購，最晚出貨日為 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -7525,6 +7526,133 @@
     "FPS電競",
     "台灣通路"
   ]
+},
+{
+  "id": "monitor-asus-xg32uqds",
+  "brand": "ASUS",
+  "category": "monitor",
+  "model": "XG32UQDS",
+  "name": "ROG Strix OLED 31.5 吋 4K 180Hz QD-OLED 電競螢幕",
+  "rank": 80,
+  "budget": "premium",
+  "score": 86,
+  "specs": [
+    "面板：31.5 吋 16:9 平面防眩光 QD-OLED，3840 x 2160，最高 180 Hz",
+    "反應與色彩：0.03 ms GTG、10 bit、DCI-P3 99%、Delta E < 2",
+    "亮度：典型 300 cd/m²，HDR 峰值 450 cd/m²，支援 HDR10",
+    "同步與保護：FreeSync Premium Pro、G-SYNC 相容、OLED Care、Neo 近接感測器",
+    "連接：DisplayPort 1.4 DSC 1 埠、HDMI 2.1 2 埠、耳機孔，無內建喇叭",
+    "支架：升降 110 mm、俯仰 -5° 至 20°、左右各 25°，VESA 100 x 100 mm",
+    "尺寸：含底座寬 71.9 x 高 59.3 x 深 18.8 cm，不含底座寬 71.8 x 高 41.4 x 深 6.7 cm",
+    "重量：不含底座 4.6 kg，含底座 6.7 kg",
+    "配件：DisplayPort 線、電源線、VESA 壁掛套件、保固卡"
+  ],
+  "description": "兩萬元內可同時接一台桌機和兩部遊戲主機。面板支援 4K 180 Hz，還能用子母畫面或並排模式查看兩個訊號來源。",
+  "pros": [
+    "兩個 HDMI 2.1 和一個 DisplayPort，能減少換線次數",
+    "支援高度與角度調整，台灣原廠保固涵蓋面板烙印"
+  ],
+  "cons": [
+    "沒有內建喇叭，原廠連接埠清單也未列 USB-C 影像輸入",
+    "長時間固定顯示工具列仍需留意 OLED 烙印，建議啟用面板保護"
+  ],
+  "bestFor": "桌面放得下約 72 公分寬的螢幕，想兼顧 4K 單機遊戲、主機和 PC 高更新率的玩家。",
+  "recommendation": "先量桌深與觀看距離，再確認顯卡能在常玩的遊戲輸出 4K 高幀率。改用懸臂時以不含底座 4.6 kg 核對承重範圍，並確認 VESA 100 x 100 mm。",
+  "voltage": "原廠列 100–240V／50–60Hz，典型開機功耗低於 50W。",
+  "warranty": "華碩台灣原廠三年保固，含面板烙印，送修請備妥購買憑證與保固卡。",
+  "tags": [
+    "4K",
+    "180Hz",
+    "QD-OLED",
+    "HDMI 2.1",
+    "VESA 100"
+  ],
+  "installation": {
+    "status": "not_stated",
+    "note": "通路未列到府安裝。隨附 VESA 套件，懸臂與牆面施工需另行安排。"
+  },
+  "releaseDate": "2026",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 19888,
+    "converted": 19888,
+    "basis": "retailer_current",
+    "confidence": "2026-12-17 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 單機價，不折算贈品、點數或刷卡回饋。通路規格選項列 165Hz，原廠技術規格和商品標題均列最高 180Hz。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DSABKBA900KOTZQ/000001_1795072440.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KOTZQ",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 18888,
+    "currency": "TWD",
+    "converted": 18888,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DSABKB-A900KOTZQ",
+    "sourceTitle": "Lowcast｜PChome DSABKB-A900KOTZQ 華碩 ROG Strix XG32UQDS",
+    "evidenceSnippet": "Lowcast 的 PChome 單機追蹤共 28 天。11 月 24 日與 12 月 3 日各降至 18,888 元，12 月 4 日起回到 19,888 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-17",
+    "note": "只採 XG32UQDS 的公開單機報價，未扣贈品、點數、信用卡回饋或平台限用券。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-17",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"XG32UQDS\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22XG32UQDS%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"XG32UQDS\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22XG32UQDS%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"XG32UQDS\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22XG32UQDS%22"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"XG32UQDS\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22XG32UQDS%22"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"XG32UQDS\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22XG32UQDS%22"
+      }
+    ]
+  }
 }
 ]);
 })();

@@ -227,12 +227,12 @@
       "currency": "TWD",
       "amount": 11900,
       "converted": 11900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-17 Yahoo購物中心同GN-L217SVN公開價NT$11,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-217%E5%85%AC%E5%8D%87-%E6%99%BA%E6%85%A7%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-%E6%98%9F%E8%BE%B0%E9%8A%80-GN-L217SVN-11979117.html",
     "specs": [
       "冰箱：LG樂金 217公升 智慧變頻雙門冰箱 星辰銀 GN-L217SVN",
@@ -4666,17 +4666,17 @@
     "recommendation": "作為日本製六門新系列參考，與既有台灣現售型號比較容量、尺寸、保鮮功能與價差；先取得交期和電力確認再下單，不列Top Pick。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 85962,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-20",
-      "note": "NR-F653WX-W1 實際嘗試FindPrice與LBJ exact-model價格查詢，兩站本輪讀取失敗；Yahoo可重現的公開價只證目前可下單約配，不當作歷史最低價。未扣會員券、信用卡回饋、點數與登錄贈品。"
+      "converted": 85962,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12307503",
+      "sourceTitle": "Yahoo 購物中心｜Panasonic NR-F653WX-W1 650 公升霧晶白",
+      "evidenceSnippet": "2026-12-12、2026-12-16 在 Yahoo 自營賣場 12307503、商品 41136565 查得 Panasonic NR-F653WX-W1（650 公升霧晶白）的「滿1件享87折」單件價為 NT$85,962，當時可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4760,17 +4760,17 @@
     "recommendation": "作為日本製六門新系列參考，與既有台灣現售型號比較容量、尺寸、保鮮功能與價差；先取得交期和電力確認再下單，不列Top Pick。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 77098,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-20",
-      "note": "NR-F603WX-X1 實際嘗試FindPrice與LBJ exact-model價格查詢，兩站本輪讀取失敗；Yahoo可重現的公開價只證目前可下單約配，不當作歷史最低價。未扣會員券、信用卡回饋、點數與登錄贈品。"
+      "converted": 77098,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12307512",
+      "sourceTitle": "Yahoo 購物中心｜Panasonic NR-F603WX-X1 600 公升鑽石黑",
+      "evidenceSnippet": "2026-12-12、2026-12-16 在 Yahoo 自營賣場 12307512、商品 41136574 查得 Panasonic NR-F603WX-X1（600 公升鑽石黑）的「滿1件享87折」單件價為 NT$77,098，當時可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -5014,19 +5014,19 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 68490,
-      "converted": 68490,
+      "amount": 68235,
+      "converted": 68235,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 原頁已無此商品的購買按鈕。保留先前參考價，實際售價及交期請向通路確認。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營，NR-F553WX-W1 單件公開價 NT$68,235。滿 1 件享 87 折，活動至 2026-12-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。含標準安裝與舊機回收。"
     },
     "installation": {
       "status": "included_basic",
-      "note": "通路頁明示含基本運送、拆箱定位與舊機回收。廠商約配，未承諾 24 小時內到貨。偏遠地區、跨區配送、樓層或特殊搬運可能另計，先確認門道、開門與散熱空間。"
+      "note": "賣場報價含標準安裝及舊機回收。偏遠地區、樓層、特殊搬運或追加施工費用須另確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPACHEA900KO2J4/000001_1793948265.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPACHE-A900KO2J4",
-    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12308821",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "容量：550L。冷藏室 267L、冷凍室 103L、蔬果室 115L，日本製六門。",
       "尺寸：寬 68.5 x 深 69.9 x 高 182.8 cm",
@@ -5035,7 +5035,7 @@
       "節能：符合 2027 年新 1 級，年耗電 276 度，AI ECONAVI 變頻。",
       "便利：自動製冰、IoT 智慧家電、玻璃門板。",
       "電壓／頻率：110V／60Hz。",
-      "安裝：含基本運送、拆箱定位及舊機回收，廠商約配。"
+      "安裝：含標準安裝及舊機回收，特殊搬運另詢。"
     ],
     "description": "台灣 Panasonic 日系上質系列 550L 日本製六門玻璃冰箱，機身寬 68.5 cm，整合抑霜鮮凍、急凍結與自動製冰。",
     "pros": [
@@ -5052,16 +5052,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 68490,
+      "amount": 68235,
       "currency": "TWD",
-      "converted": 68490,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPACHE-A900KO2J4",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Panasonic 國際牌 NR-F553WX-W1",
-      "evidenceSnippet": "Lowcast 原頁連到 PChome DPACHE-A900KO2J4 並列完整 NR-F553WX-W1 及同一配送組合。2026 年 11/7 至 11/11 共 5 日 的逐日最低皆為 NT$68,490。",
-      "sourceKind": "price_history",
+      "converted": 68235,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12308821",
+      "sourceTitle": "Panasonic NR-F553WX-W1 原商品頁",
+      "evidenceSnippet": "2026-12-17 原商品主標題：Panasonic國際牌550公升六門變頻霧晶白冰箱NR-F553WX-W1；原賣場無可用下單按鈕。Yahoo 自營 12308821 原頁已確認同型號新品、單件售價、庫存及可購買狀態。Yahoo 購物中心自營，NR-F553WX-W1 單件公開價 NT$68,235。滿 1 件享 87 折，活動至 2026-12-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。含標準安裝與舊機回收。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-14",
-      "note": "為比價站收錄 5 日與本次可核對的同一 PChome 新品刊登低點，未納入個人券、信用卡、登錄贈品及點數。另有 momo 條目被 LBJ 摘要顯示 NT$66,968，未由原賣場的歷史紀錄確定當時可購且折扣公開，暫不採用。"
+      "checkedAt": "2026-12-17",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -5098,7 +5098,7 @@
       "六門",
       "2027新1級",
       "IoT",
-      "含基本配送",
+      "含標準安裝",
       "台灣保固"
     ]
   },

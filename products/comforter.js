@@ -112,7 +112,7 @@
       type: "synthetic",
       budget: "mid",
       price: 2799,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/093/1409319_PE972199_S4.webp",
+      image: "https://www.ikea.com/us/en/images/products/skogsfraken__1409319_pe972199_s5.jpg?f=s",
       url: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/skogsfraken-art-70618640",
       label: "IKEA 台灣官方商城",
       specs: [
@@ -148,7 +148,7 @@
       type: "synthetic",
       budget: "value",
       price: 1599,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/883/0788307_PE763566_S4.jpg",
+      image: "https://www.ikea.com/us/en/images/products/smasporre__0788307_pe763566_s5.jpg?f=s",
       url: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/smasporre-art-10458588",
       label: "IKEA 台灣官方商城",
       specs: [
@@ -184,7 +184,7 @@
       type: "synthetic",
       budget: "mid",
       price: 1999,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/883/0788308_PE763565_S4.jpg",
+      image: "https://www.ikea.com/us/en/images/products/smasporre__0788308_pe763565_s5.jpg?f=s",
       url: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/smasporre-art-00458584",
       label: "IKEA 台灣官方商城",
       specs: [
@@ -252,7 +252,7 @@
       type: "synthetic",
       budget: "value",
       price: 799,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/800/1180030_PE896184_S4.jpg",
+      image: "https://www.ikea.com/us/en/images/products/bruksvara__1180030_pe896184_s5.jpg?f=s",
       url: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/bruksvara-art-60560475",
       label: "IKEA 台灣官方商城",
       specs: [
@@ -286,7 +286,7 @@
       type: "synthetic",
       budget: "value",
       price: 899,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/800/1180030_PE896184_S4.jpg",
+      image: "https://www.ikea.com/us/en/images/products/bruksvara__1180030_pe896184_s5.jpg?f=s",
       url: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/bruksvara-art-20560477",
       label: "IKEA 台灣官方商城",
       specs: [
@@ -354,7 +354,7 @@
       type: "down",
       budget: "mid",
       price: 1499,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/881/0788108_PE763470_S4.jpg",
+      image: "https://www.ikea.com/us/en/images/products/fjallarnika__0788108_pe763470_s5.jpg?f=s",
       url: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/fjallarnika-art-30459025",
       label: "IKEA 台灣官方商城",
       specs: [
@@ -388,7 +388,7 @@
       type: "down",
       budget: "mid",
       price: 1999,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/881/0788109_PE763469_S4.jpg",
+      image: "https://www.ikea.com/us/en/images/products/fjallarnika__0788109_pe763469_s5.jpg?f=s",
       url: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/fjallarnika-art-70459028",
       label: "IKEA 台灣官方商城",
       specs: [
@@ -456,7 +456,7 @@
       type: "down",
       budget: "mid",
       price: 2999,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/882/0788248_PE763542_S4.jpg",
+      image: "https://www.ikea.com/us/en/images/products/fjallbracka__0788248_pe763542_s5.jpg?f=s",
       url: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/fjallbracka-art-70537385",
       label: "IKEA 台灣官方商城",
       specs: [
@@ -490,7 +490,7 @@
       type: "down",
       budget: "premium",
       price: 3799,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/882/0788249_PE763541_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/fjallbracka__0788249_pe763541_s5.jpg?f=s",
       url: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/fjallbracka-art-10537388",
       label: "IKEA 台灣官方商城",
       specs: [
@@ -1125,11 +1125,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1112,
-        "converted": 1112,
+        "amount": 1056,
+        "converted": 1056,
         "basis": "retailer_current",
-        "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-15 PChome 同QFAV6Z-A9009HY1D公開價NT$1,112，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-17 PChome 同QFAV6Z-A9009HY1D公開價NT$1,056，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
       },
       "buyLabel": "PChome 24h"
     });
@@ -1152,10 +1152,17 @@
 
   {
     const product = products.find(({ id }) => id === "comforter-3m-nz370-m");
-    Object.assign(product.price, {
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 8490,
+        "converted": 8490,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "3M 官方商城 NZ370-M 標準雙人 180 × 210 公分單件價。"
+      },
+      "buyLabel": "3M 台灣官方旗艦店"
     });
-    product.buyLabel = "3M 台灣官方旗艦店（來源待確認）";
   }
 
   {
@@ -1163,11 +1170,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 4674,
-        "converted": 4674,
+        "amount": 4428,
+        "converted": 4428,
         "basis": "retailer_current",
-        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-14 PChome 同DEATIW-A900AYFMU公開價NT$4,674，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T23:59:59+08:00。"
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-17 PChome 同DEATIW-A900AYFMU公開價NT$4,428，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
       },
       "buyLabel": "PChome 24h"
     });
@@ -2368,11 +2375,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1412,
-        "converted": 1412,
+        "amount": 1341,
+        "converted": 1341,
         "basis": "retailer_current",
-        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-14 PChome 同DEATIB-A900C15JX公開價NT$1,412，未另扣個人券、點數與信用卡回饋。"
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-17 PChome 同DEATIB-A900C15JX公開價NT$1,341，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
       },
       "buyLabel": "PChome"
     });
@@ -2383,11 +2390,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1512,
-        "converted": 1512,
+        "amount": 1436,
+        "converted": 1436,
         "basis": "retailer_current",
-        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-14 PChome 同DEATIB-A900C15XV公開價NT$1,512，未另扣個人券、點數與信用卡回饋。"
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-17 PChome 同DEATIB-A900C15XV公開價NT$1,436，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
       },
       "buyLabel": "PChome"
     });
@@ -2466,6 +2473,50 @@
     });
   }
 
+  {
+    const product = products.find(({ id }) => id === "comforter-ikea-fjallbracka-10537388");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 3799,
+        "converted": 3799,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "IKEA 台灣貨號 105.373.88 線上缺貨，保留先前參考價。實體分店的存貨及價格請另確認。"
+      },
+      "buyLabel": "IKEA 台灣官方商城（線上缺貨）",
+      "image": "https://www.ikea.com/us/en/images/products/fjallbracka__0788249_pe763541_s5.jpg?f=s"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900aytrq");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2576,
+        "converted": 2576,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-17 PChome 同DEATIB-A900AYTRQ公開價NT$2,576，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
+      },
+      "buyLabel": "PChome",
+      "historicalLow": {
+        "status": "found",
+        "amount": 2576,
+        "currency": "TWD",
+        "converted": 2576,
+        "sourceUrl": "https://24h.pchome.com.tw/prod/DEATIB-A900AYTRQ",
+        "sourceTitle": "PChome 24h 購物｜BELLE VIE DEATIB-A900AYTRQ 歐規特大 240 × 210 公分",
+        "evidenceSnippet": "2026-12-13 在 PChome DEATIB-A900AYTRQ 查得 BELLE VIE DEATIB-A900AYTRQ（歐規特大 240 × 210 公分）的「滿1件享95折」單件價為 NT$2,576，當時可加入購物車。同日通路 API 價格相符，可宅配，庫存為 7 件。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-17",
+        "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
+      }
+    });
+  }
+
   dashboard.registerProducts("comforter", [
     ...products,
     {
@@ -2492,7 +2543,7 @@
         "status": "not_stated",
         "note": "完整成品被不需固定安裝；先確認被套尺寸、洗衣機容量與收納空間。"
       },
-      "image": "https://www.ikea.com.tw/dairyfarm/tw/images/960/1496010_PE1005290_S4.jpg",
+      "image": "https://www.ikea.com/us/en/images/products/strandmolke__1496010_pe1005290_s5.jpg?f=s",
       "buyUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/strandmolke-art-30636962",
       "buyLabel": "IKEA 台灣官方商城",
       "specs": [
@@ -2590,7 +2641,7 @@
         "status": "not_stated",
         "note": "完整成品被不需固定安裝；先確認被套尺寸、洗衣機容量與收納空間。"
       },
-      "image": "https://www.ikea.com.tw/dairyfarm/tw/images/960/1496009_PE1005291_S4.jpg",
+      "image": "https://www.ikea.com/us/en/images/products/strandmolke__1496009_pe1005291_s5.jpg?f=s",
       "buyUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/strandmolke-art-50636961",
       "buyLabel": "IKEA 台灣官方商城",
       "specs": [

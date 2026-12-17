@@ -213,11 +213,11 @@
     "name": "ByYou Pro Apple 認證智能電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 25399,
-      "converted": 25399,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 24129,
+      "converted": 24129,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同ByYou Pro Apple公開價NT$25,399，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同ByYou Pro Apple公開價NT$24,129，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS40A900ITUBT/000001_1747374050.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS40-A900ITUBT",
@@ -1756,11 +1756,11 @@
     "name": "Halo 指靜脈人臉辨識電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 26500,
-      "converted": 26500,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 25175,
+      "converted": 25175,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同Halo公開價NT$26,500，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同Halo公開價NT$25,175，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JUBVW/000001_1774253039.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JUBVW",
@@ -2023,9 +2023,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40704,
+      "converted": 40744,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-13 Lockin V7 Max 同規格原購買頁公開價 HKD 9,638，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -2301,11 +2301,11 @@
     "name": "ML660 四合一智能電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 25000,
-      "converted": 25000,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 23750,
+      "converted": 23750,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同ML660公開價NT$25,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同ML660公開價NT$23,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE4EA900DXNUC/000001_1643338134.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE4E-A900DXNUC",
@@ -2498,11 +2498,11 @@
     "name": "FA9000 五合一人臉辨識電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 28990,
-      "converted": 28990,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 27540,
+      "converted": 27540,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同FA9000公開價NT$28,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同FA9000公開價NT$27,540，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IAVXZ/000001_1740465068.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IAVXZ",
@@ -2698,11 +2698,11 @@
     "name": "MI-6450 三合一電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 15000,
-      "converted": 15000,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 14250,
+      "converted": 14250,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同MI-6450公開價NT$15,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同MI-6450公開價NT$14,250，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900ILR3T/000001_1767087495.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900ILR3T",
@@ -2798,13 +2798,13 @@
       "currency": "TWD",
       "amount": 19000,
       "converted": 19000,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同MI-7150+公開價NT$19,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "原賣場主標與規格列 MDL-7150+，雖與 MI-7150+ 共用手冊，仍未確認為同一販售型號。保留先前參考價，下單前請核對完整型號及功能。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IOJ43/000001_1766741547.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IOJ43",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（版本待確認）",
     "specs": [
       "指紋/卡片/密碼/鑰匙",
       "含基本安裝",
@@ -2894,10 +2894,10 @@
     "name": "FB63M 精簡電子智慧門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 14500,
-      "converted": 14500,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 PChome 同FB63M公開價NT$14,500，未另扣個人券、點數與信用卡回饋。",
+      "amount": 13775,
+      "converted": 13775,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同FB63M公開價NT$13,775，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I8ITU/000001_1753416985.jpg",
@@ -3089,11 +3089,11 @@
     "name": "FB90 築韻掌靜脈貓眼電子門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 42000,
-      "converted": 42000,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 39900,
+      "converted": 39900,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-14 PChome 同FB90公開價NT$42,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同FB90公開價NT$39,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J43AP/000001_1764829802.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900J43AP",
@@ -3479,11 +3479,11 @@
     "name": "Latch Plus 指紋款智慧電子門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 12000,
-      "converted": 12000,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 11400,
+      "converted": 11400,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同Latch Plus公開價NT$12,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同Latch Plus公開價NT$11,400，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE2SA900B5V4Y/000001_1614234907.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE2S-A900B5V4Y",
@@ -3515,17 +3515,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 11400,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Lockly Latch Plus: PCHome購物 Lockly 美國 把手款智慧電子門鎖 Latch Plus(指紋款) 型號/規格不相符；LBJ Lockly Latch Plus: PCHome購物 Lockly 美國 把手款智慧電子門鎖 Latch Plus(指紋款) 型號/規格不相符；LBJ Lockly Latch Plus: 露天拍賣 - 宅配滿$490免運｜ PC24h購物 露天旗艦店 (71076個評價) 【PChome 24h購物】美國Lockly 把手款智慧電子門鎖 Latch Plus(指紋款) R99N 型號/規格不相符。"
+      "converted": 11400,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DECE2S-A900B5V4Y",
+      "sourceTitle": "PChome 24h 購物｜Lockly Latch Plus 指紋款",
+      "evidenceSnippet": "2026-12-14、2026-12-15 在 PChome DECE2S-A900B5V4Y 查得 Lockly Latch Plus（指紋款）的「任選1件享95折」單件價為 NT$11,400，當時可加入購物車。同日通路 API 價格相符，可宅配，庫存均為 5 件。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3772,13 +3772,13 @@
       "currency": "TWD",
       "amount": 8330,
       "converted": 8330,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同G-11公開價NT$8,330，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。",
+      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-17 原頁已無此商品的購買按鈕。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K1WBU/000001_1779862478.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K1WBU",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "指紋/密碼",
       "卡片",
@@ -3966,10 +3966,10 @@
     "name": "3E 小島快鎖 Z 電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 6490,
-      "converted": 6490,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同Z公開價NT$6,490，未另扣個人券、點數與信用卡回饋。",
+      "amount": 6165,
+      "converted": 6165,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同Z公開價NT$6,165，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS3CA900HOV94/000001_1722063380.jpg",
@@ -4064,11 +4064,11 @@
     "name": "T9 Plus+ 掌靜脈九合一電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 25000,
-      "converted": 25000,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 23750,
+      "converted": 23750,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同T9 Plus+公開價NT$25,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同T9 Plus+公開價NT$23,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K03FM/000001_1778558520.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K03FM",
@@ -4162,11 +4162,11 @@
     "name": "TK 九合一電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 31840,
-      "converted": 31840,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 30248,
+      "converted": 30248,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同TK公開價NT$31,840，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同TK公開價NT$30,248，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JG66I/000001_1771990337.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JG66I",
@@ -4262,13 +4262,13 @@
       "currency": "TWD",
       "amount": 14900,
       "converted": 14900,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同T12公開價NT$14,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "原賣場標題為 T12 七合一，與收錄的 T12 五合一規格不一致。保留先前參考價，下單前請核對完整型號及功能。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IDEPI/000001_1748323634.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IDEPI",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（版本待確認）",
     "specs": [
       "指紋/卡片/密碼",
       "鑰匙/遠端 APP",
@@ -4456,11 +4456,11 @@
     "name": "Z2 指靜脈貓眼智慧靜音電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 33830,
-      "converted": 33830,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 32138,
+      "converted": 32138,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同Z2公開價NT$33,830，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同Z2公開價NT$32,138，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JISCM/000001_1780306235.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JISCM",
@@ -4492,17 +4492,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 32138,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ arpha Z2: 蝦皮商城 - SWEETCOM思維康淨水設備旗艦店 【思維康SWEETCOM】Arpha阿爾法 Z2 紅外線指靜脈 電子鎖 門鎖 防盜 密碼解鎖 貓眼 型號/規格不相符；LBJ arpha Z2: 家樂福線上購物網 arpha Z2 貓眼智慧靜音電子鎖 型號/規格不相符；LBJ arpha Z2: Momo富邦購物 【arpha】Z2 金融級 指靜脈辨識 貓眼智慧靜音電子鎖 型號/規格不相符。"
+      "converted": 32138,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JISCM",
+      "sourceTitle": "PChome 24h 購物｜arpha Z2 指靜脈貓眼版",
+      "evidenceSnippet": "2026-12-14、2026-12-15 在 PChome DQBS4N-A900JISCM 查得 arpha Z2（指靜脈貓眼版）的「任選1件享95折」單件價為 NT$32,138，當時可加入購物車。同日通路 API 價格相符，可宅配，庫存均為 9 件。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4554,11 +4554,11 @@
     "name": "AI 智慧 A50 頂級電子門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 32800,
-      "converted": 32800,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 31160,
+      "converted": 31160,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同A50公開價NT$32,800，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同A50公開價NT$31,160，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2WIC/000001_1783308785.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K2WIC",
@@ -4652,10 +4652,10 @@
     "name": "AI 智慧 A90 頂級電子門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 31800,
-      "converted": 31800,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同A90公開價NT$31,800，未另扣個人券、點數與信用卡回饋。",
+      "amount": 30210,
+      "converted": 30210,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同A90公開價NT$30,210，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2STR/000001_1783309040.jpg",

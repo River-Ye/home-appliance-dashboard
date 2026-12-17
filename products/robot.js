@@ -16,10 +16,10 @@
     "name": "全能機械手臂旗艦掃拖王者",
     "price": {
       "currency": "TWD",
-      "amount": 32900,
-      "converted": 32900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同Saros Z70公開價NT$32,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 33112,
+      "converted": 33112,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同Saros Z70公開價NT$33,112，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900IGHHM/000001_1782870336.jpg",
@@ -498,11 +498,11 @@
     "name": "滾筒全自動洗拖烘掃地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 17912,
-      "converted": 17912,
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+      "amount": 16912,
+      "converted": 16912,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-06 PChome 同Qrevo Curv 2 Flow公開價NT$17,912，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同Qrevo Curv 2 Flow公開價NT$16,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T10:00:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JA04J/000001_1783562731.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
@@ -1381,8 +1381,8 @@
     "price": {
       "currency": "EUR",
       "amount": 949,
-      "converted": 33760,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "converted": 33805,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-13 德國官網已選黑色標準基站套裝，公開價 949 歐元，可加入購物車。未選配件組合。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1479,8 +1479,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18250,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
+      "converted": 18271,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
@@ -2450,13 +2450,13 @@
       "currency": "TWD",
       "amount": 15105,
       "converted": 15105,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營單件 95 折，原價 NT$15,900，活動至 2027-03-31T23:59:59+08:00。不計點數、贈品、個人券及刷卡回饋。",
+      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-17 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUC17/000001_1778123320.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10553011",
-    "buyLabel": "Yahoo 自營｜R5-ULTIMATE1",
+    "buyLabel": "Yahoo 自營｜R5-ULTIMATE1（當日價格／供貨待確認）",
     "specs": [
       "變頻濕拖",
       "掃地機器人",
@@ -2644,8 +2644,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18194,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
+      "converted": 18215,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2842,8 +2842,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13232,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
+      "converted": 13247,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
@@ -2967,17 +2967,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 20680,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-11",
-      "note": "已查 BigGo、FindPrice 與 LBJ 的完整型號；新品公開頁僅能驗證目前售價，未找到同型號可信新品通路可公開驗證的歷史價格序列，因此不以現價推定史低。"
+      "converted": 20680,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/%E5%B0%8F%E7%B1%B3-Xiaomi-%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-6-Max-%E5%AE%98%E6%96%B9%E6%97%97%E8%89%A6%E9%A4%A8-12134974.html",
+      "sourceTitle": "Yahoo 購物中心｜Xiaomi 6 Max 小米官方旗艦館 6 Max",
+      "evidenceSnippet": "2026-12-06、2026-12-07 在 Yahoo 自營賣場 12134974、商品 40263591 查得 Xiaomi 6 Max（小米官方旗艦館 6 Max）的「滿1件享94折」單件價為 NT$20,680，當時可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3242,15 +3242,15 @@
     "name": "Xiaomi 掃拖機器人 H50 Pro",
     "price": {
       "currency": "TWD",
-      "amount": 9299,
-      "converted": 9299,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "amount": 9499,
+      "converted": 9499,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營，H50 Pro 單件公開價 NT$9,499。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/DBA14833A1-SP-22450109.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E5%B0%8F%E7%B1%B3-Xiaomi-%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-H50-Pro-12052496.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12003487",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "15,000Pa 吸力",
       "掃／拖雙機械臂；主刷與邊刷雙抗纏繞",
@@ -3274,7 +3274,7 @@
     "recommendation": "新品補充：H50 Pro 不是 6 Max 後繼，而是更平價的中階全能基站選擇；CP 值突出，但建議保留退換貨期實測基站感測與邊角清潔。",
     "score": 89,
     "voltage": "工作站 100–120V、50/60Hz；台灣官方規格",
-    "warranty": "依 Xiaomi 台灣與 Yahoo 購物中心頁面",
+    "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。",
     "tags": [
       "Xiaomi",
       "15,000Pa",
@@ -3284,17 +3284,17 @@
     ],
     "releaseDate": "2026-03-06",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 9299,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-11",
-      "note": "已查 BigGo、FindPrice 與 LBJ 的完整型號 Xiaomi H50 Pro；可信新品頁只足以驗證目前售價，未找到同型號可公開驗證的歷史價格序列，因此不以現價推定史低。"
+      "converted": 9299,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/%E5%B0%8F%E7%B1%B3-Xiaomi-%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-H50-Pro-12052496.html",
+      "sourceTitle": "Yahoo 購物中心｜Xiaomi H50 Pro H50 Pro 主機組",
+      "evidenceSnippet": "2026-12-13、2026-12-15 在 Yahoo 自營賣場 12052496、商品 39818922 查得 Xiaomi H50 Pro（H50 Pro 主機組）的「滿1件折200」單件價為 NT$9,299，當時可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3347,11 +3347,11 @@
     "name": "LEGEE-Q10 PRO 雷姬掃拖地機器人＋LuLu 洗布座",
     "price": {
       "currency": "TWD",
-      "amount": 18800,
-      "converted": 18800,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 19800,
+      "converted": 19800,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同LEGEE-Q10 PRO公開價NT$18,800，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同LEGEE-Q10 PRO公開價NT$19,800，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0PA900IW7Y7/yt000001_1749100214.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0P-A900IW7Y7",
@@ -4701,10 +4701,10 @@
     "name": "Roomba 115 Combo 自動集塵纖薄延邊掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 10912,
-      "converted": 10912,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同Roomba 115 Combo公開價NT$10,912，未另扣個人券、點數與信用卡回饋。",
+      "amount": 10480,
+      "converted": 10480,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同Roomba 115 Combo公開價NT$10,480，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900KG6A1/000001_1792650840.jpg",

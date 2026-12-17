@@ -118,13 +118,13 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 賣場標示預購，最晚出貨日為 2026/12/17。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同特仕版 2.0公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKHPA900HEQ4H/000001_1760581993.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKHP-A900HEQ4H",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "人體工學",
       "3D 扶手",
@@ -548,17 +548,17 @@
     ],
     "releaseDate": "2024-01-25",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 12911,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ iRocks T27: 樂天市場 - 良興EcLife購物網 良興EcLife購物網 iRocks 艾芮克 T27 雲岩網人體工學椅 隕石灰 型號/規格不相符；LBJ iRocks T27: 蝦皮商城 - irocks 艾芮克官方授權網路旗艦店 irocks T27 雲岩網 體工學椅 電腦椅 灰白色 型號/規格不相符；LBJ iRocks T27: 蝦皮商城 - irocks 艾芮克官方授權網路旗艦店 irocks T27 雲岩網 人體工學椅 電腦椅 椅子 型號/規格不相符。"
+      "converted": 12911,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBE2L-A900HA2WP",
+      "sourceTitle": "PChome 24h 購物｜iRocks T27 雲岩網款",
+      "evidenceSnippet": "2026-11-30、2026-12-01 在 PChome DCBE2L-A900HA2WP 查得 iRocks T27（雲岩網款）的單件公開價為 NT$12,911，當時可加入購物車。同日通路 API 價格相符，可宅配，庫存均為 2 件。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -801,9 +801,9 @@
       "currency": "TWD",
       "amount": 13410,
       "converted": 13410,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-16 賣場標示預購，預計出貨日 2026/12/18 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-17 賣場標示預購，預計出貨日 2026/12/19 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
@@ -1088,8 +1088,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 賣場標示預購，預計出貨日 2026/12/27 至 2026/12/29。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-17 賣場標示預購，預計出貨日 2026/12/28 至 2026/12/30。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",

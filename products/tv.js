@@ -1248,11 +1248,11 @@
     "name": "65 型 4K SQD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 54141,
-      "converted": 54141,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 56990,
+      "converted": 56990,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 Yahoo購物中心同65C8L公開價NT$54,141，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T14:38:59+08:00。"
+      "note": "2026-12-17 Yahoo購物中心同65C8L公開價NT$56,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K2L4V/000001_1784823240.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12177125",
@@ -1349,10 +1349,10 @@
     "name": "65 型 4K QD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 29441,
-      "converted": 29441,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 Yahoo購物中心同65A400M公開價NT$29,441，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T14:38:59+08:00。",
+      "amount": 30990,
+      "converted": 30990,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 Yahoo購物中心同65A400M公開價NT$30,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K39X4/000001_1781238906.jpg",
@@ -1966,10 +1966,10 @@
     "name": "65型 4K QLED 120Hz Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 12880,
-      "converted": 12880,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同CQ-65QX250公開價NT$12,880，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T08:59:59+08:00。",
+      "amount": 14312,
+      "converted": 14312,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同CQ-65QX250公開價NT$14,312，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
@@ -2069,8 +2069,8 @@
       "currency": "TWD",
       "amount": 21500,
       "converted": 21500,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 賣場標示預購，預計出貨日 2026/12/19 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-17 賣場標示預購，預計出貨日 2026/12/20 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD0WA900I9LNS/000001_1769648262.jpg",
@@ -3322,10 +3322,11 @@
     "name": "83 型 OLED evo W6 Wallpaper 4K 智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 264900,
-      "converted": 264900,
-      "confidence": "2026-10-24人工核對pxbox.es.pxmart.com.tw同型號同版本公開TWD 264900；未扣個人化券、信用卡或點數。",
-      "basis": "retailer_current"
+      "amount": 265050,
+      "converted": 265050,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "全聯全電商商品編號 00475238，採 83 吋單機特價，未扣優惠券或支付回饋。"
     },
     "image": "https://b2eimg.pxec.com.tw/00475238/d2eafa4e251644ef8089a6092793b798.jpg",
     "buyUrl": "https://pxbox.es.pxmart.com.tw/product/744284",
@@ -3884,17 +3885,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 65900,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-02",
-      "note": "已查 Yahoo 自營、PChome exact-model API、FindPrice、LBJ 與 BigGo；可驗證頁僅見現價。LBJ 顯示的 NT$80,655 當前比價沒有可重現最低點日期／歷史曲線且無法排除訂單折扣，因此不以現價或快照推定史低。"
+      "converted": 65900,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12124522",
+      "sourceTitle": "Yahoo 購物中心｜Samsung QA65S90HAEXZW 65 型，含基本安裝",
+      "evidenceSnippet": "2026-12-01、2026-12-16 在 Yahoo 自營賣場 12124522、商品 40212628 查得 Samsung QA65S90HAEXZW（65 型，含基本安裝）的單件公開價為 NT$65,900，當時可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4854,17 +4855,17 @@
   ],
   "releaseDate": "2026-07",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 31334,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-17",
-    "note": "查核 Yahoo 12159447 及兩筆 PChome 同型 SKU 歷史。Yahoo 搜尋索引曾顯示 NT$32,887 單件 96 折，但未取得可保存的原始活動日期與舊頁，當日原頁可購 NT$34,257；PChome 曲線最低可讀點 NT$36,000 高於目前可購價，無可信較低的完整歷史證據。"
+    "converted": 31334,
+    "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12159447",
+    "sourceTitle": "Yahoo 購物中心｜Sony Y-65XR30M2 65 吋，含標準安裝",
+    "evidenceSnippet": "2026-12-16 在 Yahoo 自營賣場 12159447、商品 40407093 查得 Sony Y-65XR30M2（65 吋，含標準安裝）的「滿1件享87折」單件價為 NT$31,334，當時可加入購物車。",
+    "sourceKind": "retailer_page",
+    "confidence": "medium",
+    "checkedAt": "2026-12-17",
+    "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -4914,8 +4915,8 @@
     "amount": 39999,
     "converted": 39999,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+    "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-17 Costco好市多同65C7L公開單品價NT$39,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
   },
   "installation": {
     "status": "included_basic",
@@ -4923,7 +4924,7 @@
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hd1/hea/490097896554526.jpg",
   "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-C7L-Premium-SQD-Mini-LED-Smart-Monitor-without-Tuner-Box-65C7L/p/161712",
-  "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+  "buyLabel": "Costco 好市多",
   "specs": [
     "尺寸：不含底座 寬 144.4 x 深 5.6 x 高 83.2 cm；含底座 寬 144.4 x 深 36.9 x 高 86.9 cm",
     "重量：官頁／Costco整機淨重 19.9 kg；台灣說明書整機淨重 21.1 kg",

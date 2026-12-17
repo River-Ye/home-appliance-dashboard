@@ -316,11 +316,11 @@
     "name": "30L Healsio 炙燒水波爐",
     "price": {
       "currency": "TWD",
-      "amount": 29800,
-      "converted": 29800,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 28800,
+      "converted": 28800,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-14 震旦通訊 SHARP AX-XP10T 30L 番茄紅與洋蔥白同價 29,800 元，均可加入購物車。未扣紅利點數。"
+      "note": "震旦通訊商品編號 05510229675，紅白兩色共用的 AX-XP10T 官網優惠價，未計入紅利。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ021900I5KFC/000001_1779346148.jpg",
     "buyUrl": "https://shop.auroratelecom.com.tw/products/xp10t",
@@ -421,8 +421,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16539,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "converted": 16558,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Breville Joule Oven Air Fryer Pro 同規格原購買頁公開價 USD 499.95，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1222,11 +1222,11 @@
     "name": "20L 蒸氣烘烤爐",
     "price": {
       "currency": "TWD",
-      "amount": 10823,
-      "converted": 10823,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "amount": 10860,
+      "converted": 10860,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-11 Yahoo購物中心同NU-SC180B公開價NT$10,823，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-17 Yahoo購物中心同NU-SC180B公開價NT$10,860，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ7P1900HCM99/000001_1780393215.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C20%E5%85%AC%E5%8D%87%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E7%88%90NU-SC180B-9811623.html",
@@ -1422,15 +1422,15 @@
     "name": "32 公升獨立式萬用蒸烤爐",
     "price": {
       "currency": "TWD",
-      "amount": 12112,
-      "converted": 12112,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026/12/16 07:59:59。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
+      "amount": 15800,
+      "converted": 15800,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同WSO322EB公開價NT$15,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBJ6QA900EO9M8/000001_1716271473.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "32L",
       "尺寸：寬 53 x 深 45.7 x 高 40.5 cm",
@@ -1923,13 +1923,13 @@
       "currency": "TWD",
       "amount": 43920,
       "converted": 43920,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026/12/16 07:59:59。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-17 PChome 同VE8966公開價NT$43,920，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "蒸烘烤",
       "尺寸：寬 59.5 x 深 49.5 x 高 45.7 cm",
@@ -2333,8 +2333,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14886,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
+      "converted": 14903,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 449.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2549,8 +2549,8 @@
       "amount": 7994,
       "converted": 7994,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同HMR-DA2713公開價NT$7,994，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2558,7 +2558,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ5PA900HSLQT/000001_1750839437.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ5P-A900HSLQT",
-    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "27L；變頻微波＋3D旋風氣炸＋燒烤／烘烤＋組合烹調",
       "尺寸：寬 49.5 x 深 42.4 x 高 29 cm",

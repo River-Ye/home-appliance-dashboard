@@ -119,7 +119,7 @@
       type: "lyocell",
       variantFamily: "ULLVIDE",
       price: 799,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/040/0604097_PE681038_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/ullvide__0604097_pe681038_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/ullvide-art-50336953",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -183,7 +183,7 @@
       type: "lyocell",
       variantFamily: "NATTJASMIN",
       price: 1299,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/689/0668967_PE714788_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/nattjasmin__0668967_pe714788_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-00442673",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -245,7 +245,7 @@
       type: "cotton",
       variantFamily: "DVALA",
       price: 349,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/117/0811765_PE771834_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/dvala__0811765_pe771834_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/dvala-art-30482460",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -307,7 +307,7 @@
       type: "cotton",
       variantFamily: "DVALA",
       price: 549,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/117/0811765_PE771834_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/dvala__0811765_pe771834_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/dvala-art-60482449",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -338,7 +338,7 @@
       type: "cotton",
       variantFamily: "DVALA",
       price: 649,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/117/0811765_PE771834_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/dvala__0811765_pe771834_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/dvala-art-60482454",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -431,7 +431,7 @@
       type: "synthetic",
       variantFamily: "HÖSTVÄDD",
       price: 549,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/836/0883619_PE647061_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/hostvadd__0883619_pe647061_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/hostvadd-art-20458856",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -462,7 +462,7 @@
       type: "synthetic",
       variantFamily: "HÖSTVÄDD",
       price: 649,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/836/0883619_PE647061_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/hostvadd__0883619_pe647061_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/hostvadd-art-00458857",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -493,7 +493,7 @@
       type: "synthetic",
       variantFamily: "HÖSTVÄDD",
       price: 749,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/836/0883619_PE647061_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/hostvadd__0883619_pe647061_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/hostvadd-art-80458858",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -683,7 +683,7 @@
       type: "lyocell",
       variantFamily: "ULLVIDE",
       price: 599,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/040/0604097_PE681038_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/ullvide__0604097_pe681038_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/ullvide-art-40335548",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -714,7 +714,7 @@
       type: "lyocell",
       variantFamily: "ULLVIDE",
       price: 899,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/040/0604098_PE681037_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/ullvide__0604098_pe681037_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/ullvide-art-90342773",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -747,7 +747,7 @@
       type: "lyocell",
       variantFamily: "NATTJASMIN",
       price: 1199,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/689/0668967_PE714788_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/nattjasmin__0668967_pe714788_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-00442668",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -780,7 +780,7 @@
       type: "lyocell",
       variantFamily: "NATTJASMIN",
       price: 1399,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/689/0668967_PE714788_S2.webp",
+      image: "https://www.ikea.com/us/en/images/products/nattjasmin__0668967_pe714788_s5.jpg?f=s",
       buyUrl: "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-90442678",
       buyLabel: "IKEA 台灣官方商城",
       specs: [
@@ -1478,10 +1478,10 @@
         "amount": 949,
         "converted": 949,
         "basis": "retailer_current",
-        "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-        "note": "2026-12-15 宜得利台灣原頁找不到貨號 2115100004365，無法確認該尺寸與顏色的床包供貨。 保留先前參考價 TWD 949，購前請先確認供貨與實際金額。"
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "宜得利台灣貨號 2115100004365，N FIT FT01 PREMIUM GY 單人床包單價。"
       },
-      "buyLabel": "宜得利台灣（原品項待確認）",
+      "buyLabel": "宜得利台灣",
       "pros": [
         "保留宜得利官方貨號、尺寸及顏色，可向門市確認同款供貨",
         "高比例莫代爾帶來柔滑觸感，伸縮設計與深口袋也有實用性。",
@@ -1573,6 +1573,55 @@
         "basis": "retailer_current",
         "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
         "note": "2026-12-16 賣場標示預購，預計出貨日 2026/12/23 至 2026/12/28。保留先前參考價，實際售價及交期請向通路確認。"
+      },
+      "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
+      "pros": [
+        "可用宜得利品號 2115100119403 核對單人床包的版本與圖片",
+        "N COOL 極冷接觸涼感布料、抗菌防臭與除臭加工，並以伸縮設計涵蓋小型單人至一般單人床墊。",
+        "尺寸與包覆高度分列，避免把床包成品高度當成床墊適用厚度"
+      ],
+      "historicalLow": {
+        "status": "not_found",
+        "amount": null,
+        "currency": "TWD",
+        "converted": null,
+        "sourceUrl": "",
+        "sourceTitle": "",
+        "evidenceSnippet": "",
+        "sourceKind": "not_found",
+        "confidence": "not_found",
+        "checkedAt": "2026-12-15",
+        "note": "2026-12-15 11/24 圖表與原商品單件價均為 NT$719，但原頁為預購，出貨日 12/01 至 12/03，不作現貨史低。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "bedsheet-ikea-50336953");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 799,
+        "converted": 799,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "IKEA 台灣商品編號 503.369.53，線上有庫存。採一般售價 NT$799，未扣卡友折扣或個人優惠。"
+      },
+      "buyLabel": "IKEA 台灣官方商城",
+      "image": "https://www.ikea.com/us/en/images/products/ullvide__0604097_pe681038_s5.jpg?f=s"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "bedsheet-nitori-2115100119403");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 799,
+        "converted": 799,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "2026-12-17 賣場標示預購，預計出貨日 2026/12/24 至 2026/12/29。保留先前參考價，實際售價及交期請向通路確認。"
       },
       "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
       "pros": [

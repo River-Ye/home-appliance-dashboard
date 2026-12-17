@@ -822,8 +822,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 賣場標示預購，預計出貨日 2026/12/19 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-17 賣場標示預購，預計出貨日 2026/12/20 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
@@ -1717,13 +1717,13 @@
       "currency": "TWD",
       "amount": 10440,
       "converted": 10440,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同E-STAR 140公開價NT$10,440，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-17 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900HSVT2/000001_1782822944.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HSVT2",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "140cm",
       "電競桌",
@@ -1919,7 +1919,7 @@
       "note": "2026-12-12 Costco好市多同ET200公開單品價NT$8,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
-    "image": "https://www.costco.com.tw/medias/sys_master/images/hc9/hb9/261465662193694.jpg",
+    "image": "https://www.costco.com.tw/medias/sys_master/images/hbd/hbf/261465661308958.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Loctek-Adjustable-Desk-ET200-White/p/141578",
     "buyLabel": "Costco 好市多",
     "specs": [
@@ -2318,12 +2318,13 @@
       "currency": "TWD",
       "amount": 7999,
       "converted": 7999,
-      "confidence": "IKEA 台灣官方 2026-07-30 exact-combination 公開價；線上庫存 34",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "IKEA 台灣商品編號 796.218.98，線上有庫存。採一般售價 NT$7,999，未扣卡友折扣或個人優惠。",
+      "basis": "retailer_current"
     },
-    "image": "https://www.ikea.com.tw/dairyfarm/tw/images/173/1517363_PE1012267_S4.jpg",
+    "image": "https://www.ikea.com/us/en/images/products/trotten-spr-79621898__1517363_pe1012267_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/office-workspace/office-desks-and-tables/trotten-spr-79621898",
-    "buyLabel": "IKEA 台灣官方（來源待確認）",
+    "buyLabel": "IKEA 台灣官方",
     "specs": [
       "桌面：160 x 80 cm；桌板厚度：2.0 cm",
       "高度：71–118 cm；最大承重：50 kg",
@@ -2424,12 +2425,13 @@
       "currency": "TWD",
       "amount": 7999,
       "converted": 7999,
-      "confidence": "IKEA 台灣官方 2026-07-31 exact-combination 公開價；線上庫存 16",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "IKEA 台灣商品編號 796.209.50，線上有庫存。採一般售價 NT$7,999，未扣卡友折扣或個人優惠。",
+      "basis": "retailer_current"
     },
-    "image": "https://www.ikea.com.tw/dairyfarm/tw/images/450/1545052_PE1019554_S4.jpg",
+    "image": "https://www.ikea.com/us/en/images/products/travsport-spr-79620950__1545052_pe1019554_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/home-workspace/home-desks/travsport-spr-79620950",
-    "buyLabel": "IKEA 台灣官方（來源待確認）",
+    "buyLabel": "IKEA 台灣官方",
     "specs": [
       "桌面：120 x 70 cm；桌板厚度：未標示",
       "高度：72–117 cm；最大承重：50 kg",

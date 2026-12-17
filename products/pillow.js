@@ -131,13 +131,13 @@
     },
     {
       id: "pillow-ikea-bergven", variantFamily: "ikea-bergven-high", brand: "IKEA", model: "205.715.84", name: "IKEA BERGVEN 羽絨羽毛高枕 50x80 205.715.84", type: "down", typeSpec: "羽絨／羽毛完整成品枕", budget: "premium", rank: 6, score: 88, price: 2799,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/892/0789228_PE763866_S4.jpg", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/bergven-art-20571584", buyLabel: "IKEA 台灣（205.715.84）",
+      image: "https://www.ikea.com/us/en/images/products/bergven__0789228_pe763866_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/bergven-art-20571584", buyLabel: "IKEA 台灣（205.715.84）",
       sleep: "雙層高枕，側睡／仰睡", cover: "棉質多臂織表布", core: "外層 90% 羽絨、枕芯 90% 羽毛的雙層結構", height: "高枕／外柔內穩；公分高度查不到", size: "長 50 x 寬 80 cm", weight: "1.445 kg", thermal: "棉表布與天然羽絨羽毛透氣排濕", origin: "產地與羽絨責任認證在所查頁未標示", care: "60°C 柔洗；使用少量溫和洗劑並低溫滾筒烘至填充完全乾燥",
       description: "外層羽絨柔軟、內層羽毛承托的雙層高枕。", pros: ["外柔內穩", "可 60°C 清洗", "官方列明總重量"], cons: ["天然羽絨羽毛可能有氣味", "需徹底烘乾", "沒有公分高度"], bestFor: "偏好蓬鬆天然填充且有烘衣設備的側睡／仰睡者。", recommendation: "天然填充需定期蓬鬆與完全乾燥；對羽毛敏感者先確認材質接受度。", warranty: "IKEA 台灣官方退換與品質政策；枕芯耐用保固年限未標示。", tags: ["羽絨羽毛", "高枕", "可機洗", "台灣官方"],
     },
     {
       id: "pillow-ikea-gulkavle", variantFamily: "ikea-gulkavle-high", brand: "IKEA", model: "605.329.44", name: "IKEA GULKAVLE 羽絨羽毛高枕 50x80 605.329.44", type: "down", typeSpec: "再生水禽羽絨／羽毛完整成品枕", budget: "premium", rank: 7, score: 87, price: 2499,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/892/0789265_PE763892_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/gulkavle-art-60532944", buyLabel: "IKEA 台灣（605.329.44）",
+      image: "https://www.ikea.com/us/en/images/products/gulkavle__0789265_pe763892_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/gulkavle-art-60532944", buyLabel: "IKEA 台灣（605.329.44）",
       sleep: "高枕，側睡／仰睡", cover: "柔軟棉質表布", core: "再生水禽羽絨與羽毛，外層較高羽絨比例", height: "高枕／柔軟蓬鬆；公分高度查不到", size: "長 50 x 寬 80 cm", weight: "1.37 kg", thermal: "棉質透氣排濕，羽絨羽毛具保溫性", origin: "產地與第三方認證查不到", care: "60°C 機洗；低溫滾筒烘至填充物完全乾燥",
       description: "以棉表布搭配再生水禽羽絨羽毛，提供蓬鬆高枕睡感。", pros: ["蓬鬆高枕", "可 60°C 洗", "官方總重量明確"], cons: ["可能有天然氣味", "需滾筒烘乾", "高度沒有公分值"], bestFor: "喜歡羽絨蓬鬆感且側睡肩寬需要較高承托者。", recommendation: "入手前確認過敏與烘乾條件，潮濕環境不宜收納未全乾枕芯。", warranty: "IKEA 台灣官方退換與品質政策；枕芯耐用保固年限未標示。", tags: ["羽絨羽毛", "高枕", "再生填充", "台灣官方"],
     },
@@ -145,7 +145,7 @@
       id: "pillow-ikea-hirsstarr", variantFamily: "ikea-hirsstarr", brand: "IKEA", model: "403.347.99", name: "IKEA HIRSSTARR 乳膠枕 45x70 403.347.99", type: "latex", typeSpec: "乳膠完整成品枕", budget: "premium", rank: 8, score: 86, price: 2299,
       priceConfidence: "2026-09-01 Chrome 已查核 403.347.99 確切新品頁與所選版本，頁面現價為 NT$2,299；不把其他尺寸、包數或贈品價套用。",
       priceNote: "2026-11-01 IKEA選定完整產品編號原頁為線上購物及物流中心缺貨／到貨通知；部分實體分店庫存不當作線上現貨，保留原參考價，不視為停產。",
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/699/0469919_PE612455_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/hirsstarr-art-40334799", buyLabel: "IKEA 台灣（403.347.99）",
+      image: "https://www.ikea.com/us/en/images/products/hirsstarr__0469919_pe612455_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/hirsstarr-art-40334799", buyLabel: "IKEA 台灣（403.347.99）",
       sleep: "一般平面枕型；睡姿需依實際高度試躺", cover: "可拆洗表布，確切纖維比例依商品標籤", core: "乳膠核心", height: "未標示／彈性支撐", size: "長 70 x 寬 45 cm", weight: "查不到", thermal: "乳膠孔洞結構；確切涼感等級未標示", origin: "產地與第三方認證查不到", care: "表布可 60°C 機洗；乳膠核心不可由布套方式推定清洗",
       description: "IKEA 台灣在售的單一乳膠核心成人睡眠枕。", pros: ["彈性支撐", "45x70 大枕面", "官方台灣通路"], cons: ["本體高度查不到", "淨重查不到", "乳膠觸感與氣味需試"], bestFor: "想以較大枕面體驗乳膠回彈的成人。", recommendation: "高度未明，不應只看 45x70 平面尺寸判斷是否適合側睡。", warranty: "IKEA 台灣官方退換與品質政策；乳膠枕耐用保固年限未標示。", tags: ["乳膠", "大枕面", "台灣官方"],
     },
@@ -177,7 +177,7 @@
       id: "pillow-ikea-rosenskarm", variantFamily: "ikea-rosenskarm", brand: "IKEA", model: "704.443.67", name: "IKEA ROSENSKÄRM 人體工學枕 33x50x11 704.443.67", type: "memory_foam", typeSpec: "雙密度記憶泡棉完整成品枕", budget: "value", rank: 13, score: 84, price: 499,
       priceConfidence: "2026-09-01 Chrome 已查核 704.443.67 確切新品頁與所選版本，頁面現價為 NT$499；不把其他尺寸、包數或贈品價套用。",
       priceNote: "2026-11-01 IKEA選定完整產品編號原頁為線上購物及物流中心缺貨／到貨通知；部分實體分店庫存不當作線上現貨，保留原參考價，不視為停產。",
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/225/0722542_PE733642_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/rosenskarm-art-70444367", buyLabel: "IKEA 台灣（704.443.67）",
+      image: "https://www.ikea.com/us/en/images/products/rosenskarm__0722542_pe733642_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/rosenskarm-art-70444367", buyLabel: "IKEA 台灣（704.443.67）",
       sleep: "波浪雙面，側睡／仰睡；官方標示高側 11 cm、低側 9 cm", cover: "透氣可拆洗布套", core: "較軟與較密實兩種泡棉層", height: "高 11／低 9 cm／雙面支撐", size: "長 33 x 寬 50 x 高 11 cm", weight: "查不到", thermal: "透氣布套；無涼感膠層", origin: "產地與第三方認證查不到", care: "布套可 60°C 機洗；泡棉核心勿機洗",
       description: "小尺寸雙密度波浪枕，以極低入手價提供 9／11 cm 兩側高度。", pros: ["價格低", "雙面高度", "100 天人體工學枕試用政策"], cons: ["枕面較小", "淨重查不到", "沒有涼感層"], bestFor: "想低成本試人體工學記憶枕的側睡／仰睡成人。", recommendation: "CP 值高但枕面僅 33x50；翻身幅度大者先確認空間。", warranty: "IKEA 台灣人體工學枕 100 天試用依官網細則；耐用保固年限未標示。", tags: ["CP值", "雙面高度", "100天試用", "台灣官方"],
     },
@@ -185,13 +185,13 @@
       id: "pillow-ikea-klubbsporre", variantFamily: "ikea-klubbsporre", brand: "IKEA", model: "804.460.97", name: "IKEA KLUBBSPORRE 涼感記憶枕 41x70x13 804.460.97", type: "memory_foam", typeSpec: "涼感膠層記憶泡棉完整成品枕", budget: "mid", rank: 14, score: 83, price: 1799,
       priceConfidence: "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
       priceNote: "2026-11-05 人工覆核：IKEA台灣原exact-SKU與尺寸主商品現價1799元，線上購物明示有庫存；昨日折價未再現，不採選單其他尺寸加減價。運費依原頁另計。 不扣個人化折價券、點數、信用卡回饋或贈品價值。",
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/922/0792296_PE764700_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/klubbsporre-art-80446097", buyLabel: "IKEA 台灣（804.460.97）",
+      image: "https://www.ikea.com/us/en/images/products/klubbsporre__0792296_pe764700_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/klubbsporre-art-80446097", buyLabel: "IKEA 台灣（804.460.97）",
       sleep: "人體工學輪廓，側睡／仰睡", cover: "可拆洗透氣布套", core: "記憶泡棉＋單面涼感膠層與通風孔", height: "高 13 cm／中高支撐", size: "長 41 x 寬 70 x 高 13 cm", weight: "查不到", thermal: "涼感膠層與通風孔；官方目錄涼感等級三星", origin: "產地與第三方認證查不到", care: "布套可機洗；泡棉核心與膠層不可機洗",
       description: "70 cm 寬枕面、13 cm 高與膠層通風設計，偏中高支撐。", pros: ["寬枕面", "涼感膠層", "100 天試用"], cons: ["13 cm 對窄肩可能過高", "淨重查不到", "膠層只能單面使用"], bestFor: "肩寬較大、想要側仰睡支撐與單面涼感者。", recommendation: "先比較 13 cm 與自己的肩頸落差；涼感層不等同整夜恆溫。", warranty: "IKEA 台灣人體工學枕 100 天試用依官網細則；耐用保固年限未標示。", tags: ["涼感", "側仰睡", "100天試用", "台灣官方"],
     },
     {
       id: "pillow-ikea-hargangel", variantFamily: "ikea-hargangel", brand: "IKEA", model: "404.947.83", name: "IKEA HÅRGÄNGEL 涼感記憶枕 41x71x13 404.947.83", type: "memory_foam", typeSpec: "涼感膠記憶泡棉完整成品枕", budget: "mid", rank: 15, score: 83, price: 1799,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/740/0974000_PE812248_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/hargangel-art-40494783", buyLabel: "IKEA 台灣（404.947.83）",
+      image: "https://www.ikea.com/us/en/images/products/hargangel__0974000_pe812248_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/hargangel-art-40494783", buyLabel: "IKEA 台灣（404.947.83）",
       sleep: "人體工學輪廓，側睡／仰睡", cover: "可拆洗布套", core: "記憶泡棉＋涼感膠層與通風孔", height: "高 13 cm／中高支撐", size: "長 41 x 寬 71 x 高 13 cm", weight: "查不到", thermal: "涼感膠、通風孔；官方目錄涼感等級三星", origin: "產地與第三方認證查不到", care: "布套可機洗；泡棉核心與膠層勿機洗",
       description: "71 cm 寬的人體工學枕，官方頁同時標示 13 cm、涼感膠與通風孔。", pros: ["寬枕面", "涼感與通風", "官方頁明示再創低價"], cons: ["窄肩者可能過高", "淨重查不到", "涼感受環境影響"], bestFor: "偏高枕、希望增加散熱的側睡／仰睡成人。", recommendation: "現價已由官方明示為再創低價；仍以 13 cm 是否適合為首要條件。", warranty: "IKEA 台灣人體工學枕 100 天試用依官網細則；耐用保固年限未標示。", tags: ["涼感", "再創低價", "100天試用", "台灣官方"],
       historicalLow: { status: "found", amount: 1799, currency: "TWD", converted: 1799, sourceUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/hargangel-art-40494783", sourceTitle: "IKEA 台灣 HÅRGÄNGEL 404.947.83 人體工學枕", evidenceSnippet: "確切商品頁與官方目錄顯示『再創低價』，現價 NT$1,799、之前價格 NT$1,999。", sourceKind: "official_sale", confidence: "high", checkedAt: "2026-09-01", note: "採用 IKEA 台灣確切 SKU 404.947.83 的官方再創低價標示；僅代表本次可驗證的官方降價，不延伸為無限期全網最低。" },
@@ -200,7 +200,7 @@
       id: "pillow-ikea-kvarnven-side-back", variantFamily: "ikea-kvarnven", brand: "IKEA", model: "105.073.48", name: "IKEA KVARNVEN 側仰睡人體工學枕 39x69x13 105.073.48", type: "memory_foam", typeSpec: "蜂巢涼感記憶泡棉完整成品枕", budget: "mid", rank: 16, score: 82, price: 1999,
       priceConfidence: "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
       priceNote: "2026-11-05 人工覆核：IKEA台灣原exact-SKU與尺寸主商品現價1999元，線上購物明示有庫存；昨日折價未再現，不採選單其他尺寸加減價。運費依原頁另計。 不扣個人化折價券、點數、信用卡回饋或贈品價值。",
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/240/1024081_PE833414_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/kvarnven-art-10507348", buyLabel: "IKEA 台灣（側仰睡 105.073.48）",
+      image: "https://www.ikea.com/us/en/images/products/kvarnven__1024081_pe833414_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/kvarnven-art-10507348", buyLabel: "IKEA 台灣（側仰睡 105.073.48）",
       sleep: "側睡／仰睡版本", cover: "冰涼蜂巢織面可拆洗布套", core: "記憶泡棉層壓核心", height: "高 13 cm／側仰睡穩固支撐", size: "長 39 x 寬 69 x 高 13 cm", weight: "查不到", thermal: "蜂巢涼感織面、官方目錄涼感等級二星", origin: "產地與第三方認證查不到", care: "布套依標籤機洗；泡棉核心勿機洗",
       description: "KVARNVEN 的 13 cm 側仰睡獨立 SKU，不與 10 cm 趴睡版混用。", pros: ["13 cm 支撐", "蜂巢涼感面", "確切版本 URL"], cons: ["淨重查不到", "高枕不適合所有肩寬", "系列版本易買錯"], bestFor: "肩寬與床墊條件適合 13 cm 的側睡／仰睡者。", recommendation: "同系列兩版只差外觀不成立；本款以 13 cm 與側仰睡官方 SKU 計數。", warranty: "IKEA 台灣人體工學枕 100 天試用依官網細則；耐用保固年限未標示。", tags: ["側仰睡", "涼感", "13cm", "台灣官方"],
     },
@@ -208,25 +208,25 @@
       id: "pillow-ikea-kvarnven-stomach", variantFamily: "ikea-kvarnven", brand: "IKEA", model: "805.132.18", name: "IKEA KVARNVEN 趴睡人體工學枕 39x69x10 805.132.18", type: "memory_foam", typeSpec: "蜂巢涼感記憶泡棉完整成品枕", budget: "mid", rank: 17, score: 81, price: 1699,
       priceConfidence: "2026-09-01 Chrome 已查核 805.132.18 確切新品頁與所選版本，頁面現價為 NT$1,699；不把其他尺寸、包數或贈品價套用。",
       priceNote: "2026-11-01 IKEA選定完整產品編號原頁為線上購物及物流中心缺貨／到貨通知；部分實體分店庫存不當作線上現貨，保留原參考價，不視為停產。",
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/240/1024077_PE833412_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/kvarnven-art-80513218", buyLabel: "IKEA 台灣（趴睡 805.132.18）",
+      image: "https://www.ikea.com/us/en/images/products/kvarnven__1024077_pe833412_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/kvarnven-art-80513218", buyLabel: "IKEA 台灣（趴睡 805.132.18）",
       sleep: "趴睡／偏低枕版本", cover: "冰涼蜂巢織面可拆洗布套", core: "記憶泡棉層壓核心", height: "高 10 cm／趴睡較低支撐", size: "長 39 x 寬 69 x 高 10 cm", weight: "查不到", thermal: "蜂巢涼感織面", origin: "產地與第三方認證查不到", care: "布套依標籤機洗；泡棉核心勿機洗",
       description: "KVARNVEN 的 10 cm 趴睡獨立 SKU，低於同系列側仰睡版。", pros: ["較低 10 cm", "蜂巢涼感面", "寬枕面"], cons: ["側睡可能支撐不足", "淨重查不到", "系列版本易買錯"], bestFor: "趴睡或明確偏好較低枕的成人。", recommendation: "列為趴睡候選；側睡肩寬大者不應因同系列評價直接選這版。", warranty: "IKEA 台灣人體工學枕 100 天試用依官網細則；耐用保固年限未標示。", tags: ["趴睡推薦", "低枕", "10cm", "台灣官方"],
     },
     {
       id: "pillow-ikea-bjorkpyrola", variantFamily: "ikea-bjorkpyrola", brand: "IKEA", model: "404.701.07", name: "IKEA BJÖRKPYROLA 涼感記憶枕 33x50 404.701.07", type: "memory_foam", typeSpec: "涼感粒子記憶泡棉完整成品枕", budget: "value", rank: 18, score: 81, price: 649,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/957/0795702_PE766161_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/bjorkpyrola-art-40470107", buyLabel: "IKEA 台灣（404.701.07）",
+      image: "https://www.ikea.com/us/en/images/products/bjorkpyrola__0795702_pe766161_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/bjorkpyrola-art-40470107", buyLabel: "IKEA 台灣（404.701.07）",
       sleep: "人體工學輪廓，側睡／仰睡", cover: "尼龍可拆洗布套", core: "含涼感膠粒的記憶泡棉", height: "未標示／中等輪廓支撐", size: "長 33 x 寬 50 cm", weight: "查不到", thermal: "涼感膠粒；官方目錄涼感等級一星", origin: "產地與第三方認證查不到", care: "布套可 60°C 機洗；泡棉核心勿機洗",
       description: "小枕面記憶泡棉加入涼感膠粒，價格仍在入門帶。", pros: ["價格低", "涼感膠粒", "人體工學輪廓"], cons: ["高度查不到", "枕面較小", "淨重查不到"], bestFor: "想以低預算試涼感記憶枕且翻身幅度不大者。", recommendation: "缺少高度是主要風險；購前應現場量測或試躺，不用包裝 11 cm 代替本體高度。", warranty: "IKEA 台灣人體工學枕 100 天試用依官網細則；耐用保固年限未標示。", tags: ["入門", "涼感粒子", "小枕面", "台灣官方"],
     },
     {
       id: "pillow-ikea-isranunkel", variantFamily: "ikea-isranunkel", brand: "IKEA", model: "905.767.38", name: "IKEA ISRANUNKEL 蝴蝶型記憶枕 41x71x12 905.767.38", type: "memory_foam", typeSpec: "蝴蝶型記憶泡棉完整成品枕", budget: "mid", rank: 19, score: 80, price: 1299,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/681/1268133_PE928637_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/isranunkel-art-90576738", buyLabel: "IKEA 台灣（905.767.38）",
+      image: "https://www.ikea.com/us/en/images/products/isranunkel__1268133_pe928637_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/isranunkel-art-90576738", buyLabel: "IKEA 台灣（905.767.38）",
       sleep: "蝴蝶型，高側適合側／仰睡、低側適合趴睡", cover: "可拆洗布套", core: "超柔軟記憶泡棉", height: "高 12／低 9 cm／柔軟多睡姿支撐", size: "長 41 x 寬 71 x 高 12 cm", weight: "查不到", thermal: "所查頁未標示涼感功能", origin: "產地與第三方認證查不到", care: "布套可拆下以 60°C 機洗；泡棉核心勿機洗",
       description: "蝴蝶輪廓同時保留 9／12 cm 高低側與手臂空間。", pros: ["多睡姿", "寬枕面", "雙高度"], cons: ["造型特殊需試躺", "淨重查不到", "沒有涼感標示"], bestFor: "夜間會換睡姿、希望可抱枕邊但仍是成人頭枕用途者。", recommendation: "這是成人睡眠枕而非抱枕；仍應確認手臂開口是否壓迫肩膀。", warranty: "IKEA 台灣人體工學枕 100 天試用依官網細則；耐用保固年限未標示。", tags: ["多睡姿", "蝴蝶枕型", "雙高度", "台灣官方"],
     },
     {
       id: "pillow-ikea-pilspinnare-high", variantFamily: "ikea-pilspinnare", brand: "IKEA", model: "505.871.16", name: "IKEA PILSPINNARE 羽絨羽毛高枕 50x80 505.871.16", type: "down", typeSpec: "鴨毛／鴨絨完整成品枕", budget: "mid", rank: 20, score: 79, price: 649,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/007/1300769_PE937182_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/pilspinnare-art-50587116", buyLabel: "IKEA 台灣（高枕 505.871.16）",
+      image: "https://www.ikea.com/us/en/images/products/pilspinnare__1300769_pe937182_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/pilspinnare-art-50587116", buyLabel: "IKEA 台灣（高枕 505.871.16）",
       sleep: "高枕，側睡／仰睡", cover: "252 織棉質表布", core: "鴨毛與鴨絨，填充物羽毛比例 90%", height: "高枕／飽滿柔軟", size: "長 50 x 寬 80 cm", weight: "1.215 kg", thermal: "棉質透氣排濕", origin: "產地與第三方認證查不到", care: "60°C 機洗；低溫滾筒烘至羽絨羽毛完全乾燥",
       description: "PILSPINNARE 的高枕獨立 SKU，以高羽毛比例提供較飽滿承托。", pros: ["價格親民", "高枕版本明確", "可 60°C 洗"], cons: ["需烘乾設備", "天然填充可能有氣味", "高度沒有公分值"], bestFor: "想用低門檻嘗試天然羽毛高枕的側睡／仰睡者。", recommendation: "高低兩版不可只看相同圖片；購買連結與 SKU 已固定高枕版本。", warranty: "IKEA 台灣官方退換與品質政策；枕芯耐用保固年限未標示。", tags: ["羽絨羽毛", "高枕", "可機洗", "台灣官方"],
     },
@@ -260,7 +260,7 @@
       id: "pillow-ikea-senapsmott-high", variantFamily: "ikea-senapsmott-high", brand: "IKEA", model: "705.803.26", name: "IKEA SENAPSMOTT 涼感纖維高枕 50x80 705.803.26", type: "fiber", typeSpec: "嫘縈／聚酯纖維完整成品枕", budget: "mid", rank: 25, score: 77, price: 899,
       priceConfidence: "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
       priceNote: "2026-11-05 人工覆核：IKEA台灣原exact-SKU與尺寸主商品現價899元，線上購物明示有庫存；昨日折價未再現，不採選單其他尺寸加減價。運費依原頁另計。 不扣個人化折價券、點數、信用卡回饋或贈品價值。",
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/267/1026793_PE834527_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/senapsmott-art-70580326", buyLabel: "IKEA 台灣（705.803.26）",
+      image: "https://www.ikea.com/us/en/images/products/senapsmott__1026793_pe834527_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/senapsmott-art-70580326", buyLabel: "IKEA 台灣（705.803.26）",
       sleep: "高枕，側睡／仰睡", cover: "聚酯纖維／嫘縈混紡表布，186 織", core: "嫘縈與聚酯纖維混合填充", height: "高枕／柔軟飽滿；公分高度查不到", size: "長 50 x 寬 80 cm", weight: "1.03 kg", thermal: "吸濕透氣散熱布料；官方涼感等級二星", origin: "產地與第三方認證查不到", care: "60°C 機洗並依洗標完全乾燥",
       description: "以吸濕散熱混紡表布與纖維填充，提供可洗的涼感高枕。", pros: ["可 60°C 洗", "官方總重量", "涼感表布"], cons: ["沒有公分高度", "涼感受氣候影響", "高枕需試"], bestFor: "希望整顆可洗、又想兼顧散熱的側睡／仰睡者。", recommendation: "散熱效果依環境不同；仍先以高度與清洗乾燥條件篩選。", warranty: "IKEA 台灣官方退換與品質政策；枕芯耐用保固年限未標示。", tags: ["涼感", "高枕", "可機洗", "台灣官方"],
     },
@@ -268,7 +268,7 @@
       id: "pillow-ikea-gaffelklocka", variantFamily: "ikea-gaffelklocka-high", brand: "IKEA", model: "406.286.26", name: "IKEA GAFFELKLOCKA 高支撐纖維枕 50x80 406.286.26", type: "fiber", typeSpec: "空心聚酯纖維完整成品枕", budget: "mid", rank: 26, score: 76, price: 999,
       priceConfidence: "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
       priceNote: "2026-11-05 人工覆核：IKEA台灣原exact-SKU與尺寸主商品現價999元，線上購物明示有庫存；昨日折價未再現，不採選單其他尺寸加減價。運費依原頁另計。 不扣個人化折價券、點數、信用卡回饋或贈品價值。",
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/386/1438622_PE984835_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/gaffelklocka-art-40628626", buyLabel: "IKEA 台灣（406.286.26）",
+      image: "https://www.ikea.com/us/en/images/products/gaffelklocka__1438622_pe984835_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/gaffelklocka-art-40628626", buyLabel: "IKEA 台灣（406.286.26）",
       sleep: "偏硬高枕，側睡／仰睡", cover: "棉／萊賽爾混紡表布＋側邊網眼布", core: "再生材料空心聚酯纖維", height: "高枕／偏硬支撐；公分高度查不到", size: "長 50 x 寬 80 cm", weight: "0.96 kg", thermal: "棉／萊賽爾排濕與側網眼通風", origin: "通過 CAN/CGSB 4.2 No.27.5 與 EN ISO 12952-1 耐燃測試；產地查不到", care: "60°C 機洗並依洗標完全乾燥",
       description: "偏硬高枕加入側邊網眼，取向是支撐、頻繁清洗與通風。", pros: ["偏硬支撐", "側網眼通風", "可 60°C 洗"], cons: ["高度沒有公分值", "偏硬不適合所有人", "新款使用者資料較少"], bestFor: "需要高硬纖維枕、重視可洗與通風的側睡者。", recommendation: "偏硬和高枕是明確取捨；仰睡者先測是否推高下巴。", warranty: "IKEA 台灣官方退換與品質政策；枕芯耐用保固年限未標示。", tags: ["偏硬", "高枕", "網眼透氣", "台灣官方"],
     },
@@ -292,13 +292,13 @@
       id: "pillow-ikea-bruksvara-high", variantFamily: "ikea-bruksvara-high", brand: "IKEA", model: "205.603.64", name: "IKEA BRUKSVARA 聚酯纖維高枕 50x80 205.603.64", type: "fiber", typeSpec: "聚酯纖維完整成品枕", budget: "value", rank: 29, score: 74, price: 499,
       priceConfidence: "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
       priceNote: "2026-11-05 人工覆核：IKEA台灣原exact-SKU與尺寸主商品現價499元，線上購物明示有庫存；昨日折價未再現，不採選單其他尺寸加減價。運費依原頁另計。 不扣個人化折價券、點數、信用卡回饋或贈品價值。",
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/816/1181647_PE896725_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/bruksvara-art-20560364", buyLabel: "IKEA 台灣（205.603.64）",
+      image: "https://www.ikea.com/us/en/images/products/bruksvara__1181647_pe896725_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/bruksvara-art-20560364", buyLabel: "IKEA 台灣（205.603.64）",
       sleep: "高枕，側睡／仰睡", cover: "刷色微纖維表布，158 織", core: "聚酯纖維填充", height: "高枕／柔軟；公分高度查不到", size: "長 50 x 寬 80 cm", weight: "0.88 kg", thermal: "合成纖維透氣快乾，無涼感等級", origin: "產地與第三方認證查不到", care: "60°C 機洗並依洗標完全乾燥",
       description: "400 元內的大尺寸可洗高枕，核心賣點是易保養而不是長期定型。", pros: ["低價", "可 60°C 洗", "總重量明確"], cons: ["高度查不到", "纖維會逐漸壓縮", "無溫控功能"], bestFor: "租屋、備用房或需要經常清洗的成人。", recommendation: "適合低成本試高枕；需接受合成纖維蓬鬆度會隨時間變化。", warranty: "IKEA 台灣官方退換與品質政策；枕芯耐用保固年限未標示。", tags: ["入門", "高枕", "可機洗", "台灣官方"],
     },
     {
       id: "pillow-ikea-pilspinnare-low", variantFamily: "ikea-pilspinnare", brand: "IKEA", model: "905.871.38", name: "IKEA PILSPINNARE 羽絨羽毛低枕 50x80 905.871.38", type: "down", typeSpec: "鴨毛／鴨絨完整成品枕", budget: "value", rank: 30, score: 73, price: 549,
-      image: "https://www.ikea.com.tw/dairyfarm/tw/images/007/1300769_PE937182_S4.webp", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/pilspinnare-art-90587138", buyLabel: "IKEA 台灣（低枕 905.871.38）",
+      image: "https://www.ikea.com/us/en/images/products/pilspinnare__1300769_pe937182_s5.jpg?f=s", buyUrl: "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/pilspinnare-art-90587138", buyLabel: "IKEA 台灣（低枕 905.871.38）",
       sleep: "低枕，官方定位趴睡", cover: "252 織棉質表布", core: "鴨毛與鴨絨填充", height: "低枕／柔軟低支撐", size: "長 50 x 寬 80 cm", weight: "1.065 kg", thermal: "棉質透氣排濕", origin: "產地與第三方認證查不到", care: "60°C 機洗；低溫滾筒烘至羽絨羽毛完全乾燥",
       description: "PILSPINNARE 的低枕獨立 SKU，以趴睡頭頸對齊為主。", pros: ["低價天然填充", "趴睡版本明確", "可 60°C 洗"], cons: ["側睡支撐可能不足", "需烘乾設備", "天然填充可能有氣味"], bestFor: "明確習慣趴睡或偏好低柔枕的成人。", recommendation: "不要因與高枕版同圖而混買；購買網址與 SKU 已固定低枕。", warranty: "IKEA 台灣官方退換與品質政策；枕芯耐用保固年限未標示。", tags: ["趴睡推薦", "低枕", "羽絨羽毛", "台灣官方"],
     },
@@ -519,7 +519,7 @@
     "confidence": "2026-10-31 IKEA台灣官方exact306.299.33原頁現價2999元，線上27件庫存；不採搜尋快取32件或海外價格。",
     "note": "2026-10-31官方台灣原頁2999元，線上27件；庫存每30分鐘更新，運費另計。"
   },
-  "image": "https://www.ikea.com.tw/dairyfarm/tw/images/698/1469855_PE996695_S4.jpg",
+  "image": "https://www.ikea.com/us/en/images/products/fjallhavre__1469855_pe996695_s5.jpg?f=s",
   "buyUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/fjallhavre-art-30629933",
   "buyLabel": "IKEA 台灣（FJÄLLHAVRE 高枕306.299.33）",
   "installation": {
@@ -598,42 +598,77 @@
   // 2026-11-04 exact-SKU price and source-status updates.
   {
     const product = products.find(({ id }) => id === "pillow-tempur-millennium-small");
-    Object.assign(product.price, {
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 6880,
+        "converted": 6880,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "丹普台灣官方商城，Small 54 × 32 公分，貨號 0001209107。"
+      },
+      "buyLabel": "TEMPUR 台灣官方商城（SMALL）"
     });
-    product.buyLabel = "TEMPUR 台灣官方商城（SMALL）（來源待確認）";
   }
 
   {
     const product = products.find(({ id }) => id === "pillow-3m-anti-005");
-    Object.assign(product.price, {
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1599,
+        "converted": 1599,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "3M 官方商城加高支撐型，貨號 ANTI 005，單顆售價。"
+      },
+      "buyLabel": "3M 台灣官方商城（ANTI 005）"
     });
-    product.buyLabel = "3M 台灣官方商城（ANTI 005）（來源待確認）";
   }
 
   {
     const product = products.find(({ id }) => id === "pillow-3m-anti-004");
-    Object.assign(product.price, {
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1299,
+        "converted": 1299,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "3M 官方商城加高型，貨號 ANTI 004，單顆售價。"
+      },
+      "buyLabel": "3M 台灣官方商城（ANTI 004）"
     });
-    product.buyLabel = "3M 台灣官方商城（ANTI 004）（來源待確認）";
   }
 
   {
     const product = products.find(({ id }) => id === "pillow-3m-anti-003");
-    Object.assign(product.price, {
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1199,
+        "converted": 1199,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "3M 官方商城標準型，貨號 ANTI 003，單顆售價。"
+      },
+      "buyLabel": "3M 台灣官方商城（ANTI 003）"
     });
-    product.buyLabel = "3M 台灣官方商城（ANTI 003）（來源待確認）";
   }
 
   {
     const product = products.find(({ id }) => id === "pillow-tempur-symphony-smartcool-medium");
-    Object.assign(product.price, {
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 11920,
+        "converted": 11920,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "丹普台灣官方商城，SmartCool Medium 63 × 43 公分，貨號 0000555473。"
+      },
+      "buyLabel": "TEMPUR 台灣官方商城（SmartCool MEDIUM）"
     });
-    product.buyLabel = "TEMPUR 台灣官方商城（SmartCool MEDIUM）（來源待確認）";
   }
 
   {
@@ -1097,6 +1132,54 @@
         "note": "2026-12-13 宜得利 N HOTEL3 STD 米白色，貨號 7550721，單顆 494 元，未扣滿額折價券。"
       },
       "buyLabel": "NITORI 宜得利台灣（7550721）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-ikea-hirsstarr");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2299,
+        "converted": 2299,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "IKEA 台灣商品編號 403.347.99，線上有庫存。採一般售價 NT$2,299，未扣卡友折扣或個人優惠。"
+      },
+      "buyLabel": "IKEA 台灣（403.347.99）",
+      "image": "https://www.ikea.com/us/en/images/products/hirsstarr__0469919_pe612455_s5.jpg?f=s"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-ikea-rosenskarm");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 499,
+        "converted": 499,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "IKEA 台灣貨號 704.443.67 線上缺貨，保留先前參考價。實體分店的存貨及價格請另確認。"
+      },
+      "buyLabel": "IKEA 台灣（704.443.67）（線上缺貨）",
+      "image": "https://www.ikea.com/us/en/images/products/rosenskarm__0722542_pe733642_s5.jpg?f=s"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-ikea-kvarnven-stomach");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1799,
+        "converted": 1799,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "IKEA 台灣商品編號 805.132.18，線上有庫存。採一般售價 NT$1,799，未扣卡友折扣或個人優惠。"
+      },
+      "buyLabel": "IKEA 台灣（趴睡 805.132.18）",
+      "image": "https://www.ikea.com/us/en/images/products/kvarnven__1024077_pe833412_s5.jpg?f=s"
     });
   }
 

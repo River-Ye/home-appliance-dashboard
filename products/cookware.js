@@ -160,17 +160,17 @@
     "category": "cookware",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 759,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：BigGo DEAWN3-A900JOVE3: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DEAWN3-A900JOVE3/product?p=1；BigGo Buffalo 小牛石英陶瓷 26cm: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/Buffalo%20%E5%B0%8F%E7%89%9B%E7%9F%B3%E8%8B%B1%E9%99%B6%E7%93%B7%2026cm/product?p=1。"
+      "converted": 759,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAWN3-A900JOVE3",
+      "sourceTitle": "PChome 24h 購物｜Buffalo 小牛石英陶瓷 26cm 26 公分炒鍋",
+      "evidenceSnippet": "2026-12-14、2026-12-15 在 PChome DEAWN3-A900JOVE3 查得 Buffalo 小牛石英陶瓷 26cm（26 公分炒鍋）的「任選1件享95折」單件價為 NT$759，當時可加入購物車。同日通路 API 價格相符，可宅配，庫存均為 20 件。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1049,11 +1049,11 @@
       "amount": 1099,
       "converted": 1099,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 Yahoo購物中心同饗樂系列不沾鍋具4件組公開價NT$1,099，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心｜同型號新品",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Tefal%E6%B3%95%E5%9C%8B%E7%89%B9%E7%A6%8F-%E9%A5%97%E6%A8%82%E7%B3%BB%E5%88%97%E4%B8%8D%E6%B2%BE%E9%8D%8B%E5%85%B74%E4%BB%B6%E7%B5%84-28cm%E7%82%92%E9%8D%8B-16cm%E6%B9%AF%E9%8D%8B-16cm%E9%8D%8B%E8%93%8B-%E9%8D%8B%E9%8F%9F-10238240.html",
     "specs": [
       "鍋具：Tefal法國特福 饗樂系列不沾鍋具4件組",
@@ -1854,10 +1854,10 @@
     "name": "醇火系列不沾炒鍋",
     "price": {
       "currency": "TWD",
-      "amount": 1599,
-      "converted": 1599,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 PChome 同Espresso 34cm公開價NT$1,599，未另扣個人券、點數與信用卡回饋。",
+      "amount": 1439,
+      "converted": 1439,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同Espresso 34cm公開價NT$1,439，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEES01A900IQ6X3/000001_1764832269.jpg",
@@ -2560,12 +2560,13 @@
       "currency": "TWD",
       "amount": 899,
       "converted": 899,
-      "confidence": "IKEA 台灣官方 2026-07-30 exact-article 公開價；線上庫存 20",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "IKEA 台灣商品編號 605.801.00，線上有庫存。採一般售價 NT$899，未扣卡友折扣或個人優惠。",
+      "basis": "retailer_current"
     },
-    "image": "https://www.ikea.com.tw/dairyfarm/tw/images/573/1257342_PE925736_S4.jpg",
+    "image": "https://www.ikea.com/us/en/images/products/hemkomst__1257342_pe925736_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/cookware/pans/hemkomst-art-60580100",
-    "buyLabel": "IKEA 台灣官方（來源待確認）",
+    "buyLabel": "IKEA 台灣官方",
     "specs": [
       "尺寸：高 5 x 直徑 28 cm；含把手長 48 cm",
       "淨重 1.12 kg",

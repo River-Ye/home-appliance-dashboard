@@ -1064,15 +1064,15 @@
     "name": "11吋智能聲控 DC 3D 循環扇",
     "price": {
       "currency": "TWD",
-      "amount": 1890,
-      "converted": 1890,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 1889,
+      "converted": 1889,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "note": "Yahoo 購物中心自營，XYFXA1101CB 單件公開價 NT$1,889。滿 1 件享 95 折，活動至 2026-12-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE18A900K5EJK/000001_1782367256.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/TECO%E6%9D%B1%E5%85%83-11%E5%90%8B%E6%99%BA%E8%83%BD%E8%81%B2%E6%8E%A7DC%E9%A6%AC%E9%81%943D%E5%BE%AA%E7%92%B0%E6%89%87-XYFXA1101CB-12063164.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12051909",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "11 吋",
       "DC 馬達",
@@ -1092,7 +1092,7 @@
     "recommendation": "補充推薦：11吋智能聲控 DC 3D 循環扇 的優勢在聲控與 DC 規格完整，但仍建議把聲控實用性看使用習慣納入取捨。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。",
     "tags": [
       "DC",
       "聲控",
@@ -1654,7 +1654,7 @@
       "converted": 4580,
       "confidence": "Airmate 台灣官方 2026-07-16 UTC 商品頁公開現貨價"
     },
-    "image": "https://www.costco.com.tw/medias/sys_master/images/hda/ha7/14720657883166.jpg",
+    "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjI0MjMxL3Byb2R1Y3RzLzQwMjA0NTM4LzE2OTgxMjUxNDZfMmRmYWFmZTQ5ODQ3M2U2Yzk3YmUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=4b5c209c1e752cac",
     "buyUrl": "https://www.airmate.com.tw/products/fb2391dr",
     "buyLabel": "Airmate 台灣官方",
     "specs": [

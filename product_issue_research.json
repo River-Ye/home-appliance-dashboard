@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-16T00:00:00+08:00",
-    "total": 1316,
+    "checkedAt": "2026-12-17T00:00:00+08:00",
+    "total": 1318,
     "commonIssueProducts": 55,
-    "noCommonIssueProducts": 1261,
+    "noCommonIssueProducts": 1263,
     "pendingManualReview": 0,
     "commonIssues": 56,
     "searchUnavailable": 610,
@@ -66,7 +66,8 @@
       "2026-12-14 僅新增 3M FD-Y200L Plus、Logitech G304 X LIGHTSPEED 的獨立逐型號研究；既有1307筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "2026-12-15 僅新增 3M FD-Y180L Plus、Dyson AM15 的獨立逐型號研究；既有1309筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "2026-12-15 僅新增 Xiaomi BPLDS10DM、Xiaomi BPLDS11DM、LG AS301GW10 的獨立逐型號研究；既有1311筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
-      "2026-12-16 僅新增 ASUS RT-BE58 Go、TP-Link TL-WR3602BE 的獨立逐型號研究；既有1314筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+      "2026-12-16 僅新增 ASUS RT-BE58 Go、TP-Link TL-WR3602BE 的獨立逐型號研究；既有1314筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
+      "2026-12-17 僅新增 HITACHI RD-220HC、ASUS XG32UQDS 的獨立逐型號研究；既有1316筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
     ],
     "researchedThisRun": 2
   },
@@ -249278,6 +249279,817 @@
         }
       ],
       "reports": []
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-220hc",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-220HC",
+      "name": "11 公升熱管清淨型除濕機（金韻綠）",
+      "identity": {
+        "canonicalModel": "RD-220HC",
+        "lookupLabel": "HITACHI RD-220HC",
+        "aliases": [
+          "HITACHI RD-220HC",
+          "HITACHI日立 11公升清淨除濕機 RD-220HC"
+        ],
+        "evidenceUrl": "https://pxbox.es.pxmart.com.tw/product/715877"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:31:38.485Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:31:39.055Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:31:39.201Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-220HC\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-220HC%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:31:39.446Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 4,
+          "candidateUrls": [
+            "https://m.mobile01.com/topicdetail.php?f=731&t=7313642",
+            "https://www.mobile01.com/topicdetail.php?f=731&p=4&t=7304288",
+            "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7229107",
+            "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=7173470"
+          ],
+          "candidates": [
+            {
+              "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7313642",
+              "title": "乾衣救星 Hitachi RD-260VJ 變頻除濕機試用日記",
+              "snippet": "作者比較三代配件，提到 RD-220HC 的活性碳濾網改為選配。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&p=4&t=7304288",
+              "title": "日立真變頻高效除濕機體驗招募（第 4 頁）",
+              "snippet": "帳號提到家中的 RD-220HC 及 RD-300HC 使用正常。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7229107",
+              "title": "《請益》套房清淨除濕機（第 2 頁）",
+              "snippet": "回覆列出 RD-220HC 與威技不同機型的能效、保固及價差。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=7173470",
+              "title": "日立 HITACHI RD-300HC 清淨型除濕機實測",
+              "snippet": "文章實測 RD-300HC，規格比較表有 RD-220HC 欄位。"
+            }
+          ],
+          "inspectedAt": "2026-12-16T23:37:48.022Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。合併手機版與桌面版同一討論串，作者及型號以原頁為準。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.ptt.cc/bbs/E-appliance/M.1762802733.A.949.html"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.ptt.cc/bbs/E-appliance/M.1762802733.A.949.html",
+              "title": "[挑選] 清淨除濕機 or 空氣清淨機",
+              "snippet": "作者列 RD-220HC 為候選，說明房內十多年的舊日立除濕機噪音偏大。"
+            }
+          ],
+          "inspectedAt": "2026-12-16T23:37:48.022Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。合併手機版與桌面版同一討論串，作者及型號以原頁為準。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:37:48.022Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。合併手機版與桌面版同一討論串，作者及型號以原頁為準。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-220HC\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-220HC%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:37:48.022Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。合併手機版與桌面版同一討論串，作者及型號以原頁為準。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7313642",
+          "title": "乾衣救星 Hitachi RD-260VJ 變頻除濕機試用日記",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "九萬兆"
+          ],
+          "locator": "文章 93710649，缺點第 2、3 點",
+          "sourceExcerpt": "作者比較三代配件，提到 RD-220HC 的活性碳濾網改為選配。",
+          "specificReason": "試用機是 RD-260VJ，濕度顯示偏低也指該機，未把不同型號的故障移植到 RD-220HC。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-17",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "試用機是 RD-260VJ，濕度顯示偏低也指該機，未把不同型號的故障移植到 RD-220HC。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=4&t=7304288",
+          "title": "日立真變頻高效除濕機體驗招募（第 4 頁）",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "trewq1234"
+          ],
+          "locator": "文章 93608232，第 38 樓",
+          "sourceExcerpt": "帳號提到家中的 RD-220HC 及 RD-300HC 使用正常。",
+          "specificReason": "這是招募串的兩台機器正面心得，無特定故障，使用年數也不能作為發售證據。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-17",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "這是招募串的兩台機器正面心得，無特定故障，使用年數也不能作為發售證據。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7229107",
+          "title": "《請益》套房清淨除濕機（第 2 頁）",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "henry999"
+          ],
+          "locator": "文章 92847783，第 11 樓",
+          "sourceExcerpt": "回覆列出 RD-220HC 與威技不同機型的能效、保固及價差。",
+          "specificReason": "作者按規格比較購機成本與用電量，未回報自身使用此型號遇到故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-17",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "作者按規格比較購機成本與用電量，未回報自身使用此型號遇到故障。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=7173470",
+          "title": "日立 HITACHI RD-300HC 清淨型除濕機實測",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "JB.L"
+          ],
+          "locator": "文章 92188436，體驗總結下的四機規格表",
+          "sourceExcerpt": "文章實測 RD-300HC，規格比較表有 RD-220HC 欄位。",
+          "specificReason": "不同除濕容量的實測心得，RD-220HC 僅出現在同系列規格對照，非該機故障紀錄。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-17",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "不同除濕容量的實測心得，RD-220HC 僅出現在同系列規格對照，非該機故障紀錄。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1762802733.A.949.html",
+          "title": "[挑選] 清淨除濕機 or 空氣清淨機",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "simple75"
+          ],
+          "locator": "E-appliance，商品 1 及使用環境",
+          "sourceExcerpt": "作者列 RD-220HC 為候選，說明房內十多年的舊日立除濕機噪音偏大。",
+          "specificReason": "原文尚在挑選新機，噪音來自未指明型號的舊機，不能歸給清單中的候選商品。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-17",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "原文尚在挑選新機，噪音來自未指明型號的舊機，不能歸給清單中的候選商品。"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KEOFP",
+          "title": "HITACHI 日立 一級能效 11 公升清淨除濕機 RD-220HC",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [],
+          "locator": "商品評價，2026/11/25 及 2026/09/22",
+          "sourceExcerpt": "商品頁列兩則五星評價，僅有遮罩姓名、日期與星等。",
+          "specificReason": "兩筆評分皆未提供可辨識的故障敘述，不按星等或遮罩名稱推算回報人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-17",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "兩筆評分皆未提供可辨識的故障敘述，不按星等或遮罩名稱推算回報人數。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "dehumidifier-hitachi-rd-220hc",
+        "brand": "HITACHI",
+        "category": "dehumidifier",
+        "model": "RD-220HC",
+        "name": "11 公升熱管清淨型除濕機（金韻綠）",
+        "status": "completed",
+        "reviewedAt": "2026-12-17",
+        "reviewBatch": "dehumidifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "RD-220HC 的 Mobile01 原文涉及濾網配置、使用心得、選購及同系列比較。PTT 的舊機噪音敘述與本型號無關。PChome 兩則評分未附故障描述。",
+        "reviewerNote": "RD-220HC 僅同款的第一人稱故障敘述可計入。RD-260VJ 的濕度顯示及 RD-300HC 的測試均屬不同型號，未發現跨站六名獨立使用者反映相同故障。",
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7313642",
+            "title": "乾衣救星 Hitachi RD-260VJ 變頻除濕機試用日記",
+            "exactModel": false,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "九萬兆"
+            ],
+            "locator": "文章 93710649，缺點第 2、3 點",
+            "sourceExcerpt": "作者比較三代配件，提到 RD-220HC 的活性碳濾網改為選配。",
+            "specificReason": "試用機是 RD-260VJ，濕度顯示偏低也指該機，未把不同型號的故障移植到 RD-220HC。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-17",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=4&t=7304288",
+            "title": "日立真變頻高效除濕機體驗招募（第 4 頁）",
+            "exactModel": true,
+            "independentAuthors": 1,
+            "reviewedAuthors": [
+              "trewq1234"
+            ],
+            "locator": "文章 93608232，第 38 樓",
+            "sourceExcerpt": "帳號提到家中的 RD-220HC 及 RD-300HC 使用正常。",
+            "specificReason": "這是招募串的兩台機器正面心得，無特定故障，使用年數也不能作為發售證據。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-17",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7229107",
+            "title": "《請益》套房清淨除濕機（第 2 頁）",
+            "exactModel": true,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "henry999"
+            ],
+            "locator": "文章 92847783，第 11 樓",
+            "sourceExcerpt": "回覆列出 RD-220HC 與威技不同機型的能效、保固及價差。",
+            "specificReason": "作者按規格比較購機成本與用電量，未回報自身使用此型號遇到故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-17",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=7173470",
+            "title": "日立 HITACHI RD-300HC 清淨型除濕機實測",
+            "exactModel": false,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "JB.L"
+            ],
+            "locator": "文章 92188436，體驗總結下的四機規格表",
+            "sourceExcerpt": "文章實測 RD-300HC，規格比較表有 RD-220HC 欄位。",
+            "specificReason": "不同除濕容量的實測心得，RD-220HC 僅出現在同系列規格對照，非該機故障紀錄。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-17",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1762802733.A.949.html",
+            "title": "[挑選] 清淨除濕機 or 空氣清淨機",
+            "exactModel": true,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "simple75"
+            ],
+            "locator": "E-appliance，商品 1 及使用環境",
+            "sourceExcerpt": "作者列 RD-220HC 為候選，說明房內十多年的舊日立除濕機噪音偏大。",
+            "specificReason": "原文尚在挑選新機，噪音來自未指明型號的舊機，不能歸給清單中的候選商品。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-17",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome 24h",
+            "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KEOFP",
+            "title": "HITACHI 日立 一級能效 11 公升清淨除濕機 RD-220HC",
+            "exactModel": true,
+            "independentAuthors": 0,
+            "reviewedAuthors": [],
+            "locator": "商品評價，2026/11/25 及 2026/09/22",
+            "sourceExcerpt": "商品頁列兩則五星評價，僅有遮罩姓名、日期與星等。",
+            "specificReason": "兩筆評分皆未提供可辨識的故障敘述，不按星等或遮罩名稱推算回報人數。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-17",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome 24h"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RD-220HC\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-220HC%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RD-220HC\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-220HC%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7313642",
+            "title": "乾衣救星 Hitachi RD-260VJ 變頻除濕機試用日記"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=4&t=7304288",
+            "title": "日立真變頻高效除濕機體驗招募（第 4 頁）"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7229107",
+            "title": "《請益》套房清淨除濕機（第 2 頁）"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=7173470",
+            "title": "日立 HITACHI RD-300HC 清淨型除濕機實測"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1762802733.A.949.html",
+            "title": "[挑選] 清淨除濕機 or 空氣清淨機"
+          },
+          {
+            "platform": "PChome 24h",
+            "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KEOFP",
+            "title": "HITACHI 日立 一級能效 11 公升清淨除濕機 RD-220HC"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-17",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RD-220HC\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-220HC%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RD-220HC\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-220HC%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RD-220HC\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-220HC%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "monitor-asus-xg32uqds",
+      "brand": "ASUS",
+      "category": "monitor",
+      "model": "XG32UQDS",
+      "name": "ROG Strix OLED 31.5 吋 4K 180Hz QD-OLED 電競螢幕",
+      "identity": {
+        "canonicalModel": "XG32UQDS",
+        "lookupLabel": "ASUS XG32UQDS",
+        "aliases": [
+          "ASUS XG32UQDS",
+          "ASUS ROG Strix XG32UQDS 電競螢幕(32型/4K/180Hz/0.03ms/HDMI/DP/QD-OLED)"
+        ],
+        "evidenceUrl": "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-oled-xg32uqds/spec/"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:31:43.769Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:31:44.021Z",
+          "rawResultCount": 7,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:31:44.158Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"XG32UQDS\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22XG32UQDS%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:31:44.317Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"XG32UQDS\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22XG32UQDS%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:37:48.023Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。合併手機版與桌面版同一討論串，作者及型號以原頁為準。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"XG32UQDS\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22XG32UQDS%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:37:48.023Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。合併手機版與桌面版同一討論串，作者及型號以原頁為準。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"XG32UQDS\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22XG32UQDS%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-16T23:37:48.023Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。合併手機版與桌面版同一討論串，作者及型號以原頁為準。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"XG32UQDS\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22XG32UQDS%22",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.reddit.com/r/OLED_Gaming/comments/1vha22o/new_asus_monitors_leaked/"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.reddit.com/r/OLED_Gaming/comments/1vha22o/new_asus_monitors_leaked/",
+              "title": "new ASUS monitors leaked",
+              "snippet": "XG32UQDS 被列為 32 吋 UHD 180Hz QD-OLED，與多款未上市螢幕並列。"
+            }
+          ],
+          "inspectedAt": "2026-12-16T23:37:48.023Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。合併手機版與桌面版同一討論串，作者及型號以原頁為準。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1vha22o/new_asus_monitors_leaked/",
+          "title": "new ASUS monitors leaked",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "ParkGGoki"
+          ],
+          "locator": "r/OLED_Gaming，主文候選型號列表最後一項",
+          "sourceExcerpt": "XG32UQDS 被列為 32 吋 UHD 180Hz QD-OLED，與多款未上市螢幕並列。",
+          "specificReason": "作者分享型號與面板資訊，沒有敘述持有或使用這台螢幕後發生的故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-17",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "作者分享型號與面板資訊，沒有敘述持有或使用這台螢幕後發生的故障。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "monitor-asus-xg32uqds",
+        "brand": "ASUS",
+        "category": "monitor",
+        "model": "XG32UQDS",
+        "name": "ROG Strix OLED 31.5 吋 4K 180Hz QD-OLED 電競螢幕",
+        "status": "completed",
+        "reviewedAt": "2026-12-17",
+        "reviewBatch": "monitor",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "XG32UQDS 在 Reddit 的型號清單有列出尺寸、解析度及更新率。其餘查詢未見本機故障原文，排除 XG32UQWMS 與 XG32UCWG。",
+        "reviewerNote": "核對 XG32UQDS 的原始貼文，發表前的規格討論無法證明使用後出現問題。上市時間短，跨站可辨識的回報仍有限，不將其他 ASUS OLED 的 HDR 問題視為本機個案。",
+        "candidateReviews": [
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/OLED_Gaming/comments/1vha22o/new_asus_monitors_leaked/",
+            "title": "new ASUS monitors leaked",
+            "exactModel": true,
+            "independentAuthors": 0,
+            "reviewedAuthors": [
+              "ParkGGoki"
+            ],
+            "locator": "r/OLED_Gaming，主文候選型號列表最後一項",
+            "sourceExcerpt": "XG32UQDS 被列為 32 吋 UHD 180Hz QD-OLED，與多款未上市螢幕並列。",
+            "specificReason": "作者分享型號與面板資訊，沒有敘述持有或使用這台螢幕後發生的故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-17",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"XG32UQDS\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22XG32UQDS%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"XG32UQDS\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22XG32UQDS%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"XG32UQDS\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22XG32UQDS%22"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"XG32UQDS\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22XG32UQDS%22"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"XG32UQDS\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22XG32UQDS%22"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/OLED_Gaming/comments/1vha22o/new_asus_monitors_leaked/",
+            "title": "new ASUS monitors leaked"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-17",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"XG32UQDS\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22XG32UQDS%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"XG32UQDS\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22XG32UQDS%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"XG32UQDS\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22XG32UQDS%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"XG32UQDS\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22XG32UQDS%22"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"XG32UQDS\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22XG32UQDS%22"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"XG32UQDS\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22XG32UQDS%22"
+          }
+        ]
+      }
     }
   ]
 }

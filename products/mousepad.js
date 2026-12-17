@@ -2347,16 +2347,16 @@
       "amount": 399,
       "converted": 399,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 Chrome原頁核對所選版本新品公開售價；不扣會員、信用卡、點數或加購優惠。",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "IKEA 台灣商品編號 405.695.23，線上有庫存。採一般售價 NT$399，未扣卡友折扣或個人優惠。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊，無到府安裝；需確認桌面空間、滑鼠感測器及鼠腳相容性。"
     },
-    "image": "https://www.ikea.com.tw/dairyfarm/tw/images/982/1198278_PE904000_S4.webp",
+    "image": "https://www.ikea.com/us/en/images/products/blaskata__1198278_pe904000_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/en/products/children%27s-small-furniture-eat---study/children%27s-study-furniture---accessories/blaskata-art-40569523",
-    "buyLabel": "IKEA台灣官方商城（來源待確認）",
+    "buyLabel": "IKEA台灣官方商城",
     "specs": [
       "類型：布面長桌墊；BLÅSKATA 405.695.23，黑灰圖案",
       "表面材質：100%再生聚酯纖維",

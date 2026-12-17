@@ -669,15 +669,15 @@
     "name": "De'Longhi ECAM290.43.SB Magnifica Evo 全自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 23900,
-      "converted": 23900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 25900,
+      "converted": 25900,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 DeLonghi ECAM290.43.SB 同規格原購買頁公開價 TWD 23,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "note": "欣格家居 ECAM 290.43.SB 單機公開價，未計入會員優惠或另購配件。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900GX8R8/000007_1700470715.jpg",
-    "buyUrl": "https://www.idelonghi.com.tw/ja/products/ecam29043",
-    "buyLabel": "De'Longhi Taiwan 官方網站",
+    "buyUrl": "https://www.stilusa.com.tw/products/ecam29043",
+    "buyLabel": "欣格家居品牌官方網站",
     "specs": [
       "類型：全自動",
       "使用原料：咖啡豆；另設咖啡粉槽",
@@ -1525,10 +1525,10 @@
     "name": "啡行家半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 5990,
-      "converted": 5990,
-      "confidence": "2026-11-21 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "Yahoo 原商品主區賣場 11985428 已核對同型號／選定組合、可用購買按鈕與公開價 NT$5,990。未計入個人券、點數及信用卡回饋。",
+      "amount": 6490,
+      "converted": 6490,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 Yahoo購物中心同EM450.M公開價NT$6,490，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900J5HMT/000007_1755771859.jpg",

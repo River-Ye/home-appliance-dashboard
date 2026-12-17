@@ -735,10 +735,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900HK440/000001_1718174769.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 690,
-      "converted": 690,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 PChome 同Ice Force 15cm公開價NT$690，未另扣個人券、點數與信用卡回饋。",
+      "amount": 621,
+      "converted": 621,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同Ice Force 15cm公開價NT$621，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1248,10 +1248,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900IWZUQ/000001_1749456278.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1599,
-      "converted": 1599,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 PChome 同Ice Force 三件組公開價NT$1,599，未另扣個人券、點數與信用卡回饋。",
+      "amount": 1439,
+      "converted": 1439,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同Ice Force 三件組公開價NT$1,439，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2142,12 +2142,13 @@
       "currency": "TWD",
       "amount": 1499,
       "converted": 1499,
-      "confidence": "IKEA 台灣官方 2026-07-30 exact-article 公開價；線上庫存 4",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "IKEA 台灣商品編號 006.314.66，線上有庫存。採一般售價 NT$1,499，未扣卡友折扣或個人優惠。",
+      "basis": "retailer_current"
     },
-    "image": "https://www.ikea.com.tw/dairyfarm/tw/images/125/1512561_PE1010446_S4.jpg",
+    "image": "https://www.ikea.com/us/en/images/products/fjallroding__1512561_pe1010446_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/kitchen-tools/knives/fjallroding-art-00631466",
-    "buyLabel": "IKEA 台灣官方（來源待確認）",
+    "buyLabel": "IKEA 台灣官方",
     "specs": [
       "全長 36 cm；刀刃長 22 cm",
       "淨重 0.22 kg",

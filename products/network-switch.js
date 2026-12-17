@@ -529,9 +529,9 @@
       "currency": "TWD",
       "amount": 604,
       "converted": 604,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同GS-108B v5公開價NT$604，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-16T23:59:59+08:00。"
+      "note": "2026-12-17 PChome 同GS-108B v5公開價NT$604，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",

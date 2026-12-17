@@ -114,10 +114,10 @@
     "name": "BE5000 雙頻 Wi-Fi 7 真 Mesh 網狀路由器二入組",
     "price": {
       "currency": "TWD",
-      "amount": 5699,
-      "converted": 5699,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-02 PChome 同Deco BE25 2入公開價NT$5,699，未另扣個人券、點數與信用卡回饋。",
+      "amount": 5499,
+      "converted": 5499,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同Deco BE25 2入公開價NT$5,499，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1TA900I6ACS/000001_1771826403.jpg",
@@ -151,17 +151,17 @@
     ],
     "releaseDate": "2024-09",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 5299,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ TP-Link Deco BE25 2入: 樂天市場 - 米特3C數位 米特3C數位–TP-Link Deco BE25 BE5000 wifi7 雙頻 wifi分享器/2入 非採用通路或含排除條件；LBJ TP-Link Deco BE25 2入: 樂天市場 - 良興EcLife購物網 良興EcLife購物網 TP-LINK Deco BE25 (2入) BE5000 完整家庭 Mesh WiFi 7 系統 非採用通路或含排除條件；LBJ TP-Link Deco BE25 2入: 蝦皮商城 - 順發3C SUNFAR TP-LINK Deco BE25 2入組 雙頻 無線網路 wifi-7 MESH 路由器 分享器 非採用通路或含排除條件。"
+      "converted": 5299,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSBC1T-A900I6ACS",
+      "sourceTitle": "PChome 24h 購物｜TP-Link Deco BE25 2入 BE5000 兩入組",
+      "evidenceSnippet": "2026-11-30、2026-12-01 在 PChome DSBC1T-A900I6ACS 查得 TP-Link Deco BE25 2入（BE5000 兩入組）的單件公開價為 NT$5,299，當時可加入購物車。同日通路 API 價格相符，可宅配，庫存均為 1 件。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -901,8 +901,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6881,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "converted": 6889,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -983,8 +983,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5789,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "converted": 5796,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1102,8 +1102,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3606,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "converted": 3610,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1588,14 +1588,14 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4697,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
+      "converted": 4703,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-15 美國官網 U6+ 售完，預計 12 月 23 日補貨，實際交期仍待確認。 保留先前參考價 USD 142，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.ecomm.ui.com/products/6d5c6141-e2e9-416a-b789-53e59416bb1a/853bc73b-f65b-4e59-a171-75c9a4a4615e.png",
     "buyUrl": "https://store.ui.com/us/en/category/all-wifi/products/u6-plus",
-    "buyLabel": "UniFi 美國官方（缺貨／查看補貨時間）",
+    "buyLabel": "UniFi 美國官方",
     "specs": [
       "Wi-Fi 6",
       "4 spatial streams",
@@ -1694,8 +1694,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10156,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "converted": 10167,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1792,13 +1792,13 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-17 Yahoo購物中心同RT-BE82U公開價NT$4,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900IV4B6/000001_1783556530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心｜同型號新品",
     "specs": [
       "Wi-Fi 7",
       "BE6500 雙頻",
@@ -2368,11 +2368,11 @@
     "name": "BE3600 雙頻 Gigabit Wi-Fi 7 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 2299,
-      "converted": 2299,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 2099,
+      "converted": 2099,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同Archer BE220公開價NT$2,299，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-17 PChome 同Archer BE220公開價NT$2,099，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLVA900K13CR/000001_1779257487.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN09-A900IK1F1",
@@ -2568,13 +2568,13 @@
       "currency": "TWD",
       "amount": 1990,
       "converted": 1990,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 Yahoo購物中心同BE5公開價NT$1,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJDA900JJ4D4/000001_1765268990.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11911072",
-    "buyLabel": "Yahoo 自營｜BE5（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo 自營｜BE5",
     "specs": [
       "Wi-Fi 7",
       "BE5100 雙頻",
@@ -3341,13 +3341,13 @@
       "currency": "TWD",
       "amount": 7777,
       "converted": 7777,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 PChome 同Nighthawk RS300公開價NT$7,777，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-17 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJAA900IFBVA/000001_1780997121.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJA-A900IFBVA",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE9300 三頻",
@@ -3538,10 +3538,10 @@
     "name": "Wi-Fi 6E 三頻電競路由器",
     "price": {
       "currency": "TWD",
-      "amount": 7990,
-      "converted": 7990,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同RadiX AXE6600公開價NT$7,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 7490,
+      "converted": 7490,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 PChome 同RadiX AXE6600公開價NT$7,490，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFKSA900HEQVN/000001_1713512948.jpg",
@@ -3921,13 +3921,13 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 Yahoo購物中心同QHora-301W公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAG6JA900AUW3D/000001_1626400932.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11779542",
-    "buyLabel": "Yahoo 自營｜QHora-301W（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo 自營｜QHora-301W",
     "specs": [
       "Wi-Fi 6",
       "AX3600 雙頻",
@@ -4716,7 +4716,7 @@
       "note": "2026-12-13 PChome 同Archer BE550公開價NT$5,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
-    "image": "https://www.costco.com.tw/medias/sys_master/images/h31/h45/366793143058462.jpg",
+    "image": "https://img.pchome.com.tw/cs/items/DRAN5BA900H2KB5/000001_1770718275.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN5B-A900H2KB5",
     "buyLabel": "PChome 24h（Archer BE550台灣單機）",
     "specs": [
@@ -4804,13 +4804,13 @@
       "currency": "TWD",
       "amount": 27990,
       "converted": 27990,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-17 Yahoo購物中心同ROG Rapture GT-BE19000AI公開價NT$27,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/FF5DB299-9708-4259-ABF9-167FDC7166BD",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心｜同型號新品",
     "specs": [
       "Wi-Fi 7 / BE19000 三頻（2.4GHz 1376Mbps＋5GHz 5764Mbps＋6GHz 11529Mbps）",
       "運算：2.6GHz 四核心主處理器、4GB RAM／32GB Flash；獨立 AI 核心另有 4GB RAM／32GB Flash",
@@ -4848,17 +4848,17 @@
     ],
     "releaseDate": "2026-03-18",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 26591,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-05",
-      "note": "已查 Yahoo購物中心、momo、FindPrice 與 BigGo 的 ROG Rapture GT-BE19000AI exact-model 頁；只取得本輪 NT$26,871 至 NT$27,990 現價，沒有可重現的可信新品歷史曲線與最低點日期。FindPrice 的 NT$20,999 候選標題僅寫四頻 Rapture、未含 GT-BE19000AI，與本款三頻 exact model 不符，已排除。"
+      "converted": 26591,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
+      "sourceTitle": "Yahoo 購物中心｜ASUS ROG Rapture GT-BE19000AI 三頻 BE19000 AI 路由器",
+      "evidenceSnippet": "2026-12-13 在 Yahoo 自營賣場 12032656、商品 39714426 查得 ASUS ROG Rapture GT-BE19000AI（三頻 BE19000 AI 路由器）的「滿1件享95折」單件價為 NT$26,591，當時可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-17",
+      "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -5560,8 +5560,8 @@
       "amount": 4999,
       "converted": 4999,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-17 Yahoo購物中心同M95公開價NT$4,999，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -5569,7 +5569,7 @@
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/0ABC7069C0-SP-22643432.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/D-Link%E5%8F%8B%E8%A8%8A-M95-BE9500-Wi-Fi-7-MESH%E7%84%A1%E7%B7%9A%E8%B7%AF%E7%94%B1%E5%99%A8-12093613.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "Wi-Fi 7：BE9500三頻2.4/5/6GHz，支援320MHz與MLO",
       "Mesh：支援AQUILA PRO AI Mesh，另購相容設備可擴充；相容範圍依官方清單",

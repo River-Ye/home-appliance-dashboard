@@ -40,16 +40,16 @@
       "amount": 4290,
       "converted": 4290,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同ScreenBar Pro公開價NT$4,290，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營，ScreenBar Pro 單件公開價 NT$4,290。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "不涉及固定配線施工；自行安裝前須核對螢幕頂邊、夾具、曲率及額定USB供電，購買頁未列到府安裝服務。"
     },
     "image": "https://image.benq.com/is/image/benqco/screenbar-pro-black-01?$ResponsivePreset$&fmt=png-alpha",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABP4-A900HGJLQ",
-    "buyLabel": "PChome",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10991450",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "類型：桌機螢幕掛燈",
       "配光：ASYM-Light 非對稱前向桌面照明",
@@ -66,7 +66,7 @@
       "隨附配件：180cm USB 線、Webcam 配件；本次官網販售組合另贈原廠變壓器，活動品依下單頁確認"
     ],
     "voltage": "USB-C 5V DC／最大 1.7A，最大 8.5W；官方建議搭配 5V／3A 專屬變壓器；不可直接接市電，電源供應器須符合額定輸出。",
-    "warranty": "BenQ 台灣官方商城一年標準保固，憑發票與保卡認列；由台灣原廠依商品保固政策受理，延長保固另購。",
+    "warranty": "BenQ 台灣合法通路購買的螢幕掛燈，主機自購買日起保固一年。台灣本島保固期間可申請免費到府收件，請保留購買證明。",
     "releaseDate": "2024-03-25",
     "historicalLow": {
       "status": "not_found",
@@ -986,10 +986,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 1700,
-      "converted": 1700,
+      "amount": 1749,
+      "converted": 1749,
       "basis": "retailer_current",
-      "confidence": "國揚電腦 2026-08-31 Chrome原頁公開新品单件價；未使用會員、點數、信用卡或門市現金折扣。"
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "note": "國揚電腦主商品 66219 品笛 Pro PD052 單件公開價，未扣門市現金折扣。"
     },
     "installation": {
       "status": "not_stated",
@@ -1178,9 +1179,9 @@
     "price": {
       "currency": "USD",
       "amount": 103.99,
-      "converted": 3440,
+      "converted": 3444,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。同版本供貨待確認，保留先前參考價。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1275,9 +1276,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2315,
+      "converted": 2318,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-15 F51BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 69.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1372,9 +1373,9 @@
     "price": {
       "currency": "USD",
       "amount": 85.99,
-      "converted": 2845,
+      "converted": 2848,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-13 Quntis FR52GY 同規格原購買頁公開價 USD 85.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1469,9 +1470,9 @@
     "price": {
       "currency": "USD",
       "amount": 84.99,
-      "converted": 2812,
+      "converted": 2815,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-13 Quntis F45BK 同規格原購買頁公開價 USD 84.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1566,9 +1567,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2315,
+      "converted": 2318,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-13 Quntis I51GY 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1663,9 +1664,9 @@
     "price": {
       "currency": "USD",
       "amount": 63.99,
-      "converted": 2117,
+      "converted": 2119,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-15 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-15 G66BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 63.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1760,9 +1761,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2315,
+      "converted": 2318,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-13 Quntis I66BK 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1857,9 +1858,9 @@
     "price": {
       "currency": "USD",
       "amount": 89.99,
-      "converted": 2977,
+      "converted": 2980,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-15 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
       "note": "2026-12-13 Quntis IMS45BK 同規格原購買頁公開價 USD 89.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
