@@ -822,13 +822,13 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-17 賣場標示預購，預計出貨日 2026/12/20 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-18 賣場標示預購，預計出貨日 2026/12/21 至 2026/12/23。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15T1",
-    "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "電動升降",
       "146cm 級桌面",
@@ -2113,14 +2113,15 @@
     "name": "GET156E 140 x 70 公分電動升降桌",
     "price": {
       "currency": "TWD",
-      "amount": 5489,
-      "converted": 5489,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 4499,
+      "converted": 4499,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "好市多會員單件含運價 NT$4,499，已扣商品折扣 NT$1,200。未另扣聯名卡、黑鑽會員回饋或其他優惠。",
+      "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/h61/386020263100446.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "140 x 70 公分",
       "升降 73.5-117 公分",

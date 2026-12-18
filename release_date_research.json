@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-17T00:00:00+08:00",
-    "total": 1318,
+    "checkedAt": "2026-12-18T00:00:00+08:00",
+    "total": 1320,
     "researchedThisRun": 2,
-    "found": 385,
+    "found": 387,
     "missing": 933,
     "byConfidence": {
       "official": 192,
       "not_found": 930,
       "retailer_explicit": 27,
-      "credible_article": 53,
+      "credible_article": 55,
       "high": 89,
       "medium": 24,
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-17 僅新增 HITACHI RD-220HC、ASUS XG32UQDS 的獨立逐型號研究；既有1316筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-18 僅新增 HITACHI RD-260VJ、HITACHI RD-300VJ 的獨立逐型號研究；既有1318筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -40786,6 +40786,92 @@
       ],
       "query": "\"XG32UQDS\" 發售 上市 日期 台灣 2026 site:asus.com",
       "checkedAt": "2026-12-17",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-260vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-260VJ",
+      "name": "13 公升真變頻高效除濕機（琉金白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026",
+      "sourceUrl": "https://www.asianmaterials.net/news/news-detail-857.html",
+      "sourceTitle": "亞洲建材網｜日立真變頻高效除濕機新品上市 低溫除濕更省電",
+      "evidenceSnippet": "亞洲建材網報導 2026 年日立真變頻高效除濕機新品上市，兩款型號合寫為 RD-260/300VJ。Mobile01 實測前言明列 RD-260VJ 對應 13 公升。",
+      "confidence": "credible_article",
+      "sourceKind": "media_launch_announcement",
+      "reason": "兩篇當年度報導明確稱全新推出。只採上市年度，文章刊登日及贈品活動起日不作上市日。",
+      "auditQueries": [
+        "\"RD-260VJ\" 2026 新上市 13公升 真變頻 -site:pchome.com.tw -site:buy.yahoo.com -site:books.com.tw"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.hitachiaircon.com/tw/ranges/dehumidifier",
+          "title": "日立台灣除濕機系列",
+          "outcome": "網頁未顯示可查核的文字，無從確認首次銷售日期。"
+        },
+        {
+          "url": "https://www.asianmaterials.net/news/news-detail-857.html",
+          "title": "亞洲建材網｜日立真變頻高效除濕機新品上市",
+          "outcome": "明確報導兩款上市，搭配年度新品活動，未另列首賣日。"
+        },
+        {
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7306327",
+          "title": "Mobile01｜日立真變頻高效除濕機 RD-260VJ 實測",
+          "outcome": "導言明列近期推出的兩款完整型號，含 RD-260VJ。"
+        },
+        {
+          "url": "https://pxbox.es.pxmart.com.tw/product/988818",
+          "title": "全聯全電商｜日立 RD-260VJ 琉金白",
+          "outcome": "確認台灣電力、機身尺寸及三年保固，未見上市日。"
+        }
+      ],
+      "query": "\"RD-260VJ\" 2026 新上市 13公升 真變頻 -site:pchome.com.tw -site:buy.yahoo.com -site:books.com.tw",
+      "checkedAt": "2026-12-18",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-300vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-300VJ",
+      "name": "15 公升真變頻高效除濕機（琉金白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026",
+      "sourceUrl": "https://www.asianmaterials.net/news/news-detail-857.html",
+      "sourceTitle": "亞洲建材網｜日立真變頻高效除濕機新品上市 低溫除濕更省電",
+      "evidenceSnippet": "亞洲建材網報導 2026 年日立真變頻高效除濕機新品上市，兩款型號合寫為 RD-260/300VJ。Mobile01 實測前言明列 RD-300VJ 對應 15 公升。",
+      "confidence": "credible_article",
+      "sourceKind": "media_launch_announcement",
+      "reason": "兩篇當年度報導明確稱全新推出。只採上市年度，文章刊登日及贈品活動起日不作上市日。",
+      "auditQueries": [
+        "\"RD-300VJ\" 2026 全新 上市 真變頻 機種"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.hitachiaircon.com/tw/ranges/dehumidifier",
+          "title": "日立台灣除濕機系列",
+          "outcome": "網頁未顯示可查核的文字，無從確認首次銷售日期。"
+        },
+        {
+          "url": "https://www.asianmaterials.net/news/news-detail-857.html",
+          "title": "亞洲建材網｜日立真變頻高效除濕機新品上市",
+          "outcome": "明確報導兩款上市，搭配年度新品活動，未另列首賣日。"
+        },
+        {
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7306327",
+          "title": "Mobile01｜日立真變頻高效除濕機 RD-260VJ 實測",
+          "outcome": "導言明列近期推出的兩款完整型號，含 RD-300VJ。"
+        },
+        {
+          "url": "https://pxbox.es.pxmart.com.tw/product/1009418",
+          "title": "全聯全電商｜日立 RD-300VJ 琉金白",
+          "outcome": "確認台灣電力、機身尺寸及三年保固，未見上市日。"
+        }
+      ],
+      "query": "\"RD-300VJ\" 2026 全新 上市 真變頻 機種",
+      "checkedAt": "2026-12-18",
       "auditDisposition": "newly_researched"
     }
   ]

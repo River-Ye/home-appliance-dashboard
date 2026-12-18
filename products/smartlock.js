@@ -1660,9 +1660,9 @@
       "currency": "TWD",
       "amount": 10200,
       "converted": 10200,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同X9公開價NT$10,200，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。"
+      "note": "2026-12-18 PChome 同X9公開價NT$10,200，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JJ8LG/000001_1765347346.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JJ8LG",
@@ -2023,9 +2023,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40744,
+      "converted": 40704,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
       "note": "2026-12-13 Lockin V7 Max 同規格原購買頁公開價 HKD 9,638，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -2109,9 +2109,9 @@
       "currency": "TWD",
       "amount": 20825,
       "converted": 20825,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同SHP-P52公開價NT$20,825，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。"
+      "note": "2026-12-18 PChome 同SHP-P52公開價NT$20,825，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JXYBS/000001_1776909348.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JXYBS",
@@ -2796,15 +2796,15 @@
     "name": "MI-7150+ 四合一電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 19000,
-      "converted": 19000,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 17000,
+      "converted": 17000,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "原賣場主標與規格列 MDL-7150+，雖與 MI-7150+ 共用手冊，仍未確認為同一販售型號。保留先前參考價，下單前請核對完整型號及功能。"
+      "note": "愛購智能+ 黑色四合一新品（ML01-MI7150-10）NT$17,000，含基本安裝。確認門厚、門向與天地栓後再估算額外施工費。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IOJ43/000001_1766741547.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IOJ43",
-    "buyLabel": "PChome（版本待確認）",
+    "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjE3NDQ0L3Byb2R1Y3RzLzMzMzg4ODcyLzE2NDc2ODU2MDRfOTllODcyZmFmNDg5MTVkMmNjNDEuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=88dea1c38e5811dd",
+    "buyUrl": "https://www.lovebuyigo.com.tw/products/milre%E7%BE%8E%E6%A8%82-mi7150-b",
+    "buyLabel": "愛購智能+｜MI-7150+ 黑色",
     "specs": [
       "指紋/卡片/密碼/鑰匙",
       "含基本安裝",
@@ -2813,8 +2813,8 @@
     ],
     "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
     "pros": [
-      "Milre 通路能見度高",
-      "PChome 正常新品頁，價格與圖片可查核"
+      "四種開鎖方式，可選配藍牙模組",
+      "售價含基本安裝"
     ],
     "cons": [
       "安裝前需確認門型與加價項目",
@@ -2823,8 +2823,8 @@
     "bestFor": "想要 Milre 四合一完整功能的人。",
     "recommendation": "Milre 均衡款：比輔助鎖完整，但價格已接近更知名品牌中階款。",
     "score": 80,
-    "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
-    "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
+    "voltage": "8 顆 3 號 AA 鹼性電池，緊急時可外接 9V 電池",
+    "warranty": "愛購智能+ 列明自購買日起保固三年，請保留保固卡，電池漏液等人為損害除外。",
     "tags": [
       "Milre",
       "四合一",
@@ -2881,6 +2881,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "賣場建議門厚 30 至 120 mm，含基本安裝，額外材料及特殊施工費用另計。"
     }
   },
   {
@@ -3383,13 +3387,13 @@
       "currency": "TWD",
       "amount": 36800,
       "converted": 36800,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營，HIT-FY10-T 單件公開價 NT$36,800。未另扣個人券、點數或信用卡回饋。含基本安裝。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2QWO/000001_1782963114.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K2QWO",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12199403",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "300 萬畫素貓眼",
       "微光夜視",
@@ -3409,7 +3413,7 @@
     "recommendation": "HITACHI 影像旗艦：門外影像需求強時很適合，一般家庭可選 FV70-T。",
     "score": 84,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
-    "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
+    "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。",
     "tags": [
       "貓眼",
       "夜視",
@@ -3466,6 +3470,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝，門厚、門向、鎖體、天地栓及改孔加價請先確認。"
     }
   },
   {
@@ -4262,7 +4270,7 @@
       "currency": "TWD",
       "amount": 14900,
       "converted": 14900,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "note": "原賣場標題為 T12 七合一，與收錄的 T12 五合一規格不一致。保留先前參考價，下單前請核對完整型號及功能。"
     },
@@ -4360,8 +4368,8 @@
       "currency": "TWD",
       "amount": 19890,
       "converted": 19890,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同DJS-SK07公開價NT$19,890，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 PChome 同DJS-SK07公開價NT$19,890，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J5GYW/000001_1755762130.jpg",
@@ -5053,8 +5061,8 @@
       "amount": 24999,
       "converted": 24999,
       "basis": "retailer_current",
-      "confidence": "2026-10-23 台灣總代理立傑新品原頁及Shopify exact variant公開價；available=true",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "飛利浦台灣總代理立傑商城 DDL720-MVP-17HWS 星空灰 24,999 元，含到府安裝，贈品未折價。"
     },
     "installation": {
       "status": "included_basic",
@@ -5062,7 +5070,7 @@
     },
     "image": "https://www.ljtwm.com/wp-content/uploads/2025/12/DDL720-MVP-17HWS_KB_PUP-768x768.jpg",
     "buyUrl": "https://shop.ljtwm.com/products/philips-ddl720-mvp",
-    "buyLabel": "飛利浦台灣總代理立傑商城（來源待確認）",
+    "buyLabel": "飛利浦台灣總代理立傑商城",
     "specs": [
       "掌靜脈、指紋、密碼、卡片、臨時密碼、機械鑰匙六種室外解鎖",
       "可視貓眼、廣角夜視、4吋LCD；Wi-Fi／Home Access App",

@@ -4502,12 +4502,12 @@
     "name": "A.O. Smith CAHP-1.5DT-80 一體式空氣源熱泵熱水器",
     "price": {
       "currency": "TWD",
-      "amount": 134364,
-      "converted": 134364,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 151800,
+      "converted": 151800,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-14 A.O. Smith 台灣官網 CAHP-1.5DT-80 熱泵整機折後價 134,364 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。"
+      "note": "A.O. Smith 台灣官網 CAHP-1.5DT-80 熱泵整機售價 151,800 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。"
     },
     "installation": {
       "status": "excluded",
@@ -4545,17 +4545,17 @@
     "recommendation": "選購重點：以熱泵搬運熱能，長期用電效率通常優於純電熱；仍要由合格技師完成場勘與施工。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 131400,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已實際查核 BigGo 與 FindPrice exact-model 價格頁；未取得可公開重現的同型號可信新品歷史最低價。排除會員券、點數、信用卡回饋、二手、福利品、展示、拆封、整新品、配件價與僅單一組件價。"
+      "converted": 131400,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1251253008&cgp=138000",
+      "sourceTitle": "LBJ 比價撿便宜歷史價格｜momo A.O. Smith CAHP-1.5DT-80 一體式熱泵熱水器 80 加侖",
+      "evidenceSnippet": "LBJ 追蹤momo A.O. Smith CAHP-1.5DT-80 一體式熱泵熱水器 80 加侖（品號 5918907）。31 筆價格紀錄中的最低價為 NT$131,400，出現在 2026-11-02。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-18",
+      "note": "採 80 加侖單台整機，排除混列容量、組件及多台優惠。施工及吊運另詢。採可信通路公開新品歷史價格，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4617,12 +4617,12 @@
     "name": "A.O. Smith CAHP-1.5DT-120 一體式空氣源熱泵熱水器",
     "price": {
       "currency": "TWD",
-      "amount": 144364,
-      "converted": 144364,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 162800,
+      "converted": 162800,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-14 A.O. Smith 台灣官網 CAHP-1.5DT-120 熱泵整機折後價 144,364 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。"
+      "note": "A.O. Smith 台灣官網 CAHP-1.5DT-120 熱泵整機售價 162,800 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。"
     },
     "installation": {
       "status": "excluded",
@@ -4660,17 +4660,17 @@
     "recommendation": "選購重點：以熱泵搬運熱能，長期用電效率通常優於純電熱；仍要由合格技師完成場勘與施工。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 141040,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已實際查核 BigGo 與 FindPrice exact-model 價格頁；未取得可公開重現的同型號可信新品歷史最低價。排除會員券、點數、信用卡回饋、二手、福利品、展示、拆封、整新品、配件價與僅單一組件價。"
+      "converted": 141040,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1247723018&cgp=148000",
+      "sourceTitle": "LBJ 比價撿便宜歷史價格｜momo A.O. Smith CAHP-1.5DT-120 一體式熱泵熱水器 120 加侖",
+      "evidenceSnippet": "LBJ 追蹤momo A.O. Smith CAHP-1.5DT-120 一體式熱泵熱水器 120 加侖（品號 5915032）。32 筆價格紀錄中的最低價為 NT$141,040，出現在 2026-11-02。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-18",
+      "note": "採 120 加侖單台整機，排除混列容量、組件及多台優惠。施工及吊運另詢。採可信通路公開新品歷史價格，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

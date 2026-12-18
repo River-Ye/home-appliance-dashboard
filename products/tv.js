@@ -17,15 +17,15 @@
     "name": "65 型 OLED evo C5 4K 智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 51900,
-      "converted": 51900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 61843,
+      "converted": 61843,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同OLED65C5PTA公開價NT$51,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "Yahoo 購物中心自營，OLED65C5PTA 單件公開價 NT$61,843。滿 1 件享 87 折，活動至 2026-12-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。含標準安裝與舊機回收。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADYE1900JG394/000001_1762971547.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPADYE-A900JC4MY",
-    "buyLabel": "PChome",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11585980",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "尺寸：不含底座 寬 144.1 x 深 4.51 x 高 82.6 cm；含底座 寬 144.1 x 深 23 x 高 88 cm",
       "重量：不含底座 16.6 kg；含底座 18.5 kg",
@@ -105,6 +105,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "賣場報價含標準安裝及舊機回收。偏遠地區、樓層、特殊搬運或追加施工費用須另確認。贈送壁掛架，壁掛施工費另詢。"
     }
   },
   {
@@ -940,13 +944,13 @@
       "currency": "TWD",
       "amount": 81900,
       "converted": 81900,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "PChome 新商品編號 DPADO2-A900JT6X6 原頁明示「TV-65Z90BGT 65吋 4K OLED 智慧顯示器 原廠公司貨」，網路價 81900元，可加入購物車，API 庫存 1。原頁標示含基本安裝及舊機回收。",
+      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD09A900J9FAZ/000001_1761888394.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900JT6X6",
-    "buyLabel": "PChome 24h 購物",
+    "buyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
     "specs": [
       "尺寸：不含底座 寬 144.4 x 深 5.8 x 高 89.2 cm；含底座 寬 144.4 x 深 34.8 x 高 91.5 cm",
       "重量：不含底座 25.5 kg；含底座 30.5 kg",
@@ -1966,10 +1970,10 @@
     "name": "65型 4K QLED 120Hz Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 14312,
-      "converted": 14312,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同CQ-65QX250公開價NT$14,312，未另扣個人券、點數與信用卡回饋。",
+      "amount": 12880,
+      "converted": 12880,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 PChome 同CQ-65QX250公開價NT$12,880，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
@@ -2069,13 +2073,13 @@
       "currency": "TWD",
       "amount": 21500,
       "converted": 21500,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-17 賣場標示預購，預計出貨日 2026/12/20 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-18 賣場標示預購，預計出貨日 2026/12/21 至 2026/12/23。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD0WA900I9LNS/000001_1769648262.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900IFXK7",
-    "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "尺寸：不含底座 寬 144.53 x 深 9.17 x 高 83.19 cm；含底座 寬 144.53 x 深 30.09 x 高 89.47 cm",
       "重量：查不到",
@@ -3460,7 +3464,7 @@
     "cons": [
       "機身含底座 26.8 kg，搬運與壁掛應至少兩人並核對牆體承重",
       "壁掛架與特殊施工不在標準基本安裝範圍",
-      "本輪未找到可公開重現的可信同型號史低"
+      "尚未查到明確上市日期"
     ],
     "bestFor": "想在 65 吋級距比較 Mini LED、144Hz 遊戲與 Google TV，並重視台灣公司貨安裝售後的客廳使用者。",
     "recommendation": "Mini LED 品牌補足推薦：在 SHARP 既有色彩與日本品牌偏好之外，補上高刷新與雙手機投影協定的實質比較差異。",
@@ -3868,7 +3872,7 @@
     "cons": [
       "價格高於保留的 S90F 舊款",
       "OLED 長時間固定畫面仍需注意面板保護與使用習慣",
-      "本輪沒有可公開重現、帶日期且條件清楚的可信新品史低"
+      "尚未查到明確上市日期"
     ],
     "bestFor": "重視 OLED 黑位、最高 165Hz 遊戲、抗反光與智慧家庭整合的高階客廳。",
     "recommendation": "2026 OLED 遊戲補充推薦：S90H 的 165Hz、抗反光與新版 AI 平台具明確世代差異；預算優先者仍可比較保留的 S90F。",
@@ -4530,8 +4534,8 @@
     "amount": 47999,
     "converted": 47999,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-15 Costco好市多同75Z770ST公開單品價NT$47,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+    "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
   },
   "installation": {
     "status": "included_basic",
@@ -4539,7 +4543,7 @@
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hcb/h76/504582057230366.jpg",
   "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TOSHIBA-75-inch-4K-165Hz-QD-Mini-LED-VIDAA-Smart-Monitor-75Z770ST/p/162406",
-  "buyLabel": "Costco 好市多",
+  "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
   "specs": [
     "尺寸：不含底座 寬 166.8 x 深 7.4 x 高 97.4 cm；含底座 寬 166.8 x 深 35.9 x 高 100.4 cm",
     "重量：不含底座 29.5 kg；含底座 31 kg",
@@ -4915,8 +4919,8 @@
     "amount": 39999,
     "converted": 39999,
     "basis": "retailer_current",
-    "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-17 Costco好市多同65C7L公開單品價NT$39,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+    "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
   },
   "installation": {
     "status": "included_basic",
@@ -4924,7 +4928,7 @@
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hd1/hea/490097896554526.jpg",
   "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-C7L-Premium-SQD-Mini-LED-Smart-Monitor-without-Tuner-Box-65C7L/p/161712",
-  "buyLabel": "Costco 好市多",
+  "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
   "specs": [
     "尺寸：不含底座 寬 144.4 x 深 5.6 x 高 83.2 cm；含底座 寬 144.4 x 深 36.9 x 高 86.9 cm",
     "重量：官頁／Costco整機淨重 19.9 kg；台灣說明書整機淨重 21.1 kg",

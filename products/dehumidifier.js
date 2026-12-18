@@ -1190,11 +1190,11 @@
     "name": "18 公升一級能效 PuriCare 雙變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 18360,
-      "converted": 18360,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 19385,
+      "converted": 19385,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心自營，DD181MWE0 單件公開價 NT$18,360。未另扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-18 Yahoo購物中心同DD181MWE0公開價NT$19,385，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4NA900JCHFZ/000001_1783342859.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11955587",
@@ -1205,7 +1205,7 @@
       "一級能效",
       "PuriCare"
     ],
-    "description": "LG DD181MWE0 是 18 公升雙變頻除濕機，依 2026-07-17 Yahoo 公開活動價、官方發表資料與台灣通路規格整理。",
+    "description": "LG DD181MWE0 是 18 公升雙變頻除濕機，符合一級能效。高濕環境下全速運轉時，建議先評估臥室對噪音的要求。",
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -1483,11 +1483,11 @@
     "name": "6公升高效除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 4390,
-      "converted": 4390,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 3990,
+      "converted": 3990,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同DW-WL6NT-W公開價NT$4,390，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-18 PChome 同DW-WL6NT-W公開價NT$3,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ08A900IXL3K/000001_1753349026.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900IXL3K",
@@ -1679,11 +1679,11 @@
     "name": "12公升 PCI 自動除菌離子除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 7999,
-      "converted": 7999,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 8999,
+      "converted": 8999,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同DW-PT12HT-W公開價NT$7,999，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-18 PChome 同DW-PT12HT-W公開價NT$8,999，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ08A900JPCL1/000001_1770962000.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900JPCL1",
@@ -2499,10 +2499,10 @@
     "name": "乾淨方 Pro 雙氣流變頻美學 25L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 21900,
-      "converted": 21900,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 Yahoo購物中心同DW-UW25HT-W公開價NT$21,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 20805,
+      "converted": 20805,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營，DW-UW25HT-W 單件公開價 NT$20,805。滿 1 件享 95 折，活動至 2027-01-01T06:59:59+08:00。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -2510,8 +2510,8 @@
       "note": "Yahoo 自營原頁列宅配免運，未標到府安裝；水箱使用可自行就位於平坦乾燥處，連續排水需另備合適排水管並確認排水坡度與位置。"
     },
     "image": "https://tw.sharp/sites/default/files/2026-04/DW-UW25HT-W_1.png",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12103939",
-    "buyLabel": "Yahoo購物中心（自營）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12036014",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "除濕能力：25 L／日；官方標示適用約 31 坪",
       "雙變頻壓縮機與風扇；Plasmacluster PCI 25000 淨化離子",
@@ -2570,7 +2570,7 @@
     },
     "score": 91,
     "voltage": "110V／60Hz 台灣公司貨；額定消耗功率 340W",
-    "warranty": "SHARP 台灣公司貨；本體 3 年、壓縮機 5 年，DW-UW25HT-W 完成官方登錄後壓縮機可延長至 10 年，依活動條款",
+    "warranty": "Yahoo 自營賣場標示 1 年保固。SHARP 台灣公司貨本體 3 年、壓縮機 5 年，完成官方登錄後壓縮機可延長至 10 年。購買前請確認本件是否適用原廠及登錄延保條件。",
     "tags": [
       "25L",
       "雙變頻",
@@ -2690,11 +2690,11 @@
     "name": "乾淨方PRO+ 19L 雙氣流AIoT雙變頻除濕機（奶茶棕）",
     "price": {
       "currency": "TWD",
-      "amount": 19900,
-      "converted": 19900,
+      "amount": 18900,
+      "converted": 18900,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同DW-UX19HT-C公開價NT$19,900，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 PChome 同DW-UX19HT-C公開價NT$18,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -2727,7 +2727,7 @@
     "cons": [
       "18kg仍需注意樓層搬運，萬向輪不等於可自行搬上樓",
       "PCI脫臭不等同HEPA清淨，弱風分貝也不代表全速安靜",
-      "明確發售日及可靠歷史最低價尚未查得，新代長期負評樣本不足"
+      "尚未查到明確發售日，長期使用回報仍有限"
     ],
     "bestFor": "需要19L級除濕、衣物乾燥與遠端控濕的台灣住家；先按實際格局與濕氣負荷選容量。",
     "recommendation": "SHARP新世代參考；重視APP控濕可與UW舊款並列比較，先確認噪音、機身位置、排水路線及同容量價格，不只依官方坪數選購。",
@@ -3805,6 +3805,255 @@
         "targetHost": "reddit.com",
         "query": "site:reddit.com \"RD-220HC\" (problem OR issue OR defect OR failure)",
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-220HC%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "dehumidifier-hitachi-rd-260vj",
+  "brand": "HITACHI",
+  "category": "dehumidifier",
+  "model": "RD-260VJ",
+  "name": "13 公升真變頻高效除濕機（琉金白）",
+  "rank": 40,
+  "budget": "mid",
+  "score": 86,
+  "specs": [
+    "除濕能力：每日 13 公升，雙迴轉式變頻壓縮機",
+    "一級能效，能源因數值 3.15 L/kWh，額定年耗電量 93 度",
+    "自訂濕度 40% 至 70%，可接連續排水，定時 1 至 12 小時",
+    "凍結洗淨、Airion 淨氣離子、手機 App 遙控",
+    "快速乾衣、烘鞋暖衣套件、側拉式兩段水箱，約 3.2 或 4.1 公升",
+    "尺寸：寬 37.8 x 高 65 x 深 25.5 cm",
+    "重量：17 kg"
+  ],
+  "description": "機身深度 25.5 公分，水箱從側面拉出。平時可設定目標濕度，雨天則能把風導向曬衣架，或接上套件烘乾鞋子。",
+  "pros": [
+    "水箱設低水位時能少提約 0.9 公升的水",
+    "可用手機遙控，滿水時會停機並以聲光提醒"
+  ],
+  "cons": [
+    "側面需留取水箱的空間",
+    "HEPA 濾網屬選配，是否隨機贈送依通路活動而定"
+  ],
+  "bestFor": "臥室或室內曬衣區空間有限，希望晚上降低運轉聲、白天加快衣物乾燥的家庭。",
+  "recommendation": "先量水箱拉出方向的空間。有固定排水點可考慮連續排水，若經常一次晾多桶衣物，可再比較同尺寸的 RD-300VJ。",
+  "voltage": "台灣單相 110V／60Hz，額定除濕功率 172W。",
+  "warranty": "全聯全電商與 PChome 均列台灣三年保固，配件與耗材另計。",
+  "tags": [
+    "13L",
+    "變頻",
+    "凍結洗淨",
+    "連續排水",
+    "烘鞋"
+  ],
+  "installation": {
+    "status": "not_stated",
+    "note": "未標示安裝服務。使用連續排水前請核對排水管規格及排水路徑。"
+  },
+  "releaseDate": "2026",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 13367,
+    "converted": 13367,
+    "basis": "retailer_current",
+    "confidence": "2026-12-18 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 新品單機公開價，不扣貨物稅減徵、限用折價券、點數或贈品價值。以商品編號及主標題辨識容量。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ4KA900KHE6A/000001_1790929633.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KHE6A",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 12759,
+    "currency": "TWD",
+    "converted": 12759,
+    "sourceUrl": "https://price.shhwa.cc/product/momo/15738507",
+    "sourceTitle": "Lowcast｜momo 15738507 日立 RD-260VJ 琉金白 13 公升真變頻高效除濕機",
+    "evidenceSnippet": "Lowcast 追蹤 momo 15738507 同型號新品 50 天，12 月 13 日從 13,367 元降至 12,759 元，隔日回到 13,367 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-18",
+    "note": "momo 原頁本次回應 403，依 Lowcast 同型號公開歷史記錄。PChome DMBQ4K-A900KHE6A 的追蹤低點為 12,867 元。排除濾網、贈品折算與退稅金額。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-18",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-260VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-260VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-260VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-260VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "dehumidifier-hitachi-rd-300vj",
+  "brand": "HITACHI",
+  "category": "dehumidifier",
+  "model": "RD-300VJ",
+  "name": "15 公升真變頻高效除濕機（琉金白）",
+  "rank": 41,
+  "budget": "mid",
+  "score": 87,
+  "specs": [
+    "除濕能力：每日 15 公升，採真變頻控制",
+    "一級能效，能源因數值 3.15 L/kWh，額定年耗電量 107 度",
+    "凍結洗淨、Airion 淨氣離子、手機 App 遙控",
+    "快速乾衣、烘鞋暖衣套件、側拉式兩段水箱，約 3.2 或 4.1 公升",
+    "尺寸：寬 37.8 x 高 65 x 深 25.5 cm",
+    "重量：17 kg"
+  ],
+  "description": "比同系列 RD-260VJ 每日額定除濕量多 2 公升，兩者的外形尺寸、機身重量和水箱容量相同。適合室內晾衣量較大，又想控制機身占地的家庭。",
+  "pros": [
+    "與 13 公升款使用相同的擺放空間，額定除濕量較高",
+    "搭配烘鞋套件，雨季可處理鞋子與衣物"
+  ],
+  "cons": [
+    "雖然除濕量提高，高水位仍約 4.1 公升，潮濕時要留意倒水頻率",
+    "機身 17 公斤，搬上樓梯較費力"
+  ],
+  "bestFor": "常在室內晾曬整批衣物，想在有限的地面空間提高除濕量的家庭。",
+  "recommendation": "若只需維持小房間濕度，可先比較 13 公升款的售價與耗電量。選這台時別把每日 15 公升的除濕量當作水箱容量。",
+  "voltage": "台灣單相 110V／60Hz，額定除濕功率 198W。",
+  "warranty": "台灣通路明列原廠全機三年保固，實際範圍以原廠保證書為準。",
+  "tags": [
+    "15L",
+    "變頻",
+    "烘鞋",
+    "凍結洗淨",
+    "兩段水箱"
+  ],
+  "installation": {
+    "status": "not_stated",
+    "note": "通路未列到府安裝服務。預留水箱抽取及進出風空間。"
+  },
+  "releaseDate": "2026",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 14951,
+    "converted": 14951,
+    "basis": "retailer_current",
+    "confidence": "2026-12-18 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 新品單機公開價，不扣貨物稅減徵、限用折價券、點數或贈品價值。以商品編號及主標題辨識容量。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ4KA900KHE6L/000001_1790929442.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KHE6L",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 14271,
+    "currency": "TWD",
+    "converted": 14271,
+    "sourceUrl": "https://price.shhwa.cc/product/momo/15738509",
+    "sourceTitle": "Lowcast｜momo 15738509 日立 RD-300VJ 琉金白 15 公升真變頻高效除濕機",
+    "evidenceSnippet": "Lowcast 追蹤 momo 15738509 同型號新品 39 天，12 月 13 日從 14,951 元降至 14,271 元，隔日回到 14,951 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-18",
+    "note": "momo 原頁本次回應 403，依 Lowcast 同型號公開歷史記錄。PChome DMBQ4K-A900KHE6L 的追蹤低點為 14,451 元。排除濾網、贈品折算與退稅金額。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-18",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-300VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-300VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-300VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-300VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
   }

@@ -1634,11 +1634,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 2990,
-      "converted": 2990,
+      "amount": 2790,
+      "converted": 2790,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同920-011596／SKU 920-011596（石墨灰）主商品區公開NT$2,990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 MX Keys S 石墨灰 920-011596 主商品單件公開特價 2,790 元，未另扣會員優惠、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3226,11 +3226,11 @@
     "score": 89,
     "price": {
       "currency": "TWD",
-      "amount": 6609,
-      "converted": 6609,
+      "amount": 6724,
+      "converted": 6724,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 官方台灣地區所選 ANSI 深色塑膠外殼無旋鈕成品為預購，顯示 6,714 元，預計 12 月 16 日起出貨。 保留先前參考價 TWD 6,609，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "台灣地區官網 Wooting 80HE+ 成品選定 ANSI、Tikken Medium、深色塑膠外殼及無旋鈕，合計 NT$6,724。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3238,7 +3238,7 @@
     },
     "image": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/80HE-plus/prebuilt-images/80he-plus-prebuilt-ANSI-plastic-dark.webp",
     "buyUrl": "https://wooting.io/configurator/wooting-80he-plus?path=prebuilt&model=53821627760923&knob=none",
-    "buyLabel": "Wooting 官方海外商店（預購）",
+    "buyLabel": "Wooting 官方海外商店（台灣地區）",
     "specs": [
       "類型：完整成品霍爾磁軸鍵盤，WK5B-US1-TIK-BK2B；不是Module／裸殼",
       "配列：80% ANSI US、功能列與方向鍵、一般空白鍵，無旋鈕；分裂空白鍵僅Module另案",

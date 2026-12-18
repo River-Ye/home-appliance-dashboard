@@ -1208,12 +1208,12 @@
       "currency": "TWD",
       "amount": 13900,
       "converted": 13900,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-17 賣場標示預購，預計出貨日 2027/01/11 至 2027/01/13。保留先前參考價，實際售價及交期請向通路確認。"
+      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-18 賣場標示預購，預計出貨日 2027/01/12 至 2027/01/14。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JEEZE/000001_1776140283.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JEEZE",
-    "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "瞬熱式",
       "溫水洗淨",
@@ -1891,8 +1891,8 @@
     "price": {
       "currency": "USD",
       "amount": 479.99,
-      "converted": 15896,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
+      "converted": 15883,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Swash CL1700 同規格原購買頁公開價 USD 479.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1931,14 +1931,14 @@
       "status": "found",
       "amount": 383.99,
       "currency": "USD",
-      "converted": 12717,
+      "converted": 12706,
       "sourceUrl": "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/",
       "sourceTitle": "Brondell US：Swash CL1700 Advanced Bidet Seat",
       "evidenceSnippet": "Brondell US 官方 exact-model 頁於 2026-08-28 顯示 Swash CL1700 sale price US$383.99。",
       "sourceKind": "official_sale",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-16 USD/TWD 匯率換算。"
+      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-17 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",

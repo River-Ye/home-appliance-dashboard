@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17",
+  "checkedAt": "2026-12-18",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -107074,6 +107074,346 @@
           "platform": "Reddit",
           "url": "https://www.reddit.com/r/OLED_Gaming/comments/1vha22o/new_asus_monitors_leaked/",
           "title": "new ASUS monitors leaked"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-260vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-260VJ",
+      "name": "13 公升真變頻高效除濕機（琉金白）",
+      "status": "completed",
+      "reviewedAt": "2026-12-18",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "Mobile01 的 RD-260VJ 試用文有一名作者回報濕度讀值差異，納為未達門檻個案。其他試用心得、徵選報名及 PChome 商品評價未佐證相同問題。",
+      "reviewerNote": "比對九萬兆的 RD-260VJ 試用文和賣場評價，只有一人指出濕度顯示落差，兩支儀器也未見同條件校正。不能據此判成普遍故障或推及 RD-300VJ。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7313642",
+          "title": "乾衣救星 Hitachi RD-260VJ 真變頻除濕機試用日記",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "九萬兆"
+          ],
+          "locator": "文章 93710649，第四節末段濕度比對及結論",
+          "sourceExcerpt": "作者試用兩週後，機身顯示約 32%，另一支小米濕度計約 43.2%。",
+          "specificReason": "單一作者的讀值差異值得留意，但未見跨兩站共六名獨立使用者回報相同現象。文中另提電路板送修的是冷氣。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-18",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=7312294",
+          "title": "RD-260VJ 或許是解方，談過敏與濕度",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "taiwanhifi"
+          ],
+          "locator": "文章 93695245，舊機比較及使用感受",
+          "sourceExcerpt": "作者覺得舊除濕機容量小，新機除濕迅速，考慮接排水管。",
+          "specificReason": "被嫌容量太小的是家中十多年的舊機，這段未顯示新機故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-18",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7306327",
+          "title": "日立真變頻高效除濕機 RD-260VJ 實測",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Deelin"
+          ],
+          "locator": "文章 93628886，型號介紹及面板操作",
+          "sourceExcerpt": "介紹兩種容量，示範 RD-260VJ 的面板模式與濕度設定。",
+          "specificReason": "編輯實測介紹功能，沒有印證同款濕度偏低的狀況。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-18",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=7313889",
+          "title": "告別潮濕霉味，日立超變頻除濕機打造宅家舒適空間",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "dfr219"
+          ],
+          "locator": "文章 93713814，凍結洗淨與 HEPA 段落",
+          "sourceExcerpt": "試用一週，分享凍結洗淨操作與另加裝濾網的方式。",
+          "specificReason": "提及機內積垢是介紹清洗功能的背景，未稱本機已發生故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-18",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7313898",
+          "title": "RD-260VJ 讓我成為宅家舒適大師",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "reviewedAuthors": [
+            "shawn0731"
+          ],
+          "locator": "文章 93713869，滿水停機與電源線收納段落",
+          "sourceExcerpt": "作者說明滴水靜音、停電復歸和電線收納設計的使用感受。",
+          "specificReason": "描述的是運轉及收納的便利性，未回報失靈或濕度讀值異常。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-18",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7304288",
+          "title": "日立真變頻高效除濕機體驗招募",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Mobile01活動小組"
+          ],
+          "locator": "文章 93607299 及同串第 11、25、26 頁的報名回覆",
+          "sourceExcerpt": "主文列 13L RD-260VJ 與 15L RD-300VJ，徵求網友體驗。回覆提及舊機過度除濕、耗電或水箱小，描述期待試用的原因。",
+          "specificReason": "同串招募報名不重複計件。回覆所寫的舊機問題發生在試用前，沒有證據指出是受測的兩款新機。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-18",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KHE6A",
+          "title": "日立 RD-260VJ 商品評價",
+          "locator": "商品評價首屏，2026/11/29",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "俞**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "買家認為這台仍有輕微運轉聲，可接受。多次送修且噪音很大的是先前購入的他牌機。",
+          "specificReason": "未指稱日立這台故障。遮罩姓名不計作可識別的獨立回報人。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-18",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome 24h"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-260VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-260VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-260VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-260VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-260VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-260VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7313642",
+          "title": "乾衣救星 Hitachi RD-260VJ 真變頻除濕機試用日記"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=7312294",
+          "title": "RD-260VJ 或許是解方，談過敏與濕度"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7306327",
+          "title": "日立真變頻高效除濕機 RD-260VJ 實測"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=7313889",
+          "title": "告別潮濕霉味，日立超變頻除濕機打造宅家舒適空間"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7313898",
+          "title": "RD-260VJ 讓我成為宅家舒適大師"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7304288",
+          "title": "日立真變頻高效除濕機體驗招募"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KHE6A",
+          "title": "日立 RD-260VJ 商品評價"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-300vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-300VJ",
+      "name": "15 公升真變頻高效除濕機（琉金白）",
+      "status": "completed",
+      "reviewedAt": "2026-12-18",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "RD-300VJ 的招募串為預計試用而非故障記錄。賣場有人覺得水箱小，未找到多名可識別作者回報相同故障。",
+      "reviewerNote": "逐筆核對 RD-300VJ 機身及 15 公升規格，區分每天除濕能力與水箱容量，另排除同系列 13 公升機的面板濕度個案。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7304288",
+          "title": "日立真變頻高效除濕機體驗招募",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "Mobile01活動小組"
+          ],
+          "locator": "文章 93607299 及同串第 4、10、11、13、17、20、25、26 頁的報名回覆",
+          "sourceExcerpt": "主文列 13L RD-260VJ 與 15L RD-300VJ，徵求網友體驗。回覆提及舊機過度除濕、耗電或水箱小，描述期待試用的原因。",
+          "specificReason": "同串招募報名不重複計件。回覆所寫的舊機問題發生在試用前，沒有證據指出是受測的兩款新機。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-18",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KHE6L",
+          "title": "日立 RD-300VJ 商品評價",
+          "locator": "商品評價首屏，2026/12/17 及 2026/11/13",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "蔡**",
+            "許**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一則評價認為水箱不夠大，另一則則認為夠用。兩位均肯定除濕表現。",
+          "specificReason": "容量感受有差異，並未指稱實際容量不符規格或漏水。作者為遮罩姓名，不以星等推算回報人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-18",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome 24h"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-300VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-300VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-300VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-300VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-300VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-300VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7304288",
+          "title": "日立真變頻高效除濕機體驗招募"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KHE6L",
+          "title": "日立 RD-300VJ 商品評價"
         }
       ]
     }

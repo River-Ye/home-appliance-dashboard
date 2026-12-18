@@ -17,10 +17,11 @@
       "currency": "TWD",
       "amount": 799,
       "converted": 799,
-      "confidence": "PChome 2026-08-23 exact-model 公開價；有正值 Price.Low 時優先於 Price.P"
+      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEES01-A900ILXUX",
     "specs": [
       "鍋具：Tefal法國特福 Daisy系列28CM不沾小炒鍋(適用電磁爐)",
@@ -117,10 +118,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWN3A900JOVE3/000001_1783576740.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 799,
-      "converted": 799,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同小牛石英陶瓷 26cm公開價NT$799，未另扣個人券、點數與信用卡回饋。",
+      "amount": 759,
+      "converted": 759,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 PChome 同小牛石英陶瓷 26cm公開價NT$759，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -221,11 +222,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMWA900JMZB6/000001_1768290450.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1399,
-      "converted": 1399,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 1189,
+      "converted": 1189,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同KFM-030D-R 30cm公開價NT$1,399，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同KFM-030D-R 30cm公開價NT$1,189，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -428,11 +429,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWN3A900JSN52/000001_1772965996.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 2490,
-      "converted": 2490,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 2116,
+      "converted": 2116,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同Cianmic 28cm公開價NT$2,490，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同Cianmic 28cm公開價NT$2,116，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -470,17 +471,17 @@
     "category": "cookware",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1992,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Fissler Cianmic 28cm: 露天拍賣 - 宅配滿$490免運｜ PC24h購物 露天旗艦店 (71076個評價) 【PChome 24h購物】Fissler 瓷安系列 Cianmic 28cm不沾單柄炒鍋(含蓋)-柔桃色 非採用通路或含排除條件；BigGo DEAWN3-A900JSN52: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DEAWN3-A900JSN52/product?p=1；BigGo Fissler Cianmic 28cm: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/Fissler%20Cianmic%2028cm/product?p=1。"
+      "converted": 1992,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAWN3-A900JSN52",
+      "sourceTitle": "PChome 24h｜Fissler 瓷安系列 28CM 不沾炒鍋附玻璃蓋",
+      "evidenceSnippet": "PChome DEAWN3-A900JSN52 同一刊登於 2026-10-31 可下單，10/30 至 11/03 單件八折，網路價 NT$2,490 折後 NT$1,992。2026-11-17 同款為 NT$2,041。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-18",
+      "note": "採同一 PChome 品號、同尺寸附蓋新品的公開歷次價格，未計個人券、點數或信用卡回饋。其他通路未核實同配色，不合併計算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1046,11 +1047,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEDG3BA900GQDVZ/000001_1776769920.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1099,
-      "converted": 1099,
+      "amount": 990,
+      "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同饗樂系列不沾鍋具4件組公開價NT$1,099，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 Yahoo購物中心同饗樂系列不沾鍋具4件組公開價NT$990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -1355,11 +1356,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWGAA900B4V1I/000001_1670815636.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1490,
-      "converted": 1490,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 1341,
+      "converted": 1341,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同OG-42BK公開價NT$1,490，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同OG-42BK公開價NT$1,341，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1854,10 +1855,10 @@
     "name": "醇火系列不沾炒鍋",
     "price": {
       "currency": "TWD",
-      "amount": 1439,
-      "converted": 1439,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同Espresso 34cm公開價NT$1,439，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。",
+      "amount": 1599,
+      "converted": 1599,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 PChome 同Espresso 34cm公開價NT$1,599，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEES01A900IQ6X3/000001_1764832269.jpg",
@@ -2351,12 +2352,13 @@
       "currency": "TWD",
       "amount": 4399,
       "converted": 4399,
-      "confidence": "ZWILLING 台灣官方 2026-07-17 商品頁公開現貨價",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "ZWILLING 台灣官方商城 UNLOCK 1034435，16 與 20 公分可拆式湯鍋五件組 4,399 元，未扣紅利或贈品。",
+      "basis": "retailer_current"
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjI5NjAzL3Byb2R1Y3RzLzY2NzY4OTM5LzE3NzQyNDc2OTVfYzA5NWI2ZTE5OTlkMDRiOGI3ZTAuanBlZyJdLFsicCIsInRodW1iIiwiNjAweDYwMCJdXQ.jpeg?sha=9fa2e8a058d23cc1",
     "buyUrl": "https://www.zwilling.com.tw/products/1034435",
-    "buyLabel": "ZWILLING 台灣官方（來源待確認）",
+    "buyLabel": "ZWILLING 台灣官方",
     "specs": [
       "16cm / 1.5L 與 20cm / 3L 湯鍋",
       "5 件組：兩只湯鍋、可拆手柄與玻璃鍋蓋",

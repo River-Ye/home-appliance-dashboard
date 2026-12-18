@@ -988,22 +988,22 @@
     "name": "強清潔全能掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 12999,
-      "converted": 12999,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-16 查核時有短期折扣，活動期限為 2026-12-16T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
+      "amount": 13980,
+      "converted": 13980,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "myfone 網路門市 DEEBOT N50 全能基站版網路限定價 NT$13,980，未扣電信綁約、個人券、點數或刷卡優惠。",
       "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J0KF3/000001_1765762606.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11812772",
-    "buyLabel": "Yahoo 自營｜DEEBOT N50（當日價格／供貨待確認）",
+    "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_158/037/328/ECP0015803732804_1_20874187.jpg",
+    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203733101",
+    "buyLabel": "myfone 網路門市｜DEEBOT N50",
     "specs": [
       "20000Pa",
       "雙恆貼邊",
       "全能基站",
       "強清潔定位"
     ],
-    "description": "Ecovacs DEEBOT N50 是次旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "ECOVACS DEEBOT N50 提供 20,000 Pa 吸力、雙恆貼邊清掃與全能基站，適合重視牆邊清潔的家庭。",
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -1016,7 +1016,7 @@
     "recommendation": "ECOVACS 次旗艦/高 CP 補位：想要 OMNI 基站但預算不想上 X/T 旗艦線時可看。",
     "score": 87,
     "voltage": "110V 台灣通路",
-    "warranty": "Yahoo 自營此賣場列 1 年保固，範圍依原廠條款，請保留購買證明。",
+    "warranty": "myfone 商品規格未列保固年限，購買前請核對台灣保固及送修方式。",
     "tags": [
       "次旗艦",
       "CP 值",
@@ -1381,8 +1381,8 @@
     "price": {
       "currency": "EUR",
       "amount": 949,
-      "converted": 33805,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
+      "converted": 33576,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
       "note": "2026-12-13 德國官網已選黑色標準基站套裝，公開價 949 歐元，可加入購物車。未選配件組合。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1479,8 +1479,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18271,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
+      "converted": 18255,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
@@ -1958,11 +1958,11 @@
     "name": "12 合 1 自清潔 AI 掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 26747,
-      "converted": 26747,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 27912,
+      "converted": 27912,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同Omni S2公開價NT$26,747，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同Omni S2公開價NT$27,912，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900JOEN3/000001_1782120334.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900JOEN3",
@@ -1973,7 +1973,7 @@
       "自清潔",
       "全能機器人"
     ],
-    "description": "eufy Omni S2 是旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "eufy Omni S2 搭配 12 合 1 自清潔基站，適合想減少日常清洗工作、家裡也有空間擺放大型基站的人。",
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -2056,11 +2056,11 @@
     "name": "自清潔掃拖一體全能機器人",
     "price": {
       "currency": "TWD",
-      "amount": 12112,
-      "converted": 12112,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 11112,
+      "converted": 11112,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-14 PChome 同Omni E25公開價NT$12,112，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同Omni E25公開價NT$11,112，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900IUBA2/000001_1782120226.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900IUBA2",
@@ -2071,7 +2071,7 @@
       "零纏繞伸縮滾刷",
       "自清潔基站"
     ],
-    "description": "eufy Omni E25 是次旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "eufy Omni E25 搭配活水洗地、伸縮滾刷與自清潔基站，適合需要經常拖洗硬地板的家庭。",
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -2644,8 +2644,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18215,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
+      "converted": 18199,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2842,8 +2842,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13247,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
+      "converted": 13236,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",

@@ -434,11 +434,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR0NA900IH50L/000001_1782870878.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 30900,
-      "converted": 30900,
-      "confidence": "2026-10-29 原商品頁人工覆核同型號、同版本公開價與銷售狀態；優惠條件見註記。",
+      "amount": 26900,
+      "converted": 26900,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-04 PChome選定原SKU DMBR0N-A900IH50L-000本輪晚段重新請求，原主頁與exactID API一致公開價30900元、Qty=9，早段折扣已不重現；未扣券/點數/信用卡。"
+      "note": "2026-12-18 PChome 同SMS2ITI06X公開價NT$26,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -478,16 +478,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 30900,
+      "amount": 26900,
       "currency": "TWD",
-      "converted": 30900,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBR0N-A900IH50L",
-      "sourceTitle": "Lowcast 比價趨勢：PChome BOSCH 博世 12人份 獨立式洗碗機(SMS2ITI06X)",
-      "evidenceSnippet": "Lowcast 同刊登 DMBR0N-A900IH50L 逐日價格於 2026-11-14 收在 NT$30,900。同日 PChome 同 SKU 原商品公開價格相同，API Qty 9。",
-      "sourceKind": "price_history",
+      "converted": 26900,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR0N-A900IH50L",
+      "sourceTitle": "Bosch SMS2ITI06X 原商品頁",
+      "evidenceSnippet": "2026-12-18 原商品主標題：12人份 獨立式洗碗機(SMS2ITI06X)；PChome DMBR0N-A900IH50L 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 9；採公開價 NT$26,900。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-18",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1587,11 +1587,11 @@
     "name": "桌上型洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 11000,
-      "converted": 11000,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 9754,
+      "converted": 9754,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-14 PChome 同KDW-156W公開價NT$11,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同KDW-156W公開價NT$9,754，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR0PA900JBV02/000001_1762938951.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0P-A900JBV02",
@@ -3269,7 +3269,7 @@
     "cons": [
       "售價高，另有官方百貨通路活動價，須分別確認條件與安裝費",
       "51.7kg且門全開深115.5cm；需預留搬運、開門與水電空間",
-      "本型號沒有AirDry+自動開門；查無可靠上市日與歷史最低價"
+      "本型號沒有 AirDry+ 自動開門功能，尚未查到明確上市日期"
     ],
     "bestFor": "有60cm洗碗機空間，重視沸石乾燥、鍋具清潔與台灣原廠售後的家庭。",
     "recommendation": "高階獨立式比較款：增加沸石乾燥與蒸汽預洗選項；原有31款保留。購前請現場丈量開門空間，分開確認通路價格、交期及基本安裝範圍。",
@@ -3685,7 +3685,7 @@
     "cons": [
       "230V額定供電需先由授權技師確認住宅電路，不能接110V插座",
       "所選價格不含基本安裝2000元，櫃體及水電追加施工另計",
-      "自動開門需預留動線及檯面防潮；尚無可靠上市日與史低"
+      "自動開門需預留動線並做好檯面防潮，尚未查到明確上市日期"
     ],
     "bestFor": "已有可配置專用電源與給排水空間，想比較16人份自動開門洗碗機的家庭。",
     "recommendation": "16人份獨嵌比較款；將機價、基本安裝與現場水電櫥櫃費用一起估算，再由授權技師核對230V供電、門前淨空及防潮。",

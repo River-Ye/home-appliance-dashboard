@@ -1515,15 +1515,15 @@
     "name": "27 型 2K 180Hz QD-OLED Odyssey G5",
     "price": {
       "currency": "TWD",
-      "amount": 11900,
-      "converted": 11900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 9900,
+      "converted": 9900,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同S27FG502SC Odyssey OLED G5公開價NT$11,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "Yahoo 自營 S27FG502SC 27 吋 QHD OLED 單台 NT$9,900，已排除過期折扣、個人券、點數及刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABONA900JTSHY/000001_1773805820.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900JTSHY",
-    "buyLabel": "PChome",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12190292",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "27 吋",
       "2K/QHD",
@@ -1546,7 +1546,7 @@
     "recommendation": "三星 OLED 推薦：畫質取向比純規格 Hz 更吸引人。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 自營賣場標示原廠保固 3 年，範圍依原廠保固條款。",
     "tags": [
       "OLED",
       "Samsung",
@@ -1555,16 +1555,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 9405,
+      "amount": 9108,
       "currency": "TWD",
-      "converted": 9405,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABON-A900JTSHY",
-      "sourceTitle": "PChome 24h 購物：SAMSUNG S27FG502SC Odyssey OLED G5 電競螢幕(27型/2K/180Hz/0.03ms/QD-OLED/抗眩光真霧面螢幕)",
-      "evidenceSnippet": "PChome 24h 購物於 2026-11-04 顯示同型號可信新品公開價 NT$9,405，低於既有史低 NT$10,490。",
-      "sourceKind": "retailer_page",
+      "converted": 9108,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12338443",
+      "sourceTitle": "Yahoo 購物中心自營｜SAMSUNG 三星 S27FG502SC 27吋 Odyssey OLED G5 平面電競顯示器 G50SF",
+      "evidenceSnippet": "2026-12-18 上午 07:38，Yahoo 自營賣場 12338443 的 S27FG502SC 可下單，單件 NT$9,900 享 92 折，頁面及庫存報價均為 NT$9,108。",
       "confidence": "medium",
-      "checkedAt": "2026-11-04",
-      "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "sourceKind": "retailer_page",
+      "checkedAt": "2026-12-18",
+      "note": "單件公開折扣已於台灣時間 2026-12-18 上午 7:59:59 結束，僅作同型號新品史低紀錄。未扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4000,11 +4000,11 @@
     "name": "49 型 Odyssey OLED G9 Dual QHD 240Hz 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 36900,
-      "converted": 36900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 34800,
+      "converted": 34800,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同S49DG932SCXZW公開價NT$36,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同S49DG932SCXZW公開價NT$34,800，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900HZCPE/000001_1781766568.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900HZCPE",
@@ -4407,13 +4407,13 @@
       "currency": "TWD",
       "amount": 39888,
       "converted": 39888,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 賣場標示預購，最晚出貨日為 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-18 PChome 同U3425WE-5Y公開價NT$39,888，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOMA900HIJN3/000001_1716881117.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABOM-A900HIJN3",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "34 吋",
       "3440x1440 / 21:9",
@@ -7138,16 +7138,16 @@
     "amount": 33990,
     "converted": 33990,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-15 Sony 台灣官網 SDM-27Q102 公開限時優惠價 33,990 元，原價 37,990 元。主商品可加入購物車，未扣滿額禮或點數。"
+    "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+    "note": "硬派精璽 SDM-27Q102 27 吋 INZONE M10S II 單機促銷價 33,990 元，未扣加購折抵或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",
     "note": "通路未標示到府安裝，桌面組裝用隨附底座；若改用支架，核對 VESA 100×100 mm、面板約 4.2 kg 及線材空間。"
   },
   "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/primary-image_1200x1200?$primaryshotPreset$&fmt=png-alpha",
-  "buyUrl": "https://store.sony.com.tw/product/show/8a818bc39f35d242019f362d428300c5",
-  "buyLabel": "Sony Store 台灣官方購物網站",
+  "buyUrl": "https://www.inpad.com.tw/product.php?act=view&id=14337",
+  "buyLabel": "硬派精璽線上購物網",
   "specs": [
     "面板：27 吋級（實際對角 26.5 吋）16:9 串聯式 OLED，2560×1440，抗眩光鍍膜",
     "更新率：DisplayPort 可達 QHD 540Hz，切至 HD 最高 720Hz；HDMI 官方列最高 480Hz",

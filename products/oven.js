@@ -421,8 +421,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16558,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
+      "converted": 16543,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Breville Joule Oven Air Fryer Pro 同規格原購買頁公開價 USD 499.95，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2333,8 +2333,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14903,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
+      "converted": 14890,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 449.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2439,11 +2439,11 @@
     "name": "Combi 14 合 1 多功能氣炸蒸烤箱",
     "price": {
       "currency": "TWD",
-      "amount": 9900,
-      "converted": 9900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 10900,
+      "converted": 10900,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 NINJA SFP701TW 同規格原購買頁公開價 TWD 9,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "note": "SharkNinja 台灣官方 SFP701TW 12.5L 單機價 10,900 元，未扣訂閱券。"
     },
     "image": "https://sharkninja.tw/cdn/shop/files/1_814ff1dc-2e54-41b6-84b8-bf2af373ecac.jpg?v=1769416258",
     "buyUrl": "https://sharkninja.tw/products/combi-sfp701tw",
@@ -2483,17 +2483,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 8818,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-06",
-      "note": "已查 SharkNinja 台灣官方、momo、錦達數位、怡眾、BigGo 與 FindPrice exact-model 頁；NT$9,900 是本輪公開促銷現價，但沒有可重現的歷史價格曲線或明確最低點日期，因此不直接視為史低。"
+      "converted": 8818,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1265497885&cgp=9900",
+      "sourceTitle": "LBJ 比價撿便宜歷史價格｜momo 店+ 錦達數位家電 Ninja Combi SFP701TW 14 合 1 氣炸蒸烤箱",
+      "evidenceSnippet": "LBJ 追蹤momo 店+ 錦達數位家電 Ninja Combi SFP701TW 14 合 1 氣炸蒸烤箱（品號 TP00049050000119）。17 筆價格紀錄中的最低價為 NT$8,818，出現在 2026-06-16、2026-06-18。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-18",
+      "note": "僅採台灣 SFP701TW，賣場列一年保固。排除 SFP700TW、海外版本與配件。採可信通路公開新品歷史價格，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

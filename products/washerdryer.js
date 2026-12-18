@@ -545,11 +545,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/50A8962C97-SP-12443254.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 43292,
-      "converted": 43292,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 43433,
+      "converted": 43433,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心自營，NA-V170MDH-W 單件公開價 NT$43,292。滿 1 件享 87 折，活動至 2026-12-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。含標準安裝與舊機回收。"
+      "note": "2026-12-18 Yahoo購物中心同NA-V170MDH-W公開價NT$43,433，未另扣個人券、點數與信用卡回饋。公開活動至2028-12-31T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（自營）",
@@ -655,11 +655,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/88F364AB6B-SP-11096810.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 27812,
-      "converted": 27812,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 27112,
+      "converted": 27112,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 PChome 同WD-S13VDW公開價NT$27,812，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同WD-S13VDW公開價NT$27,112，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -672,7 +672,7 @@
       "蒸氣/除菌：有標示",
       "自動投入：依商品頁標示",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
+      "比價以同型號洗脫烘主機為準，排除福利品、展示機、底座與配件。"
     ],
     "description": "聚焦洗衣與烘乾整合機，依洗/乾容量、熱泵或冷凝方式、洗程時間、空間節省、價格與售後排序。",
     "pros": [
@@ -701,15 +701,15 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 27812,
+      "amount": 27112,
       "currency": "TWD",
-      "converted": 27812,
+      "converted": 27112,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900EP6CY",
       "sourceTitle": "LG WD-S13VDW 原商品頁",
-      "evidenceSnippet": "2026-12-17 原商品主標題：13公斤WiFi蒸洗脫烘變頻滾筒洗衣機(WD-S13VDW)(冰磁白)；PChome DPAI1L-A900EP6CY 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 15；採公開價 NT$27,812。 低於原有同款紀錄。",
+      "evidenceSnippet": "2026-12-18 原商品主標題：13公斤WiFi蒸洗脫烘變頻滾筒洗衣機(WD-S13VDW)(冰磁白)；PChome DPAI1L-A900EP6CY 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 15；採公開價 NT$27,112。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
@@ -973,10 +973,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/953C366DCA-SP-17994282.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 46900,
-      "converted": 46900,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同WD-S18NDB公開價NT$46,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 46112,
+      "converted": 46112,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 PChome 同WD-S18NDB公開價NT$46,112，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1292,9 +1292,9 @@
       "currency": "TWD",
       "amount": 21912,
       "converted": 21912,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T08:59:59+08:00。"
+      "note": "2026-12-18 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T08:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -2335,10 +2335,10 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900KAQP8/000007_1794412889.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 82900,
-      "converted": 82900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同WD-S1818PB公開價NT$82,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 79112,
+      "converted": 79112,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 PChome 同WD-S1818PB公開價NT$79,112，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2660,8 +2660,8 @@
       "currency": "TWD",
       "amount": 39512,
       "converted": 39512,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同NA-SD10TB公開價NT$39,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T08:59:59+08:00。",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 PChome 同NA-SD10TB公開價NT$39,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",

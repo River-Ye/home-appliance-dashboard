@@ -19,13 +19,13 @@
       "currency": "TWD",
       "amount": 21900,
       "converted": 21900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Dyson V12 Detect Slim Fluffy SV46 同規格原購買頁公開價 TWD 21,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
+      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "原商品頁已失效，暫留先前參考價。其他銀黃版缺少軟質刷及延長軟管，購買前請確認 SV46 版本和配件。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900JVQDR/000001_1775552057.jpg",
     "buyUrl": "https://www.jarvis.com.tw/appliances/dyson/dyson-v12-detect-slim-fluffy-sv46/",
-    "buyLabel": "Jarvis 家電購物",
+    "buyLabel": "Jarvis 家電購物（原頁失效）",
     "specs": [
       "輕量無線",
       "雷射顯塵",
@@ -800,11 +800,11 @@
     "name": "V8 Focus Mattress origin 強勁無線除塵螨機",
     "price": {
       "currency": "TWD",
-      "amount": 6990,
-      "converted": 6990,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 6999,
+      "converted": 6999,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同V8 Focus Mattress HH15公開價NT$6,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同V8 Focus Mattress HH15公開價NT$6,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX00A900HC5BZ/000001_1780458569.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900HC5BZ",
@@ -815,7 +815,7 @@
       "床墊清潔",
       "HH15"
     ],
-    "description": "Dyson V8 Focus Mattress HH15 是吸塵器類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "Dyson V8 Focus Mattress HH15 是手持無線吸塵器，適合清潔床墊與寢具。",
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -2265,8 +2265,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26494,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
+      "converted": 26471,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2307,14 +2307,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22520,
+      "converted": 22501,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-16 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-17 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2775,13 +2775,13 @@
       "currency": "TWD",
       "amount": 12499,
       "converted": 12499,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-18 Costco好市多同WD5M14A公開單品價NT$12,499（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/Roborock_F25_ACE_Pro_ID.png?v=1766373303&width=600",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/Roborock-Floor-Scrubber-F25-ACE-Pro-WD5M14A/p/163011",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "installation": {
       "status": "not_stated",
       "note": "Costco所選頁明示含運、廠商原箱配送且不送離島，未列到府安裝；需自行依原廠說明放置充電座、注水並清潔污水箱。"

@@ -801,13 +801,13 @@
       "currency": "TWD",
       "amount": 13410,
       "converted": 13410,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-17 賣場標示預購，預計出貨日 2026/12/19 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-18 賣場標示預購，預計出貨日 2026/12/20 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
-    "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "電競椅",
       "高背",
@@ -1088,13 +1088,13 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-17 賣場標示預購，預計出貨日 2026/12/28 至 2026/12/30。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-18 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ0A-A900IGLW6",
-    "buyLabel": "PChome（當日價格／供貨待確認）（當日價格／供貨待確認）",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "人體工學",
       "透氣網椅",
@@ -1285,9 +1285,9 @@
       "currency": "TWD",
       "amount": 3299,
       "converted": 3299,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同OC2公開價NT$3,299，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。"
+      "note": "2026-12-18 PChome 同OC2公開價NT$3,299，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEBHA6A9007ZPEF/000001_1768553712.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEBHA6-A9007ZPEF",
@@ -1382,11 +1382,11 @@
     "name": "TITAN PRO V2 電競椅",
     "price": {
       "currency": "TWD",
-      "amount": 13430,
-      "converted": 13430,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 13990,
+      "converted": 13990,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同TITAN PRO V2公開價NT$13,430，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。"
+      "note": "2026-12-18 PChome 同TITAN PRO V2公開價NT$13,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ6ZA900JIKKR/000001_1782824760.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ6Z-A900JIKKR",
@@ -2467,11 +2467,11 @@
     "name": "STRYDER 高椅背可上掀扶手人體工學椅",
     "price": {
       "currency": "TWD",
-      "amount": 6710,
-      "converted": 6710,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 6990,
+      "converted": 6990,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同CGR-STD-BLB公開價NT$6,710，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。"
+      "note": "2026-12-18 PChome 同CGR-STD-BLB公開價NT$6,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900JCVY5/000001_1785087796.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ0A-A900JCVY5",
@@ -3077,8 +3077,8 @@
       "amount": 16461,
       "converted": 16461,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 PChome 同Soma Chroma公開價NT$16,461，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "installation": {
       "status": "excluded",
@@ -3086,7 +3086,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBT0KA900KA99K/000001_1785405854.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBT0K-A900KA99K",
-    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "類型：完整 RGB 電競椅，黑色 RZ38-04260100-R3CA",
       "椅面：布料與雙密度冷固化泡棉坐墊，鋼製骨架及五星底座",

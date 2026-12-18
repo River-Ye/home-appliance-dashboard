@@ -669,11 +669,11 @@
     "name": "De'Longhi ECAM290.43.SB Magnifica Evo 全自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 25900,
-      "converted": 25900,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 23900,
+      "converted": 23900,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "欣格家居 ECAM 290.43.SB 單機公開價，未計入會員優惠或另購配件。"
+      "note": "欣格家居 ECAM 290.43.SB，商品編號 ECAM29043SB，單機公開價 23,900 元。12/1 至 12/31 現折不重複扣除，配件另計。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900GX8R8/000007_1700470715.jpg",
     "buyUrl": "https://www.stilusa.com.tw/products/ecam29043",

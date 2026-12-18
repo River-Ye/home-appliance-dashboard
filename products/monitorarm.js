@@ -1422,11 +1422,11 @@
     "name": "17-32 吋 2-9KG 人體工學螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 849,
-      "converted": 849,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 712,
+      "converted": 712,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-14 Yahoo購物中心同D5S公開價NT$849，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 Yahoo購物中心同D5S公開價NT$712，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGQ5A900JUC1W/000001_1774344481.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%A8%82%E6%AD%8CLoctek-%E4%BA%BA%E9%AB%94%E5%B7%A5%E5%AD%B8-%E8%9E%A2%E5%B9%95%E6%94%AF%E6%9E%B6D5S-12033991.html",
@@ -1461,17 +1461,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 680,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Loctek D5S: Yahoo購物中心 樂歌Loctek 人體工學 螢幕支架D5S 型號/規格不相符；LBJ Loctek D5S: Momo富邦購物 【Loctek 樂歌】人體工學 螢幕支架D5S 型號/規格不相符；LBJ Loctek D5S: Yahoo購物中心 樂歌Loctek 人體工學 螢幕支架D5S USB升級版 型號/規格不相符。"
+      "converted": 680,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1272935967&cgp=849",
+      "sourceTitle": "LBJ 比價撿便宜歷史價格｜Yahoo 購物中心 樂歌 Loctek D5S 螢幕支架標準版",
+      "evidenceSnippet": "LBJ 追蹤Yahoo 購物中心 樂歌 Loctek D5S 螢幕支架標準版（品號 12033991）。40 筆價格紀錄中的最低價為 NT$680，出現在 2026-11-16。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-18",
+      "note": "僅採 17–32 吋標準單臂款，排除 D5S-USB 升級版、混合版本與拍賣賣場。採可信通路公開新品歷史價格，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2159,14 +2159,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11991,
+      "converted": 11911,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-16 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-17 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -315,9 +315,9 @@
       "currency": "TWD",
       "amount": 19314,
       "converted": 19314,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 自營單件公開價 NT$19,314。單件活動至 2026-12-17T19:58:59+08:00。未扣會員點數、個人券或刷卡回饋。"
+      "note": "2026-12-18 Yahoo購物中心同HT-A7100公開價NT$19,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T19:58:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
@@ -355,16 +355,16 @@
     "releaseDate": "2026-05-19",
     "historicalLow": {
       "status": "found",
-      "amount": 19260,
+      "amount": 18297,
       "currency": "TWD",
-      "converted": 19260,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAAN8-A900K0Y8L",
-      "sourceTitle": "PChome 24h 購物：Sony BRAVIA Theatre Bar7 單件式環繞家庭劇院 HT-A7100",
-      "evidenceSnippet": "PChome 24h 購物於 2026-10-30 顯示同型號可信新品公開價 NT$19,260，低於既有史低 NT$20,610。",
-      "sourceKind": "retailer_page",
+      "converted": 18297,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
+      "sourceTitle": "Yahoo 購物中心自營｜SONY索尼 HT-A7100 9單體環繞天空聲霸 BRAVIA Theatre Bar 7",
+      "evidenceSnippet": "2026-12-18 上午 07:40，Yahoo 自營賣場 12097565 的 HT-A7100 可下單，單件 NT$20,330 享 9 折，頁面及庫存報價均為 NT$18,297。",
       "confidence": "medium",
-      "checkedAt": "2026-10-30",
-      "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "sourceKind": "retailer_page",
+      "checkedAt": "2026-12-18",
+      "note": "單件公開折扣已於台灣時間 2026-12-18 上午 7:59:59 結束，僅作同型號新品史低紀錄。未扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1115,8 +1115,8 @@
       "currency": "TWD",
       "amount": 9491,
       "converted": 9491,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營單件公開價 NT$9,491。單件活動至 2026-12-17T19:58:59+08:00。未扣會員點數、個人券或刷卡回饋。",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 Yahoo購物中心同HT-S40R公開價NT$9,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T19:58:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
@@ -1612,9 +1612,9 @@
       "currency": "TWD",
       "amount": 25180,
       "converted": 25180,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 自營單件公開價 NT$25,180。單件活動至 2026-12-17T19:58:59+08:00。未扣會員點數、個人券或刷卡回饋。"
+      "note": "2026-12-18 Yahoo購物中心同HT-A8000公開價NT$25,180，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T19:58:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165",
@@ -2016,8 +2016,8 @@
     "price": {
       "currency": "USD",
       "amount": 999.99,
-      "converted": 33118,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
+      "converted": 33089,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 120 同規格原購買頁公開價 USD 999.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2118,8 +2118,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.99,
-      "converted": 16559,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-16 匯率換算",
+      "converted": 16545,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 60 同規格原購買頁公開價 USD 499.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2566,14 +2566,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 36027,
+      "converted": 35943,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-16 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-17 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3645,9 +3645,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23150,
+      "converted": 23130,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-16 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {

@@ -3033,20 +3033,20 @@
     "name": "GENERAL ASCG022KMTC / AOCG022KMTC 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 21900,
-      "converted": 21900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 18618,
+      "converted": 18618,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "Yahoo 購物中心自營，ASCG022KMTC / AOCG022KMTC 單件公開價 NT$18,618。未另扣個人券、點數或信用卡回饋。室內外機完整組價，不含安裝。"
     },
     "installation": {
       "status": "excluded",
-      "note": "PChome 公開完整組價含運送、拆箱定位與舊機回收，未含基本安裝；銅管、鑽孔、室外機架、配電與危險施工須另行估價。"
+      "note": "Yahoo 自營室內外機完整組價未含基本安裝。配送、舊機回收、銅管、鑽孔、室外機架、配電與危險施工費用另詢。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAF24A900IR3AW/000001_1746523973.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPAF24-A900IR3AW",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12109461",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 ASCG022KMTC；室外機 AOCG022KMTC",
@@ -3061,7 +3061,7 @@
       "冷媒：R32",
       "運轉音：室內機冷房高 38／靜 20 dB(A)；室外機冷房 45 dB(A)",
       "智慧功能：家用 App 控制器為選購品",
-      "安裝／配管：液管 φ6.35 mm／氣管 φ9.52 mm；最大配管 20 m；PChome 公開完整組價含運送、拆箱定位與舊機回收，未含基本安裝；銅管、鑽孔、室外機架、配電與危險施工須另行估價。"
+      "安裝／配管：液管 φ6.35 mm／氣管 φ9.52 mm；最大配管 20 m；Yahoo 自營室內外機完整組價未含基本安裝。配送、舊機回收、銅管、鑽孔、室外機架、配電與危險施工費用另詢。"
     ],
     "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 4 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
     "pros": [
@@ -3079,16 +3079,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 21900,
+      "amount": 18618,
       "currency": "TWD",
-      "converted": 21900,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAF24-A900IR3AW",
-      "sourceTitle": "Lowcast 比價趨勢：PChome FUJITSU 富士通 4坪內《冷暖型-優級系列》變頻分離式冷氣 ASCG022KMTC/AOCG022KMTC 含運送+拆箱定位+舊機回收",
-      "evidenceSnippet": "Lowcast 同刊登 DPAF24-A900IR3AW 逐日價格於 2026-11-14 收在 NT$21,900。同日 PChome 同 SKU 原商品公開價格相同，API Qty 16。",
+      "converted": 18618,
+      "sourceUrl": "https://bibiprice.com.tw/compare/8217276",
+      "sourceTitle": "比比價｜富士通 ASCG022KMTC / AOCG022KMTC 冷暖一對一機組",
+      "evidenceSnippet": "Yahoo 分站價格歷史列 2026-09-18 低點 NT$18,618。2026-12-18 Yahoo 自營 12109461 同型號室內外機組公開價亦為 NT$18,618，未含安裝。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-18",
+      "note": "僅計室內機與室外機完整機組，不含安裝、配管及特殊施工費用。未折抵點數、信用卡或個人優惠。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3130,7 +3130,7 @@
     },
     "score": 88,
     "voltage": "單相 220V／60Hz 台灣住宅規格；安裝前須確認專用迴路、線徑、接地與無熔絲開關",
-    "warranty": "GENERAL 台灣公司貨；PChome 標示全機保固 10 年，實際年限與零件範圍依原廠保證書",
+    "warranty": "Yahoo 自營賣場標示保固 5 年，官網登錄可延長至 10 年，實際適用條件與範圍依台灣原廠條款。",
     "tags": [
       "一對一分離式變頻冷暖",
       "4坪內",

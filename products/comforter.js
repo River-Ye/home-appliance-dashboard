@@ -1242,18 +1242,32 @@
 
   {
     const product = products.find(({ id }) => id === "comforter-owlting-organic-cotton-17469");
-    Object.assign(product.price, {
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 6500,
+        "converted": 6500,
+        "basis": "retailer_current",
+        "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+        "note": "奧丁丁市集台灣有機棉被胎，單人 4.5 × 6.5 尺、3.5 斤，貨號 17469。單件 6,500 元，未扣會員折扣。"
+      },
+      "buyLabel": "OwlTing Market 奧丁丁市集"
     });
-    product.buyLabel = "OwlTing Market 奧丁丁市集（來源待確認）";
   }
 
   {
     const product = products.find(({ id }) => id === "comforter-owlting-organic-cotton-17190");
-    Object.assign(product.price, {
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 6500,
+        "converted": 6500,
+        "basis": "retailer_current",
+        "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+        "note": "奧丁丁市集台灣有機棉被胎，雙人薄被 6 × 7 尺、3.5 斤，貨號 17190。單件 6,500 元，未扣會員折扣。"
+      },
+      "buyLabel": "OwlTing Market 奧丁丁市集"
     });
-    product.buyLabel = "OwlTing Market 奧丁丁市集（來源待確認）";
   }
 
 
@@ -1323,11 +1337,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1480,
-        "converted": 1480,
+        "amount": 1258,
+        "converted": 1258,
         "basis": "retailer_current",
-        "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-14 HOLA REAL極親膚科技蠶絲防螨冬被雙人（014408625）單件售價 1,480 元。未另扣滿額優惠或個人折價券。"
+        "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+        "note": "HOLA REAL 雙人冬被 014408625，183 × 213 公分，單件 85 折後 1,258 元。原頁標示出清，可選宅配或門市取貨，不另扣券。"
       },
       "buyLabel": "HOLA 台灣官方商城",
       "buyUrl": "https://www.hola.com.tw/p/014408625"

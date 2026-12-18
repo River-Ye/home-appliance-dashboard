@@ -323,11 +323,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGRWA900JUUQL/000001_1774596210.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 811,
-      "converted": 811,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 729,
+      "converted": 729,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同關孫六若竹 16.5cm公開價NT$811，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同關孫六若竹 16.5cm公開價NT$729，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -735,10 +735,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900HK440/000001_1718174769.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 621,
-      "converted": 621,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同Ice Force 15cm公開價NT$621，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。",
+      "amount": 690,
+      "converted": 690,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 PChome 同Ice Force 15cm公開價NT$690，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -938,11 +938,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGRWA900GMT17/000001_1714111453.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1711,
-      "converted": 1711,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 1539,
+      "converted": 1539,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同關孫六槌目紋 18cm公開價NT$1,711，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同關孫六槌目紋 18cm公開價NT$1,539，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1145,11 +1145,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGRUA900K5DX6/000001_1782358818.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1163,
-      "converted": 1163,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 1104,
+      "converted": 1104,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同5.2000.15公開價NT$1,163，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-18 PChome 同5.2000.15公開價NT$1,104，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1248,10 +1248,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900IWZUQ/000001_1749456278.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1439,
-      "converted": 1439,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同Ice Force 三件組公開價NT$1,439，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-17T23:59:59+08:00。",
+      "amount": 1599,
+      "converted": 1599,
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-18 PChome 同Ice Force 三件組公開價NT$1,599，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",

@@ -1410,8 +1410,8 @@
       "amount": 1490,
       "converted": 1490,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同SKU版本售完，金額保留先前參考價",
-      "note": "2026-12-15 羅技台灣旗艦店同G403 HERO／SKU 910-005635（既有單一版本）選定頁主區明示售完；其他顏色、推薦商品與不同版本可購均不採。本卡NT$1,490保留為先前參考價，補貨與同版本金額請向通路確認，不推定整型停產。"
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 G403 HERO（910-005635）單件公開價 NT$1,490，未扣個人優惠或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -1419,7 +1419,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g403-hero-488438.jpg?v=1729179172&width=1220",
     "buyUrl": "https://store.logitech.tw/products/g403",
-    "buyLabel": "羅技台灣旗艦店（同SKU售完）",
+    "buyLabel": "羅技台灣旗艦店（910-005635）",
     "specs": [
       "類型：一般平置有線電競滑鼠，G403 HERO黑色910-005635；不是Prodigy或無線G403",
       "握型／慣用手：右手輪廓、兩側橡膠握把；高背握感需試握",
@@ -2189,8 +2189,8 @@
       "amount": 499,
       "converted": 499,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同G102／SKU 910-005856（莫蘭紫）主商品區公開NT$499與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "羅技台灣旗艦店 G102 莫蘭紫（910-005856）已售完，保留先前參考價。其他顏色價格另計。"
     },
     "installation": {
       "status": "not_stated",
@@ -2198,7 +2198,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g102-rgb-650925.jpg?v=1737302398&width=1220",
     "buyUrl": "https://store.logitech.tw/products/g102?variant=40018407653399",
-    "buyLabel": "羅技台灣旗艦店（910-005856）",
+    "buyLabel": "羅技台灣旗艦店（莫蘭紫售完）",
     "specs": [
       "類型：一般平置有線電競滑鼠，G102 LIGHTSYNC第二代莫蘭紫910-005856，非Prodigy",
       "握型／慣用手：一般平置握持；官方未列指定握型與手掌尺寸，側鍵可達性需實際試握",
@@ -3110,8 +3110,8 @@
       "amount": 1990,
       "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 Sony 台灣黑色 MSE-G500/B 僅能登記貨到通知。 保留先前參考價 TWD 1,990，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "note": "Sony 台灣官方商店 MSE-G500/B 黑色限時優惠價 NT$1,990，原價 NT$4,990。未另扣點數或贈品價值。"
     },
     "installation": {
       "status": "not_stated",
@@ -3119,7 +3119,7 @@
     },
     "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/GG25_MSE-G500_Primary_image?$primaryshotPreset$&fmt=png-alpha",
     "buyUrl": "https://store.sony.com.tw/product/MSE-G500/B",
-    "buyLabel": "Sony 官方（貨到通知）",
+    "buyLabel": "Sony 台灣官方商店（黑色）",
     "specs": [
       "類型：標準型無線電競滑鼠，MSE-G500/B 黑色成品",
       "握型／慣用手：官方明示對稱型右手專用；抓握適應仍取決於手型，建議先試握",
