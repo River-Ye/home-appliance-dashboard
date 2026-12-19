@@ -212,14 +212,15 @@
     "name": "Cool CF1 智能涼風扇",
     "price": {
       "currency": "TWD",
-      "amount": 9990,
-      "converted": 9990,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 9900,
+      "converted": 9900,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "全國電子 Cool CF1 AM12 單機價，頁面標示 3 個工作日出貨，可選宅配或門市取貨。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900J971J/000001_1767758265.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J971J",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.elifemall.com.tw/product/2158381",
+    "buyLabel": "全國電子",
     "specs": [
       "無葉片",
       "智慧控制",
@@ -239,7 +240,7 @@
     "recommendation": "若風量不是唯一優先，Dyson 的設計與易清潔值得考慮。",
     "score": 84,
     "voltage": "110V 台灣公司貨",
-    "warranty": "台灣保固",
+    "warranty": "購買前請向全國電子確認台灣保固期限及送修方式。",
     "tags": [
       "無葉片",
       "設計",
@@ -1415,17 +1416,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 918,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Philips ACR2142SF: Momo富邦購物 (店+)【Philips 飛利浦】PHILIPS 12吋 窄邊框時尚風扇 【百年匠心系列】 電風扇 涼風扇 遙控風扇 循環扇 循環風扇 ACR2142SF 型號/規格不相符；LBJ Philips ACR2142SF: 蝦皮商城 - 萬家福線上購物 PHILIPS 12吋時尚美型風扇ACR2142SF 1台【萬家福】 型號/規格不相符；LBJ Philips ACR2142SF: 家樂福線上購物網 【Philips 飛利浦】12吋時尚美型風扇 ACR2142SF 型號/規格不相符。"
+      "converted": 918,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1274112757&cgp=980",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Philips ACR2142SF 12 吋七葉風扇",
+      "evidenceSnippet": "momo 購物網 Philips ACR2142SF 12 吋七葉風扇（品號 14086832）。LBJ 價格歷史顯示，2026-07-24 的最低價為 NT$918。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "只計同型號 12 吋單台，排除多件組及配件。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

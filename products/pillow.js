@@ -336,8 +336,8 @@
     "枕型／睡姿：前傾雙側翼人體工學枕，官方定位仰睡",
     "表布材質：SmartCool涼感可拆洗布套；完整纖維比例未標示",
     "填充／核心材質：TEMPUR丹普感溫材質；配方未標示",
-    "高度／軟硬度：SMALL；高度公分與量化硬度未標示",
-    "尺寸：查不到",
+    "高度／軟硬度：Small，高 9.5/5 cm，量化硬度未標示",
+    "尺寸：長 54 x 寬 32 x 高 9.5/5 cm",
     "重量：查不到",
     "透氣／溫控：SmartCool Technology涼感布套，實際感受依環境及枕套而異",
     "認證／產地：Oeko-Tex Standard 100布套、CE第一類醫療設備標誌；產地查不到",
@@ -351,7 +351,7 @@
   ],
   "cons": [
     "側翼枕型須先確認頸部角度",
-    "官方所選SKU尺寸與淨重查不到",
+    "台灣官網未列單枕淨重",
     "高單價且拆封退換須先確認"
   ],
   "bestFor": "已實際試躺並確認SMALL支撐高度，偏好仰睡及涼感布套者。",
@@ -1180,6 +1180,164 @@
       },
       "buyLabel": "IKEA 台灣（趴睡 805.132.18）",
       "image": "https://www.ikea.com/us/en/images/products/kvarnven__1024077_pe833412_s5.jpg?f=s"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-tempur-symphony-medium");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 8880,
+        "converted": 8880,
+        "basis": "retailer_current",
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-13 TEMPUR TPILSYMM 同規格原購買頁公開價 TWD 8,880，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      },
+      "buyLabel": "TEMPUR 台灣官方商城（MEDIUM）",
+      "specs": [
+        "類型：記憶泡棉完整成品枕",
+        "枕型／睡姿：雙面枕型，官方說明一面貼合側睡肩線、另一面微拱支援仰睡",
+        "表布材質：低敏可拆洗布套；官方標示 Oeko-Tex Standard 100",
+        "填充／核心材質：TEMPUR 感溫材質",
+        "高度／軟硬度：Medium，高 12.5 cm，適中支撐",
+        "尺寸：長 63 x 寬 43 x 高 12.5 cm",
+        "重量：查不到",
+        "透氣／溫控：感溫貼合；非主動冷卻",
+        "認證／產地：CE 第一類醫療設備標誌、Oeko-Tex Standard 100；產地查不到",
+        "清潔保養：布套拆下、翻面並拉上拉鍊，以 60°C 以下水洗；核心不可依布套方式機洗"
+      ],
+      "cons": [
+        "價格高",
+        "台灣官網未列單枕淨重",
+        "感溫泡棉對怕熱者仍需試睡"
+      ]
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-tempur-original-smartcool-queen-s");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 11120,
+        "converted": 11120,
+        "basis": "retailer_current",
+        "confidence": "2026-09-01 Chrome 已查核 0000559654 確切新品頁與所選版本，頁面現價為 NT$11,120；不把其他尺寸、包數或贈品價套用。"
+      },
+      "buyLabel": "TEMPUR 台灣官方商城（QUEEN S）",
+      "specs": [
+        "類型：SmartCool 記憶泡棉完整成品枕",
+        "枕型／睡姿：波浪頸枕，側睡／仰睡",
+        "表布材質：SmartCool 涼感可拆洗布套、Oeko-Tex Standard 100",
+        "填充／核心材質：TEMPUR 感溫材質",
+        "高度／軟硬度：Queen S，高 8/5 cm，穩固支撐",
+        "尺寸：長 61 x 寬 31 x 高 8/5 cm",
+        "重量：查不到",
+        "透氣／溫控：SmartCool 專利涼感布套",
+        "認證／產地：CE 第一類醫療設備標誌、Oeko-Tex Standard 100；產地查不到",
+        "清潔保養：布套拆下翻面拉鍊後以 60°C 以下水洗；核心勿機洗"
+      ],
+      "cons": [
+        "單枕售價逾萬元",
+        "台灣官網未列單枕淨重",
+        "高低選錯會影響頸椎角度"
+      ]
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-tempur-millennium-small");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 6880,
+        "converted": 6880,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "丹普台灣官方商城，Small 54 × 32 公分，貨號 0001209107。"
+      },
+      "buyLabel": "TEMPUR 台灣官方商城（SMALL）",
+      "specs": [
+        "類型：人體工學記憶泡棉完整成品枕",
+        "枕型／睡姿：前傾側翼頸枕，官方定位仰睡",
+        "表布材質：低敏可拆洗布套、Oeko-Tex Standard 100",
+        "填充／核心材質：TEMPUR 感溫材質",
+        "高度／軟硬度：Small，高 9.5/5 cm，穩固頸部支撐",
+        "尺寸：長 54 x 寬 32 x 高 9.5/5 cm",
+        "重量：查不到",
+        "透氣／溫控：感溫貼合；無 SmartCool 布套",
+        "認證／產地：CE 第一類醫療設備標誌、Oeko-Tex Standard 100；產地查不到",
+        "清潔保養：布套拆下翻面拉鍊後以 60°C 以下水洗；核心勿機洗"
+      ],
+      "cons": [
+        "側睡適配有限",
+        "台灣官網未列單枕淨重",
+        "價格高"
+      ]
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-tempur-original-xs");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 6240,
+        "converted": 6240,
+        "basis": "retailer_current",
+        "confidence": "2026-09-01 Chrome 已查核 0000348682 確切新品頁與所選版本，頁面現價為 NT$6,240；不把其他尺寸、包數或贈品價套用。"
+      },
+      "buyLabel": "TEMPUR 台灣官方商城（EXTRA SMALL）",
+      "specs": [
+        "類型：波浪頸型記憶泡棉完整成品枕",
+        "枕型／睡姿：波浪頸型，側睡／仰睡；EXTRA SMALL 為較低版本",
+        "表布材質：低敏可拆洗布套、Oeko-Tex Standard 100",
+        "填充／核心材質：TEMPUR 感溫材質",
+        "高度／軟硬度：Extra S，高 7/4 cm，較低穩固支撐",
+        "尺寸：長 50 x 寬 31 x 高 7/4 cm",
+        "重量：查不到",
+        "透氣／溫控：感溫貼合；無主動涼感",
+        "認證／產地：CE 第一類醫療設備標誌、Oeko-Tex Standard 100；產地查不到",
+        "清潔保養：布套拆下翻面拉鍊後以 60°C 以下水洗；核心勿機洗"
+      ],
+      "cons": [
+        "可能過低",
+        "台灣官網未列單枕淨重",
+        "價格高"
+      ]
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-tempur-symphony-smartcool-medium");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 11920,
+        "converted": 11920,
+        "basis": "retailer_current",
+        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+        "note": "丹普台灣官方商城，SmartCool Medium 63 × 43 公分，貨號 0000555473。"
+      },
+      "buyLabel": "TEMPUR 台灣官方商城（SmartCool MEDIUM）",
+      "specs": [
+        "類型：人體工學記憶泡棉完整成品枕",
+        "枕型／睡姿：雙面人體工學枕，一面貼合側睡肩線、一面微拱承托仰睡頭頸",
+        "表布材質：SmartCool涼感可拆洗布套；完整纖維比例未標示",
+        "填充／核心材質：TEMPUR丹普感溫材質；配方未標示",
+        "高度／軟硬度：Medium，高 12.5 cm，量化硬度未標示",
+        "尺寸：長 63 x 寬 43 x 高 12.5 cm",
+        "重量：查不到",
+        "透氣／溫控：SmartCool Technology涼感布套，實際感受依環境及枕套而異",
+        "認證／產地：Oeko-Tex Standard 100布套；產地查不到",
+        "清潔保養：布套拆下、翻面並拉上拉鍊後於60°C以下水洗；核心清潔依原廠保養規範"
+      ],
+      "cons": [
+        "雙面曲線及MEDIUM高度仍需實際試躺",
+        "台灣官網未列單枕淨重",
+        "高單價且拆封退換須先確認"
+      ]
     });
   }
 

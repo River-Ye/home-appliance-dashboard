@@ -19,8 +19,8 @@
       "currency": "TWD",
       "amount": 44900,
       "converted": 44900,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同HW-Q990F公開價NT$44,900，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$44,900。未扣個人優惠券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMDR5/000001_1773978957.jpg",
@@ -55,17 +55,17 @@
     ],
     "releaseDate": "2025-03-26",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 37240,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-14",
-      "note": "原記錄的 PChome HW-Q990F 商品 API 已不再回傳商品資料；本輪重新查核後找不到可公開重現 NT$42,914 的可信新品來源，因此不再保留無法驗證的 found 判定。"
+      "converted": 37240,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1250835422&cgp=41900",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Samsung HW-Q990F 11.1.4 聲道聲霸",
+      "evidenceSnippet": "momo 購物網 Samsung HW-Q990F 11.1.4 聲道聲霸（品號 14063403）。LBJ 價格歷史顯示，2026-11-07 的最低價為 NT$37,240。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "採台灣 11.1.4 聲道完整機組，排除其他年份或單一喇叭。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -313,11 +313,11 @@
     "name": "BRAVIA Theatre Bar 7 5.0.2 聲道 Soundbar",
     "price": {
       "currency": "TWD",
-      "amount": 19314,
-      "converted": 19314,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 18297,
+      "converted": 18297,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 Yahoo購物中心同HT-A7100公開價NT$19,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T19:58:59+08:00。"
+      "note": "2026-12-19 Yahoo購物中心同HT-A7100公開價NT$18,297，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
@@ -807,9 +807,9 @@
       "currency": "TWD",
       "amount": 26900,
       "converted": 26900,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 Yahoo購物中心同S80TR公開價NT$26,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$26,900。未扣個人優惠券、點數或信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAODA900JCHIM/000007_1769583526.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12197746",
@@ -1113,10 +1113,10 @@
     "name": "5.1 聲道 Soundbar 家庭劇院組",
     "price": {
       "currency": "TWD",
-      "amount": 9491,
-      "converted": 9491,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 Yahoo購物中心同HT-S40R公開價NT$9,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T19:58:59+08:00。",
+      "amount": 8492,
+      "converted": 8492,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Yahoo購物中心同HT-S40R公開價NT$8,492，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
@@ -1414,8 +1414,8 @@
       "currency": "TWD",
       "amount": 28590,
       "converted": 28590,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同BAR 800 MK2公開價NT$28,590，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$28,590。未扣個人優惠券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900J56OK/000001_1755250707.jpg",
@@ -1610,11 +1610,11 @@
     "name": "BRAVIA Theatre Bar 8 聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 25180,
-      "converted": 25180,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 23855,
+      "converted": 23855,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 Yahoo購物中心同HT-A8000公開價NT$25,180，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T19:58:59+08:00。"
+      "note": "2026-12-19 Yahoo購物中心同HT-A8000公開價NT$23,855，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165",
@@ -1917,8 +1917,8 @@
       "currency": "TWD",
       "amount": 38900,
       "converted": 38900,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營單件公開價 NT$38,900。未扣會員點數、個人券或刷卡回饋。",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$38,900。未扣個人優惠券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAF02A900H2G5R/000001_1704612188.jpg",
@@ -2016,8 +2016,8 @@
     "price": {
       "currency": "USD",
       "amount": 999.99,
-      "converted": 33089,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 33085,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 120 同規格原購買頁公開價 USD 999.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2118,8 +2118,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.99,
-      "converted": 16545,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 16542,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 60 同規格原購買頁公開價 USD 499.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2421,8 +2421,8 @@
       "currency": "TWD",
       "amount": 633,
       "converted": 633,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同SS0220-CS2000PBK公開價NT$633，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$633。未扣個人優惠券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h21/hac/367883491278878.jpg",
@@ -2566,14 +2566,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 35943,
+      "converted": 36062,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-17 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-18 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3645,9 +3645,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23130,
+      "converted": 23127,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {

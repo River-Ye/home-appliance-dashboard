@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-18T00:00:00+08:00",
-    "total": 1320,
-    "researchedThisRun": 2,
-    "found": 387,
-    "missing": 933,
+    "checkedAt": "2026-12-19T00:00:00+08:00",
+    "total": 1323,
+    "researchedThisRun": 3,
+    "found": 388,
+    "missing": 935,
     "byConfidence": {
       "official": 192,
-      "not_found": 930,
+      "not_found": 932,
       "retailer_explicit": 27,
-      "credible_article": 55,
+      "credible_article": 56,
       "high": 89,
       "medium": 24,
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-18 僅新增 HITACHI RD-260VJ、HITACHI RD-300VJ 的獨立逐型號研究；既有1318筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-19 僅新增 Mitsubishi Electric MJ-EHV280KX-TW、Mitsubishi Electric MJ-EV280KX-TW、HITACHI HRTN8601DF1 的獨立逐型號研究；既有1320筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -40872,6 +40872,130 @@
       ],
       "query": "\"RD-300VJ\" 2026 全新 上市 真變頻 機種",
       "checkedAt": "2026-12-18",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dh-mitsubishi-ehv280",
+      "category": "dehumidifier",
+      "brand": "Mitsubishi Electric",
+      "model": "MJ-EHV280KX-TW",
+      "name": "28 公升變頻空氣清淨除濕機（HEPA 與智慧偵測）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2025",
+      "sourceUrl": "https://3c.ltn.com.tw/news/63743",
+      "sourceTitle": "自由時報｜三菱電機全新除濕機可智慧偵測、一機同步清淨空氣",
+      "evidenceSnippet": "自由時報報導三菱電機在台推出新款 MJ-EHV280KX-TW，為 28 公升 HEPA 機種，與台灣三菱電機 2025 年新品公告相符。",
+      "confidence": "credible_article",
+      "sourceKind": "media_launch_announcement",
+      "reason": "以當年新機上市報導與官方新品公告交叉核對，僅採 2025 年。未把新聞刊登日期當成首賣日。",
+      "auditQueries": [
+        "\"MJ-EHV280KX\" 台灣 首款 上市 2025 9 月 推出"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://tw.mitsubishielectric.com/zh/pr/local/2025/1029/",
+          "title": "台灣三菱電機推出 28 公升變頻除濕機",
+          "outcome": "2025 年發表台灣 28 公升變頻新機，介紹 HEPA 與活性碳版本，新聞稿未逐一列出型號與首賣日期。"
+        },
+        {
+          "url": "https://3c.ltn.com.tw/news/63743",
+          "title": "自由時報｜三菱電機全新除濕機可智慧偵測、一機同步清淨空氣",
+          "outcome": "報導台灣推出新款 MJ-EHV280KX-TW，無 MJ-EV280KX-TW 開賣日期。"
+        },
+        {
+          "url": "https://www.mitsubishielectric.com.tw/home/dehumidifier/assets/joshitsuki_taiwan_20260303.pdf#page=9",
+          "title": "台灣三菱電機除濕機型錄第 15、16 頁",
+          "outcome": "規格表分列兩款 28 公升台灣版，未標示上市日期。"
+        },
+        {
+          "url": "https://www.mitsubishielectric.com.tw/home/dehumidifier/PRODUCT_MJ_EHV280KX.html",
+          "title": "台灣三菱電機 MJ-EHV280KX",
+          "outcome": "確認台灣在列機種及 HEPA 功能，產品頁未標首賣日期。"
+        }
+      ],
+      "query": "\"MJ-EHV280KX\" 台灣 首款 上市 2025 9 月 推出",
+      "checkedAt": "2026-12-19",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dh-mitsubishi-ev280",
+      "category": "dehumidifier",
+      "brand": "Mitsubishi Electric",
+      "model": "MJ-EV280KX-TW",
+      "name": "28 公升變頻大容量除濕機（四重防護濾網）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.mitsubishielectric.com.tw/home/dehumidifier/PRODUCT_MJ_EV280KX.html",
+      "sourceTitle": "台灣三菱電機 MJ-EV280KX",
+      "evidenceSnippet": "台灣原廠標示四重防護濾網與 28 公升變頻款，沒有開賣日。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "原廠型錄未註明發售日期，上市新聞明列的是 HEPA 款 MJ-EHV280KX-TW，不能推定兩款同日或同年開賣。",
+      "auditQueries": [
+        "\"MJ-EV280KX\" 台灣 除濕機 新品 發表 上市 2025 9月 三菱",
+        "\"MJ-EV280KX-TW\" \"上市\" \"2025\" 28L 變頻 機種 驅動 發表會 新品 -site:mitsubishielectric.com.tw"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://tw.mitsubishielectric.com/zh/pr/local/2025/1029/",
+          "title": "台灣三菱電機推出 28 公升變頻除濕機",
+          "outcome": "2025 年發表台灣 28 公升變頻新機，介紹 HEPA 與活性碳版本，新聞稿未逐一列出型號與首賣日期。"
+        },
+        {
+          "url": "https://3c.ltn.com.tw/news/63743",
+          "title": "自由時報｜三菱電機全新除濕機可智慧偵測、一機同步清淨空氣",
+          "outcome": "報導台灣推出新款 MJ-EHV280KX-TW，無 MJ-EV280KX-TW 開賣日期。"
+        },
+        {
+          "url": "https://www.mitsubishielectric.com.tw/home/dehumidifier/assets/joshitsuki_taiwan_20260303.pdf#page=9",
+          "title": "台灣三菱電機除濕機型錄第 15、16 頁",
+          "outcome": "規格表分列兩款 28 公升台灣版，未標示上市日期。"
+        },
+        {
+          "url": "https://www.mitsubishielectric.com.tw/home/dehumidifier/PRODUCT_MJ_EV280KX.html",
+          "title": "台灣三菱電機 MJ-EV280KX",
+          "outcome": "確認四重防護濾網機種，未標示開賣日。"
+        }
+      ],
+      "query": "\"MJ-EV280KX\" 台灣 除濕機 新品 發表 上市 2025 9月 三菱",
+      "checkedAt": "2026-12-19",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "refrigerator-hitachi-hrtn8601df1",
+      "brand": "HITACHI",
+      "category": "refrigerator",
+      "model": "HRTN8601DF1",
+      "name": "570 公升一級能效變頻雙門冰箱（星璨銀 BSLTW）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "reason": "日立台灣標為 NEW，未列發售日期。通路檔期、說明書檔名和價格追蹤起日均無法證實上市年月。",
+      "auditQueries": [
+        "\"HRTN8601DF1\" 日立 台灣 上市 發表"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.hitachi-homeappliances.com.tw/products/products_feature.php?pid=HRTN8601DF1",
+          "title": "日立台灣兩門冰箱 HRTN8601DF1",
+          "outcome": "有 NEW 標記，未明示發售日期。"
+        },
+        {
+          "url": "https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=HRTN8601DF1",
+          "title": "日立台灣冰箱產品比較清單",
+          "outcome": "列型號、顏色、規格及建議售價，沒有首賣日期。"
+        },
+        {
+          "url": "https://www.guting5.com.tw/product/52104",
+          "title": "祥銘貿易二門冰箱目錄",
+          "outcome": "原頁只見 HRTN8601DF1 請詢價。搜尋摘要中的月份缺年份且無原廠印證，未採用。"
+        }
+      ],
+      "query": "\"HRTN8601DF1\" 日立 台灣 上市 發表",
+      "checkedAt": "2026-12-19",
       "auditDisposition": "newly_researched"
     }
   ]

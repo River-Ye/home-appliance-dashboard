@@ -219,11 +219,11 @@
     "score": 91,
     "price": {
       "currency": "TWD",
-      "amount": 3690,
-      "converted": 3690,
+      "amount": 3390,
+      "converted": 3390,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同910-007360／SKU 910-007360（黑）主商品區公開NT$3,690與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 PRO X SUPERLIGHT 2 DEX 黑色 910-007360 單件 NT$3,390，未扣個人優惠。"
     },
     "image": "https://store.logitech.tw/cdn/shop/files/High_Resolution_JPG-PROXSUPERLIGHT2DEXTOPBlack.jpg?v=1770258964",
     "buyUrl": "https://store.logitech.tw/products/superlight2dex",

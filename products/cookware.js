@@ -844,11 +844,11 @@
       "currency": "TWD",
       "amount": 1980,
       "converted": 1980,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心（原刊登已停售）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11965999",
     "specs": [
       "鍋具：WMF ASTORIA 低身湯鍋 20cm 2.5L",
@@ -1662,12 +1662,12 @@
       "currency": "TWD",
       "amount": 6864,
       "converted": 6864,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900JMZA5/000001_1768290148.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/WMF%E5%BE%B7%E5%9C%8B%E8%A3%BDFusiontecMineral%E5%A3%BA%E5%9E%8B%E9%8D%8B12-5cm1-7L%E9%89%91%E9%87%91%E8%89%B2%E9%99%B6%E6%99%B6%E9%8D%8B-11964316.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心（原刊登已停售）",
     "specs": [
       "12.5cm",
       "1.7L",

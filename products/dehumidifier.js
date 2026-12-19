@@ -407,38 +407,39 @@
     "name": "10L 第六感智能除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 5690,
-      "converted": 5690,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 7900,
+      "converted": 7900,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "WDEE10TW 一般售價，未計會員折扣、運費或補助。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ34A900HD2SP/000001_1767074559.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ34-A900HD2SP",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.3uo.tw/ecommerce/WDEE10TW/",
+    "buyLabel": "玉明電器屋",
     "specs": [
       "10L 級",
       "第六感智能",
       "小坪數",
       "基本除濕"
     ],
-    "description": "價格漂亮，適合小房間或不需要全屋大除濕能力的使用情境。",
+    "description": "每天除濕量 10 公升，適合房間局部除濕，可設定濕度和定時。",
     "pros": [
-      "便宜",
-      "小坪數夠用"
+      "可設定多段濕度",
+      "適合小坪數"
     ],
     "cons": [
       "容量較小",
       "高濕連續除濕較吃力"
     ],
     "bestFor": "臥室、書房、衣櫃附近補除濕。",
-    "recommendation": "小坪數 CP 值推薦，大坪數請往 16L 以上看。",
+    "recommendation": "適合單一房間使用。若需連續乾衣或處理大空間濕氣，可一併比較 16 公升以上機種。",
     "score": 82,
     "voltage": "110V 台灣公司貨",
-    "warranty": "台灣保固",
+    "warranty": "玉明電器屋商品頁未列保固期限，購買前請確認台灣保固與送修方式。",
     "tags": [
       "小坪數",
-      "低價",
-      "CP 值"
+      "10L",
+      "定時"
     ],
     "releaseDate": "找不到",
     "historicalLow": {
@@ -736,17 +737,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 10500,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Panasonic F-Y16FH: 蝦皮商城 - 愛濾屋-清淨專家 濾網領航 台灣製造 品質出眾 HEPA抗菌濾網 適用國際牌除濕機F-Y20DHW F-Y26DHW F-Y20FH Y16FH Y20EH Y26EH 型號/規格不相符；LBJ Panasonic F-Y16FH: 蝦皮商城 - 淨博-外銷歐美日專業空氣清淨濾網 適用國際牌除濕機F-Y20DHW，F-Y26DHW ，F-Y20FH，Y16FH，Y20EH，Y26EH脫臭HEPA濾網 型號/規格不相符；LBJ Panasonic F-Y16FH: 蝦皮商城 - 蟎著媽專業濾網 適 國際牌 F-Y16EH Y16FH Y20EH Y20FH Y20DHW Y26EH Y26FH 除濕機 濾網 型號/規格不相符。"
+      "converted": 10500,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1265781657&cgp=10583",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Panasonic F-Y16FH 8 公升清淨除濕機",
+      "evidenceSnippet": "Yahoo 購物中心 Panasonic F-Y16FH 8 公升清淨除濕機（品號 7996517）。LBJ 價格歷史顯示，2026-08-21 的最低價為 NT$10,500。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "排除其他容量、濾網及配件。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1386,21 +1387,22 @@
     "name": "6公升節能除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 3790,
-      "converted": 3790,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 3712,
+      "converted": 3712,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "PChome 單台活動價 NT$3,712，至 2026-12-31 23:59 止。未另扣折價券或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900I7NSN/000001_1767929673.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900I7NSN",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900KBUJ9",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
-      "6L",
-      "二級能效",
-      "節能",
-      "小坪數"
+      "日除濕量：6 公升（27°C、相對濕度 60%）",
+      "能源因數值：1.86 L/kWh，能效級別請核對出貨機身標示",
+      "水箱：2.5 公升",
+      "濕度設定：30% 至 80%"
     ],
-    "description": "Whirlpool WDEE06TW 補進本分類比較池，重點是6L、二級能效、節能，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "Whirlpool WDEE06TW 的日除濕量為 6 公升，適用小房間。惠而浦官網列二級能效，PChome 依 2026 年標準列四級，購買前請核對機身能源效率標示。",
     "pros": [
       "價格低、適合小房間",
       "品牌通路穩"
@@ -1410,10 +1412,10 @@
       "功能較基本"
     ],
     "bestFor": "想依照房間坪數、除濕量與品牌售後挑除濕機的人。",
-    "recommendation": "補充推薦：6公升節能除濕機 的優勢在價格低、適合小房間，但仍建議把除濕量不適合大客廳納入取捨。",
+    "recommendation": "適合小房間日常除濕。長時間使用前，請評估水箱倒水頻率與用電量。",
     "score": 86,
-    "voltage": "110V 台灣通路",
-    "warranty": "依台灣通路/品牌保固",
+    "voltage": "110V／60Hz，消耗功率 135W",
+    "warranty": "PChome 標示正常使用下全機及主機板保固 1 年，壓縮機保固 5 年。",
     "tags": [
       "小坪數",
       "節能",
@@ -1812,17 +1814,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 9231,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ HITACHI RD-22FC: Momo富邦購物 (店+)適用Hitachi日立RD-18FC RD-22FC空氣清淨除濕機替換用HEPA濾網濾芯 型號/規格不相符；LBJ HITACHI RD-22FC: 蝦皮商城 - 怡悅健康生活館 怡悅 HEPA濾網 適用 日立除濕機 RD-18FC RD-22FC RD-14FJ RD-18FJ RD-22FJ 型號/規格不相符；LBJ HITACHI RD-22FC: 蝦皮商城 - 淨博-外銷歐美日專業空氣清淨濾網 適用Hitachi日立RD-18FC RD-22FC空氣清淨除濕機替換用HEPA濾網濾芯 型號/規格不相符。"
+      "converted": 9231,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1255659197&cgp=9341",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 HITACHI RD-22FC 11 公升清淨除濕機",
+      "evidenceSnippet": "momo 購物網 HITACHI RD-22FC 11 公升清淨除濕機（品號 12063992）。LBJ 價格歷史顯示，2026-02-06 的最低價為 NT$9,231。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "只計 11 公升主機，排除替換濾心和其他容量。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4054,6 +4056,257 @@
         "targetHost": "reddit.com",
         "query": "site:reddit.com \"RD-300VJ\" (problem OR issue OR defect OR failure)",
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-300VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "dh-mitsubishi-ehv280",
+  "category": "dehumidifier",
+  "brand": "Mitsubishi Electric",
+  "model": "MJ-EHV280KX-TW",
+  "name": "28 公升變頻空氣清淨除濕機（HEPA 與智慧偵測）",
+  "rank": 42,
+  "budget": "premium",
+  "score": 86,
+  "specs": [
+    "除濕能力：每日 28 公升（27°C、相對濕度 60%），原廠建議 18 至 35 坪",
+    "除濕能效一級，能源因數值 3.07 L/kWh，五段熱交換器與變頻壓縮機",
+    "除濕運轉音：強檔 47 dB、靜音 34 dB",
+    "水箱約 5.5 公升，可連續排水，支援衣物乾燥與 1 至 12 小時定時",
+    "尺寸：寬 42.4 x 深 32 x 高 67.5 cm",
+    "重量：23.6 kg",
+    "空氣清淨：HEPA 與活性碳濾網，CASR 3.81 m³/min，原廠建議 6 坪，清淨能效四級",
+    "SMART AI 自動切換模式，面板顯示 PM2.5"
+  ],
+  "description": "每天額定除濕量比同系列的 22.5 公升款多 5.5 公升，機身尺寸相同。除了乾衣，也能依濕度、粉塵與異味自動切換運轉模式。",
+  "pros": [
+    "適合一次晾曬大量衣物，送風方向可調",
+    "有 HEPA 與活性碳濾網，能單獨開啟空氣清淨模式"
+  ],
+  "cons": [
+    "空氣清淨適用約 6 坪，小於除濕適用面積",
+    "機身重 23.6 公斤，需跨樓層搬運時較費力"
+  ],
+  "bestFor": "常在客餐廳或室內曬衣區乾衣，也需要在小房間過濾粉塵、減少異味的家庭。",
+  "recommendation": "若要兼顧空氣清淨，先按房間面積核對 6 坪的清淨範圍。已有空氣清淨機的家庭，可比較除濕量相同的 MJ-EV280KX-TW。",
+  "tags": [
+    "28L",
+    "變頻",
+    "HEPA",
+    "連續排水",
+    "日本製"
+  ],
+  "releaseDate": "2025",
+  "voltage": "台灣 110V／60Hz，27°C、相對濕度 60% 時除濕耗電功率 380W。",
+  "warranty": "台灣三菱電機與 PChome 均列三年保固，實際範圍依原廠保證書。",
+  "installation": {
+    "status": "not_stated",
+    "note": "賣場提供宅配，未列安裝服務。請預留取水箱與通風空間，連續排水用管線與施工費用另向通路確認。"
+  },
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 31365,
+    "converted": 31365,
+    "basis": "retailer_current",
+    "confidence": "2026-12-19 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 台灣新品單機公開價，由廠商出貨。未扣除退稅、登記贈品、個人優惠與刷卡回饋。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ02A900JUBX4/000001_1774253502.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ02-A900JUBX4",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 28560,
+    "currency": "TWD",
+    "converted": 28560,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ02-A900JUBX4",
+    "sourceTitle": "Lowcast｜PChome DMBQ02-A900JUBX4 三菱電機 MJ-EHV280KX-TW 28 公升",
+    "evidenceSnippet": "同一台灣新品刊登的 86 天記錄顯示，2026 年 11 月 1 至 3 日為 28,560 元，11 月 4 日回升至 31,734 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-19",
+    "note": "採 PChome 同品號公開價格紀錄，momo 14913031 也曾記錄 28,560 元。未扣除退稅、贈品、會員券或刷卡回饋。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-19",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"MJ-EHV280KX-TW\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EHV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"MJ-EHV280KX-TW\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EHV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "dh-mitsubishi-ev280",
+  "category": "dehumidifier",
+  "brand": "Mitsubishi Electric",
+  "model": "MJ-EV280KX-TW",
+  "name": "28 公升變頻大容量除濕機（四重防護濾網）",
+  "rank": 43,
+  "budget": "premium",
+  "score": 85,
+  "specs": [
+    "除濕能力：每日 28 公升（27°C、相對濕度 60%），原廠建議 18 至 35 坪",
+    "除濕能效一級，能源因數值 3.07 L/kWh，五段熱交換器與變頻壓縮機",
+    "除濕運轉音：強檔 47 dB、靜音 34 dB",
+    "水箱約 5.5 公升，可連續排水，支援衣物乾燥與 1 至 12 小時定時",
+    "尺寸：寬 42.4 x 深 32 x 高 67.5 cm",
+    "重量：23.1 kg",
+    "空氣清淨：四重防護濾網，CASR 0.54 m³/min，原廠建議 1.1 坪，清淨能效五級"
+  ],
+  "description": "與 MJ-EHV280KX-TW 同為每日 28 公升，兩款的除濕功率、運轉音及水箱容量相同。這款採四重防護濾網，重點在大空間除濕與乾衣。",
+  "pros": [
+    "同樣的額定除濕量，購機預算低於同系列 HEPA 款",
+    "有底部滑輪和水箱提把，能接管連續排水"
+  ],
+  "cons": [
+    "空氣清淨適用約 1.1 坪，大房間仍需另配清淨機",
+    "沒有 SMART AI 自動切換與 PM2.5 顯示功能"
+  ],
+  "bestFor": "已有獨立空氣清淨機，主要想在潮濕季節乾衣或維持大空間乾爽的家庭。",
+  "recommendation": "先確認擺放位置是否方便排水。水箱容量約 5.5 公升，若長時間在高濕度環境運作，可能需要多次倒水。",
+  "tags": [
+    "28L",
+    "變頻",
+    "四重防護濾網",
+    "連續排水",
+    "日本製"
+  ],
+  "releaseDate": "找不到",
+  "voltage": "台灣 110V／60Hz，27°C、相對濕度 60% 時除濕耗電功率 380W。",
+  "warranty": "台灣三菱電機與 PChome 均列三年保固，實際範圍依原廠保證書。",
+  "installation": {
+    "status": "not_stated",
+    "note": "賣場提供宅配，未列安裝服務。請預留取水箱與通風空間，連續排水用管線與施工費用另向通路確認。"
+  },
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 27965,
+    "converted": 27965,
+    "basis": "retailer_current",
+    "confidence": "2026-12-19 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 台灣新品單機公開價，由廠商出貨。未扣除退稅、登記贈品、個人優惠與刷卡回饋。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ02A900JSZLH/000001_1773199421.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ02-A900JSZLH",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 25464,
+    "currency": "TWD",
+    "converted": 25464,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ02-A900JSZLH",
+    "sourceTitle": "Lowcast｜PChome DMBQ02-A900JSZLH 三菱電機 MJ-EV280KX-TW 28 公升",
+    "evidenceSnippet": "同一台灣新品刊登的 59 天記錄中，2026 年 11 月 1 至 2 日為 25,464 元，11 月 4 日為 28,264 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-19",
+    "note": "採四重防護濾網款同一刊登的公開價格紀錄。momo 15032661 的可查低點為 26,320 元，未扣除退稅、贈品、會員券或刷卡回饋。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-19",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"MJ-EV280KX-TW\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"MJ-EV280KX-TW\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
   }

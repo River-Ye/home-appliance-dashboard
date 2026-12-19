@@ -1226,17 +1226,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2781,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Siroca SV-SP3710: 博客來 日本 Siroca 超輕量無線吸塵器 SV-SP3710 白 型號/規格不相符；LBJ Siroca SV-SP3710: Momo富邦購物 【Siroca】官方直營 SV-SP3710超輕量無線吸塵器(無線吸塵器) 型號/規格不相符；LBJ Siroca SV-SP3710: Momo富邦購物 (店+)【Siroca】超輕量無線吸塵器 SV-SP3710 型號/規格不相符。"
+      "converted": 2781,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1258565140&cgp=2841",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 siroca SV-SP3710 超輕量無線吸塵器",
+      "evidenceSnippet": "Yahoo 購物中心 siroca SV-SP3710 超輕量無線吸塵器（品號 11742436）。LBJ 價格歷史顯示，2026-06-18 的最低價為 NT$2,781。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "僅計同型號整機，排除單獨濾網或吸頭。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1874,15 +1874,15 @@
     "name": "微塵感知極淨光無線吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 11600,
-      "converted": 11600,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 11815,
+      "converted": 11815,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "Yahoo 購物中心自營 MC-SBR70-K 單件 NT$11,815。微塵感知極淨光吸塵器，含雙電池。活動至2027-03-31T23:59:59+08:00。未扣個人券、點數及信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX0ZA900K4IQZ/000001_1781668428.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-%E7%84%A1%E7%B7%9A%E7%9B%B4%E7%AB%8B-%E6%89%8B%E6%8C%81%E5%BC%8F%E5%BE%AE%E5%A1%B5%E6%84%9F%E7%9F%A5%E6%A5%B5%E6%B7%A8%E5%85%89%E5%90%B8%E5%A1%B5%E5%99%A8-MC-SBR70-12134025.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12115271",
+    "buyLabel": "Yahoo 購物中心",
     "specs": [
       "無線直立/手持",
       "微塵感知",
@@ -1902,7 +1902,7 @@
     "recommendation": "補充推薦：微塵感知極淨光無線吸塵器 的優勢在偵測灰塵讓清潔更有感，但仍建議把沒有自動集塵納入取捨。",
     "score": 82,
     "voltage": "110V 台灣通路",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "Yahoo 購物中心標示原廠保固 1 年，範圍依保證書及賣場說明。",
     "tags": [
       "微塵感知",
       "無線",
@@ -2265,8 +2265,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26471,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 26468,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2307,14 +2307,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22501,
+      "converted": 22498,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-17 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-18 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2775,13 +2775,13 @@
       "currency": "TWD",
       "amount": 12499,
       "converted": 12499,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-18 Costco好市多同WD5M14A公開單品價NT$12,499（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "2026-12-19 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/Roborock_F25_ACE_Pro_ID.png?v=1766373303&width=600",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/Roborock-Floor-Scrubber-F25-ACE-Pro-WD5M14A/p/163011",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "installation": {
       "status": "not_stated",
       "note": "Costco所選頁明示含運、廠商原箱配送且不送離島，未列到府安裝；需自行依原廠說明放置充電座、注水並清潔污水箱。"

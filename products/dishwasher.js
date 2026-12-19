@@ -538,10 +538,10 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR35A900JVAOT/000001_1782872320.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 25376,
-      "converted": 25376,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同EFF3360VWB公開價NT$25,376，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "amount": 28888,
+      "converted": 28888,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同EFF3360VWB公開價NT$28,888，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -3650,11 +3650,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 25600,
-      "converted": 25600,
+      "amount": 23040,
+      "converted": 23040,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同HDWE16-46SC6SA公開價NT$25,600，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同HDWE16-46SC6SA公開價NT$23,040，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",

@@ -216,8 +216,8 @@
       "amount": 1190,
       "converted": 1190,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同G840／SKU 943-000781（既有單一版本）主商品區公開NT$1,190與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "羅技台灣旗艦店 943-000781 已售完。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
       "status": "not_stated",
@@ -225,7 +225,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g840-455396.jpg?v=1729180679&width=1220",
     "buyUrl": "https://store.logitech.tw/products/g840?variant=40438095970327",
-    "buyLabel": "羅技台灣旗艦店（943-000781）",
+    "buyLabel": "羅技台灣旗艦店（943-000781 售完）",
     "specs": [
       "類型：布面長桌墊；G840 XL 黑色 943-000781",
       "表面材質：布面",
@@ -2930,8 +2930,8 @@
       "amount": 2290,
       "converted": 2290,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同SKU版本售完，金額保留先前參考價",
-      "note": "2026-12-15 羅技台灣旗艦店同943-001617／SKU 943-001617（既有單一版本）選定頁主區明示售完；其他顏色、推薦商品與不同版本可購均不採。本卡NT$2,290保留為先前參考價，補貨與同版本金額請向通路確認，不推定整型停產。"
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 943-001617 單件 NT$2,290，未扣個人優惠、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2939,7 +2939,7 @@
     },
     "image": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-control-pdp/gallery/pro-x-control-mouse-pad-top-angle-gallery-1.png",
     "buyUrl": "https://store.logitech.tw/products/pro-x-control?variant=45539650568215",
-    "buyLabel": "羅技台灣旗艦店（同SKU售完）",
+    "buyLabel": "羅技台灣旗艦店（943-001617）",
     "specs": [
       "類型：布質控制向電競滑鼠墊，黑色943-001617；非POWERPLAY充電墊",
       "表面材質：精密針織布面",

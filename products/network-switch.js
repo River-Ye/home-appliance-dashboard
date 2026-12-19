@@ -908,11 +908,11 @@
     "type": "1g",
     "price": {
       "currency": "TWD",
-      "amount": 4725,
-      "converted": 4725,
-      "confidence": "2026-11-20 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 4613,
+      "converted": 4613,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DRAFBY-A900HAYMQ 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$4,725。"
+      "note": "2026-12-19 PChome 同GS108X公開價NT$4,613，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "installation": {
       "status": "excluded",
@@ -989,16 +989,16 @@
     "releaseDate": "2023-10-31",
     "historicalLow": {
       "status": "found",
-      "amount": 4620,
+      "amount": 4613,
       "currency": "TWD",
-      "converted": 4620,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAFBY-A900HAYMQ",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Netgear 網件 GS108X 8埠GbE + 1埠10G光纖 無網管交換器",
-      "evidenceSnippet": "Lowcast 同刊登 DRAFBY-A900HAYMQ 逐日價格於 2026-11-14 收在 NT$4,620。同日 PChome 同 SKU 原商品公開價格相同，API Qty 4。",
-      "sourceKind": "price_history",
+      "converted": 4613,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFBY-A900HAYMQ",
+      "sourceTitle": "NETGEAR GS108X 原商品頁",
+      "evidenceSnippet": "2026-12-19 原商品主標題：GS108X 8埠GbE + 1埠10G光纖 無網管交換器；PChome DRAFBY-A900HAYMQ 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 4；採公開價 NT$4,613。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-19",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1575,11 +1575,11 @@
     "type": "2_5g",
     "price": {
       "currency": "TWD",
-      "amount": 9870,
-      "converted": 9870,
-      "confidence": "2026-11-20 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 9458,
+      "converted": 9458,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DRAFJA-A900HY46J 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$9,870。"
+      "note": "2026-12-19 PChome 同MS308公開價NT$9,458，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "installation": {
       "status": "excluded",
@@ -1837,11 +1837,11 @@
     "type": "2_5g",
     "price": {
       "currency": "TWD",
-      "amount": 11445,
-      "converted": 11445,
-      "confidence": "2026-11-20 核對原商品主區及同一商品公開價和供貨條件",
+      "amount": 11033,
+      "converted": 11033,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome DRAFJA-A900HYYPE 原商品主區、完整型號／選定版本及可用購買動作已人工核對，已確認供貨；採公開價 NT$11,445。"
+      "note": "2026-12-19 PChome 同MS308E公開價NT$11,033，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "installation": {
       "status": "excluded",
@@ -2365,11 +2365,11 @@
     "type": "10g",
     "price": {
       "currency": "TWD",
-      "amount": 24990,
-      "converted": 24990,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 26867,
+      "converted": 26867,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同QSW-3216R-8S8T公開價NT$24,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-19 PChome 同QSW-3216R-8S8T公開價NT$26,867，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "installation": {
       "status": "excluded",

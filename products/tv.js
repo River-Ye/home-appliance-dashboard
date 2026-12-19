@@ -17,11 +17,11 @@
     "name": "65 型 OLED evo C5 4K 智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 61843,
-      "converted": 61843,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 62045,
+      "converted": 62045,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心自營，OLED65C5PTA 單件公開價 NT$61,843。滿 1 件享 87 折，活動至 2026-12-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。含標準安裝與舊機回收。"
+      "note": "2026-12-19 Yahoo購物中心同OLED65C5PTA公開價NT$62,045，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADYE1900JG394/000001_1762971547.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11585980",
@@ -223,10 +223,10 @@
     "name": "BRAVIA 7 65 型 Mini LED 4K Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 56899,
-      "converted": 56899,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 Yahoo購物中心同Y-65XR70公開價NT$56,899，未另扣個人券、點數與信用卡回饋。",
+      "amount": 54055,
+      "converted": 54055,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Yahoo購物中心同Y-65XR70公開價NT$54,055，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T06:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADFNA900K7VQ8/000001_1784011502.jpg",
@@ -942,15 +942,15 @@
     "name": "65 型 OLED 智慧聯網顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 81900,
-      "converted": 81900,
-      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "amount": 71800,
+      "converted": 71800,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "玉明電器屋 TV-65Z90BGT 公司貨單台 NT$71,800，跨區運費、樓層及壁掛費另計。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD09A900J9FAZ/000001_1761888394.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900JT6X6",
-    "buyLabel": "PChome 24h 購物（當日價格／供貨待確認）",
+    "buyUrl": "https://www.3uo.tw/ecommerce/TV-65Z90BGT/",
+    "buyLabel": "玉明電器屋",
     "specs": [
       "尺寸：不含底座 寬 144.4 x 深 5.8 x 高 89.2 cm；含底座 寬 144.4 x 深 34.8 x 高 91.5 cm",
       "重量：不含底座 25.5 kg；含底座 30.5 kg",
@@ -960,7 +960,7 @@
       "日本品牌調校",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "Panasonic TV-65Z90BGT 是電視類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "Panasonic TV-65Z90BGT 為 65 吋 4K OLED 聯網顯示器，搭載 Fire TV，支援 AirPlay 鏡像。",
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -973,7 +973,7 @@
     "recommendation": "同類推薦：可用來橫向比較面板技術、刷新率、系統與套組價格。",
     "score": 85,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "玉明電器屋標示原廠公司貨，全機保固 3 年。",
     "tags": [
       "OLED",
       "電影",
@@ -1032,8 +1032,8 @@
       ]
     },
     "installation": {
-      "status": "included_basic",
-      "note": "原頁標示含基本安裝及舊機回收。"
+      "status": "not_stated",
+      "note": "店家或原廠安排配送安裝，未明列基本安裝是否含在售價內。65 吋壁掛另收 NT$3,000，大理石另加 NT$1,000，跨區及樓層費另計。"
     }
   },
   {
@@ -1047,15 +1047,15 @@
     "name": "65 型 4K 144Hz VRR OLED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 79900,
-      "converted": 79900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "amount": 52690,
+      "converted": 52690,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "HOTAI 購公開價 NT$52,690，不含安裝及原廠贈品。無電梯 2 樓起每層另收 NT$100–200。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADIKA900HJGF2/000001_1782900149.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900HNTKI",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.hotaigo.com.tw/productdetail/hotai142507-65oled809.html",
+    "buyLabel": "HOTAI 購（小蔡電器）",
     "specs": [
       "尺寸：不含底座 寬 144.4 x 深 6.8 x 高 83 cm；含底座 寬 144.4 x 深 28 x 高 89.6 cm",
       "重量：不含底座 23 kg；含底座 28 kg",
@@ -1065,7 +1065,7 @@
       "Google TV",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "Philips 65OLED809 是電視類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "Philips 65OLED809 搭載 65 吋 OLED 面板與 Google TV，支援 4K 144Hz 和 VRR。若需桌上安裝或壁掛，請把施工費一併列入預算。",
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1078,7 +1078,7 @@
     "recommendation": "同類推薦：可用來橫向比較面板技術、刷新率、系統與套組價格。",
     "score": 84,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "小蔡電器標示公司正貨並附原廠保固證明。請保留發票，各零件期限依飛利浦台灣保固條款。",
     "tags": [
       "OLED",
       "遊戲",
@@ -1087,16 +1087,16 @@
     "releaseDate": "2024-05",
     "historicalLow": {
       "status": "found",
-      "amount": 62910,
+      "amount": 52690,
       "currency": "TWD",
-      "converted": 62910,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DPADIK-A900HJGF2",
-      "sourceTitle": "Philips 65OLED809 原SKU公開新品價",
-      "evidenceSnippet": "2026-11-05 人工核對公開新品價62910TWD，低於既有史低69900。Chrome原頁商品編號DPADIK-A900HJGF2，主商品65OLED809；商品價格明列折扣價62910、網路價69900，加入購物車可用；雙11任1件9折期間11/04–11/30。今日已實際顯示折扣價，非自行乘9折。",
+      "converted": 52690,
+      "sourceUrl": "https://www.hotaigo.com.tw/productdetail/hotai142507-65oled809.html",
+      "sourceTitle": "Philips 65OLED809 原商品頁",
+      "evidenceSnippet": "2026-12-19 原商品主標題：飛利浦【65OLED809】65吋OLED連網智慧顯示器(無安裝)；HOTAI 購列商品編號 65OLED809，65 吋 OLED 公司正貨附原廠保固證明，小蔡電器出貨，公開售價 NT$52,690。庫存顯示少於 10 件，可立即購買。不含安裝，未扣點數或回饋。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-05",
-      "note": "同型號可信新品公開價；不含個人券、點數、信用卡回饋、二手、福利、展示、拆封與整新品。"
+      "checkedAt": "2026-12-19",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1138,7 +1138,7 @@
     },
     "installation": {
       "status": "excluded",
-      "note": "原頁標示不含安裝及一樓簽收。"
+      "note": "本款售價不含安裝。無電梯 2 樓起每層另收 NT$100–200，特殊搬運由現場另行報價。"
     }
   },
   {
@@ -1152,14 +1152,15 @@
     "name": "65 型 OLED 4K Vision AI 智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 94900,
-      "converted": 94900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 91120,
+      "converted": 91120,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "myfone 網路價 NT$91,120，含標準安裝及舊機回收，不含原廠贈品。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900IXJZG/000001_1772871053.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900IXJZG",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203708767",
+    "buyLabel": "台灣大哥大 myfone 網路門市",
     "specs": [
       "尺寸：不含底座 寬 144.35 x 深 1.1 x 高 82.94 cm；含底座 寬 144.35 x 深 26.79 x 高 89.44 cm",
       "重量：不含底座 18.9 kg；含底座 29 kg",
@@ -1169,7 +1170,7 @@
       "高階 S95F 系列",
       "手機投影：AirPlay / SmartThings/Tap View"
     ],
-    "description": "Samsung QA65S95FAXXZW 是電視類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "Samsung QA65S95FAXXZW 是 S95F 系列的 65 吋 4K OLED 智慧顯示器，具抗反光面板，適合在採光充足的客廳觀看。",
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1182,7 +1183,7 @@
     "recommendation": "同類推薦：可用來橫向比較面板技術、刷新率、系統與套組價格。",
     "score": 83,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "台灣三星公告電視及智慧顯示器主機保固 24 個月，盒裝遙控器 12 個月。限台灣三星進口或銷售的產品，請保留購買憑證。",
     "tags": [
       "OLED",
       "高亮度",
@@ -1239,6 +1240,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "myfone 含原廠隨附配件可完成的標準安裝與舊機回收。追加材料或特殊搬運另計，無電梯 2 樓起每層另收 NT$100–200。偏遠地區及外島有配送限制。"
     }
   },
   {
@@ -1252,11 +1257,11 @@
     "name": "65 型 4K SQD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 56990,
-      "converted": 56990,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 54141,
+      "converted": 54141,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 Yahoo購物中心同65C8L公開價NT$56,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 Yahoo購物中心同65C8L公開價NT$54,141，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K2L4V/000001_1784823240.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12177125",
@@ -1353,10 +1358,10 @@
     "name": "65 型 4K QD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 30990,
-      "converted": 30990,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同65A400M公開價NT$30,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 29441,
+      "converted": 29441,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Yahoo購物中心同65A400M公開價NT$29,441，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K39X4/000001_1781238906.jpg",
@@ -1970,10 +1975,10 @@
     "name": "65型 4K QLED 120Hz Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 12880,
-      "converted": 12880,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 PChome 同CQ-65QX250公開價NT$12,880，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T08:59:59+08:00。",
+      "amount": 14391,
+      "converted": 14391,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同CQ-65QX250公開價NT$14,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
@@ -2073,8 +2078,8 @@
       "currency": "TWD",
       "amount": 21500,
       "converted": 21500,
-      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-18 賣場標示預購，預計出貨日 2026/12/21 至 2026/12/23。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-19 賣場標示預購，預計出貨日 2026/12/22 至 2026/12/24。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD0WA900I9LNS/000001_1769648262.jpg",
@@ -4811,11 +4816,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 31334,
-    "converted": 31334,
+    "amount": 31438,
+    "converted": 31438,
     "basis": "retailer_current",
-    "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-16 Yahoo購物中心同Y-65XR30M2公開價NT$31,334，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+    "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-19 Yahoo購物中心同Y-65XR30M2公開價NT$31,438，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
   },
   "installation": {
     "status": "included_basic",
@@ -4916,19 +4921,19 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 39999,
-    "converted": 39999,
+    "amount": 40841,
+    "converted": 40841,
     "basis": "retailer_current",
-    "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+    "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+    "note": "Yahoo 購物中心自營 65C7L 單件 NT$40,841。含桌上型安裝，壁掛及特殊施工費用另詢。活動至2026-12-21T06:59:59+08:00。未扣個人券、點數及信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",
-    "note": "含配送到府、桌放定位與運轉檢測；不含拆門與壁掛。偏遠地區、花東、樓層等可能加價，離島不送，預約前確認報價。"
+    "note": "含桌上型安裝，壁掛及特殊施工費用另詢。"
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hd1/hea/490097896554526.jpg",
-  "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-C7L-Premium-SQD-Mini-LED-Smart-Monitor-without-Tuner-Box-65C7L/p/161712",
-  "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12253076",
+  "buyLabel": "Yahoo 購物中心",
   "specs": [
     "尺寸：不含底座 寬 144.4 x 深 5.6 x 高 83.2 cm；含底座 寬 144.4 x 深 36.9 x 高 86.9 cm",
     "重量：官頁／Costco整機淨重 19.9 kg；台灣說明書整機淨重 21.1 kg",
@@ -4945,15 +4950,15 @@
   "pros": [
     "具台灣exact型號、官方電力與三年保固，可查到可信新品供貨",
     "1,152區控光、4K 144Hz與遊戲功能適合HDR和主機用途",
-    "Costco會員價含配送及基本桌放安裝，安裝範圍明示"
+    "公開價含桌上型安裝"
   ],
   "cons": [
     "官頁／Costco整機19.9kg、台灣說明書21.1kg互有差異，無法據此分列含座與無座；搬運及支架承重前須向台灣代理確認",
     "台灣型號說明書標2700nits，系列文宣有3000nits，不能把標示數字當跨條件實測",
     "288Hz是DLG遊戲加速，不能視為原生4K 288Hz",
-    "需會員；壁掛、偏遠、拆門及部分樓層施工可能另計"
+    "壁掛、偏遠配送及特殊樓層搬運可能另計。"
   ],
-  "bestFor": "想比較65吋SQD-Mini LED、4K高刷新與台灣保固，並可接受會員及安裝條件的客廳。",
+  "bestFor": "重視 65 吋 4K 高刷新、台灣保固與桌上型安裝的家庭。",
   "recommendation": "先用自己的串流、低解析度第四台及遊戲訊源看實機，再比較C8K、C8L與OLED價差；本款官網與手冊重量矛盾須先確認，壁掛不包含在基本安裝。",
   "releaseDate": "找不到",
   "historicalLow": {
@@ -5003,7 +5008,7 @@
   },
   "score": 89,
   "voltage": "台灣官方連結C7L-TW說明書第19頁65C7L明示100–240V／50–60Hz、3.5A、350W；台灣110V／60Hz範圍內。",
-  "warranty": "Costco台灣161712 exact 65C7L列3年保固；台灣總代理群光電子，線上報修及0800-828-772，實際保固範圍依條款。",
+  "warranty": "Yahoo 購物中心標示原廠保固 3 年，範圍依保證書及賣場說明。",
   "tags": [
     "SQD-Mini LED",
     "144Hz",

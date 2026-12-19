@@ -498,11 +498,11 @@
     "name": "滾筒全自動洗拖烘掃地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 16912,
-      "converted": 16912,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 19999,
+      "converted": 19999,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 PChome 同Qrevo Curv 2 Flow公開價NT$16,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T10:00:59+08:00。"
+      "note": "2026-12-19 PChome 同Qrevo Curv 2 Flow公開價NT$19,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JA04J/000001_1783562731.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
@@ -1381,8 +1381,8 @@
     "price": {
       "currency": "EUR",
       "amount": 949,
-      "converted": 33576,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 33639,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-13 德國官網已選黑色標準基站套裝，公開價 949 歐元，可加入購物車。未選配件組合。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1479,8 +1479,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18255,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 18253,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
@@ -2190,17 +2190,17 @@
     ],
     "releaseDate": "2026-02",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 12244,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ eufy Omni C28: 蝦皮商城 - Renza Filtration 濾網專家 適用 eufy 悠飛 Omni C28 自清潔掃拖一體全能機器人 掃拖機器人 耗材 配件 主刷 邊刷 集塵 型號/規格不相符；LBJ eufy Omni C28: Yahoo購物中心 eufy Omni C28全能機器人配件包 型號/規格不相符；LBJ eufy Omni C28: Momo富邦購物 【eufy】Omni C28全能機器人配件包 型號/規格不相符。"
+      "converted": 12244,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1273838537&cgp=13217",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 eufy Omni C28 黑色掃拖機器人",
+      "evidenceSnippet": "Yahoo 購物中心 eufy Omni C28 黑色掃拖機器人（品號 11990604）。LBJ 價格歷史顯示，2026-08-18 的最低價為 NT$12,244。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "採黑色完整機組，排除禮包及耗材。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2448,22 +2448,21 @@
     "name": "R5T 變頻濕拖掃地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 15105,
-      "converted": 15105,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-17 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
+      "amount": 12600,
+      "converted": 12600,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "玉明電器屋 LG R5-ULTIMATE1 公司貨公開特價 NT$12,600，未另扣會員優惠、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUC17/000001_1778123320.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10553011",
-    "buyLabel": "Yahoo 自營｜R5-ULTIMATE1（當日價格／供貨待確認）",
+    "buyUrl": "https://www.3uo.tw/ecommerce/R5-ULTIMATE1/",
+    "buyLabel": "玉明電器屋",
     "specs": [
-      "變頻濕拖",
-      "掃地機器人",
-      "LG ThinQ 生態",
-      "R5T 系列"
+      "乾吸與濕拖",
+      "自動集塵座",
+      "LG ThinQ 遠端操作與禁區設定"
     ],
-    "description": "LG R5-ULTIMATE1 是次旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "LG R5-ULTIMATE1 可乾吸與濕拖，搭配自動集塵，支援 ThinQ App 遠端操作與禁區設定。",
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -2472,11 +2471,11 @@
       "避障、越障或拖地細節可能少一階",
       "部分新功能會留給旗艦款"
     ],
-    "bestFor": "想要全能基站與高階清潔體驗，但不想把預算推到最高的人。",
+    "bestFor": "想同時乾吸與濕拖，並用自動集塵座減少手動清空頻率的家庭。",
     "recommendation": "LG 代表機：規格不追中系旗艦，但品牌售後與家電生態明確，適合偏好 LG 的家庭。",
     "score": 82,
     "voltage": "110V 台灣通路",
-    "warranty": "Yahoo 自營此賣場列 1 年保固，範圍依原廠條款，請保留購買證明。",
+    "warranty": "玉明電器屋標示原廠公司貨，全機、電池與馬達各保固 1 年，請保留發票及保證書。",
     "tags": [
       "次旗艦",
       "LG 生態",
@@ -2485,16 +2484,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 12816,
+      "amount": 12600,
       "currency": "TWD",
-      "converted": 12816,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1267908675&cgp=13086",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【LG樂金】R5T變頻濕拖掃地機器人 R5-ULTIMATE1",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Yahoo購物中心 / 【LG樂金】R5T變頻濕拖掃地機器人 R5-ULTIMATE1」最低價為 NT$12,816，最低點日期 2026-06-18。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "converted": 12600,
+      "sourceUrl": "https://www.3uo.tw/ecommerce/R5-ULTIMATE1/",
+      "sourceTitle": "LG R5-ULTIMATE1 原商品頁",
+      "evidenceSnippet": "2026-12-19 原商品主標題：LG R5T 濕拖掃地機器人 R5-ULTIMATE1；玉明電器屋原頁貨號 R5-ULTIMATE1，原價 NT$14,900，單台公開特價 NT$12,600。主商品標示 InStock、可加入購物車，購買須知明示原廠公司貨。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2546,52 +2545,53 @@
     "name": "R5 變頻濕拖掃地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 9490,
-      "converted": 9490,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 6990,
+      "converted": 6990,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "全國電子 LG R5-PROPLUS1 單台 NT$6,990，提供宅配或門市取貨。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUC1E/000001_1768835646.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBM2Z-A900IUC1E",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.elifemall.com.tw/product/2143844",
+    "buyLabel": "全國電子",
     "specs": [
-      "變頻濕拖",
-      "掃地機器人",
-      "入門 R5 系列",
-      "台灣通路"
+      "乾吸濕拖同步進行",
+      "360° LiDAR 雷射導航",
+      "防撞、雷射壓力與懸崖感測器",
+      "支援 LG ThinQ 遠端設定禁區"
     ],
-    "description": "LG R5-PROPLUS1 是次旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "LG R5-PROPLUS1 可同步吸塵與濕拖，以 360° LiDAR 繪製地圖，也能透過 LG ThinQ 設定清掃禁區。",
     "pros": [
-      "保留多數高階功能",
-      "價格通常比旗艦更容易入手"
+      "吸塵與濕拖可同步進行",
+      "可透過手機避開指定區域"
     ],
     "cons": [
-      "避障、越障或拖地細節可能少一階",
-      "部分新功能會留給旗艦款"
+      "遇到感測器難以判斷的低階差，建議在 App 設定禁區",
+      "掃拖後需自行清理拖布與集塵盒"
     ],
-    "bestFor": "想要全能基站與高階清潔體驗，但不想把預算推到最高的人。",
-    "recommendation": "LG 高 CP 補位：若只需要基礎掃拖與品牌售後，這台比追旗艦更省預算。",
+    "bestFor": "需要日常乾吸濕拖與手機禁區設定的家庭。",
+    "recommendation": "先確認門檻、樓梯及充電座位置。需要自動集塵時，另比較附集塵座的版本。",
     "score": 80,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "全國電子保固資訊列全機、變頻馬達與電池均保固 1 年。",
     "tags": [
-      "次旗艦",
-      "CP 值",
-      "濕拖"
+      "乾吸濕拖",
+      "雷射導航",
+      "ThinQ"
     ],
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 7999,
+      "amount": 6990,
       "currency": "TWD",
-      "converted": 7999,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1272992626&cgp=7999",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：LG樂金 CordZero™ R5 濕拖掃地機器人 R5-PROPLUS1",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Yahoo購物中心 / LG樂金 CordZero™ R5 濕拖掃地機器人 R5-PROPLUS1」最低價為 NT$7,999，最低點日期 2026-07-09。",
-      "sourceKind": "price_history",
+      "converted": 6990,
+      "sourceUrl": "https://www.elifemall.com.tw/product/2143844",
+      "sourceTitle": "LG R5-PROPLUS1 原商品頁",
+      "evidenceSnippet": "2026-12-19 原商品主標題：LG Cord Zero R5 濕拖清潔機器人- R5-PROPLUS1 R5-PROPLUS1；全國電子商品貨號 2143844 明列 R5-PROPLUS1 乾吸濕拖單機，公開價 NT$6,990，商品資料為新品且有庫存，提供加入購物車、直接購買及三個工作日出貨。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "checkedAt": "2026-12-19",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2644,8 +2644,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18199,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 18197,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2842,8 +2842,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13236,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 13234,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",

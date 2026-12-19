@@ -15,19 +15,20 @@
     "image": "https://cs-a.ecimg.tw/items/DSBE0MA900JD4AE/000001_1761016746.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 2890,
-      "converted": 2890,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 2700,
+      "converted": 2700,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "切切刀具鋪藤次郎 DP F-808 210 mm 牛刀單把 NT$2,700，未計運費。台灣訂單滿 NT$5,000 免運。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSBE0M-A900JD4AE",
+    "buyLabel": "切切刀具鋪",
+    "buyUrl": "https://www.chopchop.tw/zh-hant/products/tojiro-dp-vg10-gyuto-210-f-808",
     "specs": [
-      "刀具：日本製 藤次郎 DP 牛刀 210mm F-808 VG10 主廚刀",
-      "刀型/刃長依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除刮鬍刀/刀架/配件"
+      "刀具：藤次郎 DP F-808 牛刀，刃長 210 mm",
+      "VG10 雙刃，強化積層塑膠西式柄",
+      "全長 341 mm，重量 195 g",
+      "有口金，單把販售"
     ],
     "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
     "pros": [
@@ -43,7 +44,7 @@
     "bestFor": "想從一把主力刀或一組入門刀具開始升級備餐效率的人。",
     "recommendation": "本類 Top Pick：藤次郎 DP F-808 是口碑穩定的 VG10 主力牛刀，價格、鋒利度與耐用度都很均衡。",
     "voltage": "無電壓需求；需注意刀刃材質、磨刀方式與收納安全",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示",
+    "warranty": "切切刀具鋪提供售後聯絡與退換貨辦法，商品頁未列保固期限。",
     "score": 94,
     "budget": "mid",
     "tags": [
@@ -633,19 +634,19 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGY2A900G9G4W/000001_1682409496.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 3080,
-      "converted": 3080,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 3,080，購前請先確認供貨與實際金額。"
+      "amount": 4288,
+      "converted": 4288,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "掌廚總代理 WÜSTHOF GOURMET 17 cm 三德刀單把 NT$4,288，未扣紅利或回饋。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "momo（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0002057/goodsDetail/TP00020570002377",
+    "buyLabel": "掌廚購物網",
+    "buyUrl": "https://www.hichef.com.tw/products/1025046017",
     "specs": [
-      "刀具：《WUSTHOF》德國三叉牌GOURMET 17cm三德刀",
-      "刀型/刃長依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除刮鬍刀/刀架/配件"
+      "刀具：WÜSTHOF GOURMET 三德刀，刃長 17 cm",
+      "總長 29.5 cm，三鉚釘刀柄",
+      "德國索林根製，內容物為三德刀一把"
     ],
     "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
     "pros": [
@@ -661,7 +662,7 @@
     "bestFor": "想從一把主力刀或一組入門刀具開始升級備餐效率的人。",
     "recommendation": "刀具第 7 推薦：Wusthof Gourmet 17cm 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
     "voltage": "無電壓需求；需注意刀刃材質、磨刀方式與收納安全",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示",
+    "warranty": "總代理掌廚提供非人為造成的刀身及握把破裂、分離或變形保固，正常刀刃磨耗不在保固範圍。",
     "score": 88,
     "budget": "premium",
     "tags": [
@@ -1456,19 +1457,20 @@
     "name": "DP 牛刀 240mm",
     "price": {
       "currency": "TWD",
-      "amount": 3360,
-      "converted": 3360,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 3200,
+      "converted": 3200,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "切切刀具鋪藤次郎 DP F-809 240 mm 牛刀單把 NT$3,200，未計運費。台灣訂單滿 NT$5,000 免運。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE0MA900JD4AD/000001_1761016741.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSBE0M-A900JD4AD",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.chopchop.tw/zh-hant/products/tojiro-dp-vg10-gyuto-240-f-809",
+    "buyLabel": "切切刀具鋪",
     "specs": [
-      "240mm",
-      "VG10",
-      "主廚刀",
-      "日本製"
+      "刀具：藤次郎 DP F-809 牛刀，刃長 240 mm",
+      "VG10 雙刃，強化積層塑膠西式柄",
+      "全長 365 mm，重量 258 g",
+      "有口金，單把販售"
     ],
     "description": "TOJIRO F-809 補進本分類比較池，重點是240mm、VG10、主廚刀，適合和同類 Top Pick 依預算、售後與規格一起比較。",
     "pros": [
@@ -1483,7 +1485,7 @@
     "recommendation": "補充推薦：DP 牛刀 240mm 的優勢在刀長適合大量備料，但仍建議把240mm 對小砧板偏長納入取捨。",
     "score": 86,
     "voltage": "無需用電",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "切切刀具鋪提供售後聯絡與退換貨辦法，商品頁未列保固期限。",
     "tags": [
       "主廚刀",
       "日本製",

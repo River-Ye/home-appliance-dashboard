@@ -801,9 +801,9 @@
       "currency": "TWD",
       "amount": 13410,
       "converted": 13410,
-      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-18 賣場標示預購，預計出貨日 2026/12/20 至 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-19 賣場標示預購，預計出貨日 2026/12/21 至 2026/12/23。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
@@ -1088,8 +1088,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-18 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-19 賣場標示預購，預計出貨日 2026/12/30 至 2027/01/01。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
@@ -2575,13 +2575,13 @@
       "currency": "TWD",
       "amount": 8999,
       "converted": 8999,
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。T50 二代規格不同，保留一代參考價，供貨待確認。"
+      "note": "原連結目前轉至 T50 二代，無法確認一代庫存。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "image": "https://www.sidiz.com.tw/cdn/shop/files/SIDIZ_MOMO_T50_5_1200x1200.jpg?v=1699345664",
     "buyUrl": "https://www.sidiz.com.tw/products/sidiz-t50",
-    "buyLabel": "SIDIZ 台灣（原頁失效）",
+    "buyLabel": "SIDIZ 台灣（連結轉至二代）",
     "installation": {
       "status": "excluded",
       "note": "SIDIZ 台灣官方頁提供組裝說明，商品需自行組裝；已組裝商品會影響退貨權益，頁面未把到府組裝列入售價。"

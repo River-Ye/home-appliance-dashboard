@@ -901,8 +901,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6883,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 6882,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -983,8 +983,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5791,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 5790,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1102,8 +1102,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3607,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 3606,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1287,10 +1287,10 @@
     "name": "HPE Aruba Instant On 4x4 Wi-Fi 6 室內 AP",
     "price": {
       "currency": "TWD",
-      "amount": 21112,
-      "converted": 21112,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同Instant On AP25公開價NT$21,112，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "amount": 20788,
+      "converted": 20788,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同Instant On AP25公開價NT$20,788，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJRA900JB5QX/000001_1759459286.jpg",
@@ -1327,16 +1327,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 21112,
+      "amount": 20788,
       "currency": "TWD",
-      "converted": 21112,
+      "converted": 20788,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJR-A900JB5QX",
-      "sourceTitle": "PChome 商品頁：Aruba HPE IOn 無線基地台AP25 室內型4x4 Wi-Fi 6 AP (R9B28A) / Aruba HPE IOn 無線基地台AP25 室內型4x4 Wi-Fi 6 AP (R9B28A)",
-      "evidenceSnippet": "PChome 商品 API 於 2026-07-10 回傳同一商品頁「Aruba HPE IOn 無線基地台AP25 室內型4x4 Wi-Fi 6 AP (R9B28A) / Aruba HPE IOn 無線基地台AP25 室內型4x4 Wi-Fi 6 AP (R9B28A)」查核價 NT$21,112，低於原先記錄史低。",
+      "sourceTitle": "Aruba Instant On AP25 原商品頁",
+      "evidenceSnippet": "2026-12-19 原商品主標題：HPE IOn 無線基地台AP25 室內型4x4 Wi-Fi 6 AP (R9B28A)昌運監視器；PChome DRAFJR-A900JB5QX 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 4；採公開價 NT$20,788。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-07-10",
-      "note": "採用 PChome 24h 同一商品頁可公開查核現價作為本次觀測到的最低價；同型號/規格並排除會員個人化折扣、信用卡回饋、點數、二手、福利品、展示機、箱損、拆封與整新品。"
+      "checkedAt": "2026-12-19",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1387,10 +1387,10 @@
     "name": "HPE Aruba Instant On Wi-Fi 6E 三頻 AP",
     "price": {
       "currency": "TWD",
-      "amount": 19111,
-      "converted": 19111,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同Instant On AP32公開價NT$19,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "amount": 18787,
+      "converted": 18787,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同Instant On AP32公開價NT$18,787，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJRA900JB5RW/000001_1759459789.jpg",
@@ -1588,8 +1588,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4699,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 4698,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1694,8 +1694,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10159,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 10157,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1792,9 +1792,9 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 Yahoo購物中心同RT-BE82U公開價NT$4,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$4,990。未扣個人優惠券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900IV4B6/000001_1783556530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
@@ -1827,17 +1827,17 @@
     ],
     "releaseDate": "2025-04-30",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3988,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ ASUS RT-BE82U: Momo富邦購物 (店+)【ASUS 華碩】RT-BE82U BE6500 雙頻 WiFi 7 AiMesh 路由器 分享器 型號/規格不相符；LBJ ASUS RT-BE82U: 蝦皮商城 - 蝦皮直營 - 3C家電館 ASUS 華碩 RT-BE82U 路由器 WiFi 7 Ai Mesh 6500Mbps 分享器 廠商直送 型號/規格不相符；LBJ ASUS RT-BE82U: 蝦皮商城 - ROG 華碩授權店 | 電競周邊館 ASUS 華碩 RT-BE82U 路由器 WiFi 7 雙頻 AiMesh 分享器 Wifi分享器 網路交換器 型號/規格不相符。"
+      "converted": 3988,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1261039160&cgp=4741",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 ASUS RT-BE82U 雙頻 BE6500 路由器",
+      "evidenceSnippet": "Yahoo 購物中心 ASUS RT-BE82U 雙頻 BE6500 路由器（品號 11798654）。LBJ 價格歷史顯示，2026-03-11 的最低價為 NT$3,988。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "Yahoo 與 momo 同款價格歷史均有 NT$3,988 紀錄。只計單機版。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1889,21 +1889,22 @@
     "name": "BE15000 三頻 Wi-Fi 7 10G 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 5999,
-      "converted": 5999,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 8999,
+      "converted": 8999,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "AUTOBUY 三頻 Wi-Fi 7 路由器單台 NT$8,999，含稅免運。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJBA900I4F5A/000001_1780372394.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJB-A900I4F5A",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.autobuy.tw/3c/prod_412971",
+    "buyLabel": "AUTOBUY 購物中心",
     "specs": [
       "Wi-Fi 7",
       "BE15000 三頻",
       "Mesh：支援 EasyMesh",
       "10G + 多 Gigabit"
     ],
-    "description": "TP-Link Archer BE700 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "TP-Link Archer BE700 是支援 EasyMesh 的三頻 Wi-Fi 7 路由器，提供 10G 網路埠，適合有高速有線設備的家庭。",
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -1913,10 +1914,10 @@
       "多 Gigabit 或 Wi-Fi 7 效益需終端裝置與網路速率配合"
     ],
     "bestFor": "有 NAS、2G/10G 內網或高階遊戲需求，但不一定要 Mesh 套組的人。",
-    "recommendation": "高階單機 CP：比頂規 BE805/BE900 便宜不少，仍有三頻與 10G 能力。",
+    "recommendation": "先核對 NAS、電腦及數據機的網路埠速率。需要跨樓層覆蓋時，另估 EasyMesh 節點與回程佈線費用。",
     "score": 85,
     "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "AUTOBUY 商品頁未明列本款保固年限，購買前請確認台灣原廠保固及送修方式。",
     "tags": [
       "EasyMesh",
       "10G",
@@ -1987,11 +1988,11 @@
     "name": "BE9500 Wi-Fi 7 三頻 2.5G Mesh 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 5599,
-      "converted": 5599,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 5487,
+      "converted": 5487,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同R95公開價NT$5,599，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 PChome 同R95公開價NT$5,487，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ6A900IZ71A/000001_1755490950.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAF09-A900IXX1D",
@@ -2088,19 +2089,20 @@
       "currency": "TWD",
       "amount": 5490,
       "converted": 5490,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "三井 3C 單台 NT$5,490，未折抵需自行選用的優惠券，未計加購項目。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAF02A900I473A/000001_1732699929.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAF02-A900I473A",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.sanjing3c.com.tw/mobile/product.php?id=CLAC003",
+    "buyLabel": "三井 3C 購物網",
     "specs": [
       "Wi-Fi 7",
-      "BE11000 三頻",
-      "Mesh：支援 Mesh",
-      "2.5G/Gigabit 依商品頁"
+      "BE11000 三頻，2.4／5／6 GHz",
+      "Mesh：可另購相容節點擴充",
+      "支援 MLO 與 320 MHz 通道"
     ],
-    "description": "Acer Predator Connect T7 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "Acer Predator Connect T7 提供 2.4、5 與 6 GHz 三頻 Wi-Fi 7，支援 MLO 多重連接與 Mesh 網路。",
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2110,10 +2112,10 @@
       "多 Gigabit 或 Wi-Fi 7 效益需終端裝置與網路速率配合"
     ],
     "bestFor": "Acer/Predator 使用者、想要電競外型和三頻 Wi-Fi 7 的人。",
-    "recommendation": "電競特色款：價格相對友善且支援 Mesh，但管理生態成熟度仍可和 ASUS/TP-Link 比較。",
+    "recommendation": "適合已有支援 6 GHz 的遊戲裝置，並希望逐步擴充 Mesh 覆蓋範圍的家庭。",
     "score": 83,
     "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "三井 3C 商品規格列保固 1 年，實際範圍依台灣原廠條款。",
     "tags": [
       "Mesh",
       "電競",
@@ -2184,11 +2186,11 @@
     "name": "AX3000 Wi-Fi 6 Mesh 網狀路由器三入組",
     "price": {
       "currency": "TWD",
-      "amount": 5499,
-      "converted": 5499,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 5387,
+      "converted": 5387,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同Halo H80X 3入公開價NT$5,499，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 PChome 同Halo H80X 3入公開價NT$5,387，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFEMA900F9H1Y/000001_1774858877.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFEM-A900F9H1Y",
@@ -2368,11 +2370,11 @@
     "name": "BE3600 雙頻 Gigabit Wi-Fi 7 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 2099,
-      "converted": 2099,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 2299,
+      "converted": 2299,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 PChome 同Archer BE220公開價NT$2,099，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 PChome 同Archer BE220公開價NT$2,299，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLVA900K13CR/000001_1779257487.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN09-A900IK1F1",
@@ -2568,8 +2570,8 @@
       "currency": "TWD",
       "amount": 1990,
       "converted": 1990,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同BE5公開價NT$1,990，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$1,990。未扣個人優惠券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJDA900JJ4D4/000001_1765268990.jpg",
@@ -2665,21 +2667,22 @@
     "name": "BE3600 Wi-Fi 7 2.5G 無線 Mesh 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 2599,
-      "converted": 2599,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 2590,
+      "converted": 2590,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "3C Town 的 D-Link M36 單台 NT$2,590，擴充 Mesh 節點需另購。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ6A900JFC98/000001_1782210759.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ6-A900JFC98",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.3ctown.com.tw/product_show.php?product_code=0000000098006",
+    "buyLabel": "3C Town 購物中心",
     "specs": [
       "Wi-Fi 7",
-      "BE3600 雙頻",
-      "Mesh：支援 AQUILA PRO AI Mesh",
-      "2.5G + Gigabit"
+      "BE3600 雙頻，2.4／5 GHz",
+      "Mesh：可另購相容 AQUILA PRO AI 路由器或延伸器擴充",
+      "1 個 2.5G WAN 與 3 個 2.5G LAN"
     ],
-    "description": "D-Link M36 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "D-Link M36 支援 160 MHz 頻寬及 MLO，具備四個 2.5G 網路埠。若要連接 NAS，可先確認電腦與 NAS 的網路埠速率。",
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2689,10 +2692,10 @@
       "多 Gigabit 或 Wi-Fi 7 效益需終端裝置與網路速率配合"
     ],
     "bestFor": "偏好 D-Link、想先買單顆 Mesh 節點再擴充的人。",
-    "recommendation": "D-Link 入門 Mesh：價格低、通路清楚，適合先買一顆測試覆蓋。",
+    "recommendation": "可先以單台測試住家覆蓋範圍，再依需要另購 AQUILA PRO AI 相容節點。",
     "score": 79,
     "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "3C Town 商品頁標示保固 1 年，實際期限及範圍以台灣原廠公告為準。",
     "tags": [
       "Mesh",
       "D-Link",
@@ -2864,12 +2867,12 @@
       "currency": "TWD",
       "amount": 10990,
       "converted": 10990,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFE5A900JUA8C/000001_1774227439.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8Linksys-MX5502-AH-AX5400-Velop-Mesh-WiFi-6%E9%9B%99%E9%A0%BB%E7%B6%B2-12019533.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心（原刊登已停售）",
     "specs": [
       "Wi-Fi 6",
       "AX5400 雙頻",
@@ -2961,34 +2964,35 @@
     "name": "三頻 Wi-Fi 6 Router 無線路由器",
     "price": {
       "currency": "TWD",
-      "amount": 9999,
-      "converted": 9999,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 9587,
+      "converted": 9587,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "PChome 單台 NT$9,999，12 月 19 日滿 NT$6,000 折 NT$412，折後 NT$9,587。未另扣折價券或點數。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4VA900JIQU0/000001_1764896894.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4V-A900JIQU0",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DRAGCM-A900FQBH5",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "Wi-Fi 6",
       "AX6600 三頻",
-      "Mesh：未特別標示 Mesh",
-      "2.5G + Gigabit"
+      "Mesh：可作主路由，另購 RT6600ax、WRX560 或 MR2200ac 擴充",
+      "1 個 2.5GbE 埠可切換 WAN 或 LAN，另有 1 個 Gigabit WAN 與 3 個 Gigabit LAN"
     ],
-    "description": "Synology RT6600ax 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "Synology RT6600ax 可將家用裝置分到最多五個獨立網路，適合想把工作電腦與智慧家電分開管理的家庭。",
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
     ],
     "cons": [
-      "未特別標示 Mesh，不建議作為 2-3 台串接首選",
-      "多 Gigabit 或 Wi-Fi 7 效益需終端裝置與網路速率配合"
+      "2.5GbE 埠只有一個，規劃高速網路時需取捨 WAN 與 LAN 用途",
+      "擴大覆蓋需另購相容節點"
     ],
     "bestFor": "想要 Synology SRM、安全控管與三頻 Wi-Fi 6 的進階家庭。",
-    "recommendation": "進階管理推薦：適合懂網路設定的人，純 Mesh 覆蓋則 WRX560 更直覺。",
+    "recommendation": "可先用 RT6600ax 管理網路分區，再依收訊死角增設相容的 Synology Mesh 節點。",
     "score": 78,
-    "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
+    "voltage": "變壓器輸入 AC 100–240V、50/60Hz",
+    "warranty": "Synology 台灣標示保固 2 年，自收據所列購買日起算。",
     "tags": [
       "三頻",
       "Synology",
@@ -3538,10 +3542,10 @@
     "name": "Wi-Fi 6E 三頻電競路由器",
     "price": {
       "currency": "TWD",
-      "amount": 7990,
-      "converted": 7990,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 PChome 同RadiX AXE6600公開價NT$7,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 7578,
+      "converted": 7578,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同RadiX AXE6600公開價NT$7,578，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFKSA900HEQVN/000001_1713512948.jpg",
@@ -3637,10 +3641,10 @@
     "name": "Wi-Fi 7 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 2990,
-      "converted": 2990,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同Connect Ovia T360公開價NT$2,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 2878,
+      "converted": 2878,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同Connect Ovia T360公開價NT$2,878，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ8A900JSZV4/000001_1773200906.jpg",
@@ -3921,8 +3925,8 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同QHora-301W公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$9,999。未扣個人優惠券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAG6JA900AUW3D/000001_1626400932.jpg",
@@ -4804,9 +4808,9 @@
       "currency": "TWD",
       "amount": 27990,
       "converted": 27990,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 Yahoo購物中心同ROG Rapture GT-BE19000AI公開價NT$27,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$27,990。未扣個人優惠券、點數或信用卡回饋。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/FF5DB299-9708-4259-ABF9-167FDC7166BD",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
@@ -5560,8 +5564,8 @@
       "amount": 4999,
       "converted": 4999,
       "basis": "retailer_current",
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同M95公開價NT$4,999，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$4,999。未扣個人優惠券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",

@@ -3033,20 +3033,20 @@
     "name": "GENERAL ASCG022KMTC / AOCG022KMTC 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 18618,
-      "converted": 18618,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 22020,
+      "converted": 22020,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "Yahoo 購物中心自營，ASCG022KMTC / AOCG022KMTC 單件公開價 NT$18,618。未另扣個人券、點數或信用卡回饋。室內外機完整組價，不含安裝。"
+      "note": "myfone 室內機 ASCG022KMTC 與室外機 AOCG022KMTC 完整組網路價 NT$22,020，含標準安裝及舊機回收。先前 NT$18,618 的歷史紀錄不含安裝。"
     },
     "installation": {
-      "status": "excluded",
-      "note": "Yahoo 自營室內外機完整組價未含基本安裝。配送、舊機回收、銅管、鑽孔、室外機架、配電與危險施工費用另詢。"
+      "status": "included_basic",
+      "note": "myfone 含標準安裝與舊機回收。無電梯 2 樓起每層另收 NT$100–200，偏遠地區及外島不配送。超長配管、鑽孔、架台、配電及危險施工費用另確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAF24A900IR3AW/000001_1746523973.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12109461",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203693081",
+    "buyLabel": "台灣大哥大 myfone 網路門市",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 ASCG022KMTC；室外機 AOCG022KMTC",
@@ -3061,7 +3061,7 @@
       "冷媒：R32",
       "運轉音：室內機冷房高 38／靜 20 dB(A)；室外機冷房 45 dB(A)",
       "智慧功能：家用 App 控制器為選購品",
-      "安裝／配管：液管 φ6.35 mm／氣管 φ9.52 mm；最大配管 20 m；Yahoo 自營室內外機完整組價未含基本安裝。配送、舊機回收、銅管、鑽孔、室外機架、配電與危險施工費用另詢。"
+      "安裝／配管：液管 φ6.35 mm／氣管 φ9.52 mm；最大配管 20 m；myfone 含標準安裝與舊機回收。無電梯 2 樓起每層另收 NT$100–200，偏遠地區及外島不配送。超長配管、鑽孔、架台、配電及危險施工費用另確認。"
     ],
     "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 4 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
     "pros": [
@@ -3070,7 +3070,7 @@
       "尺寸：室內機 寬 83.4 x 深 22.2 x 高 27 cm；室外機 寬 66.3 x 深 29 x 高 54.1 cm；重量：室內機 10 kg；室外機 23 kg"
     ],
     "cons": [
-      "公開價未包含基本安裝",
+      "標準安裝以外的配管與特殊施工可能另收費",
       "西曬、頂樓、挑高或開放空間不可只按坪數上限選機",
       "官方無響室噪音值與實際環境仍會不同"
     ],
@@ -3130,14 +3130,14 @@
     },
     "score": 88,
     "voltage": "單相 220V／60Hz 台灣住宅規格；安裝前須確認專用迴路、線徑、接地與無熔絲開關",
-    "warranty": "Yahoo 自營賣場標示保固 5 年，官網登錄可延長至 10 年，實際適用條件與範圍依台灣原廠條款。",
+    "warranty": "myfone 標示保固期限依台灣原廠公告，購買前請向原廠確認本組機型適用的保固年限與登錄條件。",
     "tags": [
       "一對一分離式變頻冷暖",
       "4坪內",
       "small",
       "R32",
       "一級能效",
-      "安裝另估",
+      "含基本安裝",
       "日系品牌"
     ]
   },
@@ -3285,20 +3285,20 @@
     "name": "GENERAL ASCG063KMTC / AOCG063KMTC 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 59660,
-      "converted": 59660,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 39456,
+      "converted": 39456,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "PChome 室內機 ASCG063KMTC 與室外機 AOCG063KMTC 一組 NT$39,456，含標準安裝。單件 92 折至 2027-01-04 23:59（台灣時間），未扣點數或信用卡回饋。"
     },
     "installation": {
-      "status": "excluded",
-      "note": "PChome 公開完整組價含運送、拆箱定位與舊機回收，未含基本安裝；銅管、鑽孔、室外機架、配電與危險施工須另行估價。"
+      "status": "included_basic",
+      "note": "完整室內外機組含標準安裝，超出基本範圍的銅管、鑽孔、室外機架、配電及危險施工須另行估價。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAF24A900IR3NA/000001_1746525613.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPAF24-A900IR3NA",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAFDI-A900KQ1BV",
+    "buyLabel": "PChome（含標準安裝）",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 ASCG063KMTC；室外機 AOCG063KMTC",
@@ -3313,7 +3313,7 @@
       "冷媒：R32",
       "運轉音：室內機冷房高 50／靜 34 dB(A)；室外機冷房 55 dB(A)",
       "智慧功能：家用 App 控制器為選購品",
-      "安裝／配管：液管 φ6.35 mm／氣管 φ12.7 mm；最大配管 30 m；PChome 公開完整組價含運送、拆箱定位與舊機回收，未含基本安裝；銅管、鑽孔、室外機架、配電與危險施工須另行估價。"
+      "安裝／配管：液管 φ6.35 mm／氣管 φ12.7 mm；最大配管 30 m；完整室內外機組含標準安裝，超出基本範圍的銅管、鑽孔、室外機架、配電及危險施工須另行估價。"
     ],
     "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 11 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
     "pros": [
@@ -3322,7 +3322,7 @@
       "尺寸：室內機 寬 83.4 x 深 23.9 x 高 27 cm；室外機 寬 79.9 x 深 29 x 高 63.2 cm；重量：室內機 11 kg；室外機 38 kg"
     ],
     "cons": [
-      "公開價未包含基本安裝",
+      "超出標準安裝的項目另計",
       "西曬、頂樓、挑高或開放空間不可只按坪數上限選機",
       "官方無響室噪音值與實際環境仍會不同"
     ],
@@ -3331,16 +3331,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 59660,
+      "amount": 39456,
       "currency": "TWD",
-      "converted": 59660,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAF24-A900IR3NA",
-      "sourceTitle": "Lowcast 比價趨勢：PChome FUJITSU 富士通 11坪內《冷暖型-優級系列》變頻分離式冷氣 ASCG063KMTC/AOCG063KMTC 含運送+拆箱定位+舊機回收",
-      "evidenceSnippet": "Lowcast 同刊登 DPAF24-A900IR3NA 逐日價格於 2026-11-14 收在 NT$59,660。同日 PChome 同 SKU 原商品公開價格相同，API Qty 20。",
-      "sourceKind": "price_history",
+      "converted": 39456,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAFDI-A900KQ1BV",
+      "sourceTitle": "GENERAL ASCG063KMTC / AOCG063KMTC 原商品頁",
+      "evidenceSnippet": "2026-12-19 原商品主標題：變頻冷暖分離式冷氣10坪【ASCG063KMTC-AOCG063KMTC】；新刊登 DPAFDI-A900KQ1BV 的機組、庫存、單件促銷與加入購物車按鈕均已核對。PChome 室內機 ASCG063KMTC 與室外機 AOCG063KMTC 一組 NT$39,456，含標準安裝。單件 92 折至 2027-01-04 23:59（台灣時間），未扣點數或信用卡回饋。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-19",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3382,14 +3382,14 @@
     },
     "score": 88,
     "voltage": "單相 220V／60Hz 台灣住宅規格；安裝前須確認專用迴路、線徑、接地與無熔絲開關",
-    "warranty": "GENERAL 台灣公司貨；PChome 標示全機保固 10 年，實際年限與零件範圍依原廠保證書",
+    "warranty": "PChome 標示原廠保固 1 年，實際期限與適用範圍依台灣原廠保證書。",
     "tags": [
       "一對一分離式變頻冷暖",
       "11坪內",
       "living_dining",
       "R32",
       "一級能效",
-      "安裝另估",
+      "含基本安裝",
       "日系品牌"
     ]
   },

@@ -1106,8 +1106,8 @@
       "amount": 56900,
       "converted": 56900,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 人工核對台灣官方總代理瑞技9087138原商品主區：h1 JURA E6全彩中文脈衝精萃式咖啡機，現價56900、劃線67000、數量1，加入購物車與立即結帳可用，無售完標記。台灣原廠exact 15465產品頁externalBuyUrl直接指向此商品，非US SKU價格。",
-      "note": "台灣官方總代理公開新品主價NT$56,900；未扣會員券、點數或信用卡回饋。官方購物說明為確認付款後7個工作日內出貨，配送地區及離島費用依商店條款，不承諾即日出貨。"
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "JURA 台灣總代理原頁標示售完補貨中。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
       "status": "not_stated",
@@ -1115,7 +1115,7 @@
     },
     "image": "https://api.jura.com/media/global/images/home-products/e-linie-2022/e6/e6-platin-ec-15440/e6_ec_platin_packshot.jpg?cb=243930",
     "buyUrl": "https://store.eurocafe.com.tw/SalePage/Index/9087138",
-    "buyLabel": "JURA台灣總代理瑞技官方商城",
+    "buyLabel": "JURA 台灣總代理（補貨中）",
     "specs": [
       "類型：全自動",
       "使用原料：咖啡豆；另設預磨咖啡粉槽",
@@ -1419,17 +1419,18 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "台灣飛利浦家電官網 EMS5110/02 單機售價 NT$4,990，未扣個人折價券、紅利或導購回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/69fb8a2ae4-Gd-11322933.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/Philips-%E9%A3%9B%E5%88%A9%E6%B5%A6-Saeco%E5%8D%8A%E8%87%AA%E5%8B%95%E7%BE%A9%E5%BC%8F%E5%92%96%E5%95%A1%E6%A9%9F-EMS5110-02-11322933.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyUrl": "https://www.philips-da.com.tw/products/ems5110",
+    "buyLabel": "台灣飛利浦家電官方商城",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",
       "研磨系統：需外接磨豆機；使用咖啡粉",
-      "萃取／沖煮：52mm 沖煮把手；單份、雙份與咖啡包粉杯；萃取細節查不到",
+      "萃取／沖煮：52mm 沖煮把手，含單份、雙份與咖啡包粉杯；15 bar 幫浦、壓力表及 Thermoblock 加熱系統",
       "奶泡：手動蒸汽奶泡管",
       "容量：水箱 1.2L",
       "尺寸：寬 20.0 x 深 31.0 x 高 31.5 cm",
@@ -1506,7 +1507,7 @@
     },
     "score": 82,
     "voltage": "110V／60Hz 台灣公司貨；使用前確認獨立接地插座與迴路負載",
-    "warranty": "台灣飛利浦公司貨；官方頁標示全球 2 年保固",
+    "warranty": "台灣飛利浦家電官網購買免登錄，享原廠全球 2 年保固。",
     "tags": [
       "半自動",
       "CP 值",

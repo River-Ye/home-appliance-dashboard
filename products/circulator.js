@@ -200,11 +200,11 @@
     "name": "10 吋 DC 直流遙控空氣循環扇",
     "price": {
       "currency": "TWD",
-      "amount": 4310,
-      "converted": 4310,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 4324,
+      "converted": 4324,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 自營滿一件 87 折，活動至 2027-06-30T23:59:59+08:00。約 3 至 7 個工作天內聯絡配送，偏遠地區及外島不送。未扣點數、登記或信用卡回饋。"
+      "note": "2026-12-19 Yahoo購物中心同F-E10HMD公開價NT$4,324，未另扣個人券、點數與信用卡回饋。公開活動至2027-06-30T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLYA900EV5DV/000001_1649666306.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9844648",
@@ -1456,13 +1456,13 @@
       "currency": "TWD",
       "amount": 6400,
       "converted": 6400,
-      "confidence": "2026-11-12 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "PChome 原 SKU DMABLY-A900H2H5C 的 Name 與 Nick 和前次人工獨立確認紀錄逐字一致，本次重查 Qty 19、公開價 NT$6400。原選定規格不變。"
+      "note": "2026-12-19 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLYA900H2H5C/000001_1782200669.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMABLY-A900H2H5C",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "DC",
       "雙渦輪",

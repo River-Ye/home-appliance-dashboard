@@ -333,11 +333,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/16E678AC30-SP-17622644.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 11111,
-      "converted": 11111,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 12490,
+      "converted": 12490,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T10:00:59+08:00。"
+      "note": "2026-12-19 PChome 同WEHC10BBS公開價NT$12,490，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -350,7 +350,7 @@
       "蒸氣/除菌：依商品頁標示",
       "自動投入：依商品頁標示",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
+      "比價以同型號洗脫烘主機為準，排除福利品、展示機、底座及配件。"
     ],
     "description": "聚焦洗衣與烘乾整合機，依洗/乾容量、熱泵或冷凝方式、洗程時間、空間節省、價格與售後排序。",
     "pros": [
@@ -1292,9 +1292,9 @@
       "currency": "TWD",
       "amount": 21912,
       "converted": 21912,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T08:59:59+08:00。"
+      "note": "2026-12-19 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -1551,17 +1551,17 @@
     "category": "washerdryer",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 18834,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Toshiba TWD-BJ130M4G: Yahoo購物中心 TOSHIBA東芝 TWD-BJ130M4G 12公斤 變頻溫水洗脫烘滾筒洗衣機 白色 型號/規格不相符；LBJ Toshiba TWD-BJ130M4G: 樂天市場 - 愛買線上購物 愛買線上購物 TOSHIBA東芝12KG洗脫烘變頻滾筒洗衣機TWD-BJ130M4G含配送+安裝【愛買】 非採用通路或含排除條件；LBJ Toshiba TWD-BJ130M4G: 蝦皮商城 - 愛買線上購物 TOSHIBA東芝12KG洗脫烘變頻滾筒洗衣機TWD-BJ130M4G含配送+安裝【愛買】 非採用通路或含排除條件。"
+      "converted": 18834,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1286439676&cgp=18900",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 TOSHIBA TWD-BJ130M4G 12 公斤滾筒洗脫烘",
+      "evidenceSnippet": "momo 購物網 TOSHIBA TWD-BJ130M4G 12 公斤滾筒洗脫烘（品號 15570670）。LBJ 價格歷史顯示，2026-11-07 的最低價為 NT$18,834。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "採 12 公斤洗脫烘完整機種，不與單洗機或其他容量混列。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1612,10 +1612,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/41046DB844-SP-12334280.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 37260,
-      "converted": 37260,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 Yahoo購物中心同NA-V150MDH公開價NT$37,260，未另扣個人券、點數與信用卡回饋。",
+      "amount": 35025,
+      "converted": 35025,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Yahoo購物中心同NA-V150MDH公開價NT$35,025，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2658,10 +2658,10 @@
     "image": "https://pstw.panasonic.com.tw/shop/Upload/Product/20260514190222S44S2J5E.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 39512,
-      "converted": 39512,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 PChome 同NA-SD10TB公開價NT$39,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T08:59:59+08:00。",
+      "amount": 37716,
+      "converted": 37716,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同NA-SD10TB公開價NT$37,716，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2705,16 +2705,16 @@
     "releaseDate": "2026",
     "historicalLow": {
       "status": "found",
-      "amount": 38614,
+      "amount": 37716,
       "currency": "TWD",
-      "converted": 38614,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1H-A900JXCDB",
-      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic 國際牌 10.5公斤日本製洗劑自投低溫柔護烘乾洗脫烘滾筒洗衣機NA-SD10TB(雪霧白)",
-      "evidenceSnippet": "Lowcast 85 天記錄中，11/4 的 NA-SD10TB（10.5 公斤雪霧白）最低為 NT$38,614。2026-11-04 PChome DPAI1H-A900JXCDB 的公開折扣價相同，當次庫存 20 件。",
-      "sourceKind": "price_history",
+      "converted": 37716,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900JXCDB",
+      "sourceTitle": "Panasonic NA-SD10TB 原商品頁",
+      "evidenceSnippet": "2026-12-19 原商品主標題：10.5公斤日本製洗劑自投低溫柔護烘乾洗脫烘滾筒洗衣機NA-SD10TB(雪霧白)；PChome DPAI1H-A900JXCDB 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 20；採公開價 NT$37,716。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-12-16",
-      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
+      "checkedAt": "2026-12-19",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2986,11 +2986,11 @@
     "name": "10/7kg i-DOS 智慧聯網洗脫烘",
     "price": {
       "currency": "TWD",
-      "amount": 50000,
-      "converted": 50000,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 46000,
+      "converted": 46000,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-14 Yahoo購物中心同WNC554A0TC公開價NT$50,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 Yahoo購物中心同WNC554A0TC公開價NT$46,000，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:32:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAID7A900IHEVX/000001_1776657918.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/BOSCH%E5%8D%9A%E4%B8%96-10-7%E5%85%AC%E6%96%A4%E9%AB%98%E6%95%88%E6%99%BA%E6%85%A7%E6%BB%BE%E7%AD%92%E6%B4%97%E8%84%AB%E7%83%98-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-220V%E6%8B%89%E9%9B%BB-WNC554A0TC-11546320.html",

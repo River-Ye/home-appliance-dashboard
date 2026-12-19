@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 9143,
       "converted": 9143,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T08:59:59+08:00。",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -327,18 +327,18 @@
       "currency": "TWD",
       "amount": 20599,
       "converted": 20599,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 Costco好市多同8TWGD5050PW公開單品價NT$20,599（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營 8TWGD5050PW 單件 NT$20,599。天然瓦斯版含基本安裝，管線、搬運及疊架費用另詢。未扣個人券、點數及信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Costco 好市多",
-    "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Dryer-Size-11-13-kg/Whirlpool-12-kg-Gas-Dryer-8TWGD5050PW/p/159758",
+    "buyLabel": "Yahoo 購物中心（天然瓦斯）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11069807",
     "specs": [
       "烘衣機：Whirlpool惠而浦 12公斤 快烘瓦斯型乾衣機 8TWGD5050PW 含基本安裝",
       "容量：12kg",
       "尺寸：寬 73.7 x 深 72.1 x 高 102.9 cm",
-      "乾衣方式：瓦斯",
+      "乾衣方式：天然瓦斯",
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
@@ -356,7 +356,7 @@
     "bestFor": "希望縮短曬衣等待時間，或沒有陽台、常洗寢具與大量衣物的家庭。",
     "recommendation": "烘衣機第 4 推薦：Whirlpool 8TWGD5050PW 以容量、乾衣方式、價格與售後服務綜合評估，適合依空間與管線條件比較。",
     "voltage": "電壓依機型不同，瓦斯/電熱/熱泵需分開確認；需注意排風、排水、疊放與專用迴路",
-    "warranty": "依可信通路與品牌/供應商頁面標示；安裝、瓦斯管線、疊放架與搬運費依通路方案",
+    "warranty": "Yahoo 購物中心標示原廠保固 1 年，範圍依保證書及賣場說明。",
     "score": 93,
     "budget": "mid",
     "tags": [
@@ -417,6 +417,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "天然瓦斯版含基本安裝，管線、搬運及疊架費用另詢。"
     }
   },
   {
@@ -1883,10 +1887,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/04F73DE2ED-SP-21351939.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 36900,
-      "converted": 36900,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 Yahoo購物中心同DV10DB7440GB/DV10DB7440GW公開價NT$36,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 35055,
+      "converted": 35055,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Yahoo購物中心同DV10DB7440GB/DV10DB7440GW公開價NT$35,055，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1987,10 +1991,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/254DF81A1E-SP-20893325.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 49900,
-      "converted": 49900,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 Yahoo購物中心同WQB245A0TC公開價NT$49,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 45908,
+      "converted": 45908,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Yahoo購物中心同WQB245A0TC公開價NT$45,908，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:32:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2740,17 +2744,17 @@
     "recommendation": "作為既有8kg乾衣機之外的10kg熱泵補充選項；採購前先實機試聲、核對完整搬運與安裝空間。噪音警示已成立，不列為Top Pick。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 24605,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-28",
-      "note": "查過FindPrice同型號比價、LBJ歷史價入口、飛比與原通路；未取得可重現且排除個人券/信用卡/福利品的同規格歷史最低價。Mobile01約2萬含券/禮券/點數不採，PTT約24900為概數；不以本次24605現價推定史低。"
+      "converted": 24605,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1170944102&cgp=25900",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 SANLUX 台灣三洋 ASD-100UA 10 公斤熱泵乾衣機",
+      "evidenceSnippet": "Yahoo 購物中心 SANLUX 台灣三洋 ASD-100UA 10 公斤熱泵乾衣機（品號 10415249）。LBJ 價格歷史顯示，2026-11-07 的最低價為 NT$24,605。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "僅採 10 公斤機種，排除論壇折價券或禮券折算。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "common_issue",

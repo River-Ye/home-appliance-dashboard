@@ -129,15 +129,15 @@
     "name": "LG Styler Z 蒸氣電子衣櫥 輕奢鏡面",
     "price": {
       "currency": "TWD",
-      "amount": 26811,
-      "converted": 26811,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 27900,
+      "converted": 27900,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "金亞家電 E523MW 輕奢鏡面單機價，可選宅配或門市取貨。運送、上樓和安裝費請另確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900J8NAE/000001_1775034251.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900J8NAE",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.okonline.com.tw/product/detail/2106490",
+    "buyLabel": "金亞家電",
     "specs": [
       "容量：3 件吊掛衣物",
       "護理技術：TrueSteam 蒸氣護理與 Moving Hanger 動態衣架",
@@ -156,7 +156,7 @@
     ],
     "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。",
     "pros": [
-      "本輪台灣新品中入手價最低",
+      "三件吊掛容量適合日常外套護理",
       "44.5 cm 窄機身較適合小空間",
       "鏡面門板可兼作穿搭檢視"
     ],
@@ -166,7 +166,7 @@
       "沒有第二代 5 件款的 Dual TrueSteam 與 HandySteamer"
     ],
     "bestFor": "空間有限、每次以 1–3 件制服或外套為主，重視台灣 110V 與價格的人。",
-    "recommendation": "入門推薦：E523MW 以 3 件容量、窄機身和本輪較低售價提供最低的台灣入門門檻。",
+    "recommendation": "入門推薦，適合一次護理三件以內衣物、擺放寬度有限的家庭。預留散熱空間與開門深度。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
@@ -221,7 +221,7 @@
     },
     "score": 94,
     "voltage": "110V／60Hz 台灣版本；需接地插座並確認防傾倒固定",
-    "warranty": "LG 台灣與 PChome 標示保固；基本安裝與額外施工依通路",
+    "warranty": "依 LG 台灣保固條款，購買前向金亞家電確認適用範圍、安裝及施工費用。",
     "tags": [
       "入門推薦",
       "3 件",
@@ -575,13 +575,13 @@
       "currency": "TWD",
       "amount": 37799,
       "converted": 37799,
-      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Costco好市多同E523IR公開單品價NT$37,799（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/ha6/h6b/81437973610526.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/LG-WiFi-Styler-Smart-Enabled-Steam-Closet-E523IR/p/133957",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "容量：3 件吊掛衣物＋褲管護理",
       "護理技術：TrueSteam 蒸氣護理與 Moving Hanger 動態衣架",
@@ -684,8 +684,8 @@
     "price": {
       "currency": "USD",
       "amount": 2199,
-      "converted": 72764,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 72755,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 LG SC5GMR80H 同規格原購買頁公開價 USD 2,199，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -796,8 +796,8 @@
     "price": {
       "currency": "USD",
       "amount": 1999,
-      "converted": 66146,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 66138,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 LG SC5MAR4G 同規格原購買頁公開價 USD 1,999，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -908,8 +908,8 @@
     "price": {
       "currency": "USD",
       "amount": 1699,
-      "converted": 56219,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 56212,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 LG S3MFBN 同規格原購買頁公開價 USD 1,699，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1020,8 +1020,8 @@
     "price": {
       "currency": "USD",
       "amount": 1499,
-      "converted": 49601,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 49595,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 LG S3WFBN 同規格原購買頁公開價 USD 1,499，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1132,8 +1132,8 @@
     "price": {
       "currency": "USD",
       "amount": 1499,
-      "converted": 49601,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 49595,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 LG 美國僅列其他機種及零售商查詢，頁面上的 S3CW 並非 S3RFBN。 保留先前參考價 USD 1,499，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/d0843109-3129-40be-b3b9-325bb4ef78de/Styler-S3RFBN-gallery-01_5000x5000?io=transform:fill,width:1024",
@@ -1243,8 +1243,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2327320,
-      "converted": 56878,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 57337,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,327,320，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/bcebeb93-4709-4c18-b685-e159e476dcfd.png",
@@ -1354,8 +1354,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2061500,
-      "converted": 50382,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 50788,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,061,500，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/a5e2b9e4-2578-420b-a4e9-03f9af8a98a4.png",
@@ -1465,8 +1465,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2061500,
-      "converted": 50382,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 50788,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,061,500，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/b79b910e-17e9-4844-b199-726f9a7a3810.png",
@@ -1576,8 +1576,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1970600,
-      "converted": 48160,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 48548,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,970,600，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/76d4f74e-0c3a-42e1-89f8-426d5859c6d0.png",
@@ -1687,8 +1687,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1919030,
-      "converted": 46900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 47278,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,919,030，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/51d56ac5-a158-40ac-8c0a-40369bd7fd13.png",
@@ -1798,8 +1798,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1694250,
-      "converted": 41406,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 41740,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,694,250，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://images.samsung.com/kdp/goods/2026/01/13/a6dfd1ea-ae12-4bd7-b437-8fbbab8ccbe7.png",
@@ -1909,8 +1909,8 @@
     "price": {
       "currency": "JPY",
       "amount": 328680,
-      "converted": 67090,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 67310,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "note": "2026-12-15 Sofmap 列 328,680 日圓，須調貨，預計約一個半月出貨。 保留先前參考價 JPY 328,680，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },

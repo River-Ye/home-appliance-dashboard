@@ -42,8 +42,8 @@
       "amount": 6490,
       "converted": 6490,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Sony 台灣官網 KBD-G900/B 公開限時優惠價 6,490 元，原價 8,990 元。主商品可加入購物車，未扣滿額禮或點數。"
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Sony 台灣商店目前提供貨到通知。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
       "status": "not_stated",
@@ -51,7 +51,7 @@
     },
     "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/GG25_KBD-G900_Primary_image?$primaryshotPreset$&fmt=png-alpha",
     "buyUrl": "https://store.sony.com.tw/product/KBD-G900/B",
-    "buyLabel": "Sony Store 台灣官方商城",
+    "buyLabel": "Sony Store 台灣（貨到通知）",
     "specs": [
       "類型：霍爾磁軸有線電競鍵盤",
       "配列：75%緊湊配列，無獨立數字鍵區",
@@ -316,8 +316,8 @@
       "amount": 799,
       "converted": 799,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同SKU版本售完，金額保留先前參考價",
-      "note": "2026-12-15 羅技台灣旗艦店同920-013497／SKU 920-013497（既有單一版本）選定頁主區明示售完；其他顏色、推薦商品與不同版本可購均不採。本卡NT$799保留為先前參考價，補貨與同版本金額請向通路確認，不推定整型停產。"
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 920-013497 單件 NT$799，未扣個人優惠、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -325,7 +325,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/K250.jpg?v=1761497811",
     "buyUrl": "https://store.logitech.tw/products/k250",
-    "buyLabel": "羅技台灣旗艦店（同SKU售完）",
+    "buyLabel": "羅技台灣旗艦店（920-013497）",
     "specs": [
       "類型：薄膜式藍牙鍵盤",
       "配列：精簡配列含數字鍵區；7度傾斜腳架",
@@ -1634,11 +1634,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 2790,
-      "converted": 2790,
+      "amount": 2990,
+      "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "羅技台灣旗艦店 MX Keys S 石墨灰 920-011596 主商品單件公開特價 2,790 元，未另扣會員優惠、點數或刷卡回饋。"
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 MX Keys S 石墨灰 920-011596 單件 NT$2,990，未扣個人優惠。"
     },
     "installation": {
       "status": "not_stated",
@@ -3226,11 +3226,11 @@
     "score": 89,
     "price": {
       "currency": "TWD",
-      "amount": 6724,
-      "converted": 6724,
+      "amount": 6721,
+      "converted": 6721,
       "basis": "retailer_current",
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "台灣地區官網 Wooting 80HE+ 成品選定 ANSI、Tikken Medium、深色塑膠外殼及無旋鈕，合計 NT$6,724。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "Wooting 台灣地區官網 80HE+ 成品選配 ANSI、Tikken Medium、深色塑膠外殼與無旋鈕，合計 NT$6,721。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",

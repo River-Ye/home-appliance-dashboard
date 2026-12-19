@@ -407,10 +407,10 @@
     "name": "27 型 FHD 144Hz IPS 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 2990,
-      "converted": 2990,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同G275L E14公開價NT$2,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 2840,
+      "converted": 2840,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同G275L E14公開價NT$2,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPDA900JTLEG/000001_1773715062.jpg",
@@ -709,10 +709,10 @@
     "name": "27 型 QHD 260Hz IPS 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 4388,
-      "converted": 4388,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同Q27G42ZE公開價NT$4,388，未另扣個人券、點數與信用卡回饋。",
+      "amount": 4168,
+      "converted": 4168,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同Q27G42ZE公開價NT$4,168，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900JJPCW/000001_1765505711.jpg",
@@ -810,10 +810,10 @@
     "name": "27 型 2K 144Hz IPS 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 3888,
-      "converted": 3888,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同27M2N2500NF公開價NT$3,888，未另扣個人券、點數與信用卡回饋。",
+      "amount": 3693,
+      "converted": 3693,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同27M2N2500NF公開價NT$3,693，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQQA900K2OE1/000001_1780474188.jpg",
@@ -911,10 +911,10 @@
     "name": "27 型 4K USB-C 70W 商務螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 29900,
-      "converted": 29900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同FlexScan EV2740S公開價NT$29,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 28405,
+      "converted": 28405,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同FlexScan EV2740S公開價NT$28,405，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABGVA900JG58D/000001_1763013340.jpg",
@@ -1012,11 +1012,11 @@
     "name": "27 型 2K 120Hz 電腦螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 3299,
-      "converted": 3299,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 3134,
+      "converted": 3134,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-14 PChome 同A27Qi 2026公開價NT$3,299，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 PChome 同A27Qi 2026公開價NT$3,134，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABVOA900JMD8B/000001_1768285501.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABVO-A900JMD8B",
@@ -1415,21 +1415,22 @@
     "name": "27 型 2K 240Hz Mini LED 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 8588,
-      "converted": 8588,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 7988,
+      "converted": 7988,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "光華商店列公司貨 NT$7,988，分期金額另計。外島配送與運費須先向店家確認。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTAA900IGUKX/000001_1742198541.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABTA-A900IGUKX",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.gh3c.com.tw/index.php?app=goods&id=47360",
+    "buyLabel": "光華商場網路商城（光華商店）",
     "specs": [
       "27 吋",
       "2K/QHD",
       "Mini LED",
       "240Hz",
       "1ms",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：不含底座 5.27 kg，整機淨重 7.05 kg"
     ],
     "description": "AOC Q27G4ZMN 用 Mini LED 補足 HDR 與亮度，相比 OLED 少了烙印顧慮。",
     "pros": [
@@ -1445,7 +1446,7 @@
     "recommendation": "Mini LED 推薦：規格完整，適合 OLED 以外的高階電競候選。",
     "score": 85,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "光華商店標示台灣公司貨、三年保固，請保留購買憑證。",
     "tags": [
       "Mini LED",
       "240Hz",
@@ -1454,16 +1455,16 @@
     "releaseDate": "2025-06-27",
     "historicalLow": {
       "status": "found",
-      "amount": 8158,
+      "amount": 7988,
       "currency": "TWD",
-      "converted": 8158,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1272943474&cgp=8588",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【AOC】Q27G4ZMN 2K MINI LED 電競顯示器(27型/QHD/240Hz/1ms/Adaptive Sync)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【AOC】Q27G4ZMN 2K MINI LED 電競顯示器(27型/QHD/240Hz/1ms/Adaptive Sync)」最低價為 NT$8,158，最低點日期 2026-07-09。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "converted": 7988,
+      "sourceUrl": "https://www.gh3c.com.tw/index.php?app=goods&id=47360",
+      "sourceTitle": "AOC Q27G4ZMN 原商品頁",
+      "evidenceSnippet": "2026-12-19 原商品主標題：AOC Q27G4ZMN 27吋 2K 電競螢幕 240Hz／Fast VA／1ms／Mini-LED 公司貨 光華；光華商場 3 樓 78 室光華商店刊登編號 47360，27 吋 2K 240Hz Mini LED 公司貨公開售價 NT$7,988，庫存 1 件，可直接購買。規格與台灣 AOC 官網一致，不採分期價。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1515,11 +1516,11 @@
     "name": "27 型 2K 180Hz QD-OLED Odyssey G5",
     "price": {
       "currency": "TWD",
-      "amount": 9900,
-      "converted": 9900,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 9504,
+      "converted": 9504,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 自營 S27FG502SC 27 吋 QHD OLED 單台 NT$9,900，已排除過期折扣、個人券、點數及刷卡回饋。"
+      "note": "2026-12-19 Yahoo購物中心同S27FG502SC Odyssey OLED G5公開價NT$9,504，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABONA900JTSHY/000001_1773805820.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12190292",
@@ -1616,10 +1617,10 @@
     "name": "27 型雙模 4K 160Hz / FHD 320Hz 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 8990,
-      "converted": 8990,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同款 M27UP 雙模螢幕公開價 8,990 元，可直接購買，未計個人券及點數。",
+      "amount": 8540,
+      "converted": 8540,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同M27UP公開價NT$8,540，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABHUA900J98GT/000001_1758009805.jpg",
@@ -1717,11 +1718,11 @@
     "name": "27 型 4K Mac 外接護眼螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 16888,
-      "converted": 16888,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 15537,
+      "converted": 15537,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 Yahoo購物中心同MA270U公開價NT$16,888，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 Yahoo購物中心同MA270U公開價NT$15,537，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABF1A900HW6JB/000001_1754623836.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11264826",
@@ -1919,10 +1920,10 @@
     "name": "27 型 2K IPS USB-C UltraSharp 螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 12588,
-      "converted": 12588,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同U2724D-4Y公開價NT$12,588，未另扣個人券、點數與信用卡回饋。",
+      "amount": 11958,
+      "converted": 11958,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同U2724D-4Y公開價NT$11,958，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOMA900GS1DN/000001_1699955230.jpg",
@@ -2020,10 +2021,10 @@
     "name": "27 型 4K Thunderbolt USB-C UltraSharp 螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 24888,
-      "converted": 24888,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同U2725QE-4Y公開價NT$24,888，未另扣個人券、點數與信用卡回饋。",
+      "amount": 23643,
+      "converted": 23643,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同U2725QE-4Y公開價NT$23,643，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOLA900IIFQG/000001_1744702043.jpg",
@@ -2117,11 +2118,11 @@
     "name": "32 型 OLED 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 21212,
-      "converted": 21212,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 20576,
+      "converted": 20576,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 Yahoo購物中心同XG32UCWG公開價NT$21,212，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 Yahoo購物中心同XG32UCWG公開價NT$20,576，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW5A900JNAEB/000001_1768452551.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12278209",
@@ -2319,10 +2320,10 @@
     "name": "27 型 WQHD 360Hz QD-OLED 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 18900,
-      "converted": 18900,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營單件公開價 NT$18,900。未扣會員點數、個人券或刷卡回饋。",
+      "amount": 17955,
+      "converted": 17955,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Yahoo購物中心同MPG 271QRX公開價NT$17,955，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1ZA900HE04M/000001_1757303897.jpg",
@@ -2506,10 +2507,10 @@
     "name": "27 型 4K IPS USB-C 人體工學螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 7799,
-      "converted": 7799,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營單件公開價 NT$7,799。未扣會員點數、個人券或刷卡回饋。",
+      "amount": 7488,
+      "converted": 7488,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Yahoo購物中心同VG2719U-4K公開價NT$7,488，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABEZA900K1N6R/000001_1782816950.jpg",
@@ -2607,10 +2608,10 @@
     "name": "27 型 4K 160Hz IPS 雙模電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 8999,
-      "converted": 8999,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同VX2740D-4K公開價NT$8,999，未另扣個人券、點數與信用卡回饋。",
+      "amount": 8549,
+      "converted": 8549,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同VX2740D-4K公開價NT$8,549，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOIA900K129O/000001_1779250013.jpg",
@@ -2708,10 +2709,10 @@
     "name": "27 型 QHD 260Hz IPS 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 5388,
-      "converted": 5388,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同27M2N3500PF公開價NT$5,388，未另扣個人券、點數與信用卡回饋。",
+      "amount": 5118,
+      "converted": 5118,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同27M2N3500PF公開價NT$5,118，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQIA900J82S0/000001_1757486726.jpg",
@@ -2809,10 +2810,10 @@
     "name": "27 型 2K 180Hz Mini LED 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 7388,
-      "converted": 7388,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同Q27G40XMN公開價NT$7,388，未另扣個人券、點數與信用卡回饋。",
+      "amount": 7018,
+      "converted": 7018,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同Q27G40XMN公開價NT$7,018，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTAA900JBMD6/000001_1759809326.jpg",
@@ -2898,13 +2899,13 @@
       "currency": "TWD",
       "amount": 16111,
       "converted": 16111,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABSLA900JNWTU/000001_1768983299.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11726607",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心（原刊登已停售）",
     "specs": [
       "27 吋",
       "2K/QHD",
@@ -2997,10 +2998,10 @@
     "name": "32 型 4K 240Hz OLED Alienware 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 33888,
-      "converted": 33888,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同Alienware AW3225QF公開價NT$33,888，未另扣個人券、點數與信用卡回饋。",
+      "amount": 32193,
+      "converted": 32193,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同Alienware AW3225QF公開價NT$32,193，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOKA900HB1B5/000001_1710325731.jpg",
@@ -3186,10 +3187,10 @@
     "name": "34 型 21:9 WQHD 120Hz 1500R 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 7490,
-      "converted": 7490,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同GS34WQCA公開價NT$7,490，未另扣個人券、點數與信用卡回饋。",
+      "amount": 7115,
+      "converted": 7115,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同GS34WQCA公開價NT$7,115，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABSZA900JOMA1/000001_1769572714.jpg",
@@ -3288,21 +3289,22 @@
     "name": "34 型 UWQHD 120Hz 曲面美型螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 6588,
-      "converted": 6588,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "amount": 5988,
+      "converted": 5988,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "PChome 公開價 NT$5,988，由廠商出貨，僅配送至一樓、管理室或收發室。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPFA900K0AJK/000001_1778658221.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/MSI%E5%BE%AE%E6%98%9FPRO-MP341CQW-E12-34%E5%9E%8B-VA-UWQHD-120Hz-%E6%9B%B2%E9%9D%A2%E8%9E%A2%E5%B9%95-1ms-12002868.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSABT5-A900JT58S",
+    "buyLabel": "PChome 24h 購物（易飛 3C）",
     "specs": [
       "34 吋",
       "UWQHD",
       "120Hz",
       "1500R",
       "內建喇叭",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：整機淨重 7.1 kg，不含底座重量未標示"
     ],
     "description": "MSI PRO MP341CQW E12 偏工作和娛樂兼用，34 吋 21:9 加上內建喇叭，桌面可以少一點線材。",
     "pros": [
@@ -3318,7 +3320,7 @@
     "recommendation": "工作寬螢幕推薦：比純電競款安靜，適合辦公桌和居家工作混用。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "原廠保固 36 個月。請保留發票並登錄購買日期，未登錄時請向微星確認出廠條碼的保固起算日。",
     "tags": [
       "寬螢幕",
       "21:9",
@@ -3389,10 +3391,10 @@
     "name": "34 型 WQHD 180Hz 1500R 曲面電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 6888,
-      "converted": 6888,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同CU34G4公開價NT$6,888，未另扣個人券、點數與信用卡回饋。",
+      "amount": 6544,
+      "converted": 6544,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Yahoo購物中心同CU34G4公開價NT$6,544，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900JPRWC/000001_1770367990.jpg",
@@ -3593,10 +3595,10 @@
     "name": "34 型 UWQHD 280Hz QD-OLED 曲面電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 26888,
-      "converted": 26888,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同ROG Strix XG34WCDMS公開價NT$26,888，未另扣個人券、點數與信用卡回饋。",
+      "amount": 25543,
+      "converted": 25543,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同ROG Strix XG34WCDMS公開價NT$25,543，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABKBA900K0YA0/000001_1779246107.jpg",
@@ -3797,10 +3799,10 @@
     "name": "34 型 Porsche Design 240Hz QD-OLED 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 23800,
-      "converted": 23800,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同PD34公開價NT$23,800，未另扣個人券、點數與信用卡回饋。",
+      "amount": 22610,
+      "converted": 22610,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同PD34公開價NT$22,610，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900K5BI4/000001_1782298311.jpg",
@@ -3838,15 +3840,15 @@
     "releaseDate": "2024-09-18",
     "historicalLow": {
       "status": "found",
-      "amount": 23800,
+      "amount": 22610,
       "currency": "TWD",
-      "converted": 23800,
+      "converted": 22610,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DSABQR-A900K5BI4",
       "sourceTitle": "AOC PD34 原商品頁",
-      "evidenceSnippet": "2026-12-16 原商品主標題：AGON Pro PD34 PORSCHE DESIGN 曲面電競螢幕(34型/WQHD/HDR/240Hz/0.03ms/QD-OLED)；PChome DSABQR-A900K5BI4 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 1；採公開價 NT$23,800。 低於原有同款紀錄。",
+      "evidenceSnippet": "2026-12-19 原商品主標題：AGON Pro PD34 PORSCHE DESIGN 曲面電競螢幕(34型/WQHD/HDR/240Hz/0.03ms/QD-OLED)；PChome DSABQR-A900K5BI4 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 1；採公開價 NT$22,610。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-19",
       "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
@@ -4000,11 +4002,11 @@
     "name": "49 型 Odyssey OLED G9 Dual QHD 240Hz 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 34800,
-      "converted": 34800,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 34900,
+      "converted": 34900,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同S49DG932SCXZW公開價NT$34,800，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 PChome 同S49DG932SCXZW公開價NT$34,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM10A900HZCPE/000001_1781766568.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900HZCPE",
@@ -4405,11 +4407,11 @@
     "name": "34 型 21:9 IPS Black 120Hz USB-C 商務曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 39888,
-      "converted": 39888,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 37893,
+      "converted": 37893,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同U3425WE-5Y公開價NT$39,888，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 PChome 同U3425WE-5Y公開價NT$37,893，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOMA900HIJN3/000001_1716881117.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABOM-A900HIJN3",
@@ -4507,10 +4509,10 @@
     "name": "49 型 DQHD QD-OLED 144Hz Type-C 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 32900,
-      "converted": 32900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同MPG 491CQP公開價NT$32,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 31255,
+      "converted": 31255,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同MPG 491CQP公開價NT$31,255，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPDA900H9PEB/000001_1709257135.jpg",
@@ -4609,10 +4611,10 @@
     "name": "27吋 FHD IPS 100Hz 電腦螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 2999,
-      "converted": 2999,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營單件公開價 NT$2,999。未扣會員點數、個人券或刷卡回饋。",
+      "amount": 2910,
+      "converted": 2910,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Yahoo購物中心同27E1N1100D公開價NT$2,910，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/tpv_177952?$png$&wid=410&hei=410&fit=constrain",
@@ -5340,10 +5342,10 @@
     "name": "32 型 Odyssey G8 G80HS 6K 165Hz／3K 330Hz 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 27900,
-      "converted": 27900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同LS32HG806ESXZW公開價NT$27,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 26505,
+      "converted": 26505,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同LS32HG806ESXZW公開價NT$26,505，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABSKA900K0G32/000001_1778746645.jpg",
@@ -6628,11 +6630,11 @@
     "name": "31.5 吋 4K Nano Matte 程式設計護眼螢幕（含 MoonHalo）",
     "price": {
       "currency": "TWD",
-      "amount": 19888,
-      "converted": 19888,
+      "amount": 18894,
+      "converted": 18894,
       "basis": "retailer_current",
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同RD320U公開價NT$19,888，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 Yahoo購物中心同RD320U公開價NT$18,894，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/A547B09451-SP-17883815.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11255959",
@@ -7028,19 +7030,19 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 22888,
-    "converted": 22888,
+    "amount": 22202,
+    "converted": 22202,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 22,888，購前請先確認供貨與實際金額。"
+    "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+    "note": "Yahoo 購物中心自營，XG32UQWMS 單件公開價 NT$22,202。滿 1 件享 97 折，活動至 2026-12-21T07:59:59+08:00。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",
     "note": "桌面底座或VESA100×100；到府安裝未標示。4.4kg為不含底座重量，另確認支架承重及桌面空間。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DSABKB1900KMQT2/000001_1793700795.jpg",
-  "buyUrl": "https://www.momoshop.com.tw/product/15655352",
-  "buyLabel": "momo購物網（價格與供貨待確認）",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/ROG-Strix-OLED-XG32UQWMS-%E9%9B%BB%E7%AB%B6%E8%9E%A2%E5%B9%95-32%E5%90%8B-240Hz-4K-0-03ms--12337056.html",
+  "buyLabel": "Yahoo 購物中心（自營）",
   "specs": [
     "面板：31.5吋16:9、TrueBlack Glossy Tandem WOLED；3840×2160 240Hz／FHD 480Hz雙模",
     "反應／色彩：0.03ms GTG、原生10bit、DCI-P3 99.5%、DeltaE<2；典型330nits／HDR峰值1500nits測試條件不可混比",
@@ -7067,17 +7069,17 @@
   "recommendation": "高刷新OLED進階候選，非Top Pick。購買前先用常玩的暗場、60／120／240Hz、HDR及VRR實測；要求賣方確認可取得的正式韌體及退換政策，不以單一preview成功回報保證全部問題修復。",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 21744,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-04",
-    "note": "已讀FindPrice、飛比及原價屋同型號價格來源；比價索引多為29888／32900舊現價、配件及其他Type-C機型，原價屋2026/7/27上市活動29888亦非低點證明。當前momo21743（11/04限定滿1件95折、Native主CTA已核）與PChome22888都是本輪現價，不直接推為史低。"
+    "converted": 21744,
+    "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1294776449&cgp=22202",
+    "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 ASUS ROG Strix OLED XG32UQWMS 4K 240Hz 電競螢幕",
+    "evidenceSnippet": "Yahoo 購物中心 ASUS ROG Strix OLED XG32UQWMS 4K 240Hz 電競螢幕（品號 12337056）。LBJ 價格歷史顯示，2026-11-26 的最低價為 NT$21,744。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-19",
+    "note": "採完整型號及 4K 240Hz 版本，排除其他尾碼或套裝。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
   },
   "issueResearch": {
     "status": "common_issue",
@@ -7236,11 +7238,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 14888,
-    "converted": 14888,
+    "amount": 14143,
+    "converted": 14143,
     "basis": "retailer_current",
-    "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-13 PChome 同XG27UCMG公開價NT$14,888，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-19 PChome 同XG27UCMG公開價NT$14,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DSABKBA900KGP0K/000001_1790136338.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KGP0K",
@@ -7316,7 +7318,7 @@
   },
   "score": 89,
   "voltage": "ASUS 台灣同型規格列 AC 100–240V ／ 50–60Hz，支援台灣 110V／60Hz。",
-  "warranty": "PChome 同型台灣公司貨列原廠三年保固，Yahoo 的保固細項視通路及 ASUS 台灣條款。",
+  "warranty": "PChome 標示原廠三年保固，適用範圍依 ASUS 台灣條款。",
   "tags": [
     "三模",
     "Fast IPS",
@@ -7575,11 +7577,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 19888,
-    "converted": 19888,
+    "amount": 18893,
+    "converted": 18893,
     "basis": "retailer_current",
-    "confidence": "2026-12-17 核對 PChome 商品原頁、同型號商品編號與庫存",
-    "note": "PChome 單機價，不折算贈品、點數或刷卡回饋。通路規格選項列 165Hz，原廠技術規格和商品標題均列最高 180Hz。"
+    "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-19 PChome 同XG32UQDS公開價NT$18,893，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DSABKBA900KOTZQ/000001_1795072440.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KOTZQ",

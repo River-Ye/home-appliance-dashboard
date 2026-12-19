@@ -1867,17 +1867,17 @@
     "recommendation": "三螢幕支架參考：先逐台核對不含腳架重量、VESA及24吋限制，再量桌板8–65mm和桌底空間。大尺寸或重型曲面螢幕應另選對應承重支架；搬動與安裝多螢幕宜兩人合作。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 4020,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-04",
-      "note": "已實際讀FindPrice、飛比與BigGo的EGTC743Q exact-model比價頁，並核官方商品5360元。比價頁有4288元當期促銷與價格變動，但未提供可核日期及同規格新品歷史最低點；現價不當史低，排除不相干廣告及會員、個人化折扣、信用卡回饋、點數、二手、展示與福利品。"
+      "converted": 4020,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1098088294&cgp=4288",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 ErgoGrade EGTC743Q 快拆式穿夾兩用三螢幕支架",
+      "evidenceSnippet": "momo 購物網 ErgoGrade EGTC743Q 快拆式穿夾兩用三螢幕支架（品號 8806558）。LBJ 價格歷史顯示，2026-03-02 的最低價為 NT$4,020。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "只採同款三螢幕支架完整組，排除單臂或雙臂。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2159,14 +2159,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11911,
+      "converted": 11923,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-17 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-18 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

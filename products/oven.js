@@ -421,8 +421,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16543,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 16541,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Breville Joule Oven Air Fryer Pro 同規格原購買頁公開價 USD 499.95，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1222,15 +1222,15 @@
     "name": "20L 蒸氣烘烤爐",
     "price": {
       "currency": "TWD",
-      "amount": 10860,
-      "converted": 10860,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 10250,
+      "converted": 10250,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 Yahoo購物中心同NU-SC180B公開價NT$10,860，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "Yahoo 購物中心自營，NU-SC180B 單件公開價 NT$10,250。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ7P1900HCM99/000001_1780393215.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C20%E5%85%AC%E5%8D%87%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E7%88%90NU-SC180B-9811623.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-20L%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E7%88%90-NU-SC180B-12019259.html",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "20L",
       "尺寸：寬 40.4 x 深 43.8 x 高 37.6 cm",
@@ -1239,20 +1239,20 @@
       "18 項自動菜單",
       "120 度快速蒸"
     ],
-    "description": "Panasonic NU-SC180B 是多功能氣炸烤箱/微波爐類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "Panasonic NU-SC180B 是 20 公升蒸氣烘烤爐，支援 120 度快速蒸與 18 項自動菜單。",
     "pros": [
-      "一機多用節省檯面",
-      "高階款蒸烤與微波整合度高"
+      "可蒸煮與烘烤",
+      "18 項自動菜單"
     ],
     "cons": [
       "腔體清潔與散熱空間要預留",
       "多功能機價格高且學習成本較大"
     ],
-    "bestFor": "家電櫃空間有限，想一台整合微波、烤箱、氣炸或蒸烤的人。",
-    "recommendation": "同類推薦：補入水波爐、氣炸微波與多合一款，方便依容量和烹調功能取捨。",
+    "bestFor": "經常蒸煮或烘烤小份量餐點的家庭。",
+    "recommendation": "若主要需求是蒸菜與烘烤，可先確認 20 公升爐腔是否放得下常用餐盤。需要微波加熱時，另選明列微波功能的機型。",
     "score": 80,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "依 Yahoo 購物中心及台灣原廠保固條款，請保留購買憑證。",
     "tags": [
       "Panasonic",
       "蒸氣",
@@ -1260,17 +1260,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 10045,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Panasonic NU-SC180B: 樂天市場 - Panasonic授權新北新莊淯麒電器 Panasonic授權新北新莊淯麒電器 現貨領券獨家最高9折 Panasonic 蒸氣烘烤爐NU-SC180B 型號/規格不相符；LBJ Panasonic NU-SC180B: Momo富邦購物 (店+)【Panasonic 國際牌】Panasonic國際牌20公升蒸氣烘烤爐NU-SC180B 型號/規格不相符；LBJ Panasonic NU-SC180B: 樂天市場 - Panasonic授權新竹東區誼鴻電器 Panasonic授權新竹東區誼鴻電器 Panasonic 蒸氣烘烤爐NU-SC180B 型號/規格不相符。"
+      "converted": 10045,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1294871137&cgp=10250",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Panasonic NU-SC180B 20 公升蒸氣烘烤爐",
+      "evidenceSnippet": "Yahoo 購物中心 Panasonic NU-SC180B 20 公升蒸氣烘烤爐（品號 12019259）。LBJ 價格歷史顯示，2026-11-24 的最低價為 NT$10,045。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "只計 20 公升同型號機身，排除烤盤、配件與其他容量。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1422,10 +1422,10 @@
     "name": "32 公升獨立式萬用蒸烤爐",
     "price": {
       "currency": "TWD",
-      "amount": 15800,
-      "converted": 15800,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同WSO322EB公開價NT$15,800，未另扣個人券、點數與信用卡回饋。",
+      "amount": 15484,
+      "converted": 15484,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-19 PChome 同WSO322EB公開價NT$15,484，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBJ6QA900EO9M8/000001_1716271473.jpg",
@@ -1921,11 +1921,11 @@
     "name": "蒸烘烤變頻微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 43920,
-      "converted": 43920,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 41724,
+      "converted": 41724,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 PChome 同VE8966公開價NT$43,920，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 PChome 同VE8966公開價NT$41,724，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
@@ -2333,8 +2333,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14890,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-17 匯率換算",
+      "converted": 14888,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 449.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },

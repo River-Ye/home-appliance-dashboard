@@ -548,25 +548,25 @@
     "image": "https://img.pchome.com.tw/cs/items/DPACEMA900KNVLA/000001_1793858863.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 36345,
-      "converted": 36345,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "amount": 38070,
+      "converted": 38070,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "金亞家電雪霧白 500 公升四門冰箱單台 NT$38,070，搬運、定位及回收費用請另洽門市。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPACEM-A900KNVLA",
+    "buyLabel": "金亞家電",
+    "buyUrl": "https://www.okonline.com.tw/product/detail/2116859",
     "specs": [
-      "冰箱：Panasonic國際牌 500公升一級能效無邊框鋼板系列四門變頻電冰箱NR-D505XV-W~含拆箱定位",
+      "冰箱：Panasonic NR-D505XV-W 雪霧白",
       "容量：500L",
       "尺寸：寬 72.5 x 深 69.5 x 高 183.4 cm",
       "門型：四門（上層法式對開）",
       "變頻：有標示",
       "節能：一級能效有標示",
-      "PChome 台灣公司貨，含標準安裝及舊機回收"
+      "配送：可選宅配、金亞物流或門市取貨"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "Panasonic NR-D505XV-W 是 500 公升四門變頻冰箱，一級能效。機身寬 72.5 公分，丈量時還要留出散熱與開門空間。",
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -580,7 +580,7 @@
     "bestFor": "想依家中人口、料理頻率與廚房空間挑選電冰箱的人。",
     "recommendation": "冰箱第 6 推薦：Panasonic NR-D505XV-W 以可信通路新品價格、品牌維修能見度與容量規格綜合評估，值得納入同類比較。",
     "voltage": "110V 台灣通路；大型家電需確認樓層、搬運動線、舊機回收與門寬",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝、搬運與回收費依通路方案",
+    "warranty": "金亞家電商品頁未列保固年限，請向門市確認原廠保固範圍及登錄方式。",
     "score": 91,
     "budget": "mid",
     "tags": [
@@ -643,8 +643,8 @@
       ]
     },
     "installation": {
-      "status": "included_basic",
-      "note": "含標準安裝與舊機回收。通路約 3–7 個工作天聯絡。偏遠地區、外島不送，無電梯搬運依通路加價。"
+      "status": "not_stated",
+      "note": "金亞家電列有宅配、門市取貨和金亞物流配送。售價是否包含拆箱定位或舊機回收未明列，樓層搬運費另洽門市。"
     }
   },
   {
@@ -1495,11 +1495,11 @@
       "currency": "TWD",
       "amount": 9499,
       "converted": 9499,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心（原刊登已停售）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-192L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C192BV1-10126857.html",
     "specs": [
       "冰箱：【SANLUX 台灣三洋】192L 一級變頻雙門電冰箱 SR-C192BV1",
@@ -1703,11 +1703,11 @@
       "currency": "TWD",
       "amount": 17910,
       "converted": 17910,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 此賣場已停售，原廠尚未確認停產。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心（原刊登已停售）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SAMSUNG-%E4%B8%89%E6%98%9F-466%E5%85%AC%E5%8D%87-%E4%B8%80%E7%B4%9A%E8%83%BD%E6%95%88%E6%99%BA%E6%85%A7%E7%AF%80%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%A5%B5%E7%B0%A1%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-RT47CG662AS9-11751994.html",
     "specs": [
       "冰箱：【SAMSUNG 三星】 466公升 一級能效智慧節能變頻極簡雙門冰箱 RT47CG662AS9",
@@ -3363,23 +3363,23 @@
     "cons": [
       "機身寬60cm、深69.5cm，仍須額外保留散熱及開門空間",
       "淨重75kg，樓層或特殊搬運可能增加費用",
-      "尚未取得可驗證的明確上市日期與歷史最低價"
+      "尚未查到明確上市日期"
     ],
     "bestFor": "需要385L容量、3門分區及暖灰米／左開外觀，且量過運送路徑與開門空間的家庭。",
     "recommendation": "作為官方目前標示的新款候選，與既有型號並列比較容量、能效、外觀與實際價差；確認門向、散熱、保固和約配費用後再選擇。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 29240,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-20",
-      "note": "已查 NR-C387HVLS-C 的 BigGo 與 FindPrice exact-model 價格搜尋，並核對新品通路。BigGo索引查無結果；FindPrice只有當期比價，混有其他色碼、每期分期金額或通路促銷，沒有可核對日期的同規格歷史低點。未將現價或不明個人拍賣價格推定為史低。"
+      "converted": 29240,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1290525050&cgp=30600",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Panasonic NR-C387HVLS-C 385 公升三門冰箱",
+      "evidenceSnippet": "momo 購物網 Panasonic NR-C387HVLS-C 385 公升三門冰箱（品號 15719987）。LBJ 價格歷史顯示，2026-11-07 的最低價為 NT$29,240。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "僅採暖灰米、左開版本，排除右開、其他色碼與分期月付。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -5414,6 +5414,135 @@
     "confidence": "medium",
     "checkedAt": "2026-12-04",
     "note": "同型號同規格新品、同一PChome SKU可驗證記錄最低。來源摘要明示71天；初始30日視窗有28筆日期（2026-11-05至2026-12-03），部分日期可能缺記錄。不保證全網或上市以來最低，不扣個人券、會員個人化折扣、點數、信用卡回饋或贈品價值。"
+  }
+},
+{
+  "id": "refrigerator-hitachi-hrtn8601df1",
+  "brand": "HITACHI",
+  "category": "refrigerator",
+  "model": "HRTN8601DF1",
+  "name": "570 公升一級能效變頻雙門冰箱（星璨銀 BSLTW）",
+  "rank": 55,
+  "topPick": false,
+  "budget": "mid",
+  "score": 88,
+  "specs": [
+    "570L 雙門右開鋼板款，冷藏 421L、冷凍 149L",
+    "尺寸：寬 85.5 x 深 74 x 高 183.5 cm",
+    "雙風扇冷卻、高效變頻壓縮機，採用 R600a 冷媒",
+    "保鮮室可切換約 1°C 肉魚模式與約 5°C 蔬果模式",
+    "強化玻璃層架、可調式門邊層架、可移動式製冰盒",
+    "能源效率一級，標示年耗電量 300 度",
+    "110V／60Hz，電動機額定功率 75W，除霜輸入功率 150W",
+    "散熱空間需預留上方至少 30 cm、兩側各 5 cm、背後 10 cm"
+  ],
+  "description": "這台雙門冰箱把 570 公升容量中的 421 公升留給冷藏室。保鮮室可配合每週採買內容切換溫度，囤菜時能多出一個蔬果區，買魚或肉時可以改成較低溫。",
+  "pros": [
+    "冷凍室有 149 公升，方便分裝一週的肉品與冷凍食材",
+    "門邊層架能調整高度，製冰盒也可以移開",
+    "原廠標示每月用電 25 度，方便和其他同容量機型比較"
+  ],
+  "cons": [
+    "機身寬 85.5 公分，兩側還需留散熱空間",
+    "右開門需要足夠的門片迴轉空間，靠牆擺放前要先試量",
+    "製冰盒需要手動加水"
+  ],
+  "bestFor": "常整批採買蔬果與肉類、廚房有足夠寬度和上方散熱空間的家庭。",
+  "recommendation": "先量門框、電梯和樓梯轉角，再確認櫃位高度。若上方有吊櫃，183.5 公分的機身加上原廠要求的 30 公分散熱空間，至少需留 213.5 公分。",
+  "installation": {
+    "status": "included_basic",
+    "note": "PChome 含一般運送、拆箱定位及舊機回收。偏遠地區、無電梯樓層、吊車或拆門窗另計，廠商約配。"
+  },
+  "voltage": "台灣版 110V／60Hz，原廠說明書第 11 頁明列 HRTN8601DF1。",
+  "warranty": "PChome 列台灣原廠全機一年、機板運轉組三年、馬達五年，細項以原廠保證書為準。",
+  "tags": [
+    "570L",
+    "雙門右開",
+    "雙風扇",
+    "一級能效",
+    "可切換保鮮室"
+  ],
+  "releaseDate": "找不到",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 32108,
+    "converted": 32108,
+    "basis": "retailer_current",
+    "confidence": "2026-12-19 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 12 月單件 92 折，已扣折扣，不扣補助與點數。廠商出貨，請另約配送日。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DPAC95A900KRL51/000001_1796032000.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DPAC95-A900KRL51",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 32108,
+    "currency": "TWD",
+    "converted": 32108,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAC95-A900KRL51",
+    "sourceTitle": "Lowcast｜PChome DPAC95-A900KRL51 日立 HRTN8601DF1 星璨銀 570 公升雙門冰箱",
+    "evidenceSnippet": "Lowcast 自 12 月 1 日至 18 日追蹤 PChome DPAC95-A900KRL51 共 18 天，HRTN8601DF1 星璨銀 BSLTW 每日價格均為 32,108 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-19",
+    "note": "只涵蓋可核實的 PChome 歷史紀錄。小蔡電器本次標價 30,503 元較低，未標可供貨數及安裝條件，亦無逐日紀錄。比價時請確認到貨日與搬運費。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-19",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"HRTN8601DF1\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22HRTN8601DF1%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"HRTN8601DF1\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HRTN8601DF1%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"HRTN8601DF1\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HRTN8601DF1%22"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"HRTN8601DF1\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22HRTN8601DF1%22"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"HRTN8601DF1\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22HRTN8601DF1%22"
+      }
+    ]
   }
 }
 ]);

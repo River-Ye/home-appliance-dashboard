@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-18T00:00:00+08:00",
-    "total": 1320,
+    "checkedAt": "2026-12-19T00:00:00+08:00",
+    "total": 1323,
     "commonIssueProducts": 55,
-    "noCommonIssueProducts": 1265,
+    "noCommonIssueProducts": 1268,
     "pendingManualReview": 0,
     "commonIssues": 56,
     "searchUnavailable": 610,
@@ -68,9 +68,10 @@
       "2026-12-15 僅新增 Xiaomi BPLDS10DM、Xiaomi BPLDS11DM、LG AS301GW10 的獨立逐型號研究；既有1311筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "2026-12-16 僅新增 ASUS RT-BE58 Go、TP-Link TL-WR3602BE 的獨立逐型號研究；既有1314筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "2026-12-17 僅新增 HITACHI RD-220HC、ASUS XG32UQDS 的獨立逐型號研究；既有1316筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
-      "2026-12-18 僅新增 HITACHI RD-260VJ、HITACHI RD-300VJ 的獨立逐型號研究；既有1318筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+      "2026-12-18 僅新增 HITACHI RD-260VJ、HITACHI RD-300VJ 的獨立逐型號研究；既有1318筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
+      "2026-12-19 僅新增 Mitsubishi Electric MJ-EHV280KX-TW、Mitsubishi Electric MJ-EV280KX-TW、HITACHI HRTN8601DF1 的獨立逐型號研究；既有1320筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
     ],
-    "researchedThisRun": 2
+    "researchedThisRun": 3
   },
   "results": [
     {
@@ -250986,6 +250987,938 @@
             "targetHost": "reddit.com",
             "query": "site:reddit.com \"RD-300VJ\" (problem OR issue OR defect OR failure)",
             "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-300VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dh-mitsubishi-ehv280",
+      "category": "dehumidifier",
+      "brand": "Mitsubishi Electric",
+      "model": "MJ-EHV280KX-TW",
+      "name": "28 公升變頻空氣清淨除濕機（HEPA 與智慧偵測）",
+      "identity": {
+        "canonicalModel": "MJ-EHV280KX-TW",
+        "lookupLabel": "Mitsubishi Electric MJ-EHV280KX-TW",
+        "aliases": [
+          "Mitsubishi Electric MJ-EHV280KX-TW",
+          "MITSUBISHI 三菱 日製28L 旗艦款HEAP空氣清淨變頻除濕機 MJ-EHV280KX-TW -"
+        ],
+        "evidenceUrl": "https://www.mitsubishielectric.com.tw/home/dehumidifier/assets/joshitsuki_taiwan_20260303.pdf#page=9"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:37:11.307Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:37:11.620Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:37:11.737Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"MJ-EHV280KX-TW\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EHV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:37:11.849Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:42:59.180Z",
+          "note": "分站搜尋原始討論，附同條件重查網址。另核對型號簡稱及通路刊登評價，詳見候選處置。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.ptt.cc/bbs/E-appliance/M.1796107500.A.6E4.html"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.ptt.cc/bbs/E-appliance/M.1796107500.A.6E4.html",
+              "title": "[問題] 三菱除濕機共振聲",
+              "snippet": "作者買了兩台 MJ-EHV280KX-TW，都放在木地板上。一台出現共振，重開機後暫時消失，移動位置仍會再發生。"
+            }
+          ],
+          "inspectedAt": "2026-12-18T23:42:59.180Z",
+          "note": "分站搜尋原始討論，附同條件重查網址。另核對型號簡稱及通路刊登評價，詳見候選處置。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:42:59.180Z",
+          "note": "分站搜尋原始討論，附同條件重查網址。另核對型號簡稱及通路刊登評價，詳見候選處置。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"MJ-EHV280KX-TW\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EHV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:42:59.180Z",
+          "note": "分站搜尋原始討論，附同條件重查網址。另核對型號簡稱及通路刊登評價，詳見候選處置。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1796107500.A.6E4.html",
+          "title": "[問題] 三菱除濕機共振聲",
+          "locator": "E-appliance，2026-12-01 主文及 12 月 4、9、17 日推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Hakodate86",
+            "dream4magi",
+            "liaojc1688",
+            "bearlalala"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者買了兩台 MJ-EHV280KX-TW，都放在木地板上。一台出現共振，重開機後暫時消失，移動位置仍會再發生。",
+          "specificReason": "只有主文一名可辨識使用者親自遇到此問題。推文討論地板和報修，沒有其他同型號使用者確認相同現象。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-19",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "只有主文一名可辨識使用者親自遇到此問題。推文討論地板和報修，沒有其他同型號使用者確認相同現象。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7316162",
+          "title": "一台除濕機能不能顧全家？三菱電機 MJ-EHV280KX 除濕機居家情境實測",
+          "locator": "文章 93739613，機身風扇與水箱段落，另閱同串第 2 頁",
+          "extraQuery": "site:mobile01.com \"MJ-EHV280KX\"",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "Deelin"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者介紹 28 公升機型的風扇、水箱與乾衣測試，第二頁討論三菱重工與三菱電機差異。",
+          "specificReason": "文中使用 MJ-EHV280KX 簡稱，未明列台灣版完整尾碼，也沒有回報這款出現共振。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-19",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "文中使用 MJ-EHV280KX 簡稱，未明列台灣版完整尾碼，也沒有回報這款出現共振。"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900JUBX4",
+          "title": "PChome 24h 三菱 MJ-EHV280KX-TW 商品評價",
+          "locator": "商品評價第 1 至 2 頁，2026/09/24、12/15 兩筆文字",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "何**",
+            "蘇**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "何姓買家肯定水箱與除濕速度，蘇姓買家覺得聲音不影響作息，其他三筆未見文字。",
+          "specificReason": "未回報與 PTT 主文一致的共振狀況。遮罩姓名和星等不作獨立回報人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-19",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "未回報與 PTT 主文一致的共振狀況。遮罩姓名和星等不作獨立回報人數。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "dh-mitsubishi-ehv280",
+        "category": "dehumidifier",
+        "brand": "Mitsubishi Electric",
+        "model": "MJ-EHV280KX-TW",
+        "name": "28 公升變頻空氣清淨除濕機（HEPA 與智慧偵測）",
+        "status": "completed",
+        "reviewedAt": "2026-12-19",
+        "reviewBatch": "dehumidifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "MJ-EHV280KX-TW 的 PTT 原文有一名使用者反映共振。Mobile01 的實測與 PChome 五筆評價未提供同款同問題的第二站佐證。",
+        "reviewerNote": "PTT 作者的兩台 MJ-EHV280KX-TW 只有一台出現共振，回覆者僅給予地板與檢修建議。另款 MJ-EV280KX-TW 的高速聲響不併計。",
+        "candidateReviews": [
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1796107500.A.6E4.html",
+            "title": "[問題] 三菱除濕機共振聲",
+            "locator": "E-appliance，2026-12-01 主文及 12 月 4、9、17 日推文",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Hakodate86",
+              "dream4magi",
+              "liaojc1688",
+              "bearlalala"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "作者買了兩台 MJ-EHV280KX-TW，都放在木地板上。一台出現共振，重開機後暫時消失，移動位置仍會再發生。",
+            "specificReason": "只有主文一名可辨識使用者親自遇到此問題。推文討論地板和報修，沒有其他同型號使用者確認相同現象。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-19",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7316162",
+            "title": "一台除濕機能不能顧全家？三菱電機 MJ-EHV280KX 除濕機居家情境實測",
+            "locator": "文章 93739613，機身風扇與水箱段落，另閱同串第 2 頁",
+            "extraQuery": "site:mobile01.com \"MJ-EHV280KX\"",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "Deelin"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者介紹 28 公升機型的風扇、水箱與乾衣測試，第二頁討論三菱重工與三菱電機差異。",
+            "specificReason": "文中使用 MJ-EHV280KX 簡稱，未明列台灣版完整尾碼，也沒有回報這款出現共振。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-19",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome 24h",
+            "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900JUBX4",
+            "title": "PChome 24h 三菱 MJ-EHV280KX-TW 商品評價",
+            "locator": "商品評價第 1 至 2 頁，2026/09/24、12/15 兩筆文字",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "何**",
+              "蘇**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "何姓買家肯定水箱與除濕速度，蘇姓買家覺得聲音不影響作息，其他三筆未見文字。",
+            "specificReason": "未回報與 PTT 主文一致的共振狀況。遮罩姓名和星等不作獨立回報人數。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-19",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome 24h"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EHV280KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EHV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EHV280KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EHV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1796107500.A.6E4.html",
+            "title": "[問題] 三菱除濕機共振聲"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7316162",
+            "title": "一台除濕機能不能顧全家？三菱電機 MJ-EHV280KX 除濕機居家情境實測"
+          },
+          {
+            "platform": "PChome 24h",
+            "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900JUBX4",
+            "title": "PChome 24h 三菱 MJ-EHV280KX-TW 商品評價"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-19",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EHV280KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EHV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EHV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EHV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EHV280KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EHV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dh-mitsubishi-ev280",
+      "category": "dehumidifier",
+      "brand": "Mitsubishi Electric",
+      "model": "MJ-EV280KX-TW",
+      "name": "28 公升變頻大容量除濕機（四重防護濾網）",
+      "identity": {
+        "canonicalModel": "MJ-EV280KX-TW",
+        "lookupLabel": "Mitsubishi Electric MJ-EV280KX-TW",
+        "aliases": [
+          "Mitsubishi Electric MJ-EV280KX-TW",
+          "MITSUBISHI 三菱 日製28.0L 大容量空氣清淨變頻除濕機 MJ-EV280KX-TW - "
+        ],
+        "evidenceUrl": "https://www.mitsubishielectric.com.tw/home/dehumidifier/assets/joshitsuki_taiwan_20260303.pdf#page=9"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:37:14.119Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:37:14.250Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:37:14.378Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"MJ-EV280KX-TW\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:37:14.498Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，另用分站搜尋核對原頁。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:42:59.181Z",
+          "note": "分站搜尋原始討論，附同條件重查網址。另核對型號簡稱及通路刊登評價，詳見候選處置。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:42:59.181Z",
+          "note": "分站搜尋原始討論，附同條件重查網址。另核對型號簡稱及通路刊登評價，詳見候選處置。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:42:59.181Z",
+          "note": "分站搜尋原始討論，附同條件重查網址。另核對型號簡稱及通路刊登評價，詳見候選處置。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"MJ-EV280KX-TW\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:42:59.181Z",
+          "note": "分站搜尋原始討論，附同條件重查網址。另核對型號簡稱及通路刊登評價，詳見候選處置。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900JSZLH",
+          "title": "PChome 24h 三菱 MJ-EV280KX-TW 商品評價",
+          "locator": "商品評價第 1 至 4 頁，第一頁 2026/11/17 林姓買家及第二頁 2026/11/12 張姓買家",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "林**",
+            "張**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一則評價提及高速運轉時有高頻聲，另一則肯定靜音效果。其他評價未提供具體文字。",
+          "specificReason": "僅見單一賣場一則聲響描述，買家名稱有遮罩，不能辨認獨立作者，未見跨站佐證。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-19",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "僅見單一賣場一則聲響描述，買家名稱有遮罩，不能辨認獨立作者，未見跨站佐證。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "dh-mitsubishi-ev280",
+        "category": "dehumidifier",
+        "brand": "Mitsubishi Electric",
+        "model": "MJ-EV280KX-TW",
+        "name": "28 公升變頻大容量除濕機（四重防護濾網）",
+        "status": "completed",
+        "reviewedAt": "2026-12-19",
+        "reviewBatch": "dehumidifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "MJ-EV280KX-TW 在 PChome 的十則評價中有一則提到高速運轉的高頻聲。PTT、Mobile01、Dcard 及 Reddit 查無相同型號、同一問題的可核對回報。",
+        "reviewerNote": "MJ-EV280KX-TW 一筆高速聲響描述屬個別經驗，買家名稱被遮罩。PTT 的木地板共振案例為帶 H 的另一款，未合併計算。",
+        "candidateReviews": [
+          {
+            "platform": "PChome 24h",
+            "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900JSZLH",
+            "title": "PChome 24h 三菱 MJ-EV280KX-TW 商品評價",
+            "locator": "商品評價第 1 至 4 頁，第一頁 2026/11/17 林姓買家及第二頁 2026/11/12 張姓買家",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "林**",
+              "張**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "一則評價提及高速運轉時有高頻聲，另一則肯定靜音效果。其他評價未提供具體文字。",
+            "specificReason": "僅見單一賣場一則聲響描述，買家名稱有遮罩，不能辨認獨立作者，未見跨站佐證。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-19",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome 24h"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EV280KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EV280KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "PChome 24h",
+            "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900JSZLH",
+            "title": "PChome 24h 三菱 MJ-EV280KX-TW 商品評價"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-19",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EV280KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EV280KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EV280KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EV280KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "refrigerator-hitachi-hrtn8601df1",
+      "brand": "HITACHI",
+      "category": "refrigerator",
+      "model": "HRTN8601DF1",
+      "name": "570 公升一級能效變頻雙門冰箱（星璨銀 BSLTW）",
+      "identity": {
+        "canonicalModel": "HRTN8601DF1",
+        "lookupLabel": "HITACHI HRTN8601DF1",
+        "aliases": [
+          "HITACHI HRTN8601DF1",
+          "HITACHI日立570公升變頻雙門冰箱HRTN8601DF1星璨銀BSLTW",
+          "HRTN8601DF1BSLTW",
+          "HRTN8601DF1-BSLTW"
+        ],
+        "evidenceUrl": "https://www.hitachi-homeappliances.com.tw/products/products_feature.php?pid=HRTN8601DF1"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:38:01.841Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，逐項排除不相干的網址及標題，另依各站完整型號重查。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:38:02.035Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，逐項排除不相干的網址及標題，另依各站完整型號重查。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:38:02.159Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，逐項排除不相干的網址及標題，另依各站完整型號重查。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"HRTN8601DF1\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22HRTN8601DF1%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:38:02.263Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 本次回傳的來源與指定網站不符，逐項排除不相干的網址及標題，另依各站完整型號重查。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"HRTN8601DF1\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HRTN8601DF1%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:43:06.683Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。未出現本型號的原始討論候選。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"HRTN8601DF1\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HRTN8601DF1%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:43:06.684Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。未出現本型號的原始討論候選。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"HRTN8601DF1\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22HRTN8601DF1%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:43:06.684Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。未出現本型號的原始討論候選。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"HRTN8601DF1\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22HRTN8601DF1%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-18T23:43:06.684Z",
+          "note": "分站網頁搜尋，提供同條件重查網址。未出現本型號的原始討論候選。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [],
+      "reports": [],
+      "manualReview": {
+        "id": "refrigerator-hitachi-hrtn8601df1",
+        "brand": "HITACHI",
+        "category": "refrigerator",
+        "model": "HRTN8601DF1",
+        "name": "570 公升一級能效變頻雙門冰箱（星璨銀 BSLTW）",
+        "status": "completed",
+        "reviewedAt": "2026-12-19",
+        "reviewBatch": "refrigerator",
+        "decision": "no_common_issue",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate",
+        "candidateReviews": [],
+        "candidateDisposition": "依 HRTN8601DF1 分站查找 Mobile01、PTT、Dcard 與 Reddit，另追查 BSLTW 色碼。搜尋未見同型號第一手故障討論串。Bing 輸出的桌面設定、電視台、社群登入和期貨頁面與此冰箱無關，未列為候選。",
+        "reviewerNote": "逐站檢視 HRTN8601DF1 搜尋結果。原廠說明書同頁有 HRTN8601DF，兩者馬達額定功率及用電量不同，未將舊款、R-V469 或零售商的一般退換貨條款計入本款負評。",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"HRTN8601DF1\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22HRTN8601DF1%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"HRTN8601DF1\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HRTN8601DF1%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"HRTN8601DF1\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HRTN8601DF1%22"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"HRTN8601DF1\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22HRTN8601DF1%22"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"HRTN8601DF1\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22HRTN8601DF1%22"
+          }
+        ],
+        "representativeSources": []
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-19",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"HRTN8601DF1\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22HRTN8601DF1%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"HRTN8601DF1\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22HRTN8601DF1%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"HRTN8601DF1\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HRTN8601DF1%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"HRTN8601DF1\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HRTN8601DF1%22"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"HRTN8601DF1\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22HRTN8601DF1%22"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"HRTN8601DF1\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22HRTN8601DF1%22"
           }
         ]
       }

@@ -235,11 +235,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/7A7EBA14D6-SP-22052251.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 20812,
-      "converted": 20812,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 19772,
+      "converted": 19772,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 Yahoo購物中心同WT-TD18OB公開價NT$20,812，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-19 Yahoo購物中心同WT-TD18OB公開價NT$19,772，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -559,9 +559,9 @@
       "currency": "TWD",
       "amount": 17512,
       "converted": 17512,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-18T08:59:59+08:00。"
+      "note": "2026-12-19 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -712,17 +712,17 @@
     "category": "washer",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 23736,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ LG WD-S13VBW: Yahoo購物中心 LG 樂金 WD-S13VBW 13公斤蒸洗脫WiFi滾筒洗衣機 冰磁白 客約賣場 (獨家送好禮) 型號/規格不相符；LBJ LG WD-S13VBW: Yahoo購物中心 LG樂金 13公斤 蒸氣滾筒洗衣機 蒸洗脫 冰磁白 WD-S13VBW 型號/規格不相符；LBJ LG WD-S13VBW: Yahoo購物中心 LG 樂金 13公斤 Wi-Fi 蒸氣滾筒洗衣機(蒸洗脫)-冰瓷白(WD-S13VBW)(送基本安裝) 型號/規格不相符。"
+      "converted": 23736,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1235299538&cgp=26899",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 LG WD-S13VBW 13 公斤冰磁白蒸洗脫滾筒洗衣機",
+      "evidenceSnippet": "Yahoo 購物中心 LG WD-S13VBW 13 公斤冰磁白蒸洗脫滾筒洗衣機（品號 11368468）。LBJ 價格歷史顯示，2025-10-21 的最低價為 NT$23,736。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "採相同顏色與容量，不折算贈品價值。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -879,25 +879,26 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/8ae7f866d6-Gd-10743682.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 8910,
-      "converted": 8910,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 9900,
+      "converted": 9900,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "玉明電器屋 9 公斤直立式洗衣機單台 NT$9,900，採公開售價，未扣會員優惠。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900ALPGU",
+    "buyLabel": "玉明電器屋",
+    "buyUrl": "https://www.3uo.tw/ecommerce/NA-90EB-W/",
     "specs": [
-      "洗衣機：Panasonic 國際牌 NA-90EB-W 9KG超強淨直立定頻洗衣機 白",
+      "洗衣機：Panasonic 國際牌 NA-90EB-W 直立式洗衣機",
       "容量：9kg",
       "尺寸：寬 55.4 x 深 64 x 高 101.5 cm",
       "形式：直立式",
       "變頻：通路頁未標示",
-      "溫水洗：依商品頁標示",
-      "需確認進排水、插座、門向與安裝空間",
-      "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
+      "洗淨：泡洗淨、全方位立體水流",
+      "洗清：節水瀑布洗清",
+      "安裝前需核對進排水、插座與上蓋開啟空間"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "Panasonic NA-90EB-W 是 9 公斤直立式洗衣機，具泡洗淨、立體水流及節水瀑布洗清功能。",
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -911,7 +912,7 @@
     "bestFor": "想依家庭人口、衣物量與空間限制挑選單洗功能的人。",
     "recommendation": "洗衣機第 9 推薦：Panasonic NA-90EB-W 以容量、可信通路價格與台灣售後風險綜合評估，適合納入比較。",
     "voltage": "110V 台灣通路；需確認進排水、專用插座、地面水平與安裝空間",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
+    "warranty": "玉明電器屋商品頁未列本款保固年限，請確認全機與馬達保固範圍。",
     "score": 88,
     "budget": "value",
     "tags": [
@@ -972,6 +973,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "玉明電器屋未明列本款是否含基本安裝。下單前請確認配送範圍、樓層搬運、進排水接管與舊機回收費用。"
     }
   },
   {
@@ -1135,17 +1140,17 @@
     "category": "washer",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 4741,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Whirlpool WM07PW: Momo富邦購物 【Whirlpool 惠而浦】家電快配7公斤 直立洗衣機(WM07PW) 型號/規格不相符；LBJ Whirlpool WM07PW: 蝦皮商城 - Whirlpool 惠而浦旗艦館 Whirlpool惠而浦 WM07PW 直立洗衣機 7公斤 (租屋族首選小容量洗衣機) 型號/規格不相符；LBJ Whirlpool WM07PW: Yahoo購物中心 Whirlpool惠而浦 7公斤 直立洗衣機 WM07PW 型號/規格不相符。"
+      "converted": 4741,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1207888830&cgp=5590",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Whirlpool WM07PW 7 公斤直立洗衣機",
+      "evidenceSnippet": "Yahoo 購物中心 Whirlpool WM07PW 7 公斤直立洗衣機（品號 9291102）。LBJ 價格歷史顯示，2026-06-19 的最低價為 NT$4,741。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-19",
+      "note": "採 7 公斤單機，排除 10 公斤機型與加購安裝。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1514,25 +1519,25 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/02570dc38f-Gd-9577871.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 8690,
-      "converted": 8690,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 9290,
+      "converted": 9290,
+      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "note": "雅光電器 12.5 公斤全自動洗衣機單台 NT$9,290，配送及安裝範圍需另確認。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1O-A9009NXEU",
+    "buyLabel": "雅光電器",
+    "buyUrl": "https://www.yk01.com.tw/products/esb13f",
     "specs": [
-      "洗衣機：SAMPO聲寶 12.5公斤定頻直立式洗衣機ES-B13F珍珠白 含基本安裝+舊機回收",
+      "洗衣機：SAMPO 聲寶 ES-B13F 全自動直立式洗衣機",
       "容量：12.5kg",
       "尺寸：寬 60.1 x 深 61.1 x 高 99 cm",
       "形式：直立式",
       "變頻：通路頁未標示",
-      "溫水洗：依商品頁標示",
-      "需確認進排水、插座、門向與安裝空間",
-      "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
+      "槽洗淨、兒童安全鎖、防夾手緩降上蓋",
+      "安裝前需核對進排水、插座與上蓋開啟空間"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "SAMPO ES-B13F 為 12.5 公斤直立式洗衣機，具槽洗淨與兒童安全鎖，平面上蓋可緩降。",
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -1546,7 +1551,7 @@
     "bestFor": "想依家庭人口、衣物量與空間限制挑選單洗功能的人。",
     "recommendation": "洗衣機第 15 推薦：SAMPO ES-B13F 以容量、可信通路價格與台灣售後風險綜合評估，適合納入比較。",
     "voltage": "110V 台灣通路；需確認進排水、專用插座、地面水平與安裝空間",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
+    "warranty": "雅光電器商品頁未列本款保固年限，請向店家確認全機與馬達保固。",
     "score": 82,
     "budget": "value",
     "tags": [
@@ -1607,6 +1612,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "雅光電器未明列本款是否含基本安裝與舊機回收。請先確認樓層搬運、偏遠配送與額外施工費用。"
     }
   },
   {
