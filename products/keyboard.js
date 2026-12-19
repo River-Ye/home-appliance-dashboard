@@ -42,7 +42,7 @@
       "amount": 6490,
       "converted": 6490,
       "basis": "retailer_current",
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Sony 台灣商店目前提供貨到通知。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
@@ -2729,8 +2729,8 @@
       "amount": 4490,
       "converted": 4490,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同920-013257／SKU 920-013257（桃紅）主商品區公開NT$4,490與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "羅技台灣旗艦店 920-013257 已售完。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
       "status": "not_stated",
@@ -2738,7 +2738,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-ProXTKLRAPIDMAGENTAFOBCHT.jpg?v=1761494813&width=1220",
     "buyUrl": "https://store.logitech.tw/products/proxtklrapid?country=TW&currency=TWD&variant=41831729889303",
-    "buyLabel": "羅技台灣旗艦店（920-013257）",
+    "buyLabel": "羅技台灣旗艦店（920-013257 售完）",
     "specs": [
       "類型：磁性類比軸有線電競鍵盤",
       "配列：TKL無數字區，獨立多媒體滾輪與遊戲模式",

@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-19T00:00:00+08:00",
-    "total": 1323,
+    "checkedAt": "2026-12-20T00:00:00+08:00",
+    "total": 1326,
     "researchedThisRun": 3,
-    "found": 388,
-    "missing": 935,
+    "found": 389,
+    "missing": 937,
     "byConfidence": {
-      "official": 192,
-      "not_found": 932,
+      "official": 193,
+      "not_found": 934,
       "retailer_explicit": 27,
       "credible_article": 56,
       "high": 89,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-19 僅新增 Mitsubishi Electric MJ-EHV280KX-TW、Mitsubishi Electric MJ-EV280KX-TW、HITACHI HRTN8601DF1 的獨立逐型號研究；既有1320筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-20 僅新增 HITACHI RD-380VJ、HITACHI RD-520VJ、ASUS PG32UCWM 的獨立逐型號研究；既有1323筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -40997,6 +40997,114 @@
       "query": "\"HRTN8601DF1\" 日立 台灣 上市 發表",
       "checkedAt": "2026-12-19",
       "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-380vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-380VJ",
+      "name": "19 公升超變頻高效除濕機（隱霧鈦）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.costco.com.tw/medias/sys_master/images/he1/hff/348635889860638.pdf#page=22",
+      "sourceTitle": "日立變頻除濕機使用說明書｜規格表（好市多提供）",
+      "evidenceSnippet": "規格表列出 RD-380VJ 額定每日 19 公升，未標示台灣首賣日。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "未找到台灣原廠或可信媒體明列 RD-380VJ 上市日期的資料。說明書、認證與賣場評價時間均不作上市依據。",
+      "auditQueries": [
+        "\"RD-380VJ\" 台灣 超變頻 新品 發表 上市 日立 2024",
+        "\"RD-380VJ\" \"RD-520VJ\" 日立推 全新 上市 變頻 2024 \"新上市\" -site:facebook.com"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.hitachiaircon.com/tw/ranges/dehumidifier",
+          "title": "台灣日立除濕機系列",
+          "outcome": "原廠頁面未顯示可讀內容，無法確認發售日期。"
+        },
+        {
+          "url": "https://www.costco.com.tw/medias/sys_master/images/he1/hff/348635889860638.pdf#page=22",
+          "title": "日立變頻除濕機使用說明書",
+          "outcome": "確認 VJ 款型號、除濕能力、電力、機身尺寸及重量，未記載發售日。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBQ01-A900J3VDG",
+          "title": "PChome 日立 RD-380VJ 詳細規格",
+          "outcome": "核對台灣版 19 公升機型、電力與三年保固，沒有明確首賣日期。"
+        }
+      ],
+      "query": "\"RD-380VJ\" 台灣 超變頻 新品 發表 上市 日立 2024",
+      "checkedAt": "2026-12-20",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-520vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-520VJ",
+      "name": "26 公升超變頻高效除濕機（隱霧鈦）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.costco.com.tw/medias/sys_master/images/he1/hff/348635889860638.pdf#page=22",
+      "sourceTitle": "日立變頻除濕機使用說明書｜規格表（好市多提供）",
+      "evidenceSnippet": "規格表列出 RD-520VJ 額定每日 26 公升，未標示台灣首賣日。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "未找到台灣原廠或可信媒體明列 RD-520VJ 上市日期的資料。說明書、認證與賣場評價時間均不作上市依據。",
+      "auditQueries": [
+        "\"RD-520VJ\" 台灣 超變頻除濕機 上市 2024 日立 發表",
+        "\"RD-380VJ\" \"RD-520VJ\" 日立推 全新 上市 變頻 2024 \"新上市\" -site:facebook.com"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.hitachiaircon.com/tw/ranges/dehumidifier",
+          "title": "台灣日立除濕機系列",
+          "outcome": "原廠頁面未顯示可讀內容，無法確認發售日期。"
+        },
+        {
+          "url": "https://www.costco.com.tw/medias/sys_master/images/he1/hff/348635889860638.pdf#page=22",
+          "title": "日立變頻除濕機使用說明書",
+          "outcome": "確認 VJ 款型號、除濕能力、電力、機身尺寸及重量，未記載發售日。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBQ01-A900J3VD0",
+          "title": "PChome 日立 RD-520VJ 詳細規格",
+          "outcome": "核對台灣版 26 公升機型、電力與三年保固，沒有明確首賣日期。"
+        }
+      ],
+      "query": "\"RD-520VJ\" 台灣 超變頻除濕機 上市 2024 日立 發表",
+      "checkedAt": "2026-12-20",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "monitor-asus-pg32ucwm",
+      "brand": "ASUS",
+      "category": "monitor",
+      "model": "PG32UCWM",
+      "name": "ROG Swift OLED 31.5 吋 4K 240Hz／FHD 480Hz 雙模式電競螢幕",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-08-10",
+      "sourceUrl": "https://press.asus.com/tw/news/press-releases/rog-swift-oled-pg27ucwm-pg32ucwm-tandem-rgb/",
+      "sourceTitle": "根本強！ROG Tandem RGB OLED電競螢幕再創玩家新視界 | 華碩新聞中心 ASUS Pressroom | 官方華碩新聞、最新消息與新聞稿",
+      "evidenceSnippet": "華碩台灣 2026 年 8 月 10 日台北訊明載「今推出」PG27UCWM 與 PG32UCWM，後者建議售價 40,900 元。",
+      "confidence": "official",
+      "sourceKind": "official_launch_announcement",
+      "reason": "原廠以「今推出」將新品推出與台北訊日期直接相連，明列 PG32UCWM。",
+      "auditQueries": [
+        "\"PG32UCWM\" 台灣 上市 日期 首發 華碩"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://press.asus.com/tw/news/press-releases/rog-swift-oled-pg27ucwm-pg32ucwm-tandem-rgb/",
+          "title": "根本強！ROG Tandem RGB OLED電競螢幕再創玩家新視界 | 華碩新聞中心 ASUS Pressroom | 官方華碩新聞、最新消息與新聞稿",
+          "outcome": "台灣新聞稿明示當日推出兩款並分別列價。"
+        },
+        {
+          "url": "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucwm/spec/",
+          "title": "華碩台灣 PG32UCWM 技術規格",
+          "outcome": "核對面板、連接埠、供電、尺寸、淨重與保固。"
+        }
+      ]
     }
   ]
 }

@@ -1208,8 +1208,8 @@
       "currency": "TWD",
       "amount": 13900,
       "converted": 13900,
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-19 賣場標示預購，預計出貨日 2027/01/13 至 2027/01/15。保留先前參考價，實際售價及交期請向通路確認。"
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-20 賣場標示預購，預計出貨日 2027/01/14 至 2027/01/18。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JEEZE/000001_1776140283.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JEEZE",
@@ -1891,8 +1891,8 @@
     "price": {
       "currency": "USD",
       "amount": 479.99,
-      "converted": 15881,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
+      "converted": 15895,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Swash CL1700 同規格原購買頁公開價 USD 479.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1931,14 +1931,14 @@
       "status": "found",
       "amount": 383.99,
       "currency": "USD",
-      "converted": 12704,
+      "converted": 12716,
       "sourceUrl": "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/",
       "sourceTitle": "Brondell US：Swash CL1700 Advanced Bidet Seat",
       "evidenceSnippet": "Brondell US 官方 exact-model 頁於 2026-08-28 顯示 Swash CL1700 sale price US$383.99。",
       "sourceKind": "official_sale",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-18 USD/TWD 匯率換算。"
+      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-19 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2221,17 +2221,17 @@
     "recommendation": "購買前請先量測馬桶、確認供電位置及可安排的到府安裝時間。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 19694,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-12",
-      "note": "比對PChome兩個完整型號、myfone、LBJ、飛比及FindPrice。比價頁22,900為現價，LBJ exact 查詢未提供可核日期的歷史曲線。myfone另有結帳折扣文案，未取得適用後金額與歷史價點；不由本次現價推定史低。"
+      "converted": 19694,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1294879736&cgp=20610",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Panasonic DL-RV50TWWS 溫水洗淨便座",
+      "evidenceSnippet": "momo 購物網 Panasonic DL-RV50TWWS 溫水洗淨便座（品號 15763205）。LBJ 價格歷史顯示，2026-11-28 的最低價為 NT$19,694。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "含基本安裝，排除單售配件及管線追加施工。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。momo 原頁存取受限，採 LBJ 同品號歷史，未確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

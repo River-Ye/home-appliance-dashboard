@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-20",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -107728,6 +107728,549 @@
         }
       ],
       "representativeSources": []
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-380vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-380VJ",
+      "name": "19 公升超變頻高效除濕機（隱霧鈦）",
+      "status": "completed",
+      "reviewedAt": "2026-12-20",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "RD-380VJ 在 Mobile01 有一位使用者回報高頻聲。PChome 另有一則遮罩帳號評價提及低轉速噪音，未確認兩者為同一現象。PTT 抱怨的部分機型為 VC 清淨款或 LG。",
+      "reviewerNote": "RD-380VJ 的具名回報僅一人。已逐一核對 Mobile01 同串補述、PTT 四篇原文和推文及 PChome 十二頁評價。保留個別聲音經驗，不合併相近機種。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7144355",
+          "title": "日立變頻除濕機 RD-380VJ請益",
+          "locator": "主文 91849100 與四樓 91851433",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "alvin102",
+            "Mark43"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "原作者想替透天老家挑選日立 19 公升機型，詢問使用情況。四樓介紹自家的 RD-340VJ。",
+          "specificReason": "主文屬購前詢問，回覆中提到的風切聲則來自 17 公升款，沒有同型號故障實例。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=3&t=7123896",
+          "title": "勸退日立除濕機RD340VC（第 3 頁）",
+          "locator": "第 28 樓文章 92755529 及同一帳號 2026-02-04 23:41 留言",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "jie900107"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者說一月底買的機器在客廳運轉時有刺耳高頻聲，正在辦理退貨，當晚補充自己買的是 RD-380VJ。",
+          "specificReason": "主文與補述是同一人。其他樓層未指明相同完整型號，不把 RD-340VC 的聲音描述合計。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1761824716.A.EC0.html",
+          "title": "[挑選] 房間曬不到太陽有霉味",
+          "locator": "E-appliance 原文及 11 月 2 至 6 日推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "nosurrender",
+            "cutiebaby",
+            "fishinging"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "提問者想替無對外窗的房間添購除濕機，比較 RD-380VJ 和 F-YV36NN。推文另有人推薦 520VC 與 380VC。",
+          "specificReason": "房間的霉味是購機動機，並非本機異常。另兩款 VC 清淨機種亦不列入。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1741753057.A.D13.html",
+          "title": "[挑選] 省電的除濕機？",
+          "locator": "E-appliance 原文及 3 月 13 日推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "i4hunter9",
+            "nawiat117"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "原作者想找省電機型，比較兩台變頻機。買了日立的回覆者建議先看實機大小。",
+          "specificReason": "對實機體積的提醒屬擺放考量，沒有回報同款運轉聲或機件故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1750384772.A.461.html",
+          "title": "[挑選] 除濕機挑選(LG、日立、國際)",
+          "locator": "E-appliance 主文商品二、6 月 21 日與 24 日推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "arumi804",
+            "BrandonH",
+            "OnesXiao",
+            "GiiBai5566"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者把 RD-380VJ 列入候選，自家震動聲來自 LG。推文提到日立高頻音，有人未標型號，有人明列 RD-380VC。",
+          "specificReason": "目前使用的 LG、另一款 RD-380VC 及未給出完整型號的描述均無法列為 VJ 使用者回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1763524988.A.93B.html",
+          "title": "[挑選] 2台除濕機選擇 (18000內預算)",
+          "locator": "E-appliance 11 月 21 日及 27 日推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "joanne830331",
+            "max77712000"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一則推文提及 RD-380VJ 曾低於一萬八千元，另一位詳述自己購買的日立 RD-340VJ。",
+          "specificReason": "價格建議無產品缺陷的敘述，另一位使用者的型號是 RD-340VJ，不能混入本款。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I752S",
+          "title": "PChome 24h 日立 RD-380VJ 商品評價",
+          "locator": "35 則評價，第 1 至 12 頁，第 12 頁 2026/01/12 王姓買家留言",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "夏**",
+            "張**",
+            "王**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "有一筆買家留言形容機器低頻運轉時有惱人的聲音。另兩人關注搬運服務和贈品選擇。",
+          "specificReason": "帳號有遮罩，無從核對獨立身分。未指明與 Mobile01 所述高頻噪音相同，物流及贈品意見不列入。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome 24h"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-380VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-380VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-380VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-380VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7144355",
+          "title": "日立變頻除濕機 RD-380VJ請益"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=3&t=7123896",
+          "title": "勸退日立除濕機RD340VC（第 3 頁）"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1761824716.A.EC0.html",
+          "title": "[挑選] 房間曬不到太陽有霉味"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1741753057.A.D13.html",
+          "title": "[挑選] 省電的除濕機？"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1750384772.A.461.html",
+          "title": "[挑選] 除濕機挑選(LG、日立、國際)"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1763524988.A.93B.html",
+          "title": "[挑選] 2台除濕機選擇 (18000內預算)"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I752S",
+          "title": "PChome 24h 日立 RD-380VJ 商品評價"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-520vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-520VJ",
+      "name": "26 公升超變頻高效除濕機（隱霧鈦）",
+      "status": "completed",
+      "reviewedAt": "2026-12-20",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "RD-520VJ 的討論中有購前詢問及轉述。PTT 一位留言者說 520vj 偶有高頻聲。PChome 另有買家提到初次使用有塑膠味，後來散去。",
+      "reviewerNote": "RD-520VJ 已核對 Mobile01 原文與五樓、PTT 兩篇及 PChome 五頁評價。簡稱 520vj 的一次聲音經驗保留備查，未當作完整型號回報。未見同一問題達到六名獨立作者及兩站的門檻。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7162366",
+          "title": "日立RD-340VJ除濕機 WIFI無法配對",
+          "locator": "主文 92058621、五樓 92078419",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "上班不要玩"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "五樓回覆者使用日立 520VJ，目前沒有遇到文中連線異常。原作者提到的是 340VJ。",
+          "specificReason": "故障回報對應另一台 17 公升機型。五樓省略型號前綴，且本人沒有配對異常。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1743763265.A.369.html",
+          "title": "[挑選] 客廳除濕機選擇(國際/日立)",
+          "locator": "E-appliance 主文及 4 月 5、6 日推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "kevin234567",
+            "shinningyu",
+            "LoveSkoda"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者未使用過日立，想比較 RD-520VJ 和 F-YV50LX。有推文提到其他網站已刪除的拆機文章，以及風扇異音。",
+          "specificReason": "討論來自轉述和購前考量，缺少本人使用這台 26 公升機種遇到異音的直接敘述。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1764232886.A.B46.html",
+          "title": "[挑選]清淨型除濕機選擇",
+          "locator": "E-appliance 主文及 11 月 28 日 14:38 推文",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "mouseuzi",
+            "an2866"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "主文選的是 RD-520VC，推文有一位自述買了 520vj 的人提到有時聽見高頻聲。",
+          "specificReason": "主文為 VC 清淨型。留言僅列型號簡稱，獨立保留這筆經驗，未將同串 VC 的留言合併。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I7538",
+          "title": "PChome 24h 日立 RD-520VJ 商品評價",
+          "locator": "13 則評價，第 1 至 5 頁，第 2 頁 2026/11/27 葉姓買家",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "李**",
+            "葉**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一則評價提到首用塑膠味後來散去，另指到貨時底部包裝破裂，機器外觀正常，使用 Wi-Fi 順暢。",
+          "specificReason": "零售帳號遮罩無法辨別獨立身分，單次包裝破損與初次氣味均未見同型號跨站重複回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome 24h"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-520VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-520VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-520VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-520VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7162366",
+          "title": "日立RD-340VJ除濕機 WIFI無法配對"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1743763265.A.369.html",
+          "title": "[挑選] 客廳除濕機選擇(國際/日立)"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1764232886.A.B46.html",
+          "title": "[挑選]清淨型除濕機選擇"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I7538",
+          "title": "PChome 24h 日立 RD-520VJ 商品評價"
+        }
+      ]
+    },
+    {
+      "id": "monitor-asus-pg32ucwm",
+      "brand": "ASUS",
+      "category": "monitor",
+      "model": "PG32UCWM",
+      "name": "ROG Swift OLED 31.5 吋 4K 240Hz／FHD 480Hz 雙模式電競螢幕",
+      "status": "completed",
+      "reviewedAt": "2026-12-20",
+      "reviewBatch": "monitor",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "PG32UCWM 的 5 個候選原頁中，3 頁屬購前或供貨討論，另兩頁分別是未說明尺寸的回覆和 27 吋實測。",
+      "reviewerNote": "逐一核對 PG32UCWM、PG27UCWM 和 PG32UCDM3。USB-C 關機供電回覆未寫尺寸，側視偏色與短暫殘影試用的是 27 吋機型。未取得兩站合計六名獨立作者的同型號同問題第一手證據。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&p=3&t=7287909",
+          "title": "ROG 推出 Swift OLED PG27UCWM / PG32UCWM 電競螢幕（第 3 頁）",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "h348213"
+          ],
+          "locator": "7287909 串，第 24 樓",
+          "sourceExcerpt": "作者表示關閉螢幕後 USB-C 同時停止為筆電供電，盼由韌體增加設定。",
+          "specificReason": "該串同時介紹 27 及 32 吋，留言沒有指明所用型號。不能歸到 PG32UCWM，也未將其對烙印的擔心視為已發生。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1786733257.A.D18.html",
+          "title": "[心得] PG27UCWM 和 PG27UCDM 簡單比較",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "storym94374"
+          ],
+          "locator": "PC_Shopping 主文全白畫面與側視段落",
+          "sourceExcerpt": "試用兩台 27 吋機種觀察到斜視白色畫面色偏，進而擔心 32 吋款的視角表現。",
+          "specificReason": "直接比較的是 PG27UCWM 與 PG27UCDM，32 吋僅為假設，未計入色偏或暫時殘影回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/LCD/M.1793177778.A.D80.html",
+          "title": "32吋 4K OLED （內有選手）",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "justice30220"
+          ],
+          "locator": "LCD 板 10/30 00:12 推文",
+          "sourceExcerpt": "詢問 PG32UCWM 是否適用 3A 遊戲、影片及瀏覽網頁。",
+          "specificReason": "此則為購買前詢問，其他推文對 QD-OLED 鍍膜的看法無法轉用到這款 WOLED。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1787712832.A.FA3.html",
+          "title": "[情報] ROG Gamescom 2026 新品矚目亮相",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "rewisyoung"
+          ],
+          "locator": "PC_Shopping 板 08/27 15:00 推文",
+          "sourceExcerpt": "留言提到 PG32UCWM 第一批配額賣完，擔心下單後要等多久。",
+          "specificReason": "只有對到貨時間的討論，沒有自行使用這款顯示器時遇到的故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/3c/p/262508638",
+          "title": "4K OLED螢幕請益",
+          "exactModel": true,
+          "independentAuthors": 0,
+          "reviewedAuthors": [
+            "베를린"
+          ],
+          "locator": "3C 板 262508638，主文第 1 款和使用環境",
+          "sourceExcerpt": "原作者正用 PG32UQ，考慮換購 PG32UCWM，想確認燈光倒影和長期使用體驗。",
+          "specificReason": "現用螢幕另有型號，對鏡面的疑慮與轉述外部評測並非本人使用 PG32UCWM 的負評。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-20",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PG32UCWM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PG32UCWM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PG32UCWM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PG32UCWM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"PG32UCWM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22PG32UCWM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&p=3&t=7287909",
+          "title": "ROG 推出 Swift OLED PG27UCWM / PG32UCWM 電競螢幕（第 3 頁）"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1786733257.A.D18.html",
+          "title": "[心得] PG27UCWM 和 PG27UCDM 簡單比較"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/LCD/M.1793177778.A.D80.html",
+          "title": "32吋 4K OLED （內有選手）"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1787712832.A.FA3.html",
+          "title": "[情報] ROG Gamescom 2026 新品矚目亮相"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/3c/p/262508638",
+          "title": "4K OLED螢幕請益"
+        }
+      ]
     }
   ]
 }

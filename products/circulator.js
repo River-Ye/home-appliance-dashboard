@@ -1952,15 +1952,15 @@
     "name": "森呼吸 NEXT 自動除菌離子 3D 清淨循環扇",
     "price": {
       "currency": "TWD",
-      "amount": 5690,
-      "converted": 5690,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 5990,
+      "converted": 5990,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 5,690，購前請先確認供貨與實際金額。"
+      "note": "2026-12-20 Yahoo 購物中心自營 PK-18S03T 單件 NT$5,990，未扣點數或信用卡回饋。"
     },
     "image": "https://www.tw.sharp/sites/default/files/styles/resize_640x640/public/2026-05/PK-18S03T-H.png?itok=HVyf5ufH",
-    "buyUrl": "https://www.momoshop.com.tw/product/15360868",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12197201",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "Plasmacluster NEXT 自動除菌離子與抗菌扇葉",
       "10 段風量；最遠送風距離約 24m；適用約 15 坪",
@@ -1980,10 +1980,10 @@
       "2026 新品，長期耐用度與實際使用口碑仍待累積"
     ],
     "bestFor": "想搭配冷氣、除濕機或室內乾衣，並重視小體積、3D 擺頭與低噪的人。",
-    "recommendation": "功能與台灣購買證據完整；2026-09-07 公開售價 NT$4,990 已與可驗證早鳥史低相同，適合近期有循環或乾衣需求者比較。",
+    "recommendation": "適合需要立體送風或室內晾衣的家庭。若不急用，可等促銷接近早鳥低價再入手。",
     "score": 87,
     "voltage": "AC 100–240V / 50–60Hz（變壓器）",
-    "warranty": "momo 商品頁標示原廠保固 1 年",
+    "warranty": "依 Yahoo 自營頁與品牌保固條款，請保留購買憑證。",
     "tags": [
       "2026新品",
       "Plasmacluster NEXT",

@@ -897,14 +897,15 @@
     "name": "14 吋五片扇葉 ECO 溫度感知 DC 馬達電風扇",
     "price": {
       "currency": "TWD",
-      "amount": 2152,
-      "converted": 2152,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,152，購前請先確認供貨與實際金額。"
+      "amount": 2256,
+      "converted": 2256,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 F-S14QT 單件 NT$2,256，未扣點數或信用卡回饋。公開活動至2027-06-30T23:59:59+08:00。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB1FA900JXKNN/000001_1776674767.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15180635",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12111948",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "14 吋",
       "五片扇葉",
@@ -924,7 +925,7 @@
     "recommendation": "同類推薦：用不同尺寸、DC 馬達與遙控/溫控功能做價格帶比較。",
     "score": 82,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "依 Yahoo 自營頁與品牌保固條款，請保留購買憑證。",
     "tags": [
       "DC",
       "溫控",
@@ -994,14 +995,15 @@
     "name": "12 吋五片扇葉 ECO 溫度感知 DC 馬達電風扇",
     "price": {
       "currency": "TWD",
-      "amount": 1840,
-      "converted": 1840,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,840，購前請先確認供貨與實際金額。"
+      "amount": 2018,
+      "converted": 2018,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 F-S12QT 單件 NT$2,018，未扣點數或信用卡回饋。公開活動至2027-06-30T23:59:59+08:00。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB1FA900JX6MJ/000001_1776674604.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15180637",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12111950",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "12 吋",
       "五片扇葉",
@@ -1021,7 +1023,7 @@
     "recommendation": "同類推薦：用不同尺寸、DC 馬達與遙控/溫控功能做價格帶比較。",
     "score": 81,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "依 Yahoo 自營頁與品牌保固條款，請保留購買憑證。",
     "tags": [
       "小空間",
       "DC",
@@ -1091,14 +1093,15 @@
     "name": "16 吋 DC 節能直流馬達立扇",
     "price": {
       "currency": "TWD",
-      "amount": 3290,
-      "converted": 3290,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 3,290，購前請先確認供貨與實際金額。"
+      "amount": 3027,
+      "converted": 3027,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 PJ-DC16VT-W 單件 NT$3,027，未扣點數或信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABPEA900JZZ0Q/000001_1778477239.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0001524/goodsDetail/TP00015240000436",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12184704",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "16 吋",
       "DC 馬達",
@@ -1118,7 +1121,7 @@
     "recommendation": "同類推薦：用不同尺寸、DC 馬達與遙控/溫控功能做價格帶比較。",
     "score": 80,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "依 Yahoo 自營頁與品牌保固條款，請保留購買憑證。",
     "tags": [
       "SHARP",
       "DC",
@@ -1381,14 +1384,15 @@
     "name": "窄邊框時尚美型風扇",
     "price": {
       "currency": "TWD",
-      "amount": 1341,
-      "converted": 1341,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,341，購前請先確認供貨與實際金額。"
+      "amount": 1490,
+      "converted": 1490,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 ACR2142SF 單件 NT$1,490，未扣點數或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMACAKA900G4VTV/000001_1779763282.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0006456/goodsDetail/TP00064560000408",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10476581",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "時尚外型",
       "窄邊框",
@@ -1478,14 +1482,15 @@
     "name": "全方位渦輪 DC 循環扇",
     "price": {
       "currency": "TWD",
-      "amount": 2961,
-      "converted": 2961,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,961，購前請先確認供貨與實際金額。"
+      "amount": 3290,
+      "converted": 3290,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 ACR3342CFD 單件 NT$3,290，未扣點數或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABOWA900IUZ7V/000001_1780022324.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0006456/goodsDetail/TP00064560000573",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11627832",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "DC",
       "渦輪循環",
@@ -2013,23 +2018,23 @@
     "cons": [
       "垂直角度需手動調整，不是完整 3D 自動擺頭",
       "通路未標示含組裝服務",
-      "未找到可公開重現的可信同型號史低"
+      "不同通路的配送費可能影響總價"
     ],
     "bestFor": "想在三千元內選台灣品牌、需要細緻風速與遙控定時的臥室或小客廳。",
     "recommendation": "台灣品牌入門推薦：不是以造型取勝，而是用 24 段 DC 風速、低功耗與較容易取得的在地售後補足比較帶。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2241,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-20",
-      "note": "已查 PChome exact-model 現售頁、BigGo 與 FindPrice 價格入口；沒有取得可公開重現、帶日期且排除會員券、點數、福利品、展示機的可信新品史低，未以現價推定史低。"
+      "converted": 2241,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1251608527&cgp=2365",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 大同 TF-L14D7T 14 吋直流立扇",
+      "evidenceSnippet": "momo 購物網 大同 TF-L14D7T 14 吋直流立扇（品號 14107614）。LBJ 價格歷史顯示，2025-06-22 的最低價為 NT$2,241。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "比對 14 吋單機，排除雙入組。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。momo 原頁存取受限，採 LBJ 同品號歷史，未確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -2078,8 +2078,8 @@
       "currency": "TWD",
       "amount": 21500,
       "converted": 21500,
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-19 賣場標示預購，預計出貨日 2026/12/22 至 2026/12/24。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-20 賣場標示預購，預計出貨日 2026/12/23 至 2026/12/28。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD0WA900I9LNS/000001_1769648262.jpg",
@@ -3374,17 +3374,17 @@
     ],
     "releaseDate": "2026-07-08",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 254448,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-06",
-      "note": "已查 LG 台灣官方、全聯全電商、BigGo 與 FindPrice exact-model 頁；NT$299,000 只證明本輪公開現價，沒有可重現的可信新品歷史價格曲線或明確最低點日期，因此不以現價推定史低。"
+      "converted": 254448,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1282359272&cgp=265050",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 LG OLED83W6PTA 83 吋 W6 OLED 顯示器",
+      "evidenceSnippet": "Yahoo 購物中心 LG OLED83W6PTA 83 吋 W6 OLED 顯示器（品號 12120170）。LBJ 價格歷史顯示，2026-10-03 的最低價為 NT$254,448。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採含原廠壁掛架及壁掛安裝版，排除其他尺寸及裸機配件。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3670,25 +3670,25 @@
       "台灣官方 exact-model 現售、110V／60Hz、尺寸重量與 24 個月保固證據齊全"
     ],
     "cons": [
-      "官方現價 NT$119,900，65 吋入手門檻高",
+      "65 吋入手門檻高",
       "VRR 集中於 HDMI 3／4，多台高頻寬遊戲設備需先規劃連接埠",
-      "本輪未找到可公開重現、帶日期且條件清楚的可信新品史低"
+      "比價時須另核對是否含壁掛架與到府安裝"
     ],
     "bestFor": "重視電影色彩、OLED 黑位、Sony 影像處理與台灣官方售後，且可接受高階 65 吋預算的家庭劇院使用者。",
-    "recommendation": "高階 QD-OLED 補充推薦：相較既有 BRAVIA 8，8 II 的 QD-OLED 與更新 XR 調校形成實質差異；若不急，因目前沒有可信史低可比，宜先觀察後續公開降價。",
+    "recommendation": "高階 QD-OLED 補充推薦：相較既有 BRAVIA 8，8 II 的 QD-OLED 與更新 XR 調校形成實質差異；若不急，可等接近同型號歷史低價再入手。",
     "releaseDate": "2025",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 97665,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "已查 Sony Store 台灣官方 exact-model 現售頁、FindPrice、LBJ 與 BigGo exact-model 價格入口；只取得查核日現價或無日期的比價結果，沒有可公開重現、帶日期且能排除會員券、點數、信用卡回饋、福利品、展示機與拆封品的可信新品史低，未以現價推定史低。"
+      "converted": 97665,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1289030741&cgp=97665",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Sony Y-65XR80M2 65 吋 BRAVIA 8 II 顯示器",
+      "evidenceSnippet": "Yahoo 購物中心 Sony Y-65XR80M2 65 吋 BRAVIA 8 II 顯示器（品號 12258420）。LBJ 價格歷史顯示，2026-11-14 的最低價為 NT$97,665。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "限 65 吋第二代 QD-OLED 單機，不計搭售音響的組合價。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3771,9 +3771,9 @@
       "台灣官方 exact-model 現售、110V／60Hz、尺寸重量與 24 個月保固證據齊全"
     ],
     "cons": [
-      "官方現價 NT$69,900，入手門檻高於保留的 BRAVIA 7 舊款",
+      "入手門檻高於保留的 BRAVIA 7 舊款",
       "4K120／VRR 集中於 HDMI 3／4，多台高頻寬設備需先規劃連接埠",
-      "本輪未找到可公開重現、帶日期且條件清楚的可信新品史低"
+      "比價時須另核對是否含壁掛架與到府安裝"
     ],
     "bestFor": "重視高亮度 HDR、色彩純度、Sony 影像處理與台灣官方售後，又希望避開 OLED 使用顧慮的主客廳。",
     "recommendation": "True RGB LED 新世代補充推薦：影像背光技術與連線規格具明確差異；若預算優先，保留的 BRAVIA 7 舊款仍值得比價。",
@@ -3792,17 +3792,17 @@
     ],
     "releaseDate": "2026-06-17",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 55661,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-02",
-      "note": "已查 Sony Store 台灣、PChome exact-model API、BigGo、FindPrice 與 LBJ exact-model 入口；只能確認查核日現價，未找到具日期且可重現的可信新品歷史曲線。排除會員券、點數、信用卡回饋、福利、展示、拆封與整新品，未以現價推定史低。"
+      "converted": 55661,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1284150623&cgp=56358",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Sony Y-65XR70M2 65 吋 BRAVIA 7 II 顯示器",
+      "evidenceSnippet": "Yahoo 購物中心 Sony Y-65XR70M2 65 吋 BRAVIA 7 II 顯示器（品號 12159451）。LBJ 價格歷史顯示，2026-11-04 的最低價為 NT$55,661。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採 65 吋第二代含標準安裝版，壁掛施工另核。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3979,7 +3979,7 @@
     "cons": [
       "VIDAA App 生態與操作習慣需先確認",
       "Costco 頁只證明含運，未明示基本安裝",
-      "本輪沒有可公開重現、帶日期且條件清楚的可信新品史低"
+      "比價時須另核對是否含壁掛架與到府安裝"
     ],
     "bestFor": "想在中高階預算取得高亮度 MiniLED、165Hz 遊戲與內建較完整音效的家庭。",
     "recommendation": "MiniLED 遊戲性價比補充推薦：U7Q 的 165Hz、560 區控光與 2.1.2 聲道具明確世代差異；仍可和保留的 U7N 比價。",
@@ -3996,17 +3996,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 30600,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-02",
-      "note": "已查 Costco、PChome exact-model API、LBJ、LINE 購物與 Mobile01。LINE 購物價格未提供可重現最低點日期；Mobile01 的 Costco 價格為論壇轉述，無通路歷史頁與優惠條件可核，因此均不採，現價亦不推定為史低。"
+      "converted": 30600,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1278700047&cgp=32400",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Hisense 65U7Q 65 吋 MiniLED 顯示器",
+      "evidenceSnippet": "Yahoo 購物中心 Hisense 65U7Q 65 吋 MiniLED 顯示器（品號 12098932）。LBJ 價格歷史顯示，2026-09-15 的最低價為 NT$30,600。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "只計 65 吋 165Hz 款，排除 U7N 與其他尺寸。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4119,17 +4119,17 @@
       ]
     },
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 36180,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-07",
-      "note": "已實際查S65-960歷史價格：PChome39900是目前9/4–9/9公開活動；LBJ列表顯示其他通路較低現價但未取得可重現同SKU歷史最低點日期；LINE購物連結混有其他尺寸型號。不能把現價或搜尋結果當歷史最低，保留not_found。"
+      "converted": 36180,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1272988742&cgp=38165",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 BenQ S65-960 65 吋 Mini LED 顯示器",
+      "evidenceSnippet": "Yahoo 購物中心 BenQ S65-960 65 吋 Mini LED 顯示器（品號 12039930）。LBJ 價格歷史顯示，2026-10-17 的最低價為 NT$36,180。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採 65 吋 144Hz 主機，排除其他尺寸與套組。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     }
   },
   {
@@ -4171,7 +4171,7 @@
       "重量：不含底座 22.8 kg；含底座 26.6 kg",
       "安裝：底座寬44 x 深28.5 cm；VESA 300 x 200mm；底座高度依選定配置確認"
     ],
-    "description": "LG 2026 Mini RGB evo 86系列以Tandem LED顯色、α8第三代處理器與原生120Hz面板服務明亮客廳與遊戲。支援AirPlay及Google Cast；台灣通路以56905元含標準安裝公開販售，安裝前先核對兩段底座高度及外接音響空间。",
+    "description": "LG Mini RGB evo 86 系列採用 Tandem LED、α8 第三代處理器和原生 120Hz 面板，適合明亮客廳與遊戲。支援 AirPlay 和 Google Cast，安裝前請核對兩段底座高度及外接音響空間。",
     "pros": [
       "支援AirPlay和Google Cast，手機投影選擇完整",
       "原生120Hz、VRR144Hz及Dolby Vision，兼顧遊戲與影音",
@@ -4217,17 +4217,17 @@
       ]
     },
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 47334,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-07",
-      "note": "已查65MRGB86BTA歷史價格與LBJ列表。myfone56905為查核日公開價，97折需結帳條件未採；LBJ有其他通路當期报价但未取得同SKU可重現歷史最低點日期與優惠條件，不能用現價推定史低。"
+      "converted": 47334,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1285580390&cgp=47334",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 LG 65MRGB86BTA 65 吋 Mini RGB evo 顯示器",
+      "evidenceSnippet": "Yahoo 購物中心 LG 65MRGB86BTA 65 吋 Mini RGB evo 顯示器（品號 12191684）。LBJ 價格歷史顯示，2026-12-12 的最低價為 NT$47,334。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採含基本安裝的 65 吋 86 系列，不含特殊施工。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     }
   },
   {

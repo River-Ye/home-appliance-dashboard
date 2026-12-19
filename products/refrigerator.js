@@ -763,12 +763,13 @@
       "currency": "TWD",
       "amount": 33488,
       "converted": 33488,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 33,488，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 RV41C 單件 NT$33,488，未扣點數或信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "momo購物（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0006837/goodsDetail/TP00068370000362",
+    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11996796",
     "specs": [
       "冰箱：HITACHI日立394公升變頻三門冰箱RV41C_BBK星燦灰",
       "容量：394L",
@@ -1495,7 +1496,7 @@
       "currency": "TWD",
       "amount": 9499,
       "converted": 9499,
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "channel": "tw",
@@ -1703,7 +1704,7 @@
       "currency": "TWD",
       "amount": 17910,
       "converted": 17910,
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "channel": "tw",
@@ -4820,19 +4821,19 @@
     "name": "HITACHI HRTN5275MF1 260L 一級能效變頻雙門冰箱（璀璨銀）",
     "price": {
       "currency": "TWD",
-      "amount": 15700,
-      "converted": 15700,
+      "amount": 14675,
+      "converted": 14675,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 myfone 260 公升璀燦銀網路限定價含標準安裝與舊機回收。未預扣 12/21 前結帳 9 折或補助。通常於 3 至 7 個工作天內聯絡約配，實際到貨日另約。"
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 HRTN5275MF1 單件 NT$14,675，未扣點數或信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "included_basic",
-      "note": "選定myfone商品含標準安裝及舊機回收；標準為原隨附零配件可完成的安裝。樓層、偏遠／跨區、特殊搬運及追加材料另計；正常3至7工作天聯絡約配，部分偏遠與離島不送。"
+      "note": "Yahoo 自營頁列基本安裝與舊機回收。樓層、偏遠地區、特殊搬運與追加材料請先報價。"
     },
     "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_1088/037/784/ECP0108803778418_1_21128491.jpg",
-    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203778756",
-    "buyLabel": "台灣訂購／專人約配",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12347391",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "容量：260L；冷藏204L／冷凍56L，雙門上冷凍，右開璀璨銀XTW",
       "尺寸：寬 56 x 深 63.5 x 高 168 cm",
@@ -4843,7 +4844,7 @@
       "電壓／頻率：110V／60Hz；台灣myfone exact-model規格明示",
       "安裝：含基本安裝與舊機回收；左右各5cm、上方30cm、後方10cm散熱空間依同型PChome規格圖；樓層與偏遠／特殊搬運另計"
     ],
-    "description": "台灣官方現行NEW名冊中的260L窄身變頻雙門款，以56cm機身、可切換保鮮室與一級能效補充小家庭用途。所選myfone璀璨銀完整機型可訂購、專人約配；保留既有合格款，沒有把MF1尾碼直接宣稱所有舊款的後繼。",
+    "description": "260L 窄身變頻雙門冰箱，機身寬 56 公分，具可切換保鮮室與一級能效。所選為璀璨銀 XTW 版本。",
     "pros": [
       "56cm窄身提供260L，適合小家庭與較窄擺放位",
       "冷藏204L／冷凍56L，保鮮室可切換肉魚與蔬果模式",
@@ -4851,24 +4852,24 @@
     ],
     "cons": [
       "本體168cm高，仍需左右、上方與後方散熱及開門空間",
-      "3至7工作天為聯絡約配，偏遠、樓層與特殊搬運可能加價或不送",
-      "上市／發售日期、可驗證歷史最低價與機身淨重未確認"
+      "廠商聯絡約配，偏遠地區、樓層及特殊搬運可能加價。",
+      "上市日期和機身淨重未確認。"
     ],
     "bestFor": "重視56cm窄身、260L容量與台灣售後的小家庭或雙人住家。",
-    "recommendation": "與既有入門雙門款比較容量、散熱需求及實際交期；15700元是選定myfone公開主價，未推算11/2前9折、補助或回饋。下單前核對168cm機身、散熱與搬運路徑、到府約配和實際保證書。",
+    "recommendation": "適合廚房寬度有限的小家庭。下單前請核對 168 公分機高、散熱空間、搬運路徑和約配時間。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 14294,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-02",
-      "note": "已查FindPrice exact HRTN5275MF1、Feebee、原商品myfone及PChome。FindPrice為當前比價並混有分期341元、條件現金折扣及其他規格；Feebee讀取失敗；搜尋所得比價撿便宜僅見目前價格／查看歷史按鈕，未取得可核實日期和同款無條件歷史低點。myfone15700及PChome17900只作本輪現價觀察，沒有由現價推定史低。"
+      "converted": 14294,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1295433056&cgp=14675",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 HITACHI HRTN5275MF1 260L 變頻雙門冰箱",
+      "evidenceSnippet": "Yahoo 購物中心 HITACHI HRTN5275MF1 260L 變頻雙門冰箱（品號 12347391）。LBJ 價格歷史顯示，2026-11-19 的最低價為 NT$14,294。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "限璀璨銀 XTW 版本，排除 240 公升及非 MF1 的舊款。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4951,23 +4952,23 @@
     "cons": [
       "上方需30cm散熱空間，亦須保留側邊、背面及開門位置",
       "3–7工作天為聯絡約配，偏遠、樓層及特殊搬運可能加價或不送",
-      "上市日期、可信歷史最低價與明示淨重尚未確認"
+      "上市日期與機身淨重尚未確認"
     ],
     "bestFor": "重視56cm窄身與較低158cm本體、容量需求約240L的小家庭或租屋住家。",
     "recommendation": "與既有260L款比較冷藏容量、機高、完整散熱需求與交期；14300元為所選myfone公開主價，未推算結帳9折或補助回饋。下單前確認搬運路徑、約配安排與實際原廠保證書。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 12923,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-03",
-      "note": "已查FindPrice、Feebee exact型號、myfone及PChome。FindPrice為當前比價且混有48期每期311元、條件現金折扣，Feebee原頁讀取失敗。信源exact頁有現行促銷文案，但未取得同SKU無條件價格、發生日期與歷史紀錄相互對應的可靠證據。Lukfur主商品為無1舊MF，不能用混排MF1報價與2024資料更新日當MF1史低或上市。myfone14300、PChome15548只作本輪現價觀察，未推算myfone9折或由現價冒充史低。"
+      "converted": 12923,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1295520142&cgp=13559",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 HITACHI HRTN5255MF1 240L 變頻雙門冰箱",
+      "evidenceSnippet": "Yahoo 購物中心 HITACHI HRTN5255MF1 240L 變頻雙門冰箱（品號 12348799）。LBJ 價格歷史顯示，2026-11-19 的最低價為 NT$12,923。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "限璀璨銀 XTW 版本，排除 260 公升及非 MF1 的舊款。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

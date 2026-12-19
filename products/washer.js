@@ -15,11 +15,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/480af7b355-Gd-11679958.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 16900,
-      "converted": 16900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 15900,
+      "converted": 15900,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同WT-VDN12HM公開價NT$16,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-20 PChome 同WT-VDN12HM公開價NT$15,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h",
@@ -125,11 +125,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/2E9A754FA4-SP-22052141.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 19900,
-      "converted": 19900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 18812,
+      "converted": 18812,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同WT-TD16HW公開價NT$19,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-20 PChome 同WT-TD16HW公開價NT$18,812，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h 購物",
@@ -1630,12 +1630,13 @@
       "currency": "TWD",
       "amount": 7590,
       "converted": 7590,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,590，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "信源電器 WM10GN 太空銀公開價 NT$7,590，未扣議價或會員優惠。雙北非偏遠地區安排安裝可免運，跨區與樓梯搬運另計。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "momo購物（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940002025",
+    "buyLabel": "信源電器（太空銀）",
+    "buyUrl": "https://www.3cu.com.tw/products/wm10gn",
     "specs": [
       "洗衣機：Whirlpool惠而浦 10公斤 直立洗衣機 WM10GN",
       "容量：10kg",
@@ -1644,7 +1645,7 @@
       "變頻：通路頁未標示",
       "溫水洗：依商品頁標示",
       "需確認進排水、插座、門向與安裝空間",
-      "momo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
+      "信源電器標示 10 公斤單洗款，跨區與樓梯搬運可能加價。"
     ],
     "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
     "pros": [
@@ -1733,15 +1734,15 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/96ae4ce455-Gd-7966505.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 17420,
-      "converted": 17420,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 17575,
+      "converted": 17575,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,420，購前請先確認供貨與實際金額。"
+      "note": "2026-12-20 Yahoo 購物中心自營 SW-13DVGS 單件 NT$17,575，未扣點數或信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940001011",
+    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12055158",
     "specs": [
       "洗衣機：【SANLUX 台灣三洋】13KG 變頻直立式超音波洗衣機 SW-13DVGS (內外不鏽鋼)",
       "容量：13kg",

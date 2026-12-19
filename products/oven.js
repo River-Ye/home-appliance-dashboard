@@ -421,8 +421,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16541,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
+      "converted": 16556,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Breville Joule Oven Air Fryer Pro 同規格原購買頁公開價 USD 499.95，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2333,8 +2333,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14888,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
+      "converted": 14902,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-19 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 449.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2686,17 +2686,17 @@
     "recommendation": "作為Panasonic現售蒸烘烤機的新選項；依蒸烤、回溫與預算需求比較，並保留仍合格現售的NN-BS607、NN-BS807與NN-BS1700。先核對含把手機身深度、上方8cm散熱、下拉爐門及插頭位置。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 23310,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-30",
-      "note": "人工查NN-BS8DK原通路、FindPrice同型號比價與飛比/價格歷史搜尋；FindPrice僅當前多站報價，飛比直連失敗，未取得有日期可核實歷史低點。雅光24000與信源25900均只作現價，玉明22600需先電話確認且規格有衝突，沒有轉作史低；不採日本NE-BS8D、個人券、點數、預購失效或非新品價格。"
+      "converted": 23310,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1295727008&cgp=23310",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Panasonic NN-BS8DK 30L 蒸烘烤微波爐",
+      "evidenceSnippet": "Yahoo 購物中心 Panasonic NN-BS8DK 30L 蒸烘烤微波爐（品號 12352244）。LBJ 價格歷史顯示，2026-12-02 的最低價為 NT$23,310。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採台灣 NN-BS8DK 整機，排除日規型號及需電話確認的報價。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2782,17 +2782,17 @@
     "recommendation": "Panasonic多功能旗艦候選：著重64眼紅外線、氣炸與全彩操作時，可與NN-BS8DK及仍合格現售舊款並列比較。先核對含把手深48.6cm、上方8cm與前方開門空間，再向通路確認實際交期與活動價；不作現貨保證。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 27500,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-31",
-      "note": "人工查NN-BS10EK原通路、FindPrice exact-model比價與BigGo/歷史最低搜尋；查得多站當前報價但未取得有日期、同台灣型號可公開重現的歷史低點。全國36900元只作主商品當前標價，每滿萬折1010元活動未驗最終結帳額；不以單次扣除35890或累折推算33870作史低。Yahoo34317頁已售完、玉明31800需先電話確認貨源、樂天折扣後31900含已過期優惠券皆不當史低；不移用日本NE-UBS系列或NN-BS1700。"
+      "converted": 27500,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1296497885&cgp=27500",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Panasonic NN-BS10EK 30L 蒸烘烤氣炸微波爐",
+      "evidenceSnippet": "momo 購物網 Panasonic NN-BS10EK 30L 蒸烘烤氣炸微波爐（品號 15931835）。LBJ 價格歷史顯示，2026-12-13 的最低價為 NT$27,500。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "僅計台灣版整機，不折算滿額贈品。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。momo 原頁存取受限，採 LBJ 同品號歷史，未確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -257,17 +257,17 @@
     ],
     "releaseDate": "2026-04-15",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 29612,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-25",
-      "note": "已查 Roborock 台灣官方、Momo exact-model 現售頁及公開比價／價格搜尋；可確認查核日通路價，但找不到具日期、可重現且排除個人化優惠的 exact-model 歷史價格曲線，因此不以現價推定史低。"
+      "converted": 29612,
+      "sourceUrl": "https://price.shhwa.cc/product/momo/15103194",
+      "sourceTitle": "Lowcast 價格歷史｜momo Roborock Saros 20 Sonic",
+      "evidenceSnippet": "momo 品號 15103194 的 Saros 20 Sonic，Lowcast 92 天價格紀錄中，最低價為 NT$29,612，2026-11-25 逐日欄位可核對同額。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "只計聲波款標準組，不含其他型號或加購清潔組。LBJ 的同品號紀錄最低為 30,000 元，Lowcast 另有 11 月 25 日的單日低點。momo 原頁存取受限，採同品號公開價格歷史，未核實當日庫存，未另扣會員券或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -598,8 +598,8 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 賣場標示預購，到貨後依序出貨。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-20 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JRDAS/000001_1771917633.jpg",
@@ -694,11 +694,11 @@
     "name": "無限續航滾筒洗地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 14999,
-      "converted": 14999,
+      "amount": 17999,
+      "converted": 17999,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同DEEBOT X11 PRO公開價NT$14,999，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 PChome 同DEEBOT X11 PRO公開價NT$17,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J5HJ0/000001_1766715791.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JU2MC",
@@ -1381,8 +1381,8 @@
     "price": {
       "currency": "EUR",
       "amount": 949,
-      "converted": 33639,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
+      "converted": 33602,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
       "note": "2026-12-13 德國官網已選黑色標準基站套裝，公開價 949 歐元，可加入購物車。未選配件組合。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1479,8 +1479,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18253,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
+      "converted": 18270,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-19 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
@@ -2644,8 +2644,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18197,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
+      "converted": 18213,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-19 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2842,8 +2842,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13234,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
+      "converted": 13246,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-19 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
@@ -3787,11 +3787,11 @@
     "name": "Xiaomi 掃拖機器人 6",
     "price": {
       "currency": "TWD",
-      "amount": 14999,
-      "converted": 14999,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 14111,
+      "converted": 14111,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同PV32GL公開價NT$14,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-20 PChome 同PV32GL公開價NT$14,111，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",

@@ -19,13 +19,13 @@
       "currency": "TWD",
       "amount": 44900,
       "converted": 44900,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$44,900。未扣個人優惠券、點數或信用卡回饋。",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-20 查核時有短期折扣，活動期限為 2026-12-20T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMDR5/000001_1773978957.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Samsung-%E4%B8%89%E6%98%9F-11-1-4%E8%81%B2%E9%81%93-%E8%97%8D%E7%89%99%E8%81%B2%E9%9C%B8-HW-Q990F-ZW-11688500.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "11.1.4 聲道",
       "無線後環繞",
@@ -213,15 +213,15 @@
     "name": "BRAVIA Theatre Bar 6 3.1.2 聲道",
     "price": {
       "currency": "TWD",
-      "amount": 11305,
-      "converted": 11305,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 10472,
+      "converted": 10472,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 11,305，購前請先確認供貨與實際金額。"
+      "note": "2026-12-20 Yahoo 購物中心自營 HT-B600 單件 NT$10,472，未扣點數或信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMC1Q/000001_1781726516.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/product/14864179",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "3.1.2 聲道",
       "Dolby Atmos",
@@ -252,16 +252,16 @@
     "releaseDate": "2026-01-06",
     "historicalLow": {
       "status": "found",
-      "amount": 10700,
+      "amount": 10472,
       "currency": "TWD",
-      "converted": 10700,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAAOD-A900JMC1Q",
-      "sourceTitle": "PChome 商品頁：【限時快閃】SONY 索尼 BRAVIA Theatre Bar 6  HT-B600 3.1.2聲道 家庭劇院",
-      "evidenceSnippet": "PChome 原始商品頁／API 於 2026-07-11 顯示同型號新品公開價 10700 TWD，低於既有可驗證史低。",
+      "converted": 10472,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613",
+      "sourceTitle": "Sony HT-B600 原商品頁",
+      "evidenceSnippet": "2026-12-20 原商品主標題：SONY索尼 HT-B600 兩件式環繞家庭劇院 公司貨一年保固；2026-12-20 Yahoo 購物中心自營 HT-B600 單件 NT$10,472，未扣點數或信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。 賣場 12163613 主商品可加入購物車，結構化資料同價且有庫存。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
-      "confidence": "high",
-      "checkedAt": "2026-07-11",
-      "note": "採用同型號、同尺寸／容量／規格的可信新品公開價；排除會員個人化折扣、信用卡回饋、點數、二手、福利品、展示、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -807,13 +807,13 @@
       "currency": "TWD",
       "amount": 26900,
       "converted": 26900,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$26,900。未扣個人優惠券、點數或信用卡回饋。"
+      "note": "2026-12-20 查核時有短期折扣，活動期限為 2026-12-20T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAODA900JCHIM/000007_1769583526.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12197746",
-    "buyLabel": "Yahoo 自營｜S80TR",
+    "buyLabel": "Yahoo 自營｜S80TR（當日價格／供貨待確認）",
     "specs": [
       "5.1.3 聲道",
       "Dolby Atmos",
@@ -1414,13 +1414,13 @@
       "currency": "TWD",
       "amount": 28590,
       "converted": 28590,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$28,590。未扣個人優惠券、點數或信用卡回饋。",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-20 查核時有短期折扣，活動期限為 2026-12-20T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900J56OK/000001_1755250707.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/JBL-BAR800-MK2-7-1%E8%81%B2%E9%81%93%E5%AE%B6%E5%BA%AD%E5%8A%87%E9%99%A2%E5%96%87%E5%8F%AD-%E8%8B%B1%E5%A4%A7%E5%85%AC%E5%8F%B8%E8%B2%A8%E4%B8%80%E5%B9%B4%E4%BF%9D%E5%9B%BA-12156647.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "7.1 聲道",
       "無線後環繞",
@@ -1917,13 +1917,13 @@
       "currency": "TWD",
       "amount": 38900,
       "converted": 38900,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$38,900。未扣個人優惠券、點數或信用卡回饋。",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-20 查核時有短期折扣，活動期限為 2026-12-20T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAF02A900H2G5R/000001_1704612188.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12096276",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyLabel": "Yahoo 購物中心（自營）（當日價格／供貨待確認）",
     "specs": [
       "7.1.2 聲道",
       "Dolby Atmos",
@@ -2016,8 +2016,8 @@
     "price": {
       "currency": "USD",
       "amount": 999.99,
-      "converted": 33085,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
+      "converted": 33116,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 120 同規格原購買頁公開價 USD 999.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2118,8 +2118,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.99,
-      "converted": 16542,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-18 匯率換算",
+      "converted": 16558,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 60 同規格原購買頁公開價 USD 499.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2421,13 +2421,13 @@
       "currency": "TWD",
       "amount": 633,
       "converted": 633,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 促銷結束後，Yahoo 購物中心單件公開價 NT$633。未扣個人優惠券、點數或信用卡回饋。",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-20 查核時有短期折扣，活動期限為 2026-12-20T07:59:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h21/hac/367883491278878.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Soodatek-2-0%E8%81%B2%E9%81%93%E4%BA%8C%E5%90%88%E4%B8%80Soundbar-SS0220-CS2000PBK-11633433.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "2.0 聲道",
       "二合一分離式設計",
@@ -2566,14 +2566,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 36062,
+      "converted": 36063,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-18 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-19 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3645,9 +3645,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23127,
+      "converted": 23148,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-19 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {

@@ -1014,13 +1014,13 @@
       "currency": "TWD",
       "amount": 3134,
       "converted": 3134,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同A27Qi 2026公開價NT$3,134，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:00:59+08:00。已計入同頁單件下單折扣。"
+      "note": "2026-12-20 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABVOA900JMD8B/000001_1768285501.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABVO-A900JMD8B",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "27 吋",
       "2K/QHD",
@@ -2899,7 +2899,7 @@
       "currency": "TWD",
       "amount": 16111,
       "converted": 16111,
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。",
       "basis": "retailer_current"
     },
@@ -6196,17 +6196,17 @@
     ],
     "releaseDate": "2026-04",
     "historicalLow": {
-      "amount": null,
+      "status": "found",
+      "amount": 9489,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "status": "not_found",
-      "checkedAt": "2026-09-07",
-      "note": "找到原價屋2026-04-20黑款12888有日期促銷紀錄，但已高於本輪myfone10888現價，保留於研究datedHistoricalPrices，不稱目前可驗史低。BigGo10888與漲98缺歷史日期點；未找到其他較低、具日期且符合公開新品條件的歷史價。不由現價或價格變動算式推定史低，亦不採會員PLUS、信用卡點數或白色-W/前代價格。"
+      "converted": 9489,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1290527404&cgp=9689",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 ASUS ROG Strix XG27UCGR 27 吋 4K 162Hz 螢幕",
+      "evidenceSnippet": "Yahoo 購物中心 ASUS ROG Strix XG27UCGR 27 吋 4K 162Hz 螢幕（品號 12278210）。LBJ 價格歷史顯示，2026-11-07 的最低價為 NT$9,489。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採 162Hz 第二代，排除第一代 XG27UCG 與支架。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -6493,17 +6493,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 30257,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-23",
-      "note": "已人工查FindPrice、飛比及台灣商城同型號價格；只有現價列表而無可重現台灣新品歷史最低時間軸。不採其他國家5K型號價格。不以現價推定史低。"
+      "converted": 30257,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1274320183&cgp=31244",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 BenQ MA270S 27 吋 5K 螢幕",
+      "evidenceSnippet": "Yahoo 購物中心 BenQ MA270S 27 吋 5K 螢幕（品號 11979450）。LBJ 價格歷史顯示，2026-10-15 的最低價為 NT$30,257。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "僅採 27 吋 5K 鏡面版，排除霧面或其他解析度。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -6586,17 +6586,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 25544,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-23",
-      "note": "已人工查FindPrice、飛比及台灣商城同型號價格；只有現價列表而無可重現台灣新品歷史最低時間軸。FindPrice索引Yahoo28394，Chrome原商品實際29888，故不採舊索引；1097元為防窺片配件。不以現價推定史低。"
+      "converted": 25544,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1281920995&cgp=27497",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 BenQ MA320UG 4K 120Hz 鏡面螢幕",
+      "evidenceSnippet": "Yahoo 購物中心 BenQ MA320UG 4K 120Hz 鏡面螢幕（品號 11979451）。LBJ 價格歷史顯示，2026-11-26 的最低價為 NT$25,544。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採 MA320UG 主機，通路標稱 32 吋，非相似型號或單售防窺片。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -7652,6 +7652,104 @@
         "targetHost": "reddit.com",
         "query": "site:reddit.com \"XG32UQDS\"",
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22XG32UQDS%22"
+      }
+    ]
+  }
+},
+{
+  "id": "monitor-asus-pg32ucwm",
+  "brand": "ASUS",
+  "category": "monitor",
+  "model": "PG32UCWM",
+  "name": "ROG Swift OLED 31.5 吋 4K 240Hz／FHD 480Hz 雙模式電競螢幕",
+  "rank": 81,
+  "budget": "premium",
+  "score": 87,
+  "specs": [
+    "面板：31.5 吋 16:9 平面 Tandem RGB WOLED，TrueBlack Glossy 鏡面",
+    "雙模式：3840 x 2160 最高 240 Hz，1920 x 1080 最高 480 Hz，0.03 ms GTG",
+    "色彩：10 bit、DCI-P3 99%、Delta E < 2，HDR 峰值 1,000 cd/m²，支援 Dolby Vision 與 HDR10",
+    "同步與保護：FreeSync Premium Pro、G-SYNC 相容、OLED Care Pro、Neo 近接感測器",
+    "連接：DisplayPort 2.1 UHBR20、HDMI 2.1 兩埠、USB-C DP Alt 模式與 90W 供電、KVM、耳機孔",
+    "支架：升降 80 mm、俯仰 -5° 至 20°、左右各 15°，VESA 100 x 100 mm",
+    "尺寸：含底座寬 71.45 x 高 59.43 x 深 27.6 cm，不含底座寬 71.45 x 高 43.04 x 深 6.44 cm",
+    "重量：不含底座 6.0 kg，含底座 9.0 kg",
+    "配件：DP80 線、超高速 HDMI 線、USB-C 線、USB 3.2 線、電源線、VESA 壁掛套件、擦拭布及保固卡"
+  ],
+  "description": "想用同一台螢幕玩劇情遊戲與競技射擊時，可在 4K 細節與 Full HD 高更新率之間切換。USB-C 可同時連接相容筆電並供電，KVM 讓兩台電腦共用鍵鼠。",
+  "pros": [
+    "4K 240 Hz 適合高解析度遊戲，競技模式可選 Full HD 480 Hz",
+    "USB-C 最高供電 90W，另有兩組 HDMI 2.1 供主機使用"
+  ],
+  "cons": [
+    "鏡面容易映出窗戶或燈具，桌面位置需避開直射光",
+    "沒有內建喇叭，480 Hz 模式也須降低解析度至 Full HD"
+  ],
+  "bestFor": "平日以 4K 處理文件或剪輯，晚上想切換更新率玩射擊遊戲的桌機與筆電雙機使用者。",
+  "recommendation": "先量桌深及觀看距離，再確認顯卡、線材與遊戲幀率能否發揮高更新率。改用懸臂請按裸機 6.0 kg 及 VESA 100 x 100 mm 檢查承重，並保留 OLED 面板保護功能。",
+  "voltage": "100–240V／50–60Hz，USB-C 可供電最高 90W。",
+  "warranty": "華碩台灣原廠三年保固，涵蓋面板烙印。",
+  "tags": [
+    "4K",
+    "240Hz",
+    "480Hz",
+    "WOLED",
+    "USB-C",
+    "KVM"
+  ],
+  "installation": {
+    "status": "not_stated",
+    "note": "Yahoo 列宅配免運，未標示到府安裝。懸臂或牆面施工費請另詢。"
+  },
+  "releaseDate": "2026-08-10",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 32872,
+    "converted": 32872,
+    "basis": "retailer_current",
+    "confidence": "2026-12-20 核對 Yahoo 自營 12357999 的規格、在庫及單件自動優惠",
+    "note": "單機 33,888 元，滿一件 97 折至 2026-12-21 07:59:59，未折算登記回饋。"
+  },
+  "image": "https://img.yec.tw/zp/MerchandiseImages/AF3BFD1080-SP-23883084.jpg",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12357999",
+  "buyLabel": "Yahoo購物中心",
+  "historicalLow": {
+    "status": "found",
+    "amount": 32872,
+    "currency": "TWD",
+    "converted": 32872,
+    "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12357999",
+    "sourceTitle": "Yahoo 購物中心｜ROG Swift OLED PG32UCWM 32 吋 4K 240Hz 單機",
+    "evidenceSnippet": "Yahoo 自營 12357999 自 2026-12-18 20:00 至 12-21 07:59:59 滿一件自動 97 折，33,888 元折為 32,872 元。低於 Lowcast 對 momo 15613704 累計 82 天的最低紀錄 33,888 元。",
+    "sourceKind": "retailer_promo",
+    "confidence": "medium",
+    "checkedAt": "2026-12-20",
+    "note": "採同型號公開單件活動，不含登記贈品、點數、刷卡回饋與個人折價券。促銷期限以台灣時間計。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-20",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"PG32UCWM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PG32UCWM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"PG32UCWM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PG32UCWM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"PG32UCWM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22PG32UCWM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
       }
     ]
   }

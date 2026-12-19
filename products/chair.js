@@ -801,9 +801,9 @@
       "currency": "TWD",
       "amount": 13410,
       "converted": 13410,
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-19 賣場標示預購，預計出貨日 2026/12/21 至 2026/12/23。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-20 賣場標示預購，預計出貨日 2026/12/22 至 2026/12/24。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
@@ -1088,8 +1088,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-19 賣場標示預購，預計出貨日 2026/12/30 至 2027/01/01。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-20 賣場標示預購，預計出貨日 2026/12/31 至 2027/01/04。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
@@ -1285,13 +1285,13 @@
       "currency": "TWD",
       "amount": 3299,
       "converted": 3299,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同OC2公開價NT$3,299，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-20 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEBHA6A9007ZPEF/000001_1768553712.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEBHA6-A9007ZPEF",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "坐躺兩用",
       "電腦椅",
@@ -2575,7 +2575,7 @@
       "currency": "TWD",
       "amount": 8999,
       "converted": 8999,
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "note": "原連結目前轉至 T50 二代，無法確認一代庫存。保留先前參考價，購買前請確認供貨及實際售價。"
     },

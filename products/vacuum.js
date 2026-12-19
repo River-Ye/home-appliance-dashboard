@@ -1679,15 +1679,15 @@
     "name": "AI 美型長續航平躺速乾洗地機",
     "price": {
       "currency": "TWD",
-      "amount": 12999,
-      "converted": 12999,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 13300,
+      "converted": 13300,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 12,999，購前請先確認供貨與實際金額。"
+      "note": "2026-12-20 Yahoo 購物中心自營 S9 Artist Pro 單件 NT$13,300，未扣點數或信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAXB5A900JCN6G/000001_1760586651.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14509178",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11979819",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "22000Pa",
       "AI 助航",
@@ -1777,14 +1777,15 @@
     "name": "One Box 自動集塵吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 9490,
-      "converted": 9490,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,490，購前請先確認供貨與實際金額。"
+      "amount": 9595,
+      "converted": 9595,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 MC-KC1W 單件 NT$9,595，未扣點數或信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX0ZA900HIGMZ/000001_1716798929.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0005634/goodsDetail/TP00056340005189",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11096187",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "自動集塵",
       "無線",
@@ -1974,36 +1975,37 @@
       "currency": "TWD",
       "amount": 8888,
       "converted": 8888,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,888，購前請先確認供貨與實際金額。"
+      "note": "2026-12-20 PChome WQ71-2BSWF 單件公開價 NT$8,888，未扣個人折價券或信用卡回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h52/h5d/351316137377822.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13546308",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMBH01-A900I8NBF",
+    "buyLabel": "PChome 24h",
     "specs": [
       "無線吸塵器",
-      "直立/手持使用",
-      "Costco 評價 4.4 / 83 則"
+      "直立／手持使用",
+      "Power Pro 拋光滾刷",
+      "冰雪白，110V"
     ],
-    "description": "Electrolux WQ71-2BSWF 是 Costco 評論數足夠的無線吸塵器，價格落在中階。",
+    "description": "Well Q7 冰雪白款可切換直立與手持模式，適合日常地板和小範圍清掃。",
     "pros": [
-      "Costco 83 則評論、4.4 分",
-      "無線機型收納與日常清潔便利"
+      "可依清潔位置切換手持模式",
+      "附 Power Pro 拋光滾刷"
     ],
     "cons": [
       "續航與吸力需依實際模式取捨",
       "不一定適合大量濕污或粗重清潔"
     ],
     "bestFor": "一般家庭日常地板、毛髮與局部清潔。",
-    "recommendation": "好市多補充推薦：WQ71-2BSWF 可作為 Costco 通路中階無線吸塵器代表。",
+    "recommendation": "如果需要同時清理地板和家具縫隙，可比較這款的手持操作和續航時間。",
     "score": 84,
     "voltage": "110V 台灣通路",
-    "warranty": "依 Costco 好市多商品頁、品牌保固與退貨政策",
+    "warranty": "PChome 商品頁標示保固 2 年，範圍依品牌保固條款。",
     "tags": [
-      "Costco",
       "無線",
-      "中階"
+      "中階",
+      "手持"
     ],
     "releaseDate": "找不到",
     "historicalLow": {
@@ -2265,8 +2267,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26468,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-18 匯率換算",
+      "converted": 26492,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-19 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2307,14 +2309,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22498,
+      "converted": 22518,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-18 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-19 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3338,19 +3340,19 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 4811,
-      "converted": 4811,
+      "amount": 5290,
+      "converted": 5290,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 4,811，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 XJC-G040 單件 NT$5,290，未扣點數或信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
       "note": "不需固定安裝；使用隨附原廠AC適配器充電，依原廠說明選擇平穩乾燥位置收納。未列到府安裝服務。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX3NA900JT0RG/000001_1773215570.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/product/14743779",
-    "buyLabel": "momo官方直營（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12098351",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "類型：充電式無線乾式吸塵器，可組合直立／手持；台灣公司貨XJC-G040",
       "馬達／吸頭：無刷直流馬達；地板吸頭可水平伸入家具下並轉向，並非濕拖或洗地機",
@@ -3360,14 +3362,14 @@
       "尺寸：手提組件高40.7 × 寬10 × 深13.4 cm；裝長吸頭＋地板吸頭高96.5 × 寬22 × 深13.4 cm，依官方明示軸序",
       "重量：手提組件約0.8 kg，裝長吸頭＋地板吸頭約1.2 kg；含收納架組重量約2.3 kg，不當整機操作重量",
       "使用環境：原廠規格5–35°C；電源線約1.8m",
-      "配件：變壓器、鐵製立架、電池、刷頭、說明書及保固卡依所選momo單一規格頁；加購商品不算隨附",
+      "配件：請向賣場確認變壓器、立架、電池、刷頭與保固卡的隨附範圍。",
       "售後：台灣總代理群光電子，所選通路1年保固；官方維修客服0800-066-006，耗材及備品可向官方客服查詢"
     ],
     "description": "補充既有XJC-Y011以外的輕量乾式清掃選擇。完整長管／地板吸頭組約1.2kg，適合重視拿取與搬運負擔的日常毛髮、碎屑清理；與大容量、高功率或具洗地功能的機款分開比較。這是2023台灣上市機型的本輪補收，不稱為2026新發表。",
     "pros": [
       "長管與地板吸頭組約1.2kg，手提組件約0.8kg，重量邊界明確",
       "約2.5小時充電，標準57／強力16／超強力11分鐘可按用途比較",
-      "台灣官方完整規格與在地維修入口可核，momo官方直營可購"
+      "台灣官網可查完整規格與在地維修資訊"
     ],
     "cons": [
       "0.45L集塵杯較小，大面積清潔需更頻繁清空",
@@ -3412,7 +3414,7 @@
     },
     "score": 80,
     "voltage": "台灣官方XJC-G040原廠AC適配器輸入100–240V、50/60Hz、0.6A；輸出DC15V、1.0A。使用所附台灣公司貨充電器。",
-    "warranty": "所選momo官方直營頁1年保固；台灣總代理群光電子，官方維修客服0800-066-006，保留購買憑證。未將未重新確認的登錄延長保固當基本保固。",
+    "warranty": "Yahoo 官方直營白色版標示原廠保固一年，維修與備品請向台灣總代理群光電子確認。",
     "tags": [
       "輕量乾式",
       "手持／直立",

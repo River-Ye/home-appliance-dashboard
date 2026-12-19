@@ -908,11 +908,11 @@
     "type": "1g",
     "price": {
       "currency": "TWD",
-      "amount": 4613,
-      "converted": 4613,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 4725,
+      "converted": 4725,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同GS108X公開價NT$4,613，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "note": "2026-12-20 PChome 同GS108X公開價NT$4,725，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -1575,11 +1575,11 @@
     "type": "2_5g",
     "price": {
       "currency": "TWD",
-      "amount": 9458,
-      "converted": 9458,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 9870,
+      "converted": 9870,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同MS308公開價NT$9,458，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "note": "2026-12-20 PChome 同MS308公開價NT$9,870，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -1837,11 +1837,11 @@
     "type": "2_5g",
     "price": {
       "currency": "TWD",
-      "amount": 11033,
-      "converted": 11033,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 11445,
+      "converted": 11445,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同MS308E公開價NT$11,033，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "note": "2026-12-20 PChome 同MS308E公開價NT$11,445，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -2365,11 +2365,11 @@
     "type": "10g",
     "price": {
       "currency": "TWD",
-      "amount": 26867,
-      "converted": 26867,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 24990,
+      "converted": 24990,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同QSW-3216R-8S8T公開價NT$26,867，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-19T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "note": "2026-12-20 PChome 同QSW-3216R-8S8T公開價NT$24,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "excluded",

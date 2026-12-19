@@ -2644,17 +2644,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 58000,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-11",
-      "note": "已查 Bosch 台灣官方商城、樂天市場新竹簡單生活館、FindPrice、BigGo 與 LBJ；樂天 NT$59,000 與官方商城 NT$69,200 只能證明本次現價。FindPrice／飛比曾顯示更低比較價，但沒有可重現的原始通路歷史曲線、最低點日期或無條件 exact-model 原頁，因此不以現價或比價快照推定史低。"
+      "converted": 58000,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1283797057&cgp=62000",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Bosch SMV6ZAX00X 13 人份全嵌式洗碗機",
+      "evidenceSnippet": "momo 購物網 Bosch SMV6ZAX00X 13 人份全嵌式洗碗機（品號 15091357）。LBJ 價格歷史顯示，2026-11-07 的最低價為 NT$58,000。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採全嵌式沸石款，門板、櫥櫃修改與施工費用另核。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。momo 原頁存取受限，採 LBJ 同品號歷史，未確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3164,17 +3164,17 @@
     "recommendation": "以低機身嵌入安裝及分層洗補充既有H500的使用場景；W32、H500與另未收錄的H600仍在官網並列，不宣稱W32直接取代或舊款停產。先丈量開孔、門前淨空、排水與電源，再確認完整安裝報價。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 22464,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-09",
-      "note": "已查momo exact新品現價、FindPrice exact-model比價及LBJ exact價格入口。momo今日原頁28800；搜尋索引的26496是舊限時折後價，無可復現日期區間；FindPrice列酷澎28000、KW蝦皮26500、Yahoo/momo28800屬現價且低價原頁條件未核實。LBJ逾時。沒有具明確歷史日期與同安裝範圍的可靠最低紀錄，不以現價或預購文轉述推定史低。"
+      "converted": 22464,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1261162549&cgp=23616",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Haier HDWE16-58GY3TW W32 16 人份洗碗機",
+      "evidenceSnippet": "momo 購物網 Haier HDWE16-58GY3TW W32 16 人份洗碗機（品號 14498165）。LBJ 價格歷史顯示，2026-11-07 的最低價為 NT$22,464。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "限不含安裝的 W32 整機，排除其他型號與含施工套組。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。momo 原頁存取受限，採 LBJ 同品號歷史，未確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3961,28 +3961,28 @@
   "pros": [
     "110V60Hz台灣電力，15人份三層與可調中籃",
     "12洗程、去殘水與獨立熱循環烘乾，長效淨存有明示條件",
-    "原廠一年保固、含標準安裝方案可購"
+    "原廠保固一年，安裝前可依原廠圖面檢查櫃體尺寸"
   ],
   "cons": [
     "此44010方案不含門板，圖片黑色面板僅示意；櫃體/管線施工另估",
     "一名M01持有者設180分鐘烘乾時整體4–5小時，需取捨時間與材質擺放",
-    "初次上市日期與同門板/安裝配置的可信歷史低點未查得"
+    "初次上市日期未查得"
   ],
   "bestFor": "正在規劃60cm櫥櫃、有較多鍋碗與110V電源的家庭。",
   "recommendation": "新版全嵌補充款：連門片、櫃體及拆機費比較總成本，依官方安裝圖預留調整腳、排氣及開門範圍。",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 44010,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-04",
-    "note": "已讀FindPrice與Feebee的當期價/近期降幅並區分含門板、含安裝與分期。未核得同配置可信歷史最低日期；44010現價不可直接當史低。"
+    "converted": 44010,
+    "sourceUrl": "https://price.shhwa.cc/product/momo/15855420",
+    "sourceTitle": "Lowcast 價格歷史｜momo Panasonic NP-BXW1M6-1H",
+    "evidenceSnippet": "momo 品號 15855420 的 NP-BXW1M6-1H，Lowcast 36 天價格紀錄中，最低價為 NT$44,010，2026-11-28 逐日欄位可核對同額。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-20",
+    "note": "採 15 人份含安裝、不含門片的全嵌式整機。Yahoo 同配置有 44,218 元紀錄，排除含門片方案。momo 原頁存取受限，採同品號公開價格歷史，未核實當日庫存，未另扣會員券或信用卡回饋。"
   },
   "issueResearch": {
     "status": "no_common_issue",

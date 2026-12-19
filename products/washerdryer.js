@@ -15,24 +15,24 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/3a594d8137-Gd-10216764.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 20900,
-      "converted": 20900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 20,900，購前請先確認供貨與實際金額。",
+      "amount": 16621,
+      "converted": 16621,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 WD-S90VDW 單件 NT$16,621，未扣點數或信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
-    "buyUrl": "https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s90vdw/",
+    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11979824",
     "specs": [
-      "洗烘衣機：LG樂金 9公斤WiFi蒸洗脫烘滾筒洗衣機 WD-S90VDW 贈基本安裝 (獨家送好禮)",
+      "洗烘衣機：LG WD-S90VDW 冰瓷白，9 公斤蒸洗脫烘",
       "洗/乾容量：9kg / 6kg",
       "尺寸：寬 60 x 深 61.5 x 高 85 cm",
       "烘乾方式：依商品頁標示",
       "蒸氣/除菌：有標示",
       "自動投入：依商品頁標示",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
+      "廠商聯絡約配，基本安裝範圍與加價項目請先確認。"
     ],
     "description": "聚焦洗衣與烘乾整合機，依洗/乾容量、熱泵或冷凝方式、洗程時間、空間節省、價格與售後排序。",
     "pros": [
@@ -60,17 +60,17 @@
     "category": "washerdryer",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 16621,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ LG WD-S90VDW: Yahoo購物中心 LG樂金 9公斤WiFi蒸洗脫烘滾筒洗衣機 WD-S90VDW 贈基本安裝 (獨家送好禮) 型號/規格不相符；LBJ LG WD-S90VDW: 三井3C購物網 【三井3C購物網】【LG 樂金】WD-S90VDW 9KG 蒸洗脫烘滾筒洗衣機 典雅白｜含基本安裝 非採用通路或含排除條件；LBJ LG WD-S90VDW: 蝦皮商城 - LG旗艦館 LG樂金 WD-S90VDW 滾筒洗衣機(蒸洗脫烘)/ 9公斤 送HAPADO單柄歐洲鍋 型號/規格不相符。"
+      "converted": 16621,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1269931322&cgp=16621",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 LG WD-S90VDW 9 公斤蒸洗脫烘滾筒洗衣機",
+      "evidenceSnippet": "Yahoo 購物中心 LG WD-S90VDW 9 公斤蒸洗脫烘滾筒洗衣機（品號 11979824）。LBJ 價格歷史顯示，2026-12-12 的最低價為 NT$16,621。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採冰瓷白 9 公斤洗烘機，排除僅洗脫的其他機型。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -333,11 +333,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/16E678AC30-SP-17622644.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 12490,
-      "converted": 12490,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 11111,
+      "converted": 11111,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同WEHC10BBS公開價NT$12,490，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-20 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T10:00:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -867,15 +867,15 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/826F52E782-SP-22137065.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 34022,
-      "converted": 34022,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 31271,
+      "converted": 31271,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 34,022，購前請先確認供貨與實際金額。"
+      "note": "2026-12-20 Yahoo 購物中心自營 BWDV100EJ 單件 NT$31,271，未扣點數或信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0006837/goodsDetail/TP00068370000303",
+    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12318104",
     "specs": [
       "洗烘衣機：HITACHI日立10公斤日本原裝AI智慧直立式洗脫烘洗衣機BWDV100EJ",
       "洗/乾容量：10kg / 5.5kg",
@@ -913,16 +913,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 31990,
+      "amount": 31271,
       "currency": "TWD",
-      "converted": 31990,
-      "sourceUrl": "https://www.momoshop.com.tw/TP/TP0006837/goodsDetail/TP00068370000303",
-      "sourceTitle": "【HITACHI 日立】日製10/5.5kg直立式洗脫烘變頻洗衣機 BWDV100EJ - 含基本安裝+舊機回收",
-      "evidenceSnippet": "2026-09-06 原始商品頁明示 BWDV100EJ 新品促銷價 NT$31,990，可直接購買；低於既有可驗證史低，排除會員券、點數及信用卡回饋。",
+      "converted": 31271,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12318104",
+      "sourceTitle": "HITACHI BWDV100EJ 原商品頁",
+      "evidenceSnippet": "2026-12-20 原商品主標題：HITACHI 日立 日製10/5.5kg直立式洗脫烘變頻洗衣機 BWDV100EJ 含基本安裝+舊機回收-；2026-12-20 Yahoo 購物中心自營 BWDV100EJ 單件 NT$31,271，未扣點數或信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。 賣場 12318104 主商品可加入購物車，結構化資料同價且有庫存。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
-      "confidence": "high",
-      "checkedAt": "2026-09-06",
-      "note": "2026-09-06 人工核對 momo exact-model 公開新品價 NT$31,990，低於先前已驗證的 NT$32,172；採本輪可重現的新低觀察，不計個人券、信用卡回饋或點數。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1823,14 +1823,15 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/B93D360F93-SP-22731145.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 19560,
-      "converted": 19560,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 19,560，購前請先確認供貨與實際金額。"
+      "amount": 19750,
+      "converted": 19750,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 AWD-1390HA 單件 NT$19,750，未扣點數或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "momo購物（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940002821",
+    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12134314",
     "specs": [
       "洗烘衣機：SANLUX台灣三洋13公斤洗脫烘滾筒洗衣機AWD-1390HA",
       "洗/乾容量：13kg / 9kg",
@@ -1928,17 +1929,17 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/c6118894bf-Gd-10375207.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 15888,
-      "converted": 15888,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 15094,
+      "converted": 15094,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 15,888，購前請先確認供貨與實際金額。"
+      "note": "2026-12-20 Yahoo 購物中心自營 ES-ND10DH 單件 NT$15,094，未扣點數或信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0001568/goodsDetail/TP00015680000982",
+    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11694331",
     "specs": [
-      "洗烘衣機：SAMPO聲寶 10公斤抑菌蒸能洗脫烘變頻滾筒洗衣機ES-ND10DH含基本安裝+舊機回收",
+      "洗烘衣機：SAMPO聲寶 10公斤抑菌蒸能洗脫烘變頻滾筒洗衣機ES-ND10DH，安裝與回收方案請先確認",
       "洗/乾容量：10kg / 6kg",
       "尺寸：寬 59.5 x 深 61 x 高 84.5 cm",
       "烘乾方式：依商品頁標示",
@@ -2447,11 +2448,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPAI1LA900IXKBU/000007_1752484626.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 92900,
-      "converted": 92900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 88112,
+      "converted": 88112,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同WD-S2220B公開價NT$92,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-20 PChome 同WD-S2220B公開價NT$88,112，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -2765,15 +2766,15 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900JQKW2/000007_1772511081.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 85111,
-      "converted": 85111,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 74300,
+      "converted": 74300,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 85,111，購前請先確認供貨與實際金額。"
+      "note": "2026-12-20 Yahoo 購物中心自營 WD-S22FHDB 單件 NT$74,300，未扣點數或信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。"
     },
     "channel": "tw",
-    "buyLabel": "LG 台灣官方（價格與供貨待確認）",
-    "buyUrl": "https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s22fhdb/",
+    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12053523",
     "specs": [
       "洗/乾容量：22kg / 15kg",
       "尺寸：寬 70 x 深 84 x 高 99 cm",
@@ -2811,17 +2812,17 @@
     "category": "washerdryer",
     "releaseDate": "2026-03-13",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 73055,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-05",
-      "note": "已查 LG 台灣上市新聞稿與官方商城、PXbox、FindPrice 與 BigGo；上市建議售價為 92,900 元，LG 官方與 PXbox 本輪公開新品價為 89,900 元。FindPrice 的 76,900 元市集候選無可信原始新品頁與歷史日期，因此不採作史低。"
+      "converted": 73055,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1273677534&cgp=74300",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 LG WD-S22FHDB 22 公斤 AI 熱泵蒸洗脫烘",
+      "evidenceSnippet": "Yahoo 購物中心 LG WD-S22FHDB 22 公斤 AI 熱泵蒸洗脫烘（品號 12053523）。LBJ 價格歷史顯示，2026-11-12 的最低價為 NT$73,055。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採尊爵黑整機含基本安裝，未計追加施工。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3212,17 +3213,17 @@
     "recommendation": "日製護衣選擇：補足潑水性恢復與三道自動投入，12/6公斤及售價取捨明確；與現有17公斤台製RPH並列比較。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 62432,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-08",
-      "note": "已跨站查 exact 型號價格及歷史：momo原頁曾列09/04至09/07限時折後NT$65,032，但仍高於本次myfone公開價NT$63,999；LINE購物過往NT$64,459、LBJ/飛比價格缺可重現更低的具日期歷史點。不得把本次現價或信用卡/點數/原廠登錄回饋直接當史低，因此not_found。"
+      "converted": 62432,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1284696791&cgp=63789",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Panasonic NA-LX128EL 12 公斤日製熱泵洗烘衣機",
+      "evidenceSnippet": "Yahoo 購物中心 Panasonic NA-LX128EL 12 公斤日製熱泵洗烘衣機（品號 12170745）。LBJ 價格歷史顯示，2026-11-03 的最低價為 NT$62,432。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採左開門、洗 12 烘 6 公斤版，含標準安裝與舊機回收。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3512,17 +3513,17 @@
     "recommendation": "雙控熱泵新支線參考：比較重點是洗衣容量、實際兩迴路和安裝空間；原有單筒與舊堆疊款仍保留，各有省空間與省預算定位。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 76582,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-23",
-      "note": "NA-V1715SP：已讀FindPrice exact-model比價與LBJ熱泵烘衣機清單，只有現價/多色混列/分期月繳，未核到同容量白色完整套組有可重現日期的歷史最低點；不以目前價、網友私下報價或滿額/信用卡/登錄現金回饋當史低。"
+      "converted": 76582,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1268474876&cgp=76833",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Panasonic NA-V1715SP 冰鑽白雙控洗烘機",
+      "evidenceSnippet": "Yahoo 購物中心 Panasonic NA-V1715SP 冰鑽白雙控洗烘機（品號 11897406）。LBJ 價格歷史顯示，2026-12-11 的最低價為 NT$76,582。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採 -W 冰鑽白完整機組，洗 17 烘 15 公斤，排除其他色款及單機。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "score": 89,
     "voltage": "台灣官方同型號說明書：AC 110V／60Hz；洗衣390W、溫水洗1250W、烘衣1065W。兩機各自需15A以上專用插座，接地與漏電保護；不得共用大功率電器插座。",

@@ -1779,14 +1779,15 @@
     "name": "11公升清淨型除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 9500,
-      "converted": 9500,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,500，購前請先確認供貨與實際金額。"
+      "amount": 9341,
+      "converted": 9341,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 RD-22FC 單件 NT$9,341，未扣點數或信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ01A900GSFGX/000001_1767322095.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0003952/goodsDetail/TP00039520005942",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10812852",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "11L",
       "清淨型",
@@ -1876,38 +1877,36 @@
     "name": "19公升 超變頻清淨除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 20357,
-      "converted": 20357,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 20478,
+      "converted": 20478,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,357，購前請先確認供貨與實際金額。"
+      "note": "2026-12-20 Yahoo 購物中心自營 RD-380VC 單件 NT$20,478，未扣點數或信用卡回饋。公開活動至2027-01-01T06:59:59+08:00。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h5d/ha9/421140861976606.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13553689",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11437298",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "19 公升級",
       "超變頻",
-      "清淨除濕",
-      "政府減稅補助標示",
-      "Costco 評價 4.7 / 46 則"
+      "清淨除濕"
     ],
-    "description": "日立 RD-380VC 在 Costco 評價高，適合想買清淨除濕二合一且重視品牌售後的人。",
+    "description": "19 公升清淨除濕機，適合希望同時管理濕度與空氣品質的家庭。",
     "pros": [
       "清淨除濕二合一",
-      "Costco 評價 4.7 分"
+      "可依室內濕度調節運轉"
     ],
     "cons": [
       "價格高於純除濕入門款",
       "大型機身需預留擺放與排水空間"
     ],
     "bestFor": "潮濕住家、衣物乾燥與客廳除濕需求較高的家庭。",
-    "recommendation": "好市多補充推薦：RD-380VC 是 Costco 上評價漂亮的高階清淨除濕候選。",
+    "recommendation": "同容量還有 RD-380VJ，選購時請比較濾網、清淨需求和耗材成本。",
     "score": 87,
     "voltage": "110V 台灣通路",
-    "warranty": "依 Costco 好市多商品頁、品牌保固與退貨政策",
+    "warranty": "依 Yahoo 自營頁及日立台灣保固條款，請保留購買憑證。",
     "tags": [
-      "Costco",
+      "19 公升",
       "變頻",
       "清淨除濕"
     ],
@@ -2428,17 +2427,17 @@
     "recommendation": "清淨除濕平衡推薦：以一級能效、大水箱和低速運轉音形成比較價值，適合不想另擺一台清淨機的小宅。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 9888,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-20",
-      "note": "已查 Electrolux 台灣官方商城、PChome exact-model 新品頁、BigGo 與 FindPrice；未取得可公開重現、帶日期且排除會員券、點數與福利展示品的可信新品史低，未以查核日現價推定。"
+      "converted": 9888,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1286586047&cgp=9900",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜PChome 24h 購物 Electrolux ED1031WD 10L 清淨除濕機",
+      "evidenceSnippet": "PChome 24h 購物 Electrolux ED1031WD 10L 清淨除濕機（品號 DMBQ54-A900KBB43）。LBJ 價格歷史顯示，2026-08-21 的最低價為 NT$9,888。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "僅採晨曦白單機，排除 ED1031WC 及單獨濾網。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2592,19 +2591,19 @@
     "name": "Puri-Pro 12L 第六感智能清淨除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 12999,
-      "converted": 12999,
+      "amount": 11610,
+      "converted": 11610,
       "basis": "retailer_current",
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 Costco好市多同WDEE123HTW公開單品價NT$12,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 WDEE123HTW 單件 NT$11,610，未扣點數或信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
-      "note": "落地插電式除濕機；Costco列含運，未另列到府安裝。須有接地110V插座並依說明書預留通風與排水空間；運送限台灣本島。"
+      "note": "Yahoo 標示宅配免運，未列到府安裝。須有接地 110V 插座，並依說明書預留通風與排水空間。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hca/h21/434451464323102.jpg",
-    "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Whirlpool-12-L-Air-Purifier-Dehumidifier-WDEE123HTW/p/158446",
-    "buyLabel": "Costco 好市多",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12270667",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "除濕能力：12L／日（27°C、RH60%）；原廠除濕適用15坪，實際依濕度與空間條件調整",
       "空氣清淨：可單獨運轉；HEPA等多重過濾與負離子；CASR 1.89cmm，原廠清淨適用3坪",
@@ -2619,18 +2618,18 @@
     "pros": [
       "原廠明示110V／60Hz、一級能效及12L日除濕能力",
       "19cm深機身搭配6L水箱，並可獨立使用HEPA清淨功能",
-      "台灣Costco有公開含運售價與可購新品，惠而浦台灣售後可查"
+      "台灣原廠有保固和維修服務"
     ],
     "cons": [
       "Costco原始評價已有運轉噪音、葉片卡聲、機身熱感及到貨外觀問題；尚未達同一問題6人跨2站門檻，仍須驗貨並實測聲音",
       "清淨適用約3坪，涵蓋範圍明顯小於除濕；HEPA濾網有後續耗材成本",
-      "須符合Costco購物資格；查無可採用的明確上市日及可靠史低證據"
+      "查無明確上市日期，選購前請確認替換濾網供應。"
     ],
     "bestFor": "空間有限、想用一台兼顧12L除濕與小房間清淨，且願意確認噪音接受度的人。",
     "recommendation": "功能比較補充：WDEE123HTW具獨立HEPA清淨、薄型機身與大水箱，但現價高於既有WDEE1200TW，且原始評價已有噪音與外觀疑慮；優先衡量清淨需求及實際擺放空間。",
     "score": 82,
     "voltage": "110V／60Hz；台灣官方exact-model規格與說明書明示，使用接地插座",
-    "warranty": "台灣惠而浦正常品：全機／主機板1年、壓縮機5年、冷凍系統／冷凝器／蒸發器3年；Costco商品頁另列1年。範圍依隨貨保固卡，濾網等耗材除外；台灣客服0800-258-558。",
+    "warranty": "台灣惠而浦正常品：全機／主機板1年、壓縮機5年、冷凍系統／冷凝器／蒸發器3年；Yahoo 自營頁列原廠保固一年。範圍依隨貨保固卡，濾網等耗材除外；台灣客服0800-258-558。",
     "tags": [
       "Whirlpool",
       "12L",
@@ -2642,17 +2641,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 11610,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-07",
-      "note": "已查FindPrice exact-model比價、LBJ價格搜尋、Costco/PChome新品頁及Costco第三方價格快照；查得目前售價與短期持平快照，未找到可驗證完整條件的同型號歷史最低價。未以現價、退稅、私人優惠或配件推定史低。"
+      "converted": 11610,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1290145637&cgp=11610",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Whirlpool WDEE123HTW 12L 清淨除濕機",
+      "evidenceSnippet": "Yahoo 購物中心 Whirlpool WDEE123HTW 12L 清淨除濕機（品號 12270667）。LBJ 價格歷史顯示，2026-10-23 的最低價為 NT$11,610。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-20",
+      "note": "採 12 公升 Puri-Pro 整機，不折算貨物稅補助。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4307,6 +4306,256 @@
         "targetHost": "reddit.com",
         "query": "site:reddit.com \"MJ-EV280KX-TW\" (problem OR issue OR defect OR failure)",
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "dehumidifier-hitachi-rd-380vj",
+  "brand": "HITACHI",
+  "category": "dehumidifier",
+  "model": "RD-380VJ",
+  "name": "19 公升超變頻高效除濕機（隱霧鈦）",
+  "budget": "premium",
+  "releaseDate": "找不到",
+  "warranty": "台灣 PChome 同型號標示保固三年，範圍依原廠保證書。",
+  "installation": {
+    "status": "not_stated",
+    "note": "通路列大型商品宅配，未列基本安裝服務。無電梯搬運及連續排水管路施工是否另計，請先向通路確認。"
+  },
+  "rank": 44,
+  "score": 85,
+  "voltage": "台灣單相 110V／60Hz，額定除濕功率 230W。",
+  "specs": [
+    "除濕能力：每日 19 公升，使用說明書列適用面積約 24 坪以內",
+    "能源效率一級，能源因數值 3.44 L/kWh，變頻雙迴轉式壓縮機",
+    "水箱：高水位約 5.3 公升，低水位約 4.1 公升，支援連續排水",
+    "可設定相對濕度 40% 至 70%，支援 4D 乾衣、烘鞋暖衣與手機 App 遙控",
+    "高密度平織濾網、淨氣離子與凍結洗淨，不含 HEPA 及活性碳濾網",
+    "尺寸：寬 38.5 x 深 33 x 高 74.5 cm",
+    "重量：20 kg"
+  ],
+  "description": "與 RD-380VC 同為每日 19 公升，這款採平織濾網，額定除濕功率 230W，比清淨款少 23W。可設定兩段滿水水位，低水位較方便提水。",
+  "pros": [
+    "機身有萬向輪，能在房間與曬衣區之間移動",
+    "同容量下，能源因數值高於 RD-380VC 的 3.13 L/kWh"
+  ],
+  "cons": [
+    "沒有清淨款的 HEPA 和活性碳濾網",
+    "有個別使用者反映運轉高頻聲，對聲音敏感者建議先試聽"
+  ],
+  "bestFor": "已有獨立空氣清淨機，想在客廳、臥室輪流除濕，偶爾也需要室內乾衣的家庭。",
+  "recommendation": "若重視運轉聲，試機時可等壓縮機啟動後再聽。若希望同時過濾細懸浮微粒，可比較 RD-380VC 的濾網和耗材成本。",
+  "tags": [
+    "19L",
+    "變頻",
+    "連續排水",
+    "乾衣",
+    "台灣製"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 18096,
+    "converted": 18096,
+    "basis": "retailer_current",
+    "confidence": "2026-12-20 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 倉庫出貨的台灣新品單機公開價，未扣除退稅、限量贈品、個人折價券、點數與刷卡回饋。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ4KA900I752S/000001_1768896025.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I752S",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 17096,
+    "currency": "TWD",
+    "converted": 17096,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ4K-A900I752S",
+    "sourceTitle": "Lowcast｜PChome DMBQ4K-A900I752S 日立 RD-380VJ 19 公升",
+    "evidenceSnippet": "同一 PChome 品號的 84 天價格紀錄顯示，2026 年 11 月 5 日從 18,096 元降至 17,096 元，隔日回到 18,096 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-20",
+    "note": "採 PChome 台灣 19 公升 VJ 新品同品號公開歷史價格，不扣退稅、贈品、刷卡回饋或點數。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-20",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-380VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-380VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-380VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-380VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-380VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-380VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "dehumidifier-hitachi-rd-520vj",
+  "brand": "HITACHI",
+  "category": "dehumidifier",
+  "model": "RD-520VJ",
+  "name": "26 公升超變頻高效除濕機（隱霧鈦）",
+  "budget": "premium",
+  "releaseDate": "找不到",
+  "warranty": "台灣 PChome 同型號標示保固三年，範圍依原廠保證書。",
+  "installation": {
+    "status": "not_stated",
+    "note": "通路列大型商品宅配，未列基本安裝服務。無電梯搬運及連續排水管路施工是否另計，請先向通路確認。"
+  },
+  "rank": 45,
+  "score": 86,
+  "voltage": "台灣單相 110V／60Hz，額定除濕功率 349W。",
+  "specs": [
+    "除濕能力：每日 26 公升，使用說明書列適用面積約 33 坪以內",
+    "能源效率一級，能源因數值 3.10 L/kWh，變頻雙迴轉式壓縮機",
+    "水箱：高水位約 5.3 公升，低水位約 4.1 公升，支援連續排水",
+    "可設定相對濕度 40% 至 70%，支援 4D 乾衣、烘鞋暖衣與手機 App 遙控",
+    "高密度平織濾網、淨氣離子與凍結洗淨，不含 HEPA 及活性碳濾網",
+    "尺寸：寬 38.5 x 深 33 x 高 74.5 cm",
+    "重量：21 kg"
+  ],
+  "description": "機身和 19 公升款同樣寬 38.5 公分，額定每日除濕量多 7 公升。水箱容量相同，潮濕季節長時間運轉時，可接管連續排水。",
+  "pros": [
+    "不必增加機身占地，就能提高每日除濕量",
+    "有上吹和前吹兩種出風方向，可依晾衣架位置調整"
+  ],
+  "cons": [
+    "重量 21 公斤，跨樓層移動較吃力",
+    "能源因數值比 RD-380VJ 低，水箱也未隨除濕量放大"
+  ],
+  "bestFor": "客餐廳相連、常晾大量衣物，且有合適排水位置的家庭。",
+  "recommendation": "先找好排水位置，並在機身旁預留抽水箱的空間。若只有單間臥室需要除濕，可優先比較耗電功率較低的 19 公升款。",
+  "tags": [
+    "26L",
+    "變頻",
+    "大空間",
+    "連續排水",
+    "台灣製"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 23791,
+    "converted": 23791,
+    "basis": "retailer_current",
+    "confidence": "2026-12-20 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 倉庫出貨的台灣新品單機公開價，未扣除退稅、限量贈品、個人折價券、點數與刷卡回饋。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ4KA900I7538/000001_1767321102.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I7538",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 22791,
+    "currency": "TWD",
+    "converted": 22791,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ4K-A900I7538",
+    "sourceTitle": "Lowcast｜PChome DMBQ4K-A900I7538 日立 RD-520VJ 26 公升",
+    "evidenceSnippet": "同一 PChome 品號的 86 天價格紀錄顯示，2026 年 11 月 5 日從 23,791 元降至 22,791 元，隔日回到 23,791 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-20",
+    "note": "採 PChome 台灣 26 公升 VJ 新品同品號公開歷史價格。momo 13553687 的追蹤低點為 23,791 元，未扣除個人優惠、贈品或退稅。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-20",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-520VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-520VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-520VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-520VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-520VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-520VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
   }

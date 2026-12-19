@@ -1106,7 +1106,7 @@
       "amount": 56900,
       "converted": 56900,
       "basis": "retailer_current",
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "JURA 台灣總代理原頁標示售完補貨中。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
@@ -1526,10 +1526,10 @@
     "name": "啡行家半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 6490,
-      "converted": 6490,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同EM450.M公開價NT$6,490，未另扣個人券、點數與信用卡回饋。",
+      "amount": 5990,
+      "converted": 5990,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo購物中心同EM450.M公開價NT$5,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900J5HMT/000007_1755771859.jpg",

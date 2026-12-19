@@ -746,14 +746,15 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/669B0285B7-Product-24570512.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 8210,
-      "converted": 8210,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,210，購前請先確認供貨與實際金額。"
+      "amount": 8800,
+      "converted": 8800,
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 Yahoo 購物中心自營 SD-85UA 單件 NT$8,800，未扣點數或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "momo購物（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940000990",
+    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=8734077",
     "specs": [
       "烘衣機：【SANLUX 台灣三洋】7.5KG PTC加熱式乾衣機 SD-85UA",
       "容量：7.5kg",
@@ -850,10 +851,11 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "PChome 2026-07-11 API 查核價"
+      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-20 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1J-A900AI7JB",
     "specs": [
       "烘衣機：【SANLUX 台灣三洋】7.5KG 電子式乾衣機 SD-88U",
@@ -2931,11 +2933,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 32900,
-      "converted": 32900,
+      "amount": 32112,
+      "converted": 32112,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同WR-10XW公開價NT$32,900，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-20 PChome 同WR-10XW公開價NT$32,112，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
