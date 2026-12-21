@@ -363,20 +363,20 @@
     "name": "SAKURA DH1693F 瓦斯瞬熱式（FE 強制排氣）",
     "price": {
       "currency": "TWD",
-      "amount": 27900,
-      "converted": 27900,
-      "confidence": "SAKURA 台灣官方產品型錄 exact-model 建議售價 2026-08-14 exact-model 建議售價／定價",
-      "basis": "official_suggested",
+      "amount": 24552,
+      "converted": 24552,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "note": "Yahoo 自營 DH1693F 公開單件價 NT$24,552，未計入贈品、個人優惠或信用卡回饋。活動至 2027-01-01T02:59:59+08:00。下單時請依家中氣源選擇天然或桶裝瓦斯版本。"
     },
     "installation": {
       "status": "included_basic",
-      "note": "建議售價含基本安裝，不含耗材及運送；低水壓可能加裝恆壓馬達"
+      "note": "含基本安裝，部分偏遠地區不配送，管材與額外施工依場勘報價。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAL1NA900IFBZM/000001_1741319813.jpg",
-    "buyUrl": "https://www.sakura.com.tw/Uploads/Catalog/6516c7d9-7c55-4723-8027-f224d2e65dd8/%E7%B6%B2%E8%B7%AF%E7%94%A8_SAKURA_%E5%85%A8%E7%94%A2%E5%93%81%E5%9E%8B%E9%8C%84_%E7%94%9F%E6%B4%BB%E9%A4%A8_240418.pdf#search=DH1693F",
-    "buyLabel": "SAKURA 台灣官方產品型錄 exact-model 建議售價（來源待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10901858",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "類型：瓦斯瞬熱式（FE 強制排氣）",
       "能源／氣源：LPG／NG，購買時須選定氣源",
@@ -389,9 +389,9 @@
       "排氣／給排水：FE 強制排氣",
       "安全裝置：熄火、過熱、空燒與風壓偵測",
       "溫控／操作：三種自動調溫模式；渦輪增壓數位恆溫",
-      "安裝／加價：建議售價含基本安裝，不含耗材及運送；低水壓可能加裝恆壓馬達"
+      "安裝／加價：含基本安裝，部分偏遠地區不配送，管材與額外施工依場勘報價。"
     ],
-    "description": "台灣住宅瓦斯瞬熱機；氣源、安裝位置與排氣方式必須在下單前逐項核對。 本表價格採公開新品價或 exact-model 官方建議售價，實際施工總價仍以現場報價為準。",
+    "description": "16 公升 FE 強制排氣型，須依住家氣源選購，並由合格技師確認排氣路徑與安裝位置。",
     "pros": [
       "即開即熱，連續供水能力適合日常淋浴",
       "具台灣公開售價、電力規格與在地保固資訊",
@@ -406,17 +406,17 @@
     "recommendation": "選購重點：即開即熱，連續供水能力適合日常淋浴；仍要由合格技師完成場勘與施工。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 24552,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已實際查核 BigGo 與 FindPrice exact-model 價格頁；未取得可公開重現的同型號可信新品歷史最低價。排除會員券、點數、信用卡回饋、二手、福利品、展示、拆封、整新品、配件價與僅單一組件價。"
+      "converted": 24552,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1212623239&cgp=24552",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 SAKURA DH1693F 16 公升渦輪增壓熱水器",
+      "evidenceSnippet": "Yahoo 購物中心 SAKURA DH1693F 16 公升渦輪增壓熱水器（品號 10901858）。LBJ 價格歷史顯示，2026-10-06 的最低價為 NT$24,552。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "Yahoo 自營含基本安裝，實際氣源與加裝工料另確認。歷史紀錄和品牌建議售價分列。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -521,17 +521,17 @@
     "recommendation": "選購重點：即開即熱，連續供水能力適合日常淋浴；仍要由合格技師完成場勘與施工。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 16686,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已實際查核 BigGo 與 FindPrice exact-model 價格頁；未取得可公開重現的同型號可信新品歷史最低價。排除會員券、點數、信用卡回饋、二手、福利品、展示、拆封、整新品、配件價與僅單一組件價。"
+      "converted": 16686,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1211576115&cgp=18990",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜PChome 24h 購物 SAKURA DH1670F 16 公升天然瓦斯強制排氣熱水器",
+      "evidenceSnippet": "PChome 24h 購物 SAKURA DH1670F 16 公升天然瓦斯強制排氣熱水器（品號 DPAL33-A900G1JJM）。LBJ 價格歷史顯示，2025-06-18 的最低價為 NT$16,686。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "採 PChome 天然瓦斯版送標準安裝的刊登，偏遠地區及山區另詢。不可套用至桶裝版。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -593,20 +593,20 @@
     "name": "SAKURA DH1628 瓦斯瞬熱式（FE 強制排氣）",
     "price": {
       "currency": "TWD",
-      "amount": 21750,
-      "converted": 21750,
-      "confidence": "SAKURA 台灣官方產品型錄 exact-model 建議售價 2026-08-14 exact-model 建議售價／定價",
-      "basis": "official_suggested",
+      "amount": 20025,
+      "converted": 20025,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "note": "Yahoo 自營 DH1628 公開單件價 NT$20,025，未計入贈品、個人優惠或信用卡回饋。下單時請依家中氣源選擇天然或桶裝瓦斯版本。"
     },
     "installation": {
-      "status": "included_basic",
-      "note": "建議售價含基本安裝，不含耗材及運送"
+      "status": "not_stated",
+      "note": "原廠安排安裝，基本施工、耗材及運送費用是否包含請先確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBM31A900H2TNN/000001_1769706487.jpg",
-    "buyUrl": "https://www.sakura.com.tw/Uploads/Catalog/6516c7d9-7c55-4723-8027-f224d2e65dd8/%E7%B6%B2%E8%B7%AF%E7%94%A8_SAKURA_%E5%85%A8%E7%94%A2%E5%93%81%E5%9E%8B%E9%8C%84_%E7%94%9F%E6%B4%BB%E9%A4%A8_240418.pdf#search=DH1628",
-    "buyLabel": "SAKURA 台灣官方產品型錄 exact-model 建議售價（來源待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11324074",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "類型：瓦斯瞬熱式（FE 強制排氣）",
       "能源／氣源：LPG／NG，購買時須選定氣源",
@@ -619,9 +619,9 @@
       "排氣／給排水：FE 強制排氣",
       "安全裝置：熄火、過熱、空燒與風壓偵測",
       "溫控／操作：無線溫控；智慧水量與分段火力",
-      "安裝／加價：建議售價含基本安裝，不含耗材及運送"
+      "安裝／加價：原廠安排安裝，基本施工、耗材及運送費用是否包含請先確認。"
     ],
-    "description": "台灣住宅瓦斯瞬熱機；氣源、安裝位置與排氣方式必須在下單前逐項核對。 本表價格採公開新品價或 exact-model 官方建議售價，實際施工總價仍以現場報價為準。",
+    "description": "16 公升 FE 強制排氣型，須依住家氣源選購，並由合格技師確認排氣路徑與安裝位置。",
     "pros": [
       "即開即熱，連續供水能力適合日常淋浴",
       "具台灣公開售價、電力規格與在地保固資訊",
@@ -636,17 +636,17 @@
     "recommendation": "選購重點：即開即熱，連續供水能力適合日常淋浴；仍要由合格技師完成場勘與施工。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 18401,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已實際查核 BigGo 與 FindPrice exact-model 價格頁；未取得可公開重現的同型號可信新品歷史最低價。排除會員券、點數、信用卡回饋、二手、福利品、展示、拆封、整新品、配件價與僅單一組件價。"
+      "converted": 18401,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1233688639&cgp=19024",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 SAKURA DH1628 16 公升強制排氣熱水器",
+      "evidenceSnippet": "Yahoo 購物中心 SAKURA DH1628 16 公升強制排氣熱水器（品號 11324074）。LBJ 價格歷史顯示，2025-03-13 的最低價為 NT$18,401。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "Yahoo 自營含原廠安裝，天然氣及桶裝瓦斯需選定。排除不含安裝的 17,800 元刊登。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -693,7 +693,7 @@
       "瓦斯熱水器",
       "SAKURA",
       "台灣瓦斯規格",
-      "含基本安裝"
+      "原廠安裝"
     ]
   },
   {
@@ -750,17 +750,17 @@
     "recommendation": "選購重點：即開即熱，連續供水能力適合日常淋浴；仍要由合格技師完成場勘與施工。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 10621,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已實際查核 BigGo 與 FindPrice exact-model 價格頁；未取得可公開重現的同型號可信新品歷史最低價。排除會員券、點數、信用卡回饋、二手、福利品、展示、拆封、整新品、配件價與僅單一組件價。"
+      "converted": 10621,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1250330583&cgp=10621",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 HCG GH160i 16 公升數位恆溫強制排氣熱水器",
+      "evidenceSnippet": "momo 購物網 HCG GH160i 16 公升數位恆溫強制排氣熱水器（品號 14032745）。LBJ 價格歷史顯示，2026-03-20 的最低價為 NT$10,621。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "採不含安裝的單機，氣源需選定，安裝與管材另計。品牌建議售價不計入低點。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。採 momo 同品號價格歷史，未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3703,7 +3703,7 @@
       "currency": "TWD",
       "amount": 58294,
       "converted": 58294,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "single_unit",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"

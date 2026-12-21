@@ -15,10 +15,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/3a594d8137-Gd-10216764.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 16621,
-      "converted": 16621,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 Yahoo 購物中心自營 WD-S90VDW 單件 NT$16,621，未扣點數或信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。",
+      "amount": 17495,
+      "converted": 17495,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Yahoo購物中心同WD-S90VDW公開價NT$17,495，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1612,10 +1612,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/41046DB844-SP-12334280.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 35025,
-      "converted": 35025,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 Yahoo購物中心同NA-V150MDH公開價NT$35,025，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。",
+      "amount": 37260,
+      "converted": 37260,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Yahoo購物中心同NA-V150MDH公開價NT$37,260，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1929,11 +1929,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/c6118894bf-Gd-10375207.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 15094,
-      "converted": 15094,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "amount": 15888,
+      "converted": 15888,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-20 Yahoo 購物中心自營 ES-ND10DH 單件 NT$15,094，未扣點數或信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。"
+      "note": "2026-12-21 Yahoo購物中心同ES-ND10DH公開價NT$15,888，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（自營）",
@@ -2766,11 +2766,11 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900JQKW2/000007_1772511081.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 74300,
-      "converted": 74300,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "amount": 78210,
+      "converted": 78210,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-20 Yahoo 購物中心自營 WD-S22FHDB 單件 NT$74,300，未扣點數或信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。"
+      "note": "2026-12-21 Yahoo購物中心同WD-S22FHDB公開價NT$78,210，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（自營）",
@@ -2987,11 +2987,11 @@
     "name": "10/7kg i-DOS 智慧聯網洗脫烘",
     "price": {
       "currency": "TWD",
-      "amount": 46000,
-      "converted": 46000,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 50000,
+      "converted": 50000,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 Yahoo購物中心同WNC554A0TC公開價NT$46,000，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:32:59+08:00。"
+      "note": "2026-12-21 Yahoo購物中心同WNC554A0TC公開價NT$50,000，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAID7A900IHEVX/000001_1776657918.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/BOSCH%E5%8D%9A%E4%B8%96-10-7%E5%85%AC%E6%96%A4%E9%AB%98%E6%95%88%E6%99%BA%E6%85%A7%E6%BB%BE%E7%AD%92%E6%B4%97%E8%84%AB%E7%83%98-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-220V%E6%8B%89%E9%9B%BB-WNC554A0TC-11546320.html",

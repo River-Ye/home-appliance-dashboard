@@ -42,7 +42,7 @@
       "amount": 6490,
       "converted": 6490,
       "basis": "retailer_current",
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Sony 台灣商店目前提供貨到通知。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
@@ -2729,7 +2729,7 @@
       "amount": 4490,
       "converted": 4490,
       "basis": "retailer_current",
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "羅技台灣旗艦店 920-013257 已售完。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {

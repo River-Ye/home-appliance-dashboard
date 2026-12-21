@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-21",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -108269,6 +108269,1338 @@
           "platform": "Dcard",
           "url": "https://www.dcard.tw/f/3c/p/262508638",
           "title": "4K OLED螢幕請益"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-340vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-340VJ",
+      "name": "17 公升超變頻高效除濕機（隱霧鈦）",
+      "status": "completed",
+      "reviewedAt": "2026-12-21",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "RD-340VJ 有兩名 Mobile01 使用者反映高頻聲，其中 dessertkid 在另一串補充退貨，僅計一次。PTT 一名讀者明示持有清單第三款並提及高頻聲，另一則未區分 VJ 或 VC。另有一件配對暫時失敗的回報。",
+      "reviewerNote": "逐頁檢視 RD-340VJ 的 Mobile01、PTT 討論與 PChome 27 頁評價。高頻、風聲及開機異音分開判讀，無法辨識的賣場帳號不列入。即使納入兩則 PTT 推文，也未達同一問題六位獨立使用者。 另核對 PTT 選購推文與 Dcard 使用心得，兩位作者均未回報上述問題。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7162366",
+          "title": "日立 RD-340VJ 除濕機 WIFI 無法配對",
+          "locator": "主文及 8 月 29 日原作者回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "悠哉的人"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "買來未滿一個月時手機突然無法配對，報修後隔天恢復。",
+          "specificReason": "同一人也提到 RD-200HH1，但該機是另一型號，僅留本款一次配對個案。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=43&t=7058371",
+          "title": "日立 RD-520VC 凍結洗淨討論，第 43 頁",
+          "locator": "425 樓",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "RJunwww"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "替父母買的 RD-340VJ 用了一週，安靜環境下距離兩公尺還能聽到高頻聲。",
+          "specificReason": "同頁前一則補充也是此人，本頁只有一名可辨識的 17 公升 VJ 使用者反映此事。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=45&t=7058371",
+          "title": "日立 RD-520VC 凍結洗淨討論，第 45 頁",
+          "locator": "446 樓 91346170 及同串回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "dessertkid"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "本人明列 RD-340vj。靜音後又出現高頻聲，後來已退貨。",
+          "specificReason": "同串回覆者未標明相同型號，無法把使用 520VC 的經驗併入。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=3&t=7123896",
+          "title": "勸退日立除濕機 RD340VC，第 3 頁",
+          "locator": "28 樓下方 2026-02-07 補充",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "dessertkid",
+            "jie900107"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "dessertkid 再提 RD-340VJ 已退貨近一年，另位發言者用的是 RD-380VJ。",
+          "specificReason": "已於 446 樓計入 dessertkid 的退貨，同一作者和事件不再重複計數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7144355",
+          "title": "日立變頻除濕機 RD-380VJ 請益",
+          "locator": "4 樓及後續引述",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Mark43"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "使用 RD-340VJ 控制更衣室濕度，除了風聲沒有遇到問題。",
+          "specificReason": "留言是日常使用的正面經驗，引用同一段話的回覆不另計。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=4&t=7134907",
+          "title": "開冷氣還是好熱，第 4 頁",
+          "locator": "35 樓 91740760",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "attablet"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "購買 RD-340VJ 後認為不太吵，推薦搭配空調除濕。",
+          "specificReason": "主題是空調降溫，這則回覆沒有回報本機運轉異常。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=3&t=7117027",
+          "title": "Panasonic F-YV28NX 濕度設定模式，第 3 頁",
+          "locator": "27 樓 91564333",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "夢遠"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "看到國際牌機種的討論後，詢問是否加預算選 RD-340VJ。",
+          "specificReason": "這是下單前的比較，作者對運轉邏輯的疑慮針對另一品牌。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7085938",
+          "title": "日立冷氣凍結洗淨技術採訪",
+          "locator": "原文 AI 超變頻除濕機操作面板段落",
+          "exactModel": true,
+          "reviewedAuthors": [],
+          "independentAuthors": 0,
+          "sourceExcerpt": "採訪展示 RD-340VJ 與 RD-520VC 的功能和操作面板。",
+          "specificReason": "媒體在新品活動展示機器，沒有個人長期使用的故障反映。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7092832",
+          "title": "HITACHI 日立型號 RD-340VJ 跟 VC 的差別",
+          "locator": "主文 91237845",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "willandjason1"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "發文詢問 VJ 和 VC 兩種版本的差別，有附上商品圖。",
+          "specificReason": "文章為選購差異比較，沒有本人實際使用後提出的異常。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7071633",
+          "title": "分享新購入的清淨型除濕機 RD-520VC",
+          "locator": "2 樓 90961478",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "denolin978"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "留言提到選價格較低的 340VJ，並分享補助及退稅。",
+          "specificReason": "原文使用的是 520VC，留言未列完整型號，也沒有回報故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1736353552.A.D8B.html",
+          "title": "[挑選] 除濕機選擇（LG/日立）",
+          "locator": "主文商品二及推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "snows94520",
+            "REJOEGOOD123",
+            "sss81521"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "主文詢問 RD-340VJ 的水箱。推文有買 17L VC，另有 LG 機身聲響的反映。",
+          "specificReason": "討論重點在水箱好不好拿，聲音問題對應其他品牌，VC 也不能與 VJ 混算。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1775628991.A.AB6.html",
+          "title": "[挑選] 乾衣+廁所除濕挑選",
+          "locator": "主文商品三及推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "st9240208",
+            "sony0955",
+            "parapig"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "原文在考慮本款或更大台。兩則談到運轉聲的推文分別提到 LG 和三菱。",
+          "specificReason": "沒有使用者將這兩則噪音反映明確指向日立 17 公升高效款。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1774527532.A.5B5.html",
+          "title": "[挑選] LG/日立/國際牌 除濕機",
+          "locator": "主文商品三及 shabushabu 等推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "b0102",
+            "shabushabu",
+            "GiiBai5566",
+            "Superwoof"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "shabushabu 說持有第二和第三款且日立有高頻音。GiiBai5566 也說有高頻聲，描述包含空氣清淨功能。",
+          "specificReason": "原作者沒有試用，Superwoof 是 RD200。只將明示持有第三款者列入，未把清淨版本混入。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I5L9D",
+          "title": "日立 RD-340VJ 商品評價",
+          "locator": "共 80 則評價，第 4、5、10 頁",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "吳**",
+            "陳**",
+            "朱**",
+            "劉**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "有買家希望風扇聲音更小，另一位提到開機時有異音，持續運轉後消失。",
+          "specificReason": "帳號遮罩無法核對獨立身分；一般風聲及開機異音無法確認與持續的高頻聲相同。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1763524988.A.93B.html",
+          "title": "[挑選] 2台除濕機選擇 (18000內預算)",
+          "locator": "11 月 27 日 01:07 與 01:12 的推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "max77712000"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "雙 11 買 RD-340VJ 另配副廠濾網，對使用情況滿意。",
+          "specificReason": "變頻運作問題是作者轉述其他候選機的討論，沒有指稱自己買的 RD-340VJ 異常。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/@mr_nick/post/259978687",
+          "title": "打造清新無潮的幸福角落｜日立除濕機 HITACHI RD-340VJ",
+          "locator": "原文的水箱與遙控心得段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "mr_nick"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者分享家中以 App 遙控除濕機，以及用提把取出集水箱的經驗。",
+          "specificReason": "文中談到自己滿意的設計，未回報配對失敗或運轉異音。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome 24h"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-340VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-340VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-340VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-340VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7162366",
+          "title": "日立 RD-340VJ 除濕機 WIFI 無法配對"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=43&t=7058371",
+          "title": "日立 RD-520VC 凍結洗淨討論，第 43 頁"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=45&t=7058371",
+          "title": "日立 RD-520VC 凍結洗淨討論，第 45 頁"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=3&t=7123896",
+          "title": "勸退日立除濕機 RD340VC，第 3 頁"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7144355",
+          "title": "日立變頻除濕機 RD-380VJ 請益"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=4&t=7134907",
+          "title": "開冷氣還是好熱，第 4 頁"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=3&t=7117027",
+          "title": "Panasonic F-YV28NX 濕度設定模式，第 3 頁"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7085938",
+          "title": "日立冷氣凍結洗淨技術採訪"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7092832",
+          "title": "HITACHI 日立型號 RD-340VJ 跟 VC 的差別"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7071633",
+          "title": "分享新購入的清淨型除濕機 RD-520VC"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1736353552.A.D8B.html",
+          "title": "[挑選] 除濕機選擇（LG/日立）"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1775628991.A.AB6.html",
+          "title": "[挑選] 乾衣+廁所除濕挑選"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1774527532.A.5B5.html",
+          "title": "[挑選] LG/日立/國際牌 除濕機"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I5L9D",
+          "title": "日立 RD-340VJ 商品評價"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1763524988.A.93B.html",
+          "title": "[挑選] 2台除濕機選擇 (18000內預算)"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/@mr_nick/post/259978687",
+          "title": "打造清新無潮的幸福角落｜日立除濕機 HITACHI RD-340VJ"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-460vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-460VJ",
+      "name": "23 公升超變頻高效除濕機（隱霧鈦）",
+      "status": "completed",
+      "reviewedAt": "2026-12-21",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "RD-460VJ 未在 Mobile01、PTT、Dcard 或 Reddit 找到可核對的同型號故障原文，另檢視 PChome 的實際買家評價。",
+      "reviewerNote": "逐頁查閱 RD-460VJ 對應品號的四頁共十一則評價，沒有具名異常描述。未將 340VJ 或 380VJ 的聲音回報套用到本機。",
+      "candidateReviews": [
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I752X",
+          "title": "日立 RD-460VJ 商品評價",
+          "locator": "第 1 至 4 頁，第一頁藍姓買家",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "藍**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "藍姓買家認為可再買一台放在別的房間，其餘為星等評分。",
+          "specificReason": "這則文字是正面評價，沒有異常描述。僅有星等及遮罩帳號也無從辨識故障與作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome 24h"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-460VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-460VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD-460VJ\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-460VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I752X",
+          "title": "日立 RD-460VJ 商品評價"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-honeywell-hn16ln",
+      "category": "dehumidifier",
+      "brand": "Honeywell",
+      "model": "HN16LN",
+      "name": "23 公升智慧 UV 除濕機",
+      "status": "completed",
+      "reviewedAt": "2026-12-21",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "HN16LN 查閱 PopDaily 與 udn 女子漾兩則開箱，屬同一位作者的相同體驗，沒有獨立故障回報。",
+      "reviewerNote": "查閱 HN16LN 在 Mobile01、PTT、Dcard 和 Reddit 的型號查詢結果，並逐段比對兩篇開箱的使用心得。沒有發現相同問題達六位獨立使用者及兩站的原始證據。",
+      "candidateReviews": [
+        {
+          "platform": "PopDaily",
+          "url": "https://www.popdaily.com.tw/forum/life/1684974",
+          "title": "Karen W. 開箱 Honeywell 23L 智慧 UV 除濕機",
+          "locator": "跟著 Karen W. 品味人生，App 控制與睡眠模式兩節",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Karen W."
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者使用 HN16LN 遠端查看濕度，並說明夜間睡眠模式的低風速和熄屏功能。",
+          "specificReason": "完整型號吻合，作者提醒不同人對運轉聲的感受有別，沒有表示自己遇到故障或異音。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "udn 女子漾",
+          "url": "https://woman.udn.com/woman/story/123164/9888126",
+          "title": "23L 新一級能效 IoT 智慧 UV 除濕機開箱體驗",
+          "locator": "2026-11-19 跟著 KarenW. 品味人生，水箱與三種運轉模式段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Karen W."
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "同名作者介紹 HN16LN 的 7.1 公升水箱和 5 公尺排水管，並分享三種運作模式。",
+          "specificReason": "與 PopDaily 同作者、相同情境及文字，按同一篇體驗處理，無獨立負面案例。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PopDaily",
+        "udn 女子漾"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"HN16LN\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22HN16LN%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"HN16LN\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22HN16LN%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "PopDaily",
+          "url": "https://www.popdaily.com.tw/forum/life/1684974",
+          "title": "Karen W. 開箱 Honeywell 23L 智慧 UV 除濕機"
+        },
+        {
+          "platform": "udn 女子漾",
+          "url": "https://woman.udn.com/woman/story/123164/9888126",
+          "title": "23L 新一級能效 IoT 智慧 UV 除濕機開箱體驗"
+        }
+      ]
+    },
+    {
+      "id": "monitor-asus-pg32ucdm3",
+      "brand": "ASUS",
+      "category": "monitor",
+      "model": "PG32UCDM3",
+      "name": "ROG Swift OLED Gen3 31.5 吋 4K 240Hz QD-OLED 電競螢幕",
+      "status": "completed",
+      "reviewedAt": "2026-12-21",
+      "reviewBatch": "monitor",
+      "decision": "common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "PG32UCDM3 的到貨損傷採四位 Reddit 樓主、兩位 Newegg 評論作者及一位 ROG 社群回覆者。排除無法辨識型號的跟帖、其他世代、轉述、送修和後續使用的不同問題。",
+      "reviewerNote": "已逐一核對 PG32UCDM3 完整型號、本人購買或收貨敘述、帳號及原始連結。按商品來源、收貨情形、損傷部位與換貨處理交叉比對，未見七人間同文轉貼或重複計數。僅支持新機到貨已受損，未歸因於包材或貨運，也不推論台灣通路。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7324818",
+          "title": "PG32UCDM3 兩次面板異常與保固爭議",
+          "locator": "原作者購買及兩次送修時序",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "gibson0916"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者四月購入，曾因面板起泡送修，十一月再因鍍膜脫落與原廠產生保固爭議。",
+          "specificReason": "這是使用後的鍍膜及維修個案，沒有證據顯示到貨時已有損傷。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7212112",
+          "title": "32 吋 4K 電競螢幕選擇",
+          "locator": "主文與三樓",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "hi6677"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "發文尋求 32 吋螢幕建議，後來在標題補充已買 PG32UCDM3。",
+          "specificReason": "這是選購與購買結果，沒有提及收到的螢幕有瑕疵。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/LCD/M.1766512627.A.1AE.html",
+          "title": "[情報] ASUS ROG PG32UCDM3 Black Shield",
+          "locator": "LCD 版主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "k6991652"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "介紹新品的介面、感測器、供電和表面薄膜。",
+          "specificReason": "發文人轉述產品資訊，沒有本人收貨和開機的經驗。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/LCD/M.1779760618.A.430.html",
+          "title": "[選購] 30K 以下的 32 吋螢幕推薦",
+          "locator": "05/26 與 05/27 推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "vagary0202",
+            "utadaken"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "推文建議提高預算選本機，另有人擔心鍍膜保養，最後買了其他機種。",
+          "specificReason": "留言屬選購考量，未看到使用者在此回報新機受損。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/3c/p/262508638",
+          "title": "4K OLED 螢幕請益",
+          "locator": "主文清單第二款",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "베를린"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "原作者想換掉原有的 PG32UQ，把 PG32UCDM3 放入考慮清單。",
+          "specificReason": "使用中的機型是舊款，沒有 PG32UCDM3 買家到貨反映。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1u22uuu/after_2_months_with_the_pg32ucdm3_i_returned_it/",
+          "title": "PG32UCDM3 使用兩個月後退貨",
+          "locator": "1u22uuu 主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "ToastedBeef"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "使用者描述盯著畫面十多分鐘後感到不適，兩個月後退貨。",
+          "specificReason": "屬個人觀看感受，與打開包裝時已損傷的情況不同。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1s3ka1l/got_my_new_asus_pg32ucdm3_yall_first_power_up_sad/",
+          "title": "PG32UCDM3 初次開機異常",
+          "locator": "1s3ka1l 主文及外觀說明",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Gillersan",
+            "JONESY7MM",
+            "Bionic_Tuna"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者提到機身、邊框和外箱沒有明顯損壞，但開機時出現彩色異常後黑屏。",
+          "specificReason": "不足以確認為面板破損。跟帖的兩處裂痕及其他裂屏個案欠缺完整型號及獨立訂單證明，也不另計。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1x9mppp/dilemma_1st_oled_monitor_xg32uqwms_v_pg32ucdm3/",
+          "title": "首台 OLED 該選哪款",
+          "locator": "1x9mppp 主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "P01S0N_TURTLE"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "目前使用 LG，想在兩台華碩機種中挑一台供工作及遊戲使用。",
+          "specificReason": "本人表示資訊來自網路研究，尚未提供收到本機的親身經歷。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1tv2crt/pg32ucdm3_osd_input_bug/",
+          "title": "PG32UCDM3 選單操作異常",
+          "locator": "1tv2crt 主文與韌體回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Pickhers"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "使用者遇到像素清理提示頻繁跳出及螢幕選單按鍵異常。",
+          "specificReason": "需區分韌體、選單等操作問題，沒有說明新機到貨時有損傷。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1sgqv87/newegg_were_exasperated_about_poor_asus_packaging/",
+          "title": "Newegg 額外加強 PG32UCDM3 包裝",
+          "locator": "1sgqv87 主文及補充",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "xdsDavid",
+            "RandomOnlineSteve"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者展示收到的額外包材，另一名使用者表示包裝也有額外紙板。",
+          "specificReason": "轉述他人的破損和本人收到加強包材是兩回事，沒有明示本人收到損壞品。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1vo47uc/question_about_the_asus_pg32ucdm3/",
+          "title": "PG32UCDM3 鍍膜觀感請益",
+          "locator": "1vo47uc 主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Ownsin"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "發問者偏好亮面，詢問塗層是否會讓畫面不夠銳利。",
+          "specificReason": "屬於表面處理的購前問題，沒有本人到貨損傷回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1tgxnh1/xg32ucwmg_to_pg32ucdm3_abl/",
+          "title": "從 XG32UCWMG 換至 PG32UCDM3 的亮度疑問",
+          "locator": "1tgxnh1 主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "DMA99"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "使用者描述舊款的亮度限制問題，考慮更換第三代機型。",
+          "specificReason": "作者實際使用的是 XG32，不能把他描述的問題當成此型號的故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1t53zom/pg32ucdm3_acquired/",
+          "title": "PG32UCDM3 購入紀錄",
+          "locator": "1t53zom 主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "justacadillac"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "原作者分享已下單及預計到貨日的畫面。",
+          "specificReason": "購物訂單截圖未提供機器送達後的狀況，無法確認任何故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1v7nidk/anyone_know_why_my_pg32ucdm3_gives_me_nausea_but/",
+          "title": "PG32UCDM3 遊戲時不適",
+          "locator": "1v7nidk 主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Raidmax460"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "換了本機約一週後，有些遊戲會造成個人不適。",
+          "specificReason": "主文是個人使用感受，沒有提供新機到貨時的損傷證據。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1u88t6g/got_the_rog_swift_oled_pg34wcdn/",
+          "title": "PG34WCDN 飾條脫落",
+          "locator": "1u88t6g 主文",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "ifeeltired26"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者表示螢幕底部飾條右側脫膠，並考慮退貨。",
+          "specificReason": "這台是 PG34WCDN，不能視為 PG32UCDM3 的邊框問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1woz3ux/pg32ucdm3_getting_mixed_reviews_should_i_get/",
+          "title": "PG32UCDM3 買前評價疑問",
+          "locator": "1woz3ux 主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "JX900"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者擷取他人負面評論，詢問是否值得承擔購買風險。",
+          "specificReason": "評價截圖無法獨立判讀是否重複引用，發文人也尚未購買。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1wac2c9/black_screen_for_about_a_second_randomly_only/",
+          "title": "遊戲中短暫黑屏",
+          "locator": "1wac2c9 主文及後續回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Vinny_187"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "遊戲中短暫黑屏，採納關閉近接感測器的建議後表示當天沒再發生。",
+          "specificReason": "是運作時的畫面切換個案，沒有到貨破損的跡象。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1s8sobb/asus_rog_swift_qdoled_pg32ucdm3_in_depth_overview/",
+          "title": "PG32UCDM3 深入介紹與包裝討論",
+          "locator": "1s8sobb 包裝段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "winterbegins"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "自購後發表測試，包裝段落另引用他人所述的損傷經歷。",
+          "specificReason": "文中轉引連結未當成本人到貨損傷，留言中型號不完整者亦排除。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1wzokla/has_anyone_bought_the_rog_pg32ucdm3_from_amazon/",
+          "title": "Amazon 近期交貨情形",
+          "locator": "1wzokla 原帖更新",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Straight-Guava-9265"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者原先擔心少選額外外箱，收到後補充包裝及螢幕狀況完整。",
+          "specificReason": "發文者本人收到的商品完好，先前聽聞的案例不能再計一次。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1uswtpv/updated_from_rma_post_asus_pg32ucdm3/",
+          "title": "PG32UCDM3 送修經過",
+          "locator": "1uswtpv 主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "polkadot_turquoise"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "因壞點和無法開機送修，取回時再發現壞點，途中是否損傷有爭議。",
+          "specificReason": "維修過程和首次買新機交貨不同，保留為售後處理個案。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1sf7xy7/pg32ucdm3_availability/",
+          "title": "PG32UCDM3 通路供貨詢問",
+          "locator": "1sf7xy7 主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Accurate_Welder3794"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者想知道什麼時候能在其他通路買到這款螢幕。",
+          "specificReason": "詢問鋪貨進度，沒有第一人稱的到貨或受損經歷。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1sawe00/finally_newegg_sending_pg32ucdm3_monitor_with/",
+          "title": "Newegg 換貨另加外箱",
+          "locator": "1sawe00 主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "DenDenFam"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者分享換貨收到額外紙箱包裝的螢幕，未描述第一台換貨原因。",
+          "specificReason": "換機與包裝變動無法直接證明第一台到貨時已受損。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome 24h",
+          "url": "https://24h.pchome.com.tw/prod/DSABKB-A900KQGBH",
+          "title": "PG32UCDM3 台灣商品評價",
+          "locator": "2026-12-19 魏姓買家",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "魏**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "買家對這台螢幕畫質持正面評價，未提及到貨問題。",
+          "specificReason": "唯一一則文字屬好評，未將海外損傷經驗推論為此台灣通路的問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/LCD/M.1771219009.A.7A0.html",
+          "title": "[選購] 32吋4K XG32UCG、XG32UCWG、XG32UCWMG",
+          "locator": "2 月 18 日 12:29 的推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "DKEE"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "已購 PG32UCDM3，原有 32 吋 IPS 螢幕準備改作副螢幕。",
+          "specificReason": "本款只在推文作購買選擇，並無開箱受損情形。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1787035446.A.1FF.html",
+          "title": "[菜單] 叫AI組的桌機",
+          "locator": "原文 MONITOR 欄",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "CoreDown"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "配備清單的螢幕欄列華碩 ROG SWIFT PG32UCDM3。",
+          "specificReason": "這是桌機選配清單，沒有該螢幕的收貨或使用經驗。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "ROG Forum",
+        "Newegg",
+        "PChome 24h"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PG32UCDM3\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22PG32UCDM3%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PG32UCDM3\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22PG32UCDM3%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"PG32UCDM3\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22PG32UCDM3%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"PG32UCDM3\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22PG32UCDM3%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PG32UCDM3\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PG32UCDM3%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PG32UCDM3\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PG32UCDM3%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"PG32UCDM3\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22PG32UCDM3%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"PG32UCDM3\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22PG32UCDM3%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "title": "PG32UCDM3 在 Newegg 購買，開箱即損傷",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1ssa3yx/pg32ucdm3_newegg_damaged_out_of_box/"
+        },
+        {
+          "platform": "Reddit",
+          "title": "PG32UCDM3 到貨時畫面右下受損",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1s9gm07/asus_pg32ucdm3_doa_terrible_qc/"
+        },
+        {
+          "platform": "Reddit",
+          "title": "PG32UCDM3 網購受損，改至實體店驗機",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1s8ztix/asus_rog_pg32ucdm3_another_damaged_product/"
+        },
+        {
+          "platform": "Reddit",
+          "title": "PG32UCDM3 新機白底畫面發現面板損傷",
+          "url": "https://www.reddit.com/r/OLED_Gaming/comments/1vjgbri/finally_got_my_pg32ucdm3_but/"
+        },
+        {
+          "platform": "Newegg",
+          "title": "Nick A. 的 PG32UCDM3 到貨裂屏評價",
+          "url": "https://www.newegg.com/d/profile/reviews/emhwOFBHbXE3V1hGTzJ0aEkwRE8weW5OL2JMNEk5K0c%3D"
+        },
+        {
+          "platform": "Newegg",
+          "title": "Jonathan Y. 的 PG32UCDM3 到貨兩處裂痕評價",
+          "url": "https://www.newegg.com/d/profile/reviews/WU41N1NSRmRPN0xBR3hySEg0TXRVT2IvYTJveU80OUY%3D"
+        },
+        {
+          "platform": "ROG Forum",
+          "title": "ROG 原廠社群的 PG32UCDM3 首台受損及換貨回覆",
+          "url": "https://rog-forum.asus.com/t5/gaming-monitors/pg32ucdm3-led-standby-update-firmware-horror-no-driver/m-p/1147447/highlight/true"
+        }
+      ]
+    },
+    {
+      "id": "robot-ecovacs-deebot-t90s-pro",
+      "brand": "Ecovacs",
+      "category": "robot",
+      "model": "DEEBOT T90S PRO",
+      "name": "ECOVACS DEEBOT T90S PRO 增壓熱水滾筒掃拖機器人",
+      "status": "completed",
+      "reviewedAt": "2026-12-21",
+      "reviewBatch": "robot",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "DEEBOT T90S PRO 在 PChome有兩則文字提及邊角漏掃，僅顯示遮罩姓氏。Yahoo 唯一一則評價未述故障。Reddit 的漏掃案例明指 T90 Pro Omni，另款 T90s Pro Omni 的使用者僅提偶爾碰門擋。",
+      "reviewerNote": "DEEBOT T90S PRO 逐頁讀取 PChome 7 頁、Yahoo 原商品評價及 Reddit 原討論。邊角清掃不足的兩則留言皆在同一賣場，無法核實獨立身分，且沒有另一網站提供相同型號及相同問題的可辨識回報。",
+      "candidateReviews": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBL0L-A900KGO90",
+          "title": "ECOVACS 科沃斯 DEEBOT T90S PRO 大吸力增壓熱水滾筒洗地掃拖機器人(滾筒活洗全球超過280萬台銷售) - PChome 24h購物",
+          "locator": "商品評價最相關排序第 2 頁 2026/12/09 及第 7 頁 2026/12/21",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "陳**",
+            "黃**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "陳姓買家指出方形障礙物的轉角會漏掃，黃姓買家提及邊角清掃不完整及未清掃就宣告結束。",
+          "specificReason": "共 19 則，兩則邊角漏掃回饋的作者均為遮罩顯示，且僅單站。其餘留言未見同樣經驗，星等不計入。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12299526",
+          "title": "【ECOVACS 科沃斯】DEEBOT T90S PRO 大吸力增壓熱水滾筒洗地掃拖機器人/掃地機器人│贈系列耗材配件包 | 掃地機 | Yahoo購物中心",
+          "locator": "商品評價 2026/11/12",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "kenny"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "僅見一則簡短好評，沒有描述使用問題。",
+          "specificReason": "kenny 只有簡短的正面評語，未反映邊角漏掃或其他具體異常，故不列入作者數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "momo購物網",
+          "url": "https://www.momoshop.com.tw/product/15653504",
+          "title": "ECOVACS DEEBOT T90S PRO 滾筒掃拖機器人（15653504）",
+          "locator": "品號、規格及保固區",
+          "exactModel": true,
+          "reviewedAuthors": [],
+          "independentAuthors": 0,
+          "sourceExcerpt": "公開原頁可讀到產品規格及一年保固，未取得可逐人核對的評價文字。",
+          "specificReason": "瀏覽器重查遭 403，不能把商品標題的好評推薦或賣場摘要算成買家經驗。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ecovacs/comments/1ydzxjb/ecovacs_t90_pro_omni_obstacle_avoidance_is/",
+          "title": "Ecovacs T90 Pro Omni obstacle avoidance is terrible",
+          "locator": "主文及 PrimeSupreme 的回覆",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "JO23X",
+            "PrimeSupreme"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "主文談 T90 Pro Omni 啟用避障後漏掃。回覆自述用 T90s Pro Omni，偶爾會碰彈簧門擋。",
+          "specificReason": "主文的 T90 缺少 S，回覆未確認是台灣 T90S PRO，碰到門擋也與邊角漏掃不同。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ecovacs/comments/1ynkdpb/terrible_cleaning_2_months_in/",
+          "title": "Terrible cleaning 2 months in",
+          "locator": "dont-get 主文首段",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "dont-get"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "原作者重建地圖後仍有整塊區域漏掃。",
+          "specificReason": "主文明寫 DEEBOT T90 Pro Omni，排除與 T90S PRO 混算。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-21",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome",
+        "Yahoo購物中心",
+        "momo購物網"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DEEBOT T90S PRO\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22DEEBOT%20T90S%20PRO%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DEEBOT T90S PRO\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DEEBOT%20T90S%20PRO%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBL0L-A900KGO90",
+          "title": "ECOVACS 科沃斯 DEEBOT T90S PRO 大吸力增壓熱水滾筒洗地掃拖機器人(滾筒活洗全球超過280萬台銷售) - PChome 24h購物"
+        },
+        {
+          "platform": "Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12299526",
+          "title": "【ECOVACS 科沃斯】DEEBOT T90S PRO 大吸力增壓熱水滾筒洗地掃拖機器人/掃地機器人│贈系列耗材配件包 | 掃地機 | Yahoo購物中心"
+        },
+        {
+          "platform": "momo購物網",
+          "url": "https://www.momoshop.com.tw/product/15653504",
+          "title": "ECOVACS DEEBOT T90S PRO 滾筒掃拖機器人（15653504）"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ecovacs/comments/1ydzxjb/ecovacs_t90_pro_omni_obstacle_avoidance_is/",
+          "title": "Ecovacs T90 Pro Omni obstacle avoidance is terrible"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ecovacs/comments/1ynkdpb/terrible_cleaning_2_months_in/",
+          "title": "Terrible cleaning 2 months in"
         }
       ]
     }

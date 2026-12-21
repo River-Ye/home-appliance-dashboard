@@ -901,8 +901,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6888,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
+      "converted": 6890,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -983,8 +983,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5795,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
+      "converted": 5797,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1103,7 +1103,7 @@
       "currency": "USD",
       "amount": 109,
       "converted": 3610,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1588,8 +1588,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4702,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
+      "converted": 4704,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1694,8 +1694,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10167,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
+      "converted": 10169,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1792,13 +1792,13 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-20 查核時有短期折扣，活動期限為 2026-12-20T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-21 Yahoo購物中心同RT-BE82U公開價NT$4,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900IV4B6/000001_1783556530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心｜同型號新品",
     "specs": [
       "Wi-Fi 7",
       "BE6500 雙頻",
@@ -2570,13 +2570,13 @@
       "currency": "TWD",
       "amount": 1990,
       "converted": 1990,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-20 查核時有短期折扣，活動期限為 2026-12-20T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Yahoo購物中心同BE5公開價NT$1,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJDA900JJ4D4/000001_1765268990.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11911072",
-    "buyLabel": "Yahoo 自營｜BE5（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo 自營｜BE5",
     "specs": [
       "Wi-Fi 7",
       "BE5100 雙頻",
@@ -2867,7 +2867,7 @@
       "currency": "TWD",
       "amount": 10990,
       "converted": 10990,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFE5A900JUA8C/000001_1774227439.jpg",
@@ -3925,13 +3925,13 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-20 查核時有短期折扣，活動期限為 2026-12-20T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Yahoo購物中心同QHora-301W公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAG6JA900AUW3D/000001_1626400932.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11779542",
-    "buyLabel": "Yahoo 自營｜QHora-301W（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo 自營｜QHora-301W",
     "specs": [
       "Wi-Fi 6",
       "AX3600 雙頻",
@@ -4808,13 +4808,13 @@
       "currency": "TWD",
       "amount": 27990,
       "converted": 27990,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-20 查核時有短期折扣，活動期限為 2026-12-20T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-21 Yahoo購物中心同ROG Rapture GT-BE19000AI公開價NT$27,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/FF5DB299-9708-4259-ABF9-167FDC7166BD",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
-    "buyLabel": "Yahoo購物中心｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心｜同型號新品",
     "specs": [
       "Wi-Fi 7 / BE19000 三頻（2.4GHz 1376Mbps＋5GHz 5764Mbps＋6GHz 11529Mbps）",
       "運算：2.6GHz 四核心主處理器、4GB RAM／32GB Flash；獨立 AI 核心另有 4GB RAM／32GB Flash",
@@ -5564,8 +5564,8 @@
       "amount": 4999,
       "converted": 4999,
       "basis": "retailer_current",
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-20 查核時有短期折扣，活動期限為 2026-12-20T08:00:59+08:00。未採計即將到期的折扣。保留先前參考價，實際售價及交期請向通路確認。"
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Yahoo購物中心同M95公開價NT$4,999，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -5573,7 +5573,7 @@
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/0ABC7069C0-SP-22643432.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/D-Link%E5%8F%8B%E8%A8%8A-M95-BE9500-Wi-Fi-7-MESH%E7%84%A1%E7%B7%9A%E8%B7%AF%E7%94%B1%E5%99%A8-12093613.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心",
     "specs": [
       "Wi-Fi 7：BE9500三頻2.4/5/6GHz，支援320MHz與MLO",
       "Mesh：支援AQUILA PRO AI Mesh，另購相容設備可擴充；相容範圍依官方清單",

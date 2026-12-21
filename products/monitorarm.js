@@ -2159,14 +2159,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11933,
+      "converted": 11935,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-19 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-20 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2430,13 +2430,13 @@
       "currency": "TWD",
       "amount": 5990,
       "converted": 5990,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原購買頁回傳 HTTP 500，無法核實同版本價格及庫存。 保留先前參考價 TWD 5,990，購前請先確認供貨與實際金額。"
+      "note": "全聯全電商 AAS01R 單支 NT$5,990，廠商宅配，未另計個人優惠。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/BB9364DD-2E84-41A8-B533-24BEFCE681DC",
-    "buyUrl": "https://www.sinya.com.tw/prod/226165",
-    "buyLabel": "欣亞（當日價格／供貨待確認）",
+    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/750114",
+    "buyLabel": "全聯全電商",
     "installation": {
       "status": "not_stated",
       "note": "售價為支架本體與原廠夾桌／穿桌配件，不含到府安裝；安裝前需核對 VESA、桌板厚度與螢幕不含腳架重量。"
@@ -2463,7 +2463,7 @@
     "recommendation": "品牌 49 吋支架補強：購買前逐一核對 VESA、桌板厚度與螢幕實際不含腳架重量；曲面螢幕要以 10.5kg 上限判斷，重型大螢幕應改選更高承重款並由兩人安裝。",
     "score": 86,
     "voltage": "非電器；市電不適用，台灣通路",
-    "warranty": "欣亞 exact-model 商品頁標示兩年保固；ASUS 台灣官方頁未公開本型號保固年限",
+    "warranty": "全聯賣場的保固年限請先向供應商確認。欣亞同型號標示兩年，未確認全聯適用相同條件。",
     "tags": [
       "懸臂支架",
       "49吋",

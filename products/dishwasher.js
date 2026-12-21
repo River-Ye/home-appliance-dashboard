@@ -1207,17 +1207,17 @@
     "category": "dishwasher",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 34278,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Fisher & Paykel DD60SHI9: 樂天市場 - 得意專業家電音響 得意專業家電音響 【領券折200】【得意】Fisher & Paykel 菲雪品克 DD60SHI9 單層 設計師款 嵌門板 抽屜式 洗碗機(7人份) 型號/規格不相符；LBJ Fisher & Paykel DD60SHI9: 樂天市場 - 新竹簡單生活館 新竹簡單生活館 【Fisher&Paykel 菲雪品克】單抽屜不含門板洗碗機 DD60SHI9 電洽0968-894194 型號/規格不相符；LBJ Fisher & Paykel DD60SHI9: 蝦皮商城 - 新竹簡單生活館 【菲雪品克】單層設計師款抽屜式洗碗機 DD60SHI9 (無門片/110V) Fisher&Paykel 型號/規格不相符。"
+      "converted": 34278,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1153149619&cgp=39400",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Fisher & Paykel DD60SHI9 單層抽屜式洗碗機",
+      "evidenceSnippet": "Yahoo 購物中心 Fisher & Paykel DD60SHI9 單層抽屜式洗碗機（品號 10283973）。LBJ 價格歷史顯示，2026-12-10 的最低價為 NT$34,278。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "只取含標準安裝且不含門板的單層機，門板與追加施工另外計價。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

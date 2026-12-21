@@ -412,15 +412,15 @@
     "name": "S7 輕奢款 WASHLET 溫水洗淨便座",
     "price": {
       "currency": "TWD",
-      "amount": 22911,
-      "converted": 22911,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "amount": 23900,
+      "converted": 23900,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 PChome 同TCF47160GTW S7公開價NT$23,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JNQF2/000001_1783412715.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JNQF2",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "WASHLET",
       "電解除菌水",
@@ -708,15 +708,15 @@
     "name": "S2 標準款除菌溫水洗淨便座",
     "price": {
       "currency": "TWD",
-      "amount": 11300,
-      "converted": 11300,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。",
+      "amount": 11900,
+      "converted": 11900,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 PChome 同TCF33161GTW S2公開價NT$11,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JW0LW/000001_1775705407.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JW0LW",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "電解除菌水",
       "智慧洗淨",
@@ -809,13 +809,13 @@
       "currency": "TWD",
       "amount": 34900,
       "converted": 34900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 PChome 同TCF47360GTW S7公開價NT$34,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6IA900JEKAD/000001_1783410655.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6I-A900JEKAD",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "WASHLET",
       "噴嘴自潔",
@@ -1208,8 +1208,8 @@
       "currency": "TWD",
       "amount": 13900,
       "converted": 13900,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-20 賣場標示預購，預計出貨日 2027/01/14 至 2027/01/18。保留先前參考價，實際售價及交期請向通路確認。"
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-21 賣場標示預購，預計出貨日 2027/01/15 至 2027/01/19。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JEEZE/000001_1776140283.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JEEZE",
@@ -1536,17 +1536,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 9111,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ HEGLL HE-0535: Momo富邦購物 【HEGLL 恒潔】遙控型微電腦免治馬桶蓋(HE-0535 不含安裝) 型號/規格不相符；LBJ HEGLL HE-0535: PCHome購物 【HEGLL 恒潔】遙控型微電腦免治馬桶蓋(HE-0535 不含安裝) 型號/規格不相符；BigGo DMAL6W-A900IZ8TM: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DMAL6W-A900IZ8TM/product?p=1。"
+      "converted": 9111,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1239841695&cgp=9111",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 HEGLL HE-0535 遙控型微電腦免治馬桶蓋",
+      "evidenceSnippet": "momo 購物網 HEGLL HE-0535 遙控型微電腦免治馬桶蓋（品號 13685639）。LBJ 價格歷史顯示，2026-10-01 的最低價為 NT$9,111。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "僅採 HE-0535 遙控型、不含安裝的完整座蓋。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。採 momo 同品號價格歷史，未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1731,17 +1731,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 14712,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ HEGLL HE-0625: Momo富邦購物 【HEGLL 恒潔】按鍵型微電腦免治馬桶蓋(HE-0625 不含安裝) 型號/規格不相符；LBJ HEGLL HE-0625: PCHome購物 【HEGLL 恒潔】按鍵型微電腦免治馬桶蓋(HE-0625 不含安裝) 型號/規格不相符；BigGo DMAL6W-A900IZ94O: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DMAL6W-A900IZ94O/product?p=1。"
+      "converted": 14712,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1239841701&cgp=14712",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 HEGLL HE-0625 按鍵型微電腦免治馬桶蓋",
+      "evidenceSnippet": "momo 購物網 HEGLL HE-0625 按鍵型微電腦免治馬桶蓋（品號 13685636）。LBJ 價格歷史顯示，2026-10-01 的最低價為 NT$14,712。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "僅採按鍵款且不含安裝，排除遙控型。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。採 momo 同品號價格歷史，未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1828,17 +1828,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 16092,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ HEGLL HE-0635: Momo富邦購物 【HEGLL 恒潔】遙控型微電腦免治馬桶蓋(HE-0635 不含安裝) 型號/規格不相符；LBJ HEGLL HE-0635: PCHome購物 【HEGLL 恒潔】遙控型微電腦免治馬桶蓋(HE-0635 不含安裝) 型號/規格不相符；BigGo DMAL6W-A900IZ8YL: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DMAL6W-A900IZ8YL/product?p=1。"
+      "converted": 16092,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1239841693&cgp=16092",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 HEGLL HE-0635 遙控型微電腦免治馬桶蓋",
+      "evidenceSnippet": "momo 購物網 HEGLL HE-0635 遙控型微電腦免治馬桶蓋（品號 13685637）。LBJ 價格歷史顯示，2026-10-01 的最低價為 NT$16,092。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "僅採 HE-0635 遙控型、不含安裝的整機，排除不同系列座蓋。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。採 momo 同品號價格歷史，未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1891,8 +1891,8 @@
     "price": {
       "currency": "USD",
       "amount": 479.99,
-      "converted": 15895,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
+      "converted": 15899,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Swash CL1700 同規格原購買頁公開價 USD 479.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1931,14 +1931,14 @@
       "status": "found",
       "amount": 383.99,
       "currency": "USD",
-      "converted": 12716,
+      "converted": 12719,
       "sourceUrl": "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/",
       "sourceTitle": "Brondell US：Swash CL1700 Advanced Bidet Seat",
       "evidenceSnippet": "Brondell US 官方 exact-model 頁於 2026-08-28 顯示 Swash CL1700 sale price US$383.99。",
       "sourceKind": "official_sale",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-19 USD/TWD 匯率換算。"
+      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-20 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",

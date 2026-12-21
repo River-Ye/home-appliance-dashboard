@@ -1,7 +1,7 @@
 const reportLedger = require("../product_issue_report_evidence.json");
 const { canonicalWebsite, normalize } = require("./product-issue-validation");
 
-const CHECKED_AT = "2026-12-20";
+const CHECKED_AT = "2026-12-21";
 const DEFAULT_EVIDENCE_CHECKED_AT = "2026-08-29";
 const REVIEW_DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -12,6 +12,79 @@ function isValidReviewDate(value) {
 }
 
 const verifiedRows = [
+{
+  "id": "monitor-asus-pg32ucdm3",
+  "checkedAt": "2026-12-21",
+  "summary": "7 位海外買家在 Reddit、Newegg 與 ROG 原廠社群反映 PG32UCDM3 新機到貨時已受損。",
+  "title": "海外新機到貨時已受損",
+  "detail": "有買家收到時即發現裂痕，也有人開機或切到白色背景才發現面板損傷。有換貨後正常的案例。無法據此判斷損傷發生在哪個環節，也無法推估台灣通路發生率。建議保留外箱並記錄拆箱和首次開機情況。",
+  "reportCount": 7,
+  "sources": [
+    {
+      "platform": "Reddit",
+      "title": "PG32UCDM3 在 Newegg 購買，開箱即損傷",
+      "url": "https://www.reddit.com/r/OLED_Gaming/comments/1ssa3yx/pg32ucdm3_newegg_damaged_out_of_box/",
+      "authors": [
+        "Sayadabadass"
+      ],
+      "evidenceSnippet": "新買的 PG32UCDM3 開箱已損壞，作者補充外層紙箱只在單邊有氣泡紙。"
+    },
+    {
+      "platform": "Reddit",
+      "title": "PG32UCDM3 到貨時畫面右下受損",
+      "url": "https://www.reddit.com/r/OLED_Gaming/comments/1s9gm07/asus_pg32ucdm3_doa_terrible_qc/",
+      "authors": [
+        "Rude-Employee7251"
+      ],
+      "evidenceSnippet": "當天收到的 PG32UCDM3 在螢幕右下角有異常，打算申請換貨，回想交貨時紙箱有破洞。"
+    },
+    {
+      "platform": "Reddit",
+      "title": "PG32UCDM3 網購受損，改至實體店驗機",
+      "url": "https://www.reddit.com/r/OLED_Gaming/comments/1s8ztix/asus_rog_pg32ucdm3_another_damaged_product/",
+      "authors": [
+        "siouxsian"
+      ],
+      "evidenceSnippet": "Newegg 送來的 PG32UCDM3 已受損，作者決定退款，另到 Micro Center 店內開箱的新機正常。"
+    },
+    {
+      "platform": "Reddit",
+      "title": "PG32UCDM3 新機白底畫面發現面板損傷",
+      "url": "https://www.reddit.com/r/OLED_Gaming/comments/1vjgbri/finally_got_my_pg32ucdm3_but/",
+      "authors": [
+        "gvamp"
+      ],
+      "evidenceSnippet": "向 Amazon 訂購的 PG32UCDM3 到貨當天設定軟體，切至白色背景才注意到面板有損傷，當時通路沒有可換庫存。"
+    },
+    {
+      "platform": "Newegg",
+      "title": "Nick A. 的 PG32UCDM3 到貨裂屏評價",
+      "url": "https://www.newegg.com/d/profile/reviews/emhwOFBHbXE3V1hGTzJ0aEkwRE8weW5OL2JMNEk5K0c%3D",
+      "authors": [
+        "Nick A."
+      ],
+      "evidenceSnippet": "作者表示收到時就有裂痕，根本沒機會試用，已退回並等待換貨。"
+    },
+    {
+      "platform": "Newegg",
+      "title": "Jonathan Y. 的 PG32UCDM3 到貨兩處裂痕評價",
+      "url": "https://www.newegg.com/d/profile/reviews/WU41N1NSRmRPN0xBR3hySEg0TXRVT2IvYTJveU80OUY%3D",
+      "authors": [
+        "Jonathan Y."
+      ],
+      "evidenceSnippet": "本人收到的螢幕裂了兩處，無法開機，外箱角落也有明顯破損，已申請換貨。"
+    },
+    {
+      "platform": "ROG Forum",
+      "title": "ROG 原廠社群的 PG32UCDM3 首台受損及換貨回覆",
+      "url": "https://rog-forum.asus.com/t5/gaming-monitors/pg32ucdm3-led-standby-update-firmware-horror-no-driver/m-p/1147447/highlight/true",
+      "authors": [
+        "solariandrea"
+      ],
+      "evidenceSnippet": "收下第二台 PG32UCDM3 時，描述第一台送來就壞了，換到的第二台完整。"
+    }
+  ]
+},
 {
   "id": "monitor-asus-xg32uqwms",
   "checkedAt": "2026-11-04",

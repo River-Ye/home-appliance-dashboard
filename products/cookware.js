@@ -15,19 +15,19 @@
     "image": "https://cs-a.ecimg.tw/items/DEES01A900ILXUX/000001_1779237227.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 799,
-      "converted": 799,
-      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "amount": 899,
+      "converted": 899,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "全聯全電商 G1671924 單鍋售價，不含玻璃蓋。未計入全支付回饋。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DEES01-A900ILXUX",
+    "buyLabel": "全聯全電商",
+    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/246184",
     "specs": [
-      "鍋具：Tefal法國特福 Daisy系列28CM不沾小炒鍋(適用電磁爐)",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "鍋具：Tefal 特福 Daisy 系列 28 公分不沾小炒鍋（G1671924）",
+      "適用 IH 電磁爐",
+      "單鍋，不含玻璃蓋"
     ],
     "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
     "pros": [
@@ -43,7 +43,7 @@
     "bestFor": "想一次比較日常不沾鍋、湯鍋、不鏽鋼鍋與鑄鐵鍋的家庭。",
     "recommendation": "本類 Top Pick：價格漂亮、品牌售後成熟，28cm IH 不沾小炒鍋最適合多數家庭日常煎炒。",
     "voltage": "無電壓需求；IH/電磁爐相容性依商品頁與鍋底標示",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示",
+    "warranty": "全聯全電商未明列保固年限，購前請向供應商確認。",
     "score": 94,
     "budget": "value",
     "tags": [
@@ -58,16 +58,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 699,
+      "amount": 799,
       "currency": "TWD",
-      "converted": 699,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1246188884&cgp=899",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【Tefal 特福】Daisy系列28CM不沾鍋平底鍋(IH爐可用鍋/電磁爐適用)",
-      "evidenceSnippet": "LBJ 比價撿便宜同一商品 pid=1246188884 的公開價格曲線明列「Tefal 特福 Daisy 系列 28CM IH 不沾平底鍋」於 2026-07-18 降至 NT$699，2026-07-19 已回到 NT$899。",
+      "converted": 799,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DEES01-A900ILXUX",
+      "sourceTitle": "Lowcast｜PChome 特福 Daisy 28 公分 IH 不沾小炒鍋",
+      "evidenceSnippet": "PChome 品號 DEES01-A900ILXUX 的 91 天紀錄自 2026-09-22 至 12-21 均為 NT$799，商品名稱為 Daisy 系列 28 公分電磁爐適用小炒鍋。",
       "sourceKind": "price_history",
       "confidence": "high",
-      "checkedAt": "2026-07-19",
-      "note": "採用 LBJ 比價撿便宜可公開重現的同一商品價格曲線；同型號／尺寸／IH 規格，並排除會員個人化折扣、信用卡回饋、點數、二手、福利、展示、拆封與整新品。"
+      "checkedAt": "2026-12-21",
+      "note": "剔除原 NT$699 的同系列平底鍋。採小炒鍋單鍋的價格歷史，排除含蓋組，原刊登目前缺貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -232,8 +232,7 @@
     "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWMW-A900JMZB6",
     "specs": [
-      "鍋具：膳魔師新一代厚鑄耐摩不沾鍋單柄深煎鍋30cm(KFH-030D-R)",
-      "新一代厚鑄耐摩不沾鍋單柄深煎鍋30cm(KFM-030D-R)",
+      "鍋具：膳魔師新一代厚鑄耐摩不沾鍋單柄深煎鍋 30 公分（KFM-030D-R）",
       "尺寸與材質依商品頁標示",
       "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
@@ -749,10 +748,9 @@
     "buyLabel": "Yahoo購物中心｜同型號新品",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Staub-%E5%9C%93%E5%BD%A2%E7%90%BA%E7%91%AF%E9%91%84%E9%90%B5%E9%8D%8B-26cm-5-2L-%E7%9F%B3-7909398.html",
     "specs": [
-      "鍋具：Staub 圓形鑄鐵鍋 26cm 全色系 湯鍋 燉鍋 法國製 (電磁爐 IH爐可用)",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "鍋具：Staub 圓形琺瑯鑄鐵鍋 26 公分，石墨灰",
+      "容量：5.2 公升",
+      "法國製，適用 IH 電磁爐"
     ],
     "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
     "pros": [
@@ -768,7 +766,7 @@
     "bestFor": "想一次比較日常不沾鍋、湯鍋、不鏽鋼鍋與鑄鐵鍋的家庭。",
     "recommendation": "鍋具第 8 推薦：Staub 圓形鑄鐵鍋 26cm 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
     "voltage": "無電壓需求；IH/電磁爐相容性依商品頁與鍋底標示",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示",
+    "warranty": "依 Yahoo 購物中心及品牌供應商頁面標示，購前請確認保固範圍。",
     "score": 87,
     "budget": "premium",
     "tags": [
@@ -782,16 +780,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 5582,
+      "amount": 8730,
       "currency": "TWD",
-      "converted": 5582,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1256591263&cgp=8120",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【STAUB】圓形琺瑯鑄鐵鍋淺鍋26cm-亞麻色/3.8L(德國雙人牌集團官方直營)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【STAUB】圓形琺瑯鑄鐵鍋淺鍋26cm-亞麻色/3.8L(德國雙人牌集團官方直營)」最低價為 NT$5,582，最低點日期 2026-06-18。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "converted": 8730,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Staub-%E5%9C%93%E5%BD%A2%E7%90%BA%E7%91%AF%E9%91%84%E9%90%B5%E9%8D%8B-26cm-5-2L-%E7%9F%B3-7909398.html",
+      "sourceTitle": "Yahoo 購物中心｜Staub 26 公分 5.2L 石墨灰圓形鑄鐵鍋",
+      "evidenceSnippet": "Yahoo 商品 7909398 於 2026-07-11 的同頁查核紀錄為 NT$8,730。重查網址與標題為 26 公分、5.2 公升石墨灰款，原價紀錄保存在版本 b1c64c73。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "剔除原 NT$5,582 的亞麻色 3.8 公升淺鍋。採同一 Yahoo 賣場的既有公開查價紀錄，歷史售價已無法由今日頁面直接重現。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -844,7 +842,7 @@
       "currency": "TWD",
       "amount": 1980,
       "converted": 1980,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "channel": "tw",
@@ -1047,11 +1045,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEDG3BA900GQDVZ/000001_1776769920.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 990,
-      "converted": 990,
+      "amount": 1099,
+      "converted": 1099,
       "basis": "retailer_current",
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 Yahoo購物中心同饗樂系列不沾鍋具4件組公開價NT$990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。"
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Yahoo購物中心同饗樂系列不沾鍋具4件組公開價NT$1,099，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -1662,7 +1660,7 @@
       "currency": "TWD",
       "amount": 6864,
       "converted": 6864,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900JMZA5/000001_1768290148.jpg",
@@ -1855,10 +1853,10 @@
     "name": "醇火系列不沾炒鍋",
     "price": {
       "currency": "TWD",
-      "amount": 1599,
-      "converted": 1599,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 PChome 同Espresso 34cm公開價NT$1,599，未另扣個人券、點數與信用卡回饋。",
+      "amount": 1439,
+      "converted": 1439,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 PChome 同Espresso 34cm公開價NT$1,439，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEES01A900IQ6X3/000001_1764832269.jpg",
@@ -2050,10 +2048,10 @@
     "name": "窒化鐵製炒鍋 30公分",
     "price": {
       "currency": "TWD",
-      "amount": 2289,
-      "converted": 2289,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Costco好市多同Nitriding Iron Wok 30 cm公開單品價NT$2,289（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "amount": 1789,
+      "converted": 1789,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Costco好市多同Nitriding Iron Wok 30 cm公開單品價NT$1,789（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h44/hef/114625982267422.jpg",

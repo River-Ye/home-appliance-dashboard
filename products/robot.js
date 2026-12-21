@@ -598,8 +598,8 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-20 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-21 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JRDAS/000001_1771917633.jpg",
@@ -1381,8 +1381,8 @@
     "price": {
       "currency": "EUR",
       "amount": 949,
-      "converted": 33602,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
+      "converted": 33598,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
       "note": "2026-12-13 德國官網已選黑色標準基站套裝，公開價 949 歐元，可加入購物車。未選配件組合。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1479,8 +1479,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18270,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-19 匯率換算",
+      "converted": 18274,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
@@ -2644,8 +2644,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18213,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-19 匯率換算",
+      "converted": 18218,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2842,8 +2842,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13246,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-19 匯率換算",
+      "converted": 13249,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
@@ -3724,17 +3724,17 @@
     ],
     "releaseDate": "2026-03",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 13111,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-24",
-      "note": "已查伊萊克斯官方 exact-model 現價 NT$21,900、PChome 24h exact-model 現價 NT$16,900，以及嘖嘖 2026-03-05 至 2026-06-08 的 NT$16,900 預購回饋；嘖嘖方案包含 EFR81223＋ERK7 耗材組，商品內容不同，未找到單機同條件的可重現歷史價格時間軸，故不推定史低。"
+      "converted": 13111,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1287025767&cgp=13111",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Electrolux EFR81223 安心管家 800 掃拖機器人",
+      "evidenceSnippet": "momo 購物網 Electrolux EFR81223 安心管家 800 掃拖機器人（品號 15368617）。LBJ 價格歷史顯示，2026-10-22 的最低價為 NT$13,111。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "僅採 momo 單機與原配基座，排除另附 ERK7 耗材的募資方案。Lowcast 同品號於 2026-11-24 也有相同低點。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。採 momo 同品號價格歷史，未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -5480,6 +5480,132 @@
     "全能基站",
     "台灣公司貨"
   ]
+},
+{
+  "id": "robot-ecovacs-deebot-t90s-pro",
+  "brand": "Ecovacs",
+  "category": "robot",
+  "model": "DEEBOT T90S PRO",
+  "name": "ECOVACS DEEBOT T90S PRO 增壓熱水滾筒掃拖機器人",
+  "rank": 57,
+  "budget": "premium",
+  "releaseDate": "找不到",
+  "score": 90,
+  "installation": {
+    "status": "not_stated",
+    "note": "商城未列到府安裝，需備插座、預留基站前方回充與上方取放水箱的空間。售價未列自動上下水配件或施工。"
+  },
+  "specs": [
+    "型式：台灣 DEEBOT T90S PRO 掃拖主機與自清潔基站",
+    "原廠標示 40,000 Pa 吸力、16 L/s 風量，支援氮化鎵快充",
+    "32 路增壓熱水滾筒拖地，基站支援 100°C 蒸洗滾筒",
+    "基站可用 63°C 同步烘乾滾筒與塵盒",
+    "主機高 9.5 cm，原廠回站圖標示基座寬 33.8 cm、深 45.9 cm、整組高 50 cm，須另留活動空間",
+    "台灣通路整組標示 110V，未另列基站型號與頻率。未核實台灣版主機額定輸入。"
+  ],
+  "description": "T90S PRO 採用增壓熱水滾筒，適合需要經常拖洗的硬地板。回站時可蒸洗滾筒並烘乾塵盒，100°C 是基站蒸洗規格，地面實際接觸溫度未標示。",
+  "pros": [
+    "32 路供水配合滾筒拖地",
+    "回站可同步烘乾滾筒與塵盒",
+    "台灣官方商城有售，主機享一年原廠保固"
+  ],
+  "cons": [
+    "仍須補水、倒污水與清理基站",
+    "櫃體需另留取水箱與回充空間",
+    "台灣通路未列基站額定頻率"
+  ],
+  "bestFor": "以硬地板為主、常需清理餐桌周邊髒污，又想減少手洗拖布次數的家庭。",
+  "recommendation": "先量家具底部淨高及回充路線，再評估是否需要滾筒蒸洗與快充。若希望自動補排水，請另確認對應版本及施工費。",
+  "voltage": "台灣通路整組標示 110V，未另列基站型號與頻率。未核實台灣版主機額定輸入。",
+  "warranty": "台灣通路列主機原廠保固 1 年。原廠保固期內提供台灣本島免費到府收送，耗材與非聯強貨除外，基站保固範圍請購前確認。",
+  "tags": [
+    "台灣公司貨",
+    "熱水滾筒",
+    "基站蒸洗",
+    "同步烘乾",
+    "氮化鎵快充"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 20999,
+    "converted": 20999,
+    "basis": "retailer_current",
+    "confidence": "2026-12-21 核對 ECOVACS 台灣商城商品主區及可購狀態",
+    "note": "2026-12-21 ECOVACS 台灣商城公開促銷價，未扣新會員折價。"
+  },
+  "image": "https://storetw.ecovacs.com/cdn/shop/files/T90S_-01.jpg?v=1789527886&width=1200",
+  "buyUrl": "https://storetw.ecovacs.com/zh-tw/products/t90s-pro",
+  "buyLabel": "ECOVACS 台灣官方商城",
+  "historicalLow": {
+    "status": "found",
+    "amount": 18478,
+    "currency": "TWD",
+    "converted": 18478,
+    "sourceUrl": "https://price.shhwa.cc/product/momo/15653504",
+    "sourceTitle": "Lowcast｜momo 15653504 ECOVACS DEEBOT T90S PRO 滾筒掃拖機器人",
+    "evidenceSnippet": "momo 新品 15653504 為 4 萬 Pa 的 T90S PRO。近 90 天有 85 天紀錄，最低 18,478 元，最高 19,999 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-21",
+    "note": "採同款台灣新品公開售價紀錄。PChome 同款近 90 天最低 18,479 元，未計會員折扣、信用卡回饋或福利品。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-21",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"DEEBOT T90S PRO\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22DEEBOT%20T90S%20PRO%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"DEEBOT T90S PRO\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DEEBOT%20T90S%20PRO%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"DEEBOT T90S PRO\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DEEBOT%20T90S%20PRO%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
 }
 ]);
 })();

@@ -223,10 +223,10 @@
     "name": "BRAVIA 7 65 型 Mini LED 4K Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 54055,
-      "converted": 54055,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 Yahoo購物中心同Y-65XR70公開價NT$54,055，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T06:59:59+08:00。",
+      "amount": 56899,
+      "converted": 56899,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Yahoo購物中心同Y-65XR70公開價NT$56,899，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADFNA900K7VQ8/000001_1784011502.jpg",
@@ -328,15 +328,15 @@
     "name": "65 型 OLED evo C6 4K 智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 74900,
-      "converted": 74900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 69700,
+      "converted": 69700,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 74,900，購前請先確認供貨與實際金額。"
+      "note": "PChome 單件折扣價 NT$69,700，活動至 2026-12-31 23:59:59，未扣回饋點數或贈品。"
     },
     "image": "https://i6.momoshop.com.tw/1781278602/goodsimg/TP000/9148/0000/554/TP00091480000554_L.webp",
-    "buyUrl": "https://www.lg.com/tw/tv-soundbars/oled-evo/oled65c6pta/",
-    "buyLabel": "LG 台灣官方（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPADZ5-A900K7T81",
+    "buyLabel": "PChome 24h",
     "specs": [
       "尺寸：不含底座 寬 144.1 x 深 4.51 x 高 82.6 cm；含底座 寬 144.1 x 深 23 x 高 88 cm",
       "重量：不含底座 16.6 kg；含底座 18.4 kg",
@@ -417,6 +417,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含配送與基本安裝，壁掛、特殊樓層和偏遠區域的費用請先向賣場確認。"
     }
   },
   {
@@ -1257,11 +1261,11 @@
     "name": "65 型 4K SQD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 54141,
-      "converted": 54141,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 56990,
+      "converted": 56990,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 Yahoo購物中心同65C8L公開價NT$54,141，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
+      "note": "2026-12-21 Yahoo購物中心同65C8L公開價NT$56,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K2L4V/000001_1784823240.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12177125",
@@ -1358,10 +1362,10 @@
     "name": "65 型 4K QD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 29441,
-      "converted": 29441,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 Yahoo購物中心同65A400M公開價NT$29,441，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
+      "amount": 30990,
+      "converted": 30990,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Yahoo購物中心同65A400M公開價NT$30,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K39X4/000001_1781238906.jpg",
@@ -2076,15 +2080,15 @@
     "name": "65型 4K QLED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 21500,
-      "converted": 21500,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-20 賣場標示預購，預計出貨日 2026/12/23 至 2026/12/28。保留先前參考價，實際售價及交期請向通路確認。",
+      "amount": 19442,
+      "converted": 19442,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 自營 TL65QU1TRE 公開單件價 NT$19,442，未計入贈品、個人優惠或信用卡回饋。活動至 2026-12-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD0WA900I9LNS/000001_1769648262.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900IFXK7",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11481685",
+    "buyLabel": "Yahoo 自營（無安裝）",
     "specs": [
       "尺寸：不含底座 寬 144.53 x 深 9.17 x 高 83.19 cm；含底座 寬 144.53 x 深 30.09 x 高 89.47 cm",
       "重量：查不到",
@@ -2167,7 +2171,7 @@
     },
     "installation": {
       "status": "excluded",
-      "note": "原頁標示不含安裝及一樓簽收。"
+      "note": "僅含運送，不含安裝或樓層搬運，偏遠地區請先確認配送範圍。"
     }
   },
   {
@@ -3551,9 +3555,9 @@
       "currency": "TWD",
       "amount": 38900,
       "converted": 38900,
-      "confidence": "2026-12-06 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-06 PChome 同QA65QN80HAXXZW公開價NT$38,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-21 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "installation": {
       "status": "included_basic",
@@ -3561,7 +3565,7 @@
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/qa65qn80haxxzw/gallery/tw-qled-tv-qa65qn80haxxzw-----neo-qled-qn--h--k-samsung-vision-ai--------------titanium-black-552632420?$1164_776_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K4NKW",
-    "buyLabel": "PChome exact-model 新品含基本安裝",
+    "buyLabel": "PChome exact-model 新品含基本安裝（當日價格／供貨待確認）",
     "specs": [
       "65 吋 Neo QLED Mini LED；4K 解析度、最高 144Hz",
       "HDMI 4 組皆支援 4K 144Hz；含 eARC、USB-A 2 組",
@@ -4536,19 +4540,19 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 47999,
-    "converted": 47999,
+    "amount": 65900,
+    "converted": 65900,
     "basis": "retailer_current",
-    "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+    "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+    "note": "Yahoo 自營 75Z770ST 公開單件價 NT$65,900，未計入贈品、個人優惠或信用卡回饋。含桌上型基本安裝，憑發票原廠保固三年。"
   },
   "installation": {
     "status": "included_basic",
-    "note": "含桌上基本定位、接電/功能測試；壁掛架及壁掛施工、偏遠地區、特殊樓層搬運等須依通路報價，不視為全包。"
+    "note": "含桌上型基本安裝。壁掛、特殊樓層和偏遠地區的費用需另行確認。"
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/hcb/h76/504582057230366.jpg",
-  "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TOSHIBA-75-inch-4K-165Hz-QD-Mini-LED-VIDAA-Smart-Monitor-75Z770ST/p/162406",
-  "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12284663",
+  "buyLabel": "Yahoo 購物中心（自營）",
   "specs": [
     "尺寸：不含底座 寬 166.8 x 深 7.4 x 高 97.4 cm；含底座 寬 166.8 x 深 35.9 x 高 100.4 cm",
     "重量：不含底座 29.5 kg；含底座 31 kg",
@@ -4921,11 +4925,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 40841,
-    "converted": 40841,
+    "amount": 42990,
+    "converted": 42990,
     "basis": "retailer_current",
-    "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-    "note": "Yahoo 購物中心自營 65C7L 單件 NT$40,841。含桌上型安裝，壁掛及特殊施工費用另詢。活動至2026-12-21T06:59:59+08:00。未扣個人券、點數及信用卡回饋。"
+    "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-21 Yahoo購物中心同65C7L公開價NT$42,990，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",

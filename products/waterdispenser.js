@@ -233,11 +233,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMAW25A900G453U/000001_1781668075.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 8333,
-      "converted": 8333,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 8590,
+      "converted": 8590,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 Yahoo購物中心同PURVIVE-H300NXT公開價NT$8,333，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
+      "note": "2026-12-21 Yahoo購物中心同PURVIVE-H300NXT公開價NT$8,590，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -552,11 +552,11 @@
     "image": "https://cs-a.ecimg.tw/items/QFAX6BA9009Y2C3/000001_1760596937.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 17550,
-      "converted": 17550,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 19500,
+      "converted": 19500,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同Slim 3公開價NT$17,550，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
+      "note": "2026-12-21 PChome 同Slim 3公開價NT$19,500，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -862,10 +862,10 @@
     "image": "https://cs-a.ecimg.tw/items/DMCI01A900JV0NP/000001_1774843160.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 16020,
-      "converted": 16020,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 PChome 同mypure GR1000公開價NT$16,020，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
+      "amount": 17800,
+      "converted": 17800,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 PChome 同mypure GR1000公開價NT$17,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -966,11 +966,11 @@
     "image": "https://cs-a.ecimg.tw/items/QFAX6BA9009Y2E9/000001_1760596811.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 24120,
-      "converted": 24120,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 26800,
+      "converted": 26800,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同Slim RO DF公開價NT$24,120，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
+      "note": "2026-12-21 PChome 同Slim RO DF公開價NT$26,800，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1379,10 +1379,10 @@
     "image": "https://cs-a.ecimg.tw/items/DMBM2HA900GH7MW/000001_1770018742.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 25020,
-      "converted": 25020,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 PChome 同P0563公開價NT$25,020，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
+      "amount": 27800,
+      "converted": 27800,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 PChome 同P0563公開價NT$27,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1593,10 +1593,10 @@
     "name": "櫥下型雙溫 UV 觸控飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 30600,
-      "converted": 30600,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 PChome 同EVB-298-E公開價NT$30,600，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
+      "amount": 34000,
+      "converted": 34000,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 PChome 同EVB-298-E公開價NT$34,000，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1FA900GSOLN/000001_1698896380.jpg",
@@ -1891,10 +1891,10 @@
     "name": "廚下 RO 雙溫觸控飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 33129,
-      "converted": 33129,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 PChome 同P0531公開價NT$33,129，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
+      "amount": 36810,
+      "converted": 36810,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 PChome 同P0531公開價NT$36,810，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMCI0OA900JT66N/000001_1773306819.png",
@@ -2086,10 +2086,10 @@
     "name": "廚下型飲用水加熱器",
     "price": {
       "currency": "TWD",
-      "amount": 21855,
-      "converted": 21855,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 Yahoo購物中心同DWH30A公開價NT$21,855，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
+      "amount": 23500,
+      "converted": 23500,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Yahoo購物中心同DWH30A公開價NT$23,500，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAWB8A900BVEOG/000001_1760685693.jpg",
@@ -2185,8 +2185,8 @@
     "price": {
       "currency": "USD",
       "amount": 314.99,
-      "converted": 10431,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-19 匯率換算",
+      "converted": 10434,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Circle Reverse Osmosis 同規格原購買頁公開價 USD 314.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2224,14 +2224,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9603,
+      "converted": 9606,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-19 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-20 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2584,10 +2584,10 @@
     "name": "極熱 廚下五段溫控瞬熱飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 25920,
-      "converted": 25920,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 PChome 同USB10B公開價NT$25,920，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
+      "amount": 28800,
+      "converted": 28800,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 PChome 同USB10B公開價NT$28,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAWHTA900JVB6I/000001_1775031754.jpg",
@@ -3312,10 +3312,10 @@
     "name": "櫥下 RO 瞬熱雙溫飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 35820,
-      "converted": 35820,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 PChome 同AVE-T2800公開價NT$35,820，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。",
+      "amount": 39800,
+      "converted": 39800,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 PChome 同AVE-T2800公開價NT$39,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://www.clwater.com.tw/uploads/product/202603/202603041250139f66.png",
@@ -3954,11 +3954,11 @@
     "name": "冰冷熱三溫櫥下飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 35340,
-      "converted": 35340,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 37200,
+      "converted": 37200,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同RWP-H300公開價NT$35,340，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
+      "note": "2026-12-21 PChome 同RWP-H300公開價NT$37,200，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAW2CA900BV90K/000001_1700085707.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAW2C-A900BV90K",
@@ -4566,11 +4566,11 @@
   "name": "櫻花P0533 廚下RO雙溫淨熱飲",
   "price": {
     "currency": "TWD",
-    "amount": 35706,
-    "converted": 35706,
+    "amount": 36810,
+    "converted": 36810,
     "basis": "retailer_current",
-    "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-19 Yahoo購物中心同P0533公開價NT$35,706，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
+    "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-21 Yahoo購物中心同P0533公開價NT$36,810，未另扣個人券、點數與信用卡回饋。"
   },
   "image": "https://buy.sakura.com.tw/media/16920/P0533+黑龍頭.png",
   "buyUrl": "https://tw.buy.yahoo.com/gdsale/SAKURA-櫻花-新品上市-AI機型-全台安裝-廚下雙溫RO淨熱飲機淨水器P0531升級版-P05-12223771.html",
@@ -4762,11 +4762,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 16929,
-    "converted": 16929,
+    "amount": 18810,
+    "converted": 18810,
     "basis": "retailer_current",
-    "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-19 PChome 同P0265公開價NT$16,929，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
+    "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-21 PChome 同P0265公開價NT$18,810，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4864,11 +4864,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 19359,
-    "converted": 19359,
+    "amount": 21510,
+    "converted": 21510,
     "basis": "retailer_current",
-    "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-19 PChome 同P0266公開價NT$19,359，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:59:59+08:00。"
+    "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-21 PChome 同P0266公開價NT$21,510，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",

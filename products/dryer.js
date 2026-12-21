@@ -222,21 +222,22 @@
     "image": "https://img.yec.tw/cl/api/res/1.2/iFm9i1b_52efUsXGHSir.Q--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/dcbb/item/p0214264894319-item-d588xf4x1000x1000-m.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 21900,
-      "converted": 21900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 21,900，購前請先確認供貨與實際金額。"
+      "amount": 21800,
+      "converted": 21800,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 自營 8TWGD5010PW 公開單件價 NT$21,800，未計入贈品、個人優惠或信用卡回饋。此連結為天然瓦斯版，桶裝瓦斯需另選對應賣場。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "momo購物（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0003952/goodsDetail/TP00039520000382",
+    "buyLabel": "Yahoo 自營（天然瓦斯）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12210752",
     "specs": [
       "烘衣機：Whirlpool惠而浦 12公斤 快烘瓦斯型乾衣機 8TWGD5010PW 含基本安裝",
       "容量：12kg",
       "尺寸：寬 73.7 x 深 72.1 x 高 102.9 cm",
       "乾衣方式：瓦斯",
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
-      "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
+      "此連結為天然瓦斯版，桶裝瓦斯需另選對應賣場。"
     ],
     "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
     "pros": [
@@ -252,7 +253,7 @@
     "bestFor": "希望縮短曬衣等待時間，或沒有陽台、常洗寢具與大量衣物的家庭。",
     "recommendation": "烘衣機第 3 推薦：Whirlpool 8TWGD5010PW 以容量、乾衣方式、價格與售後服務綜合評估，適合依空間與管線條件比較。",
     "voltage": "電壓依機型不同，瓦斯/電熱/熱泵需分開確認；需注意排風、排水、疊放與專用迴路",
-    "warranty": "依可信通路與品牌/供應商頁面標示；安裝、瓦斯管線、疊放架與搬運費依通路方案",
+    "warranty": "原廠保固 1 年，另購配件與施工請確認服務範圍。",
     "score": 94,
     "budget": "mid",
     "tags": [
@@ -313,6 +314,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝，瓦斯管線、排風、疊放與特殊搬運須另行確認及報價。"
     }
   },
   {
@@ -368,17 +373,17 @@
     "category": "dryer",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 19982,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Whirlpool 8TWGD5050PW: 誠品線上 惠而浦【8TWGD5050PW】12公斤快烘瓦斯型乾衣機(含標準安裝) 型號/規格不相符；LBJ Whirlpool 8TWGD5050PW: HOTAI購 【HOTAI購】【Whirlpool惠而浦】Essential Dry 12公斤 快烘瓦斯型乾衣機 8TWGD5050PW 型號/規格不相符；LBJ Whirlpool 8TWGD5050PW: Yahoo購物中心 Whirlpool惠而浦 12公斤 美國原裝瓦斯型滾筒乾衣機 8TWGD5050PW-天然瓦斯 型號/規格不相符。"
+      "converted": 19982,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1221350243&cgp=20599",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Whirlpool 8TWGD5050PW 12 公斤天然瓦斯乾衣機",
+      "evidenceSnippet": "Yahoo 購物中心 Whirlpool 8TWGD5050PW 12 公斤天然瓦斯乾衣機（品號 11069807）。LBJ 價格歷史顯示，2026-08-01 的最低價為 NT$19,982。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "採目前購買連結同品號的天然氣版，排除桶裝瓦斯及洗烘組合。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -433,22 +438,22 @@
     "image": "https://img.yec.tw/cl/api/res/1.2/PzojK6OzaumcZWkHDQO.hg--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/5c46/item/p0214264895249-item-61b0xf4x1000x1000-m.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 38800,
-      "converted": 38800,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 39400,
+      "converted": 39400,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 38,800，購前請先確認供貨與實際金額。"
+      "note": "Yahoo 自營 8TWGD8620HW 公開單件價 NT$39,400，未計入贈品、個人優惠或信用卡回饋。此連結為天然瓦斯版，桶裝瓦斯需另選對應賣場。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0001568/goodsDetail/TP00015680001715",
+    "buyLabel": "Yahoo 自營（天然瓦斯）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9161296",
     "specs": [
       "烘衣機：Whirlpool惠而浦 16公斤 快烘瓦斯型滾筒乾衣機 8TWGD8620HW 含基本安裝",
       "容量：16kg",
       "尺寸：寬 68.6 x 深 78.7 x 高 96.8 cm",
       "乾衣方式：瓦斯",
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
-      "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
+      "此連結為天然瓦斯版，桶裝瓦斯需另選對應賣場。"
     ],
     "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
     "pros": [
@@ -464,7 +469,7 @@
     "bestFor": "希望縮短曬衣等待時間，或沒有陽台、常洗寢具與大量衣物的家庭。",
     "recommendation": "烘衣機第 5 推薦：Whirlpool 8TWGD8620HW 以容量、乾衣方式、價格與售後服務綜合評估，適合依空間與管線條件比較。",
     "voltage": "電壓依機型不同，瓦斯/電熱/熱泵需分開確認；需注意排風、排水、疊放與專用迴路",
-    "warranty": "依可信通路與品牌/供應商頁面標示；安裝、瓦斯管線、疊放架與搬運費依通路方案",
+    "warranty": "原廠保固 1 年，另購配件與施工請確認服務範圍。",
     "score": 92,
     "budget": "mid",
     "tags": [
@@ -525,6 +530,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝，瓦斯管線、排風、疊放與特殊搬運須另行確認及報價。"
     }
   },
   {
@@ -1889,10 +1898,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/04F73DE2ED-SP-21351939.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 35055,
-      "converted": 35055,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 Yahoo購物中心同DV10DB7440GB/DV10DB7440GW公開價NT$35,055，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。",
+      "amount": 36900,
+      "converted": 36900,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Yahoo購物中心同DV10DB7440GB/DV10DB7440GW公開價NT$36,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1993,10 +2002,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/254DF81A1E-SP-20893325.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 45908,
-      "converted": 45908,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 Yahoo購物中心同WQB245A0TC公開價NT$45,908，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:32:59+08:00。",
+      "amount": 49900,
+      "converted": 49900,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 Yahoo購物中心同WQB245A0TC公開價NT$49,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2351,17 +2360,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 34191,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查台灣林內官方、PChome 與 exact-model 價格搜尋；論壇中的推估價與含不同安裝範圍報價不可直接比較，故不推定史低。"
+      "converted": 34191,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1237321125&cgp=39300",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 林內 RDT-90-TR-W 9 公斤天然瓦斯乾衣機",
+      "evidenceSnippet": "Yahoo 購物中心 林內 RDT-90-TR-W 9 公斤天然瓦斯乾衣機（品號 9878579）。LBJ 價格歷史顯示，2026-12-11 的最低價為 NT$34,191。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "只取 NG1 天然氣版含安裝的商品金額，餐券不折價。排除 LPG 版與其他施工費。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2831,11 +2840,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 24900,
-      "converted": 24900,
+      "amount": 27900,
+      "converted": 27900,
       "basis": "retailer_current",
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 PChome 同KD-FKH10DT公開價NT$24,900，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-21 PChome 同KD-FKH10DT公開價NT$27,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",

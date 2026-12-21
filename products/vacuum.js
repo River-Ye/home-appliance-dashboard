@@ -412,13 +412,13 @@
       "currency": "TWD",
       "amount": 22900,
       "converted": 22900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 22,900，購前請先確認供貨與實際金額。"
+      "note": "Yahoo 自營 V12s Detect Slim Submarine 公開單件價 NT$22,900，未計入贈品、個人優惠或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBF05A900GCL8W/000001_1780460543.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=11408347",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12162271",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "乾吸 + 濕拖",
       "Submarine 洗地頭",
@@ -1146,17 +1146,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 6111,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-04",
-      "note": "已獨立查 BigGo、FindPrice、LBJ 的 A7-LITEMOP exact-model 比價與歷史入口；momo6111是目前單件限時折後價，不據此推定史低。BigGo另列酷澎6011但未回到原頁確認是否會員／新客、SKU與可購，不採用；比價的配件、A7-LITE、拍賣混選與組合包排除。LBJ正文只有查看歷史價格按鈕，未取得有日期的歷史價點；既有generic型號6111/6966記錄不承接。"
+      "converted": 6111,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1265574756&cgp=6112",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 LG A7-LITEMOP 雲朵白乾吸濕拖無線吸塵器",
+      "evidenceSnippet": "momo 購物網 LG A7-LITEMOP 雲朵白乾吸濕拖無線吸塵器（品號 9861645）。LBJ 價格歷史顯示，2026-10-22 的最低價為 NT$6,111。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "同一 momo 品號，Lowcast 於 2026-11-22 也有同額紀錄。排除沒有濕拖頭的 A7-LITE。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。採 momo 同品號價格歷史，未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1324,17 +1324,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2511,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：BigGo DSBE1A-A900J8H81: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DSBE1A-A900J8H81/product?p=1；BigGo Plus Minus Zero XJC-Y011: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/Plus%20Minus%20Zero%20XJC-Y011/product?p=1。"
+      "converted": 2511,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1265953165&cgp=3280",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 正負零 XJC-Y011 無線吸塵器",
+      "evidenceSnippet": "momo 購物網 正負零 XJC-Y011 無線吸塵器（品號 14743780）。LBJ 價格歷史顯示，2026-12-12 的最低價為 NT$2,511。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "採 momo 官方直營單機，不計備用電池與替換濾網。Lowcast 亦記錄同品號當日價格。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。採 momo 同品號價格歷史，未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1911,17 +1911,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 10769,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Panasonic MC-SBR70: 樂天市場 - Panasonic授權台北中山佳麗寶電器 Panasonic授權台北中山佳麗寶電器 【Panasonic】極淨光吸塵器 (MC-SBR70) 型號/規格不相符；LBJ Panasonic MC-SBR70: 樂天市場 - Panasonic授權新店達澄電器行 Panasonic授權新店達澄電器行 【Panasonic】極淨光吸塵器 (MC-SBR70) 型號/規格不相符；LBJ Panasonic MC-SBR70: 樂天市場 - Panasonic授權高雄梓官協福電器 Panasonic授權高雄梓官協福電器 【Panasonic】極淨光吸塵器 (MC-SBR70) 型號/規格不相符。"
+      "converted": 10769,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1295402828&cgp=11054",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Panasonic MC-SBR70-K 極淨光吸塵器",
+      "evidenceSnippet": "momo 購物網 Panasonic MC-SBR70-K 極淨光吸塵器（品號 15318467）。LBJ 價格歷史顯示，2026-12-13 的最低價為 NT$10,769。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "比對 Yahoo 與 momo 同為黑色雙電池版本，排除配件。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。採 momo 同品號價格歷史，未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1973,11 +1973,11 @@
     "name": "無線吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 8888,
-      "converted": 8888,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "amount": 9900,
+      "converted": 9900,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-20 PChome WQ71-2BSWF 單件公開價 NT$8,888，未扣個人折價券或信用卡回饋。"
+      "note": "2026-12-21 PChome 同WQ71-2BSWF公開價NT$9,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h52/h5d/351316137377822.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH01-A900I8NBF",
@@ -2267,8 +2267,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26492,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-19 匯率換算",
+      "converted": 26499,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2309,14 +2309,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22518,
+      "converted": 22524,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-19 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-20 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2915,17 +2915,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 10119,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-29",
-      "note": "已查 Xiaomi 台灣 F302HW 官方規格頁、momo 官方旗艦館同名現售頁、LBJ exact-model 查詢、FindPrice 與 Yahoo 購物；只能以官方型號頁與同名通路頁交叉確認 NT$11,499 當期公開價，沒有具日期且可重現的可信新品歷史曲線。momo 先前標示的 2026-08-26 是預計出貨日，不是價格最低點日期，現價不得推定為史低。"
+      "converted": 10119,
+      "sourceUrl": "https://price.shhwa.cc/product/momo/15540464",
+      "sourceTitle": "Lowcast 價格歷史｜momo 小米官方旗艦館 米家無線洗地機 5 Pro（F302HW）",
+      "evidenceSnippet": "momo 品號 15540464 的米家無線洗地機 5 Pro，Lowcast 66 天價格紀錄最低為 NT$10,119，2026-12-13 當日最低價與收盤價皆為此金額。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "小米台灣規格頁列主機型號 F302HW，與官方旗艦館 5 Pro 的 160°C 蒸氣、26,000 Pa 吸力版本相符。僅採同品號新品價格紀錄，未回溯確認當日庫存，未扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3380,17 +3380,17 @@
     "recommendation": "作為輕量乾式清掃的補充比較；保留較低價的XJC-Y011，按整機重量、強力檔續航與集塵容量選擇，不以日系品牌或外觀代替吸力與地毯實測。",
     "releaseDate": "2023",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 4512,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-30",
-      "note": "已人工查BigGo、FindPrice的XJC-G040比價與可信新品原頁；比價頁混有濾網、電池與私人拍賣，未取得可追溯時間的同款可信新品價格歷史。momo4831是本日10/16–10/31公開單件價，只作現價；PChome直營4941已售完，官方5490補貨中；PTT2000二手及4000私人贈品轉售均排除。不用現價或搜尋摘要製造史低。"
+      "converted": 4512,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1265876192&cgp=5490",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 正負零 XJC-G040 無線吸塵器",
+      "evidenceSnippet": "momo 購物網 正負零 XJC-G040 無線吸塵器（品號 14743779）。LBJ 價格歷史顯示，2025-12-13 的最低價為 NT$4,512。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "採台灣官方直營單機，不計私人轉售與單獨電池。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。採 momo 同品號價格歷史，未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

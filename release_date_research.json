@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-20T00:00:00+08:00",
-    "total": 1326,
-    "researchedThisRun": 3,
-    "found": 389,
-    "missing": 937,
+    "checkedAt": "2026-12-21T00:00:00+08:00",
+    "total": 1331,
+    "researchedThisRun": 5,
+    "found": 390,
+    "missing": 941,
     "byConfidence": {
       "official": 193,
-      "not_found": 934,
+      "not_found": 938,
       "retailer_explicit": 27,
-      "credible_article": 56,
+      "credible_article": 57,
       "high": 89,
       "medium": 24,
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-20 僅新增 HITACHI RD-380VJ、HITACHI RD-520VJ、ASUS PG32UCWM 的獨立逐型號研究；既有1323筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-21 僅新增 HITACHI RD-340VJ、HITACHI RD-460VJ、Honeywell HN16LN、ASUS PG32UCDM3、Ecovacs DEEBOT T90S PRO 的獨立逐型號研究；既有1326筆證據、決策與實際查核日期原樣保留，保留原有398筆逐人回報，新增7筆 PG32UCDM3 海外到貨損傷的一手紀錄。"
   },
   "results": [
     {
@@ -41105,6 +41105,195 @@
           "outcome": "核對面板、連接埠、供電、尺寸、淨重與保固。"
         }
       ]
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-340vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-340VJ",
+      "name": "17 公升超變頻高效除濕機（隱霧鈦）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.costco.com.tw/medias/sys_master/images/he1/hff/348635889860638.pdf#page=22",
+      "sourceTitle": "日立變頻除濕機使用說明書｜規格表（好市多提供）",
+      "evidenceSnippet": "規格表列出 RD-340VJ 額定每日 17 公升，未標示台灣首賣日。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "未找到台灣原廠或可信媒體明列 RD-340VJ 上市日期的資料。說明書、認證與賣場評價時間均不作上市依據。",
+      "auditQueries": [
+        "\"RD-340VJ\" 日立 除濕機 上市 台灣 發表 2024",
+        "\"RD-340VJ\" \"RD-460VJ\" 日立 新推出 台灣 年 變頻 除濕機 -site:facebook.com"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.hitachiaircon.com/tw/ranges/dehumidifier",
+          "title": "台灣日立除濕機系列",
+          "outcome": "原廠頁面未顯示可讀內容，無法確認發售日期。"
+        },
+        {
+          "url": "https://www.costco.com.tw/medias/sys_master/images/he1/hff/348635889860638.pdf#page=22",
+          "title": "日立變頻除濕機使用說明書",
+          "outcome": "確認 VJ 款型號、除濕能力、電力、機身尺寸及重量，未記載發售日。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBQ01-A900J3VDT",
+          "title": "PChome 日立 RD-340VJ 詳細規格",
+          "outcome": "核對台灣版 17 公升機型、電力與三年保固，沒有明確首賣日期。"
+        }
+      ],
+      "query": "\"RD-340VJ\" 日立 除濕機 上市 台灣 發表 2024",
+      "checkedAt": "2026-12-21",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dehumidifier-hitachi-rd-460vj",
+      "brand": "HITACHI",
+      "category": "dehumidifier",
+      "model": "RD-460VJ",
+      "name": "23 公升超變頻高效除濕機（隱霧鈦）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.costco.com.tw/medias/sys_master/images/he1/hff/348635889860638.pdf#page=22",
+      "sourceTitle": "日立變頻除濕機使用說明書｜規格表（好市多提供）",
+      "evidenceSnippet": "規格表列出 RD-460VJ 額定每日 23 公升，未標示台灣首賣日。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "未找到台灣原廠或可信媒體明列 RD-460VJ 上市日期的資料。說明書、認證與賣場評價時間均不作上市依據。",
+      "auditQueries": [
+        "\"RD-460VJ\" 日立 除濕機 上市 台灣 發表 2024",
+        "\"RD-340VJ\" \"RD-460VJ\" 日立 新推出 台灣 年 變頻 除濕機 -site:facebook.com"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.hitachiaircon.com/tw/ranges/dehumidifier",
+          "title": "台灣日立除濕機系列",
+          "outcome": "原廠頁面未顯示可讀內容，無法確認發售日期。"
+        },
+        {
+          "url": "https://www.costco.com.tw/medias/sys_master/images/he1/hff/348635889860638.pdf#page=22",
+          "title": "日立變頻除濕機使用說明書",
+          "outcome": "確認 VJ 款型號、除濕能力、電力、機身尺寸及重量，未記載發售日。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBQ01-A900IJ3WR",
+          "title": "PChome 日立 RD-460VJ 詳細規格",
+          "outcome": "核對台灣版 23 公升機型、電力與三年保固，沒有明確首賣日期。"
+        }
+      ],
+      "query": "\"RD-460VJ\" 日立 除濕機 上市 台灣 發表 2024",
+      "checkedAt": "2026-12-21",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dehumidifier-honeywell-hn16ln",
+      "category": "dehumidifier",
+      "brand": "Honeywell",
+      "model": "HN16LN",
+      "name": "23 公升智慧 UV 除濕機",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.trusting.com.tw/products/dehumidifiers-honeywell-hn16ln",
+      "sourceTitle": "台灣總代理創興實業｜Honeywell HN16LN 智慧 UV 除濕機",
+      "evidenceSnippet": "產品規格列出 HN16LN 的 23 公升除濕能力、110V／60Hz 和 325W。總代理未寫明上市日期。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "東森將本機列為 2026 全新機種，未說明發售日，未採用型號年份、使用心得日期及通路收錄日期推定上市日。",
+      "query": "\"HN16LN\" 上市 台灣 創興 首賣 Honeywell 發表",
+      "auditQueries": [
+        "\"HN16LN\" 上市 台灣 創興 首賣 Honeywell 發表",
+        "site:trusting.com.tw \"HN16LN\" 發表 上市"
+      ],
+      "checkedAt": "2026-12-21",
+      "auditDisposition": "newly_researched",
+      "checkedSources": [
+        {
+          "url": "https://www.trusting.com.tw/products/dehumidifiers-honeywell-hn16ln",
+          "title": "【Honeywell】23L新一級能效 IoT智慧UV除濕機(HN16LN)｜29坪適用 創興實業-美國GE奇異台灣總代理",
+          "outcome": "台灣版規格、電壓、尺寸和保固，無上市日。"
+        },
+        {
+          "url": "https://www.etmall.com.tw/i/8034974",
+          "title": "Honeywell 23公升 智慧UV除濕機 HN16LN|更多品牌|ETMall東森購物網",
+          "outcome": "列 2026 全新機種，沒有標示台灣正式上市日。"
+        }
+      ]
+    },
+    {
+      "id": "monitor-asus-pg32ucdm3",
+      "brand": "ASUS",
+      "category": "monitor",
+      "model": "PG32UCDM3",
+      "name": "ROG Swift OLED Gen3 31.5 吋 4K 240Hz QD-OLED 電競螢幕",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026",
+      "sourceUrl": "https://tftcentral.co.uk/reviews/asus-rog-swift-pg32ucdm3",
+      "sourceTitle": "TFTCentral｜Asus ROG Swift PG32UCDM3 Review",
+      "evidenceSnippet": "三代機型對照表列明 PG32UCDM3 的 Year released 為 H1 2026。原價屋也確認第三代已在台灣上市，未採用文章日期推定日、月。",
+      "confidence": "credible_article",
+      "sourceKind": "credible_launch_article",
+      "query": "\"PG32UCDM3\" released in launch date ASUS QD OLED released in March 2026",
+      "auditQueries": [
+        "\"PG32UCDM3\" 上市 台灣 華碩 發售日期",
+        "site:rog.asus.com/tw \"PG32UCDM3\" 上市 ASUS"
+      ],
+      "checkedAt": "2026-12-21",
+      "auditDisposition": "newly_researched",
+      "checkedSources": [
+        {
+          "url": "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm-gen3-pg32ucdm3/spec/",
+          "title": "ROG 台灣 PG32UCDM3 規格",
+          "outcome": "確認完整機型、電力、淨重、保固與介面。"
+        },
+        {
+          "url": "https://tftcentral.co.uk/reviews/asus-rog-swift-pg32ucdm3",
+          "title": "TFTCentral 機型比較",
+          "outcome": "上市時間為 2026 年上半年，只登錄年。"
+        },
+        {
+          "url": "https://www.coolpc.tw/tw/shop/monitor/asus-rog-swift-pg34wcdn-pg32ucdm3/",
+          "title": "原價屋台灣上市優惠",
+          "outcome": "確認台灣上市，沒有明定台灣首賣日。"
+        }
+      ]
+    },
+    {
+      "id": "robot-ecovacs-deebot-t90s-pro",
+      "brand": "Ecovacs",
+      "category": "robot",
+      "model": "DEEBOT T90S PRO",
+      "name": "ECOVACS DEEBOT T90S PRO 增壓熱水滾筒掃拖機器人",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://storetw.ecovacs.com/zh-tw/products/t90s-pro",
+      "sourceTitle": "DEEBOT T90S PRO 大吸力增壓熱水滾筒洗地掃拖機器人(滾筒活洗全球超過280萬台銷售) – ECOVACS台灣官方商城",
+      "evidenceSnippet": "台灣商城可核對 DEEBOT T90S PRO 型號、吸力與售價，未明載台灣上市日。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "未查到原廠或可信媒體明載台灣上市時間，影片發布日、通路促銷及首則買家評價日期均未採用。",
+      "auditQueries": [
+        "\"DEEBOT T90S PRO\" 上市 發售 台灣 科沃斯",
+        "site:ecovacs.com \"DEEBOT T90S PRO\" 台灣 正式上市"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://storetw.ecovacs.com/zh-tw/products/t90s-pro",
+          "title": "DEEBOT T90S PRO 大吸力增壓熱水滾筒洗地掃拖機器人(滾筒活洗全球超過280萬台銷售) – ECOVACS台灣官方商城",
+          "outcome": "官方商城有可購狀態及機型功能，未明示台灣首賣日。"
+        },
+        {
+          "url": "https://www.sanjing3c.com.tw/prod-TT90SPRO.html",
+          "title": "【ECOVACS】DEEBOT T90S PRO 滾筒掃拖機器人 - 三井3C購物網 - 行動版 -",
+          "outcome": "核實型號、基站自清潔與一年保固，未列上市日。"
+        },
+        {
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12299526",
+          "title": "【ECOVACS 科沃斯】DEEBOT T90S PRO 大吸力增壓熱水滾筒洗地掃拖機器人/掃地機器人│贈系列耗材配件包 | 掃地機 | Yahoo購物中心",
+          "outcome": "列出充電站、110V 與主機一年原廠保固，沒有明示上市日。"
+        }
+      ],
+      "query": "\"DEEBOT T90S PRO\" 上市 發售 台灣 科沃斯",
+      "checkedAt": "2026-12-21",
+      "auditDisposition": "newly_researched"
     }
   ]
 }

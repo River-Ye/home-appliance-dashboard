@@ -1095,11 +1095,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 2990,
-        "converted": 2990,
+        "amount": 2690,
+        "converted": 2690,
         "basis": "retailer_current",
-        "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-15 Yahoo購物中心同MZ600公開價NT$2,990，未另扣個人券、點數與信用卡回饋。"
+        "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-21 Yahoo購物中心同MZ600公開價NT$2,690，未另扣個人券、點數與信用卡回饋。"
       },
       "buyLabel": "Yahoo購物中心"
     });

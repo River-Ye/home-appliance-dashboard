@@ -1125,11 +1125,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1056,
-        "converted": 1056,
+        "amount": 1112,
+        "converted": 1112,
         "basis": "retailer_current",
-        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-17 PChome 同QFAV6Z-A9009HY1D公開價NT$1,056，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
+        "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-21 PChome 同QFAV6Z-A9009HY1D公開價NT$1,112，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
       },
       "buyLabel": "PChome 24h"
     });
@@ -1170,11 +1170,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 4428,
-        "converted": 4428,
+        "amount": 4674,
+        "converted": 4674,
         "basis": "retailer_current",
-        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-17 PChome 同DEATIW-A900AYFMU公開價NT$4,428，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
+        "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-21 PChome 同DEATIW-A900AYFMU公開價NT$4,674，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T23:59:59+08:00。"
       },
       "buyLabel": "PChome 24h"
     });
@@ -2389,11 +2389,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1341,
-        "converted": 1341,
+        "amount": 1412,
+        "converted": 1412,
         "basis": "retailer_current",
-        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-17 PChome 同DEATIB-A900C15JX公開價NT$1,341，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
+        "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-21 PChome 同DEATIB-A900C15JX公開價NT$1,412，未另扣個人券、點數與信用卡回饋。"
       },
       "buyLabel": "PChome"
     });
@@ -2404,11 +2404,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1436,
-        "converted": 1436,
+        "amount": 1512,
+        "converted": 1512,
         "basis": "retailer_current",
-        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-17 PChome 同DEATIB-A900C15XV公開價NT$1,436，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
+        "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-21 PChome 同DEATIB-A900C15XV公開價NT$1,512，未另扣個人券、點數與信用卡回饋。"
       },
       "buyLabel": "PChome"
     });
@@ -2452,7 +2452,7 @@
         "amount": 4590,
         "converted": 4590,
         "basis": "retailer_current",
-        "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+        "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
         "note": "無印良品原頁已失效，未確認同尺寸替代通路。保留先前參考價，購買前請確認供貨及實際售價。"
       },
       "buyLabel": "無印良品（原頁失效）"
@@ -2508,11 +2508,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 2576,
-        "converted": 2576,
+        "amount": 2712,
+        "converted": 2712,
         "basis": "retailer_current",
-        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-17 PChome 同DEATIB-A900AYTRQ公開價NT$2,576，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-20T23:59:59+08:00。"
+        "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-21 PChome 同DEATIB-A900AYTRQ公開價NT$2,712，未另扣個人券、點數與信用卡回饋。"
       },
       "buyLabel": "PChome",
       "historicalLow": {

@@ -659,8 +659,8 @@
       "currency": "TWD",
       "amount": 23100,
       "converted": 23100,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-21 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1496,7 +1496,7 @@
       "currency": "TWD",
       "amount": 9499,
       "converted": 9499,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "channel": "tw",
@@ -1704,7 +1704,7 @@
       "currency": "TWD",
       "amount": 17910,
       "converted": 17910,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "channel": "tw",
@@ -2433,12 +2433,13 @@
       "currency": "TWD",
       "amount": 52900,
       "converted": 52900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 52,900，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 自營 SJ-DF58G-BK 公開單件價 NT$52,900，未計入贈品、個人優惠或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://tw.sharp/sites/default/files/uploads_marketing/product_info/REF/SJ-DF58G-BK/SJ-DF58G-BK.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0003952/goodsDetail/TP00039520007288",
-    "buyLabel": "Momo 購物網（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12049516",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "總容量 575L（冷藏 366L / 冷凍 209L）",
       "四門十字對開；36% 大比例冷凍室",
@@ -2474,17 +2475,17 @@
     ],
     "releaseDate": "2026",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 48668,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-24",
-      "note": "SJ-DF58G-BK 為 SHARP 台灣 2026 年新品；已查 SHARP 官方、Momo、FindPrice、BigGo、LBJ 與其他 exact-model 新品頁，僅取得本輪現價與橫向比價，未找到可公開重現的完整歷史價格曲線。NT$52,900 現價不得直接推定為史低。"
+      "converted": 48668,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1273421717&cgp=52900",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 SHARP SJ-DF58G-BK 575 公升四門冰箱",
+      "evidenceSnippet": "Yahoo 購物中心 SHARP SJ-DF58G-BK 575 公升四門冰箱（品號 12049516）。LBJ 價格歷史顯示，2026-06-19 的最低價為 NT$48,668。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "採黑色四門機，未另扣商品卡或節能補助。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2523,6 +2524,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "賣場列含基本安裝，樓層搬運、偏遠地區及特殊定位費用需先確認。"
     }
   },
   {
@@ -5222,8 +5227,8 @@
       "amount": 89608,
       "converted": 89608,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-21 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "buyUrl": "https://24h.pchome.com.tw/prod/DPACEM-A900KNLS0",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -5322,11 +5327,11 @@
   "name": "430 公升大冷凍雙門除菌變頻冰箱",
   "price": {
     "currency": "TWD",
-    "amount": 23655,
-    "converted": 23655,
+    "amount": 24900,
+    "converted": 24900,
     "basis": "retailer_current",
-    "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-18 PChome 同SJ-PX43-SS公開價NT$23,655，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-21 PChome 同SJ-PX43-SS公開價NT$24,900，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",

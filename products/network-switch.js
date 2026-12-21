@@ -20,17 +20,17 @@
       "currency": "TWD",
       "amount": 2199,
       "converted": 2199,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 D-Link 台灣商城 DMS-108 標價 2,199 元，頁面同時顯示可預購與貨到通知。即時庫存及交貨日期尚待確認。 保留先前參考價 TWD 2,199，購前請先確認供貨與實際金額。"
+      "note": "PChome DMS-108 單台 NT$2,199，兩件優惠、個人券及信用卡回饋另計。"
     },
     "installation": {
       "status": "excluded",
       "note": "通路價格只含交換器本體，不含弱電箱施工、機架固定、網路配線、插座增設或通風改造。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC0ZA900I86JK/000001_1781783508.jpg",
-    "buyUrl": "https://dshop.dlink.com.tw/goods/details/14585",
-    "buyLabel": "D-Link 官方商城（交期待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFIP-A900HG70D",
+    "buyLabel": "PChome 24h",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "2_5g",

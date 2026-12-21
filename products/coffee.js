@@ -1106,7 +1106,7 @@
       "amount": 56900,
       "converted": 56900,
       "basis": "retailer_current",
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "JURA 台灣總代理原頁標示售完補貨中。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
@@ -2398,12 +2398,13 @@
       "currency": "TWD",
       "amount": 48800,
       "converted": 48800,
-      "confidence": "LELIT Taiwan（MJS 梅珍香） 2026-08-04 exact-model 公開新品價；台灣公司貨／原廠通路",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "LELIT Taiwan 原頁 PL62X 為 110V 的 Mara X V2，單機價 NT$48,800。",
+      "basis": "retailer_current"
     },
     "image": "https://img.shoplineapp.com/media/image_clips/63725fd6b62504001000e514/original.jpg?1668440022",
     "buyUrl": "https://www.lelittaiwan.com/products/lelit-mara-x-pl62x",
-    "buyLabel": "LELIT Taiwan（MJS 梅珍香）（來源待確認）",
+    "buyLabel": "LELIT Taiwan（MJS 梅珍香）",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",

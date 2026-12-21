@@ -2221,16 +2221,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 7511,
+      "amount": 6990,
       "currency": "TWD",
-      "converted": 7511,
-      "sourceUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15034893",
-      "sourceTitle": "Whirlpool WDEE1200TW 同型號原通路商品頁",
-      "evidenceSnippet": "2026-11-01 人工核對同型號新品公開價 7511 TWD，低於既有史低 7690。momo 所選WDEE1200TW主商品單件折2479後7511元，折前9990元；11/01–11/30活動，非相關商品6511元。",
-      "sourceKind": "retailer_page",
+      "converted": 6990,
+      "sourceUrl": "https://price.shhwa.cc/product/momo/15034893",
+      "sourceTitle": "Lowcast 價格歷史｜momo Whirlpool WDEE1200TW 12 公升極致薄型清新淨味除濕機",
+      "evidenceSnippet": "momo 品號 15034893 的 WDEE1200TW，Lowcast 91 天價格紀錄最低 NT$6,990。2026-11-26 至 11-29、2026-12-12 至 12-15 等區間逐日資料與價格變動紀錄均為同額。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-01",
-      "note": "同型號可信新品公開價；排除個人券、點數、信用卡回饋、二手、福利、展示、拆封與整新品。"
+      "checkedAt": "2026-12-21",
+      "note": "僅計一級能效 12 公升單機，同一品號已有 11 個日期可見此低價。未另扣節能補助、個人券、點數或信用卡回饋，未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4558,6 +4558,381 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-520VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  }
+},
+{
+  "id": "dehumidifier-hitachi-rd-340vj",
+  "brand": "HITACHI",
+  "category": "dehumidifier",
+  "model": "RD-340VJ",
+  "name": "17 公升超變頻高效除濕機（隱霧鈦）",
+  "budget": "premium",
+  "releaseDate": "找不到",
+  "warranty": "台灣 PChome 同型號標示保固三年，範圍依原廠保證書。",
+  "installation": {
+    "status": "not_stated",
+    "note": "通路列大型商品宅配，未列基本安裝服務。無電梯搬運及連續排水管路施工是否另計，請先向通路確認。"
+  },
+  "rank": 46,
+  "score": 84,
+  "voltage": "台灣單相 110V／60Hz，額定除濕功率 201W。",
+  "specs": [
+    "除濕能力：每日 17 公升，使用說明書列適用面積約 21 坪以內",
+    "能源效率一級，能源因數值 3.52 L/kWh，變頻雙迴轉式壓縮機",
+    "水箱：高水位約 5.3 公升，低水位約 4.1 公升，支援連續排水",
+    "可設定相對濕度 40% 至 70%，支援 4D 乾衣、烘鞋暖衣與手機 App 遙控",
+    "高密度平織濾網、淨氣離子與凍結洗淨，不含 HEPA 及活性碳濾網",
+    "尺寸：寬 38.5 x 深 33 x 高 74.5 cm",
+    "重量：20 kg"
+  ],
+  "description": "每日額定除濕量 17 公升，和同系列 19 公升款占地相同。側抽水箱可調整滿水水位，若常要提著水箱走一段路，可改用低水位。",
+  "pros": [
+    "同容量的 RD-340VC 額定除濕功率為 220W，本款為 201W",
+    "支援連續排水，也可選擇用水箱接水"
+  ],
+  "cons": [
+    "有使用者在安靜環境聽見高頻聲，臥室使用前建議先試聽",
+    "沒有清淨款的 HEPA 和活性碳濾網"
+  ],
+  "bestFor": "有獨立清淨機，希望兼顧更衣室防潮和日常乾衣的家庭。",
+  "recommendation": "側邊要留出能抽出水箱的空間。若預計在睡眠時段使用，試機時記得等壓縮機開始運轉再判斷聲音是否能接受。",
+  "tags": [
+    "17L",
+    "變頻",
+    "連續排水",
+    "乾衣",
+    "台灣製"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 16226,
+    "converted": 16226,
+    "basis": "retailer_current",
+    "confidence": "2026-12-21 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 倉庫出貨的台灣新品單機公開價，未扣除退稅、限量贈品、個人折價券、點數與刷卡回饋。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ4KA900I5L9D/000001_1767321540.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I5L9D",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 15726,
+    "currency": "TWD",
+    "converted": 15726,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ4K-A900I5L9D",
+    "sourceTitle": "Lowcast｜PChome DMBQ4K-A900I5L9D 日立 RD-340VJ 17 公升",
+    "evidenceSnippet": "PChome 同品號 90 天紀錄最低為 15,726 元。2026 年 11 月 11 日由 16,226 元降至該價，次日回升。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-21",
+    "note": "採台灣 17 公升 VJ 新品公開歷史價格，不計貨物稅減免、個人折價券、信用卡回饋。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-21",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-340VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-340VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-340VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-340VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-340VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-340VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "dehumidifier-hitachi-rd-460vj",
+  "brand": "HITACHI",
+  "category": "dehumidifier",
+  "model": "RD-460VJ",
+  "name": "23 公升超變頻高效除濕機（隱霧鈦）",
+  "budget": "premium",
+  "releaseDate": "找不到",
+  "warranty": "台灣東森和 PChome 同型號均標示保固三年，範圍依原廠保證書。",
+  "installation": {
+    "status": "not_stated",
+    "note": "東森列通路出貨，未標示到府安裝。連續排水如需額外施工，請事先向通路確認。"
+  },
+  "rank": 47,
+  "score": 86,
+  "voltage": "台灣單相 110V／60Hz，額定除濕功率 295W。",
+  "specs": [
+    "除濕能力：每日 23 公升，使用說明書列適用面積約 29 坪以內",
+    "能源效率一級，能源因數值 3.25 L/kWh，變頻雙迴轉式壓縮機",
+    "水箱：高水位約 5.3 公升，低水位約 4.1 公升，支援連續排水",
+    "可設定相對濕度 40% 至 70%，支援 4D 乾衣、烘鞋暖衣與手機 App 遙控",
+    "高密度平織濾網、淨氣離子與凍結洗淨，不含 HEPA 及活性碳濾網",
+    "尺寸：寬 38.5 x 深 33 x 高 74.5 cm",
+    "重量：21 kg"
+  ],
+  "description": "額定每日除濕量介於 19 與 26 公升款之間，三款機身尺寸相同。風向可選上吹或前吹，方便配合晾衣架高度。",
+  "pros": [
+    "比 RD-380VJ 每日多 4 公升額定除濕量，機身同寬同深",
+    "底部萬向輪方便在同一樓層移動"
+  ],
+  "cons": [
+    "水箱容量與 17 公升款相同，大量乾衣時仍須留意滿水停機",
+    "機身重 21 公斤，跨樓層搬運不便"
+  ],
+  "bestFor": "客餐廳相連、雨天常在家晾衣，希望提高除濕量又不想增加占地的家庭。",
+  "recommendation": "有排水點可先量好管路距離和落差，長時間除濕更方便。若還需要 HEPA 與活性碳濾網，可比較同容量 RD-460VC。",
+  "tags": [
+    "23L",
+    "變頻",
+    "大空間",
+    "連續排水",
+    "台灣製"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 19911,
+    "converted": 19911,
+    "basis": "retailer_current",
+    "confidence": "2026-12-21 核對東森購物網商品頁、型號、公開優惠價與供貨",
+    "note": "東森購物網單機公開優惠價，不扣除另領折價券、退稅、登記贈品、點數或刷卡回饋。"
+  },
+  "image": "https://media.etmall.com.tw/nximg/007637/7637942/7637942-1_xxl.jpg?t=21837736273",
+  "buyUrl": "https://www.etmall.com.tw/i/7637942",
+  "buyLabel": "東森購物網",
+  "historicalLow": {
+    "status": "found",
+    "amount": 19816,
+    "currency": "TWD",
+    "converted": 19816,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ4K-A900I752X",
+    "sourceTitle": "Lowcast｜PChome DMBQ4K-A900I752X 日立 RD-460VJ 23 公升",
+    "evidenceSnippet": "PChome 這筆 23 公升新品追蹤 85 天。2026 年 11 月 5 日由 20,816 元降至 19,816 元，隔日回升。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-21",
+    "note": "採台灣 23 公升 VJ 新品同一品號的公開歷史價格，未扣除退稅、點數與會員折扣。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-21",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-460VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RD-460VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RD-460VJ\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD-460VJ%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RD-460VJ\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-460VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "dehumidifier-honeywell-hn16ln",
+  "category": "dehumidifier",
+  "brand": "Honeywell",
+  "model": "HN16LN",
+  "name": "23 公升智慧 UV 除濕機",
+  "rank": 48,
+  "budget": "premium",
+  "releaseDate": "找不到",
+  "warranty": "台灣東森列全機一年、壓縮機三年。總代理創興另列壓縮機五年、冷媒管路三年、其他零件一年，購買前請確認此通路適用的保固年限。",
+  "installation": {
+    "status": "not_stated",
+    "note": "東森列一般宅配，未列到府安裝。連續排水位置及管路如需施工，請另行詢價。"
+  },
+  "score": 84,
+  "voltage": "台灣版 110V／60Hz，額定消耗功率 325W，電流 3.0A。",
+  "specs": [
+    "除濕能力：每日 23 公升，能源效率一級，能源因數值至少 2.98 L/kWh",
+    "水箱容量 7.1 公升，滿水自動停止，隨附 5 公尺排水管",
+    "除濕、乾衣、睡眠三模式，支援 UV、定時與手機 App 遙控",
+    "繁體中文觸控面板，出風口上下擺動，底部萬向輪",
+    "適用室溫 5°C 至 32°C，R32 冷媒",
+    "尺寸：高 61.2 × 寬 39 × 深 29 cm",
+    "重量：17 kg"
+  ],
+  "description": "如果不方便在晾衣區接排水管，7.1 公升水箱可以減少倒水次數。需要連續排水時可接隨附的 5 公尺排水管。",
+  "pros": [
+    "和 RD-460VJ 同為每日 23 公升，水箱比日立的高水位多約 1.8 公升",
+    "可用手機查看濕度，並切換乾衣或睡眠模式"
+  ],
+  "cons": [
+    "額定功率 325W，高於同容量 RD-460VJ 的 295W",
+    "總代理與購買頁的壓縮機保固年限不同，須先核實"
+  ],
+  "bestFor": "常在室內曬衣、重視水箱容量，或想遠端掌握家中濕度的家庭。",
+  "recommendation": "先量好機身位置及倒水動線。使用連續排水前確認管路走向，若在意壓縮機保固，建議先向通路索取書面條款。",
+  "tags": [
+    "23L",
+    "大水箱",
+    "乾衣",
+    "連續排水",
+    "App 遙控"
+  ],
+  "channel": "tw",
+  "historicalLow": {
+    "status": "found",
+    "amount": 17955,
+    "currency": "TWD",
+    "converted": 17955,
+    "sourceUrl": "https://www.etmall.com.tw/i/8034974",
+    "sourceTitle": "東森購物網｜Honeywell HN16LN 23 公升智慧 UV 除濕機",
+    "evidenceSnippet": "2026-12-21 07:45 台灣時間，東森品號 908034974 單機優惠價 17,955 元，網路價 18,900 元。低於 Lowcast 收錄的 PChome 39 天及 momo 51 天各自最低 18,900 元。",
+    "sourceKind": "retailer_promo",
+    "confidence": "medium",
+    "checkedAt": "2026-12-21",
+    "note": "同一 HN16LN 新品公開優惠價，已核對東森商品頁及供貨狀態。未扣除退稅、登記贈品、個人折價券或刷卡回饋。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-21",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"HN16LN\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22HN16LN%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"HN16LN\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22HN16LN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"HN16LN\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22HN16LN%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  },
+  "buyUrl": "https://www.etmall.com.tw/i/8034974",
+  "buyLabel": "東森購物網",
+  "image": "https://media.etmall.com.tw/nximg/008034/8034974/8034974-1_xxl.jpg?t=23048381317",
+  "price": {
+    "currency": "TWD",
+    "amount": 17955,
+    "converted": 17955,
+    "basis": "retailer_current",
+    "confidence": "2026-12-21 核對東森購物網商品頁、型號、公開優惠價與供貨",
+    "note": "東森購物網單機公開優惠價，不扣除另領折價券、退稅、登記贈品、點數或刷卡回饋。"
   }
 }
 ]);

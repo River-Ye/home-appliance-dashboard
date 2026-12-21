@@ -444,17 +444,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 26224,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Coway AP-2023K: Momo富邦購物 【Coway】專用客製化強化濾網(適用AP-2023K) 最低價 NT$900 低於現價合理比例，疑似月付/配件/錯類；LBJ Coway AP-2023K: 蝦皮商城 - Coway 台灣官方商店 Coway 濾網 原廠耗材 客製強化濾網 適用 AP 2023 K AP-2023K 免運 非採用通路或含排除條件；LBJ Coway AP-2023K: Momo富邦購物 【PUREBURG】適用Coway格威AP-2023K Noble 4D 清淨機除臭活性碳HEPA濾網濾芯(贈:除臭濾棉X2+全效濾棉X2) 最低價 NT$2,926 低於現價合理比例，疑似月付/配件/錯類。"
+      "converted": 26224,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1294590134&cgp=26820",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Coway AP-2023K Noble 4D 15 至 25 坪清淨機",
+      "evidenceSnippet": "Yahoo 購物中心 Coway AP-2023K Noble 4D 15 至 25 坪清淨機（品號 12038391）。LBJ 價格歷史顯示，2026-11-11 的最低價為 NT$26,224。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "與目前 Yahoo 自營同一品號，贈品不折抵。排除單售濾網與替代濾芯。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1291,7 +1291,7 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。",
       "basis": "retailer_current"
     },
@@ -1876,15 +1876,15 @@
     "name": "PuriCare 超淨化大白空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 6512,
-      "converted": 6512,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 6912,
+      "converted": 6912,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 賣場標示預購，最晚出貨日為 2027/01/12。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "Yahoo 自營 AS601HWG0 公開單件價 NT$6,912，未計入贈品、個人優惠或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0BA900GI0Q1/000001_1763349087.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAU0B-A900GI0Q1",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11970683",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "PuriCare",
       "空氣清淨",

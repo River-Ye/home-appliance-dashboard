@@ -1185,11 +1185,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 1312,
-      "converted": 1312,
+      "amount": 2099,
+      "converted": 2099,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Razer RZ01-04000100-R3M1 同規格原購買頁公開價 TWD 1,312，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "硬派精璽 RZ01-04000100-R3M1 公開單件價 NT$2,099，不含加購品或個人優惠。"
     },
     "installation": {
       "status": "not_stated",
@@ -1604,8 +1604,8 @@
       "amount": 599,
       "converted": 599,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同M331／SKU 910-004917（黑）主商品區公開NT$599與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "羅技台灣旗艦店 910-004917 已售完。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
       "status": "not_stated",
@@ -1613,7 +1613,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-M330_M331_M280_M275_Black_TOP.jpg?v=1787824341&width=1220",
     "buyUrl": "https://store.logitech.tw/products/m331?variant=40018414764055",
-    "buyLabel": "羅技台灣旗艦店（910-004917）",
+    "buyLabel": "羅技台灣旗艦店（910-004917 售完）",
     "specs": [
       "類型：一般平置靜音辦公滑鼠，M331黑色910-004917；官店同列MR0112/MR0098，出貨硬體批次未標明",
       "握型／慣用手：右手輪廓、拇指側支撐；現官店主圖為logi標誌無指示燈，側材與旧版可能不同，先試握",
@@ -2412,11 +2412,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 1890,
-      "converted": 1890,
+      "amount": 1990,
+      "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "羅技台灣旗艦店 910-006483 單件 NT$1,890，未扣個人優惠、點數與信用卡回饋。"
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-006483 單件 NT$1,990，未扣個人優惠、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2822,8 +2822,8 @@
       "amount": 2490,
       "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同MX Ergo S／SKU 910-007262（既有單一版本）主商品區公開NT$2,490與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "羅技台灣旗艦店 910-007262 已售完。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
       "status": "not_stated",
@@ -2831,7 +2831,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/ERGOs_01.jpg?v=1770260024&width=1220",
     "buyUrl": "https://store.logitech.tw/products/ergos?variant=41655899422743",
-    "buyLabel": "羅技台灣旗艦店（910-007262）",
+    "buyLabel": "羅技台灣旗艦店（910-007262 售完）",
     "specs": [
       "類型：右手拇指軌跡球，MX Ergo S 910-007262；非舊 MX Ergo／北美 Plus",
       "握型／慣用手：右手拇指控制球體，金屬傾斜底板可調至 20°；不保證所有手型適合",

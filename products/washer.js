@@ -235,11 +235,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/7A7EBA14D6-SP-22052251.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 19772,
-      "converted": 19772,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 20812,
+      "converted": 20812,
+      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 Yahoo購物中心同WT-TD18OB公開價NT$19,772，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T07:00:59+08:00。"
+      "note": "2026-12-21 Yahoo購物中心同WT-TD18OB公開價NT$20,812，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -1673,17 +1673,17 @@
     "category": "washer",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 6926,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Whirlpool WM10GN: 樂天市場 - JT3C JT3C Whirlpool 惠而浦 Duo Wash 10公斤 直立洗衣機 WM10GN 洗衣機 型號/規格不相符；LBJ Whirlpool WM10GN: 誠品線上 惠而浦【WM10GN 】10公斤強化玻璃上蓋定頻直立式洗衣機/節能省水雙認證-摩卡黑 (含標準安裝) 型號/規格不相符；LBJ Whirlpool WM10GN: 蝦皮商城 - 元元生活家電館 (輸碼93折 HEJULML93SP)Whirlpool 惠而浦 10公斤直立洗衣機 WM10GN 限區含配送安裝 型號/規格不相符。"
+      "converted": 6926,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1293037338&cgp=7591",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Whirlpool WM10GN 10 公斤定頻直立洗衣機",
+      "evidenceSnippet": "Yahoo 購物中心 Whirlpool WM10GN 10 公斤定頻直立洗衣機（品號 12304649）。LBJ 價格歷史顯示，2026-10-16 的最低價為 NT$6,926。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-21",
+      "note": "採含基本安裝的直立式整機，偏遠地區與特殊搬運另計。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
