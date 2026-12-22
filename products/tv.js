@@ -1874,10 +1874,10 @@
     "name": "REGZA 65型 4K QLED Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 17999,
-      "converted": 17999,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-07 PChome 同65M450NT公開價NT$17,999，未另扣個人券、點數與信用卡回饋。",
+      "amount": 16919,
+      "converted": 16919,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-22 PChome 同65M450NT公開價NT$16,919，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADBHA900HWJZ7/000001_1780076528.jpg",
@@ -1981,8 +1981,8 @@
       "currency": "TWD",
       "amount": 14391,
       "converted": 14391,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 PChome 同CQ-65QX250公開價NT$14,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:59:59+08:00。",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-22 PChome 同CQ-65QX250公開價NT$14,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
@@ -3555,9 +3555,9 @@
       "currency": "TWD",
       "amount": 38900,
       "converted": 38900,
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-22 PChome 同QA65QN80HAXXZW公開價NT$38,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3565,7 +3565,7 @@
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/qa65qn80haxxzw/gallery/tw-qled-tv-qa65qn80haxxzw-----neo-qled-qn--h--k-samsung-vision-ai--------------titanium-black-552632420?$1164_776_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K4NKW",
-    "buyLabel": "PChome exact-model 新品含基本安裝（當日價格／供貨待確認）",
+    "buyLabel": "PChome exact-model 新品含基本安裝",
     "specs": [
       "65 吋 Neo QLED Mini LED；4K 解析度、最高 144Hz",
       "HDMI 4 組皆支援 4K 144Hz；含 eARC、USB-A 2 組",
@@ -4966,17 +4966,17 @@
   "recommendation": "先用自己的串流、低解析度第四台及遊戲訊源看實機，再比較C8K、C8L與OLED價差；本款官網與手冊重量矛盾須先確認，壁掛不包含在基本安裝。",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 36542,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-26",
-    "note": "已讀FindPrice、飛比原始比價頁與PTT/Mobile01原文；Costco目前39999不是歷史最低證據。過去31999、32887等論壇價格缺完整原通路當日單件/供貨條件，另有55吋選項與代購誤配；Lowcast PChome同SKU DPAD8R-A900KOGP6目前404，未取得可採可信新品史低。排除分期每期886、點數、個人券、刷卡、聊聊議價、代購與其他尺寸。"
+    "converted": 36542,
+    "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1284405305&cgp=42990",
+    "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 TCL 65C7L 65 吋 SQD Mini LED 顯示器",
+    "evidenceSnippet": "momo 購物網 TCL 65C7L 65 吋 SQD Mini LED 顯示器（品號 15467985）。LBJ 價格歷史顯示，2026-12-01 的最低價為 NT$36,542。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-22",
+    "note": "含基本安裝。Lowcast 於 12 月 5 日也記錄相同金額。不採 55 吋或待確認供貨的論壇報價。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
   },
   "issueResearch": {
     "status": "no_common_issue",

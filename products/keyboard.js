@@ -42,7 +42,7 @@
       "amount": 6490,
       "converted": 6490,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Sony 台灣商店目前提供貨到通知。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
@@ -1935,7 +1935,8 @@
       "currency": "TWD",
       "converted": 4290,
       "basis": "retailer_current",
-      "confidence": "2026-09-01 Chrome核對選定版本完整新品公開售價，不扣個人折價券、信用卡、點數或加購。"
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-22 原頁已無此商品的購買按鈕。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1943,7 +1944,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCAHGYA900K64PQ/000001_1787190471.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAHGY-A900K64PQ",
-    "buyLabel": "PChome 24h購物",
+    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
     "specs": [
       "類型：75% 矮軸機械鍵盤，Gasket 完整成品",
       "配列：ANSI 75%、84 鍵，保留功能列與方向鍵，無獨立數字區",
@@ -2729,8 +2730,8 @@
       "amount": 4490,
       "converted": 4490,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "羅技台灣旗艦店 920-013257 已售完。保留先前參考價，購買前請確認供貨及實際售價。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 920-013257 單件 NT$4,490，未扣個人優惠、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2738,7 +2739,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-ProXTKLRAPIDMAGENTAFOBCHT.jpg?v=1761494813&width=1220",
     "buyUrl": "https://store.logitech.tw/products/proxtklrapid?country=TW&currency=TWD&variant=41831729889303",
-    "buyLabel": "羅技台灣旗艦店（920-013257 售完）",
+    "buyLabel": "羅技台灣旗艦店（920-013257）",
     "specs": [
       "類型：磁性類比軸有線電競鍵盤",
       "配列：TKL無數字區，獨立多媒體滾輪與遊戲模式",
@@ -3226,11 +3227,11 @@
     "score": 89,
     "price": {
       "currency": "TWD",
-      "amount": 6721,
-      "converted": 6721,
+      "amount": 6704,
+      "converted": 6704,
       "basis": "retailer_current",
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "Wooting 台灣地區官網 80HE+ 成品選配 ANSI、Tikken Medium、深色塑膠外殼與無旋鈕，合計 NT$6,721。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "Wooting 台灣地區官網 80HE+ 成品選配 ANSI、Tikken Medium、深色塑膠外殼與無旋鈕，合計 NT$6,704。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3518,7 +3519,7 @@
     "category": "keyboard",
     "brand": "Keychron",
     "model": "KBKCK3UH6",
-    "name": "K3 Ultra 8K 75%矮軸三模機械鍵盤（黑色注音 K Pro靜音紅軸）",
+    "name": "K3 Ultra 8K 75% 矮軸三模機械鍵盤（黑色注音靜音紅軸）",
     "variantFamily": "K3 Ultra 8K",
     "type": "mechanical",
     "rank": 36,
@@ -3531,8 +3532,8 @@
       "amount": 3590,
       "converted": 3590,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Keychron 台灣原廠 K3 Ultra 黑色注音、靜音紅軸 KBKCK3UH6，單件特價 3,590 元。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "Keychron 台灣官網黑色注音靜音紅軸 KBKCK3UH6，單件特價 NT$3,590。"
     },
     "installation": {
       "status": "not_stated",
@@ -3545,7 +3546,7 @@
       "類型：75%矮軸三模機械鍵盤；完整組裝成品，非裸套",
       "配列：75%緊湊84鍵；無獨立數字區",
       "鍵帽語言／材質：原生注音；LSA雙色注塑PBT不透光，含Mac／Windows替換鍵帽",
-      "軸體：Keychron K Pro 靜音紅軸；黑色注音KBKCK3UH6版，以選定SKU選項為準，非海外Milk POM紅軸",
+      "軸體：Keychron Milk POM 靜音紅軸；台灣黑色注音版 KBKCK3UH6，官網選項 48471088234755",
       "熱插拔：支援矮軸機械軸熱插拔；更換前須確認相容性，不與一般MX高軸通用",
       "連線：USB-C有線、USB-A 2.4GHz接收器、Bluetooth5.2；藍牙最多3裝置",
       "回報率：有線／2.4GHz最高8000Hz，需設定；藍牙未標示，不以最高輪詢率當實測輸入延遲",
@@ -3555,19 +3556,19 @@
       "重量：566 ± 10 g",
       "隨附配件：USB-C線、USB-A對USB-C轉接器、接收器延長座、USB-A2.4GHz接收器、拔鍵／拔軸器、Mac／Windows替換鍵帽、手冊與快速指南；未列市電變壓器"
     ],
-    "description": "K3家族從K3 Max的QMK／1K升級到ZMK／最高8K無線與550小時關燈續航，適合想在75%矮軸桌面兼顧辦公與遊戲的人。收錄台灣黑色注音KPro靜音紅軸，保留既有K3 Max比較，不把海外MilkPOM軸與不同語言版證據合併。",
+    "description": "K3 Ultra 採 ZMK 韌體，支援最高 8K 回報率，關燈續航最長 550 小時。台灣黑色注音版適合想在 75% 矮軸鍵盤上兼顧辦公與遊戲的人。",
     "pros": [
       "台灣官方注音靜音紅完整成品與一年有限保固",
       "有線及2.4GHz最高8K，藍牙可切三裝置",
       "PBT矮鍵帽、熱插拔與關燈最長550小時續航"
     ],
     "cons": [
-      "台灣通用介紹仍寫MilkPOM軸，選定SKU明示KPro靜音紅；購前與原店確認版本",
+      "同貨號早期標示 K Pro，現列 Milk POM 靜音紅軸，購買前請確認出貨批次。",
       "官方只列兩數字尺寸及不含鍵帽前後高度，未明示軸序，完整尺寸查不到",
       "海外家族可見重複按鍵一人兩台個案與香蕉軸配件不合；未核台灣靜音紅同版，不併作集中災情，到貨宜逐模測試"
     ],
     "bestFor": "需要原生注音、75%矮軸與三模連線，想兼顧安靜辦公及高回報率遊戲的使用者。",
-    "recommendation": "矮軸三模升級參考：3790元提供台灣注音靜音紅、最高8K及長續航；購買前確認KBKCK3UH6，收到後測USB／2.4GHz／藍牙的連續輸入與睡眠喚醒。尺寸軸序與海外個案仍有不確定性，不列Top Pick。",
+    "recommendation": "看重注音鍵帽與安靜手感，可比較這款與 K3 Max。購買前確認 KBKCK3UH6 的軸體，到貨後測試 USB、2.4GHz、藍牙連續輸入與睡眠喚醒。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "not_found",
@@ -3579,8 +3580,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-11-04",
-      "note": "已查台灣官方同SKU3790元、PC PARTY同款兩軸3790元，並查完整KBKCK3UH6於FindPrice/飛比/BigGo價格索引，未找到可驗證歷史價；目前價與上架日期不推史低，海外MilkPOM軸募資早鳥價不是此台灣注音KPro靜音紅版。"
+      "checkedAt": "2026-12-22",
+      "note": "台灣官網選項 48471088234755 對應 KBKCK3UH6，現列 Milk POM 靜音紅軸。同款官網單件特價與海外系列募資價均不足以確認台灣注音版史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",

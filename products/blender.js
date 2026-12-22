@@ -404,8 +404,8 @@
     "price": {
       "currency": "USD",
       "amount": 99.99,
-      "converted": 3312,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 3311,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Ninja BN701 同規格原購買頁公開價 USD 99.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -442,14 +442,14 @@
       "status": "found",
       "amount": 79.99,
       "currency": "USD",
-      "converted": 2650,
+      "converted": 2649,
       "sourceUrl": "https://deal.ai/p/ninja-bn701-professional-plus-blender-6aef3cebb87d9ffb97235f94",
       "sourceTitle": "Deal.ai – Ninja BN701 Professional Plus Blender price history (Abt Electronics)",
       "evidenceSnippet": "Deal.ai 的 BN701 72 oz 逐店紀錄於 2026-11-15 20:34 UTC 擷取 Abt Electronics 新品有貨 US$79.99。Abt 美國原商品頁同型 BN701、UPC 622356561884，11/18 仍為公開售價 US$79.99（原廠即時折讓至 11/21）。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-20 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-21 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -1767,15 +1767,15 @@
     "name": "多功能變頻輕音冷熱調理機",
     "price": {
       "currency": "TWD",
-      "amount": 8990,
-      "converted": 8990,
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-21 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "amount": 8091,
+      "converted": 8091,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營 L18M-Y6G 單件 NT$8,091，未另扣點數、個人券或信用卡回饋。公開活動至 2027-01-01 02:59（台灣時間）。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900I3ILD/000001_1783328441.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAY4Y-A900I3ILD",
-    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E4%B9%9D%E9%99%BD-L18M-Y6G-%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%AE%8A%E9%A0%BB%E8%BC%95%E9%9F%B3%E5%86%B7%E7%86%B1%E8%AA%BF%E7%90%86%E6%A9%9F-11812394.html",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "變頻",
       "輕音設計",
@@ -1795,7 +1795,7 @@
     "recommendation": "補充推薦：多功能變頻輕音冷熱調理機 的優勢在噪音控制比傳統破壁機友善，但仍建議把價位高於入門九陽款納入取捨。",
     "score": 83,
     "voltage": "110V 台灣通路",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "Yahoo 自營賣場列原廠保固 1 年，產品故障依原廠條款處理。",
     "tags": [
       "輕音",
       "冷熱",

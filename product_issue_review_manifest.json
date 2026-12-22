@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21",
+  "checkedAt": "2026-12-22",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -96015,7 +96015,7 @@
       "category": "keyboard",
       "brand": "Keychron",
       "model": "KBKCK3UH6",
-      "name": "K3 Ultra 8K 75%矮軸三模機械鍵盤（黑色注音 K Pro靜音紅軸）",
+      "name": "K3 Ultra 8K 75% 矮軸三模機械鍵盤（黑色注音靜音紅軸）",
       "status": "completed",
       "reviewedAt": "2026-11-04",
       "reviewBatch": "keyboard",
@@ -109603,6 +109603,331 @@
           "title": "Terrible cleaning 2 months in"
         }
       ]
+    },
+    {
+      "id": "wifi-tplink-archer-be225",
+      "brand": "TP-Link",
+      "category": "wifi",
+      "model": "Archer BE225",
+      "name": "BE3600 雙頻 Wi-Fi 7 路由器（2.5G WAN）",
+      "status": "completed",
+      "reviewedAt": "2026-12-22",
+      "reviewBatch": "wifi",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "PChome 的 Archer BE225 單機只有一則買家正面心得，HERO 3C 同型號沒有用戶留言。兩站都沒有可計入同一問題的人數。",
+      "reviewerNote": "逐站查核 PTT、Mobile01、Dcard、Reddit 及 TP-Link 社群，未找到可辨識的完整型號負評。另讀兩家通路單機原頁，未將 BE220 或 BE230 的個案歸到 Archer BE225。momo 的原頁存取被拒，無法核實該處評價。",
+      "candidateReviews": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DRAN5X-A900KMK99",
+          "title": "PChome 24h｜TP-Link Archer BE225 單機",
+          "locator": "商品評價，2026-12-02 鄭**",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "鄭**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "賣場唯一一則評價提到品質與運作穩定性令人滿意。",
+          "specificReason": "這是正面心得，帳號亦經遮蔽，不能作為可辨識的故障回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-22",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "HERO 3C",
+          "url": "https://www.hero3c.com/product/1935",
+          "title": "HERO 3C｜TP-Link Archer BE225 BE3600 路由器",
+          "locator": "商品評價欄",
+          "exactModel": true,
+          "reviewedAuthors": [],
+          "independentAuthors": 0,
+          "sourceExcerpt": "頁面列出 2.5G WAN 版 BE225，評價區明示尚無評價。",
+          "specificReason": "商品特色為通路說明，沒有實際使用者留言可作負評依據。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-22",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome",
+        "HERO 3C"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Archer BE225\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Archer%20BE225%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Archer BE225\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20BE225%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DRAN5X-A900KMK99",
+          "title": "PChome 24h｜TP-Link Archer BE225 單機"
+        },
+        {
+          "platform": "HERO 3C",
+          "url": "https://www.hero3c.com/product/1935",
+          "title": "HERO 3C｜TP-Link Archer BE225 BE3600 路由器"
+        }
+      ]
+    },
+    {
+      "id": "wifi-tplink-archer-ge230",
+      "brand": "TP-Link",
+      "category": "wifi",
+      "model": "Archer GE230",
+      "name": "BE3600 雙頻 Wi-Fi 7 電競路由器（雙 2.5G 埠）",
+      "status": "completed",
+      "reviewedAt": "2026-12-22",
+      "reviewBatch": "wifi",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "原廠社群有一名 Archer GE230 用戶反映高負載延遲，PChome 則有一則訊號不穩及一則功能太多的留言。問題不同，亦無法從遮蔽的通路帳號確認獨立身分。",
+      "reviewerNote": "逐站比對 Mobile01、PTT、Dcard 與 Reddit，另檢查 TP-Link 社群及 PChome 的 32 頁評價。只保留一名海外社群帳號的 Archer GE230 延遲個案，沒有把該討論串中其他型號套入。momo 原頁未能讀取，評價未計入。",
+      "candidateReviews": [
+        {
+          "platform": "TP-Link Community",
+          "url": "https://community.tp-link.com/en/home/forum/topic/850402?replyId=1681708",
+          "title": "TP-Link 社群｜更新韌體後 QoS 延遲升高的討論",
+          "locator": "2026-04-11，cata47，第 73 則回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "cata47"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者先前使用 AX72 Pro，後換 GE230 仍遇到佇列延遲，另提測試韌體無法安裝。",
+          "specificReason": "原頁只核得此人反映 GE230 的延遲，未指明台灣硬體版本。另一台路由器更新成功的結果不適用此機。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-22",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DRAN5B-A900J20KK",
+          "title": "PChome 24h｜TP-Link Gaming Archer GE230 單機",
+          "locator": "商品評價第 2 頁，2026-01-23 葉** 與 2025-08-26 李**",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "葉**",
+            "李**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一名買家提到訊號起伏，另一名認為功能過多。",
+          "specificReason": "兩則評論各有不同主題，帳號遮蔽且沒有指出網路滿載時的延遲，未合併計數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-22",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7172248",
+          "title": "組華碩 AiMesh 的節點重開後失聯",
+          "locator": "文章 92174112，樓主 luckbor 主文",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "luckbor"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者以兩台華碩 RT-BE82U 配對，重新啟動後遇到 WAN 燈變紅。",
+          "specificReason": "故障描述明確對應華碩 AiMesh，與 TP-Link Archer GE230 無關。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-22",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7189826",
+          "title": "D-Link R36 BE3600 Wi-Fi 7 無線路由器開箱",
+          "locator": "文章 92377324，樓主 jengren 硬體介紹",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "jengren"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "測試設備為友訊 R36，與 GE230 同屬雙頻 BE3600 等級。",
+          "specificReason": "BE3600 是速率級距，作者測試另一品牌，不能轉用到本機。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-22",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "TP-Link Community",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Archer GE230\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Archer%20GE230%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Archer GE230\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20GE230%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "TP-Link Community",
+          "url": "https://community.tp-link.com/en/home/forum/topic/850402?replyId=1681708",
+          "title": "TP-Link 社群｜更新韌體後 QoS 延遲升高的討論"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DRAN5B-A900J20KK",
+          "title": "PChome 24h｜TP-Link Gaming Archer GE230 單機"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7172248",
+          "title": "組華碩 AiMesh 的節點重開後失聯"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7189826",
+          "title": "D-Link R36 BE3600 Wi-Fi 7 無線路由器開箱"
+        }
+      ]
+    },
+    {
+      "id": "washer-panasonic-na-v150tt",
+      "category": "washer",
+      "brand": "Panasonic",
+      "model": "NA-V150TT",
+      "name": "15 公斤強效抑菌變頻直立式洗衣機（晨霧米）",
+      "status": "completed",
+      "reviewedAt": "2026-12-22",
+      "reviewBatch": "washer",
+      "decision": "no_common_issue",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate",
+      "candidateDisposition": "NA-V150TT 分站查詢未見可定位的同型號第一人稱報告。Yahoo 晨霧米賣場的評價區顯示尚無任何評價。",
+      "reviewerNote": "逐一檢視 Mobile01、PTT、Dcard、Reddit 的 NA-V150TT 查詢，Bing 回傳多為拜拜、甘蔗機、影音等無關結果。另以分站完整型號搜尋，未取得同型討論。未引用外殼不同的 NA-V150TTS 或前代洗衣機經驗。",
+      "candidateReviews": [],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"NA-V150TT\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22NA-V150TT%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"NA-V150TT\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22NA-V150TT%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"NA-V150TT\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22NA-V150TT%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"NA-V150TT\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22NA-V150TT%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        }
+      ],
+      "representativeSources": []
     }
   ]
 }

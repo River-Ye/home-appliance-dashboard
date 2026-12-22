@@ -2185,8 +2185,8 @@
     "price": {
       "currency": "USD",
       "amount": 314.99,
-      "converted": 10434,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 10430,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Circle Reverse Osmosis 同規格原購買頁公開價 USD 314.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2224,14 +2224,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9606,
+      "converted": 9602,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-20 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-21 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3312,10 +3312,10 @@
     "name": "櫥下 RO 瞬熱雙溫飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 39800,
-      "converted": 39800,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 PChome 同AVE-T2800公開價NT$39,800，未另扣個人券、點數與信用卡回饋。",
+      "amount": 32800,
+      "converted": 32800,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-22 PChome 同AVE-T2800公開價NT$32,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://www.clwater.com.tw/uploads/product/202603/202603041250139f66.png",

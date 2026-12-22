@@ -1604,7 +1604,7 @@
       "amount": 599,
       "converted": 599,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "羅技台灣旗艦店 910-004917 已售完。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
@@ -2822,8 +2822,8 @@
       "amount": 2490,
       "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "羅技台灣旗艦店 910-007262 已售完。保留先前參考價，購買前請確認供貨及實際售價。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-007262 單件 NT$2,490，未扣個人優惠、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2831,7 +2831,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/files/ERGOs_01.jpg?v=1770260024&width=1220",
     "buyUrl": "https://store.logitech.tw/products/ergos?variant=41655899422743",
-    "buyLabel": "羅技台灣旗艦店（910-007262 售完）",
+    "buyLabel": "羅技台灣旗艦店（910-007262）",
     "specs": [
       "類型：右手拇指軌跡球，MX Ergo S 910-007262；非舊 MX Ergo／北美 Plus",
       "握型／慣用手：右手拇指控制球體，金屬傾斜底板可調至 20°；不保證所有手型適合",
@@ -3786,8 +3786,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-15 PChome 同ZA12-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T23:59:59+08:00。"
+    "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-22 PChome 同ZA12-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。"
   },
   "installation": {
     "status": "not_stated",
@@ -3884,8 +3884,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-15 PChome 同FK1-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T23:59:59+08:00。"
+    "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-22 PChome 同FK1-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。"
   },
   "installation": {
     "status": "not_stated",

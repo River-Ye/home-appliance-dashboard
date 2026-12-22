@@ -216,7 +216,7 @@
       "amount": 1190,
       "converted": 1190,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "羅技台灣旗艦店 943-000781 已售完。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
@@ -989,16 +989,16 @@
       "amount": 330,
       "converted": 330,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "Razer 台灣官方商店 Pro Glide 中型 公開售價 NT$330。查核時有免費配送及門市取貨選項，較快送達的配送方案另收 NT$600。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊不需到府安裝；預留桌面空間並確認滑鼠實際追蹤。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0P1900JSQH3/000001_1773050971.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCBF0P-1900JSQH3",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.razer.com/tw-zh/gaming-mouse-mats/razer-pro-glide/RZ02-03331500-R3M1",
+    "buyLabel": "Razer 台灣官方商店",
     "specs": [
       "類型：布面滑鼠墊；Pro Glide M 灰色",
       "表面材質：微編織紋理布料",
@@ -1083,19 +1083,19 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 3390,
-      "converted": 3390,
+      "amount": 3049,
+      "converted": 3049,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "Razer 台灣官網黑色 Atlas 單件優惠價 NT$3,049，原價 NT$3,390。可選免運配送，較快的配送方式另收 NT$300。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊不需到府安裝；桌面空間、平整度及滑鼠相容性自行確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0PA900HJZTL/000001_1718096079.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCBF0P-A900HJZTL",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.razer.com/tw-zh/gaming-mouse-mats/razer-atlas/RZ02-04890100-R3M1",
+    "buyLabel": "Razer 台灣官方商店（黑色）",
     "specs": [
       "類型：玻璃滑鼠墊；Atlas 黑色 RZ02-04890100-R3M1",
       "表面材質：強化玻璃",
@@ -1158,7 +1158,7 @@
     },
     "score": 88,
     "voltage": "不需供電；被動式玻璃滑鼠墊。",
-    "warranty": "台灣可信新品通路，Razer滑鼠墊一年保固；正常磨耗、玻璃破損與人為损傷是否受保依台灣代理條款確認。",
+    "warranty": "Razer 滑鼠墊有限保固一年，磨耗、破裂與人為損傷的適用範圍依原廠條款。",
     "tags": [
       "電競推薦",
       "玻璃",
@@ -1571,16 +1571,16 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "PC PARTY 凱璇資訊 ROG Sheath II XXL 黑色 公開售價 NT$1,290。未另扣會員優惠、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊不需到府安裝；桌面空間、平整度及滑鼠相容性自行確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DSBC0XA900J2M18/000001_1784019335.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0X-A900J2M18",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.pcparty.com.tw/products/asus-rog-sheath-ii-xxl-mouse-pad",
+    "buyLabel": "PC PARTY 凱璇資訊",
     "specs": [
       "類型：布面長桌墊；ROG Sheath II XXL 黑色",
       "表面材質：具散熱設計的柔軟織布",
@@ -1643,7 +1643,7 @@
     },
     "score": 87,
     "voltage": "不需供電；無市電或USB接電需求。",
-    "warranty": "台灣PChome新品通路，所查販售頁明示原廠保固但未核實保固年限；正常磨耗、塗層及人為損傷的受理範圍購前確認。",
+    "warranty": "PC PARTY 台灣商品頁未列明保固年限，正常磨耗、塗層及人為損傷的受理範圍請於購買前確認。",
     "tags": [
       "辦公推薦",
       "電競推薦",
@@ -1765,16 +1765,16 @@
       "amount": 1790,
       "converted": 1790,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "PC PARTY 凱璇資訊 ROG Hone Control Ace L Vitality Edition 公開售價 NT$1,790。通路註明超商寄送需拆外箱，需保留外箱時請先確認宅配方式。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊不需到府安裝；桌面空間、平整度及滑鼠相容性自行確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCANCAA900K5SPD/000001_1782730349.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCANCA-A900K5SPD",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.pcparty.com.tw/products/rog-hone-ace-aiml-vitality-edition-lab-edition",
+    "buyLabel": "PC PARTY 凱璇資訊",
     "specs": [
       "類型：布面滑鼠墊；ROG Hone Control Ace L Vitality Edition 黃色",
       "表面材質：高摩擦控制型布面",
@@ -1837,7 +1837,7 @@
     },
     "score": 90,
     "voltage": "不需供電；無市電或USB接電需求。",
-    "warranty": "台灣PChome新品通路，所查販售頁明示原廠保固但未核實保固年限；正常磨耗、塗層及人為損傷的受理範圍購前確認。",
+    "warranty": "PC PARTY 明列除新品不良外無保固，請在收貨時檢查布面、邊緣及底部。",
     "tags": [
       "電競推薦",
       "控制型",
@@ -1862,16 +1862,16 @@
       "amount": 3399,
       "converted": 3399,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "Razer 台灣官方商店 Firefly V2 Pro 黑色原款 公開售價 NT$3,399。結帳前可確認一般與快速配送的費用及交期。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊不需到府安裝；桌面空間、平整度及滑鼠相容性自行確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0PA900HEDG3/000001_1755496431.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCBF0P-A900HEDG3",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.razer.com/tw-zh/gaming-mouse-mats/razer-firefly-v2-pro/RZ02-04920100-R3M1",
+    "buyLabel": "Razer 台灣官方商店",
     "specs": [
       "類型：硬質滑鼠墊；Firefly V2 Pro 黑色原款",
       "表面材質：微紋理硬質表面；官方未列明聚合物成分",
@@ -1934,7 +1934,7 @@
     },
     "score": 88,
     "voltage": "USB供電，使用隨附USB-C轉USB-A線；所查官方頁未明示電壓／電流，不直接接台灣市電。",
-    "warranty": "台灣PChome新品通路；本次所查頁未核到具體保固年限，電子燈效、表面磨耗及人為損傷的受理範圍購前確認。",
+    "warranty": "Razer 台灣官網銷售，電子燈效與表面耗損的保固範圍依原廠條款，請保留購買憑證。",
     "tags": [
       "電競推薦",
       "硬質",
@@ -1959,16 +1959,16 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "PC PARTY 凱璇資訊 ROG Moonstone Ace L 黑色 公開售價 NT$2,990。未另扣會員優惠、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊不需到府安裝；桌面空間、平整度及滑鼠相容性自行確認。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCANCAA900GL0RG/000001_1786959815.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCANCA-A900GL0RG",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.pcparty.com.tw/products/rog-moonstone-ace-l-gaming-mice-mouse-pads",
+    "buyLabel": "PC PARTY 凱璇資訊",
     "specs": [
       "類型：玻璃滑鼠墊；ROG Moonstone Ace L 黑色",
       "表面材質：9H鋼化玻璃與霧面塗層",
@@ -2031,7 +2031,7 @@
     },
     "score": 90,
     "voltage": "不需供電；無市電或USB接電需求。",
-    "warranty": "台灣PChome新品通路；所查頁未核實玻璃本體及表面磨耗的保固年限與範圍，破裂、人為碰撞或不當清洁購前確認。",
+    "warranty": "PC PARTY 台灣商品頁未列明玻璃本體及表面磨耗的保固範圍，請在收貨時檢查邊角和表面。",
     "tags": [
       "電競推薦",
       "玻璃",
@@ -2249,8 +2249,8 @@
       "currency": "TWD",
       "amount": 1039,
       "converted": 1039,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同8X597AA公開價NT$1,039，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T23:59:59+08:00。",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-22 PChome 同8X597AA公開價NT$1,039，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -2541,16 +2541,16 @@
       "amount": 1150,
       "converted": 1150,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "ZOWIE 台灣官方商店 G-SR III L 公開售價 NT$1,150。未另扣會員優惠、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊，無到府安裝；需確認桌面空間、滑鼠感測器及鼠腳相容性。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DSBC0XA900I3UV4/000001_1782373479.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0X-A900I3UV4",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://zowie.benq.com/zh-tw/mouse-pad/g-sr-iii.html",
+    "buyLabel": "ZOWIE 台灣官方商店",
     "specs": [
       "類型：控制型布面滑鼠墊；G-SR III L",
       "表面材質：ComfortGlide 布面",
@@ -2613,7 +2613,7 @@
     },
     "score": 90,
     "voltage": "非電器，不需供電；被動式滑鼠墊",
-    "warranty": "台灣PChome南紡新品通路；未核得本款專屬保固期限，天然耗損、清潔損傷及受理條件需購前向通路確認。",
+    "warranty": "ZOWIE 台灣官網銷售。本款專屬保固年限未確認，磨耗與清潔損傷的受理範圍請向原廠確認。",
     "tags": [
       "電競推薦",
       "控制取向",
@@ -2638,8 +2638,8 @@
       "amount": 1090,
       "converted": 1090,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同G-SR-SE Rouge II公開價NT$1,090，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T23:59:59+08:00。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-22 PChome 同G-SR-SE Rouge II公開價NT$1,090，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "installation": {
       "status": "not_stated",
@@ -2732,19 +2732,19 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 1088,
-      "converted": 1088,
+      "amount": 1290,
+      "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "PC PARTY 凱璇資訊 QcK Heavy XXL 黑色 公開售價 NT$1,290。未另扣會員優惠、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊，無到府安裝；需確認桌面空間、滑鼠感測器及鼠腳相容性。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DSBC0XA900BQ9CG/000001_1770817342.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0X-A900BQ9CG",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.pcparty.com.tw/products/steelseries-qck-heavy-xxl-gaming-mousepad",
+    "buyLabel": "PC PARTY 凱璇資訊",
     "specs": [
       "類型：控制取向布面滑鼠墊；XXL長桌墊",
       "表面材質：QcK微織布料",
@@ -2807,7 +2807,7 @@
     },
     "score": 87,
     "voltage": "非電器，不需供電；被動式滑鼠墊",
-    "warranty": "台灣PChome新品通路；所選頁未確認專屬保固年限，正常耗損、清潔損傷及退換貨條件需購前確認。",
+    "warranty": "PC PARTY 台灣商品頁未列明保固年限，天然耗損及清潔損傷的受理範圍請向商家確認。",
     "tags": [
       "辦公推薦",
       "電競推薦",
@@ -2830,22 +2830,22 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 1390,
-      "converted": 1390,
+      "amount": 1290,
+      "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "PC PARTY 凱璇資訊 QcK Performance Speed L 黑色 公開售價 NT$1,290。下單請選 L 號 63430，XL 號 63431 的尺寸不同。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊，無到府安裝；需確認桌面空間、滑鼠感測器及鼠腳相容性。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DSBC0XA900IHN91/000001_1782733003.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0X-A900IHN91",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.pcparty.com.tw/products/steelseries-qck-perf-speed-gaming-mousepad-performance",
+    "buyLabel": "PC PARTY 凱璇資訊",
     "specs": [
       "類型：速度取向布面滑鼠墊；Speed L",
-      "表面材質：尼龍混紡編織表面",
+      "表面材質：原廠資料列尼龍混紡，PC PARTY 規格表列「聚脂纖維」，購前請核對料號 63430 的布面材質。",
       "表面特性：低動態摩擦、滑順取向；不同鼠腳與感測器仍需實際確認",
       "底材／防滑：氯丁橡膠泡棉底材",
       "尺寸：寬 490 x 深 420 mm",
@@ -2905,7 +2905,7 @@
     },
     "score": 87,
     "voltage": "非電器，不需供電；被動式滑鼠墊",
-    "warranty": "台灣PChome新品通路；所選頁未確認專屬保固年限，正常耗損、清潔損傷及退換貨條件需購前確認。",
+    "warranty": "PC PARTY 台灣商品頁未列明保固年限，天然耗損及清潔損傷的受理範圍請向商家確認。",
     "tags": [
       "電競推薦",
       "速度取向",

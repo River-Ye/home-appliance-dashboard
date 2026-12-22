@@ -723,13 +723,13 @@
       "currency": "TWD",
       "amount": 6840,
       "converted": 6840,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 PChome 同UP006 1260公開價NT$6,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15SP/000001_1779286467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15SP",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "電動升降",
       "商品尺寸：約長 120 × 寬 60 × 高 71 cm",
@@ -823,8 +823,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-21 賣場標示預購，預計出貨日 2026/12/24 至 2026/12/29。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",

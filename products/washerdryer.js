@@ -335,9 +335,9 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-20 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T10:00:59+08:00。"
+      "note": "2026-12-22 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T10:00:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -867,15 +867,15 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/826F52E782-SP-22137065.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 31271,
-      "converted": 31271,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "amount": 34022,
+      "converted": 34022,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-20 Yahoo 購物中心自營 BWDV100EJ 單件 NT$31,271，未扣點數或信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
+      "note": "Yahoo 購物中心自營 BWDV100EJ 單件 NT$34,022，未另扣點數、個人券或信用卡回饋。公開活動至 2027-03-31 23:59（台灣時間）。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（自營）",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12318104",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/HITACHI%E6%97%A5%E7%AB%8B10%E5%85%AC%E6%96%A4%E6%97%A5%E6%9C%AC%E5%8E%9F%E8%A3%9DAI%E6%99%BA%E6%85%A7%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%84%AB%E7%83%98%E6%B4%97%E8%A1%A3%E6%A9%9FBWDV100EJ-11998155.html",
     "specs": [
       "洗烘衣機：HITACHI日立10公斤日本原裝AI智慧直立式洗脫烘洗衣機BWDV100EJ",
       "洗/乾容量：10kg / 5.5kg",
@@ -1292,9 +1292,9 @@
       "currency": "TWD",
       "amount": 21912,
       "converted": 21912,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:59:59+08:00。"
+      "note": "2026-12-22 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T08:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -2661,8 +2661,8 @@
       "currency": "TWD",
       "amount": 37716,
       "converted": 37716,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 PChome 同NA-SD10TB公開價NT$37,716，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:59:59+08:00。",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-22 PChome 同NA-SD10TB公開價NT$37,716，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -3170,11 +3170,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 67860,
-      "converted": 67860,
+      "amount": 64201,
+      "converted": 64201,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 myfone 左開式 NA-LX128EL 含基本安裝與舊機回收，公開網路限定價 67,860 元，未扣結帳折扣、登錄贈品或信用卡回饋。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "myfone 左開款 NA-LX128EL 網路限定價 NT$64,201，含基本安裝及舊機回收，未扣登錄贈品或回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3284,8 +3284,8 @@
       "amount": 34900,
       "converted": 34900,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同EWW1143R7WC公開價NT$34,900，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3293,7 +3293,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBH1RA900IQMPQ/000001_1746415086.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH1R-A900IQMPQ",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：獨立式滾筒洗脫烘；左開門",
       "洗/乾容量：11kg / 7kg",
@@ -4018,17 +4018,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 39900,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-18",
-      "note": "查過同型號飛比及比價撿便宜，新品通路有目前公開報價但未取得更早同 SKU 同服務條件並可驗證庫存的低點。比價搜尋中個人拍賣與未核安裝組合不作史低。"
+      "converted": 39900,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1289426089&cgp=42900",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 CHIMEI WS-H139WD 13 公斤熱泵式滾筒洗脫烘",
+      "evidenceSnippet": "momo 購物網 CHIMEI WS-H139WD 13 公斤熱泵式滾筒洗脫烘（品號 15683693）。LBJ 價格歷史顯示，2026-12-05 的最低價為 NT$39,900。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-22",
+      "note": "Lowcast 同品號 11 月 23 日亦記錄 NT$39,900。實際安裝與搬運費依通路確認。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

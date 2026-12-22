@@ -301,11 +301,11 @@
     "name": "跨越奇兵旗艦越障掃拖王者",
     "price": {
       "currency": "TWD",
-      "amount": 29912,
-      "converted": 29912,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 32980,
+      "converted": 32980,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同Saros 20公開價NT$29,912，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-22 PChome 同Saros 20公開價NT$32,980，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JMMCO/000001_1769061975.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JMMCO",
@@ -498,11 +498,11 @@
     "name": "滾筒全自動洗拖烘掃地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 19999,
-      "converted": 19999,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 16888,
+      "converted": 16888,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同Qrevo Curv 2 Flow公開價NT$19,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-22 PChome 同Qrevo Curv 2 Flow公開價NT$16,888，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JA04J/000001_1783562731.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
@@ -598,8 +598,8 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-21 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-22 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JRDAS/000001_1771917633.jpg",
@@ -694,11 +694,11 @@
     "name": "無限續航滾筒洗地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 17999,
-      "converted": 17999,
+      "amount": 15999,
+      "converted": 15999,
       "basis": "retailer_current",
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 PChome 同DEEBOT X11 PRO公開價NT$17,999，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-22 PChome 同DEEBOT X11 PRO公開價NT$15,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J5HJ0/000001_1766715791.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JU2MC",
@@ -1381,8 +1381,8 @@
     "price": {
       "currency": "EUR",
       "amount": 949,
-      "converted": 33598,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 33571,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-13 德國官網已選黑色標準基站套裝，公開價 949 歐元，可加入購物車。未選配件組合。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1479,8 +1479,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18274,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 18268,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
@@ -1763,15 +1763,15 @@
     "name": "旋風全能掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 13980,
-      "converted": 13980,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同Roomba Plus 405 Combo公開價NT$13,980，未另扣個人券、點數與信用卡回饋。",
+      "amount": 13281,
+      "converted": 13281,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營 Roomba Plus 405 Combo 單件 NT$13,281，未另扣點數、個人券或信用卡回饋。公開活動至 2027-03-31 23:59（台灣時間）。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900ITF88/000001_1782803241.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900ITF88",
-    "buyLabel": "PChome 24h購物（廠商出貨）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E7%BE%8E%E5%9C%8BiRobot-Roomba-Plus-405-Combo-%E5%85%A8%E8%83%BD%E6%97%8B%E9%A2%A8%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-%E7%B8%BD%E4%BB%A3%E7%90%86%E4%BF%9D%E5%9B%BA1-1%E5%B9%B4-11627286.html",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "旋風清潔",
       "全能掃拖",
@@ -1791,7 +1791,7 @@
     "recommendation": "同類推薦：列入 iRobot 次旗艦代表機種，適合和同品牌下一階機型一起比較。",
     "score": 84,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 官方直營賣場標示總代理保固 1 年。",
     "tags": [
       "次旗艦",
       "Roomba",
@@ -2056,11 +2056,11 @@
     "name": "自清潔掃拖一體全能機器人",
     "price": {
       "currency": "TWD",
-      "amount": 11112,
-      "converted": 11112,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 11000,
+      "converted": 11000,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同Omni E25公開價NT$11,112，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-22 PChome 同Omni E25公開價NT$11,000，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900IUBA2/000001_1782120226.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900IUBA2",
@@ -2644,8 +2644,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18218,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 18212,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2842,8 +2842,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13249,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 13245,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
@@ -3787,11 +3787,11 @@
     "name": "Xiaomi 掃拖機器人 6",
     "price": {
       "currency": "TWD",
-      "amount": 14111,
-      "converted": 14111,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "amount": 14999,
+      "converted": 14999,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-20 PChome 同PV32GL公開價NT$14,111，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-22 PChome 同PV32GL公開價NT$14,999，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",

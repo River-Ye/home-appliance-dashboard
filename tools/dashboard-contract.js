@@ -1,5 +1,5 @@
 const EXPECTED_CATEGORY_COUNT = 37;
-const EXPECTED_PRODUCT_COUNT = 1331;
+const EXPECTED_PRODUCT_COUNT = 1334;
 const MIN_PRODUCTS_PER_CATEGORY = 20;
 const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["tv", 49],
@@ -11,7 +11,7 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["aircon", 30],
   ["robot", 56],
   ["vacuum", 38],
-  ["washer", 27],
+  ["washer", 28],
   ["dryer", 29],
   ["washerdryer", 39],
   ["garmentcare", 20],
@@ -29,7 +29,7 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["waterheater", 48],
   ["bidet", 23],
   ["smartlock", 56],
-  ["wifi", 60],
+  ["wifi", 62],
   ["network-switch", 20],
   ["standingdesk", 28],
   ["chair", 32],
@@ -45,7 +45,7 @@ const WASHER_DRYER_CAPACITY_PATTERN = /^洗\/乾容量：\d+(?:\.\d+)?kg \/ \d+(
 const DIMENSION_CATEGORY_COUNTS = new Map([
   ["tv", 49],
   ["soundbar", 39],
-  ["washer", 27],
+  ["washer", 28],
   ["dryer", 29],
   ["washerdryer", 39],
   ["garmentcare", 20],

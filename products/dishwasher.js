@@ -540,12 +540,12 @@
       "currency": "TWD",
       "amount": 28888,
       "converted": 28888,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 PChome 同EFF3360VWB公開價NT$28,888，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR35-A900JVAOT",
     "specs": [
       "洗碗機：Electrolux 伊萊克斯 60cm 13人份 300系列自動開門獨立式洗碗機(EFF3360VWB)",
@@ -3344,8 +3344,8 @@
       "currency": "TWD",
       "amount": 39888,
       "converted": 39888,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同EFF5581SXA公開價NT$39,888，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3354,7 +3354,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMBH1QA900I2KMQ/000001_1789972047.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH1Q-A900I2KMQ",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：60公分獨立式，15人份",
       "SpaceFlex中式碗籃；第三層餐具抽屜與可調整碗籃",
@@ -3444,8 +3444,8 @@
       "currency": "TWD",
       "amount": 49888,
       "converted": 49888,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同EFF7591SXA公開價NT$49,888，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -3454,7 +3454,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMBH1QA900I20R4/000001_1789971238.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH1Q-A900I20R4",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：60公分獨立式，15人份",
       "SpaceFlex中式碗籃；第三層餐具抽屜與可調整碗籃",

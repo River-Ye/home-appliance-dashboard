@@ -17,15 +17,15 @@
     "name": "輕量智能無線吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 21900,
-      "converted": 21900,
-      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "原商品頁已失效，暫留先前參考價。其他銀黃版缺少軟質刷及延長軟管，購買前請確認 SV46 版本和配件。",
+      "amount": 19900,
+      "converted": 19900,
+      "confidence": "2026-12-22 預購價，交期待確認",
+      "note": "萬家福銀灰 HEPA 版預購價 NT$19,900，採客訂交貨，配送日期由專人另行聯繫。未扣除結帳優惠。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900JVQDR/000001_1775552057.jpg",
-    "buyUrl": "https://www.jarvis.com.tw/appliances/dyson/dyson-v12-detect-slim-fluffy-sv46/",
-    "buyLabel": "Jarvis 家電購物（原頁失效）",
+    "buyUrl": "https://online.uni-prosperity.com.tw/zh/dyson%E6%88%B4%E6%A3%AE/4110007400101.html",
+    "buyLabel": "萬家福線上購物（預購）",
     "specs": [
       "輕量無線",
       "雷射顯塵",
@@ -39,14 +39,14 @@
       "顯塵很實用"
     ],
     "cons": [
-      "價格高",
+      "目前通路採預購，交貨日期須另行確認",
       "集塵筒容量較小"
     ],
     "bestFor": "日常灰塵、毛髮、地板與床墊快速清潔。",
     "recommendation": "綜合推薦：Dyson V12 輕量、雷射偵測與清潔評價穩，台灣通路售後清楚，比更大機種更常被拿起來用。",
     "score": 93,
     "voltage": "110V 台灣公司貨",
-    "warranty": "台灣原廠公司貨，主機2年原廠授權保固；依同SV46銀灰HEPA版刊登條款",
+    "warranty": "萬家福台灣商品頁標示銀灰 SV46 保固兩年，請留存購買憑證，實際範圍依保證書。",
     "tags": [
       "輕量",
       "顯塵",
@@ -1975,13 +1975,13 @@
       "currency": "TWD",
       "amount": 9900,
       "converted": 9900,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同WQ71-2BSWF公開價NT$9,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h52/h5d/351316137377822.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH01-A900I8NBF",
-    "buyLabel": "PChome 24h",
+    "buyLabel": "PChome 24h（當日價格／供貨待確認）",
     "specs": [
       "無線吸塵器",
       "直立／手持使用",
@@ -2267,8 +2267,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26499,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 26490,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2309,14 +2309,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22524,
+      "converted": 22516,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-20 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-21 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",

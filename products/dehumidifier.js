@@ -17,11 +17,11 @@
     "name": "16 公升高效型變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 15840,
-      "converted": 15840,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 15488,
+      "converted": 15488,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 PChome 同F-YV32NN公開價NT$15,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-22 PChome 同F-YV32NN公開價NT$15,488，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J0L88/000001_1776323540.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
@@ -799,11 +799,11 @@
     "name": "9 公升除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 8811,
-      "converted": 8811,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "amount": 8615,
+      "converted": 8615,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 PChome 同F-Y18PN公開價NT$8,811，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-22 PChome 同F-Y18PN公開價NT$8,615，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ00A900JB38A/000001_1776329911.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
@@ -1093,10 +1093,10 @@
     "name": "PuriCare 雙變頻除濕機經典款白",
     "price": {
       "currency": "TWD",
-      "amount": 15900,
-      "converted": 15900,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同DD141QWE0公開價NT$15,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 18900,
+      "converted": 18900,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-22 Yahoo購物中心同DD141QWE0公開價NT$18,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900JBQP2/000001_1759892926.jpg",
@@ -1583,11 +1583,11 @@
     "name": "6L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 5571,
-      "converted": 5571,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 5447,
+      "converted": 5447,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同F-Y12PS公開價NT$5,571，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-22 PChome 同F-Y12PS公開價NT$5,447，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J9FH9/000001_1776325410.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J9FH9",
@@ -2888,11 +2888,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 10440,
-      "converted": 10440,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 10208,
+      "converted": 10208,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同F-YV20QBH公開價NT$10,440，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-22 PChome 同F-YV20QBH公開價NT$10,208，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -3492,19 +3492,19 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 14399,
-    "converted": 14399,
+    "amount": 14349,
+    "converted": 14349,
     "basis": "retailer_current",
-    "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-    "note": "好市多會員含運單價 NT$14,399，原價 NT$17,999，商品折扣 NT$3,600。12 月 16 至 20 日每帳號限購 4 組，未扣貨物稅、點數或刷卡回饋。"
+    "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+    "note": "Yahoo 購物中心自營 FD-Y200L Plus 單件 NT$14,349，未另扣點數、個人券或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",
     "note": "移動式機種，通路提供配送，未載明到府安裝。若需另設排水管線，請先確認施工費用。"
   },
   "image": "https://www.costco.com.tw/medias/sys_master/images/h9c/h91/421140992098334.jpg",
-  "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/3M-Filtrete-20-L-Air-Purifier-Dehumidifier-FD-Y200L-Plus/p/157136",
-  "buyLabel": "Costco 好市多｜20L Plus 含運",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12358187",
+  "buyLabel": "Yahoo 購物中心（自營）",
   "specs": [
     "除濕：20L／日（27°C、相對濕度 60%），原廠標示適用 25 坪",
     "水箱：容量 6.2L，滿水水位 5.1L",
@@ -3522,23 +3522,23 @@
   "cons": [
     "水箱在 5.1L 就會提示滿水，長時間使用要留意倒水頻率",
     "好市多規格列 18.7 kg，搬運按原廠手冊較重的 19.1 kg 估算",
-    "需另計濾網成本及好市多會員資格"
+    "清淨功能需另計更換濾網的費用。"
   ],
-  "bestFor": "在臥室或小客廳同時需要除濕、乾衣和空氣過濾的好市多會員。",
+  "bestFor": "希望在臥室或小客廳同時除濕、乾衣和過濾空氣的家庭。",
   "recommendation": "與 FD-Y200L 比價時請確認 Plus 後綴。若主要為了空氣清淨，先按 10.5 坪上限評估，較大空間可分開配置清淨機。",
   "releaseDate": "找不到",
   "historicalLow": {
     "status": "found",
-    "amount": 14399,
+    "amount": 14349,
     "currency": "TWD",
-    "converted": 14399,
-    "sourceUrl": "https://bijia.tw/p/9f8107fe-f99c-40c4-8194-57f9da27117e",
-    "sourceTitle": "price-compass｜3M FD-Y200L Plus 20L 好市多歷史價格",
-    "evidenceSnippet": "好市多 157136 的逐日有貨價格在 2026-10-12 至 10-24 共 13 天記錄 NT$14,399，10-30 回到 NT$17,999。熱門連鎖比價相同貨號也記錄最低 NT$14,399。",
+    "converted": 14349,
+    "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1295972018&cgp=14349",
+    "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 3M FD-Y200L Plus 20L 雙效空氣清淨除濕機",
+    "evidenceSnippet": "Yahoo 購物中心 3M FD-Y200L Plus 20L 雙效空氣清淨除濕機（品號 12358187）。LBJ 價格歷史顯示，2026-12-18 的最低價為 NT$14,349。",
     "sourceKind": "price_history",
     "confidence": "medium",
-    "checkedAt": "2026-12-14",
-    "note": "限台灣好市多線上購物同款 Plus 版可查紀錄，需會員資格，未扣點數、信用卡回饋或退稅。追蹤期間有缺日，未涵蓋所有通路與上市以來每一天。"
+    "checkedAt": "2026-12-22",
+    "note": "只採 Plus 版本，排除舊款 FD-Y200L 及濾網。Yahoo 自營同賣場本日亦標 NT$14,349。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -3574,12 +3574,11 @@
   },
   "score": 86,
   "voltage": "台灣 110V／60Hz，除濕 275W",
-  "warranty": "台灣好市多商品頁標示保固 1 年，請保留購買證明，依 3M 保固條款辦理。",
+  "warranty": "Yahoo 自營頁列原廠保固 1 年，範圍依 3M 保固條款，請保留購買憑證。",
   "tags": [
     "20L 除濕",
     "空氣清淨",
     "室內乾衣",
-    "好市多",
     "一級能效"
   ]
 },

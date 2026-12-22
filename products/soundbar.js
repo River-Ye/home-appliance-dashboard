@@ -215,9 +215,9 @@
       "currency": "TWD",
       "amount": 11305,
       "converted": 11305,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同HT-B600公開價NT$11,305，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T19:58:59+08:00。"
+      "note": "2026-12-22 Yahoo購物中心同HT-B600公開價NT$11,305，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T19:58:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMC1Q/000001_1781726516.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613",
@@ -315,9 +315,9 @@
       "currency": "TWD",
       "amount": 19314,
       "converted": 19314,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同HT-A7100公開價NT$19,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T19:58:59+08:00。"
+      "note": "2026-12-22 Yahoo購物中心同HT-A7100公開價NT$19,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T19:58:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
@@ -1121,8 +1121,8 @@
       "currency": "TWD",
       "amount": 9491,
       "converted": 9491,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同HT-S40R公開價NT$9,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T19:58:59+08:00。",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-22 Yahoo購物中心同HT-S40R公開價NT$9,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T19:58:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
@@ -1619,9 +1619,9 @@
       "currency": "TWD",
       "amount": 25180,
       "converted": 25180,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同HT-A8000公開價NT$25,180，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T19:58:59+08:00。"
+      "note": "2026-12-22 Yahoo購物中心同HT-A8000公開價NT$25,180，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T19:58:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165",
@@ -2023,8 +2023,8 @@
     "price": {
       "currency": "USD",
       "amount": 999.99,
-      "converted": 33123,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 33112,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 120 同規格原購買頁公開價 USD 999.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2125,8 +2125,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.99,
-      "converted": 16562,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 16556,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 60 同規格原購買頁公開價 USD 499.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2573,14 +2573,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 36069,
+      "converted": 36071,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-20 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-21 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3130,9 +3130,9 @@
       "currency": "TWD",
       "amount": 17300,
       "converted": 17300,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同ROG Gjallar公開價NT$17,300，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T23:59:59+08:00。"
+      "note": "2026-12-22 PChome 同ROG Gjallar公開價NT$17,300，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "installation": {
       "status": "not_stated",
@@ -3652,9 +3652,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23154,
+      "converted": 23146,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {

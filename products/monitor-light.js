@@ -40,8 +40,8 @@
       "amount": 4290,
       "converted": 4290,
       "basis": "retailer_current",
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營，ScreenBar Pro 單件公開價 NT$4,290。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-22 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -49,7 +49,7 @@
     },
     "image": "https://image.benq.com/is/image/benqco/screenbar-pro-black-01?$ResponsivePreset$&fmt=png-alpha",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10991450",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyLabel": "Yahoo 購物中心（自營）（當日價格／供貨待確認）",
     "specs": [
       "類型：桌機螢幕掛燈",
       "配光：ASYM-Light 非對稱前向桌面照明",
@@ -698,16 +698,16 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 990，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "日本橋 3C PCED-805 40 cm 單件 公開售價 NT$990。未另扣會員優惠、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "官方清單附螢幕夾與調節蓋；未標示到府安裝，需自行確認螢幕外殼厚度、上緣形狀與 USB 供電。配件清單未列 USB 電源供應器。"
     },
     "image": "https://shoplineimg.com/5d52c4cef982a4000166da12/6271d946da5fd9002a9cc579/800x.webp?source_format=jpg",
-    "buyUrl": "https://www.kinyo.tw/products/pced-805",
-    "buyLabel": "KINYO 台灣官方商城（已售完）",
+    "buyUrl": "https://www.jpb.com.tw/zh-TW/products/kinyo-pced-805-40cm-%E8%9E%A2%E5%B9%95%E6%8E%9B%E7%87%88",
+    "buyLabel": "日本橋 3C",
     "specs": [
       "類型：40cm 桌機螢幕掛燈，亦標示適用筆電",
       "配光：45° 不對稱前向光學；78 顆 LED",
@@ -723,11 +723,11 @@
       "重量：燈體不含夾具 0.125 kg；夾具不含調節蓋 0.131 kg",
       "隨附配件：Type-C USB 線 150cm、螢幕夾、大小調節蓋各一、六角板手；清單未列電源供應器"
     ],
-    "description": "KINYO PCED-805 以 40cm 燈體、不對稱配光與三段色溫提供入門桌機工作區照明。台灣官方商城保留公開單件價格及一年保固，但中間色溫的兩個官方來源不一致，購買前宜向客服確認。",
+    "description": "PCED-805 燈體長 40 cm，使用不對稱配光並提供三段色溫。日本橋商品頁列中間色溫 4000K，與品牌另一份規格不一致，建議下單前確認。",
     "pros": [
-      "40cm 燈體，官方明列可調螢幕夾厚度",
-      "USB 5V／1A 供電，附 150cm 線材",
-      "台灣官方商城提供一年原廠保固"
+      "燈體長 40 cm，可調整螢幕夾厚度",
+      "USB 5V／1A 供電，附 150 cm 線材",
+      "提供三段色溫和無段亮度調整"
     ],
     "cons": [
       "自動感光、背光及智慧連線未明示",
@@ -739,10 +739,10 @@
     "releaseDate": "找不到",
     "score": 80,
     "voltage": "USB DC 5V／1A、5W；不可直接接市電，USB 供電端需符合額定輸出。",
-    "warranty": "KINYO 台灣官方商城：非人為因素損壞原廠保固一年；退換貨需保留完整包裝與配件。",
+    "warranty": "KINYO 台灣官方列非人為因素損壞保固一年，透過日本橋購買的送修流程請先向商家確認。",
     "tags": [
       "螢幕燈",
-      "台灣官方商城",
+      "台灣通路",
       "40cm",
       "手動調光",
       "入門"
@@ -795,16 +795,16 @@
       "amount": 1180,
       "converted": 1180,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "原商品網址導向品牌首頁，查無同款交易資訊。保留先前參考價，購買前請確認供貨及實際售價。"
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "神腦生活 PCED-855 46cm 單件 NT$1,180，未計點數折抵。"
     },
     "installation": {
       "status": "not_stated",
       "note": "附螢幕夾、大小調節蓋與板手；未標示到府安裝。曲面螢幕雖列為適用，但未列曲率上限，需自行核對外殼厚度與接觸面。配件清單未列 USB 電源供應器。"
     },
     "image": "https://shoplineimg.com/5d52c4cef982a4000166da12/628d8cda7dedc00015b40803/800x.webp?source_format=jpg",
-    "buyUrl": "https://www.kinyo.tw/products/pced855",
-    "buyLabel": "KINYO 台灣官方（原頁轉至首頁）",
+    "buyUrl": "https://online.senao.com.tw/Mart/1339156",
+    "buyLabel": "神腦生活",
     "specs": [
       "類型：46cm 桌機螢幕掛燈",
       "配光：45° 不對稱前向光學；88 顆 LED",
@@ -824,7 +824,7 @@
     "pros": [
       "四段色溫與自動補光，並有斷電記憶",
       "官方分別列出燈體及夾具重量",
-      "台灣官方商城保固一年、配件清單明確"
+      "台灣通路可購，原廠有列出配件明細"
     ],
     "cons": [
       "未列背光或智慧連線",
@@ -836,10 +836,10 @@
     "releaseDate": "找不到",
     "score": 84,
     "voltage": "USB DC 5V／1A、5W；不可直接接市電，USB 供電端需符合額定輸出。",
-    "warranty": "KINYO 台灣官方商城：非人為因素損壞原廠保固一年；退換貨需保留完整包裝與配件。",
+    "warranty": "原廠先前標示非人為因素損壞保固一年，神腦生活購買的保固範圍請向通路確認。",
     "tags": [
       "螢幕燈",
-      "台灣官方商城",
+      "台灣通路",
       "46cm",
       "自動感光",
       "四段色溫"
@@ -1179,9 +1179,9 @@
     "price": {
       "currency": "USD",
       "amount": 103.99,
-      "converted": 3445,
+      "converted": 3443,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。同版本供貨待確認，保留先前參考價。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1278,7 +1278,7 @@
       "amount": 69.99,
       "converted": 2318,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-15 F51BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 69.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1373,9 +1373,9 @@
     "price": {
       "currency": "USD",
       "amount": 85.99,
-      "converted": 2848,
+      "converted": 2847,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-13 Quntis FR52GY 同規格原購買頁公開價 USD 85.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1470,9 +1470,9 @@
     "price": {
       "currency": "USD",
       "amount": 84.99,
-      "converted": 2815,
+      "converted": 2814,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-13 Quntis F45BK 同規格原購買頁公開價 USD 84.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1569,7 +1569,7 @@
       "amount": 69.99,
       "converted": 2318,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-13 Quntis I51GY 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1664,9 +1664,9 @@
     "price": {
       "currency": "USD",
       "amount": 63.99,
-      "converted": 2120,
+      "converted": 2119,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-20 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-15 G66BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 63.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1763,7 +1763,7 @@
       "amount": 69.99,
       "converted": 2318,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-13 Quntis I66BK 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1858,9 +1858,9 @@
     "price": {
       "currency": "USD",
       "amount": 89.99,
-      "converted": 2981,
+      "converted": 2980,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-13 Quntis IMS45BK 同規格原購買頁公開價 USD 89.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {

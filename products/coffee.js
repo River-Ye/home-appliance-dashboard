@@ -1106,7 +1106,7 @@
       "amount": 56900,
       "converted": 56900,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "JURA 台灣總代理原頁標示售完補貨中。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "installation": {
@@ -2178,15 +2178,15 @@
     "name": "La Specialista Arte Evo 半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 25900,
-      "converted": 25900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 26900,
+      "converted": 26900,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 欣格家居 EC9255M 原刊登顯示售完，僅能登記到貨通知。 保留先前參考價 TWD 25,900，購前請先確認供貨與實際金額。"
+      "note": "PChome 24h 官方直營 EC9255M 單台 NT$26,900，含原廠一年保固，未扣會員券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
-    "buyUrl": "https://www.stilusa.com.tw/zh-TW/products/ec9255m",
-    "buyLabel": "欣格家居（已售完／到貨通知）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",
+    "buyLabel": "PChome 24h（官方直營）",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",
@@ -2225,8 +2225,8 @@
       "evidenceSnippet": "",
       "sourceKind": "not_found",
       "confidence": "not_found",
-      "checkedAt": "2026-08-05",
-      "note": "已查 De'Longhi 台灣官方、PChome exact-model 原始頁與 API、FindPrice 與 BigGo；本輪只能重現 27,900–35,900 元現價，沒有附明確日期的可信新品價格曲線。另網頁中的 25,900 元候選實為 TCL 65Q6C 電視，型號不符，不採作本機史低。"
+      "checkedAt": "2026-12-22",
+      "note": "PChome 官方直營原頁與庫存資料可核對當日單台售價，欣格家居則顯示售完。另查 FindPrice、BigGo 與飛比，未找到同規格新品可重現的歷史低點。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2760,17 +2760,17 @@
   "recommendation": "全自動補充推薦：先比較同預算Philips／DeLonghi的清潔方式、奶咖需求與耗材取得，再確認44.5cm深度及水箱上方取放空間。",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 21755,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-12-02",
-    "note": "NC-EA802本輪查FindPrice、Feebee、BigGo與官方／Yahoo／樂天原頁；21755及22900為當期報價，樂天券後20839需領券，未得台灣同型可重現過往日期與條件的史低。中國國補／以舊換新／PLUS會員價與未確認電力版本均排除，不以現價推史低。"
+    "converted": 21755,
+    "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1296454963&cgp=21755",
+    "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Panasonic NC-EA802 全自動義式咖啡機",
+    "evidenceSnippet": "Yahoo 購物中心 Panasonic NC-EA802 全自動義式咖啡機（品號 12368036）。LBJ 價格歷史顯示，2026-12-02 的最低價為 NT$21,755。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-22",
+    "note": "Yahoo 自營原賣場於 12 月 2 日的單台公開活動價 NT$21,755 與曲線一致，12 月 11 日再見同價。排除 NC-EA801 及另行領券的價格。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
   },
   "issueResearch": {
     "status": "no_common_issue",

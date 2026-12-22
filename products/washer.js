@@ -559,9 +559,9 @@
       "currency": "TWD",
       "amount": 17512,
       "converted": 17512,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T08:59:59+08:00。"
+      "note": "2026-12-22 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T08:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -2856,6 +2856,104 @@
       "checkedAt": "2026-11-15",
       "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
     }
+  },
+{
+  "id": "washer-panasonic-na-v150tt",
+  "category": "washer",
+  "brand": "Panasonic",
+  "model": "NA-V150TT",
+  "name": "15 公斤強效抑菌變頻直立式洗衣機（晨霧米）",
+  "rank": 28,
+  "budget": "mid",
+  "releaseDate": "找不到",
+  "warranty": "台灣全聯同型號列保固一年，實際適用項目請核對台灣松下保證書。",
+  "installation": {
+    "status": "included_basic",
+    "note": "Yahoo 自營含標準安裝與舊機回收，偏遠地區及外島不送。搬樓、延長水管或改接排水可能另計。"
+  },
+  "score": 83,
+  "voltage": "台灣 110V／60Hz，BSMI R31017。",
+  "specs": [
+    "洗衣與脫水容量：15 公斤",
+    "直立上掀式、變頻馬達、泡洗淨",
+    "ECONAVI 智慧護衣、nanoAg 抗菌銀離子、雙效自動槽洗淨",
+    "尺寸：寬 60 x 深 68.1 x 高 108.5 cm",
+    "機身重量：46 kg（全聯同型號規格）"
+  ],
+  "description": "機身寬 60 公分，提供 15 公斤洗衣及脫水容量。上掀式設計能在走道較窄的陽台使用，需預留掀蓋空間。",
+  "pros": [
+    "機身正面不需保留滾筒門的迴轉空間",
+    "雙絲屑過濾搭配自動槽洗淨，方便日常保養"
+  ],
+  "cons": [
+    "機身高 108.5 公分，取槽底小件衣物前建議先試伸手深度",
+    "只有洗衣與脫水功能，雨季仍須安排晾曬或烘衣"
+  ],
+  "bestFor": "陽台寬度有限，常集中清洗一家人衣物的家庭。",
+  "recommendation": "先量水龍頭位置、排水管後方空間和上方吊櫃高度。晨霧米的完整通路型號為 NA-V150TT-LW，購買時留意與不鏽鋼版 TTS 的差別。",
+  "tags": [
+    "15kg",
+    "直立式",
+    "變頻",
+    "台灣製"
+  ],
+  "channel": "tw",
+  "historicalLow": {
+    "status": "found",
+    "amount": 17716,
+    "currency": "TWD",
+    "converted": 17716,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1H-A900KGQX7",
+    "sourceTitle": "Lowcast｜Panasonic NA-V150TT-LW DPAI1H-A900KGQX7",
+    "evidenceSnippet": "PChome DPAI1H-A900KGQX7 晨霧米 NA-V150TT-LW 的 41 天價格紀錄中，最低 17,716 元，最高 18,540 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-22",
+    "note": "採同型號晨霧米新品公開價格紀錄，排除 TTS、其他顏色、個人折價券及銀行回饋。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-22",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"NA-V150TT\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22NA-V150TT%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"NA-V150TT\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22NA-V150TT%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"NA-V150TT\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22NA-V150TT%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"NA-V150TT\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22NA-V150TT%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      }
+    ]
+  },
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12342048",
+  "buyLabel": "Yahoo購物中心｜自營晨霧米",
+  "image": "https://img.yec.tw/zp/MerchandiseImages/5CB7D000FA-SP-23791000.jpg",
+  "price": {
+    "currency": "TWD",
+    "amount": 18201,
+    "converted": 18201,
+    "basis": "retailer_current",
+    "confidence": "2026-12-22 核對 Yahoo 自營賣場主商品及同型號公開價",
+    "note": "晨霧米單件公開活動價，未另扣登記回饋、點數及信用卡優惠。配送由廠商聯繫約定，實際時間以物流通知為準。"
   }
+}
 ]);
 })();

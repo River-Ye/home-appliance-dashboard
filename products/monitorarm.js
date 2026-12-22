@@ -118,36 +118,36 @@
     "name": "TAYLOR 27KG 57 吋鋁合金氣壓式螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 2849,
-      "converted": 2849,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
+      "amount": 2999,
+      "converted": 2999,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "Raymii 瑞米官方商店 LS-104-M1 單臂款 公開售價 NT$2,999。未另扣會員優惠、點數或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900I6VLQ/000001_1734668162.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900I6VLQ",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://store.raymii.com.tw/products/raymii-ls-104-m1-heavy-duty-aluminum-monitor-arm",
+    "buyLabel": "Raymii 瑞米官方商店",
     "specs": [
-      "支援 24-57 吋",
-      "承重 2-27kg",
-      "VESA 中心最高 660mm",
-      "可支援三星 49 吋 Odyssey G9 類大型曲面螢幕",
-      "USB3.0 / Type-C"
+      "支援 24 至 57 吋，平面螢幕承重 2 至 27 kg，曲面螢幕承重 2 至 22 kg",
+      "支援 VESA 75 × 75、100 × 100 mm，未附延伸片",
+      "夾桌適用桌板厚度 10 至 45 mm，穿桌適用 10 至 40 mm",
+      "氣壓式升降，手臂可伸展 485 mm，底座有 USB 3.0 和 Type-C 各一埠"
     ],
-    "description": "Raymii LS-104-M1 是 27kg 級高承重支架，特別強調大型曲面螢幕不下垂與較高 VESA 中心。",
+    "description": "TAYLOR 系列的鋁合金單臂支架，可用於最大 57 吋的螢幕。曲面機種的承重上限比平面機種低 5 kg，購買前請先核對螢幕本體重量。",
     "pros": [
-      "27kg 承重足以涵蓋多數 49/57 吋螢幕",
-      "VESA 中心高度較適合大螢幕",
-      "I/O 底座方便"
+      "原廠分列平面與曲面螢幕承重",
+      "可調整高度及俯仰角度",
+      "底座提供兩種 USB 接口"
     ],
     "cons": [
       "大螢幕安裝需要兩人與穩固桌板",
       "使用前仍需確認螢幕實際重量不含腳架"
     ],
-    "bestFor": "需要把 49 吋 Odyssey G9 類超寬螢幕架高並保持可調的人。",
-    "recommendation": "57 吋高承重推薦：27kg 加高中心點對超寬螢幕很實用，價格也還在可接受範圍。",
+    "bestFor": "需要調整大螢幕位置，螢幕重量及 VESA 孔距符合規格的人。",
+    "recommendation": "安裝 49 或 57 吋曲面螢幕前，先核對不含腳架的重量與 VESA 孔距。原廠建議曲面機種預留 3 kg 餘裕。量好桌板厚度後再選夾桌或穿桌，建議兩人安裝。",
     "score": 90,
     "voltage": "無需用電；台灣通路",
-    "warranty": "依 PChome/供應商頁面；安裝前確認桌板厚度與 VESA 規格",
+    "warranty": "瑞米台灣官方商店列非人為因素損壞保固一年，請留存購買憑證。",
     "tags": [
       "懸臂支架",
       "57吋",
@@ -218,20 +218,20 @@
     "name": "HALO MAX 27KG 57 吋鋁合金氣壓式螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 2279,
-      "converted": 2279,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "amount": 2799,
+      "converted": 2799,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "Raymii 瑞米官方商店 HALO-MAX2-1M 單臂款 公開售價 NT$2,799。未另扣會員優惠、點數或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JVFLM/000001_1775109563.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JVFLM",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://store.raymii.com.tw/products/raymii-halo-max2-1m-heavy-duty-aluminum-monitor-arm",
+    "buyLabel": "Raymii 瑞米官方商店",
     "specs": [
-      "支援 57 吋級距",
-      "承重 0-27kg",
-      "三軸旋轉",
-      "氣壓彈簧",
-      "USB3.0 底座"
+      "支援 17 至 57 吋，承重 0 至 27 kg，曲面螢幕建議預留 3 kg 餘裕",
+      "適用 VESA 75 × 75、100 × 100 mm",
+      "夾桌適用桌板厚度 10 至 85 mm，穿桌適用 30 至 60 mm、孔徑 12 至 45 mm",
+      "氣壓彈簧可零負重懸停，底座有兩個 USB 3.0 埠"
     ],
     "description": "Raymii HALO-MAX2-1M 是 27kg 級高承重款，適合想要較大承重但預算低於三千元的使用者。",
     "pros": [
@@ -244,10 +244,10 @@
       "大螢幕需確認桌板夾持面積"
     ],
     "bestFor": "想用較低預算支撐 49 吋或更大曲面螢幕的人。",
-    "recommendation": "高承重 CP 候選：27kg 規格很強，適合預算有限但螢幕重量不輕的配置。",
+    "recommendation": "49 或 57 吋螢幕請確認 VESA 孔距、不含腳架的實際重量與重心。先核對桌板厚度與夾桌或穿桌空間，大型曲面螢幕建議由兩人安裝。",
     "score": 88,
     "voltage": "無需用電；台灣通路",
-    "warranty": "依 PChome/供應商頁面；安裝前確認桌板厚度與 VESA 規格",
+    "warranty": "瑞米台灣官方商店列非人為因素損壞保固一年，請留存購買憑證。",
     "tags": [
       "懸臂支架",
       "57吋",
@@ -618,20 +618,20 @@
     "name": "MOJO 20KG 49 吋超高承重螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 1019,
-      "converted": 1019,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 1199,
+      "converted": 1199,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "瑞米台灣官方商店 LS-114-S1 單支售價 NT$1,199，未另扣優惠券或點數。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900IWS5L/000001_1749202897.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900IWS5L",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://store.raymii.com.tw/products/raymii-ls-114-s1-heavy-duty-monitor-arm",
+    "buyLabel": "Raymii 瑞米官方商店",
     "specs": [
-      "支援 49 吋級距",
-      "承重 20kg",
-      "彈簧反向支撐",
-      "可旋轉/俯仰",
-      "適合大尺寸曲面螢幕"
+      "支援 17 至 49 吋，承重上限 20 kg，適合符合重量上限的大型曲面螢幕",
+      "快拆 VESA 75 × 75、100 × 100 mm，支援彈簧反向支撐",
+      "夾桌適用桌板厚度 10 至 85 mm，穿桌適用 10 至 75 mm",
+      "中柱高 409 mm，俯仰範圍 −20° 至 +50°，可左右旋轉各 90°"
     ],
     "description": "Raymii LS-114-S1 是價格很低的 20kg 級螢幕懸臂支架，適合先控制支架預算。",
     "pros": [
@@ -644,10 +644,10 @@
       "大螢幕建議優先確認桌夾穩定度"
     ],
     "bestFor": "預算有限，但需要支撐 34-49 吋寬螢幕的人。",
-    "recommendation": "低價高承重推薦：規格漂亮但價格低，適合願意自己仔細安裝調校的人。",
+    "recommendation": "49 吋曲面螢幕請先核對不含底座的重量、VESA 孔距及重心，再量桌板厚度，確認夾桌或穿桌空間。建議兩人安裝，57 吋超出原廠適用範圍。",
     "score": 84,
     "voltage": "無需用電；台灣通路",
-    "warranty": "依 PChome/供應商頁面；安裝前確認桌板厚度與 VESA 規格",
+    "warranty": "瑞米官方商店列非人為因素損壞保固一年，請保留購買憑證。",
     "tags": [
       "懸臂支架",
       "49吋",
@@ -718,20 +718,20 @@
     "name": "MOJO 20KG 49 吋加高型超高承重螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 1379,
-      "converted": 1379,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "amount": 1599,
+      "converted": 1599,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "Raymii 瑞米官方商店 LS-114-EX-M1 加高款 公開售價 NT$1,599。未另扣會員優惠、點數或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JVFY0/000001_1775114085.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JVFY0",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://store.raymii.com.tw/zh-hant/products/raymii-ls-114-ex-m1-heavy-duty-monitor-arm",
+    "buyLabel": "Raymii 瑞米官方商店",
     "specs": [
-      "支援 49 吋級距",
-      "承重 20kg",
-      "加高型",
-      "三軸旋轉",
-      "適合大重量曲面螢幕"
+      "支援 17 至 49 吋，承重上限 20 kg，適用符合重量限制的大型曲面螢幕",
+      "加高型中柱高 803 mm，手臂可伸展 242 mm",
+      "適用 VESA 75 × 75、100 × 100 mm，俯仰範圍 −20° 至 +50°",
+      "夾桌適用桌板厚度 10 至 85 mm，穿桌適用 10 至 48 mm"
     ],
     "description": "Raymii LS-114-EX-M1 是 LS-114 系列的加高款，適合需要把 49 吋螢幕抬高或桌面配置較特殊的人。",
     "pros": [
@@ -744,10 +744,10 @@
       "不建議忽略桌板厚度與夾具限制"
     ],
     "bestFor": "需要把 34-49 吋寬螢幕抬高、或螢幕下方要放音響/設備的人。",
-    "recommendation": "加高款推薦：若一般支架高度不夠，這台比直接買 27kg 款便宜。",
+    "recommendation": "需要架高 49 吋螢幕時可考慮這款，57 吋超出原廠範圍。安裝前請確認 VESA 孔距、不含底座的螢幕重量、桌板厚度及夾桌或穿桌位置，建議兩人安裝。",
     "score": 85,
     "voltage": "無需用電；台灣通路",
-    "warranty": "依 PChome/供應商頁面；安裝前確認桌板厚度與 VESA 規格",
+    "warranty": "瑞米台灣官方商店列非人為因素損壞保固一年，請留存購買憑證。",
     "tags": [
       "懸臂支架",
       "49吋",
@@ -1525,8 +1525,8 @@
       "currency": "TWD",
       "amount": 2901,
       "converted": 2901,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同BSH01公開價NT$2,901，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T23:59:59+08:00。",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-22 PChome 同BSH01公開價NT$2,901，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGU1A900I6WCY/000001_1754374453.jpg",
@@ -1623,8 +1623,8 @@
       "currency": "TWD",
       "amount": 4791,
       "converted": 4791,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同BDH01公開價NT$4,791，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-21T23:59:59+08:00。",
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-22 PChome 同BDH01公開價NT$4,791，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGU1A900IX2MD/000001_1749518938.jpg",
@@ -2159,14 +2159,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11935,
+      "converted": 11936,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-20 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-21 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

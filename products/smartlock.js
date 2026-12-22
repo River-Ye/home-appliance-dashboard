@@ -2023,9 +2023,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40746,
+      "converted": 40731,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-13 Lockin V7 Max 同規格原購買頁公開價 HKD 9,638，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -3585,14 +3585,15 @@
     "name": "D310 三合一電子指紋輔助鎖",
     "price": {
       "currency": "TWD",
-      "amount": 8990,
-      "converted": 8990,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 9500,
+      "converted": 9500,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "note": "MYFEEL 產品館 WAFERLOCK D310 單組售價 NT$9,500，含原廠標準安裝。特殊門型及追加施工費用請另詢。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE36A900EXHPC/000001_1776403865.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DECE36-A900EXHPC",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.myfeel-tw.com/products/waferlock-d310",
+    "buyLabel": "MYFEEL 產品館",
     "specs": [
       "指紋/卡片/密碼",
       "輔助鎖",
@@ -3601,8 +3602,8 @@
     ],
     "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
     "pros": [
-      "WAFERLOCK 通路能見度高",
-      "PChome 正常新品頁，價格與圖片可查核"
+      "單組含原廠標準安裝及四顆鹼性電池",
+      "可登錄 100 組指紋、100 張卡片及 4 組密碼"
     ],
     "cons": [
       "安裝前需確認門型與加價項目",
@@ -3612,7 +3613,7 @@
     "recommendation": "台灣品牌輔助鎖：價格好入手，適合補強既有門鎖。",
     "score": 82,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
-    "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
+    "warranty": "購買頁未明列保固年限，請保留憑證並向 MYFEEL 或維夫拉克確認原廠保固及到府維修範圍。",
     "tags": [
       "台灣品牌",
       "輔助鎖",
@@ -3669,6 +3670,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "單組價格含原廠標準安裝。先確認門厚、門向、鎖體及天地栓，特殊門型或追加施工費用請另詢。"
     }
   },
   {

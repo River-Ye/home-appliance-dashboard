@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-21T00:00:00+08:00",
-    "total": 1331,
-    "researchedThisRun": 5,
-    "found": 390,
-    "missing": 941,
+    "checkedAt": "2026-12-22T00:00:00+08:00",
+    "total": 1334,
+    "researchedThisRun": 3,
+    "found": 391,
+    "missing": 943,
     "byConfidence": {
       "official": 193,
-      "not_found": 938,
+      "not_found": 940,
       "retailer_explicit": 27,
       "credible_article": 57,
-      "high": 89,
+      "high": 90,
       "medium": 24,
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-21 僅新增 HITACHI RD-340VJ、HITACHI RD-460VJ、Honeywell HN16LN、ASUS PG32UCDM3、Ecovacs DEEBOT T90S PRO 的獨立逐型號研究；既有1326筆證據、決策與實際查核日期原樣保留，保留原有398筆逐人回報，新增7筆 PG32UCDM3 海外到貨損傷的一手紀錄。"
+    "scopeNote": "2026-12-22 僅新增 TP-Link Archer BE225、TP-Link Archer GE230、Panasonic NA-V150TT 的獨立逐型號研究；同步 KBKCK3UH6 名稱與選項標示，保留舊查核的原始摘錄、決策與日期，405筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -37838,14 +37838,14 @@
       "category": "keyboard",
       "brand": "Keychron",
       "model": "KBKCK3UH6",
-      "name": "K3 Ultra 8K 75%矮軸三模機械鍵盤（黑色注音 K Pro靜音紅軸）",
+      "name": "K3 Ultra 8K 75% 矮軸三模機械鍵盤（黑色注音靜音紅軸）",
       "previousReleaseDate": "找不到",
       "releaseDate": "找不到",
       "sourceUrl": "https://www.keychron.com.tw/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard?variant=48471088234755",
       "sourceTitle": "Keychron Taiwan K3 Ultra8K KBKCK3UH6 selected官方原頁",
       "evidenceSnippet": "原頁選定黑色注音Keychron KPro靜音紅KBKCK3UH6，未明示此台灣SKU發售日期。",
       "confidence": "not_found",
-      "reason": "Keychron官方2026-02-17募資新聞為全球MilkPOM軸系列，非台灣注音KPro靜音紅發售；台灣圖片建立日/店家上架日/手冊更新日均不能代替上市日。",
+      "reason": "Keychron官方2026-02-17募資新聞為全球系列，未確認台灣注音版 KBKCK3UH6 的發售日；台灣圖片建立日/店家上架日/手冊更新日均不能代替上市日。",
       "query": "\"KBKCK3UH6\" 上市 發售",
       "auditQueries": [
         "\"KBKCK3UH6\" 上市 發售",
@@ -41294,6 +41294,113 @@
       "query": "\"DEEBOT T90S PRO\" 上市 發售 台灣 科沃斯",
       "checkedAt": "2026-12-21",
       "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "wifi-tplink-archer-be225",
+      "brand": "TP-Link",
+      "category": "wifi",
+      "model": "Archer BE225",
+      "name": "BE3600 雙頻 Wi-Fi 7 路由器（2.5G WAN）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.tp-link.com/tw/home-networking/wifi-router/archer-be225/",
+      "sourceTitle": "TP-Link 台灣｜Archer BE225 雙頻 Wi-Fi 7 Router",
+      "evidenceSnippet": "台灣官網以新品標示 Archer BE225，未載明首賣日。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "官網新品標籤和通路最早的價格紀錄都不足以推定台灣發售日，亦未找到可信的台灣上市公告。",
+      "auditQueries": [
+        "\"Archer BE225\" 台灣 上市 發售",
+        "site:tp-link.com/tw/press/ \"Archer BE225\" 台灣 上市"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.tp-link.com/tw/home-networking/wifi-router/archer-be225/",
+          "title": "TP-Link 台灣 Archer BE225",
+          "outcome": "標明新品，規格表未載上市時間。"
+        },
+        {
+          "url": "https://www.tp-link.com/tw/home-networking/wifi-router/",
+          "title": "TP-Link 台灣 Archer 系列",
+          "outcome": "BE225 與 BE220 並列，未標示 BE225 發售日。"
+        }
+      ],
+      "query": "\"Archer BE225\" 台灣 上市 發售",
+      "checkedAt": "2026-12-22",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "wifi-tplink-archer-ge230",
+      "brand": "TP-Link",
+      "category": "wifi",
+      "model": "Archer GE230",
+      "name": "BE3600 雙頻 Wi-Fi 7 電競路由器（雙 2.5G 埠）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2025-08-18",
+      "sourceUrl": "https://www.tp-link.com/tw/press/news/21912/",
+      "sourceTitle": "TP-Link 四大新品發表！Wi-Fi 7 路由器 × 智慧家庭新品齊發",
+      "evidenceSnippet": "台灣新聞稿明列 2025 年 8 月 18 日四款新品同步登場，並列明其中的 Archer GE230 新品上市可購。",
+      "confidence": "high",
+      "sourceKind": "official_announcement",
+      "reason": "台灣原廠將本機明列於當日首發新品並交代銷售通路，日期取自首發說明。",
+      "auditQueries": [
+        "\"Archer GE230\" 台灣 上市 發售",
+        "site:tp-link.com/tw/press/ \"Archer GE230\" 台灣 上市"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.tp-link.com/tw/press/news/21912/",
+          "title": "TP-Link 台灣四大新品發表",
+          "outcome": "台灣新品當日上市及通路可購資訊。"
+        },
+        {
+          "url": "https://www.tp-link.com/tw/home-networking/wifi-router/archer-ge230/",
+          "title": "TP-Link 台灣 Archer GE230",
+          "outcome": "確認原廠完整型號、雙頻及雙 2.5G 埠定位。"
+        }
+      ],
+      "query": "\"Archer GE230\" 台灣 上市 發售",
+      "checkedAt": "2026-12-22",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "washer-panasonic-na-v150tt",
+      "category": "washer",
+      "brand": "Panasonic",
+      "model": "NA-V150TT",
+      "name": "15 公斤強效抑菌變頻直立式洗衣機（晨霧米）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/inverter/na-v150tts.html",
+      "sourceTitle": "Panasonic 台灣｜強效抑菌變頻直立式洗衣機 NA-V150TT / NA-V150TTS",
+      "evidenceSnippet": "台灣商品頁列洗衣和脫水 15 公斤，未明示上市日期。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "全聯預購頁僅稱預計 11 月底上市，經濟部標章通過日也不代表正式上市。",
+      "query": "\"NA-V150TT\" 上市 台灣 松下 發表 首賣",
+      "auditQueries": [
+        "\"NA-V150TT\" 上市 台灣 松下 發表 首賣",
+        "site:panasonic.com.tw \"NA-V150TT\" 發表 上市"
+      ],
+      "checkedAt": "2026-12-22",
+      "auditDisposition": "newly_researched",
+      "checkedSources": [
+        {
+          "url": "https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/inverter/na-v150tts.html",
+          "title": "Panasonic 台灣｜強效抑菌變頻直立式洗衣機 NA-V150TT / NA-V150TTS",
+          "outcome": "無明確上市日期。"
+        },
+        {
+          "url": "https://keid.nat.gov.tw/mittw/products/prod_more?id=289536&p=8",
+          "title": "洗衣機｜標章產品查詢｜標章產品｜經濟部產業發展署臺灣製產品MIT微笑標章網站",
+          "outcome": "2026-09-15 是標章通過日，未採為上市日期。"
+        },
+        {
+          "url": "https://pxbox.es.pxmart.com.tw/product/981383",
+          "title": "【Panasonic 國際牌】(預購) 15kg強效抑菌變頻直立式洗衣機 NA-V150TT 含基本安裝+舊機回收(NA-V150TT) - 全聯全電商",
+          "outcome": "僅有預計上市時間，無實際上市日期。"
+        }
+      ]
     }
   ]
 }

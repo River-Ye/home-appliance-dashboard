@@ -801,9 +801,9 @@
       "currency": "TWD",
       "amount": 13410,
       "converted": 13410,
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-21 賣場標示預購，預計出貨日 2026/12/23 至 2026/12/28。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/24 至 2026/12/29。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
@@ -1088,8 +1088,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-21 賣場標示預購，預計出貨日 2027/01/01 至 2027/01/05。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-22 賣場標示預購，預計出貨日 2027/01/02 至 2027/01/05。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
@@ -1382,11 +1382,11 @@
     "name": "TITAN PRO V2 電競椅",
     "price": {
       "currency": "TWD",
-      "amount": 13990,
-      "converted": 13990,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 13430,
+      "converted": 13430,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同TITAN PRO V2公開價NT$13,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-22 PChome 同TITAN PRO V2公開價NT$13,430，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T10:00:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ6ZA900JIKKR/000001_1782824760.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ6Z-A900JIKKR",
@@ -2467,11 +2467,11 @@
     "name": "STRYDER 高椅背可上掀扶手人體工學椅",
     "price": {
       "currency": "TWD",
-      "amount": 6990,
-      "converted": 6990,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 6710,
+      "converted": 6710,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同CGR-STD-BLB公開價NT$6,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-22 PChome 同CGR-STD-BLB公開價NT$6,710，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T10:00:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900JCVY5/000001_1785087796.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ0A-A900JCVY5",
@@ -2575,7 +2575,7 @@
       "currency": "TWD",
       "amount": 8999,
       "converted": 8999,
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "note": "原連結目前轉至 T50 二代，無法確認一代庫存。保留先前參考價，購買前請確認供貨及實際售價。"
     },

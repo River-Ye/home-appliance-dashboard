@@ -800,35 +800,35 @@
     "name": "BlueMax 智能 WiFi 空氣清淨機 3350i",
     "price": {
       "currency": "TWD",
-      "amount": 7990,
-      "converted": 7990,
-      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 6990,
+      "converted": 6990,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "全國電子 Blueair BlueMax 3350i 單件 NT$6,990，未計點數、會員券或刷卡回饋。可宅配或門市取貨。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I7DN1/000001_1780654653.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DN1",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.elifemall.com.tw/product/2153949",
+    "buyLabel": "全國電子",
     "specs": [
-      "15-24 坪",
-      "WiFi",
-      "輕巧",
-      "除異味"
+      "全國電子標示最大適用 18 坪",
+      "Wi-Fi 智慧連網",
+      "HEPASilent 技術",
+      "微粒與活性碳複合濾網"
     ],
-    "description": "Blueair BlueMax 3350i 是空氣清淨機類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "BlueMax 3350i 可連接 Wi-Fi，採微粒與活性碳複合濾網。全國電子列最大適用 18 坪，實際效果還需考慮空間隔間及換氣。",
     "pros": [
-      "坪數帶涵蓋更完整",
-      "HEPA/活性碳濾網資訊易比較"
+      "可連網操作",
+      "複合濾網同時處理微粒與異味"
     ],
     "cons": [
       "耗材價格差異大",
       "標示適用坪數需和實際空間打折看待"
     ],
     "bestFor": "過敏、寵物、開放式客廳或想補強臥室空氣品質的人。",
-    "recommendation": "同類推薦：補入不同坪數、涼暖合一與抑菌機種，方便比濾網與適用面積。",
+    "recommendation": "先核對房間面積與期望換氣量，並比較同款濾網價格和更換頻率。",
     "score": 84,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "請向全國電子確認原廠保固範圍、期限與濾網耗材條件。",
     "tags": [
       "中坪數",
       "WiFi",
@@ -837,16 +837,16 @@
     "releaseDate": "2023",
     "historicalLow": {
       "status": "found",
-      "amount": 7031,
+      "amount": 6990,
       "currency": "TWD",
-      "converted": 7031,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAUE4-A900I7DN1",
-      "sourceTitle": "Lowcast 期間價格記錄｜Blueair BlueMax智能wifi空氣清淨機3350i (輕巧/安靜/除異味)(適用15-24坪)",
-      "evidenceSnippet": "2026-12-14 同一 PChome 商品 DMAUE4-A900I7DN1 的當日最低與收盤價均為 NT$7,031，原頁單件價相符且可加入購物車，當日庫存 1 件。Blueair BlueMax 3350i（15–24 坪）公開任選一件 88 折，倉庫出貨。",
-      "sourceKind": "price_history",
+      "converted": 6990,
+      "sourceUrl": "https://www.elifemall.com.tw/product/2153949",
+      "sourceTitle": "Blueair BlueMax 3350i 原商品頁",
+      "evidenceSnippet": "2026-12-22 原商品主標題：Blueair BlueMax空氣清淨機3350i 3350I；全國電子 Blueair BlueMax 3350i 單件 NT$6,990，未計點數、會員券或刷卡回饋。可宅配或門市取貨。 已確認同款商品主區可購買。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-12-15",
-      "note": "限 Lowcast 68 天記錄中可核實的單件價，未扣個人券、點數或刷卡回饋。只採 3350i 主機，不混用 3450i 或濾網價格。"
+      "checkedAt": "2026-12-22",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1291,7 +1291,7 @@
       "currency": "TWD",
       "amount": 20900,
       "converted": 20900,
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。",
       "basis": "retailer_current"
     },
@@ -1878,13 +1878,13 @@
       "currency": "TWD",
       "amount": 6912,
       "converted": 6912,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "Yahoo 自營 AS601HWG0 公開單件價 NT$6,912，未計入贈品、個人優惠或信用卡回饋。"
+      "note": "2026-12-22 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0BA900GI0Q1/000001_1763349087.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11970683",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyLabel": "Yahoo 購物中心（自營）（當日價格／供貨待確認）",
     "specs": [
       "PuriCare",
       "空氣清淨",
@@ -2735,17 +2735,17 @@
     "recommendation": "適合希望減輕浮毛清理負擔的寵物家庭；選購時比較自動刮毛、CADR 360、9.6kg 機身與濾網成本，並保留進出風及維護空間。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 9139,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-06",
-      "note": "已比對 Costco、官店、PChome exact /81 與飛比現價，並查 LBJ、FindPrice、BigGo 和 exact 型號低價搜尋。PTT 2026-03-26稱 Costco 8,990、Mobile01稱不到9,000，但未找回可驗日期、SKU與售價條件的當期通路證據；LBJ驗證/連線逾時、FindPrice502、BigGo原頁失敗。排除個人拍賣低價、濾網、雙機組及 /80 舊款；不將本次12,139現價推為史低。"
+      "converted": 9139,
+      "sourceUrl": "https://shop.penguindriver.com/p/costco-155617",
+      "sourceTitle": "熱門連鎖比價｜好市多 Philips AC3681/81 飛利浦寵物抗敏空氣清淨機",
+      "evidenceSnippet": "好市多品號 155617 的價格追蹤自 2026-10-02 至 12-21 有 77 天紀錄，最低 NT$9,139。11 月 30 日查核同一品號有貨，含運單台價同為 NT$9,139。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-22",
+      "note": "限台灣好市多線上購物同型號會員公開價，不計點數、刷卡及個人回饋。未採無法回溯原始交易條件的論壇報價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

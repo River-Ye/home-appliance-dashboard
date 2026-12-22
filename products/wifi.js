@@ -901,8 +901,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6890,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 6887,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -983,8 +983,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5797,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 5795,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1102,8 +1102,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3610,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 3609,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1588,8 +1588,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4704,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 4702,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1694,8 +1694,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10169,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-20 匯率換算",
+      "converted": 10166,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2867,7 +2867,7 @@
       "currency": "TWD",
       "amount": 10990,
       "converted": 10990,
-      "confidence": "2026-12-21 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFE5A900JUA8C/000001_1774227439.jpg",
@@ -5114,11 +5114,11 @@
     "name": "BE6800 雙頻 Wi-Fi 7 AiMesh 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 7999,
-      "converted": 7999,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "amount": 6999,
+      "converted": 6999,
+      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同RT-BE86U公開價NT$7,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-22 PChome 同RT-BE86U公開價NT$6,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/c591d551-742d-40f9-8c16-f5386255909e/",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900HUUKE",
@@ -5163,16 +5163,16 @@
     "releaseDate": "2024-08-21",
     "historicalLow": {
       "status": "found",
-      "amount": 7199,
+      "amount": 6999,
       "currency": "TWD",
-      "converted": 7199,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAFJ5-A900HUUKE",
-      "sourceTitle": "Lowcast 比價趨勢：PChome ASUS 華碩 RT-BE86U BE6800 WiFi 7 無線Gigabit 雙頻電競路由器(分享器)",
-      "evidenceSnippet": "Lowcast 同一刊登 DRAFJ5-A900HUUKE 於 2026-10-20 收盤價為 NT$7,199。當日 PChome 同 SKU 公開價格同值，API Qty 6。",
-      "sourceKind": "price_history",
+      "converted": 6999,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900HUUKE",
+      "sourceTitle": "ASUS RT-BE86U 原商品頁",
+      "evidenceSnippet": "2026-12-22 原商品主標題：RT-BE86U BE6800 WiFi 7 無線Gigabit 雙頻電競路由器(分享器)；PChome DRAFJ5-A900HUUKE 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 20；採公開價 NT$6,999。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-16",
-      "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-22",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -6025,6 +6025,253 @@
         "targetHost": "reddit.com",
         "query": "\"TL-WR3602BE\" site:reddit.com",
         "queryUrl": "https://www.google.com/search?q=%22TL-WR3602BE%22%20site%3Areddit.com"
+      }
+    ]
+  }
+},
+{
+  "id": "wifi-tplink-archer-be225",
+  "brand": "TP-Link",
+  "category": "wifi",
+  "model": "Archer BE225",
+  "name": "BE3600 雙頻 Wi-Fi 7 路由器（2.5G WAN）",
+  "budget": "value",
+  "releaseDate": "找不到",
+  "warranty": "TP-Link 台灣公司貨主機保固三年，隨附電源供應器保固三個月。購買後請留存發票。",
+  "voltage": "機身輸入 DC 12V／2A，使用台灣版原廠變壓器。PChome 同型號列 BSMI R38330，變壓器交流輸入範圍請核對銘牌。",
+  "rank": 61,
+  "score": 83,
+  "installation": {
+    "status": "not_stated",
+    "note": "單台售價，購買頁未明列到府設定。若需拉線或增加節點，另詢施工和設備費。"
+  },
+  "specs": [
+    "Wi-Fi 7 雙頻，2.4 GHz 最高 688 Mbps、5 GHz 最高 2,882 Mbps，支援 MLO，無 6 GHz 頻段",
+    "有線連接：1 個 2.5 Gbps WAN 埠，4 個 1 Gbps LAN 埠",
+    "Mesh：支援 EasyMesh，可加購相容路由器或延伸器，組成兩至三台的家庭網路",
+    "四支外接天線，支援波束成形與依裝置設定 QoS",
+    "支援路由器、基地台模式，可用 Tether App 或網頁管理"
+  ],
+  "description": "比起同系列全 Gigabit 的 Archer BE220，這款將對外網路埠升級到 2.5 Gbps。家中多人同時連線可共用較快的寬頻，單台有線電腦仍受 1 Gbps 埠限制。",
+  "pros": [
+    "四個 LAN 埠可分別接電視、電腦和遊戲機等裝置",
+    "可先買一台，再依房間收訊補 EasyMesh 節點"
+  ],
+  "cons": [
+    "沒有 2.5 Gbps LAN 埠，無法直接讓有線 NAS 以 2.5 Gbps 連線",
+    "HomeShield 進階功能需另付費"
+  ],
+  "bestFor": "寬頻超過 1 Gbps，主要靠無線裝置上網，家中有線設備以 Gigabit 為主的家庭。",
+  "recommendation": "若打算使用兩三台，先確認既有設備的 EasyMesh 相容性與韌體。需要單台有線電腦突破 1 Gbps 時，請改挑 WAN、LAN 都有 2.5 Gbps 的機種。",
+  "tags": [
+    "Wi-Fi 7",
+    "EasyMesh",
+    "2.5G WAN",
+    "雙頻",
+    "四埠 LAN"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 2599,
+    "converted": 2599,
+    "basis": "retailer_current",
+    "confidence": "2026-12-22 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "台灣 PChome 單台公開價，不含折價券及點數。購買時請確認主圖與完整品名為 BE225，勿與 BE220 或多入組混用。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DRAN5XA900KMK99/000001_1793089636.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DRAN5X-A900KMK99",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 2587,
+    "currency": "TWD",
+    "converted": 2587,
+    "sourceUrl": "https://price.shhwa.cc/product/momo/15820390",
+    "sourceTitle": "Lowcast｜momo 15820390 TP-Link Archer BE225 2.5G WAN 雙頻路由器",
+    "evidenceSnippet": "momo 15820390 的 29 天單機價格紀錄中，2026 年 12 月 10 至 12 日為 2,587 元，12 月 13 日回到 2,799 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-22",
+    "note": "採同款單機公開價格歷史，PChome 單機可查區間最低 2,599 元。未使用個人折價券、多入組拆價或點數折抵。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-22",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Archer BE225\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Archer%20BE225%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Archer BE225\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Archer%20BE225%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Archer BE225\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20BE225%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "wifi-tplink-archer-ge230",
+  "brand": "TP-Link",
+  "category": "wifi",
+  "model": "Archer GE230",
+  "name": "BE3600 雙頻 Wi-Fi 7 電競路由器（雙 2.5G 埠）",
+  "budget": "mid",
+  "releaseDate": "2025-08-18",
+  "warranty": "TP-Link 台灣公司貨主機保固三年，隨附電源供應器保固三個月。購買後請留存發票。",
+  "voltage": "機身輸入 DC 12V／2A，使用台灣版原廠變壓器。名人 3C 同型號列 BSMI D38330，變壓器交流輸入範圍請核對銘牌。",
+  "rank": 62,
+  "score": 84,
+  "installation": {
+    "status": "not_stated",
+    "note": "購買頁未列單機到府安裝服務。若要跨房間拉線、安裝壁面網路孔或另設節點，請先詢價。"
+  },
+  "specs": [
+    "Wi-Fi 7 雙頻，2.4 GHz 最高 688 Mbps、5 GHz 最高 2,882 Mbps，支援 MLO，無 6 GHz 頻段",
+    "有線連接：2.5 Gbps WAN 與 2.5 Gbps LAN 各一埠，另有三個 1 Gbps LAN 埠",
+    "Mesh：支援 EasyMesh 與乙太網路回程，可搭配相容節點擴充",
+    "四支外接天線，支援遊戲流量優先、裝置優先及遊戲流量報告",
+    "一個 USB 3.0 埠，可透過 Samba 分享外接儲存裝置",
+    "支援路由器、基地台模式，可用 Tether App 或網頁管理"
+  ],
+  "description": "保留一個 2.5 Gbps LAN 埠給桌機，另外三個 Gigabit 埠可接電視、主機和其他設備。遊戲中心能調整流量優先順序，家人同時下載時可觀察調整前後的延遲。",
+  "pros": [
+    "具備 2.5 Gbps 對外及對內連接埠，適合有高速網卡的電腦",
+    "支援 EasyMesh 有線回程，房間之間已有網路線時可直接利用"
+  ],
+  "cons": [
+    "只有一個 2.5 Gbps LAN 埠，多台高速設備需另備交換器",
+    "海外社群有一名使用者反映網路忙碌時延遲升高，未確認其硬體版本與台灣相同"
+  ],
+  "bestFor": "遊戲桌機有 2.5 Gbps 網卡，希望同時兼顧無線上網和有線傳輸的人。",
+  "recommendation": "若規劃兩三個節點，先確認 EasyMesh 韌體及各節點的回程速度。電競電腦和回程線都想用 2.5 Gbps 時，應把交換器費用一併計入。",
+  "tags": [
+    "Wi-Fi 7",
+    "EasyMesh",
+    "雙 2.5G",
+    "有線回程",
+    "電競"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 3299,
+    "converted": 3299,
+    "basis": "retailer_current",
+    "confidence": "2026-12-22 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "台灣 PChome 單台公開售價，未折抵贈品、點數或刷卡回饋。未含交換器及延伸器組合。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DRAN5BA900J20KK/000001_1793949034.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DRAN5B-A900J20KK",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 2599,
+    "currency": "TWD",
+    "converted": 2599,
+    "sourceUrl": "https://price.shhwa.cc/product/momo/14260409",
+    "sourceTitle": "Lowcast｜momo 14260409 TP-Link Archer GE230 BE3600 電競路由器",
+    "evidenceSnippet": "momo 14260409 的 93 天單機紀錄中，2026 年 11 月 2 日低至 2,599 元，前後兩日均為 2,799 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-22",
+    "note": "採同型號 momo 單機歷史紀錄，PChome 單機可查低點為 2,799 元。不計會員優惠、贈品、刷卡回饋與組合拆價。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-22",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Archer GE230\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Archer%20GE230%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Archer GE230\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Archer%20GE230%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Archer GE230\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20GE230%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
   }
