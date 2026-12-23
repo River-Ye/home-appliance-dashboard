@@ -165,17 +165,17 @@
     "warranty": "BenQ 台灣官方商城一年標準保固，憑發票與保卡認列；由台灣原廠依商品保固政策受理，延長保固另購。",
     "releaseDate": "2025-01-10",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 4990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "2026-08-31 查過台灣 BigGo、法國 MagicPrices 與丹麥 Prisjagt 的 ScreenBar Halo 2 價格資料。海外序列雖列低點，但未把該點的商家、品況及台灣版本完整綁定；台灣搜尋只見即時列價且原頁開啟失敗。第一代 Halo 及翻新品報價均排除，不以 NT$5,290 現價或現行折扣幅度推定史低。"
+      "converted": 4990,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1240113445&cgp=5790",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜PChome 24h 購物 BenQ ScreenBar Halo 2 無線旋鈕版螢幕掛燈",
+      "evidenceSnippet": "PChome 24h 購物 BenQ ScreenBar Halo 2 無線旋鈕版螢幕掛燈（品號 DSABP4-A900IBZUX）。LBJ 價格歷史顯示，2026-02-03 的最低價為 NT$4,990。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "只採台灣無線旋鈕版整機，未納入第一代 Halo 或單獨販售的旋鈕。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -748,17 +748,17 @@
       "入門"
     ],
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 710,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "2026-08-31 人工核對 KINYO 台灣官方商城 PCED-805 公開單件 NT$990，以及 BigGo KINYO 40cm 比價頁。比價混有 PLED-7183、福利品及不同通路現價，價格持平／降價幅度沒有形成已核實日期的新品歷史最低點；不以 NT$990 現價、會員金或多件折扣推定史低。"
+      "converted": 710,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1129874434&cgp=854",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 KINYO PCED-805 40 cm 防眩光螢幕掛燈",
+      "evidenceSnippet": "momo 購物網 KINYO PCED-805 40 cm 防眩光螢幕掛燈（品號 10104573）。LBJ 價格歷史顯示，2025-06-19 的最低價為 NT$710。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "採 40 cm 螢幕夾款，排除 PCED-855、PLED-7183 及福利品。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1179,9 +1179,9 @@
     "price": {
       "currency": "USD",
       "amount": 103.99,
-      "converted": 3443,
+      "converted": 3442,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。同版本供貨待確認，保留先前參考價。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1276,9 +1276,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2318,
+      "converted": 2317,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-15 F51BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 69.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1375,7 +1375,7 @@
       "amount": 85.99,
       "converted": 2847,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-13 Quntis FR52GY 同規格原購買頁公開價 USD 85.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1470,9 +1470,9 @@
     "price": {
       "currency": "USD",
       "amount": 84.99,
-      "converted": 2814,
+      "converted": 2813,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-13 Quntis F45BK 同規格原購買頁公開價 USD 84.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1567,9 +1567,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2318,
+      "converted": 2317,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-13 Quntis I51GY 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1664,9 +1664,9 @@
     "price": {
       "currency": "USD",
       "amount": 63.99,
-      "converted": 2119,
+      "converted": 2118,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-15 G66BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 63.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1761,9 +1761,9 @@
     "price": {
       "currency": "USD",
       "amount": 69.99,
-      "converted": 2318,
+      "converted": 2317,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-13 Quntis I66BK 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1858,9 +1858,9 @@
     "price": {
       "currency": "USD",
       "amount": 89.99,
-      "converted": 2980,
+      "converted": 2979,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-13 Quntis IMS45BK 同規格原購買頁公開價 USD 89.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {

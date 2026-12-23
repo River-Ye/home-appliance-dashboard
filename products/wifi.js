@@ -311,15 +311,15 @@
     "name": "BE3600 雙頻 Wi-Fi 7 AiMesh 可擴充路由器",
     "price": {
       "currency": "TWD",
-      "amount": 3699,
-      "converted": 3699,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 3999,
+      "converted": 3999,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "PChome 24h RT-BE58U V2 單件 NT$3,999。V2 雙頻單機。未扣點數、個人券或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900JKWXK/000001_1783555436.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE58U-V2-BE3600-%E9%9B%99%E9%A0%BB-Wi-Fi-7-%E5%8F%AF%E6%93%B4%E5%85%85%E5%BC%8F%E8%B7%AF%E7%94%B1%E5%99%A8-12005854.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFLT-A900JW0B0",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "Wi-Fi 7",
       "BE3600 雙頻",
@@ -339,7 +339,7 @@
     "recommendation": "單台 CP 推薦：價格低、韌體成熟、可 AiMesh 擴充，比不能串接的入門款更有長期彈性。",
     "score": 89,
     "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "PChome 台灣商品頁列原廠三年保固，範圍依 ASUS 台灣保固條款。",
     "tags": [
       "AiMesh",
       "單台",
@@ -809,12 +809,13 @@
       "currency": "TWD",
       "amount": 6899,
       "converted": 6899,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 6,899，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h WRX560 單件 NT$6,899。AX3000 雙頻單機。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAGCMA900FQ3JZ/000001_1681110575.png",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=10885801",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DRAGCM-A900FQ3JZ",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "Wi-Fi 6",
       "AX3000 雙頻",
@@ -901,8 +902,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6887,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 6885,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -983,8 +984,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5795,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 5793,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1102,8 +1103,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3609,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 3608,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1588,8 +1589,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4702,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 4701,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1694,8 +1695,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10166,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 10163,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -3825,14 +3826,15 @@
     "name": "AX3000 Wi-Fi 6 Mesh 網狀路由器系統",
     "price": {
       "currency": "TWD",
-      "amount": 849,
-      "converted": 849,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 849，購前請先確認供貨與實際金額。"
+      "amount": 990,
+      "converted": 990,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h X30 SE 單件 NT$990。採主商品 X30 SE 雙頻 AX3000，商品別名與標題有出入，下單前請再次確認型號。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ8A900JNW9S/000001_1768979044.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0002353/goodsDetail/TP00023530001228",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ8-A900JQ5IG",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "Wi-Fi 6",
       "AX3000 雙頻",
@@ -5661,16 +5663,16 @@
       "amount": 27990,
       "converted": 27990,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 27,990，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h GT-BN98 單件 NT$27,990。四頻 BN25000 版本。未扣點數、個人券或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "通路未標示到府安裝、拉線或設定範圍；公開價為完整單台路由器與隨附變壓器/網路線，多台AiMesh需另購相容節點。"
     },
     "image": "https://i2.momoshop.com.tw/1791276975/goodsimg/0015/757/667/15757667_R_m.webp",
-    "buyUrl": "https://www.momoshop.com.tw/product/15757667",
-    "buyLabel": "momo購物網（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFLP-A900KTO1P",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "Wi-Fi 8（IEEE 802.11bn Draft）／BN25000 四頻：2.4GHz 1376＋5GHz-1 5764＋5GHz-2 5764＋6GHz 11529Mbps；最高320MHz、4096QAM",
       "運算：2.6GHz四核心處理器；2GB RAM／256MB Flash",
@@ -5767,7 +5769,7 @@
     },
     "score": 86,
     "voltage": "AC110–240V／50–60Hz；台灣110V60Hz可用，隨附變壓器",
-    "warranty": "所選momo台灣商品明示3年保固；配件與送修條件依ASUS台灣保固及通路規定",
+    "warranty": "PChome 台灣賣場列 3 年保固，配件與送修條件依 ASUS 台灣保固及通路規定。",
     "tags": [
       "Wi-Fi 8",
       "802.11bn Draft",

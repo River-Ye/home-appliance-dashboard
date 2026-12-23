@@ -2023,9 +2023,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40731,
+      "converted": 40728,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-13 Lockin V7 Max 同規格原購買頁公開價 HKD 9,638，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -3323,17 +3323,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 22410,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ HITACHI HIT-FV70-T: Momo富邦購物 (店+)【HITACHI 日立】【HITACHI】HIT-FV70-T 日立和系列人臉全自動電子鎖 型號/規格不相符；LBJ HITACHI HIT-FV70-T: 環球Online [環球Online] 限期贈智慧快充延長線【HITACHI 日立】和系列人臉全自動電子鎖HIT-FV70-T 指紋/卡片/密碼/鑰匙/WiF/含基本安裝 型號/規格不相符；LBJ HITACHI HIT-FV70-T: 甫佳電器 【甫佳電器】HITACHI日立 HITACHI HIT-FV70-T 人臉全自動電子鎖 和系列 型號/規格不相符。"
+      "converted": 22410,
+      "sourceUrl": "https://price.shhwa.cc/product/momo/14811953",
+      "sourceTitle": "Lowcast｜momo HITACHI 和系列人臉全自動電子鎖 HIT-FV70-T（含基本安裝）",
+      "evidenceSnippet": "momo 品號 14811953 的 HIT-FV70-T，42 天紀錄最低 NT$22,410。2026-12-03 當日最低價與收盤價均為 NT$22,410。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "採含基本安裝的單機公開價格紀錄，不另扣個人優惠、點數或回饋。門體加工另計，未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

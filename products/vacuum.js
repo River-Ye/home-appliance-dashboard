@@ -1583,13 +1583,13 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Dyson SV50 同規格原購買頁公開價 TWD 19,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "原頁已轉至無線吸塵器分類，未確認 SV50 黑色單機的售價及供貨。未採用雙電池組或福利品報價。保留先前參考價，現價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX00A900JPJ7H/000001_1777291832.jpg",
     "buyUrl": "https://shop.dyson.tw/vacuums/cordless-vacuums/dyson-pencilvac-fluffycones-black-sale-492694-01",
-    "buyLabel": "Dyson 官方（交期請確認）",
+    "buyLabel": "Dyson 官方（原頁轉至分類頁）",
     "specs": [
       "筆型",
       "Fluffycones",
@@ -2204,17 +2204,17 @@
     ],
     "releaseDate": "2023-09-29",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2359,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ IRIS OHYAMA HCD-22MW: 鈴木太太 【鈴木太太】IRIS OHYAMA 超輕量多合一手持無線吸塵器 HCD-22MW 型號/規格不相符；LBJ IRIS OHYAMA HCD-22MW: 樂天市場 - 及時雨 高壓恢復選品 及時雨 高壓恢復選品 IRIS OHYAMA 手持式充電吸塵器 HCD-22MW 型號/規格不相符；LBJ IRIS OHYAMA HCD-22MW: 樂天市場 - 玉山最低比價網 玉山最低比價網 [COSCO代購6] D151572 IRIS OHYAMA 手持式充電吸塵器 HCD-22MW 型號/規格不相符。"
+      "converted": 2359,
+      "sourceUrl": "https://shop.penguindriver.com/p/costco-151572",
+      "sourceTitle": "熱門連鎖比價｜好市多 IRIS OHYAMA 手持式充電吸塵器 HCD-22MW",
+      "evidenceSnippet": "好市多品號 151572 的 HCD-22MW 截至 2026-12-22 共記錄 82 天，最低 NT$2,359。2026-12-22 同品號有貨，含運單台價亦為 NT$2,359。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "限好市多台灣線上公開會員價。僅代表追蹤期間，不含點數、信用卡和個人折扣。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2267,8 +2267,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26490,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 26482,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2309,14 +2309,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22516,
+      "converted": 22510,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-21 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-23 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2822,17 +2822,17 @@
     ],
     "releaseDate": "2026",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 12499,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-26",
-      "note": "已查 Roborock 台灣官網、燦坤、FindPrice 與飛比 exact-model WD5M14A；只能確認現價／比價快照，沒有具日期且可重現的可信新品歷史曲線。飛比的 Coupang NT$14,788 候選未在原頁同時核對 exact model 與最低點日期，現價也不直接推定為史低。"
+      "converted": 12499,
+      "sourceUrl": "https://shop.penguindriver.com/p/costco-163011",
+      "sourceTitle": "熱門連鎖比價｜好市多 Roborock 石頭科技 洗地機 F25 ACE Pro WD5M14A",
+      "evidenceSnippet": "好市多品號 163011 的 WD5M14A 截至 2026-12-18 共記錄 32 天，最低 NT$12,499。2026-12-18 同品號有貨，含運單台價亦為 NT$12,499。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "限好市多台灣線上公開會員價。僅代表追蹤期間，不含點數、信用卡和個人折扣。此紀錄不代表目前有貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3247,8 +3247,8 @@
       "amount": 17111,
       "converted": 17111,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 台灣官網列預購價 17,112 元，預計 1 月下旬依序出貨，尚未確認現貨。 保留先前參考價 TWD 17,111，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "12 月 23 日官網標示預購 NT$17,688，預計 1 月下旬依序出貨。保留先前參考價，現價及交期請向通路確認。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/F25_Ultra_Steam_Gen_2_1_1200x1200.png?v=1790784065",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2",

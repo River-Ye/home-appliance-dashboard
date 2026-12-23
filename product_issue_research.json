@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-22T00:00:00+08:00",
-    "total": 1334,
+    "checkedAt": "2026-12-23T00:00:00+08:00",
+    "total": 1338,
     "commonIssueProducts": 56,
-    "noCommonIssueProducts": 1278,
+    "noCommonIssueProducts": 1282,
     "pendingManualReview": 0,
     "commonIssues": 57,
     "searchUnavailable": 610,
@@ -12,7 +12,7 @@
       "minimumPlatforms": 2,
       "exactModelOnly": true
     },
-    "sourcePolicy": "本次逐型人工負評研究涵蓋本輪新增商品；既有逐筆研究、原始來源與實際查核日期沿用。",
+    "sourcePolicy": "本次逐型人工負評研究涵蓋本輪新增商品。既有逐筆研究、原始來源與實際查核日期沿用。",
     "noIssueWording": "截至查核日，查無達門檻的集中負評／災情",
     "searchLimitations": [
       "2026-08-31 增量批次定向覆核7款既有商品（Flexus Core 100/200/300、U7 Pro、U7 Pro Max、AP22、AW3225QF），另研究Mobius 60候選但因台灣電力證據不足未正式納入。其餘逐型人工負評查核沿用既有日期；AP22及AW3225QF原逐人證據保留，該批次只補修正背景，不表示當時943款皆重新閱讀原始評價。",
@@ -72,9 +72,10 @@
       "2026-12-19 僅新增 Mitsubishi Electric MJ-EHV280KX-TW、Mitsubishi Electric MJ-EV280KX-TW、HITACHI HRTN8601DF1 的獨立逐型號研究；既有1320筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "2026-12-20 僅新增 HITACHI RD-380VJ、HITACHI RD-520VJ、ASUS PG32UCWM 的獨立逐型號研究；既有1323筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "2026-12-21 僅新增 HITACHI RD-340VJ、HITACHI RD-460VJ、Honeywell HN16LN、ASUS PG32UCDM3、Ecovacs DEEBOT T90S PRO 的獨立逐型號研究；既有1326筆證據、決策與實際查核日期原樣保留，保留原有398筆逐人回報，新增7筆 PG32UCDM3 海外到貨損傷的一手紀錄。",
-      "2026-12-22 僅新增 TP-Link Archer BE225、TP-Link Archer GE230、Panasonic NA-V150TT 的獨立逐型號研究；同步 KBKCK3UH6 名稱與選項標示，保留舊查核的原始摘錄、決策與日期，405筆逐人回報不新增、不改寫。"
+      "2026-12-22 僅新增 TP-Link Archer BE225、TP-Link Archer GE230、Panasonic NA-V150TT 的獨立逐型號研究；同步 KBKCK3UH6 名稱與選項標示，保留舊查核的原始摘錄、決策與日期，405筆逐人回報不新增、不改寫。",
+      "2026-12-23 僅新增 Mitsubishi Electric MJ-EV220KX-TW、Philips AC2220/80、Panasonic F-P75MH、LG 45GX950A-B 的獨立逐型號研究。既有 1334 筆證據、決策與實際查核日期原樣保留，405 筆逐人回報不新增、不改寫。"
     ],
-    "researchedThisRun": 3
+    "researchedThisRun": 4
   },
   "results": [
     {
@@ -257776,6 +257777,3242 @@
             "targetHost": "reddit.com",
             "query": "site:reddit.com \"NA-V150TT\" (災情 OR 問題 OR 故障 OR 負評)",
             "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22NA-V150TT%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dh-mitsubishi-ev220",
+      "brand": "Mitsubishi Electric",
+      "category": "dehumidifier",
+      "model": "MJ-EV220KX-TW",
+      "name": "22.5 公升變頻除濕機（四重防護濾網）",
+      "identity": {
+        "canonicalModel": "MJ-EV220KX-TW",
+        "lookupLabel": "Mitsubishi Electric MJ-EV220KX-TW",
+        "aliases": [
+          "Mitsubishi Electric MJ-EV220KX-TW",
+          "MITSUBISHI 三菱 日製22.5L 大容量空氣清淨變頻除濕機 MJ-EV220KX-TW - "
+        ],
+        "evidenceUrl": "https://www.mitsubishielectric.com.tw/home/dehumidifier/assets/joshitsuki_taiwan_20260303.pdf#page=9"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:33:17.204Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:33:18.023Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:33:18.294Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"MJ-EV220KX-TW\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EV220KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:33:18.481Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:33:37.738Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:33:41.252Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.dcard.tw/%40shopee_go/post/262380599"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.dcard.tw/%40shopee_go/post/262380599",
+              "title": "雙 11 想買除濕機，整理了 5 款網友真實踩雷點",
+              "snippet": "作者列出機器重量、強風運轉聲與水箱容量的意見，並說明正文是整理多平台資料。"
+            }
+          ],
+          "inspectedAt": "2026-12-22T23:33:43.662Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"MJ-EV220KX-TW\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV220KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:33:45.628Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/%40shopee_go/post/262380599",
+          "title": "雙 11 想買除濕機，整理了 5 款網友真實踩雷點",
+          "locator": "蝦米攏推 @shopee_go，第 5 款及文末說明",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "shopee_go"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者列出機器重量、強風運轉聲與水箱容量的意見，並說明正文是整理多平台資料。",
+          "specificReason": "作者明示沒有親自使用。文中轉述的水箱抱怨缺少可辨識的原作者與原始留言，不能當成獨立回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "作者明示沒有親自使用。文中轉述的水箱抱怨缺少可辨識的原作者與原始留言，不能當成獨立回報。"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900JSZKM",
+          "title": "PChome｜三菱電機 22.5L MJ-EV220KX-TW",
+          "locator": "4 頁共 10 則評價，江**於 2026 年 11 月 19 日、張**於 12 月 4 日",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "江**",
+            "張**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "有人認為水箱好倒且不易漏水，另一人給水箱普通評價。另有關於機器體積較大的描述。",
+          "specificReason": "通路帳號遮蔽，水箱容量喜好與機身體積均未揭示共同故障，也無從建立 Dcard 轉述的作者身分。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "通路帳號遮蔽，水箱容量喜好與機身體積均未揭示共同故障，也無從建立 Dcard 轉述的作者身分。"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900KESXM",
+          "title": "PChome｜三菱 22.5 公升高效變頻除濕機 MJ-EV220KX-TW",
+          "locator": "商品評價，蔡**，2026 年 9 月 23 日",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "蔡**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "本款另一賣場有一筆五星評分，未附具體使用心得。",
+          "specificReason": "沒有反映異常的文字，帳號亦經遮蔽。與其他 PChome 刊登合計仍屬同一網站。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "沒有反映異常的文字，帳號亦經遮蔽。與其他 PChome 刊登合計仍屬同一網站。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "dh-mitsubishi-ev220",
+        "brand": "Mitsubishi Electric",
+        "category": "dehumidifier",
+        "model": "MJ-EV220KX-TW",
+        "name": "22.5 公升變頻除濕機（四重防護濾網）",
+        "status": "completed",
+        "reviewedAt": "2026-12-23",
+        "reviewBatch": "dehumidifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "MJ-EV220KX-TW 的 Dcard 文章轉述買家對重量與水箱的意見，作者無親身使用經驗。PChome 兩個賣場未核得跨站獨立使用者的相同故障。",
+        "reviewerNote": "分別查詢 MJ-EV220KX-TW 和無地區尾碼的 MJ-EV220KX，檢查 Mobile01、PTT、Dcard、Reddit 及 PChome。Dcard 兩次找到的是同一篇彙整，另逐頁核對通路 10 則與 1 則評價，不併入 MJ-EHV220KX-TW。",
+        "candidateReviews": [
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/%40shopee_go/post/262380599",
+            "title": "雙 11 想買除濕機，整理了 5 款網友真實踩雷點",
+            "locator": "蝦米攏推 @shopee_go，第 5 款及文末說明",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "shopee_go"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者列出機器重量、強風運轉聲與水箱容量的意見，並說明正文是整理多平台資料。",
+            "specificReason": "作者明示沒有親自使用。文中轉述的水箱抱怨缺少可辨識的原作者與原始留言，不能當成獨立回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900JSZKM",
+            "title": "PChome｜三菱電機 22.5L MJ-EV220KX-TW",
+            "locator": "4 頁共 10 則評價，江**於 2026 年 11 月 19 日、張**於 12 月 4 日",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "江**",
+              "張**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "有人認為水箱好倒且不易漏水，另一人給水箱普通評價。另有關於機器體積較大的描述。",
+            "specificReason": "通路帳號遮蔽，水箱容量喜好與機身體積均未揭示共同故障，也無從建立 Dcard 轉述的作者身分。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900KESXM",
+            "title": "PChome｜三菱 22.5 公升高效變頻除濕機 MJ-EV220KX-TW",
+            "locator": "商品評價，蔡**，2026 年 9 月 23 日",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "蔡**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "本款另一賣場有一筆五星評分，未附具體使用心得。",
+            "specificReason": "沒有反映異常的文字，帳號亦經遮蔽。與其他 PChome 刊登合計仍屬同一網站。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EV220KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EV220KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EV220KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV220KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/%40shopee_go/post/262380599",
+            "title": "雙 11 想買除濕機，整理了 5 款網友真實踩雷點"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900JSZKM",
+            "title": "PChome｜三菱電機 22.5L MJ-EV220KX-TW"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMBQ02-A900KESXM",
+            "title": "PChome｜三菱 22.5 公升高效變頻除濕機 MJ-EV220KX-TW"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-23",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EV220KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EV220KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"MJ-EV220KX-TW\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV220KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "purifier-philips-ac2220-80",
+      "brand": "Philips",
+      "category": "purifier",
+      "model": "AC2220/80",
+      "name": "PureProtect Quiet 2200 抗敏奈 Plus+ 空氣清淨機",
+      "identity": {
+        "canonicalModel": "AC2220/80",
+        "lookupLabel": "Philips AC2220/80",
+        "aliases": [
+          "Philips AC2220/80",
+          "【飛利浦 PHILIPS】奈米級抗敏空氣清淨機 (AC2220/80)"
+        ],
+        "evidenceUrl": "https://www.philips.com.tw/c-p/AC2220_80/cobra-pureprotect-quiet-2200-series"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:27:55.737Z",
+          "rawResultCount": 7,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:27:56.310Z",
+          "rawResultCount": 7,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:27:56.449Z",
+          "rawResultCount": 7,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"AC2220/80\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AC2220%2F80%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:27:56.587Z",
+          "rawResultCount": 7,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:28:09.287Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:28:12.782Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:28:14.904Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"AC2220/80\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AC2220%2F80%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:28:16.786Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMAUFV-A900JSCPQ",
+          "title": "PChome｜飛利浦 AC2220/80 抗敏奈 Plus+",
+          "locator": "商品評價第 1、2、5 頁，2026 年 9 月 7 日洪**等",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "洪**",
+            "王**",
+            "李**",
+            "楊**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "洪姓買家說風聲小但燈光難以關閉，兩名買家分別談到贈品未收到及外箱配送，另有重複刊出的排程心得。",
+          "specificReason": "燈光操作僅有一則遮蔽帳號留言，包裝與贈品另屬物流問題。兩則同日且內容相同的正面評論沒有重複計入。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "燈光操作僅有一則遮蔽帳號留言，包裝與贈品另屬物流問題。兩則同日且內容相同的正面評論沒有重複計入。"
+        },
+        {
+          "platform": "Philips 台灣官方商店",
+          "url": "https://www.philips-da.com.tw/products/ac222080",
+          "title": "飛利浦家電官網｜AC2220/80 抗敏奈 Plus+",
+          "locator": "商品評價第 1、2 頁，余*達、柯*琪等",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "余*達",
+            "柯*琪",
+            "林*謙"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "可讀的低速睡眠心得與到貨後的體積、聲音評論偏正面。另有一則用詞不明，未交代具體異常。",
+          "specificReason": "沒有與通路燈光抱怨相同的第一人稱案例。官店的操作說明不列為使用者意見。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "沒有與通路燈光抱怨相同的第一人稱案例。官店的操作說明不列為使用者意見。"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/talk/p/261388001/b/1",
+          "title": "空氣清淨機請益",
+          "locator": "B1，國立中正大學，5 月 4 日 22:24",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "國立中正大學"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "回覆者分別在房間和客廳使用 AC2220、AC4221，稱房內機種安靜。",
+          "specificReason": "未寫明 AC2220 的 /80 尾碼，且內容為選購建議，沒有反映運轉故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "未寫明 AC2220 的 /80 尾碼，且內容為選購建議，沒有反映運轉故障。"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/talk/p/261382913",
+          "title": "搬家後的家電啟示錄",
+          "locator": "B16 及後段有關過敏的留言",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "Venture Capital Analyst",
+            "國立臺中科技大學"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "有人介紹臥室機種可由手機操作，另一人稱使用後較少打噴嚏。",
+          "specificReason": "兩則說明均省略 /80，並未描述相同機件異常，不能用於確認這款的故障率。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "兩則說明均省略 /80，並未描述相同機件異常，不能用於確認這款的故障率。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "purifier-philips-ac2220-80",
+        "brand": "Philips",
+        "category": "purifier",
+        "model": "AC2220/80",
+        "name": "PureProtect Quiet 2200 抗敏奈 Plus+ 空氣清淨機",
+        "status": "completed",
+        "reviewedAt": "2026-12-23",
+        "reviewBatch": "purifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "AC2220/80 的通路評價中，一人提到夜間燈光困擾，另兩則關於贈品和包裝。未在官網買家或論壇找到同一問題的可辨識獨立回報。",
+        "reviewerNote": "依 AC2220/80 查 Mobile01、PTT、Dcard 與 Reddit，並讀取 PChome 5 頁共 15 則和台灣官方商店 2 頁共 6 則評價。未將賣場重複留言、遮蔽帳號或未標尾碼的討論計為獨立故障案例。",
+        "candidateReviews": [
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMAUFV-A900JSCPQ",
+            "title": "PChome｜飛利浦 AC2220/80 抗敏奈 Plus+",
+            "locator": "商品評價第 1、2、5 頁，2026 年 9 月 7 日洪**等",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "洪**",
+              "王**",
+              "李**",
+              "楊**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "洪姓買家說風聲小但燈光難以關閉，兩名買家分別談到贈品未收到及外箱配送，另有重複刊出的排程心得。",
+            "specificReason": "燈光操作僅有一則遮蔽帳號留言，包裝與贈品另屬物流問題。兩則同日且內容相同的正面評論沒有重複計入。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Philips 台灣官方商店",
+            "url": "https://www.philips-da.com.tw/products/ac222080",
+            "title": "飛利浦家電官網｜AC2220/80 抗敏奈 Plus+",
+            "locator": "商品評價第 1、2 頁，余*達、柯*琪等",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "余*達",
+              "柯*琪",
+              "林*謙"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "可讀的低速睡眠心得與到貨後的體積、聲音評論偏正面。另有一則用詞不明，未交代具體異常。",
+            "specificReason": "沒有與通路燈光抱怨相同的第一人稱案例。官店的操作說明不列為使用者意見。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/f/talk/p/261388001/b/1",
+            "title": "空氣清淨機請益",
+            "locator": "B1，國立中正大學，5 月 4 日 22:24",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "國立中正大學"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "回覆者分別在房間和客廳使用 AC2220、AC4221，稱房內機種安靜。",
+            "specificReason": "未寫明 AC2220 的 /80 尾碼，且內容為選購建議，沒有反映運轉故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/f/talk/p/261382913",
+            "title": "搬家後的家電啟示錄",
+            "locator": "B16 及後段有關過敏的留言",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "Venture Capital Analyst",
+              "國立臺中科技大學"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "有人介紹臥室機種可由手機操作，另一人稱使用後較少打噴嚏。",
+            "specificReason": "兩則說明均省略 /80，並未描述相同機件異常，不能用於確認這款的故障率。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome",
+          "Philips 台灣官方商店"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AC2220/80\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AC2220%2F80%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AC2220/80\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AC2220%2F80%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMAUFV-A900JSCPQ",
+            "title": "PChome｜飛利浦 AC2220/80 抗敏奈 Plus+"
+          },
+          {
+            "platform": "Philips 台灣官方商店",
+            "url": "https://www.philips-da.com.tw/products/ac222080",
+            "title": "飛利浦家電官網｜AC2220/80 抗敏奈 Plus+"
+          },
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/f/talk/p/261388001/b/1",
+            "title": "空氣清淨機請益"
+          },
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/f/talk/p/261382913",
+            "title": "搬家後的家電啟示錄"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-23",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AC2220/80\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AC2220%2F80%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AC2220/80\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AC2220%2F80%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "purifier-panasonic-f-p75mh",
+      "brand": "Panasonic",
+      "category": "purifier",
+      "model": "F-P75MH",
+      "name": "nanoe X 空氣清淨機（基準 15 坪，寵物模式）",
+      "identity": {
+        "canonicalModel": "F-P75MH",
+        "lookupLabel": "Panasonic F-P75MH",
+        "aliases": [
+          "Panasonic F-P75MH",
+          "【Panasonic 國際牌】F-P75MH 空氣清淨機"
+        ],
+        "evidenceUrl": "https://www.panasonic.com/tw/consumer/air-conditioner/air-purifier/f-p75mh.html"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:28:01.516Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:28:01.646Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:28:01.836Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"F-P75MH\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22F-P75MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:28:01.954Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 3,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=731&t=7220209",
+            "https://www.mobile01.com/topicdetail.php?f=731&t=6912349",
+            "https://www.mobile01.com/topicdetail.php?f=731&t=6912766"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7220209",
+              "title": "Panasonic F-P75MH 異音？噪音？（已解決）",
+              "snippet": "樓主將機器放在臥房後聽到異常聲響，送修換機後表示已恢復安靜。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6912349",
+              "title": "2024 Panasonic Green Impact 台灣願景發表會現場直擊",
+              "snippet": "文章以台灣年度空調及節能產品展示為主。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6912766",
+              "title": "Panasonic UX 變頻空調新品體驗會分享",
+              "snippet": "作者記錄空調系列新品展示及現場體驗。"
+            }
+          ],
+          "inspectedAt": "2026-12-22T23:28:27.136Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 3,
+          "candidateUrls": [
+            "https://www.ptt.cc/bbs/E-appliance/M.1745547711.A.B19.html",
+            "https://www.ptt.cc/bbs/E-appliance/M.1777476373.A.28A.html",
+            "https://www.ptt.cc/bbs/TaichungBun/M.1769274043.A.C7E.html"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.ptt.cc/bbs/E-appliance/M.1745547711.A.B19.html",
+              "title": "清淨機 Panasonic/honeywell",
+              "snippet": "作者將本款列為候選，考慮更換濾網的花費，後續選了 Honeywell 720。"
+            },
+            {
+              "url": "https://www.ptt.cc/bbs/E-appliance/M.1777476373.A.28A.html",
+              "title": "14 坪空氣清淨機選擇",
+              "snippet": "留言者稱家中使用這款清淨機，覺得去除異味的速度快。"
+            },
+            {
+              "url": "https://www.ptt.cc/bbs/TaichungBun/M.1769274043.A.C7E.html",
+              "title": "台中板置底交易文",
+              "snippet": "留言以 F-P75MH 型號刊登清淨機出售資訊。"
+            }
+          ],
+          "inspectedAt": "2026-12-22T23:28:29.031Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:28:30.988Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"F-P75MH\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P75MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:28:32.737Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7220209",
+          "title": "Panasonic F-P75MH 異音？噪音？（已解決）",
+          "locator": "樓主嘂嘂2536，文章 92719936，2026 年 1 月 26 日及後續更新",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "嘂嘂2536"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "樓主將機器放在臥房後聽到異常聲響，送修換機後表示已恢復安靜。",
+          "specificReason": "樓主多次補充屬同一台的同一事件。其他留言主要討論測試方法，核實的獨立使用者只有一人。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "樓主多次補充屬同一台的同一事件。其他留言主要討論測試方法，核實的獨立使用者只有一人。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6912349",
+          "title": "2024 Panasonic Green Impact 台灣願景發表會現場直擊",
+          "locator": "活動報導主文",
+          "exactModel": false,
+          "reviewedAuthors": [],
+          "independentAuthors": 0,
+          "sourceExcerpt": "文章以台灣年度空調及節能產品展示為主。",
+          "specificReason": "未在可讀主文中核實本機型持有者的故障經過，不將系列發表會視為第一人稱回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "未在可讀主文中核實本機型持有者的故障經過，不將系列發表會視為第一人稱回報。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6912766",
+          "title": "Panasonic UX 變頻空調新品體驗會分享",
+          "locator": "體驗會分享主文",
+          "exactModel": false,
+          "reviewedAuthors": [],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者記錄空調系列新品展示及現場體驗。",
+          "specificReason": "未見明確綁定 F-P75MH 的長期使用故障，活動內容無法補足該型號的獨立回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "未見明確綁定 F-P75MH 的長期使用故障，活動內容無法補足該型號的獨立回報。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1745547711.A.B19.html",
+          "title": "清淨機 Panasonic/honeywell",
+          "locator": "E-appliance，itsyumi 主文及 5 月 1 日回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "itsyumi",
+            "lyujj"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者將本款列為候選，考慮更換濾網的花費，後續選了 Honeywell 720。",
+          "specificReason": "尚未持有這台機器的選購疑問不列為負評。使用者 lyujj 的實際心得是另一款 F-P90MH。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "尚未持有這台機器的選購疑問不列為負評。使用者 lyujj 的實際心得是另一款 F-P90MH。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1777476373.A.28A.html",
+          "title": "14 坪空氣清淨機選擇",
+          "locator": "E-appliance，bananazhu，5 月 4 日 19:42",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "bananazhu"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "留言者稱家中使用這款清淨機，覺得去除異味的速度快。",
+          "specificReason": "屬本機的正面推薦，未提到異音。其他留言談及的感測不靈敏是另一品牌的機種。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "屬本機的正面推薦，未提到異音。其他留言談及的感測不靈敏是另一品牌的機種。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/TaichungBun/M.1769274043.A.C7E.html",
+          "title": "台中板置底交易文",
+          "locator": "Scorpio777 的國際牌 15 坪清淨機出售留言",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Scorpio777"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "留言以 F-P75MH 型號刊登清淨機出售資訊。",
+          "specificReason": "轉售刊登沒有描述本人實際遭遇的機器故障，亦不列為新品價格證據。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "轉售刊登沒有描述本人實際遭遇的機器故障，亦不列為新品價格證據。"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DCBE35-A900H9M73",
+          "title": "PChome｜國際牌 F-P75MH 空氣清淨機",
+          "locator": "商品評價共 2 頁 5 則",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "蔡**",
+            "林**",
+            "吳**",
+            "黃**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "五則五星評分未附可辨識的異常情況文字。",
+          "specificReason": "只有星等和遮蔽帳號，無法核對具體問題、作者及故障經過。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "只有星等和遮蔽帳號，無法核對具體問題、作者及故障經過。"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMAU05-A900H3O9Q",
+          "title": "PChome｜國際牌 nanoe X 系列 15 坪 F-P75MH",
+          "locator": "16 頁共 48 則，重點為第 2 頁林**及第 3 頁詹**",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "林**",
+            "詹**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一位買家認為外面飄入的香味較難處理，另一名不確定 PM2.5 感測精確度，但測試時數值確有變化。",
+          "specificReason": "兩個主題不同，無法將遮蔽帳號視為可識別回報，也沒有與論壇樓主相同的臥室異音描述。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "兩個主題不同，無法將遮蔽帳號視為可識別回報，也沒有與論壇樓主相同的臥室異音描述。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "purifier-panasonic-f-p75mh",
+        "brand": "Panasonic",
+        "category": "purifier",
+        "model": "F-P75MH",
+        "name": "nanoe X 空氣清淨機（基準 15 坪，寵物模式）",
+        "status": "completed",
+        "reviewedAt": "2026-12-23",
+        "reviewBatch": "purifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "F-P75MH 在 Mobile01 有一名買家反映異音，換機後消失。PTT 以選購討論為主，PChome 另有香味處理與感測疑問，未發現跨站六人同一問題。",
+        "reviewerNote": "以 F-P75MH 對照 Mobile01、PTT、Dcard、Reddit，另核對 PChome 兩個完整型號賣場共 53 則評價。樓主追問與換機後更新合併為一人。別款 F-P90MH 的使用心得及省略型號的泛稱均未轉用。",
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7220209",
+            "title": "Panasonic F-P75MH 異音？噪音？（已解決）",
+            "locator": "樓主嘂嘂2536，文章 92719936，2026 年 1 月 26 日及後續更新",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "嘂嘂2536"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "樓主將機器放在臥房後聽到異常聲響，送修換機後表示已恢復安靜。",
+            "specificReason": "樓主多次補充屬同一台的同一事件。其他留言主要討論測試方法，核實的獨立使用者只有一人。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6912349",
+            "title": "2024 Panasonic Green Impact 台灣願景發表會現場直擊",
+            "locator": "活動報導主文",
+            "exactModel": false,
+            "reviewedAuthors": [],
+            "independentAuthors": 0,
+            "sourceExcerpt": "文章以台灣年度空調及節能產品展示為主。",
+            "specificReason": "未在可讀主文中核實本機型持有者的故障經過，不將系列發表會視為第一人稱回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6912766",
+            "title": "Panasonic UX 變頻空調新品體驗會分享",
+            "locator": "體驗會分享主文",
+            "exactModel": false,
+            "reviewedAuthors": [],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者記錄空調系列新品展示及現場體驗。",
+            "specificReason": "未見明確綁定 F-P75MH 的長期使用故障，活動內容無法補足該型號的獨立回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1745547711.A.B19.html",
+            "title": "清淨機 Panasonic/honeywell",
+            "locator": "E-appliance，itsyumi 主文及 5 月 1 日回覆",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "itsyumi",
+              "lyujj"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者將本款列為候選，考慮更換濾網的花費，後續選了 Honeywell 720。",
+            "specificReason": "尚未持有這台機器的選購疑問不列為負評。使用者 lyujj 的實際心得是另一款 F-P90MH。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1777476373.A.28A.html",
+            "title": "14 坪空氣清淨機選擇",
+            "locator": "E-appliance，bananazhu，5 月 4 日 19:42",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "bananazhu"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "留言者稱家中使用這款清淨機，覺得去除異味的速度快。",
+            "specificReason": "屬本機的正面推薦，未提到異音。其他留言談及的感測不靈敏是另一品牌的機種。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/TaichungBun/M.1769274043.A.C7E.html",
+            "title": "台中板置底交易文",
+            "locator": "Scorpio777 的國際牌 15 坪清淨機出售留言",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Scorpio777"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "留言以 F-P75MH 型號刊登清淨機出售資訊。",
+            "specificReason": "轉售刊登沒有描述本人實際遭遇的機器故障，亦不列為新品價格證據。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DCBE35-A900H9M73",
+            "title": "PChome｜國際牌 F-P75MH 空氣清淨機",
+            "locator": "商品評價共 2 頁 5 則",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "蔡**",
+              "林**",
+              "吳**",
+              "黃**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "五則五星評分未附可辨識的異常情況文字。",
+            "specificReason": "只有星等和遮蔽帳號，無法核對具體問題、作者及故障經過。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMAU05-A900H3O9Q",
+            "title": "PChome｜國際牌 nanoe X 系列 15 坪 F-P75MH",
+            "locator": "16 頁共 48 則，重點為第 2 頁林**及第 3 頁詹**",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "林**",
+              "詹**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "一位買家認為外面飄入的香味較難處理，另一名不確定 PM2.5 感測精確度，但測試時數值確有變化。",
+            "specificReason": "兩個主題不同，無法將遮蔽帳號視為可識別回報，也沒有與論壇樓主相同的臥室異音描述。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"F-P75MH\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22F-P75MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"F-P75MH\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P75MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7220209",
+            "title": "Panasonic F-P75MH 異音？噪音？（已解決）"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6912349",
+            "title": "2024 Panasonic Green Impact 台灣願景發表會現場直擊"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6912766",
+            "title": "Panasonic UX 變頻空調新品體驗會分享"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1745547711.A.B19.html",
+            "title": "清淨機 Panasonic/honeywell"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1777476373.A.28A.html",
+            "title": "14 坪空氣清淨機選擇"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/TaichungBun/M.1769274043.A.C7E.html",
+            "title": "台中板置底交易文"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DCBE35-A900H9M73",
+            "title": "PChome｜國際牌 F-P75MH 空氣清淨機"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMAU05-A900H3O9Q",
+            "title": "PChome｜國際牌 nanoe X 系列 15 坪 F-P75MH"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-23",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"F-P75MH\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22F-P75MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"F-P75MH\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P75MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "monitor-lg-45gx950a-b",
+      "brand": "LG",
+      "category": "monitor",
+      "model": "45GX950A-B",
+      "name": "UltraGear 45 吋 5K2K OLED 雙模式曲面電競螢幕",
+      "identity": {
+        "canonicalModel": "45GX950A-B",
+        "lookupLabel": "LG 45GX950A-B",
+        "aliases": [
+          "LG 45GX950A-B",
+          "LG UltraGear 45GX950A-B 21:9 OLED 曲面雙模式專業電競螢幕"
+        ],
+        "evidenceUrl": "https://www.lg.com/tw/monitors/ultragear-gaming/45gx950a-b/"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:29:58.415Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:29:58.548Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:29:58.685Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"45GX950A-B\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%2245GX950A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:29:58.796Z",
+          "rawResultCount": 7,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 2,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=350&t=7206758",
+            "https://www.mobile01.com/topicdetail.php?f=350&t=7115560"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7206758",
+              "title": "追求沉浸感的曲面螢幕求推薦",
+              "snippet": "建議高預算者選 LG 45GX950A-B，另比較 4K 和 QHD 螢幕。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7115560",
+              "title": "LG 新款 UltraGear 螢幕即將上市",
+              "snippet": "主文介紹搭載 webOS 的 GX90SA 系列，二樓只提到期待 45GX950A 開賣。"
+            }
+          ],
+          "inspectedAt": "2026-12-22T23:30:19.374Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:30:21.418Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-22T23:30:23.519Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"45GX950A-B\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%2245GX950A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 9,
+          "candidateUrls": [
+            "https://www.reddit.com/r/ultrawidemasterrace/comments/1y37gyq/lg_ultragear_45_5k2k_static_black_screen_and/",
+            "https://www.reddit.com/r/LGOLED/comments/1w8gw9j/45gx950ab_inscreen_artifacts_not_from_pc_bad/",
+            "https://www.reddit.com/r/Monitors/comments/1rbz7j7/monitor_turning_off_and_on_constantly_with_lg/",
+            "https://www.reddit.com/r/pcmasterrace/comments/1rlz3nh/lg_45_ultragear_5k_lg_ultragear_45gx950ab_issue/",
+            "https://www.reddit.com/r/ultrawidemasterrace/comments/1lnnj31/brand_new_45gx950ab_vertical_lines/",
+            "https://www.reddit.com/r/ultrawidemasterrace/comments/1nsjgqa/lg_45gx950ab_sometimes_flashing_or_just_not/",
+            "https://www.reddit.com/r/Monitors/comments/1l6laly/lg_45gx950ab_monitor_dead_after_standby_no_signal/",
+            "https://www.reddit.com/r/ultrawidemasterrace/comments/1r0l2p8/lg_45gx950a_turns_off_after_15_seconds/",
+            "https://www.reddit.com/r/ultrawidemasterrace/comments/1kh156z/45gx950_high_pitching_noise/"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1y37gyq/lg_ultragear_45_5k2k_static_black_screen_and/",
+              "title": "遊戲中出現雪花、黑屏與選單凍結",
+              "snippet": "畫面出現雜訊，喇叭也發出雜音，之後黑屏，拔除訊號線仍然如此。長時間拔電源才恢復。"
+            },
+            {
+              "url": "https://www.reddit.com/r/LGOLED/comments/1w8gw9j/45gx950ab_inscreen_artifacts_not_from_pc_bad/",
+              "title": "無訊號源時仍有雪花的 45GX950A-B",
+              "snippet": "作者取得時其中一個 HDMI 埠已故障，拔掉影像線後仍會出現凍結的雪花畫面。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Monitors/comments/1rbz7j7/monitor_turning_off_and_on_constantly_with_lg/",
+              "title": "45GX950A-B 反覆亮滅與影像異常",
+              "snippet": "使用 RTX 4080，換過兩條 DP 1.4 線仍反覆亮滅，後來關閉螢幕 Adaptive-Sync 即恢復。"
+            },
+            {
+              "url": "https://www.reddit.com/r/pcmasterrace/comments/1rlz3nh/lg_45_ultragear_5k_lg_ultragear_45gx950ab_issue/",
+              "title": "LG 45GX950A-B 使用約兩週後出現條紋",
+              "snippet": "樓主更換 DP、USB-C 及桌機、筆電後仍有條紋。另一人稱降低更新率後恢復。"
+            },
+            {
+              "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1lnnj31/brand_new_45gx950ab_vertical_lines/",
+              "title": "Best Buy 新機出現直線",
+              "snippet": "剛買回的螢幕出現直紋，執行像素清潔後似乎改善，作者考慮是否退貨。"
+            },
+            {
+              "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1nsjgqa/lg_45gx950ab_sometimes_flashing_or_just_not/",
+              "title": "螢幕有時在喚醒時閃爍或不亮",
+              "snippet": "樓主有時需拔插電源，Fine-Laugh-1569 關閉省電功能後改善。Frequentflyer01 則是手動開啟後約十五秒關機。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Monitors/comments/1l6laly/lg_45gx950ab_monitor_dead_after_standby_no_signal/",
+              "title": "待機後螢幕全黑，電腦無法辨識",
+              "snippet": "作者表示待機後無選單也不顯示標誌，換多部電腦和插座仍無法辨識。"
+            },
+            {
+              "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1r0l2p8/lg_45gx950a_turns_off_after_15_seconds/",
+              "title": "45GX950A 開啟約十五秒後關閉",
+              "snippet": "作者提到風扇開始運轉後約十五秒自動關機，保持顯示 FPS 時暫時能正常使用。"
+            },
+            {
+              "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1kh156z/45gx950_high_pitching_noise/",
+              "title": "45GX950 高頻聲詢問",
+              "snippet": "發文者聽到高頻聲，看到另一位使用者的錄音後回覆症狀相似。"
+            }
+          ],
+          "inspectedAt": "2026-12-22T23:30:25.764Z",
+          "note": "以站內限定字串與型號補查，原文候選逐筆核對，附 Google 重查入口。通路評價及省略型號尾碼的留言另列於候選處置。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DSABRB-A900JMMYW",
+          "title": "PChome｜LG 45GX950A-B 45 吋曲面雙模式螢幕",
+          "locator": "商品評價第 1、2 頁，2026 年 3 月 4 日李**等",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "李**",
+            "吳**",
+            "賴**",
+            "洪**",
+            "郭**",
+            "鄭**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "李姓買家肯定畫質，覺得搭配 5080 顯卡較吃力。其餘五筆可見評分及廠商致謝。",
+          "specificReason": "評論指的是顯卡負荷，沒有描述螢幕故障。買家名稱遮蔽，也無法追認其他網站的帳號。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "評論指的是顯卡負荷，沒有描述螢幕故障。買家名稱遮蔽，也無法追認其他網站的帳號。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7206758",
+          "title": "追求沉浸感的曲面螢幕求推薦",
+          "locator": "9 樓，文章 92564252",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "kkcity59"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "建議高預算者選 LG 45GX950A-B，另比較 4K 和 QHD 螢幕。",
+          "specificReason": "留言在討論不同預算的選擇。泛論 OLED 烙印的改善，並未表示本人使用本型號時遇到烙印。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "留言在討論不同預算的選擇。泛論 OLED 烙印的改善，並未表示本人使用本型號時遇到烙印。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7115560",
+          "title": "LG 新款 UltraGear 螢幕即將上市",
+          "locator": "主文及 2 樓，文章 91510497",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "yusuo",
+            "陳炫元"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "主文介紹搭載 webOS 的 GX90SA 系列，二樓只提到期待 45GX950A 開賣。",
+          "specificReason": "未見尾碼或使用後回報。相近的智慧螢幕不能拿來判斷這款雙模式螢幕的問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "未見尾碼或使用後回報。相近的智慧螢幕不能拿來判斷這款雙模式螢幕的問題。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/LCD/M.1742200984.A.C8D.html",
+          "title": "LCD 版｜情報 LG 45GX950A-B",
+          "locator": "2025 年 3 月 17 日主文及兩則推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "chiky",
+            "thankmilk",
+            "cevs"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "主文列美國、加拿大與日本報價，推文詢問台灣供應及提及海外開箱。",
+          "specificReason": "討論焦點為各地上市與定價，沒有第一人稱使用時遇到異常的描述。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "討論焦點為各地上市與定價，沒有第一人稱使用時遇到異常的描述。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1y37gyq/lg_ultragear_45_5k2k_static_black_screen_and/",
+          "title": "遊戲中出現雪花、黑屏與選單凍結",
+          "locator": "1y37gyq，樓主自述拔除所有輸入後的現象",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "FinallyAnUntakenName"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "畫面出現雜訊，喇叭也發出雜音，之後黑屏，拔除訊號線仍然如此。長時間拔電源才恢復。",
+          "specificReason": "此人描述連選單也凍結的間歇故障，與切換更新率時的短暫閃爍不同。另見一台有既存損壞的相似個案。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "此人描述連選單也凍結的間歇故障，與切換更新率時的短暫閃爍不同。另見一台有既存損壞的相似個案。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/LGOLED/comments/1w8gw9j/45gx950ab_inscreen_artifacts_not_from_pc_bad/",
+          "title": "無訊號源時仍有雪花的 45GX950A-B",
+          "locator": "1w8gw9j，主文第 1、2 段",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Jaedos"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者取得時其中一個 HDMI 埠已故障，拔掉影像線後仍會出現凍結的雪花畫面。",
+          "specificReason": "與另一位雪花回報者均在 Reddit，且本例收機時就有破損，不歸因於面板或推定其他新品的狀況。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "與另一位雪花回報者均在 Reddit，且本例收機時就有破損，不歸因於面板或推定其他新品的狀況。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1rbz7j7/monitor_turning_off_and_on_constantly_with_lg/",
+          "title": "45GX950A-B 反覆亮滅與影像異常",
+          "locator": "1rbz7j7，主文與 JagerF 的 Game Adjust 回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "JagerF"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "使用 RTX 4080，換過兩條 DP 1.4 線仍反覆亮滅，後來關閉螢幕 Adaptive-Sync 即恢復。",
+          "specificReason": "本人說明更改同步設定即解決。與另一版相同影片只計一次，和待機後完全無法開啟選單分開。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "本人說明更改同步設定即解決。與另一版相同影片只計一次，和待機後完全無法開啟選單分開。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1rbzagl/monitor_turning_off_and_on_constantly_with_lg/",
+          "title": "JagerF 在超寬螢幕版的轉貼",
+          "locator": "1rbzagl，主文連回 r/Monitors",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "JagerF"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "同一作者在超寬螢幕版分享反覆亮滅的原始影片。",
+          "specificReason": "主文直接引回同一帳號的 1rbz7j7 討論，兩版屬同一站且為同一件，未再加人。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "主文直接引回同一帳號的 1rbz7j7 討論，兩版屬同一站且為同一件，未再加人。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/pcmasterrace/comments/1rlz3nh/lg_45_ultragear_5k_lg_ultragear_45gx950ab_issue/",
+          "title": "LG 45GX950A-B 使用約兩週後出現條紋",
+          "locator": "1rlz3nh，主文及 MrCMies 回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "hakoops",
+            "MrCMies"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "樓主更換 DP、USB-C 及桌機、筆電後仍有條紋。另一人稱降低更新率後恢復。",
+          "specificReason": "後者沒交代完整機型，僅樓主可核實。換線及重設仍存在的條紋與暫時性直紋不直接合併。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "後者沒交代完整機型，僅樓主可核實。換線及重設仍存在的條紋與暫時性直紋不直接合併。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1lnnj31/brand_new_45gx950ab_vertical_lines/",
+          "title": "Best Buy 新機出現直線",
+          "locator": "1lnnj31，主文附照片",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Afr0oo"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "剛買回的螢幕出現直紋，執行像素清潔後似乎改善，作者考慮是否退貨。",
+          "specificReason": "與荷蘭 Tweakers 另一人重設後改善的經驗相近，未確認有六位獨立同型號使用者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "與荷蘭 Tweakers 另一人重設後改善的經驗相近，未確認有六位獨立同型號使用者。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1nsjgqa/lg_45gx950ab_sometimes_flashing_or_just_not/",
+          "title": "螢幕有時在喚醒時閃爍或不亮",
+          "locator": "1nsjgqa，樓主與兩則明列 45GX950A-B 的回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "yamaryl2",
+            "Fine-Laugh-1569",
+            "Frequentflyer01"
+          ],
+          "independentAuthors": 3,
+          "sourceExcerpt": "樓主有時需拔插電源，Fine-Laugh-1569 關閉省電功能後改善。Frequentflyer01 則是手動開啟後約十五秒關機。",
+          "specificReason": "兩人談待機喚醒，另一人指開機後自動關閉。後者與喚醒速度慢的條件不同，同一網站也未滿足跨站門檻。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "兩人談待機喚醒，另一人指開機後自動關閉。後者與喚醒速度慢的條件不同，同一網站也未滿足跨站門檻。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1l6laly/lg_45gx950ab_monitor_dead_after_standby_no_signal/",
+          "title": "待機後螢幕全黑，電腦無法辨識",
+          "locator": "1l6laly，主文及 iceinvein 回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Correct-Cupcake7842",
+            "iceinvein"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者表示待機後無選單也不顯示標誌，換多部電腦和插座仍無法辨識。",
+          "specificReason": "回覆者僅稱遇到相似情形，未交代完整型號和症狀。樓主換設備仍無反應，與可恢復的訊號切換分列。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "回覆者僅稱遇到相似情形，未交代完整型號和症狀。樓主換設備仍無反應，與可恢復的訊號切換分列。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1r0l2p8/lg_45gx950a_turns_off_after_15_seconds/",
+          "title": "45GX950A 開啟約十五秒後關閉",
+          "locator": "1r0l2p8，主文的 FPS 計數器測試",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "andyanchs2"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者提到風扇開始運轉後約十五秒自動關機，保持顯示 FPS 時暫時能正常使用。",
+          "specificReason": "主文只有 45GX950A，完整型號出現在其他文章的推薦連結，不能作為本人的機型證明。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "主文只有 45GX950A，完整型號出現在其他文章的推薦連結，不能作為本人的機型證明。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1kh156z/45gx950_high_pitching_noise/",
+          "title": "45GX950 高頻聲詢問",
+          "locator": "1kh156z，主文和 Roc77 轉介的連結",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "PhraseAggressive3284",
+            "Roc77"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "發文者聽到高頻聲，看到另一位使用者的錄音後回覆症狀相似。",
+          "specificReason": "本人只寫 45GX950，帶完整尾碼的是另一串的連結。作者也在另一串回覆，無法另計。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "本人只寫 45GX950，帶完整尾碼的是另一串的連結。作者也在另一串回覆，無法另計。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1kboaor/lg_45gx950ab_annoying_fan_andor_coil_whine_noise/",
+          "title": "45GX950A-B 安靜室內的高頻聲",
+          "locator": "1kboaor，樓主和 Mach_1R 留言 mqo5tz7",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "darginmahkum",
+            "Mach_1R",
+            "PhraseAggressive3284",
+            "SKeijmel",
+            "pretzelfisch"
+          ],
+          "independentAuthors": 2,
+          "sourceExcerpt": "樓主距一公尺仍可聽見，重設後聲音一度消失。Mach_1R 說電腦在另一房間，仍在桌前聽見聲音，另文補上完整型號。",
+          "specificReason": "其餘回覆有的只說相同，有的未交代完整機型。樓主與 Mach_1R 在另外兩串的後續發言合併，未將聲音推定為特定零件故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "其餘回覆有的只說相同，有的未交代完整機型。樓主與 Mach_1R 在另外兩串的後續發言合併，未將聲音推定為特定零件故障。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1l5r9rf/returned_to_ultrawide_with_the_lg_45gx950a/",
+          "title": "回歸超寬螢幕後的高頻聲討論",
+          "locator": "1l5r9rf，Mach_1R 自述售後聯絡並指回 mqo5tz7",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Remon89",
+            "Mach_1R"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "Mach_1R 親自寫明 45GX950A-B，並貼出自己在前一串的留言，提到最後選擇留下。",
+          "specificReason": "已在 1kboaor 記錄同一位使用者。此處主文只寫到 45GX950A，不能借用回覆者的尾碼。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "已在 1kboaor 記錄同一位使用者。此處主文只寫到 45GX950A，不能借用回覆者的尾碼。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1krd4xi/lg_45gx950ab_annoying_fan_andor_coil_whine_noise/",
+          "title": "45GX950A-B 高頻聲退貨後追蹤",
+          "locator": "1krd4xi，樓主與兩則使用者回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "darginmahkum",
+            "Adorable-Ebb-7498",
+            "Inevitable-Ad2854"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "同一樓主表示已退貨，詢問後續批次。另兩人提到接筆電時聽到聲音和安排送修。",
+          "specificReason": "樓主明確提到先前發文，和 1kboaor 同一台。回覆者未自行明列尾碼，也不另將連結的影片當成使用者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "樓主明確提到先前發文，和 1kboaor 同一台。回覆者未自行明列尾碼，也不另將連結的影片當成使用者。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1pbiqok/lg_45gx950ab_coil_whine_noise/",
+          "title": "更換 38 吋螢幕後發現高頻聲",
+          "locator": "1pbiqok，完整型號見主文首句",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "joogleai"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者從舊款 38 吋換到新購的 45GX950A-B 後聽到高頻聲，在考慮退貨前詢問解法。",
+          "specificReason": "僅計發文者，串內連結為 darginmahkum 的後續文。與其他專指本型號的作者合計仍未確認跨站六人。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "僅計發文者，串內連結為 darginmahkum 的後續文。與其他專指本型號的作者合計仍未確認跨站六人。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1sxohsk/45gx950ab_worth_it/",
+          "title": "從 34 吋升級 45GX950A-B 是否值得",
+          "locator": "1sxohsk，樓主升級前提問",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Largemandingo"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者正在考慮從現有的 34 吋 160Hz 機型升級到 5K2K OLED。",
+          "specificReason": "主文是選購疑問，發文者尚未購入本型號，不能當成實際使用問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "主文是選購疑問，發文者尚未購入本型號，不能當成實際使用問題。"
+        },
+        {
+          "platform": "Slickdeals",
+          "url": "https://slickdeals.net/f/18932422-lg-45gx950a-b-45-inch-ultragear-oled-monitor-5k2k-wuhd-165hz-999-99",
+          "title": "45GX950A-B 特價串退貨回覆",
+          "locator": "joogle 留言，討論 2025 年 12 月促銷",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "joogle"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者說因為風扇或類似線圈聲而退貨，提醒對噪音敏感的買家。",
+          "specificReason": "留言未另指名機型，且與 Reddit 的 joogleai 帳號近似、經驗相近，無法確認兩站是不同人，保守不重算。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "留言未另指名機型，且與 Reddit 的 joogleai 帳號近似、經驗相近，無法確認兩站是不同人，保守不重算。"
+        },
+        {
+          "platform": "Tweakers",
+          "url": "https://tweakers.net/productreview/360352/lg-ultragear-oled-45gx950a-b-zwart.html",
+          "title": "hansdebakker6 的 45GX950A-B 使用評價",
+          "locator": "評價正文第 1 段",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "hansdebakker6"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "第二天看見直線，使用內建重設功能後消失，後續未再發生。",
+          "specificReason": "與 Reddit 有類似改善經驗。但只見少數具名案例，不將多機型論壇裡未指明型號的回覆加總。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "與 Reddit 有類似改善經驗。但只見少數具名案例，不將多機型論壇裡未指明型號的回覆加總。"
+        },
+        {
+          "platform": "Tweakers",
+          "url": "https://tweakers.net/reviews/13208/lg-ultragear-45gx950a-5k-superbreedbeeldmonitor-voor-veeleisende-gamers.html",
+          "title": "Tweakers 45GX950A-B 測試與讀者討論",
+          "locator": "2025 年 5 月 8 日，BruceLee 與 RadYeon 來回留言",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "BruceLee",
+            "RadYeon"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "BruceLee 說重設後安靜片刻，之後聲音又出現。RadYeon 表示關機才聽到類似線圈聲。",
+          "specificReason": "兩人自行描述的運作狀態不同，留言均未寫明本人機型尾碼，不能直接套用編輯測試機身分或重算影片作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "兩人自行描述的運作狀態不同，留言均未寫明本人機型尾碼，不能直接套用編輯測試機身分或重算影片作者。"
+        },
+        {
+          "platform": "Tweakers",
+          "url": "https://tweakers.net/productreview/347488/lg-ultragear-oled-45gx950a-b-zwart.html",
+          "title": "PTR 的 45GX950A-B 使用心得",
+          "locator": "作者說明關閉 VRR 的段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "PTR"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者覺得開啟 VRR 時會察覺亮度改變，因此在自己的設定中關閉此功能。",
+          "specificReason": "可和德國論壇灰階閃爍案例一起追蹤。未確認共六位，亦不將待機後失去訊號算成相同問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "可和德國論壇灰階閃爍案例一起追蹤。未確認共六位，亦不將待機後失去訊號算成相同問題。"
+        },
+        {
+          "platform": "Tweakers",
+          "url": "https://tweakers.net/productreview/349924/lg-ultragear-oled-45gx950a-b-zwart.html",
+          "title": "GarBaGe 的 45GX950A-B 評價",
+          "locator": "2025 年 6 月 6 日，實際遊戲體驗",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "GarBaGe"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者以遊戲為主，沒有注意到暗灰色區域出現 VRR 閃爍。",
+          "specificReason": "雖然有使用相關關鍵字，作者是在說自己的使用情境未遇到，不能算成負評。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "雖然有使用相關關鍵字，作者是在說自己的使用情境未遇到，不能算成負評。"
+        },
+        {
+          "platform": "Tweakers",
+          "url": "https://tweakers.net/productreview/346802/lg-ultragear-oled-45gx950a-b-zwart.html",
+          "title": "glaasjewater 的 45GX950A-B 評價",
+          "locator": "畫面均勻度敘述及缺點欄",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "glaasjewater"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者肯定畫面均勻，覺得需較強電腦且對內建喇叭不滿意。",
+          "specificReason": "這是對喇叭音質的評價，不與機身持續發出的高頻運轉聲合計。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "這是對喇叭音質的評價，不與機身持續發出的高頻運轉聲合計。"
+        },
+        {
+          "platform": "Tweakers",
+          "url": "https://tweakers.net/productreview/356142/lg-ultragear-oled-45gx950a-b-zwart.html",
+          "title": "petervdam 的 45GX950A-B 評價",
+          "locator": "評價正文比較舊液晶螢幕的段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "petervdam"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者覺得亮度比原先的液晶螢幕低，且部分畫面的亮度會影響其他位置。",
+          "specificReason": "此處談畫面內容變化造成的亮度觀感，未描述切換更新率或待機喚醒的異常。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "此處談畫面內容變化造成的亮度觀感，未描述切換更新率或待機喚醒的異常。"
+        },
+        {
+          "platform": "ComputerBase",
+          "url": "https://www.computerbase.de/forum/threads/lg-45gx950a-b-flackert-auf-dem-desktop-bei-dynamischer-bildwiederholrate.2260866/",
+          "title": "Windows 11 動態更新率下桌面閃爍",
+          "locator": "Jongleur666 於首篇說明滑鼠移動測試",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Jongleur666"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "RTX 5090 接 DP，在桌面移動滑鼠讓頻率從 60Hz 變為 120Hz，灰色區域出現輕微閃爍。",
+          "specificReason": "單一使用者在指定環境下的描述，和其他同步設定個案一併考量，也沒有足夠同型號作者數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "單一使用者在指定環境下的描述，和其他同步設定個案一併考量，也沒有足夠同型號作者數。"
+        },
+        {
+          "platform": "價格.com",
+          "url": "https://bbs.kakaku.com/bbs/K0001678308/SortID=26243829/",
+          "title": "45GX950A-B 接第二台螢幕時遇到訊號中斷",
+          "locator": "留言 26243829、26243997",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "ホクホクおいもたん"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "使用 RTX 4090 搭配兩台螢幕時副螢幕反覆斷訊，改將 LG 接 HDMI、副螢幕接 DP 後恢復。",
+          "specificReason": "兩篇出自同一作者，受影響的是雙螢幕配置。未與單台待機後無法喚醒的使用者合計。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "兩篇出自同一作者，受影響的是雙螢幕配置。未與單台待機後無法喚醒的使用者合計。"
+        },
+        {
+          "platform": "Whirlpool",
+          "url": "https://forums.whirlpool.net.au/thread/9n1jyk0z?p=6",
+          "title": "LG UltraGear 45 吋曲面 OLED 討論",
+          "locator": "第六頁，2025 年 4 月 24 日驅動修正討論",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Shakow",
+            "cookiedude",
+            "Xplizet"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "完整型號見轉貼的 NVIDIA 驅動說明，討論 DP 2.1 搭配 HDR 的黑屏與修正進度。",
+          "specificReason": "引用更新說明和外站測試沒有逐人親身故障證據，不把轉貼引文或對修正有疑問的人當回報者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "引用更新說明和外站測試沒有逐人親身故障證據，不把轉貼引文或對修正有疑問的人當回報者。"
+        },
+        {
+          "platform": "HardForum",
+          "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-7",
+          "title": "45GX990A 與 45GX950A 討論，DP 2.1 喚醒",
+          "locator": "第七頁，Bigmonitorguy 於 576.26 驅動的前後測試",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "Bigmonitorguy",
+            "Niner"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一位使用者一開始以為無法喚醒，後續稱等待一段時間會恢復。另一位測試 DP 2.1 時無訊號。",
+          "specificReason": "討論包含兩款螢幕，這兩人的測試未明確交代完整型號，前後更新也不能作為兩位作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "討論包含兩款螢幕，這兩人的測試未明確交代完整型號，前後更新也不能作為兩位作者。"
+        },
+        {
+          "platform": "HardForum",
+          "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-8",
+          "title": "45GX990A 與 45GX950A 討論，風扇聲",
+          "locator": "第八頁，Bigmonitorguy 及 Maronius 關於聲響的對話",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "Bigmonitorguy",
+            "Maronius"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "前者曾短暫聽到來自螢幕方向的聲音，後者也不確定聲音是否來自風扇。",
+          "specificReason": "跨機型討論串中未找出兩人各自明列的完整機型。引述前面發言不重複計入。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "跨機型討論串中未找出兩人各自明列的完整機型。引述前面發言不重複計入。"
+        },
+        {
+          "platform": "HardForum",
+          "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-10",
+          "title": "45GX990A 與 45GX950A 討論，灰底直線",
+          "locator": "第十頁第 370 則，由 Vega 發表",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "Vega"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者在灰色畫面看見直線，執行一次補償循環後覺得畫面相當均勻。",
+          "specificReason": "這段使用心得沒有完整型號。後面引述心得的人也不算獨立回報者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "這段使用心得沒有完整型號。後面引述心得的人也不算獨立回報者。"
+        },
+        {
+          "platform": "HardForum",
+          "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-11",
+          "title": "45GX990A 與 45GX950A 討論，待機後無訊號",
+          "locator": "第十一頁第 426、428 則",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "elvn",
+            "Neon01"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "Neon01 連接兩個螢幕後遇到無法喚醒，只寫 45GX950。前文 elvn 提到完整型號時是在討論 EDID。",
+          "specificReason": "不能把他人對雙模式的技術說明，當成第 428 則作者的實際購買型號證據。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "不能把他人對雙模式的技術說明，當成第 428 則作者的實際購買型號證據。"
+        },
+        {
+          "platform": "Ars OpenForum",
+          "url": "https://arstechnica.com/civis/threads/lg-45gx950a-compared-to-alienware-aw3225qf.1509152/",
+          "title": "45GX950A-B 與 AW3225QF 比較",
+          "locator": "主文與第 9、10 則回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Jeff3F",
+            "Betelgeuse"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "有人詢問風扇聲並提及他站抱怨，回覆者表示即使有風扇也沒聽到。",
+          "specificReason": "一位在評估購買，另一位並未回報異常，不把引用的其他買家評論當成新案例。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "一位在評估購買，另一位並未回報異常，不把引用的其他買家評論當成新案例。"
+        },
+        {
+          "platform": "TechBBS",
+          "url": "https://bbs.io-tech.fi/threads/ultrawide-naytot-21-9-2560x1080-3440x1440-3840x1600-5120x2160.702/page-129",
+          "title": "芬蘭超寬螢幕討論",
+          "locator": "第 129 頁，第 6405 與 6409 則",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Deviant"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者期待當地供貨，考量是否為 800R 曲面大螢幕更換桌子。後續也貼出台灣以外的產品頁。",
+          "specificReason": "完整型號出現在考慮購買與官網連結的段落，沒有這台實際出問題的第一人稱描述。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "完整型號出現在考慮購買與官網連結的段落，沒有這台實際出問題的第一人稱描述。"
+        },
+        {
+          "platform": "Best Buy",
+          "url": "https://www.bestbuy.com/product/lg-ultragear-45-oled-dual-mode-5k2k-wuhd-165hz-wfhd-330hz-0-03ms-g-sync-freesync-premium-pro-gaming-monitor-black/JJ8VPZWPY9/sku/6619492/reviews?page=6&pageSize=20&sku=6619492&sort=BEST_REVIEW&variant=A",
+          "title": "Best Buy 6619492 評價中的睡眠與斷訊討論",
+          "locator": "第六頁，Willfury 和 Paulius 的轉載評論",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "Willfury",
+            "Paulius"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "Willfury 提到開機慢及影像中斷。Paulius 提到 webOS 與遙控器，兩則均標示轉自 LG。",
+          "specificReason": "頁面混入 52 吋及智慧螢幕評論，無法逐人確認機型。Paulius 同文另見 CDW，不能將轉載算為兩站。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "頁面混入 52 吋及智慧螢幕評論，無法逐人確認機型。Paulius 同文另見 CDW，不能將轉載算為兩站。"
+        },
+        {
+          "platform": "CDW",
+          "url": "https://www.cdw.com/product/lg-ultragear-45gx950a-b-45-class-5k2k-wuhd-curved-screen-gaming-oled-monit/8505730",
+          "title": "CDW 8505730 商品頁的多款螢幕評論",
+          "locator": "依暱稱查找待機、開機及電源回報",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "Jason99",
+            "Craigs12",
+            "45 inch 5k x 2K",
+            "Paulius",
+            "Shujar1m"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "有人關閉深度睡眠後恢復，也有開機後自動關閉、喚醒慢或變壓器受損的留言。Paulius 的 webOS 敘述也在 Best Buy 出現。",
+          "specificReason": "雖為本型號的商品頁，評價區混收其他機型和跨站轉載。個別故障沒有逐人指名完整機型，無法驗明者不合併。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "雖為本型號的商品頁，評價區混收其他機型和跨站轉載。個別故障沒有逐人指名完整機型，無法驗明者不合併。"
+        },
+        {
+          "platform": "Newegg",
+          "url": "https://www.newegg.com/lg-45gx950a-b-45-wuhd-330-hz-oled-black/p/N82E16824026470?Item=N82E16824026470",
+          "title": "Newegg 商品 45GX950A-B 的評價區",
+          "locator": "Customer Reviews of the LG Electronics 45GX950A-B",
+          "exactModel": true,
+          "reviewedAuthors": [],
+          "independentAuthors": 0,
+          "sourceExcerpt": "頁面上方列出評價數，實際展開的評價區未呈現具名使用心得。",
+          "specificReason": "商品說明提到防閃爍認證，無可核實的個人負評原文，不由評分數量推論使用情況。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-23",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "商品說明提到防閃爍認證，無可核實的個人負評原文，不由評分數量推論使用情況。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "monitor-lg-45gx950a-b",
+        "brand": "LG",
+        "category": "monitor",
+        "model": "45GX950A-B",
+        "name": "UltraGear 45 吋 5K2K OLED 雙模式曲面電競螢幕",
+        "status": "completed",
+        "reviewedAt": "2026-12-23",
+        "reviewBatch": "monitor",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "45GX950A-B 有高頻聲、待機喚醒、切換更新率閃爍、直線及雪花等個案。高頻聲討論最密集，但 darginmahkum、Mach_1R 在不同文章反覆回覆，joogle 與 joogleai 也有重複風險。限本人文章或留言能核實完整型號的獨立作者，未確認同一問題達六人且跨兩個原始網站。",
+        "reviewerNote": "逐一回看 45GX950A-B 的 Mobile01、PTT、Reddit 討論、PChome 兩頁共六則評價，以及 Tweakers、ComputerBase、價格.com 等海外原頁。Dcard 未找到符合的討論。核對作者、型號、接線與發生時機，未將轉貼、混型評價、僅說相同但未確認尾碼的回覆納入獨立人數。低頻嗡聲、關機時才有的聲音與運轉中明顯高頻聲分開看待。",
+        "candidateReviews": [
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DSABRB-A900JMMYW",
+            "title": "PChome｜LG 45GX950A-B 45 吋曲面雙模式螢幕",
+            "locator": "商品評價第 1、2 頁，2026 年 3 月 4 日李**等",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "李**",
+              "吳**",
+              "賴**",
+              "洪**",
+              "郭**",
+              "鄭**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "李姓買家肯定畫質，覺得搭配 5080 顯卡較吃力。其餘五筆可見評分及廠商致謝。",
+            "specificReason": "評論指的是顯卡負荷，沒有描述螢幕故障。買家名稱遮蔽，也無法追認其他網站的帳號。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7206758",
+            "title": "追求沉浸感的曲面螢幕求推薦",
+            "locator": "9 樓，文章 92564252",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "kkcity59"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "建議高預算者選 LG 45GX950A-B，另比較 4K 和 QHD 螢幕。",
+            "specificReason": "留言在討論不同預算的選擇。泛論 OLED 烙印的改善，並未表示本人使用本型號時遇到烙印。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7115560",
+            "title": "LG 新款 UltraGear 螢幕即將上市",
+            "locator": "主文及 2 樓，文章 91510497",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "yusuo",
+              "陳炫元"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "主文介紹搭載 webOS 的 GX90SA 系列，二樓只提到期待 45GX950A 開賣。",
+            "specificReason": "未見尾碼或使用後回報。相近的智慧螢幕不能拿來判斷這款雙模式螢幕的問題。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/LCD/M.1742200984.A.C8D.html",
+            "title": "LCD 版｜情報 LG 45GX950A-B",
+            "locator": "2025 年 3 月 17 日主文及兩則推文",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "chiky",
+              "thankmilk",
+              "cevs"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "主文列美國、加拿大與日本報價，推文詢問台灣供應及提及海外開箱。",
+            "specificReason": "討論焦點為各地上市與定價，沒有第一人稱使用時遇到異常的描述。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1y37gyq/lg_ultragear_45_5k2k_static_black_screen_and/",
+            "title": "遊戲中出現雪花、黑屏與選單凍結",
+            "locator": "1y37gyq，樓主自述拔除所有輸入後的現象",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "FinallyAnUntakenName"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "畫面出現雜訊，喇叭也發出雜音，之後黑屏，拔除訊號線仍然如此。長時間拔電源才恢復。",
+            "specificReason": "此人描述連選單也凍結的間歇故障，與切換更新率時的短暫閃爍不同。另見一台有既存損壞的相似個案。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/LGOLED/comments/1w8gw9j/45gx950ab_inscreen_artifacts_not_from_pc_bad/",
+            "title": "無訊號源時仍有雪花的 45GX950A-B",
+            "locator": "1w8gw9j，主文第 1、2 段",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Jaedos"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "作者取得時其中一個 HDMI 埠已故障，拔掉影像線後仍會出現凍結的雪花畫面。",
+            "specificReason": "與另一位雪花回報者均在 Reddit，且本例收機時就有破損，不歸因於面板或推定其他新品的狀況。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Monitors/comments/1rbz7j7/monitor_turning_off_and_on_constantly_with_lg/",
+            "title": "45GX950A-B 反覆亮滅與影像異常",
+            "locator": "1rbz7j7，主文與 JagerF 的 Game Adjust 回覆",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "JagerF"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "使用 RTX 4080，換過兩條 DP 1.4 線仍反覆亮滅，後來關閉螢幕 Adaptive-Sync 即恢復。",
+            "specificReason": "本人說明更改同步設定即解決。與另一版相同影片只計一次，和待機後完全無法開啟選單分開。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1rbzagl/monitor_turning_off_and_on_constantly_with_lg/",
+            "title": "JagerF 在超寬螢幕版的轉貼",
+            "locator": "1rbzagl，主文連回 r/Monitors",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "JagerF"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "同一作者在超寬螢幕版分享反覆亮滅的原始影片。",
+            "specificReason": "主文直接引回同一帳號的 1rbz7j7 討論，兩版屬同一站且為同一件，未再加人。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/pcmasterrace/comments/1rlz3nh/lg_45_ultragear_5k_lg_ultragear_45gx950ab_issue/",
+            "title": "LG 45GX950A-B 使用約兩週後出現條紋",
+            "locator": "1rlz3nh，主文及 MrCMies 回覆",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "hakoops",
+              "MrCMies"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "樓主更換 DP、USB-C 及桌機、筆電後仍有條紋。另一人稱降低更新率後恢復。",
+            "specificReason": "後者沒交代完整機型，僅樓主可核實。換線及重設仍存在的條紋與暫時性直紋不直接合併。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1lnnj31/brand_new_45gx950ab_vertical_lines/",
+            "title": "Best Buy 新機出現直線",
+            "locator": "1lnnj31，主文附照片",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Afr0oo"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "剛買回的螢幕出現直紋，執行像素清潔後似乎改善，作者考慮是否退貨。",
+            "specificReason": "與荷蘭 Tweakers 另一人重設後改善的經驗相近，未確認有六位獨立同型號使用者。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1nsjgqa/lg_45gx950ab_sometimes_flashing_or_just_not/",
+            "title": "螢幕有時在喚醒時閃爍或不亮",
+            "locator": "1nsjgqa，樓主與兩則明列 45GX950A-B 的回覆",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "yamaryl2",
+              "Fine-Laugh-1569",
+              "Frequentflyer01"
+            ],
+            "independentAuthors": 3,
+            "sourceExcerpt": "樓主有時需拔插電源，Fine-Laugh-1569 關閉省電功能後改善。Frequentflyer01 則是手動開啟後約十五秒關機。",
+            "specificReason": "兩人談待機喚醒，另一人指開機後自動關閉。後者與喚醒速度慢的條件不同，同一網站也未滿足跨站門檻。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Monitors/comments/1l6laly/lg_45gx950ab_monitor_dead_after_standby_no_signal/",
+            "title": "待機後螢幕全黑，電腦無法辨識",
+            "locator": "1l6laly，主文及 iceinvein 回覆",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Correct-Cupcake7842",
+              "iceinvein"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "作者表示待機後無選單也不顯示標誌，換多部電腦和插座仍無法辨識。",
+            "specificReason": "回覆者僅稱遇到相似情形，未交代完整型號和症狀。樓主換設備仍無反應，與可恢復的訊號切換分列。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1r0l2p8/lg_45gx950a_turns_off_after_15_seconds/",
+            "title": "45GX950A 開啟約十五秒後關閉",
+            "locator": "1r0l2p8，主文的 FPS 計數器測試",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "andyanchs2"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者提到風扇開始運轉後約十五秒自動關機，保持顯示 FPS 時暫時能正常使用。",
+            "specificReason": "主文只有 45GX950A，完整型號出現在其他文章的推薦連結，不能作為本人的機型證明。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1kh156z/45gx950_high_pitching_noise/",
+            "title": "45GX950 高頻聲詢問",
+            "locator": "1kh156z，主文和 Roc77 轉介的連結",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "PhraseAggressive3284",
+              "Roc77"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "發文者聽到高頻聲，看到另一位使用者的錄音後回覆症狀相似。",
+            "specificReason": "本人只寫 45GX950，帶完整尾碼的是另一串的連結。作者也在另一串回覆，無法另計。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1kboaor/lg_45gx950ab_annoying_fan_andor_coil_whine_noise/",
+            "title": "45GX950A-B 安靜室內的高頻聲",
+            "locator": "1kboaor，樓主和 Mach_1R 留言 mqo5tz7",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "darginmahkum",
+              "Mach_1R",
+              "PhraseAggressive3284",
+              "SKeijmel",
+              "pretzelfisch"
+            ],
+            "independentAuthors": 2,
+            "sourceExcerpt": "樓主距一公尺仍可聽見，重設後聲音一度消失。Mach_1R 說電腦在另一房間，仍在桌前聽見聲音，另文補上完整型號。",
+            "specificReason": "其餘回覆有的只說相同，有的未交代完整機型。樓主與 Mach_1R 在另外兩串的後續發言合併，未將聲音推定為特定零件故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1l5r9rf/returned_to_ultrawide_with_the_lg_45gx950a/",
+            "title": "回歸超寬螢幕後的高頻聲討論",
+            "locator": "1l5r9rf，Mach_1R 自述售後聯絡並指回 mqo5tz7",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Remon89",
+              "Mach_1R"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "Mach_1R 親自寫明 45GX950A-B，並貼出自己在前一串的留言，提到最後選擇留下。",
+            "specificReason": "已在 1kboaor 記錄同一位使用者。此處主文只寫到 45GX950A，不能借用回覆者的尾碼。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1krd4xi/lg_45gx950ab_annoying_fan_andor_coil_whine_noise/",
+            "title": "45GX950A-B 高頻聲退貨後追蹤",
+            "locator": "1krd4xi，樓主與兩則使用者回覆",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "darginmahkum",
+              "Adorable-Ebb-7498",
+              "Inevitable-Ad2854"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "同一樓主表示已退貨，詢問後續批次。另兩人提到接筆電時聽到聲音和安排送修。",
+            "specificReason": "樓主明確提到先前發文，和 1kboaor 同一台。回覆者未自行明列尾碼，也不另將連結的影片當成使用者。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1pbiqok/lg_45gx950ab_coil_whine_noise/",
+            "title": "更換 38 吋螢幕後發現高頻聲",
+            "locator": "1pbiqok，完整型號見主文首句",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "joogleai"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "作者從舊款 38 吋換到新購的 45GX950A-B 後聽到高頻聲，在考慮退貨前詢問解法。",
+            "specificReason": "僅計發文者，串內連結為 darginmahkum 的後續文。與其他專指本型號的作者合計仍未確認跨站六人。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1sxohsk/45gx950ab_worth_it/",
+            "title": "從 34 吋升級 45GX950A-B 是否值得",
+            "locator": "1sxohsk，樓主升級前提問",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Largemandingo"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者正在考慮從現有的 34 吋 160Hz 機型升級到 5K2K OLED。",
+            "specificReason": "主文是選購疑問，發文者尚未購入本型號，不能當成實際使用問題。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Slickdeals",
+            "url": "https://slickdeals.net/f/18932422-lg-45gx950a-b-45-inch-ultragear-oled-monitor-5k2k-wuhd-165hz-999-99",
+            "title": "45GX950A-B 特價串退貨回覆",
+            "locator": "joogle 留言，討論 2025 年 12 月促銷",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "joogle"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者說因為風扇或類似線圈聲而退貨，提醒對噪音敏感的買家。",
+            "specificReason": "留言未另指名機型，且與 Reddit 的 joogleai 帳號近似、經驗相近，無法確認兩站是不同人，保守不重算。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/productreview/360352/lg-ultragear-oled-45gx950a-b-zwart.html",
+            "title": "hansdebakker6 的 45GX950A-B 使用評價",
+            "locator": "評價正文第 1 段",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "hansdebakker6"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "第二天看見直線，使用內建重設功能後消失，後續未再發生。",
+            "specificReason": "與 Reddit 有類似改善經驗。但只見少數具名案例，不將多機型論壇裡未指明型號的回覆加總。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/reviews/13208/lg-ultragear-45gx950a-5k-superbreedbeeldmonitor-voor-veeleisende-gamers.html",
+            "title": "Tweakers 45GX950A-B 測試與讀者討論",
+            "locator": "2025 年 5 月 8 日，BruceLee 與 RadYeon 來回留言",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "BruceLee",
+              "RadYeon"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "BruceLee 說重設後安靜片刻，之後聲音又出現。RadYeon 表示關機才聽到類似線圈聲。",
+            "specificReason": "兩人自行描述的運作狀態不同，留言均未寫明本人機型尾碼，不能直接套用編輯測試機身分或重算影片作者。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/productreview/347488/lg-ultragear-oled-45gx950a-b-zwart.html",
+            "title": "PTR 的 45GX950A-B 使用心得",
+            "locator": "作者說明關閉 VRR 的段落",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "PTR"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "作者覺得開啟 VRR 時會察覺亮度改變，因此在自己的設定中關閉此功能。",
+            "specificReason": "可和德國論壇灰階閃爍案例一起追蹤。未確認共六位，亦不將待機後失去訊號算成相同問題。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/productreview/349924/lg-ultragear-oled-45gx950a-b-zwart.html",
+            "title": "GarBaGe 的 45GX950A-B 評價",
+            "locator": "2025 年 6 月 6 日，實際遊戲體驗",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "GarBaGe"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者以遊戲為主，沒有注意到暗灰色區域出現 VRR 閃爍。",
+            "specificReason": "雖然有使用相關關鍵字，作者是在說自己的使用情境未遇到，不能算成負評。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/productreview/346802/lg-ultragear-oled-45gx950a-b-zwart.html",
+            "title": "glaasjewater 的 45GX950A-B 評價",
+            "locator": "畫面均勻度敘述及缺點欄",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "glaasjewater"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "作者肯定畫面均勻，覺得需較強電腦且對內建喇叭不滿意。",
+            "specificReason": "這是對喇叭音質的評價，不與機身持續發出的高頻運轉聲合計。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/productreview/356142/lg-ultragear-oled-45gx950a-b-zwart.html",
+            "title": "petervdam 的 45GX950A-B 評價",
+            "locator": "評價正文比較舊液晶螢幕的段落",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "petervdam"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "作者覺得亮度比原先的液晶螢幕低，且部分畫面的亮度會影響其他位置。",
+            "specificReason": "此處談畫面內容變化造成的亮度觀感，未描述切換更新率或待機喚醒的異常。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "ComputerBase",
+            "url": "https://www.computerbase.de/forum/threads/lg-45gx950a-b-flackert-auf-dem-desktop-bei-dynamischer-bildwiederholrate.2260866/",
+            "title": "Windows 11 動態更新率下桌面閃爍",
+            "locator": "Jongleur666 於首篇說明滑鼠移動測試",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Jongleur666"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "RTX 5090 接 DP，在桌面移動滑鼠讓頻率從 60Hz 變為 120Hz，灰色區域出現輕微閃爍。",
+            "specificReason": "單一使用者在指定環境下的描述，和其他同步設定個案一併考量，也沒有足夠同型號作者數。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "價格.com",
+            "url": "https://bbs.kakaku.com/bbs/K0001678308/SortID=26243829/",
+            "title": "45GX950A-B 接第二台螢幕時遇到訊號中斷",
+            "locator": "留言 26243829、26243997",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "ホクホクおいもたん"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "使用 RTX 4090 搭配兩台螢幕時副螢幕反覆斷訊，改將 LG 接 HDMI、副螢幕接 DP 後恢復。",
+            "specificReason": "兩篇出自同一作者，受影響的是雙螢幕配置。未與單台待機後無法喚醒的使用者合計。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Whirlpool",
+            "url": "https://forums.whirlpool.net.au/thread/9n1jyk0z?p=6",
+            "title": "LG UltraGear 45 吋曲面 OLED 討論",
+            "locator": "第六頁，2025 年 4 月 24 日驅動修正討論",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Shakow",
+              "cookiedude",
+              "Xplizet"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "完整型號見轉貼的 NVIDIA 驅動說明，討論 DP 2.1 搭配 HDR 的黑屏與修正進度。",
+            "specificReason": "引用更新說明和外站測試沒有逐人親身故障證據，不把轉貼引文或對修正有疑問的人當回報者。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "HardForum",
+            "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-7",
+            "title": "45GX990A 與 45GX950A 討論，DP 2.1 喚醒",
+            "locator": "第七頁，Bigmonitorguy 於 576.26 驅動的前後測試",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "Bigmonitorguy",
+              "Niner"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "一位使用者一開始以為無法喚醒，後續稱等待一段時間會恢復。另一位測試 DP 2.1 時無訊號。",
+            "specificReason": "討論包含兩款螢幕，這兩人的測試未明確交代完整型號，前後更新也不能作為兩位作者。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "HardForum",
+            "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-8",
+            "title": "45GX990A 與 45GX950A 討論，風扇聲",
+            "locator": "第八頁，Bigmonitorguy 及 Maronius 關於聲響的對話",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "Bigmonitorguy",
+              "Maronius"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "前者曾短暫聽到來自螢幕方向的聲音，後者也不確定聲音是否來自風扇。",
+            "specificReason": "跨機型討論串中未找出兩人各自明列的完整機型。引述前面發言不重複計入。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "HardForum",
+            "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-10",
+            "title": "45GX990A 與 45GX950A 討論，灰底直線",
+            "locator": "第十頁第 370 則，由 Vega 發表",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "Vega"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者在灰色畫面看見直線，執行一次補償循環後覺得畫面相當均勻。",
+            "specificReason": "這段使用心得沒有完整型號。後面引述心得的人也不算獨立回報者。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "HardForum",
+            "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-11",
+            "title": "45GX990A 與 45GX950A 討論，待機後無訊號",
+            "locator": "第十一頁第 426、428 則",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "elvn",
+              "Neon01"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "Neon01 連接兩個螢幕後遇到無法喚醒，只寫 45GX950。前文 elvn 提到完整型號時是在討論 EDID。",
+            "specificReason": "不能把他人對雙模式的技術說明，當成第 428 則作者的實際購買型號證據。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Ars OpenForum",
+            "url": "https://arstechnica.com/civis/threads/lg-45gx950a-compared-to-alienware-aw3225qf.1509152/",
+            "title": "45GX950A-B 與 AW3225QF 比較",
+            "locator": "主文與第 9、10 則回覆",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Jeff3F",
+              "Betelgeuse"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "有人詢問風扇聲並提及他站抱怨，回覆者表示即使有風扇也沒聽到。",
+            "specificReason": "一位在評估購買，另一位並未回報異常，不把引用的其他買家評論當成新案例。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "TechBBS",
+            "url": "https://bbs.io-tech.fi/threads/ultrawide-naytot-21-9-2560x1080-3440x1440-3840x1600-5120x2160.702/page-129",
+            "title": "芬蘭超寬螢幕討論",
+            "locator": "第 129 頁，第 6405 與 6409 則",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Deviant"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者期待當地供貨，考量是否為 800R 曲面大螢幕更換桌子。後續也貼出台灣以外的產品頁。",
+            "specificReason": "完整型號出現在考慮購買與官網連結的段落，沒有這台實際出問題的第一人稱描述。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Best Buy",
+            "url": "https://www.bestbuy.com/product/lg-ultragear-45-oled-dual-mode-5k2k-wuhd-165hz-wfhd-330hz-0-03ms-g-sync-freesync-premium-pro-gaming-monitor-black/JJ8VPZWPY9/sku/6619492/reviews?page=6&pageSize=20&sku=6619492&sort=BEST_REVIEW&variant=A",
+            "title": "Best Buy 6619492 評價中的睡眠與斷訊討論",
+            "locator": "第六頁，Willfury 和 Paulius 的轉載評論",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "Willfury",
+              "Paulius"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "Willfury 提到開機慢及影像中斷。Paulius 提到 webOS 與遙控器，兩則均標示轉自 LG。",
+            "specificReason": "頁面混入 52 吋及智慧螢幕評論，無法逐人確認機型。Paulius 同文另見 CDW，不能將轉載算為兩站。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "CDW",
+            "url": "https://www.cdw.com/product/lg-ultragear-45gx950a-b-45-class-5k2k-wuhd-curved-screen-gaming-oled-monit/8505730",
+            "title": "CDW 8505730 商品頁的多款螢幕評論",
+            "locator": "依暱稱查找待機、開機及電源回報",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "Jason99",
+              "Craigs12",
+              "45 inch 5k x 2K",
+              "Paulius",
+              "Shujar1m"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "有人關閉深度睡眠後恢復，也有開機後自動關閉、喚醒慢或變壓器受損的留言。Paulius 的 webOS 敘述也在 Best Buy 出現。",
+            "specificReason": "雖為本型號的商品頁，評價區混收其他機型和跨站轉載。個別故障沒有逐人指名完整機型，無法驗明者不合併。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Newegg",
+            "url": "https://www.newegg.com/lg-45gx950a-b-45-wuhd-330-hz-oled-black/p/N82E16824026470?Item=N82E16824026470",
+            "title": "Newegg 商品 45GX950A-B 的評價區",
+            "locator": "Customer Reviews of the LG Electronics 45GX950A-B",
+            "exactModel": true,
+            "reviewedAuthors": [],
+            "independentAuthors": 0,
+            "sourceExcerpt": "頁面上方列出評價數，實際展開的評價區未呈現具名使用心得。",
+            "specificReason": "商品說明提到防閃爍認證，無可核實的個人負評原文，不由評分數量推論使用情況。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-23",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome",
+          "Slickdeals",
+          "Tweakers",
+          "ComputerBase",
+          "價格.com",
+          "Whirlpool",
+          "HardForum",
+          "Ars OpenForum",
+          "TechBBS",
+          "Best Buy",
+          "CDW",
+          "Newegg"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"45GX950A-B\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%2245GX950A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"45GX950A-B\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%2245GX950A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DSABRB-A900JMMYW",
+            "title": "PChome｜LG 45GX950A-B 45 吋曲面雙模式螢幕"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7206758",
+            "title": "追求沉浸感的曲面螢幕求推薦"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7115560",
+            "title": "LG 新款 UltraGear 螢幕即將上市"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/LCD/M.1742200984.A.C8D.html",
+            "title": "LCD 版｜情報 LG 45GX950A-B"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1y37gyq/lg_ultragear_45_5k2k_static_black_screen_and/",
+            "title": "遊戲中出現雪花、黑屏與選單凍結"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/LGOLED/comments/1w8gw9j/45gx950ab_inscreen_artifacts_not_from_pc_bad/",
+            "title": "無訊號源時仍有雪花的 45GX950A-B"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Monitors/comments/1rbz7j7/monitor_turning_off_and_on_constantly_with_lg/",
+            "title": "45GX950A-B 反覆亮滅與影像異常"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1rbzagl/monitor_turning_off_and_on_constantly_with_lg/",
+            "title": "JagerF 在超寬螢幕版的轉貼"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/pcmasterrace/comments/1rlz3nh/lg_45_ultragear_5k_lg_ultragear_45gx950ab_issue/",
+            "title": "LG 45GX950A-B 使用約兩週後出現條紋"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1lnnj31/brand_new_45gx950ab_vertical_lines/",
+            "title": "Best Buy 新機出現直線"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1nsjgqa/lg_45gx950ab_sometimes_flashing_or_just_not/",
+            "title": "螢幕有時在喚醒時閃爍或不亮"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Monitors/comments/1l6laly/lg_45gx950ab_monitor_dead_after_standby_no_signal/",
+            "title": "待機後螢幕全黑，電腦無法辨識"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1r0l2p8/lg_45gx950a_turns_off_after_15_seconds/",
+            "title": "45GX950A 開啟約十五秒後關閉"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1kh156z/45gx950_high_pitching_noise/",
+            "title": "45GX950 高頻聲詢問"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1kboaor/lg_45gx950ab_annoying_fan_andor_coil_whine_noise/",
+            "title": "45GX950A-B 安靜室內的高頻聲"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1l5r9rf/returned_to_ultrawide_with_the_lg_45gx950a/",
+            "title": "回歸超寬螢幕後的高頻聲討論"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1krd4xi/lg_45gx950ab_annoying_fan_andor_coil_whine_noise/",
+            "title": "45GX950A-B 高頻聲退貨後追蹤"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1pbiqok/lg_45gx950ab_coil_whine_noise/",
+            "title": "更換 38 吋螢幕後發現高頻聲"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/1sxohsk/45gx950ab_worth_it/",
+            "title": "從 34 吋升級 45GX950A-B 是否值得"
+          },
+          {
+            "platform": "Slickdeals",
+            "url": "https://slickdeals.net/f/18932422-lg-45gx950a-b-45-inch-ultragear-oled-monitor-5k2k-wuhd-165hz-999-99",
+            "title": "45GX950A-B 特價串退貨回覆"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/productreview/360352/lg-ultragear-oled-45gx950a-b-zwart.html",
+            "title": "hansdebakker6 的 45GX950A-B 使用評價"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/reviews/13208/lg-ultragear-45gx950a-5k-superbreedbeeldmonitor-voor-veeleisende-gamers.html",
+            "title": "Tweakers 45GX950A-B 測試與讀者討論"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/productreview/347488/lg-ultragear-oled-45gx950a-b-zwart.html",
+            "title": "PTR 的 45GX950A-B 使用心得"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/productreview/349924/lg-ultragear-oled-45gx950a-b-zwart.html",
+            "title": "GarBaGe 的 45GX950A-B 評價"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/productreview/346802/lg-ultragear-oled-45gx950a-b-zwart.html",
+            "title": "glaasjewater 的 45GX950A-B 評價"
+          },
+          {
+            "platform": "Tweakers",
+            "url": "https://tweakers.net/productreview/356142/lg-ultragear-oled-45gx950a-b-zwart.html",
+            "title": "petervdam 的 45GX950A-B 評價"
+          },
+          {
+            "platform": "ComputerBase",
+            "url": "https://www.computerbase.de/forum/threads/lg-45gx950a-b-flackert-auf-dem-desktop-bei-dynamischer-bildwiederholrate.2260866/",
+            "title": "Windows 11 動態更新率下桌面閃爍"
+          },
+          {
+            "platform": "價格.com",
+            "url": "https://bbs.kakaku.com/bbs/K0001678308/SortID=26243829/",
+            "title": "45GX950A-B 接第二台螢幕時遇到訊號中斷"
+          },
+          {
+            "platform": "Whirlpool",
+            "url": "https://forums.whirlpool.net.au/thread/9n1jyk0z?p=6",
+            "title": "LG UltraGear 45 吋曲面 OLED 討論"
+          },
+          {
+            "platform": "HardForum",
+            "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-7",
+            "title": "45GX990A 與 45GX950A 討論，DP 2.1 喚醒"
+          },
+          {
+            "platform": "HardForum",
+            "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-8",
+            "title": "45GX990A 與 45GX950A 討論，風扇聲"
+          },
+          {
+            "platform": "HardForum",
+            "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-10",
+            "title": "45GX990A 與 45GX950A 討論，灰底直線"
+          },
+          {
+            "platform": "HardForum",
+            "url": "https://hardforum.com/threads/lg-45-oled-ultrawide-5120-x-2160-165hz-45gx990a-and-45gx950a.2026963/page-11",
+            "title": "45GX990A 與 45GX950A 討論，待機後無訊號"
+          },
+          {
+            "platform": "Ars OpenForum",
+            "url": "https://arstechnica.com/civis/threads/lg-45gx950a-compared-to-alienware-aw3225qf.1509152/",
+            "title": "45GX950A-B 與 AW3225QF 比較"
+          },
+          {
+            "platform": "TechBBS",
+            "url": "https://bbs.io-tech.fi/threads/ultrawide-naytot-21-9-2560x1080-3440x1440-3840x1600-5120x2160.702/page-129",
+            "title": "芬蘭超寬螢幕討論"
+          },
+          {
+            "platform": "Best Buy",
+            "url": "https://www.bestbuy.com/product/lg-ultragear-45-oled-dual-mode-5k2k-wuhd-165hz-wfhd-330hz-0-03ms-g-sync-freesync-premium-pro-gaming-monitor-black/JJ8VPZWPY9/sku/6619492/reviews?page=6&pageSize=20&sku=6619492&sort=BEST_REVIEW&variant=A",
+            "title": "Best Buy 6619492 評價中的睡眠與斷訊討論"
+          },
+          {
+            "platform": "CDW",
+            "url": "https://www.cdw.com/product/lg-ultragear-45gx950a-b-45-class-5k2k-wuhd-curved-screen-gaming-oled-monit/8505730",
+            "title": "CDW 8505730 商品頁的多款螢幕評論"
+          },
+          {
+            "platform": "Newegg",
+            "url": "https://www.newegg.com/lg-45gx950a-b-45-wuhd-330-hz-oled-black/p/N82E16824026470?Item=N82E16824026470",
+            "title": "Newegg 商品 45GX950A-B 的評價區"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-23",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"45GX950A-B\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%2245GX950A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"45GX950A-B\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%2245GX950A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
           }
         ]
       }

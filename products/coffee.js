@@ -888,12 +888,13 @@
       "currency": "TWD",
       "amount": 49800,
       "converted": 49800,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 49,800，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h Magenta Prestige 單件 NT$49,800。爵品型全自動咖啡機，台灣代理商保固，120V／60Hz。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
-    "image": "https://www.gaggia.com/app/uploads/2023/10/Gaggia-Magenta-Glazed-Grey-Still-life-sito-e1761825760161.png",
-    "buyUrl": "https://www.momoshop.com.tw/product/11041230",
-    "buyLabel": "momo 購物網｜台灣公司貨新品（價格與供貨待確認）",
+    "image": "https://img.pchome.com.tw/cs/items/DMAT01A900GG8PD/000001_1777224721.png",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAT01-A900GG8PD",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "類型：全自動",
       "使用原料：咖啡豆；另設咖啡粉槽",
@@ -975,7 +976,7 @@
     },
     "score": 87,
     "voltage": "120V／60Hz 台灣公司貨；使用前確認獨立接地插座與迴路負載",
-    "warranty": "台灣公司貨；momo 公開頁標示 3 年保固",
+    "warranty": "台灣公司貨，PChome 賣場明列代理商提供 3 年保固，細項依保證書。",
     "tags": [
       "全自動",
       "旗艦",

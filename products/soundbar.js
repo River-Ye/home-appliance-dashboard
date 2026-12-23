@@ -215,9 +215,9 @@
       "currency": "TWD",
       "amount": 11305,
       "converted": 11305,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 Yahoo購物中心同HT-B600公開價NT$11,305，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T19:58:59+08:00。"
+      "note": "2026-12-23 Yahoo購物中心同HT-B600公開價NT$11,305，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T19:58:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMC1Q/000001_1781726516.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613",
@@ -315,9 +315,9 @@
       "currency": "TWD",
       "amount": 19314,
       "converted": 19314,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 Yahoo購物中心同HT-A7100公開價NT$19,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T19:58:59+08:00。"
+      "note": "2026-12-23 Yahoo購物中心同HT-A7100公開價NT$19,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T19:58:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
@@ -1121,8 +1121,8 @@
       "currency": "TWD",
       "amount": 9491,
       "converted": 9491,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 Yahoo購物中心同HT-S40R公開價NT$9,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T19:58:59+08:00。",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 Yahoo購物中心同HT-S40R公開價NT$9,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T19:58:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
@@ -1619,9 +1619,9 @@
       "currency": "TWD",
       "amount": 25180,
       "converted": 25180,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 Yahoo購物中心同HT-A8000公開價NT$25,180，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T19:58:59+08:00。"
+      "note": "2026-12-23 Yahoo購物中心同HT-A8000公開價NT$25,180，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T19:58:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165",
@@ -2023,8 +2023,8 @@
     "price": {
       "currency": "USD",
       "amount": 999.99,
-      "converted": 33112,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 33103,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 120 同規格原購買頁公開價 USD 999.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2125,8 +2125,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.99,
-      "converted": 16556,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 16551,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 60 同規格原購買頁公開價 USD 499.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2573,14 +2573,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 36071,
+      "converted": 36062,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-21 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-23 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2981,17 +2981,17 @@
     "recommendation": "Klipsch 入門推薦：萬元現價換得短機身、內建雙低音與可擴充架構，但不是實體天空聲道方案。",
     "releaseDate": "2024-04-08",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 8929,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-29",
-      "note": "已查 momo、Yahoo 自營、Costco、PChome 與台灣 exact-model 比價入口；目前公開自動折扣 NT$9,399 為可購現價，未找到帶日期、可公開重現且排除會員個人化優惠的可信新品史低，故不把現價冒充史低。"
+      "converted": 8929,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1269075165&cgp=9999",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Klipsch Flexus Core 100 2.1 聲道聲霸",
+      "evidenceSnippet": "momo 購物網 Klipsch Flexus Core 100 2.1 聲道聲霸（品號 12737009）。LBJ 價格歷史顯示，2026-06-26 的最低價為 NT$8,929。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "只採 2.1 聲道虛擬環繞單機價，排除 Core 200 及多件組。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3036,19 +3036,19 @@
     "name": "Flexus Core 300 5.1.2 聲道 Dirac Live Dolby Atmos 聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 39936,
-      "converted": 39936,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 39950,
+      "converted": 39950,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 39,936，購前請先確認供貨與實際金額。"
+      "note": "Yahoo 購物中心自營 Flexus Core 300 釪環公司貨單機 NT$39,950。未扣個人券、點數及信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
-      "note": "momo 商品價只含聲霸主機，未標示含到府或壁掛安裝；原廠 Core 300 壁掛支架、Flexus 重低音、後環繞與施工均需另購或另行確認。"
+      "note": "此價格只含聲霸主機，未標示到府安裝。壁掛架、施工、重低音和後環繞另計。"
     },
     "image": "https://klipsch.imgix.net/product-images/Klipsch-Flexus-CORE_300-Hero_2000x2000.png?crop=focalpoint&domain=klipsch.imgix.net&fit=crop&fm=webp&fp-x=0.5&fp-y=0.5&h=1000&ixlib=php-3.3.1&q=90&w=1000",
-    "buyUrl": "https://www.momoshop.com.tw/product/14043582",
-    "buyLabel": "momo 購物網釪環公司貨 新品（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11629400",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "5.1.2 聲道；Dolby Atmos；Dirac Live 房間校正；共 13 組單體",
       "4 組內建 4 吋低音單體；頻率響應 43Hz–20kHz",
@@ -3065,24 +3065,24 @@
     ],
     "cons": [
       "137.2 公分機身需先確認電視櫃寬度，且可能遮擋低腳座電視",
-      "NT$42,048 現價仍不含實體後環繞與獨立重低音",
+      "單機價格不含實體後環繞與獨立重低音",
       "目前只在 Reddit 找到少數 exact-model CEC／連線候選，未跨第二個原始網站，未達集中災情門檻；建議在退換期測試 HDMI 連動"
     ],
     "bestFor": "較大客廳、願意為房間校正、完整單機聲場與網路串流付費，並可能日後擴充實體後環繞的使用者。",
     "recommendation": "Klipsch 旗艦推薦：Core 300 適合重視 Dirac 與單機聲場者；若只需要對白與 Atmos，Core 200 的價格更容易平衡。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 37953,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-29",
-      "note": "已查 momo、Yahoo 自營、PChome、台灣 exact-model 比價入口與套裝頁；目前公開自動折扣 NT$42,048 為可購現價，未找到帶日期、可公開重現且排除會員個人化優惠與套裝差異的可信新品史低，故不把現價冒充史低。"
+      "converted": 37953,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1250442040&cgp=37953",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Klipsch Flexus Core 300 5.1.2 聲道聲霸",
+      "evidenceSnippet": "Yahoo 購物中心 Klipsch Flexus Core 300 5.1.2 聲道聲霸（品號 11629400）。LBJ 價格歷史顯示，2026-12-17 的最低價為 NT$37,953。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "釪環公司貨單機，排除另配後環繞或重低音喇叭的套裝。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3652,9 +3652,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23146,
+      "converted": 23139,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {

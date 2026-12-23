@@ -312,12 +312,13 @@
       "currency": "TWD",
       "amount": 1299,
       "converted": 1299,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,299，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h WPF-16S7 單件 NT$1,299。16 吋 DC 直流電風扇。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABP5A900HDZSK/000001_1760322125.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=12781787",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMABP5-A900HDZSK",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "16 吋",
       "DC 馬達",
@@ -337,7 +338,7 @@
     "recommendation": "若只想要便宜 DC 立扇，這台很有價格優勢。",
     "score": 78,
     "voltage": "110V 台灣通路",
-    "warranty": "依通路",
+    "warranty": "PChome 賣場列全機原廠保固 1 年，保留發票供送修查驗。",
     "tags": [
       "低價",
       "DC",
@@ -1287,21 +1288,22 @@
     "name": "14 吋 DC 直流馬達遙控立扇",
     "price": {
       "currency": "TWD",
-      "amount": 1407,
-      "converted": 1407,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,407，購前請先確認供貨與實際金額。"
+      "amount": 1499,
+      "converted": 1499,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h PJ-E14GE 單件 NT$1,499。14 吋 DC 直流立扇。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABPMA900J334P/000001_1753932662.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14266032",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAB30-A900J2MUE",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "14 吋",
       "DC 馬達",
       "遙控",
       "立扇"
     ],
-    "description": "SHARP PJ-E14GE 是電風扇類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "SHARP PJ-E14GE 採用 5 片扇葉與 DC 直流馬達，提供 4 種風類模式及遙控擺頭功能。",
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -1314,7 +1316,7 @@
     "recommendation": "同類推薦：用不同尺寸、DC 馬達與遙控/溫控功能做價格帶比較。",
     "score": 78,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "PChome 賣場列原廠保固 1 年，實際範圍依夏普台灣保證書。",
     "tags": [
       "SHARP",
       "低價",

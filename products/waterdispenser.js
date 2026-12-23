@@ -15,10 +15,10 @@
     "image": "https://cs-a.ecimg.tw/items/DAANBRA900ASZRJ/000001_1758695631.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 8120,
-      "converted": 8120,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同S301公開價NT$8,120，未另扣個人券、點數與信用卡回饋。",
+      "amount": 9190,
+      "converted": 9190,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同S301公開價NT$9,190，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1489,12 +1489,12 @@
       "currency": "TWD",
       "amount": 59800,
       "converted": 59800,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同NOBLE CHP-3140N公開價NT$59,800，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMCI1N-A900J5L16",
     "specs": [
       "櫥下飲水機：【Coway】NOBLE 智感櫥下型瞬冰瞬熱飲水機 CHP-3140N (原廠安裝)",
@@ -2185,8 +2185,8 @@
     "price": {
       "currency": "USD",
       "amount": 314.99,
-      "converted": 10430,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 10427,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Circle Reverse Osmosis 同規格原購買頁公開價 USD 314.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2224,14 +2224,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9602,
+      "converted": 9600,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-21 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-23 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3891,17 +3891,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 39600,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查 AQUAS 淨工坊官方 exact-model 頁、FindPrice 與 exact-model 價格搜尋；官方 NT$45,000 與比價頁 NT$48,000 都是本輪現價，未找到同型號可公開重現且具日期的可信新品歷史價格，因此不推定史低。"
+      "converted": 39600,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1273554935&cgp=42300",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 AQUAS 淨工坊 AQ928 RO 淨熱一體機",
+      "evidenceSnippet": "momo 購物網 AQUAS 淨工坊 AQ928 RO 淨熱一體機（品號 15138648）。LBJ 價格歷史顯示，2026-12-19 的最低價為 NT$39,600。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "僅核對完整淨熱主機，排除濾心。安裝與額外管線費用應向通路確認。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4616,17 +4616,17 @@
   ],
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 34970,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-04",
-    "note": "實讀FindPrice/Feebee P0533可見36810、部分店價34810等當期索引，無可驗證同主機與安裝配置的長期最低點；767為48期每期租金，F0162/F0186濾心與P0531/P0532不混用。不因現價或降價文字就稱全歷史最低。"
+    "converted": 34970,
+    "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1286908609&cgp=36810",
+    "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 SAKURA 櫻花 P0533 廚下 RO 雙溫淨熱飲",
+    "evidenceSnippet": "Yahoo 購物中心 SAKURA 櫻花 P0533 廚下 RO 雙溫淨熱飲（品號 12233281）。LBJ 價格歷史顯示，2026-12-19 的最低價為 NT$34,970。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-23",
+    "note": "原賣場明列到府基本安裝，追加工程另核。排除月租、濾芯及 P0531、P0532。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
   },
   "issueResearch": {
     "status": "no_common_issue",

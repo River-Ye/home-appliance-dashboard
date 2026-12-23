@@ -83,18 +83,22 @@ function renderMaintenanceSummary(report, baselineReport = null) {
   }[report.categoryReviewProvenance] || "逐類人工新品覆核已完成";
   const historicalRows = report.changes?.historicalLows || [];
   const historicalChanges = summary.historicalLowPriceChanges ?? summary.historicalLowChanges ?? 0;
+  const firstLows = historicalRows.filter(
+    ({ before, after }) => before === null && Number.isFinite(after),
+  ).length;
   const historicalDrops = historicalRows.filter(
     ({ before, after }) => Number.isFinite(before) && Number.isFinite(after) && after < before,
   ).length;
   const historicalInvalidations = historicalRows.filter(
     ({ before, after }) => Number.isFinite(before) && !Number.isFinite(after),
   ).length;
-  const historicalOtherChanges = historicalRows.length - historicalDrops - historicalInvalidations;
+  const historicalOtherChanges = historicalRows.length - firstLows - historicalDrops - historicalInvalidations;
   const historicalChangeSummary = historicalRows.length
     ? [
+      firstLows ? `首次查得 ${firstLows} 筆` : "",
       historicalDrops ? `下修 ${historicalDrops} 筆` : "",
       historicalInvalidations ? `撤銷 ${historicalInvalidations} 筆不適用史低` : "",
-      historicalOtherChanges ? `其他更正 ${historicalOtherChanges} 筆` : "",
+      historicalOtherChanges ? `其他更新 ${historicalOtherChanges} 筆` : "",
     ].filter(Boolean).join("、")
     : `異動 ${historicalChanges} 筆`;
   return [

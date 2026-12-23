@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 9143,
       "converted": 9143,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T08:59:59+08:00。",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -265,17 +265,17 @@
     "category": "dryer",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 20710,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Whirlpool 8TWGD5010PW: 誠品線上 【Whirlpool 惠而浦】12公斤 快烘瓦斯型乾衣機_典雅白 8TWGD5010PW 型號/規格不相符；LBJ Whirlpool 8TWGD5010PW: 生活市集 【生活市集】【Whirlpool 惠而浦】8TWGD5010PW 12公斤瓦斯型下拉門烘衣機 型號/規格不相符；LBJ Whirlpool 8TWGD5010PW: 樂天市場 - 簡單生活館 簡單生活館 【Whirlpool 惠而浦】12公斤快烘瓦斯型乾衣機 8TWGD5010PW (含標準安裝/舊機回收) 型號/規格不相符。"
+      "converted": 20710,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1286231476&cgp=20710",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Whirlpool 8TWGD5010PW 12 公斤天然瓦斯乾衣機",
+      "evidenceSnippet": "Yahoo 購物中心 Whirlpool 8TWGD5010PW 12 公斤天然瓦斯乾衣機（品號 12210752）。LBJ 價格歷史顯示，2026-12-17 的最低價為 NT$20,710。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "同一 Yahoo 賣場的天然瓦斯版。排除桶裝瓦斯版及未分氣源的混合報價。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -481,17 +481,17 @@
     "category": "dryer",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 32490,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Whirlpool 8TWGD8620HW: 蝦皮商城 - Whirlpool 惠而浦旗艦館 Whirlpool惠而浦 8TWGD8620HW 天然氣滾筒乾衣機 16公斤【福利品】 型號/規格不相符；LBJ Whirlpool 8TWGD8620HW: 蝦皮商城 - Whirlpool 惠而浦旗艦館 Whirlpool惠而浦 8TWGD8620HW 桶裝瓦斯滾筒乾衣機 16公斤【福利品】 型號/規格不相符；LBJ Whirlpool 8TWGD8620HW: 樂天市場 - 得意專業家電音響 得意專業家電音響 【瓦斯乾衣機】Whirlpool 惠而浦 8TWGD8620HW W Collection 快烘 瓦斯型 滾筒乾衣機(16kg) ~ 非採用通路或含排除條件。"
+      "converted": 32490,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1198475146&cgp=39400",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Whirlpool 8TWGD8620HW 16 公斤天然瓦斯乾衣機",
+      "evidenceSnippet": "momo 購物網 Whirlpool 8TWGD8620HW 16 公斤天然瓦斯乾衣機（品號 11668707）。LBJ 價格歷史顯示，2026-12-13 的最低價為 NT$32,490。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "只採天然瓦斯版。Lowcast 同一 momo 品號於當日記錄相同金額。管線或特殊安裝費另核。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1110,17 +1110,17 @@
     "category": "dryer",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 36860,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Whirlpool 8TWGD6622HW: 誠品線上 惠而浦【8TWGD6622HW】16公斤 快烘瓦斯型滾筒乾衣機-典雅白(含標準安裝)(含標準安裝) 型號/規格不相符；LBJ Whirlpool 8TWGD6622HW: 樂天市場 - 秀翔電器SS3C 秀翔電器SS3C Whirlpool 惠而浦 16公斤 8TWGD6622HW 快烘瓦斯型滾筒乾衣機 含標準安裝 型號/規格不相符；LBJ Whirlpool 8TWGD6622HW: 樂天市場 - 秀翔電器SS3C 秀翔電器SS3C 領券現折 Whirlpool 惠而浦 16公斤 8TWGD6622HW 快烘瓦斯型滾筒乾衣機 限期送標準安裝 型號/規格不相符。"
+      "converted": 36860,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1286251894&cgp=37525",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Whirlpool 8TWGD6622HW 16 公斤天然瓦斯乾衣機",
+      "evidenceSnippet": "Yahoo 購物中心 Whirlpool 8TWGD6622HW 16 公斤天然瓦斯乾衣機（品號 12211164）。LBJ 價格歷史顯示，2026-12-15 的最低價為 NT$36,860。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "限 Yahoo 天然瓦斯單機，排除洗衣機組合。另查同規格桶裝瓦斯版，兩種氣源請分開選購。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2942,11 +2942,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 32112,
-      "converted": 32112,
+      "amount": 32900,
+      "converted": 32900,
       "basis": "retailer_current",
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 PChome 同WR-10XW公開價NT$32,112，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同WR-10XW公開價NT$32,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",

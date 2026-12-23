@@ -360,17 +360,17 @@
     ],
     "releaseDate": "2024-10-01",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3690,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "已查35K Pro黑色完整SKU與BigGo、Kakaku。台灣比價混舊30K、35K、白色、套裝及折價券，不能把舊款3790套用；Kakaku完整黑SKU顯示8/2–8/30的26600日圓，但導向楽天商品集合，原成交店與新品/促銷條件未還原，且只是近30日資料。故保留海外價格參考，不宣稱可證本款歷史最低；5690只是台灣官店現價。"
+      "converted": 3690,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1234132396&cgp=3840",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Razer Basilisk V3 Pro 35K 黑色 RZ01-05240100-R3A1",
+      "evidenceSnippet": "momo 購物網 Razer Basilisk V3 Pro 35K 黑色 RZ01-05240100-R3A1（品號 13354564）。LBJ 價格歷史顯示，2026-12-10 的最低價為 NT$3,690。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "確認 35K Pro 黑色料號，不採 30K、白色及含充電座組合。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1111,17 +1111,17 @@
       "台灣公司貨"
     ],
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 999,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "原比價頁有順發/良興等1088、酷澎不同選項858–1635，無同SKU可定位日期史低；Pro/Minecraft排除。 原頁有1349新品與Yahoo滿件95折1282、Coupang1180及92漲價提示；未有同SKU具日期歷史值，購買清單不當史低，個人賣家/Pro排除。 同型號現價不等於歷史最低。"
+      "converted": 999,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1204549066&cgp=999",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Razer Cobra 黑色有線滑鼠 RZ01-04650100-R3M1",
+      "evidenceSnippet": "momo 購物網 Razer Cobra 黑色有線滑鼠 RZ01-04650100-R3M1（品號 11623374）。LBJ 價格歷史顯示，2026-10-26 的最低價為 NT$999。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "依完整料號核對有線版，不採 Cobra Pro 及 Minecraft 聯名版。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3110,8 +3110,8 @@
       "amount": 1990,
       "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "Sony 台灣官方商店 MSE-G500/B 黑色限時優惠價 NT$1,990，原價 NT$4,990。未另扣點數或贈品價值。"
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Sony 台灣商店 MSE-G500/B 黑色目前僅提供貨到通知。保留先前參考價，現價及交期請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3119,7 +3119,7 @@
     },
     "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/GG25_MSE-G500_Primary_image?$primaryshotPreset$&fmt=png-alpha",
     "buyUrl": "https://store.sony.com.tw/product/MSE-G500/B",
-    "buyLabel": "Sony 台灣官方商店（黑色）",
+    "buyLabel": "Sony 台灣官方商店（黑色，貨到通知）",
     "specs": [
       "類型：標準型無線電競滑鼠，MSE-G500/B 黑色成品",
       "握型／慣用手：官方明示對稱型右手專用；抓握適應仍取決於手型，建議先試握",
@@ -3416,17 +3416,17 @@
     "recommendation": "Viper新世代參考；先試握並核對黑色SKU。購後測原配鼠腳、慣用鼠墊及常用輪詢率，無線異常先依原廠支援更新與配對。",
     "releaseDate": "2026-03-24",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 4491,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-23",
-      "note": "已讀Razer台灣4990、PChome同系列4990、FindPrice與飛比比價。較低價候選混白色、酷澎新客與非時間序列現價，沒有可驗證的黑色RZ01-05630100-R3A1公開歷史最低紀錄，故不採。"
+      "converted": 4491,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1282507509&cgp=4690",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Razer Viper V4 Pro 黑色 RZ01-05630100-R3A1",
+      "evidenceSnippet": "momo 購物網 Razer Viper V4 Pro 黑色 RZ01-05630100-R3A1（品號 15343542）。LBJ 價格歷史顯示，2026-08-08 的最低價為 NT$4,491。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "限官方黑色料號，排除白色、舊版及新客限定優惠。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3517,17 +3517,17 @@
     "recommendation": "Basilisk新款參考；對追蹤穩定性敏感者宜等候原廠進一步韌體資訊，購後測原配接收器及慣用輪詢率，不因新品就取代較便宜的V3。",
     "releaseDate": "2026-10-08",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 5780,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-23",
-      "note": "已讀Razer台灣exact黑色5980、PCParty同SKU新品5980及FindPrice v4雷蛇pro比價；都為當前價格／短期新品資訊，沒有可驗證同黑色SKU的歷史時間序列，不把現價當史低。"
+      "converted": 5780,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1294105771&cgp=5980",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 Razer Basilisk V4 Pro 黑色 RZ01-05670100-R3A1",
+      "evidenceSnippet": "momo 購物網 Razer Basilisk V4 Pro 黑色 RZ01-05670100-R3A1（品號 15761467）。LBJ 價格歷史顯示，2026-11-02 的最低價為 NT$5,780。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "依原廠黑色料號確認版本，排除 V3 Pro 及不同配色。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "voltage": "內建充電電池、USB-C；所查原廠技術表未列額定V/A。",
     "warranty": "Razer官方滑鼠2年有限保固；由台灣RazerStore購買並依原廠RMA及購買憑證辦理。",
@@ -4184,8 +4184,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 FK2-EW 黑色款仍為預購，通路預估 2026年12月中 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。"
+    "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-23 FK2-EW 黑色原頁仍列 12 月中預計到貨，未確認已交貨或可直接購買。保留先前參考價，請先向通路確認交期。"
   },
   "installation": {
     "status": "not_stated",

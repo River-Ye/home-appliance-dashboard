@@ -1337,11 +1337,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1258,
-        "converted": 1258,
+        "amount": 1480,
+        "converted": 1480,
         "basis": "retailer_current",
-        "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-        "note": "HOLA REAL 雙人冬被 014408625，183 × 213 公分，單件 85 折後 1,258 元。原頁標示出清，可選宅配或門市取貨，不另扣券。"
+        "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+        "note": "HOLA REAL 雙人冬被 014408625 單件 NT$1,480，原頁提供宅配或門市取貨。未扣滿額折價券或跨品項折扣。"
       },
       "buyLabel": "HOLA 台灣官方商城",
       "buyUrl": "https://www.hola.com.tw/p/014408625"
@@ -2648,8 +2648,8 @@
         "amount": 3999,
         "converted": 3999,
         "basis": "retailer_current",
-        "confidence": "2026-10-30 人工核對 IKEA 台灣官方 506.369.61 選定尺寸公開價與線上現貨標示；不扣宜家卡、信用卡或點數優惠。",
-        "note": "2026-10-31 IKEA台灣exact尺寸SKU現價3999元；線上與物流中心各11件庫存，不以其他尺寸或海外價格替代。"
+        "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "IKEA 台灣商城 506.369.61 線上缺貨，門市庫存另查。保留先前參考價，現價及交期請向通路確認。"
       },
       "installation": {
         "status": "not_stated",
@@ -2657,7 +2657,7 @@
       },
       "image": "https://www.ikea.com/us/en/images/products/strandmolke__1496009_pe1005291_s5.jpg?f=s",
       "buyUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/strandmolke-art-50636961",
-      "buyLabel": "IKEA 台灣官方商城",
+      "buyLabel": "IKEA 台灣官方商城（線上缺貨）",
       "specs": [
         "類型：化纖特暖被；單人版；完整成品被芯",
         "組合內容：特暖被 1 件，不含被套",

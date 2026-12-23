@@ -783,9 +783,9 @@
       "currency": "TWD",
       "amount": 1999,
       "converted": 1999,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同TL-SG108-M2公開價NT$1,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "installation": {
       "status": "excluded",
@@ -793,7 +793,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN3CA900BI9V0/000001_1772767490.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN3C-A900BI9V0",
-    "buyLabel": "PChome 24h",
+    "buyLabel": "PChome 24h（當日價格／供貨待確認）",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "2_5g",

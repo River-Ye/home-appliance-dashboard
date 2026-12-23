@@ -840,14 +840,15 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900JN626/000001_1768377713.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1980,
-      "converted": 1980,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
+      "amount": 1349,
+      "converted": 1349,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "好市多線上購物 WMF Astoria 20 公分 2.5 公升低身湯鍋含玻璃蓋，單鍋 NT$1,349 含運。需好市多會員資格，未扣聯名卡或黑鑽會員回饋。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（原刊登已停售）",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11965999",
+    "buyLabel": "Costco 好市多（需會員）",
+    "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/WMF-Astoria-Stainless-Steel-Stock-Pot-with-Glass-Lid-20-cm-25-L/p/161691",
     "specs": [
       "鍋具：WMF ASTORIA 低身湯鍋 20cm 2.5L",
       "尺寸與材質依商品頁標示",
@@ -868,7 +869,7 @@
     "bestFor": "想一次比較日常不沾鍋、湯鍋、不鏽鋼鍋與鑄鐵鍋的家庭。",
     "recommendation": "鍋具第 9 推薦：WMF Astoria 20cm 2.5L 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
     "voltage": "無電壓需求；IH/電磁爐相容性依商品頁與鍋底標示",
-    "warranty": "依品牌、供應商與購買頁面標示",
+    "warranty": "保固期限與玻璃蓋、耗損適用範圍請向台灣好市多及供應商確認。",
     "score": 86,
     "budget": "value",
     "tags": [
@@ -1853,10 +1854,10 @@
     "name": "醇火系列不沾炒鍋",
     "price": {
       "currency": "TWD",
-      "amount": 1439,
-      "converted": 1439,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 PChome 同Espresso 34cm公開價NT$1,439，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。",
+      "amount": 1599,
+      "converted": 1599,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同Espresso 34cm公開價NT$1,599，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEES01A900IQ6X3/000001_1764832269.jpg",

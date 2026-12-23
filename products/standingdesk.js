@@ -723,8 +723,8 @@
       "currency": "TWD",
       "amount": 6840,
       "converted": 6840,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-23 賣場標示預購，預計出貨日 2026/12/30 至 2027/01/01。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15SP/000001_1779286467.jpg",
@@ -823,8 +823,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-23 賣場標示預購，預計出貨日 2026/12/30 至 2027/01/01。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
@@ -1716,15 +1716,15 @@
     "name": "電競電動升降桌",
     "price": {
       "currency": "TWD",
-      "amount": 10440,
-      "converted": 10440,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 10990,
+      "converted": 10990,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-17 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "PChome 24h E-STAR 140 單件 NT$10,990。140 cm 電動桌，未計登錄贈品。未扣點數、個人券或刷卡回饋。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DCBB6OA900HSVT2/000001_1782822944.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HSVT2",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://img.pchome.com.tw/cs/items/DCBB6OA900HSVVV/000001_1797306175.jpg",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HSVVV",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "140cm",
       "電競桌",

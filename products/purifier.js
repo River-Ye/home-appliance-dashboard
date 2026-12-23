@@ -1878,13 +1878,13 @@
       "currency": "TWD",
       "amount": 6912,
       "converted": 6912,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "PChome 24h AS601HWG0 單件 NT$6,912。PuriCare Hit 白色，規格欄列 AS601HWG0.ATT。未扣點數、個人券或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0BA900GI0Q1/000001_1763349087.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11970683",
-    "buyLabel": "Yahoo 購物中心（自營）（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAU0B-A900GBMTY",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "PuriCare",
       "空氣清淨",
@@ -1904,7 +1904,7 @@
     "recommendation": "補充推薦：PuriCare 超淨化大白空氣清淨機 的優勢在外型簡潔、品牌售後佳，但仍建議把耗材成本需留意納入取捨。",
     "score": 82,
     "voltage": "110V 台灣通路",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "PChome 規格列全機與馬達保固各 2 年，細項依 LG 台灣保證書。",
     "tags": [
       "LG",
       "PuriCare",
@@ -2496,11 +2496,11 @@
     "name": "4–8 坪抗敏系列空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 3111,
-      "converted": 3111,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 3990,
+      "converted": 3990,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同HPA-100APTW公開價NT$3,111，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-23 PChome 同HPA-100APTW公開價NT$3,990，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2989,6 +2989,252 @@
         "targetHost": "dcard.tw",
         "query": "site:dcard.tw \"AS301GW10\" (災情 OR 問題 OR 故障 OR 負評)",
         "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS301GW10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      }
+    ]
+  }
+},
+{
+  "id": "purifier-philips-ac2220-80",
+  "brand": "Philips",
+  "category": "purifier",
+  "model": "AC2220/80",
+  "name": "PureProtect Quiet 2200 抗敏奈 Plus+ 空氣清淨機",
+  "rank": 32,
+  "budget": "mid",
+  "score": 85,
+  "releaseDate": "2026-04",
+  "voltage": "Philips 台灣技術規格列 100–240V，未明列頻率，請以台灣版銘牌為準。",
+  "warranty": "台灣飛利浦家電與 PChome 均列兩年保固，請保留購買憑證，濾網另計。",
+  "installation": {
+    "status": "not_stated",
+    "note": "通路提供宅配，未列到府設定。請預留進出風及拆換濾網的空間。"
+  },
+  "specs": [
+    "微粒 CADR：420 m³/h，依 GB/T 18801-2022 測試",
+    "濾網：前置濾網、HEPA 與活性碳，替換耗材 FY2200/30",
+    "睡眠模式最低 13 dB(A)，原廠以距離 1.5 公尺的聲壓表示",
+    "PM2.5 感測、自動模式、夜燈、兒童安全鎖及 Air+ App 排程",
+    "淨重 4.1 kg，原廠建議濾網最長使用三年，實際視空氣品質與使用時間而定"
+  ],
+  "description": "這款在 Philips 2200 系列中提供每小時 420 立方公尺的微粒潔淨空氣量，比同系列 AC2210/80 多 20 立方公尺。睡前可以先開大風量，再切換到睡眠模式降低風聲。",
+  "pros": [
+    "支援手機排程，日常可依 PM2.5 數值自動調整風量",
+    "機身重 4.1 公斤，臥室與書房之間移動較方便"
+  ],
+  "cons": [
+    "睡眠模式的最低音量與最大潔淨空氣量分屬不同檔位",
+    "台灣產品頁與官方商店的最大功率分別列 28W、46W，估算耗電前請核對機身銘牌"
+  ],
+  "bestFor": "想在臥室或書房設定運轉時段，重視低速運轉聲和濾網更換頻率的家庭。",
+  "recommendation": "先按房間體積和預期換氣次數選風量。對光源敏感時，建議在購買前確認睡眠模式下的指示燈與夜燈能否分別關閉。",
+  "tags": [
+    "CADR 420",
+    "睡眠模式",
+    "HEPA",
+    "Air+",
+    "FY2200/30"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 10890,
+    "converted": 10890,
+    "basis": "retailer_current",
+    "confidence": "2026-12-23 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 單機滿額折扣價，商品頁列 12 月 14 日至 31 日滿 1,500 元折 100 元。未扣贈品價值、點數或個人折價券。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMAUFVA900JSCPQ/000001_1797388260.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAUFV-A900JSCPQ",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 8901,
+    "currency": "TWD",
+    "converted": 8901,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAUFV-A900JSCPQ",
+    "sourceTitle": "Lowcast｜PChome DMAUFV-A900JSCPQ 飛利浦 AC2220/80 抗敏奈 Plus+",
+    "evidenceSnippet": "台灣 PChome 同一單機的 90 天價格紀錄顯示，2026 年 12 月 13 日為 8,901 元，前一天是 9,121 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-23",
+    "note": "同型號 momo 與 PChome 均有 8,901 元的公開價格紀錄。贈品、個人折價券與刷卡回饋不折入。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-23",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AC2220/80\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AC2220%2F80%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AC2220/80\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AC2220%2F80%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AC2220/80\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AC2220%2F80%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "purifier-panasonic-f-p75mh",
+  "brand": "Panasonic",
+  "category": "purifier",
+  "model": "F-P75MH",
+  "name": "nanoe X 空氣清淨機（基準 15 坪，寵物模式）",
+  "rank": 33,
+  "budget": "mid",
+  "score": 84,
+  "releaseDate": "找不到",
+  "voltage": "台灣原廠說明書列 AC 110V／60Hz。",
+  "warranty": "PChome 台灣商品頁列一年保固，範圍依原廠保證書，換濾網費用另計。",
+  "installation": {
+    "status": "not_stated",
+    "note": "由廠商宅配，頁面未明列到府安裝服務。請預留側面進風與拆換圓筒濾網所需空間。"
+  },
+  "specs": [
+    "台灣原廠列基準 15 坪，適用範圍 9 至 19 坪",
+    "複合式圓筒濾網，含 HEPA 與活性碳，替換型號 F-ZMVS90W",
+    "寵物模式、nanoe X、甲醛及 PM2.5 偵測顯示、異味燈號",
+    "尺寸：寬 31.5 x 深 31.5 x 高 70 cm",
+    "重量：約 9.2 kg"
+  ],
+  "description": "機身寬深各約 31.5 公分，能在客廳用較小的地面空間放置一台具寵物模式的清淨機。機身可顯示空氣狀況，換濾網時需確認對應的圓筒濾網型號。",
+  "pros": [
+    "甲醛與 PM2.5 均有偵測顯示",
+    "可針對寵物活動時段開啟寵物模式"
+  ],
+  "cons": [
+    "機身高 70 公分、重約 9.2 公斤，搬上樓前要考量重量",
+    "有一位買家回報臥室使用時出現異音，經服務站換機後已解決"
+  ],
+  "bestFor": "客廳約 15 坪、飼養寵物，且希望直接從機身查看空氣狀況的家庭。",
+  "recommendation": "臥室使用可先試聽低速風聲。比價時確認型號是 F-P75MH，並把 F-ZMVS90W 的更換費用納入預算，避免混入尾碼多一個 C 的版本。",
+  "tags": [
+    "寵物模式",
+    "nanoe X",
+    "PM2.5 偵測",
+    "15 坪",
+    "F-ZMVS90W"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 12790,
+    "converted": 12790,
+    "basis": "retailer_current",
+    "confidence": "2026-12-23 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 台灣新品單機公開價，廠商出貨，不保證 24 小時到貨。未扣除個人優惠、點數或信用卡回饋。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DCBE35A900H9M73/000001_1797473646.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DCBE35-A900H9M73",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 11871,
+    "currency": "TWD",
+    "converted": 11871,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAU05-A900HBLUN",
+    "sourceTitle": "Lowcast｜PChome DMAU05-A900HBLUN Panasonic 國際牌 F-P75MH 空氣清淨機",
+    "evidenceSnippet": "PChome 同型號另一新品賣場的 91 天紀錄顯示，2026 年 12 月 3 日為 11,871 元，前後日均為 13,490 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-23",
+    "note": "採相同 F-P75MH 單機另一賣場的公開價格歷史。排除 F-P75MHC 與濾網商品，未採點數或信用卡回饋。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-23",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"F-P75MH\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22F-P75MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"F-P75MH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-P75MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"F-P75MH\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P75MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
   }

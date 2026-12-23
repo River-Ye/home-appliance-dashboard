@@ -1702,14 +1702,15 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/6bf08c2eea-Gd-11751994.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 17910,
-      "converted": 17910,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
+      "amount": 22900,
+      "converted": 22900,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "老王電器 RT47CG662AS9 鈦金銀 466L 雙門冰箱 NT$22,900，含標準安裝與舊機回收。賣場列可訂購約 3～7 天，未扣政府補助、結帳或到店優惠。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（原刊登已停售）",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/SAMSUNG-%E4%B8%89%E6%98%9F-466%E5%85%AC%E5%8D%87-%E4%B8%80%E7%B4%9A%E8%83%BD%E6%95%88%E6%99%BA%E6%85%A7%E7%AF%80%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%A5%B5%E7%B0%A1%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-RT47CG662AS9-11751994.html",
+    "buyLabel": "老王電器",
+    "buyUrl": "https://www.unbox.tw/product/%e3%80%90samsung-%e4%b8%89%e6%98%9f%e3%80%91466l-%e9%9b%99%e9%96%80%e8%ae%8a%e9%a0%bb%e9%87%91%e5%b1%ac%e8%89%b2%e5%86%b0%e7%ae%b1-rt47cg662as9-%e5%90%ab%e5%9f%ba%e6%9c%ac%e5%ae%89%e8%a3%9d",
     "specs": [
       "冰箱：【SAMSUNG 三星】 466公升 一級能效智慧節能變頻極簡雙門冰箱 RT47CG662AS9",
       "容量：466L",
@@ -1717,7 +1718,7 @@
       "門型：雙門",
       "變頻：有標示",
       "節能：一級能效有標示",
-      "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
+      "老王電器列含標準安裝與舊機回收，配送範圍及特殊搬運費另確認"
     ],
     "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
     "pros": [
@@ -1733,7 +1734,7 @@
     "bestFor": "想依家中人口、料理頻率與廚房空間挑選電冰箱的人。",
     "recommendation": "冰箱第 17 推薦：Samsung RT47CG662AS9 以可信通路新品價格、品牌維修能見度與容量規格綜合評估，值得納入同類比較。",
     "voltage": "110V 台灣通路；大型家電需確認樓層、搬運動線、舊機回收與門寬",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝、搬運與回收費依通路方案",
+    "warranty": "老王電器列全機 1 年、壓縮機 10 年，範圍與費用依三星台灣保證書。",
     "score": 80,
     "budget": "mid",
     "tags": [
@@ -1794,6 +1795,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含標準安裝與舊機回收，偏遠地區、樓層及特殊搬運費另確認。"
     }
   },
   {
@@ -3337,18 +3342,18 @@
     "name": "Panasonic NR-C387HVLS-C 385L 3門霧面鋼板變頻冰箱（暖灰米／左開）",
     "price": {
       "currency": "TWD",
-      "amount": 30600,
-      "converted": 30600,
+      "amount": 32498,
+      "converted": 32498,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 30,600，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h NR-C387HVLS-C 單件 NT$32,498。暖灰米左開 385L 三門款，含標準安裝，偏遠地區與外島不送。未扣點數、個人券或刷卡回饋。"
     },
     "image": "https://i4.momoshop.com.tw/1792049388/goodsimg/0015/801/630/15801630_R_m.webp",
-    "buyUrl": "https://www.momoshop.com.tw/product/15801630",
-    "buyLabel": "momo購物網（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPACEM-A900KO5E0",
+    "buyLabel": "PChome 24h 購物",
     "installation": {
       "status": "included_basic",
-      "note": "momo明列含標準安裝；訂單確認後約配，樓層、偏遠區、拆門、吊運與特殊搬運可能加價。"
+      "note": "含標準安裝，偏遠地區與外島不送。配送時間由物流聯絡，樓層、拆門、吊運及特殊搬運須先確認費用。"
     },
     "specs": [
       "容量：385L；3門；霧面鋼板；暖灰米／左開",
@@ -3358,7 +3363,7 @@
       "保鮮／便利：即鮮魚肉保鮮室、Ag銀抑菌、冷凍室LED照明",
       "開門：左開（由右至左開）",
       "電壓／頻率：110V／60Hz（官方說明書第5頁）",
-      "安裝：含基本運送／定位或標準安裝；樓層、偏遠地區、拆門與特殊搬運另計"
+      "安裝：含標準安裝，偏遠地區與外島不送，特殊搬運費另詢"
     ],
     "description": "官方目前標示為新款的385L 3門冰箱，霧面鋼板外觀與AI ECONAVI智慧節能，符合2027年新1級規格。適合依容量、門向與實際擺放空間比較；不以新品標記推定明確上市日期。",
     "pros": [
@@ -3409,7 +3414,7 @@
     },
     "score": 88,
     "voltage": "110V／60Hz；官方系列說明書第5頁已核對，使用專用接地插座並依原廠規定保留散熱空間",
-    "warranty": "台灣公司貨，可信通路標示原廠保固1年；細項與主要零件年限依原廠保證書，Panasonic客服0800-098-800",
+    "warranty": "PChome 列公司貨及原廠保固，年限與主要零件範圍依 Panasonic 台灣保證書。",
     "tags": [
       "385L",
       "3門",
@@ -4826,19 +4831,19 @@
     "name": "HITACHI HRTN5275MF1 260L 一級能效變頻雙門冰箱（璀璨銀）",
     "price": {
       "currency": "TWD",
-      "amount": 14675,
-      "converted": 14675,
+      "amount": 15700,
+      "converted": 15700,
       "basis": "retailer_current",
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 Yahoo 購物中心自營 HRTN5275MF1 單件 NT$14,675，未扣點數或信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h HRTN5275MF1 單件 NT$15,700。璀璨銀 XTW。含運送、拆箱定位及舊機回收。偏遠地區、樓層及特殊搬運費用另計。未扣點數、個人券或刷卡回饋。"
     },
     "installation": {
       "status": "included_basic",
-      "note": "Yahoo 自營頁列基本安裝與舊機回收。樓層、偏遠地區、特殊搬運與追加材料請先報價。"
+      "note": "含運送、拆箱定位及舊機回收。偏遠地區、樓層及特殊搬運費用另計。"
     },
-    "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_1088/037/784/ECP0108803778418_1_21128491.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12347391",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "image": "https://img.pchome.com.tw/cs/items/DPACKOA900KCQNK/000001_1797348170.jpg",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPACKO-A900KCQNK",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "容量：260L；冷藏204L／冷凍56L，雙門上冷凍，右開璀璨銀XTW",
       "尺寸：寬 56 x 深 63.5 x 高 168 cm",
@@ -4925,19 +4930,19 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 13559,
-      "converted": 13559,
+      "amount": 14300,
+      "converted": 14300,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營 HRTN5255MF1 單件 NT$13,559，未另扣點數、個人券或信用卡回饋。公開活動至 2027-03-31 23:59（台灣時間）。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h HRTN5255MF1 單件 NT$14,300。璀璨銀 XTW。含運送、拆箱定位及舊機回收。偏遠地區、樓層及特殊搬運費用另計。未扣點數、個人券或刷卡回饋。"
     },
     "installation": {
       "status": "included_basic",
-      "note": "Yahoo 自營頁列基本安裝及舊機回收，樓層、偏遠地區、特殊搬運與追加材料另計。"
+      "note": "含運送、拆箱定位及舊機回收。偏遠地區、樓層及特殊搬運費用另計。"
     },
-    "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_1088/037/784/ECP0108803778415_1_21128471.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/HITACHI%E6%97%A5%E7%AB%8B240%E5%85%AC%E5%8D%87%E8%AE%8A%E9%A0%BB%E5%85%A9%E9%96%80%E5%86%B0%E7%AE%B1HRTN5255MF1%E7%92%80%E7%92%A8%E9%8A%80XTW-12348799.html",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "image": "https://img.pchome.com.tw/cs/items/DPACKOA900KCQMY/000001_1797334776.jpg",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPACKO-A900KCQMY",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "容量：240L；冷藏184L／冷凍56L，雙門上冷凍、右開璀璨銀XTW",
       "尺寸：寬 56 x 深 63.5 x 高 158 cm",

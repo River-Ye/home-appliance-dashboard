@@ -2216,7 +2216,7 @@ async function main() {
         imageExceptions: 0,
         historicalFound: 443,
         historicalMissing: 264,
-        historicalLowPriceChanges: 3,
+        historicalLowPriceChanges: 4,
         historicalSourcesVerified: 54,
         foreignPricesRecomputed: 30,
       },
@@ -2225,11 +2225,13 @@ async function main() {
           { before: 2_499, after: 2_374 },
           { before: 13_272, after: 12_768 },
           { before: 1_560, after: null },
+          { before: null, after: 974 },
+          { before: 99, after: 99 },
         ],
       },
       exchange: { date: "2026-07-26 00:02 UTC", USD_TWD: 32.349719 },
-    }).includes("本輪下修 2 筆、撤銷 1 筆不適用史低"),
-    "maintenance summary should distinguish lowered historical prices from invalidated evidence",
+    }).includes("本輪首次查得 1 筆、下修 2 筆、撤銷 1 筆不適用史低、其他更新 1 筆"),
+    "maintenance summary should distinguish first lows, drops, invalidations and other updates",
   );
   assert(
     renderMaintenanceSummary({

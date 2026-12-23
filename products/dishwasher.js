@@ -123,15 +123,15 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR0PA900IX8N8/000001_1770277214.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 6711,
-      "converted": 6711,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 7990,
+      "converted": 7990,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 賣場標示預購，最晚出貨日為 2026/12/24。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "PChome 24h XYFYW-5001CBW 單件 NT$7,990。含一樓門口配送，不含拆箱定位、安裝或管線施工。未扣點數、個人券或刷卡回饋。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0P-A900IX8N8",
+    "buyLabel": "PChome 24h 購物",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMBR01-A900GS1HB",
     "specs": [
       "洗碗機：【TECO東元】3D全方位洗烘一體全自動洗碗機(XYFYW-5001CBW)",
       "尺寸：寬 42.8 x 深 42.5 x 高 45.8 cm",
@@ -153,7 +153,7 @@
     "bestFor": "想依家庭人數、廚房形式與安裝條件挑選洗碗機的人。",
     "recommendation": "洗碗機第 2 推薦：TECO XYFYW-5001CBW 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
     "voltage": "多數為 110V 或依機型不同；需確認插座、專用迴路、進排水與櫃體尺寸",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示；安裝費依通路方案",
+    "warranty": "PChome 賣場列供應商保固 1 年，請保留購買憑證並向供應商確認送修方式。",
     "score": 93,
     "budget": "value",
     "tags": [
@@ -215,6 +215,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "含一樓門口配送，不含拆箱定位、安裝或管線施工。"
     }
   },
   {
@@ -2497,19 +2501,20 @@
       "currency": "TWD",
       "amount": 84500,
       "converted": 84500,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 84,500，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h SMV8ZCX00X 單件 NT$84,500。14 人份全嵌式，含基本安裝，門板自備。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://media3.bsh-group.com/Product_Shots/13189725_SMV8ZCX00X_STP_def.webp",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0002980/goodsDetail/TP00029800000034?categoryCode=130000000000&sourcePageType=4",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMBR13-A900K8SQ5",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "60cm 全嵌式 / 14 人份 / 全彩 TFT 繁體中文介面",
       "沸石烘乾 / Home Connect / 24 小時預約",
       "41dB；夜間洗程 39dB",
       "尺寸：寬 59.8 x 深 55 x 高 81.5 cm",
       "110V / 60Hz / 1100W / 10A",
-      "全嵌式機型需自備門板，並另行確認櫥櫃、進排水與安裝費"
+      "全嵌式需自備門板，含基本安裝，櫥櫃及進排水追加施工另估"
     ],
     "description": "SMV8ZCX00X 是 Bosch 台灣 8 系列 14 人份全嵌式旗艦，主打沸石烘乾、Home Connect、低噪與繁體中文操作介面。",
     "pros": [
@@ -2519,14 +2524,14 @@
     ],
     "cons": [
       "全嵌式機型需要自備門板與完整櫥櫃、進排水規劃",
-      "售價高，安裝與門板費用需另外估算",
+      "售價高，門板與超出標準安裝範圍的施工費另計",
       "中式深碗與鍋具仍需實際確認碗籃擺放方式"
     ],
     "bestFor": "正在規劃系統廚具、需要 110V 大容量旗艦洗碗機，並重視烘乾與低噪的人。",
     "recommendation": "高階全嵌式補充推薦：沸石烘乾、14 人份與 110V 規格完整，但購買前要把門板、櫥櫃、進排水與安裝總價一併估算。",
     "score": 91,
     "voltage": "110V / 60Hz / 1100W / 10A；需接地、進排水與全嵌櫃體",
-    "warranty": "Bosch 台灣型錄標示全機 2 年",
+    "warranty": "Bosch 台灣型錄列全機 2 年，PChome 列原廠保固 2 年，耗材及追加施工依條款。",
     "tags": [
       "14人份",
       "60cm",
@@ -2586,6 +2591,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝，須自備門板。門板施工、櫥櫃修改、額外水電、管線及特殊搬運費用請先向通路確認。"
     }
   },
   {
@@ -2600,14 +2609,15 @@
     "name": "6 系列 60 公分 13 人份全嵌式沸石洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 59000,
-      "converted": 59000,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 樂天商品頁僅顯示安全驗證，無法核實同款售價與供貨。 保留先前參考價 TWD 59,000，購前請先確認供貨與實際金額。"
+      "amount": 62000,
+      "converted": 62000,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h SMV6ZAX00X 單件 NT$62,000。13 人份全嵌式，含基本安裝，須自備門板。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://media3.bsh-group.com/Product_Shots/13190281_SMV6ZAX00X_STP_def.webp",
-    "buyUrl": "https://www.rakuten.com.tw/shop/cova-shop/product/smv6zax00x_no/",
-    "buyLabel": "樂天市場－新竹簡單生活館",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMBR13-A900K8SOK",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "60cm 全嵌式 / 13 人份 / 滑動鉸鍊",
       "沸石烘乾 / Home Connect / Extra Clean Zone 強效潔淨區",
@@ -2615,24 +2625,24 @@
       "尺寸：寬 59.8 x 深 55 x 高 81.5 cm",
       "110V / 60Hz / 1100W；官方手冊列 15A 保險裝置",
       "安裝空間：寬 60-60.8 x 深 55 x 高 81.5-87.5 cm；門片 4.5-11 kg",
-      "需自備門板；樂天售價不含基本安裝，門板製作與安裝另計"
+      "PChome 含基本安裝，需自備門板，門板製作與額外施工另計"
     ],
     "description": "SMV6ZAX00X 是 Bosch 台灣 6 系列 13 人份全嵌式機型，以 110V、沸石烘乾、Home Connect 與滑動鉸鍊，補足現有清單在入門全嵌式與 8 系列旗艦之間的中高階選項。",
     "pros": [
       "13 人份、110V 台灣電力規格，免另設 220V 專用電源",
       "沸石烘乾、Home Connect、Extra Clean Zone 與 AquaStop 功能完整",
-      "NT$59,000 現價明顯低於清單內 Bosch SMV8ZCX00X，保留全嵌式與沸石核心功能"
+      "保留全嵌式設計與沸石烘乾，單機含基本安裝"
     ],
     "cons": [
       "全嵌式機型需自備門板並預先規劃櫥櫃、進排水與接地插座",
-      "樂天頁面不含基本安裝，門片製作、安裝與現場修改費需另計",
-      "13 人份與 44dB 規格低於／高於 8 系列的 14 人份與 41dB，且沒有全彩 TFT 介面"
+      "門板製作與櫥櫃現場修改可能產生額外費用",
+      "相較 8 系列的 14 人份、41 dB，本機容量較小、運轉音較高，也沒有全彩 TFT 介面"
     ],
     "bestFor": "正在規劃系統廚具、希望使用 110V 全嵌式沸石洗碗機，但不需要 8 系列 TFT 與最高規格的人。",
     "recommendation": "110V 沸石全嵌式中高階推薦：SMV6ZAX00X 以較 8 系列低的現價保留沸石、Home Connect 與滑動鉸鍊，購買前仍要把門板、櫥櫃、進排水與安裝總價一併估算。",
     "score": 90,
     "voltage": "110V / 60Hz / 1100W；官方手冊列 15A 保險裝置，需接地插座、進排水與全嵌櫃體",
-    "warranty": "Bosch 台灣官方型錄標示全機 2 年；購前確認通路公司貨、保固登錄與正確安裝條件",
+    "warranty": "Bosch 台灣型錄與 PChome 賣場均列原廠保固 2 年，適用範圍請依台灣保固條款確認。",
     "tags": [
       "13人份",
       "60cm",
@@ -2693,6 +2703,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝，須自備門板。門板施工、櫥櫃修改、額外水電及管線費用另詢。"
     }
   },
   {
@@ -3546,15 +3560,15 @@
       "amount": 55620,
       "converted": 55620,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 55,620，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h SMI6ECS00X 單件 NT$55,620。台灣 110V、14 人份半嵌式，含基本安裝，門板自備。未扣點數、個人券或刷卡回饋。"
     },
     "image": "https://media3.bsh-group.com/Product_Shots/5120x/27963853_SMI6ECS00X_STP_def.webp",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0002980/goodsDetail/TP00029800000364",
-    "buyLabel": "momo購物網 mo店+（廠商宅配／含標準安裝）（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMBR13-A900KEYDI",
+    "buyLabel": "PChome 24h 購物",
     "installation": {
       "status": "included_basic",
-      "note": "所選momo exact-model頁明示含標準安裝；半嵌需自備門板，門板施工非標準安裝、費用另計。提供免費到府場勘、約7工作天安排；如分次配送安裝或現場環境尚未備妥造成空趟，可能收取1,100元。櫃體、水電、排水、搬運與材料加價依原頁及場勘報價確認，配送限台灣本島。"
+      "note": "含基本安裝，須自備門板。門板施工、櫥櫃修改、額外水電、管線及特殊搬運費用請先向通路確認。"
     },
     "specs": [
       "類型：6系列60cm半嵌式；需搭配櫥櫃門板；14人份",
@@ -3567,16 +3581,16 @@
       "安裝：高81.5–87.5cm、寬至少60cm；官方安裝深55cm，機身深57.3cm且開門90度總深115cm，門板2.5–8.5kg，管線與插頭空間須依圖現場確認",
       "電壓／頻率：110V／60Hz；1100W／10A；需接地與進排水"
     ],
-    "description": "以自動開門、蒸汽預洗與強效潔淨區補足Bosch 6系列半嵌選項，外露操作面板便於查看狀態。官方商城仍殘留9月預購通知，本卡供貨與55,620元以今日已核對的momo同款頁為準，約配日期由通路確認。",
+    "description": "Bosch 6 系列 14 人份半嵌式洗碗機，外露操作面板便於查看狀態，提供自動開門、蒸汽預洗與強效潔淨區。",
     "pros": [
       "14人份、AirDry+自動開門與蒸汽預洗，功能比4系列半嵌款完整",
       "官方110V／60Hz、機身尺寸與36kg淨重可獨立核對",
-      "所選momo頁明列2年保固與標準安裝"
+      "賣場明列原廠保固 2 年及基本安裝"
     ],
     "cons": [
       "需規劃60cm櫃位、櫥櫃門板及開門後115cm總深",
-      "需自備門板，門板施工另計；分次配送安裝或環境未備妥可能產生1,100元空趟費",
-      "未找到可靠上市日期與歷史最低價；非沸石烘乾"
+      "須自備門板，先確認門板施工及額外管線費用",
+      "採自動開門與熱能交換乾燥，未搭載沸石烘乾"
     ],
     "bestFor": "裝修時可預留半嵌櫃位，重視自動開門、油汙預洗、台灣110V與在地保固的家庭。",
     "recommendation": "6系列半嵌式功能比較款：相較4系列增加蒸汽預洗與強效潔淨區，並保留外露操作面板；購前核對門板、管線、開門與加價施工條件。",
@@ -3628,7 +3642,7 @@
     },
     "score": 88,
     "voltage": "Bosch台灣官方110V／60Hz、1100W／10A；確認接地插座、迴路與進排水",
-    "warranty": "Bosch台灣2026官方型錄與所選momo頁均明示全機2年；保留發票與機身序號，耗材及追加安裝依原廠／通路條款",
+    "warranty": "Bosch 台灣型錄列全機 2 年，PChome 列原廠保固 2 年，耗材及追加施工依條款。",
     "tags": [
       "14人份",
       "半嵌式",
@@ -3650,11 +3664,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 23040,
-      "converted": 23040,
+      "amount": 25600,
+      "converted": 25600,
       "basis": "retailer_current",
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 PChome 同HDWE16-46SC6SA公開價NT$23,040，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同HDWE16-46SC6SA公開價NT$25,600，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -3773,7 +3787,7 @@
   "cons": [
     "需另外配門板、踢腳板及櫥櫃改裝，基本安裝不包含所有工程",
     "沒有獨立熱風烘乾；自動開門需注意幼兒、走道與廚房環境",
-    "未找到可信明確首發日期及同配置歷史最低點"
+    "尚未找到可信的首發日期，保固起算日請向通路確認"
   ],
   "bestFor": "可改造60cm廚櫃、希望三層14人份與自動開門的家庭。",
   "recommendation": "自動開門半嵌補充款：以門片施工與總安裝費一起比較，依實際餐具量核14人份容量；保留仍有官方目錄的E7682。",
@@ -3792,17 +3806,17 @@
   "category": "dishwasher",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 24097,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-04",
-    "note": "實讀FindPrice/Feebee E7683，同款報價28350/31500與其他店價，未有可信日期化歷史低點；排除E7682、E7783、未含安裝與不同門片套組混用，主價28350不直接推為史低。"
+    "converted": 24097,
+    "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1229409488&cgp=28350",
+    "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 SAKURA 櫻花 E7683 半嵌式自動開門洗碗機",
+    "evidenceSnippet": "momo 購物網 SAKURA 櫻花 E7683 半嵌式自動開門洗碗機（品號 7731193）。LBJ 價格歷史顯示，2025-06-03 的最低價為 NT$24,097。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-23",
+    "note": "採原廠安裝方案。未把門板、踢腳板及櫥櫃改裝列入機器價格。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
   },
   "issueResearch": {
     "status": "no_common_issue",

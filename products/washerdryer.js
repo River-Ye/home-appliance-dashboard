@@ -15,10 +15,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/3a594d8137-Gd-10216764.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 17495,
-      "converted": 17495,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同WD-S90VDW公開價NT$17,495，未另扣個人券、點數與信用卡回饋。",
+      "amount": 18612,
+      "converted": 18612,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 Yahoo購物中心同WD-S90VDW公開價NT$18,612，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -335,9 +335,9 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T10:00:59+08:00。"
+      "note": "2026-12-23 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -763,13 +763,13 @@
       "currency": "TWD",
       "amount": 43900,
       "converted": 43900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "PChome 24h 8TWFC6820LW 單件 NT$43,900。典雅白，洗衣 17 kg、烘衣 10 kg，含送貨到府及拆箱定位。未扣點數、個人券或刷卡回饋。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%83%A0%E8%80%8C%E6%B5%A6Whirlpool-8TWFC6820LW-17-10kg-%E6%BB%BE%E7%AD%92%E6%B4%97%E8%A1%A3%E6%A9%9F-%E6%B4%97%E8%84%AB%E7%83%98-10053955.html",
+    "buyLabel": "PChome 24h 購物",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1P-A900F1KY7",
     "specs": [
       "洗烘衣機：Whirlpool惠而浦 17/10kg 洗脫烘滾筒洗衣機 8TWFC6820LW",
       "洗/乾容量：17kg / 10kg",
@@ -778,7 +778,7 @@
       "蒸氣/除菌：有標示",
       "自動投入：依商品頁標示",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
+      "PChome 列典雅白、左開，含拆箱定位，接管與配件另確認"
     ],
     "description": "聚焦洗衣與烘乾整合機，依洗/乾容量、熱泵或冷凝方式、洗程時間、空間節省、價格與售後排序。",
     "pros": [
@@ -794,7 +794,7 @@
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
     "recommendation": "洗烘衣機第 8 推薦：Whirlpool 8TWFC6820LW 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
+    "warranty": "PChome 列原廠保固，期限與範圍依惠而浦台灣保證書。",
     "score": 89,
     "budget": "mid",
     "tags": [
@@ -855,6 +855,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "含送貨到府、拆箱定位，離島不送。規格列主機未附進水管，賣場另贈配件包，請先確認內容、接管服務與特殊搬運費。"
     }
   },
   {
@@ -1292,9 +1296,9 @@
       "currency": "TWD",
       "amount": 21912,
       "converted": 21912,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T08:59:59+08:00。"
+      "note": "2026-12-23 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T08:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -2336,10 +2340,10 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900KAQP8/000007_1794412889.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 79112,
-      "converted": 79112,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 PChome 同WD-S1818PB公開價NT$79,112，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。",
+      "amount": 82900,
+      "converted": 82900,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同WD-S1818PB公開價NT$82,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2448,11 +2452,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPAI1LA900IXKBU/000007_1752484626.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 88112,
-      "converted": 88112,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "amount": 92900,
+      "converted": 92900,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-20 PChome 同WD-S2220B公開價NT$88,112，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-23 PChome 同WD-S2220B公開價NT$92,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -2661,8 +2665,8 @@
       "currency": "TWD",
       "amount": 37716,
       "converted": 37716,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同NA-SD10TB公開價NT$37,716，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T08:59:59+08:00。",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同NA-SD10TB公開價NT$37,716，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",

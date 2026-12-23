@@ -308,13 +308,13 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "PChome 24h S27FG532EC Odyssey G5 單件 NT$4,990。27 型 2K 200Hz。未扣點數、個人券或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABONA900JZ7RG/000001_1777952241.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900JCGXY",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900JB1QF",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "27 吋",
       "2K/QHD",
@@ -337,7 +337,7 @@
     "recommendation": "電競 CP 推薦：規格比價格漂亮，適合 FPS/MOBA 玩家。",
     "score": 88,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "PChome 賣場列原廠三年保固，適用範圍與亮暗點條款依三星台灣規定。",
     "tags": [
       "2K",
       "200Hz",
@@ -407,10 +407,10 @@
     "name": "27 型 FHD 144Hz IPS 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 2840,
-      "converted": 2840,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同G275L E14公開價NT$2,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "amount": 2990,
+      "converted": 2990,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同G275L E14公開價NT$2,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPDA900JTLEG/000001_1773715062.jpg",
@@ -611,12 +611,13 @@
       "currency": "TWD",
       "amount": 2988,
       "converted": 2988,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,988，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h VX2479A-HD-PRO 單件 NT$2,988。主商品與詳細規格均列 240Hz，商品別名不一致，結帳請再核對 VX2479A-HD-PRO。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOIA900IC2G2/000001_1738836667.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0002973/goodsDetail/TP00029730001792",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSABOI-A900IC2G2",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "24 吋",
       "FHD",
@@ -639,7 +640,7 @@
     "recommendation": "競技入門推薦：想要 240Hz 又不想花大錢，可列入清單。",
     "score": 83,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "PChome 台灣賣場列三年保固，適用範圍依 ViewSonic 台灣保固條款。",
     "tags": [
       "240Hz",
       "FPS",
@@ -911,10 +912,10 @@
     "name": "27 型 4K USB-C 70W 商務螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 28900,
-      "converted": 28900,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同FlexScan EV2740S公開價NT$28,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "amount": 29900,
+      "converted": 29900,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同FlexScan EV2740S公開價NT$29,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABGVA900JG58D/000001_1763013340.jpg",
@@ -1617,10 +1618,10 @@
     "name": "27 型雙模 4K 160Hz / FHD 320Hz 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 8590,
-      "converted": 8590,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同M27UP公開價NT$8,590，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "amount": 8990,
+      "converted": 8990,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同M27UP公開價NT$8,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABHUA900J98GT/000001_1758009805.jpg",
@@ -2021,10 +2022,10 @@
     "name": "27 型 4K Thunderbolt USB-C UltraSharp 螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 23888,
-      "converted": 23888,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同U2725QE-4Y公開價NT$23,888，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "amount": 24888,
+      "converted": 24888,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同U2725QE-4Y公開價NT$24,888，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOLA900IIFQG/000001_1744702043.jpg",
@@ -2608,10 +2609,10 @@
     "name": "27 型 4K 160Hz IPS 雙模電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 8599,
-      "converted": 8599,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同VX2740D-4K公開價NT$8,599，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "amount": 8999,
+      "converted": 8999,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同VX2740D-4K公開價NT$8,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOIA900K129O/000001_1779250013.jpg",
@@ -2897,15 +2898,15 @@
     "name": "27 型 2K 500Hz OLED Odyssey G6",
     "price": {
       "currency": "TWD",
-      "amount": 16111,
-      "converted": 16111,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。",
+      "amount": 19900,
+      "converted": 19900,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "新光三越 skm online 三星 S27FG602SC 27 吋 Odyssey OLED G6 G60SF 台灣公司貨單台 NT$19,900，未扣會員點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABSLA900JNWTU/000001_1768983299.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11726607",
-    "buyLabel": "Yahoo購物中心（原刊登已停售）",
+    "buyUrl": "https://online.skm.com.tw/product/2239170111003",
+    "buyLabel": "新光三越 skm online",
     "specs": [
       "27 吋",
       "2K/QHD",
@@ -2928,7 +2929,7 @@
     "recommendation": "競技旗艦推薦：只有真的追 500Hz 才需要它，否則 240Hz OLED 更划算。",
     "score": 88,
     "voltage": "110V 台灣通路",
-    "warranty": "保固與台灣送修條件依三星及 Yahoo 購物中心原商品頁。",
+    "warranty": "新光三越標示台灣公司貨，請保留發票或三星保卡，購前確認保固期限、OLED 烙印及亮暗點條款。",
     "tags": [
       "OLED",
       "500Hz",
@@ -2998,10 +2999,10 @@
     "name": "32 型 4K 240Hz OLED Alienware 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 32888,
-      "converted": 32888,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同Alienware AW3225QF公開價NT$32,888，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "amount": 33888,
+      "converted": 33888,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同Alienware AW3225QF公開價NT$33,888，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOKA900HB1B5/000001_1710325731.jpg",
@@ -3597,13 +3598,13 @@
       "currency": "TWD",
       "amount": 25888,
       "converted": 25888,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同ROG Strix XG34WCDMS公開價NT$25,888，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABKBA900K0YA0/000001_1779246107.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900K0YA0",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "34 吋",
       "3440x1440",
@@ -3799,10 +3800,10 @@
     "name": "34 型 Porsche Design 240Hz QD-OLED 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 22800,
-      "converted": 22800,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同PD34公開價NT$22,800，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "amount": 23800,
+      "converted": 23800,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同PD34公開價NT$23,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900K5BI4/000001_1782298311.jpg",
@@ -4407,11 +4408,11 @@
     "name": "34 型 21:9 IPS Black 120Hz USB-C 商務曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 38888,
-      "converted": 38888,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "amount": 39888,
+      "converted": 39888,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同U3425WE-5Y公開價NT$38,888，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "note": "2026-12-23 PChome 同U3425WE-5Y公開價NT$39,888，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOMA900HIJN3/000001_1716881117.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABOM-A900HIJN3",
@@ -4509,10 +4510,10 @@
     "name": "49 型 DQHD QD-OLED 144Hz Type-C 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 31900,
-      "converted": 31900,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同MPG 491CQP公開價NT$31,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "amount": 32900,
+      "converted": 32900,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同MPG 491CQP公開價NT$32,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPDA900H9PEB/000001_1709257135.jpg",
@@ -5020,13 +5021,13 @@
       "currency": "TWD",
       "amount": 26888,
       "converted": 26888,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 26,888，購前請先確認供貨與實際金額。"
+      "note": "PChome 24h PD2732U 單件 NT$26,888。Thunderbolt 4 版本，未折算登錄贈品。未扣點數、個人券或刷卡回饋。"
     },
     "image": "https://image.benq.com/is/image/benqco/pd2732u-front-hotkey-1000?$ResponsivePreset$&fmt=png-alpha",
-    "buyUrl": "https://www.momoshop.com.tw/product/15419037",
-    "buyLabel": "momo 台灣新品（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSABS2-A900K5JBA",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "27 吋 IPS / 4K 3840 x 2160 / 60Hz / 400 nits",
       "99% Adobe RGB / 99% P3 / 100% sRGB / DeltaE < 2",
@@ -5039,7 +5040,7 @@
     "pros": [
       "99% Adobe RGB 與 99% P3 適合攝影、印刷與影音工作流",
       "Thunderbolt 4 90W、KVM 與菊鏈可整合 Mac／PC 桌面",
-      "台灣官方現貨、規格與價格證據完整"
+      "不含底座約 5.89 kg，方便核對支架承重"
     ],
     "cons": [
       "60Hz 不適合追求高刷新遊戲",
@@ -5232,15 +5233,15 @@
     "name": "27 型 4K 內建校色器專業色彩管理螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 56111,
-      "converted": 56111,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 59888,
+      "converted": 59888,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 56,111，購前請先確認供貨與實際金額。"
+      "note": "PChome 24h PD2770U 單件 NT$59,888。內建校色器版本。未扣點數、個人券或刷卡回饋。"
     },
     "image": "https://image.benq.com/is/image/benqco/1pd2770u-front-hood-hotkey-2?$ResponsivePreset$",
-    "buyUrl": "https://www.momoshop.com.tw/product/15221341",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSABNN-A900JZ32X",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "27 吋 IPS / 4K 3840 x 2160 / 60Hz / 450 nits",
       "100% sRGB、100% Rec.709、99% Adobe RGB、99% P3 / Delta E(avg) ≤ 1.5",
@@ -5342,10 +5343,10 @@
     "name": "32 型 Odyssey G8 G80HS 6K 165Hz／3K 330Hz 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 26900,
-      "converted": 26900,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同LS32HG806ESXZW公開價NT$26,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "amount": 27900,
+      "converted": 27900,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同LS32HG806ESXZW公開價NT$27,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABSKA900K0G32/000001_1778746645.jpg",
@@ -5496,17 +5497,17 @@
     ],
     "releaseDate": "2024-10-25",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 19191,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查 Sony 台灣官方購物頁及 exact-model 價格搜尋；本輪可重現現價為 NT$26,990，搜尋到的活動數字無法在具日期的可信新品原頁重現，因此不以現價或摘要推定史低。"
+      "converted": 19191,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1236843002&cgp=19990",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Sony INZONE M9 II SDM-27U9M2 27 吋 4K 電競螢幕",
+      "evidenceSnippet": "Yahoo 購物中心 Sony INZONE M9 II SDM-27U9M2 27 吋 4K 電競螢幕（品號 11424238）。LBJ 價格歷史顯示，2026-12-17 的最低價為 NT$19,191。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "採 160 Hz 的 M9 II 單台刊登，排除第一代及其他解析度。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -6052,12 +6053,12 @@
       "amount": 5688,
       "converted": 5688,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 原購買頁回傳 HTTP 500，無法核實同版本價格及庫存。 保留先前參考價 TWD 5,688，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營 XG27ACSR 單件 NT$5,688。XG27ACSR 220Hz，非白色 -W 版本。未扣個人券、點數及信用卡回饋。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/9DAD1A48-800C-48CF-B561-968F56200CAC/w717/h525/fwebp",
-    "buyUrl": "https://www.sinya.com.tw/prod/227313",
-    "buyLabel": "欣亞（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12326711",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "installation": {
       "status": "excluded",
       "note": "價格為完整螢幕及隨附底座；自行組裝底座，壁掛／懸臂支架與到府施工另計。"
@@ -6079,7 +6080,7 @@
     "pros": [
       "220Hz 高刷新搭配完整可調底座",
       "HDMI、DP 和 USB-C 影像輸入齊全",
-      "台灣可信新品通路與 3 年保固"
+      "支援 DisplayHDR 400，適合兼顧日常使用與遊戲"
     ],
     "cons": [
       "USB-C 僅 15W，筆電通常仍需獨立充電",
@@ -6090,7 +6091,7 @@
     "recommendation": "XG27ACS Gen2 新款推薦：需 220Hz 與 HDMI 2.1 FRL 可比較此款；既有 XG27ACS 價格較低時仍有採購價值。",
     "score": 90,
     "voltage": "AC 100–240V／50–60Hz，1.5A；ASUS exact-model 官方繁中手冊第3-18頁，適用台灣110V／60Hz",
-    "warranty": "欣亞 exact-model 頁標示 3 年保固；亮暗點與人為損壞依 ASUS 台灣條款",
+    "warranty": "Yahoo 自營賣場列新品瑕疵保固 3 個月，先前欣亞同型號頁列 3 年。購買前請向賣場及 ASUS 台灣確認適用期限和亮暗點條款。",
     "tags": [
       "2K",
       "220Hz",
@@ -6937,8 +6938,8 @@
     "amount": 6888,
     "converted": 6888,
     "basis": "retailer_current",
-    "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-17 賣場標示預購，最晚出貨日為 2026/12/22。保留先前參考價，實際售價及交期請向通路確認。"
+    "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "2026-12-23 原賣場已可下單，但主商品只列 CU34G4H，未標示完整的 /96 版本。保留先前參考價，請先確認台灣版本、售價與交期。"
   },
   "installation": {
     "status": "not_stated",
@@ -6946,7 +6947,7 @@
   },
   "image": "https://cdn.sanity.io/images/hf5b3axp/production/60190ba8b23d1cb6bce740b89ae5c3abd7b99afe-5280x4920.png?w=1920&fit=max&auto=format",
   "buyUrl": "https://24h.pchome.com.tw/prod/DSABQR-A900K70YA",
-  "buyLabel": "PChome（當日價格／供貨待確認）",
+  "buyLabel": "PChome（版本與售價待確認）",
   "specs": [
     "34吋21:9 Fast VA曲面，1500R；完整台灣官方型號CU34G4H/96",
     "3440×1440 WQHD、最高200Hz；GtG1ms／MPRT0.3ms，兩種反應時間條件不同",
@@ -7577,11 +7578,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 18888,
-    "converted": 18888,
+    "amount": 19888,
+    "converted": 19888,
     "basis": "retailer_current",
-    "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-22 PChome 同XG32UQDS公開價NT$18,888，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。"
+    "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-23 PChome 同XG32UQDS公開價NT$19,888，未另扣個人券、點數與信用卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DSABKBA900KOTZQ/000001_1795072440.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KOTZQ",
@@ -7765,11 +7766,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 28888,
-    "converted": 28888,
+    "amount": 29888,
+    "converted": 29888,
     "basis": "retailer_current",
-    "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-22 PChome 同PG32UCDM3公開價NT$28,888，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T23:59:59+08:00。已計入同頁單件下單折扣。"
+    "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-23 PChome 同PG32UCDM3公開價NT$29,888，未另扣個人券、點數與信用卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DSABKBA900KQGBH/000001_1795406841.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KQGBH",
@@ -7866,6 +7867,131 @@
             "url": "https://rog-forum.asus.com/t5/gaming-monitors/pg32ucdm3-led-standby-update-firmware-horror-no-driver/m-p/1147447/highlight/true"
           }
         ]
+      }
+    ]
+  }
+},
+{
+  "id": "monitor-lg-45gx950a-b",
+  "brand": "LG",
+  "category": "monitor",
+  "model": "45GX950A-B",
+  "name": "UltraGear 45 吋 5K2K OLED 雙模式曲面電競螢幕",
+  "rank": 83,
+  "budget": "premium",
+  "score": 86,
+  "releaseDate": "2025-03",
+  "voltage": "外接變壓器輸入 100–240V、50/60Hz，適用台灣 110V、60Hz。",
+  "warranty": "LG 台灣資訊產品 OLED 顯示器家用整機、主機板及面板保固 2 年，請保留購買憑證。烙印是否給付需向原廠確認。",
+  "installation": {
+    "status": "not_stated",
+    "note": "通路未列到府組裝或壁掛服務。懸臂、桌板補強與安裝費另估。"
+  },
+  "specs": [
+    "45 吋級，21:9 OLED，800R 曲面，反應時間 0.03ms（GtG）",
+    "雙模式：5120 × 2160 最高 165Hz，降至 WFHD 後最高 330Hz",
+    "HDMI × 2、DisplayPort × 1、USB-C × 1，USB-C 可供電 90W，內建 10W × 2 喇叭",
+    "不含底座尺寸：寬 99.16 × 高 46.07 × 深 22.55 cm，VESA 100 × 100 mm",
+    "重量：不含底座 9.4 kg，含底座 14 kg"
+  ],
+  "description": "同樣是 45 吋曲面寬螢幕，這款可用 5120 × 2160 同時排開剪輯時間軸和預覽畫面。玩競技遊戲時，可切到較低解析度換取 330Hz。上市月份依 LG 日本公告，台灣首賣日未確認。",
+  "pros": [
+    "可依遊戲類型切換解析度與更新率，不用另備一台高刷新螢幕",
+    "USB-C 支援影像和 90W 供電，接相容筆電時能減少桌面線材"
+  ],
+  "cons": [
+    "5K2K 對顯卡負荷高，330Hz 模式會降低解析度",
+    "800R 曲面佔用桌深。海外有高頻運轉聲及待機喚醒異常個案，對聲音敏感者宜先試聽"
+  ],
+  "bestFor": "桌面夠深、顯卡能負擔高解析度，想兼顧超寬畫面和競技遊戲的使用者。",
+  "recommendation": "先量桌深並確認坐姿下能看清兩側，再查顯卡支援的解析度與更新率。改用懸臂時需核對 100 × 100 mm 孔距、9.4 公斤裸機重量，以及支架對 45 吋深曲面螢幕的承重限制。可在安靜環境試聽並測試電腦喚醒。",
+  "tags": [
+    "寬螢幕",
+    "21:9",
+    "OLED",
+    "5K2K",
+    "雙模式",
+    "800R",
+    "USB-C 90W"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 49900,
+    "converted": 49900,
+    "basis": "retailer_current",
+    "confidence": "2026-12-23 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 台灣新品單機公開價，未折抵點數、個人優惠券、刷卡回饋或贈品價值。通路下方的曲率與更新率欄位和標題不一致，請以 LG 完整型號規格為準。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DSABRBA900JMMYW/000001_1795145383.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DSABRB-A900JMMYW",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 46899,
+    "currency": "TWD",
+    "converted": 46899,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAD8R-A900KG58U",
+    "sourceTitle": "Lowcast｜PChome DPAD8R-A900KG58U LG 45GX950A-B 45 吋 21:9 OLED",
+    "evidenceSnippet": "同型號 PChome 新品 DPAD8R-A900KG58U 共 9 天價格紀錄，2026 年 12 月 11 日為 46,899 元，12 月 18 日為 46,900 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-23",
+    "note": "採同型號另一筆台灣新品刊登，已核對標題與主規格。記錄天數有限，momo 也曾到 46,900 元。未扣個人券、點數或贈品。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-23",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"45GX950A-B\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%2245GX950A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"45GX950A-B\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%2245GX950A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"45GX950A-B\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%2245GX950A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
   }

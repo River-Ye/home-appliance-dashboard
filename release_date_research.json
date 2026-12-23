@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-22T00:00:00+08:00",
-    "total": 1334,
-    "researchedThisRun": 3,
-    "found": 391,
-    "missing": 943,
+    "checkedAt": "2026-12-23T00:00:00+08:00",
+    "total": 1338,
+    "researchedThisRun": 4,
+    "found": 393,
+    "missing": 945,
     "byConfidence": {
       "official": 193,
-      "not_found": 940,
+      "not_found": 942,
       "retailer_explicit": 27,
       "credible_article": 57,
-      "high": 90,
-      "medium": 24,
+      "high": 91,
+      "medium": 25,
       "unknown": 3
     },
-    "sourcePolicy": "本輪僅新增商品完成獨立上市日研究；既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-22 僅新增 TP-Link Archer BE225、TP-Link Archer GE230、Panasonic NA-V150TT 的獨立逐型號研究；同步 KBKCK3UH6 名稱與選項標示，保留舊查核的原始摘錄、決策與日期，405筆逐人回報不新增、不改寫。"
+    "sourcePolicy": "本輪僅新增商品完成獨立上市日研究。既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
+    "scopeNote": "2026-12-23 僅新增 Mitsubishi Electric MJ-EV220KX-TW、Philips AC2220/80、Panasonic F-P75MH、LG 45GX950A-B 的獨立逐型號研究。既有 1334 筆證據、決策與實際查核日期原樣保留，405 筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -41401,6 +41401,165 @@
           "outcome": "僅有預計上市時間，無實際上市日期。"
         }
       ]
+    },
+    {
+      "id": "dh-mitsubishi-ev220",
+      "brand": "Mitsubishi Electric",
+      "category": "dehumidifier",
+      "model": "MJ-EV220KX-TW",
+      "name": "22.5 公升變頻除濕機（四重防護濾網）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.mitsubishielectric.com.tw/home/dehumidifier/assets/joshitsuki_taiwan_20260303.pdf#page=9",
+      "sourceTitle": "台灣三菱電機｜除濕機型錄第 15、16 頁",
+      "evidenceSnippet": "原廠分列 MJ-EV220KX-TW 與 MJ-EHV220KX-TW 的規格，未標示首賣日。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "發表會新聞主打 28 公升機型，未指明 22.5 公升四重防護濾網款的上市日期。型錄及能源登錄日期不作發售日。",
+      "auditQueries": [
+        "\"MJ-EV220KX-TW\" 上市 發售 2026",
+        "\"MJ-EV220KX\" 2025 三菱 上市 發表"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.mitsubishielectric.com.tw/home/dehumidifier/assets/joshitsuki_taiwan_20260303.pdf#page=9",
+          "title": "台灣三菱電機除濕機型錄",
+          "outcome": "第 15、16 頁提供完整台灣型號及規格，未列上市時間。"
+        },
+        {
+          "url": "https://www.mitsubishielectric.com.tw/home/dehumidifier/PRODUCT_MJ_EV220KX.html",
+          "title": "三菱電機 MJ-EV220KX",
+          "outcome": "產品頁介紹五段熱交換器、變頻及四重防護濾網，未公告發售日期。"
+        },
+        {
+          "url": "https://tw.mitsubishielectric.com/zh/pr/local/2025/1029/",
+          "title": "三菱電機台灣大容量除濕機發表",
+          "outcome": "2025 年新聞稿提及 28 公升機種，未列本型號發售日。"
+        },
+        {
+          "url": "https://ea03.moeaea.gov.tw/e0410/03/product/Approval/upt.aspx?Type=63&id=56298&key2=MJEV220KX&p0=149012",
+          "title": "經濟部能源署｜MJ-EV220KX-TW 已核准產品",
+          "outcome": "115 年新基準能源因數值為 3.56，編號 HDN1-114-0565，不能由此推定開賣日期。"
+        }
+      ],
+      "query": "\"MJ-EV220KX-TW\" 上市 發售 2026",
+      "checkedAt": "2026-12-23",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-philips-ac2220-80",
+      "brand": "Philips",
+      "category": "purifier",
+      "model": "AC2220/80",
+      "name": "PureProtect Quiet 2200 抗敏奈 Plus+ 空氣清淨機",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-04",
+      "sourceUrl": "https://n.yam.com/Article/20260416195269",
+      "sourceTitle": "樂聯網｜飛利浦抗敏奈 Plus+ 空氣清淨機登場，新款除濕機同步上市抗敏",
+      "evidenceSnippet": "2026 年 4 月的報導點名 AC2220/80，明載全新抗敏系列即日起上市。NOVA 同月也報導抗敏奈 Plus+ 全新上市。",
+      "confidence": "medium",
+      "sourceKind": "media",
+      "reason": "採台灣公開零售上市月份，兩篇報導無共同指定的開賣日。較早的群眾集資首批出貨另列，不以出貨日推定正式上市。",
+      "auditQueries": [
+        "\"AC2220/80\" 上市 發售 台灣 日期",
+        "site:philips.com.tw AC2220/80 上市 2026 4月 發表",
+        "\"AC2220\" 飛利浦 2025 募資 2026 首賣日"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://n.yam.com/Article/20260416195269",
+          "title": "樂聯網｜台灣飛利浦抗敏奈 Plus+ 上市",
+          "outcome": "明列完整型號與即日起上市。"
+        },
+        {
+          "url": "https://www.nova.com.tw/article/fj/content/69df6097b4d85",
+          "title": "NOVA｜飛利浦 AI 抗敏清淨機抗敏奈 Plus+ 全新上市",
+          "outcome": "台灣 4 月上市報導，另提及前期募資。"
+        },
+        {
+          "url": "https://www.zeczec.com/projects/philips_AC2220/updates/59803",
+          "title": "嘖嘖｜抗敏奈 Plus+ 首批出貨通知",
+          "outcome": "1 月是募資出貨通知，與通路正式上市分開。"
+        },
+        {
+          "url": "https://www.philips.com.tw/c-p/AC2220_80/cobra-pureprotect-quiet-2200-series",
+          "title": "台灣飛利浦 AC2220/80",
+          "outcome": "確認型號與規格，未明列正式開賣日。"
+        }
+      ],
+      "query": "\"AC2220/80\" 上市 發售 台灣 日期",
+      "checkedAt": "2026-12-23",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-panasonic-f-p75mh",
+      "brand": "Panasonic",
+      "category": "purifier",
+      "model": "F-P75MH",
+      "name": "nanoe X 空氣清淨機（基準 15 坪，寵物模式）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.panasonic.com/tw/consumer/air-conditioner/air-purifier/f-p75mh.html",
+      "sourceTitle": "台灣 Panasonic｜nanoe X 系列空氣清淨機 F-P75MH",
+      "evidenceSnippet": "官網列明基準坪數及寵物模式，未標示發售日。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "經銷商記錄了 2023 秋季新品發表活動，未明示這款的實際販售時間。手冊日期與活動日期均不採用。",
+      "auditQueries": [
+        "\"F-P75MH\" 上市 發售 台灣 日期",
+        "site:panasonic.com/tw F-P75MH 台灣 正式上市 發售",
+        "\"F-P75MH\" 2023 上市 Panasonic 發表 9月"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.panasonic.com/tw/consumer/air-conditioner/air-purifier/f-p75mh.html",
+          "title": "Panasonic 台灣 F-P75MH",
+          "outcome": "原廠產品介紹未列開賣日期。"
+        },
+        {
+          "url": "https://www.panashop.com.tw/blog/detail/154",
+          "title": "東隆電器｜2023 Panasonic 秋季新品發表",
+          "outcome": "雖有 F-P75MH 新品展示內容，未明示本機何時上市。"
+        }
+      ],
+      "query": "\"F-P75MH\" 上市 發售 台灣 日期",
+      "checkedAt": "2026-12-23",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "monitor-lg-45gx950a-b",
+      "brand": "LG",
+      "category": "monitor",
+      "model": "45GX950A-B",
+      "name": "UltraGear 45 吋 5K2K OLED 雙模式曲面電競螢幕",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2025-03",
+      "sourceUrl": "https://www.lg.com/jp/about-lg/press-and-media/2025/20250221-lg-ultragear-5k2k/",
+      "sourceTitle": "LG 日本｜UltraGear GX950 與 GX90SA 四款螢幕發售公告",
+      "evidenceSnippet": "日本原廠發售概要逐款列出 45GX950A-B 為 2025 年 3 月中旬起陸續發售，另款 45GX90SA-B 為 4 月上旬。",
+      "confidence": "high",
+      "sourceKind": "official",
+      "reason": "採同一完整型號的日本官方發售月份，未將公告日期、預購日或台灣官網規格年份當成台灣開賣日。",
+      "auditQueries": [
+        "\"45GX950A-B\" 台灣 上市 發售 新品 日期",
+        "site:lg.com/tw \"45GX950A-B\" 全新 上市 台灣",
+        "site:lg.com/jp \"45GX950A-B\" \"4月\" 発売延期 発売日変更 3月 新製品"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.lg.com/jp/about-lg/press-and-media/2025/20250221-lg-ultragear-5k2k/",
+          "title": "LG 日本｜UltraGear 2025 新品發售概要",
+          "outcome": "型號表中明確寫出 2025 年 3 月中旬起陸續發售，僅記月份及市場。"
+        },
+        {
+          "url": "https://www.lg.com/tw/monitors/ultragear-gaming/45gx950a-b/",
+          "title": "LG 台灣｜45GX950A-B",
+          "outcome": "原廠列 2025 年款，未從年份推算台灣上市日期。"
+        }
+      ],
+      "query": "\"45GX950A-B\" 台灣 上市 發售 新品 日期",
+      "checkedAt": "2026-12-23",
+      "auditDisposition": "newly_researched"
     }
   ]
 }

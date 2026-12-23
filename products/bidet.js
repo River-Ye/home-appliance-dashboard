@@ -215,14 +215,15 @@
     "name": "瞬熱式溫水洗淨便座",
     "price": {
       "currency": "TWD",
-      "amount": 8090,
-      "converted": 8090,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,090，購前請先確認供貨與實際金額。"
+      "amount": 8990,
+      "converted": 8990,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h DL-PSTK09TWW 單件 NT$8,990。台灣版，標題列 DL-PSTK09TWW-TW，規格欄列 DL-PSTK09TWW，含基本安裝。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL8LA900H03A0/000001_1760407099.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0005935/goodsDetail/TP00059350002059",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900H03A0",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "瞬熱式",
       "溫水洗淨",
@@ -243,7 +244,7 @@
     "recommendation": "若偏好家電品牌售後，Panasonic 瞬熱款很有 CP 值。",
     "score": 88,
     "voltage": "110V 台灣公司貨，浴廁需有安全插座",
-    "warranty": "台灣保固",
+    "warranty": "PChome 規格列保固 1 年，適用範圍依 Panasonic 台灣保證書。",
     "tags": [
       "瞬熱",
       "節能",
@@ -300,6 +301,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝，另確認馬桶尺寸、進水接頭、插座位置與額外施工費。"
     }
   },
   {
@@ -350,17 +355,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 11599,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ KOHLER C3-430: Yahoo購物中心 【 麗室衛浴】美國KOHLER C3-430 電腦馬桶蓋 K-22445TW-0 型號/規格不相符；LBJ KOHLER C3-430: Momo富邦購物 (店+)【KOHLER】美國品牌 電腦馬桶便座 免治馬桶 馬桶蓋 電腦便座 C3-430 C3-520 C3-150 型號/規格不相符；LBJ KOHLER C3-430: Yahoo拍賣 - 光伸廚衛居家生活館 (439個評價) KOHLER K-22445TW-0 電腦馬桶蓋-C3™-430 型號/規格不相符。"
+      "converted": 11599,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1153768396&cgp=12900",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜PChome 24h 購物 KOHLER C3-430 瞬熱式免治馬桶蓋",
+      "evidenceSnippet": "PChome 24h 購物 KOHLER C3-430 瞬熱式免治馬桶蓋（品號 DMALE4-A900FQOYE）。LBJ 價格歷史顯示，2025-01-25 的最低價為 NT$11,599。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "同一 PChome 品號，限三檔溫控與 UV 除菌版，不包含馬桶本體。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1206,14 +1211,15 @@
     "name": "瞬熱式溫水洗淨便座",
     "price": {
       "currency": "TWD",
-      "amount": 13900,
-      "converted": 13900,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 賣場標示預購，預計出貨日 2027/01/16 至 2027/01/19。保留先前參考價，實際售價及交期請向通路確認。"
+      "amount": 13205,
+      "converted": 13205,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h DL-PU30TWWS 單件 NT$13,205。110V／60Hz 瞬熱式便座，含基本安裝。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JEEZE/000001_1776140283.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JEEZE",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900JMTH0",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "瞬熱式",
       "溫水洗淨",
@@ -1221,20 +1227,20 @@
       "家用",
       "尺寸：寬 46.5 x 深 51.7 x 高 11.2 cm"
     ],
-    "description": "Panasonic DL-PU30TWWS 是免治馬桶類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "Panasonic DL-PU30TWWS 提供瞬熱洗淨、一體成形不鏽鋼噴嘴、智慧溫控及雙風道烘乾。",
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
     ],
     "cons": [
       "需確認馬桶尺寸與插座位置",
-      "安裝費與基本安裝範圍需看通路"
+      "基本安裝以外的特殊施工可能另收費"
     ],
     "bestFor": "浴廁已有安全插座，想升級溫水洗淨、除臭或暖風烘乾的人。",
     "recommendation": "同類推薦：補入 TOTO、Panasonic、KOHLER 不同功能帶，方便看安裝與保固。",
     "score": 79,
     "voltage": "110V 台灣通路，浴廁需有安全插座",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "PChome 列原廠保固 1 年，適用範圍依 Panasonic 台灣保證書。",
     "tags": [
       "Panasonic",
       "瞬熱",
@@ -1291,6 +1297,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝，收貨後由專人聯絡安排，特殊施工現場報價。"
     }
   },
   {
@@ -1304,14 +1314,15 @@
     "name": "C3-150 電腦免治馬桶蓋",
     "price": {
       "currency": "TWD",
-      "amount": 14900,
-      "converted": 14900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 14,900，購前請先確認供貨與實際金額。"
+      "amount": 18168,
+      "converted": 18168,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h C3-150 單件 NT$18,168。白色 K-8297TW-0，單機不含安裝。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMALE4A900FW2KJ/000001_1752829867.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0007866/goodsDetail/TP00078660000269",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DEDW26-A900KH653",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "瞬熱出水",
       "五檔溫控",
@@ -1319,20 +1330,20 @@
       "KOHLER",
       "尺寸：查不到"
     ],
-    "description": "KOHLER C3-150 是免治馬桶類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "KOHLER C3-150 白色款 K-8297TW-0 採瞬熱式加熱，提供五檔溫度設定與不鏽鋼噴管。",
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
     ],
     "cons": [
       "需確認馬桶尺寸與插座位置",
-      "安裝費與基本安裝範圍需看通路"
+      "此刊登不含安裝及舊機回收"
     ],
     "bestFor": "浴廁已有安全插座，想升級溫水洗淨、除臭或暖風烘乾的人。",
     "recommendation": "同類推薦：補入 TOTO、Panasonic、KOHLER 不同功能帶，方便看安裝與保固。",
     "score": 78,
     "voltage": "110V 台灣通路，浴廁需有安全插座",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "PChome 列保固依原廠公告，請先向 KOHLER 台灣確認期限及送修方式。",
     "tags": [
       "KOHLER",
       "瞬熱",
@@ -1389,6 +1400,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "此刊登不提供安裝、舊機回收或移機。配管、插座與安裝需另行安排。"
     }
   },
   {
@@ -1891,8 +1906,8 @@
     "price": {
       "currency": "USD",
       "amount": 479.99,
-      "converted": 15894,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 15889,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Swash CL1700 同規格原購買頁公開價 USD 479.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1931,14 +1946,14 @@
       "status": "found",
       "amount": 383.99,
       "currency": "USD",
-      "converted": 12715,
+      "converted": 12711,
       "sourceUrl": "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/",
       "sourceTitle": "Brondell US：Swash CL1700 Advanced Bidet Seat",
       "evidenceSnippet": "Brondell US 官方 exact-model 頁於 2026-08-28 顯示 Swash CL1700 sale price US$383.99。",
       "sourceKind": "official_sale",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-21 USD/TWD 匯率換算。"
+      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-23 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2039,17 +2054,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 17308,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-20",
-      "note": "已查 INAX 台灣官方 exact-model 頁、momo、BigGo、FindPrice 與 LBJ 的 CW-RL31-TW/BW1 exact-model 查詢；各頁只能證明目前牌價或通路現價，未取得具日期且可重現的同型號可信新品歷史最低點，因此不以現價推定史低。"
+      "converted": 17308,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1255538434&cgp=19232",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 INAX CW-RL31-TW/BW1 微電腦洗淨便座",
+      "evidenceSnippet": "momo 購物網 INAX CW-RL31-TW/BW1 微電腦洗淨便座（品號 14229297）。LBJ 價格歷史顯示，2025-11-02 的最低價為 NT$17,308。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "採同一 momo 品號、不含安裝的台灣版便座。排除不同型號及含施工套裝。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

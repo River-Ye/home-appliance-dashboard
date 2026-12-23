@@ -301,11 +301,11 @@
     "name": "跨越奇兵旗艦越障掃拖王者",
     "price": {
       "currency": "TWD",
-      "amount": 32980,
-      "converted": 32980,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "amount": 31980,
+      "converted": 31980,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同Saros 20公開價NT$32,980，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-23 PChome 同Saros 20公開價NT$31,980，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JMMCO/000001_1769061975.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JMMCO",
@@ -399,11 +399,11 @@
     "name": "雙越野高智商旗艦級掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 26980,
-      "converted": 26980,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 25980,
+      "converted": 25980,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同Qrevo Edge 2 Pro公開價NT$26,980，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-23 PChome 同Qrevo Edge 2 Pro公開價NT$25,980，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JPHOP/000001_1782870240.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JPHOP",
@@ -498,11 +498,11 @@
     "name": "滾筒全自動洗拖烘掃地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 16888,
-      "converted": 16888,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "amount": 18999,
+      "converted": 18999,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同Qrevo Curv 2 Flow公開價NT$16,888，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-23 PChome 同Qrevo Curv 2 Flow公開價NT$18,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JA04J/000001_1783562731.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
@@ -598,8 +598,8 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-23 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JRDAS/000001_1771917633.jpg",
@@ -1381,8 +1381,8 @@
     "price": {
       "currency": "EUR",
       "amount": 949,
-      "converted": 33571,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 33622,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-13 德國官網已選黑色標準基站套裝，公開價 949 歐元，可加入購物車。未選配件組合。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1479,8 +1479,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18268,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 18263,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
@@ -1710,17 +1710,17 @@
     ],
     "releaseDate": "2025-03-23",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 12911,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ iRobot Roomba Plus 505 Combo: 樂天市場 - 玉山最低比價網 玉山最低比價網 [4美國直購] iRobot Roomba Plus 505 405 205 105 Combo Essential 原廠 掃拖機器人 邊刷 3入 #4837322 _TD44 型號/規格不相符；LBJ iRobot Roomba Plus 505 Combo: 樂天市場 - 玉山最低比價網 玉山最低比價網 [5美國直購] iRobot Roomba 原廠 集塵袋 3入 Plus 705 505 405 105 Combo 掃拖機器人 (TG1)#4849916 型號/規格不相符；LBJ iRobot Roomba Plus 505 Combo: 蝦皮商城 - 玉山最低比價網 iRobot Roomba 原廠 集塵袋 3入 適 Plus 705 505 405 105 Combo 掃拖機器人 型號/規格不相符。"
+      "converted": 12911,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1287628893&cgp=12999",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 iRobot Roomba Plus 505 Combo 掃拖機器人",
+      "evidenceSnippet": "Yahoo 購物中心 iRobot Roomba Plus 505 Combo 掃拖機器人（品號 12225717）。LBJ 價格歷史顯示，2026-10-24 的最低價為 NT$12,911。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "限總代理保固一年新品。另見 NT$11,999 的盒損品，已排除。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2644,8 +2644,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18212,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 18206,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2842,8 +2842,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13245,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 13241,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
@@ -3396,17 +3396,17 @@
     ],
     "releaseDate": "2025-07-11",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 15911,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查 HOBOT 台灣官方規格、和康總代理上市與 exact-model 商品頁、PChome 及 exact-model 價格搜尋；PChome NT$19,800 與官方商城 NT$20,800 都是本輪現價，未找到可公開重現且具日期的可信新品歷史曲線，因此不推定史低。"
+      "converted": 15911,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1284307245&cgp=19800",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 HOBOT 玻妞 LEGEE-Q10 PRO 自動洗布掃拖機器人",
+      "evidenceSnippet": "momo 購物網 HOBOT 玻妞 LEGEE-Q10 PRO 自動洗布掃拖機器人（品號 15461678）。LBJ 價格歷史顯示，2026-11-15 的最低價為 NT$15,911。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "原商品列自動充電、洗布、補水及熱風烘布。排除沒有洗布功能的單機與單售耗材。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4172,8 +4172,8 @@
       "amount": 27911,
       "converted": 27911,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 追覓原購買頁轉往首頁，未確認黑色 Aqua 10 Pro Track 售價與供貨。 保留先前參考價 TWD 27,911，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "追覓台灣 Aqua 10 Pro Track 黑色 NT$27,911。贈品另有交期，未折算贈品、回饋或會員券。"
     },
     "installation": {
       "status": "not_stated",
@@ -4181,7 +4181,7 @@
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a86657d2846513637771f54/original.jpg?1787192700=&owner_id=61dbf2e6069266001658ea21",
     "buyUrl": "https://www.dreametech.com.tw/products/dreame-aqua-10-pro-track",
-    "buyLabel": "追覓台灣（原頁失效）",
+    "buyLabel": "追覓台灣官方商城",
     "specs": [
       "主機型號 RLR81CE；基站型號 RCZE0308；履帶式拖布以 45°C 活熱水洗地，主機內置清／污水箱並邊拖邊自清潔",
       "最高吸力 25,000Pa；雙滾刷宣稱可處理最長 30cm 毛髮；升降 LDS 與 AI 雙鏡頭，官方宣稱辨識 280 種物品",
@@ -5029,17 +5029,17 @@
   "recommendation": "全能基座參考：比較11111主價、耗材支出及到府服務；檢查最新版韌體與退換貨期內完整測試，不列唯一Top Pick。",
   "releaseDate": "2026-08-24",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 8414,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-04",
-    "note": "已讀BigGo exact價格/歷史入口及momo15505763原主買頁；BigGo11111、12999VIP、13999及配件153元均逐用途區別，未取得有日期的同版本新品歷史最低點。Feebee原頁TLS/reader不可讀列限制，不以本次現價11111推史低。"
+    "converted": 8414,
+    "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1285377227&cgp=12999",
+    "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 TP-Link Tapo RV50 Pro Omni 掃拖機器人",
+    "evidenceSnippet": "momo 購物網 TP-Link Tapo RV50 Pro Omni 掃拖機器人（品號 15505763）。LBJ 價格歷史顯示，2026-11-13 的最低價為 NT$8,414。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-23",
+    "note": "同一 momo 品號，Lowcast 最低價摘要亦為 NT$8,414。排除個人 VIP 優惠、其他型號及耗材。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -5385,19 +5385,19 @@
   "name": "MOVA E50 Pro Ultra 雙機械臂掃拖機器人（R6710T台灣版）",
   "price": {
     "currency": "TWD",
-    "amount": 12990,
-    "converted": 12990,
+    "amount": 9999,
+    "converted": 9999,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-15 PChome 同E50 Pro Ultra公開價NT$12,990，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+    "note": "MOVA 台灣商城 E50 Pro Ultra 白色整組 NT$9,999，未扣會員、刷卡或點數優惠。"
   },
   "installation": {
     "status": "not_stated",
     "note": "水箱版完整主機及基座，不含上下水改裝或到府安裝；靠近插座並預留回充、開水箱及通風空間。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMBL5WA900KC594/000001_1786678071.jpg",
-  "buyUrl": "https://24h.pchome.com.tw/prod/DMBL5W-A900KC594",
-  "buyLabel": "PChome 24h｜E50 Pro Ultra台灣版",
+  "buyUrl": "https://tw.mova.tech/products/mova-e50-pro-ultra",
+  "buyLabel": "MOVA 台灣官方商城",
   "specs": [
     "台灣型號：R6710T白色，E50 Pro Ultra；不同於E50 Ultra、P50與V50",
     "清潔：最高30,000Pa；雙旋轉拖布最高260rpm、12N下壓；伸縮邊刷/拖布與防纏繞",
@@ -5472,7 +5472,7 @@
   },
   "score": 85,
   "voltage": "台灣基座110V~50–60Hz；主機14.4V電池，非海外220–240V版本",
-  "warranty": "台灣PChome exact R6710T刊登保固2年，售後主文指向智選家LINE @witsper，並要求保留條碼及登錄；代理恆隆行亦公告原廠2年。依實際購買憑證確認受理窗口，勿套海外3年方案。",
+  "warranty": "台灣通路公告兩年保固。官網購買請向 MOVA 台灣確認登錄與受理窗口，留存發票及機身條碼。",
   "tags": [
     "掃拖機器人",
     "雙旋轉拖布",

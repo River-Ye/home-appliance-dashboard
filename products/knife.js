@@ -326,12 +326,12 @@
       "currency": "TWD",
       "amount": 729,
       "converted": 729,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同關孫六若竹 16.5cm公開價NT$729，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。"
+      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAGRW-A900JUUQL",
     "specs": [
       "刀具：【日本貝印KAI】日本製 若竹名刀 關孫六 料理刀 廚房刀 不鏽鋼刀-16.5cm(三德刀)",
@@ -736,10 +736,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900HK440/000001_1718174769.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 621,
-      "converted": 621,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 PChome 同Ice Force 15cm公開價NT$621，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。",
+      "amount": 690,
+      "converted": 690,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同Ice Force 15cm公開價NT$690，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1250,10 +1250,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900IWZUQ/000001_1749456278.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1439,
-      "converted": 1439,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 PChome 同Ice Force 三件組公開價NT$1,439，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。",
+      "amount": 1599,
+      "converted": 1599,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同Ice Force 三件組公開價NT$1,599，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1353,14 +1353,14 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGY2A900G9EBC/000001_1682391092.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 3453,
-      "converted": 3453,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
+      "amount": 3635,
+      "converted": 3635,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同Gourmet 三件組公開價NT$3,635，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAGY2-A900G9EBC",
     "specs": [
       "刀具：《WUSTHOF》德國三叉GOURMET 17cm三德刀3件組(含鋸齒刀+水果刀)",
@@ -1750,14 +1750,15 @@
     "name": "切肉刀 19cm",
     "price": {
       "currency": "TWD",
-      "amount": 1185,
-      "converted": 1185,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,185，購前請先確認供貨與實際金額。"
+      "amount": 1037,
+      "converted": 1037,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營 6.8003.19B 19 公分黑柄單刀 NT$1,037。公開活動至 2026-12-28T09:59:59+08:00。未扣個人券、點數及信用卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://i1.momoshop.com.tw/1726895174/goodsimg/0007/379/268/7379268_R_m.webp",
-    "buyUrl": "https://www.momoshop.com.tw/product/7379268",
-    "buyLabel": "Momo（價格與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11937637",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "19cm",
       "切肉刀",
@@ -1777,7 +1778,7 @@
     "recommendation": "補充推薦：切肉刀 19cm 的優勢在商用餐廚常見品牌，但仍建議把外型偏專業廚房納入取捨。",
     "score": 83,
     "voltage": "無需用電",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "Yahoo 自營賣場明列無保固，收貨時請檢查刀身與握柄。",
     "tags": [
       "切肉刀",
       "瑞士",
@@ -1785,17 +1786,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 974,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Victorinox 6.8003.19B: Yahoo購物中心 VICTORINOX 瑞士維氏 Swiss Classic 主廚刀/切肉刀 黑 6.8003.19B 型號/規格不相符；LBJ Victorinox 6.8003.19B: 蝦皮商城 - 保華名品有限公司 VICTORINOX 瑞士維氏 切肉刀 黑 6.8003.19B 型號/規格不相符；LBJ Victorinox 6.8003.19B: Momo富邦購物 【VICTORINOX 瑞士維氏】切肉刀 黑(6.8003.19B) 型號/規格不相符。"
+      "converted": 974,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1292524497&cgp=1037",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Victorinox Swiss Classic 6.8003.19B 黑柄切肉刀",
+      "evidenceSnippet": "Yahoo 購物中心 Victorinox Swiss Classic 6.8003.19B 黑柄切肉刀（品號 11937637）。LBJ 價格歷史顯示，2026-12-11 的最低價為 NT$974。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "依 19 cm 黑柄完整料號查核單刀，排除其他刀長及多件組。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1946,13 +1947,13 @@
       "currency": "TWD",
       "amount": 749,
       "converted": 749,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Costco好市多同Titanium Non-Stick Knives 3-Piece Set公開單品價NT$749（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h71/h7a/368495609872414.jpg",
     "buyUrl": "https://www.costco.com.tw/p/665347",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "廚房刀具 3 件組",
       "鈦金不沾塗層",

@@ -2444,16 +2444,16 @@
       "amount": 999,
       "converted": 999,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h DMP300 單件 NT$999。曜石黑 300×250 mm 版本。未扣點數、個人券或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊，無到府安裝；需確認桌面空間、滑鼠感測器及鼠腳相容性。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCANY8A900K3QVK/000001_1781182181.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCANY8-A900K3QVK",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DCANOI-A900K4YMZ",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "類型：玻璃滑鼠墊；DMP300曜石黑",
       "表面材質：微蝕刻強化玻璃",
@@ -2516,7 +2516,7 @@
     },
     "score": 83,
     "voltage": "非電器，不需供電；被動式滑鼠墊",
-    "warranty": "台灣PChome南紡新品通路；原頁未明示本款專屬保固期間，玻璃破裂、人為碰撞與表面磨耗條件需購前確認，不套用海外商城一年保固。",
+    "warranty": "台灣 PChome 新品賣場未明示本款專屬保固期間，玻璃破裂、人為碰撞與表面磨耗條件需購前確認。",
     "tags": [
       "辦公推薦",
       "玻璃",
@@ -2579,17 +2579,17 @@
     "recommendation": "電競控制推薦；先接受布面制動手感，並核對桌面餘裕。不要以G-SR II、H-SR III或SR-SE的評價替代本款。",
     "releaseDate": "2025-02-06",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "PChome所選G-SR III現價1150元；精確型號歷史價格查詢僅找到當期比價或混有G-SR、G-SR II及SR-SE的結果，LBJ原頁遇安全檢查，未核得具日期同G-SR III可信新品低點。未以目前1150元或其他版本較低價代替史低。"
+      "converted": 990,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1285364702&cgp=990",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜PChome 24h 購物 ZOWIE G-SR III 470 × 390 mm 電競滑鼠墊",
+      "evidenceSnippet": "PChome 24h 購物 ZOWIE G-SR III 470 × 390 mm 電競滑鼠墊（品號 DCAN33-A900I3E1S）。LBJ 價格歷史顯示，2026-09-01 的最低價為 NT$990。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "此 PChome 品號規格表列 470 × 390 mm，排除 G-SR II、G-SR-SE 及其他尺寸。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2635,19 +2635,19 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 1090,
-      "converted": 1090,
+      "amount": 1150,
+      "converted": 1150,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同G-SR-SE Rouge II公開價NT$1,090，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營 G-SR-SE Rouge II 單件 NT$1,150。深紅色 Rouge II，賣場列 ZC05。未扣個人券、點數及信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊，無到府安裝；需確認桌面空間、滑鼠感測器及鼠腳相容性。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCAN33A900I3E5M/000001_1776047902.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900I3E5M",
-    "buyLabel": "PChome 24h購物",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/ZOWIE-G-SR-SE-Rouge-II-%E9%9B%BB%E7%AB%B6%E6%BB%91%E9%BC%A0%E5%A2%8A-ZC05-12234816.html",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "類型：平衡型布面滑鼠墊；G-SR-SE Rouge II L",
       "表面材質：ComfortGlide 抗潮布面彩色印刷",
@@ -2710,7 +2710,7 @@
     },
     "score": 89,
     "voltage": "非電器，不需供電；被動式滑鼠墊",
-    "warranty": "台灣PChome新品通路；原頁列七日新品故障換貨，未確認更長專屬保固，正常耗損與清潔損傷條件需購前確認。",
+    "warranty": "Yahoo 台灣自營賣場列七日新品瑕疵保障。正常耗損、清潔損傷與後續保固請先向通路確認。",
     "tags": [
       "電競推薦",
       "平衡取向",

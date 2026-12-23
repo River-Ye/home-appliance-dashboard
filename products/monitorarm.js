@@ -1119,37 +1119,37 @@
     "name": "LX Pro 桌上型單螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 6800,
-      "converted": 6800,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 4750,
+      "converted": 4750,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 6,800，購前請先確認供貨與實際金額。"
+      "note": "PChome 24h LX Pro 經典銀單臂，單件滿 2,000 元下單再折 240 元，折後 NT$4,750，優惠至 2026-12-28。未扣會員券或回饋。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DGBJPWA900IO3XY/000001_1745568644.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15317771",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "image": "https://img.pchome.com.tw/cs/items/DCAGUSA900K7CD8/000001_1789035732.png",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DCAGUS-A900K7CD8",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
-      "單螢幕支架",
-      "LX 系列升級款",
-      "標示 10 年保固",
-      "適合一般 24-34 吋工作螢幕",
-      "大於 34 吋或超寬重螢幕請改看 HX/高承重款"
+      "桌上型單螢幕支架，經典銀 45-682-026",
+      "支援尺寸：34 吋以內，不建議 49／57 吋超寬螢幕",
+      "承重：原廠系列與賣場詳情列 1.8–10 kg，賣場篩選欄另列 7.1–9 kg，購前請確認適用範圍",
+      "VESA：75×75／100×100 mm",
+      "夾桌安裝，穿桌需另購線孔套件"
     ],
     "description": "Ergotron LX Pro 主打高品質調整手感與長保固，比起撐 49/57 吋，它更適合一般工作螢幕與高階桌面配置。",
     "pros": [
       "Ergotron 支架口碑強",
       "調整手感與耐用度通常較好",
-      "保固資訊較完整"
+      "可搭配另售線孔套件穿桌固定"
     ],
     "cons": [
       "價格高",
       "不是 49/57 吋超寬大螢幕的優先選項"
     ],
     "bestFor": "重視支架手感、耐用度與保固的 24-34 吋工作螢幕使用者。",
-    "recommendation": "品質型推薦：一般螢幕選它很安心；若是 49/57 吋超寬螢幕，請改看 20kg 以上款。",
+    "recommendation": "一般工作螢幕可先核對不含腳架重量、VESA 孔距、桌板厚度及夾桌空間。穿桌需另購套件。49／57 吋超寬螢幕請另選明確支援的重型支架，並由兩人安裝。",
     "score": 83,
     "voltage": "無需用電；台灣通路",
-    "warranty": "依 PChome/供應商頁面；安裝前確認桌板厚度與 VESA 規格",
+    "warranty": "Ergotron LX Pro 系列規格表列 10 年保固。經典銀 45-682-026 的台灣保固期限與送修方式請向供應商確認。",
     "tags": [
       "懸臂支架",
       "Ergotron",
@@ -1220,15 +1220,15 @@
     "name": "17-32 吋 8KG 氣壓式舒適螢幕懸臂支架",
     "price": {
       "currency": "TWD",
-      "amount": 1890,
-      "converted": 1890,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 1791,
+      "converted": 1791,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,890，購前請先確認供貨與實際金額。"
+      "note": "PChome 24h JTSA101 17–32 吋、8 kg 版本，單件滿 1,212 元享九折，折後 NT$1,791，優惠至 2026-12-31。未扣會員券或回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAX3NA900HNTHZ/000001_1724123200.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13335412",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DCAX3N-A900HNTHZ",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "支援 17-32 吋",
       "承重 8kg",
@@ -1830,16 +1830,16 @@
       "amount": 4288,
       "converted": 4288,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 4,288，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h EGTC743Q 單件 NT$4,288。穿夾兩用三螢幕版本，不含安裝。未扣點數、個人券或刷卡回饋。"
     },
     "installation": {
-      "status": "not_stated",
-      "note": "官方未承諾含到府安裝，需自行夾桌或穿桌組裝；桌板厚8–65mm，穿桌須評估孔位、桌板結構、施工及追加費用。"
+      "status": "excluded",
+      "note": "此刊登不含安裝服務，需自行夾桌或穿桌組裝。桌板厚度須為 8–65 mm，穿桌前請確認孔位、桌板結構與施工費用。"
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjE0MzA4L3Byb2R1Y3RzLzMwNTYwODYxLzE3MTE2MDQyNDJfYTFjYzRkOTNlZDJkMmE5NmFmYzUuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=7ad1b76435f8ee0c",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=8806558",
-    "buyLabel": "momo購物網（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPADYK-A900B0UWS",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "類型：被動式三螢幕桌上支架；快拆、穿桌／夾桌兩用",
       "支援尺寸：每台24吋以內，共3台；不建議34吋以上寬螢幕或49／57吋超寬螢幕",
@@ -1921,14 +1921,15 @@
     "name": "17-35吋 10KG 氣壓懸臂式螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 850,
-      "converted": 850,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 850，購前請先確認供貨與實際金額。"
+      "amount": 1130,
+      "converted": 1130,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h ZENO M10 10-347-02 承重 10 kg，單件滿 600 元下單再折 60 元，折後 NT$1,130，優惠至 2026-12-28。未扣會員券或回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBAKFA900HAFJO/000001_1709791102.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0005046/goodsDetail/TP00050460002358",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DCBAKF-A900GQUVB",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "17-35吋",
       "承重 10kg",
@@ -2055,17 +2056,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 764,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ IRIS OHYAMA DA-4550: 蝦皮商城 - IRIS OHYAMA 台灣愛麗思歐雅瑪 IRIS OHYAMA 桌上型17-32吋可旋轉獨臂夾式螢幕支架 DA-4550 (8公斤承重) 非採用通路或含排除條件；LBJ IRIS OHYAMA DA-4550: 樂天市場 - 玉山最低比價網 玉山最低比價網 [COSCO代購6] D135869 IRIS OHYAMA 獨臂螢幕支架夾式 DA-4550 型號/規格不相符；LBJ IRIS OHYAMA DA-4550: Costco好市多 【Costco好市多】IRIS OHYAMA 獨臂螢幕支架夾式 DA-4550 IRIS OHYAMA Monitor Arm Clamp-Type DA-4550 型號/規格不相符。"
+      "converted": 764,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1284572646&cgp=899",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 IRIS OHYAMA DA-4550 夾式獨臂螢幕支架",
+      "evidenceSnippet": "momo 購物網 IRIS OHYAMA DA-4550 夾式獨臂螢幕支架（品號 15476175）。LBJ 價格歷史顯示，2026-10-24 的最低價為 NT$764。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "限 8 公斤可旋轉夾式獨臂版，不採雙臂型或單售配件。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2159,14 +2160,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11936,
+      "converted": 11940,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-21 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-23 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2557,17 +2558,17 @@
     "recommendation": "入門單臂補充：15kg級與官方一年保固有比較價值；安裝前核對VESA、螢幕不含腳架實重及桌板厚度。曲面預留3kg，較大型螢幕最好兩人操作；不作49/57吋推薦。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1359,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-04",
-      "note": "本輪人工查看Raymii官方exact型號1599現價、PChome DCBBC5-A900HCX9R、FindPrice exact-model比價與BigGo查詢。FindPrice列1699為比價現價而非可重現歷史最低點；BigGo本輪無法開啟。HALO-MAX-1M1499及HALO-NEO-RGB皆不同型號，排除；不以1599現價或舊搜尋快取推定史低。"
+      "converted": 1359,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1221739017&cgp=1599",
+      "sourceTitle": "LBJ 比價撿便宜價格歷史｜PChome 24h 購物 Raymii HALO-NEO-1M 鋁合金氣壓式螢幕支架",
+      "evidenceSnippet": "PChome 24h 購物 Raymii HALO-NEO-1M 鋁合金氣壓式螢幕支架（品號 DCBBC5-A900HCX9R）。LBJ 價格歷史顯示，2026-12-02 的最低價為 NT$1,359。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-23",
+      "note": "限 1M 單臂款，排除雙臂與相近型號。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

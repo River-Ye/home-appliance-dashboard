@@ -17,11 +17,11 @@
     "name": "16 公升高效型變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 15488,
-      "converted": 15488,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "amount": 15840,
+      "converted": 15840,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同F-YV32NN公開價NT$15,488，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
+      "note": "2026-12-23 PChome 同F-YV32NN公開價NT$15,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J0L88/000001_1776323540.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
@@ -505,10 +505,10 @@
     "name": "16 公升變頻高效型除濕機磁石黑",
     "price": {
       "currency": "TWD",
-      "amount": 15606,
-      "converted": 15606,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Yahoo購物中心同F-YV32NXK公開價NT$15,606，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
+      "amount": 17640,
+      "converted": 17640,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 Yahoo購物中心同F-YV32NXK公開價NT$17,640，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900IKOCC/000001_1744795213.jpg",
@@ -603,10 +603,10 @@
     "name": "16 公升變頻高效型清淨除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 18165,
-      "converted": 18165,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-12 Yahoo購物中心同F-YV32MH公開價NT$18,165，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
+      "amount": 20647,
+      "converted": 20647,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 Yahoo購物中心同F-YV32MH公開價NT$20,647，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900GTPHC/000001_1699597155.jpg",
@@ -701,10 +701,10 @@
     "name": "8 公升清淨除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 10583,
-      "converted": 10583,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 Yahoo購物中心同F-Y16FH公開價NT$10,583，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
+      "amount": 11892,
+      "converted": 11892,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 Yahoo購物中心同F-Y16FH公開價NT$11,892，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0FA900B1HPU/000001_1782813379.jpg",
@@ -799,11 +799,11 @@
     "name": "9 公升除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 8615,
-      "converted": 8615,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "amount": 8811,
+      "converted": 8811,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同F-Y18PN公開價NT$8,615，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
+      "note": "2026-12-23 PChome 同F-Y18PN公開價NT$8,811，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ00A900JB38A/000001_1776329911.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
@@ -1583,11 +1583,11 @@
     "name": "6L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 5447,
-      "converted": 5447,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "amount": 5571,
+      "converted": 5571,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同F-Y12PS公開價NT$5,447，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
+      "note": "2026-12-23 PChome 同F-Y12PS公開價NT$5,571，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J9FH9/000001_1776325410.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J9FH9",
@@ -2888,11 +2888,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 10208,
-      "converted": 10208,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "amount": 10440,
+      "converted": 10440,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同F-YV20QBH公開價NT$10,208，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
+      "note": "2026-12-23 PChome 同F-YV20QBH公開價NT$10,440，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -3638,17 +3638,17 @@
   "buyLabel": "3M 台灣官方旗艦店｜18L Plus",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 13410,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-12-15",
-    "note": "price-compass 近 65 天僅追蹤 3M 旗艦店，最低 18,990 元，高於 Yahoo 現價。飛比列出當期商品和替換濾網，未查得可驗證日期、版本與供貨的跨通路低點。"
+    "converted": 13410,
+    "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1254528750&cgp=15900",
+    "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 3M FD-Y180L Plus 18 公升雙效空氣清淨除濕機",
+    "evidenceSnippet": "momo 購物網 3M FD-Y180L Plus 18 公升雙效空氣清淨除濕機（品號 8509707）。LBJ 價格歷史顯示，2026-11-02 的最低價為 NT$13,410。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-23",
+    "note": "限 Plus 版完整單機，排除替換濾網及需另行申請的退稅。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -4222,7 +4222,7 @@
   ],
   "releaseDate": "找不到",
   "voltage": "台灣 110V／60Hz，27°C、相對濕度 60% 時除濕耗電功率 380W。",
-  "warranty": "台灣三菱電機與 PChome 均列三年保固，實際範圍依原廠保證書。",
+  "warranty": "台灣三菱電機及 Yahoo 自營賣場列三年保固，實際範圍依原廠保證書。",
   "installation": {
     "status": "not_stated",
     "note": "賣場提供宅配，未列安裝服務。請預留取水箱與通風空間，連續排水用管線與施工費用另向通路確認。"
@@ -4233,12 +4233,12 @@
     "amount": 27965,
     "converted": 27965,
     "basis": "retailer_current",
-    "confidence": "2026-12-19 核對 PChome 商品原頁、同型號商品編號與庫存",
-    "note": "PChome 台灣新品單機公開價，由廠商出貨。未扣除退稅、登記贈品、個人優惠與刷卡回饋。"
+    "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+    "note": "Yahoo 購物中心自營 MJ-EV280KX-TW 單件 NT$27,965。不含退稅或贈品折價。單件 85 折至 2027-01-01T00:00:59+08:00。未扣個人券、點數及信用卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMBQ02A900JSZLH/000001_1773199421.jpg",
-  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ02-A900JSZLH",
-  "buyLabel": "PChome 24h購物",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/MITSUBISHI%E4%B8%89%E8%8F%B1-%E6%97%A5%E8%A3%BD28-0L-%E5%A4%A7%E5%AE%B9%E9%87%8F%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-MJ-EV280KX-TW-12013979.html",
+  "buyLabel": "Yahoo 購物中心（自營）",
   "historicalLow": {
     "status": "found",
     "amount": 25464,
@@ -4932,6 +4932,131 @@
     "basis": "retailer_current",
     "confidence": "2026-12-21 核對東森購物網商品頁、型號、公開優惠價與供貨",
     "note": "東森購物網單機公開優惠價，不扣除另領折價券、退稅、登記贈品、點數或刷卡回饋。"
+  }
+},
+{
+  "id": "dh-mitsubishi-ev220",
+  "brand": "Mitsubishi Electric",
+  "category": "dehumidifier",
+  "model": "MJ-EV220KX-TW",
+  "name": "22.5 公升變頻除濕機（四重防護濾網）",
+  "rank": 49,
+  "budget": "premium",
+  "score": 86,
+  "releaseDate": "找不到",
+  "voltage": "台灣 110V／60Hz，27°C、相對濕度 60% 時除濕功率 263W。",
+  "warranty": "台灣 PChome 商品頁列三年保固，維修範圍依台灣三菱電機保證書。",
+  "installation": {
+    "status": "not_stated",
+    "note": "廠商宅配，未明列安裝服務。長時間使用前請確認連續排水的管路、落差和施工費。"
+  },
+  "specs": [
+    "除濕能力：每日 22.5 公升（27°C、相對濕度 60%），原廠建議 14 至 28 坪",
+    "除濕能效一級，能源因數值 3.56 L/kWh，五段熱交換器及變頻壓縮機",
+    "除濕運轉音：強檔 46 dB、靜音 34 dB",
+    "水箱約 5.5 公升，可連續排水，具衣物乾燥及 1 至 12 小時定時",
+    "尺寸：寬 42.4 x 深 32 x 高 67.5 cm",
+    "重量：23.1 kg",
+    "空氣清淨：四重防護濾網，CASR 0.54 m³/min，建議清淨面積 1.1 坪，清淨能效五級"
+  ],
+  "description": "這款與 MJ-EHV220KX-TW 同為每日 22.5 公升，主要差異在空氣清淨。EV 款用四重防護濾網，原廠建議的清淨面積約 1.1 坪。EHV 款有 HEPA 和活性碳，建議清淨面積約 6 坪。",
+  "pros": [
+    "能源署 115 年新基準列除濕能效一級",
+    "水箱附提把，也能接管連續排水，適合固定位置乾衣"
+  ],
+  "cons": [
+    "清淨範圍遠小於除濕範圍，客餐廳仍要另估清淨需求",
+    "機身重 23.1 公斤，底部滑輪適合平地移動，跨樓層搬運較費力"
+  ],
+  "bestFor": "已有獨立清淨機，想在客餐廳或室內曬衣區長時間除濕的家庭。",
+  "recommendation": "先量好排水口位置和水箱拉出空間。若要靠同一台機器處理空氣品質，請另看清淨面積和濾材，避免把除濕坪數當成清淨坪數。",
+  "tags": [
+    "22.5L",
+    "變頻",
+    "日本製",
+    "四重防護濾網",
+    "連續排水"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 23715,
+    "converted": 23715,
+    "basis": "retailer_current",
+    "confidence": "2026-12-23 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 台灣單機公開價，廠商出貨。未扣除貨物稅退稅、點數、個人優惠券或刷卡回饋。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ02A900JSZKM/000001_1773199017.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ02-A900JSZKM",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 22074,
+    "currency": "TWD",
+    "converted": 22074,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ02-A900JSZKM",
+    "sourceTitle": "Lowcast｜PChome DMBQ02-A900JSZKM 三菱電機 MJ-EV220KX-TW 22.5 公升",
+    "evidenceSnippet": "同一台灣新品刊登 73 天的價格紀錄中，2026 年 11 月 5 至 12 日為 22,074 元，11 月 14 至 16 日為 23,990 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-23",
+    "note": "採相同四重防護濾網機種的單機歷史價格，未折抵貨物稅、個人折價券、點數或刷卡回饋。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-23",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"MJ-EV220KX-TW\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22MJ-EV220KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"MJ-EV220KX-TW\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22MJ-EV220KX-TW%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"MJ-EV220KX-TW\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV220KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
   }
 }
 ]);

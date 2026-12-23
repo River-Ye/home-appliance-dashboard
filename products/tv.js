@@ -122,11 +122,11 @@
     "name": "65 型 S90F OLED 4K 智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 46900,
-      "converted": 46900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 44900,
+      "converted": 44900,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同QA65S90FAEXZW公開價NT$46,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-23 PChome 同QA65S90FAEXZW公開價NT$44,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADEW1900K4WRT/000001_1782056882.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADEW-A900IUE7F",
@@ -543,13 +543,13 @@
       "currency": "TWD",
       "amount": 103900,
       "converted": 103900,
-      "confidence": "2026-12-08 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-08 PChome 同QA65S95HAXXZW公開價NT$103,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome 24h QA65S95HAXXZW 單件 NT$103,900。含桌上型基本安裝（拆箱、定位及裝機），壁掛、偏遠運費及特殊搬運另確認。未扣點數、個人券或刷卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPADO2A900K6OWZ/000001_1783614430.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K6OWZ",
-    "buyLabel": "PChome",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPADEW-A900K2WFS",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "尺寸：不含底座 寬 150.95 x 深 2.64 x 高 89.49 cm；含底座 寬 150.95 x 深 25.68 x 高 93.37 cm",
       "重量：不含底座 20.9 kg；含底座 21.3 kg",
@@ -572,7 +572,7 @@
     "recommendation": "S95H 是 Samsung 2026 OLED 旗艦，抗反光、165Hz 與高功率音響都有實質升級，值得和 C6、BRAVIA 9 II 同列新機比較。",
     "score": 92,
     "voltage": "AC 100-240V / 50-60Hz",
-    "warranty": "台灣公司貨；期限依 Samsung 台灣原廠條款",
+    "warranty": "PChome 台灣賣場列 2 年保固，範圍依三星台灣保證書。",
     "tags": [
       "OLED",
       "165Hz",
@@ -630,6 +630,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含桌上型基本安裝（拆箱、定位及裝機），壁掛、偏遠運費及特殊搬運另確認。"
     }
   },
   {
@@ -1874,15 +1878,15 @@
     "name": "REGZA 65型 4K QLED Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 16919,
-      "converted": 16919,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同65M450NT公開價NT$16,919，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "amount": 17999,
+      "converted": 17999,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心自營 65M450NT 單件 NT$17,999。不含安裝。未扣個人券、點數及信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADBHA900HWJZ7/000001_1780076528.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPADZM-A900KNWEJ",
-    "buyLabel": "PChome 24h 購物",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E5%90%AB%E6%A8%99%E6%BA%96%E5%AE%89%E8%A3%9D-TOSHIBA%E6%9D%B1%E8%8A%9D65%E5%90%8B4K-QLED%E9%80%A3%E7%B6%B2%E6%99%BA%E6%85%A7%E9%A1%AF%E7%A4%BA%E5%99%A865M450NT-11586028.html",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "尺寸：不含底座 寬 145.3 x 深 7.6 x 高 83.8 cm；含底座 寬 145.3 x 深 31.8 x 高 89.3 cm",
       "重量：不含底座 15.7 kg；含底座 15.9 kg",
@@ -1965,7 +1969,7 @@
     },
     "installation": {
       "status": "excluded",
-      "note": "原頁標示含運、不含安裝。"
+      "note": "此刊登不含安裝，壁掛、運送樓層及其他服務請先確認。"
     }
   },
   {
@@ -1981,8 +1985,8 @@
       "currency": "TWD",
       "amount": 14391,
       "converted": 14391,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同CQ-65QX250公開價NT$14,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-22T08:59:59+08:00。",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-23 PChome 同CQ-65QX250公開價NT$14,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
@@ -2603,13 +2607,13 @@
       "currency": "TWD",
       "amount": 99900,
       "converted": 99900,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-01 人工逐筆核對PChome原產品API：SAMSUNG 三星 MRA65R95HAXXZW Micro RGB 4K Vision AI 智慧顯示器；Price.Low=99900元，Qty=2，商品ID相符；不是會員券、點數或信用卡回饋。實際配送／安裝由通路確認。"
+      "note": "myfone MRA65R95HAXXZW 網路限定價 NT$99,900，含標準安裝及舊機回收。未扣結帳優惠或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K3VO9/000001_1783567837.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K3VO9",
-    "buyLabel": "PChome",
+    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203768555",
+    "buyLabel": "myfone 網路門市",
     "specs": [
       "尺寸：不含底座 寬 143.71 x 深 2.96 x 高 82.6 cm；含底座 寬 143.71 x 深 30.2 x 高 89 cm",
       "重量：不含底座 22.4 kg；含底座 23.8 kg",
@@ -2692,6 +2696,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含標準安裝與舊機回收，壁掛施工、特殊搬運及偏遠地區服務另確認。"
     }
   },
   {
@@ -3555,17 +3563,17 @@
       "currency": "TWD",
       "amount": 38900,
       "converted": 38900,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同QA65QN80HAXXZW公開價NT$38,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome 24h QA65QN80HAXXZW 單件 NT$38,900。含桌上型基本安裝（拆箱、定位及裝機），壁掛、偏遠運費及特殊搬運另確認。未扣點數、個人券或刷卡回饋。"
     },
     "installation": {
       "status": "included_basic",
-      "note": "PChome exact-model 頁明示含基本安裝與舊機回收；壁掛架、特殊牆面、偏遠地區、樓層搬運或吊車等追加施工未由頁面完整說明，應於下單前確認。"
+      "note": "含桌上型基本安裝（拆箱、定位及裝機），壁掛、偏遠運費及特殊搬運另確認。"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/qa65qn80haxxzw/gallery/tw-qled-tv-qa65qn80haxxzw-----neo-qled-qn--h--k-samsung-vision-ai--------------titanium-black-552632420?$1164_776_PNG$",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900K4NKW",
-    "buyLabel": "PChome exact-model 新品含基本安裝",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPADEW-A900K2UMH",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "65 吋 Neo QLED Mini LED；4K 解析度、最高 144Hz",
       "HDMI 4 組皆支援 4K 144Hz；含 eARC、USB-A 2 組",

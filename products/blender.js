@@ -404,8 +404,8 @@
     "price": {
       "currency": "USD",
       "amount": 99.99,
-      "converted": 3311,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-21 匯率換算",
+      "converted": 3310,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Ninja BN701 同規格原購買頁公開價 USD 99.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -442,14 +442,14 @@
       "status": "found",
       "amount": 79.99,
       "currency": "USD",
-      "converted": 2649,
+      "converted": 2648,
       "sourceUrl": "https://deal.ai/p/ninja-bn701-professional-plus-blender-6aef3cebb87d9ffb97235f94",
       "sourceTitle": "Deal.ai – Ninja BN701 Professional Plus Blender price history (Abt Electronics)",
       "evidenceSnippet": "Deal.ai 的 BN701 72 oz 逐店紀錄於 2026-11-15 20:34 UTC 擷取 Abt Electronics 新品有貨 US$79.99。Abt 美國原商品頁同型 BN701、UPC 622356561884，11/18 仍為公開售價 US$79.99（原廠即時折讓至 11/21）。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-21 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-23 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -1182,21 +1182,22 @@
     "name": "Total Blender 數位三匹馬力生機調理機",
     "price": {
       "currency": "TWD",
-      "amount": 17900,
-      "converted": 17900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,900，購前請先確認供貨與實際金額。"
+      "amount": 21800,
+      "converted": 21800,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h Total Blender 單件 NT$21,800。台灣公司貨，三匹馬力、五角容杯。規格欄另列 ES3 EZ 600Black，購前請核對機身標籤。未折算贈品。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYBBA900K3CZM/000001_1780982111.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0002925/goodsDetail/TP00029250000703",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAYBB-A900K3CZM",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "3 匹馬力",
       "數位控制",
       "台灣公司貨",
       "全食物調理"
     ],
-    "description": "Blendtec Total Blender 是破壁機類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "Blendtec Total Blender 採三匹馬力馬達，提供 10 段速度與 6 種預設模式，搭配五角容杯。",
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -1209,7 +1210,7 @@
     "recommendation": "同類推薦：補入 Vitamix、Blendtec 與加熱破壁機，方便比較馬力、容量與保固。",
     "score": 80,
     "voltage": "110V 台灣通路",
-    "warranty": "momo 頁面標示台灣公司貨 2 年保固",
+    "warranty": "台灣公司貨，PChome 列供應商保固，主機 2 年或使用 3,000 次，容杯 3 年。送修條件依供應商保證書。",
     "tags": [
       "Blendtec",
       "公司貨",
@@ -1280,21 +1281,22 @@
     "name": "1.2L 高速調理果汁機",
     "price": {
       "currency": "TWD",
-      "amount": 1099,
-      "converted": 1099,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 1,099，購前請先確認供貨與實際金額。"
+      "amount": 1290,
+      "converted": 1290,
+      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "note": "PChome 24h L19N-Y1W 單件 NT$1,290。1.2L 高速調理果汁機，110V／60Hz。未扣點數、個人券或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY7KA900JXOTJ/000001_1779933584.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/product/14949449",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAYGB-A900J3NK9",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "1.2L",
       "高速調理",
       "果汁/冰沙",
       "入門價位"
     ],
-    "description": "Joyoung L19N-Y1W 是 1.2L 入門高速調理果汁機，2026-07-30 改用 momo exact-model 現貨頁。",
+    "description": "九陽 L19N-Y1W 使用 1.2 公升 Tritan 杯，刀座可拆洗，適合日常打果汁。",
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -1307,7 +1309,7 @@
     "recommendation": "同類推薦：補入 Vitamix、Blendtec 與加熱破壁機，方便比較馬力、容量與保固。",
     "score": 79,
     "voltage": "110V 台灣通路",
-    "warranty": "momo 標示 1 年保固",
+    "warranty": "PChome 此刊登列原廠保固 1 年，細項依台灣保證書。",
     "tags": [
       "Joyoung",
       "低價",
@@ -1476,13 +1478,13 @@
       "currency": "TWD",
       "amount": 9480,
       "converted": 9480,
-      "confidence": "2026-11-19 核對原商品主區及同一商品公開價和供貨條件",
+      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "PChome DMAY01-A900GFJCO 原商品主區公開價 NT$9,480，購買按鈕可用，API Qty 9。會員券、點數與卡回饋未計入。"
+      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY01A900GFJCO/000001_1780310319.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY01-A900GFJCO",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "免清洗",
       "破壁豆漿",
