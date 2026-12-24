@@ -56,7 +56,7 @@ function jsonLdStringify(value) {
 function safeHttpUrl(value) {
   try {
     const parsed = new URL(value);
-    return ["http:", "https:"].includes(parsed.protocol) ? parsed.href : "";
+    return parsed.protocol === "https:" && !parsed.username && !parsed.password ? parsed.href : "";
   } catch (_error) {
     return "";
   }
@@ -265,6 +265,10 @@ function categoryStructuredData(category, products, meta, description) {
 
 function productMarkup(product, index) {
   const buyUrl = safeHttpUrl(product.buyUrl);
+  const historyUrl = product.historicalLow?.status === "found" ? safeHttpUrl(product.historicalLow.sourceUrl) : "";
+  const historyLink = historyUrl
+    ? ` <a class="editorial-history-link" href="${escapeHtml(historyUrl)}" target="_blank" rel="noopener noreferrer nofollow">查看史低來源</a>（查核日 ${escapeHtml(product.historicalLow.checkedAt)}${historyUrl === buyUrl ? "，商品頁價格可能已變動" : ""}）`
+    : "";
   const officialSuggested = product.price?.basis === "official_suggested";
   const retailerCurrent = product.price?.basis === "retailer_current";
   const priceHeading = officialSuggested
@@ -328,7 +332,7 @@ function productMarkup(product, index) {
               <div><h4>重點規格</h4><ul>${specs}</ul></div>
             </div>
             <div class="editorial-research-notes">
-              <p><strong>歷史最低價</strong>${escapeHtml(historicalLowText(product).replace(/^歷史最低價：/, ""))}</p>
+              <p><strong>歷史最低價</strong>${escapeHtml(historicalLowText(product).replace(/^歷史最低價：/, ""))}${historyLink}</p>
               <p><strong>負評／災情查核</strong>${escapeHtml(issueResearchText(product))}</p>
             </div>
             <div class="editorial-actions">
@@ -339,7 +343,19 @@ function productMarkup(product, index) {
         </article>`;
 }
 
+function catalogSpecs(product) {
+  // Older records mix retailer promotions and purchase filters into the specs.
+  const specs = [...new Set(product.specs)].filter((item) => !/可信通路|^排除|贈|送好禮|送安裝|◆送|^【/.test(item));
+  const visible = [product.brand, product.model, product.name, product.description];
+  const details = specs.filter((item) => (
+    !visible.some((text) => text.includes(item))
+    && !/依商品頁|：(?:查不到|未標示)|^(?:洗衣機|洗烘衣機|冰箱|烘衣機)：/.test(item)
+  ));
+  return details.length >= 2 ? details.slice(0, 3) : [...new Set([...details, ...specs])].slice(0, 2);
+}
+
 function catalogProductMarkup(product, index) {
+  const specs = catalogSpecs(product).map((item) => `<li>${escapeHtml(item)}</li>`).join("");
   const priceBasis = product.price?.basis === "official_suggested"
     ? "官方建議售價"
     : product.price?.basis === "retailer_current"
@@ -352,8 +368,9 @@ function catalogProductMarkup(product, index) {
               <li id="${escapeHtml(catalogProductAnchor(product.id))}" class="editorial-catalog-item">
                 <span class="editorial-catalog-rank" aria-label="第 ${index + 1} 名">${String(index + 1).padStart(2, "0")}</span>
                 <div class="editorial-catalog-body">
-                  <h3><span translate="no">${escapeHtml(`${product.brand} ${product.model}`)}</span></h3>
+                  <h3><span translate="no">${escapeHtml(`${product.brand} ${product.model}`)}</span>${product.topPick ? ' <small class="editorial-pick-badge">綜合推薦</small>' : ""}</h3>
                   <p class="editorial-catalog-name">${escapeHtml(product.name)}</p>
+                  <ul class="editorial-catalog-specs" aria-label="商品重點">${specs}</ul>
                   <p class="editorial-catalog-meta"><strong>${escapeHtml(formatTwd(product.price.converted))}</strong><span>${escapeHtml(priceDetail)}</span><span>上市／發售 ${escapeHtml(product.releaseDate)}</span></p>${product.price.note ? `
                   <p class="editorial-catalog-description">${escapeHtml(product.price.note)}</p>` : ""}
                   <p class="editorial-catalog-description">${escapeHtml(product.description)}</p>
@@ -366,10 +383,13 @@ function renderCategoryPage(category, categoryProducts, guide, meta, categories)
     .sort((left, right) => left.rank - right.rank || left.id.localeCompare(right.id));
   const topFive = rankedProducts.slice(0, 5);
   if (topFive.length !== 5) throw new Error(`${category.id} does not have five products for its shortlist`);
+  const pick = rankedProducts.find((product) => product.topPick);
+  if (!pick) throw new Error(`${category.id} has no overall recommendation`);
+  const pickName = `${pick.brand} ${pick.model}`;
   const year = meta.dataDate.slice(0, 4);
   const url = categoryUrl(category.id);
   const title = categoryPageHeading(year, category.label);
-  const description = `${year} ${category.label}推薦比較，整理 ${categoryProducts.length} 筆可信新品的價格、規格、優缺點、歷史最低價與負評查核，並提供台灣選購重點與常見問題。`;
+  const description = `${guide.intro.split("。")[0]}。比較 ${categoryProducts.length} 款${category.label}的規格與參考價，看看綜合推薦 ${pickName} 適合哪些人。`;
   const structuredData = categoryStructuredData(category, rankedProducts, meta, description);
   const criteria = guide.criteria.map((item, index) => `
           <article>
@@ -458,7 +478,7 @@ ${jsonLdStringify(structuredData).split("\n").map((line) => `      ${line}`).joi
       <section class="editorial-section" aria-labelledby="shortlistHeading">
         <div class="editorial-section-heading">
           <div><p class="editorial-kicker">Quick answer</p><h2 id="shortlistHeading">先看結論：前 5 名推薦摘要</h2></div>
-          <p>依工作台既有推薦排序呈現，不另行重算名次；價格基準會逐款標示為通路報價、官方建議售價或未標示，庫存請以來源頁為準。</p>
+          <p>綜合推薦 <a class="editorial-pick-link" href="#${escapeHtml(catalogProductAnchor(pick.id))}" translate="no">${escapeHtml(pickName)}</a>（清單第 ${rankedProducts.indexOf(pick) + 1} 名）<br>${escapeHtml(pick.bestFor)}</p>
         </div>
         <div class="editorial-product-list">${topFive.map(productMarkup).join("")}
         </div>
@@ -466,7 +486,7 @@ ${jsonLdStringify(structuredData).split("\n").map((line) => `      ${line}`).joi
       <section class="editorial-section editorial-catalog" aria-labelledby="catalogHeading">
         <div class="editorial-section-heading">
           <div><p class="editorial-kicker">Full model index</p><h2 id="catalogHeading">完整型號索引：${rankedProducts.length} 款 ${escapeHtml(category.label)}</h2></div>
-          <p>所有品牌與型號都直接寫在本頁初始 HTML，不需執行 JavaScript；價格、規格與保固仍以來源頁為準。</p>
+          <p>依型號比較主要規格、參考價與上市時間，不需執行 JavaScript。價格、庫存與保固請以來源頁為準。</p>
         </div>
         <ol class="editorial-catalog-list">${rankedProducts.map(catalogProductMarkup).join("")}
         </ol>
@@ -602,7 +622,8 @@ ${[...groups].map(([group, groupCategories]) => `  <section class="category-guid
     <ul>
 ${groupCategories.map((category) => {
     const count = products.filter((product) => product.category === category.id).length;
-    return `      <li><a href="./categories/${escapeHtml(category.id)}/"><span>${escapeHtml(category.label)} 推薦與選購指南</span><small>${count} 筆</small></a></li>`;
+    const criteria = CATEGORY_GUIDES[category.id].criteria.map(({ title }) => title).join("、");
+    return `      <li><a href="./categories/${escapeHtml(category.id)}/"><span>${escapeHtml(category.label)} 選購指南</span><small>${count} 款</small></a><p>${escapeHtml(criteria)}</p></li>`;
   }).join("\n")}
     </ul>
   </section>`).join("\n")}
@@ -650,6 +671,7 @@ function renderHomepageAiDisclosure() {
   return `<div class="ai-disclosure">
   <span class="ai-disclosure-badge">AI 協作製作</span>
   <span>${escapeHtml(AI_DISCLOSURE)}</span>
+  <a href="#categoryGuides">分類選購指南</a>
   <a href="#researchMethod">查核方法與資料限制</a>
   <a href="${escapeHtml(REPO_URL)}" target="_blank" rel="noopener noreferrer">GitHub 原始碼</a>
 </div>`;

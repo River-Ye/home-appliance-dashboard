@@ -5,6 +5,7 @@ const { SITE_URL, GOOGLE_VERIFICATION_FILE, publicUrls } = require("./geo-config
 const { readDashboardProducts } = require("./read-dashboard-products");
 
 const contentTypes = {
+  ".css": ["text/css"],
   ".html": ["text/html"],
   ".js": ["application/javascript", "text/javascript"],
   ".txt": ["text/plain"],
@@ -31,10 +32,11 @@ async function main() {
     ...fs.readdirSync(path.join(__dirname, "../assets/js")).filter((file) => file.endsWith(".js")).map((file) => `assets/js/${file}`),
     ...categories.map(({ id }) => `products/${id}.js`),
   ];
+  const styles = ["assets/css/app.css", "assets/css/tokens.css", "assets/css/editorial.css"];
   let pending = [
     ...pages, `${SITE_URL}index.html`, `${SITE_URL}robots.txt`, `${SITE_URL}sitemap.xml`,
     `${SITE_URL}${GOOGLE_VERIFICATION_FILE}`,
-    ...scripts.map((file) => `${SITE_URL}${file}?v=${encodeURIComponent(meta.cacheVersion)}`),
+    ...[...scripts, ...styles].map((file) => `${SITE_URL}${file}?v=${encodeURIComponent(meta.cacheVersion)}`),
   ];
   // Retry only failed URLs across the 600-second Pages cache lifetime.
   for (const delay of [0, 5, 15, 30, 60, 120, 180, 210]) {
@@ -56,7 +58,7 @@ async function main() {
       }));
     }
     if (!failed.length) {
-      console.log(`Verified ${pages.length} canonical pages, index.html, robots.txt, sitemap.xml, Google verification file and ${scripts.length} scripts against checkout`);
+      console.log(`Verified ${pages.length} canonical pages, index.html, robots.txt, sitemap.xml, Google verification file, ${scripts.length} scripts and ${styles.length} stylesheets against checkout`);
       return;
     }
     pending = failed;

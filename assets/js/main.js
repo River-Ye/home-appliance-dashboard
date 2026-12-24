@@ -31,6 +31,10 @@
     combobox.syncControls(true);
     ui.render();
     ui.updateMobileDock();
+    if (location.hash === "#categoryGuides") {
+      filters.pauseLazyLoading();
+      document.getElementById("categoryGuides").scrollIntoView({ behavior: "instant" });
+    }
     window.addEventListener("hashchange", urlState.preserveCategoryAcrossAnchorNavigation);
 
     document.getElementById("searchInput").addEventListener("input", (event) => {
@@ -45,6 +49,8 @@
     document.getElementById("loadAllProducts").addEventListener("click", filters.loadAllProducts);
     document.getElementById("scrollTopButton").addEventListener("click", ui.scrollToPageTop);
     document.getElementById("scrollBottomButton").addEventListener("click", ui.scrollToPageBottom);
+    // Avoid inserting a new product batch above the directory during the jump.
+    document.querySelector('.ai-disclosure a[href="#categoryGuides"]').addEventListener("click", () => filters.pauseLazyLoading());
     document.getElementById("filterToggle").addEventListener("click", () => {
       ui.setMobileFiltersOpen(!state.mobileFiltersOpen);
     });

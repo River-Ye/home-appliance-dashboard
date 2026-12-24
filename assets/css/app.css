@@ -1754,7 +1754,8 @@ a:focus-visible {
   margin-top: 0;
 }
 
-.editorial-panel--method {
+.editorial-panel--method,
+.editorial-panel--guides {
   scroll-margin-top: 92px;
 }
 
@@ -1807,12 +1808,19 @@ a:focus-visible {
   gap: 10px;
   align-items: baseline;
   justify-content: space-between;
-  padding: 8px 0;
+  padding: 8px 0 2px;
   color: var(--primary-dark);
   font-size: 14px;
   font-weight: 750;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
+}
+
+.category-guide-group p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
 }
 
 .category-guide-group small {
@@ -2186,6 +2194,16 @@ a:focus-visible {
   font-size: 13px;
 }
 
+.editorial-history-link,
+.editorial-pick-link {
+  display: inline-block;
+  padding: 4px 0;
+  color: var(--primary-dark);
+  font-weight: 750;
+  overflow-wrap: anywhere;
+  text-underline-offset: 3px;
+}
+
 .editorial-actions {
   display: flex;
   flex-wrap: wrap;
@@ -2267,6 +2285,21 @@ a:focus-visible {
   scroll-margin-top: 24px;
 }
 
+.editorial-catalog-item:target {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.editorial-pick-badge {
+  display: inline-block;
+  padding: 3px 7px;
+  color: var(--primary-dark);
+  background: #bde9df;
+  border-radius: 6px;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
 .editorial-catalog-rank {
   color: var(--primary);
   font-size: 12px;
@@ -2297,6 +2330,19 @@ a:focus-visible {
 .editorial-catalog-name {
   color: var(--ink);
   font-weight: 750;
+}
+
+.editorial-catalog-specs {
+  display: grid;
+  gap: 4px;
+  margin: 12px 0 0;
+  padding-left: 1.2em;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.editorial-catalog-specs li::marker {
+  color: var(--teal);
 }
 
 .editorial-catalog-meta {

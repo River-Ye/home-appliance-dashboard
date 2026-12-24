@@ -265,9 +265,15 @@ function assertGuideAndEscapingContracts(categories, products, meta) {
   const note = "保留參考價 <來源待確認>";
   const categoryProducts = products.filter((product) => product.category === category.id);
   const first = categoryProducts[0];
-  const withNote = categoryProducts.map((product) => product.id === first.id ? { ...product, price: { ...product.price, note } } : product);
+  const unsafe = ["javascript:alert(1)", "https://user:pass@example.org/", "http://example.org/unsafe"];
+  const withNote = categoryProducts.map((product, index) => index < unsafe.length ? {
+    ...product,
+    price: product.id === first.id ? { ...product.price, note } : product.price,
+    historicalLow: { ...product.historicalLow, status: "found", sourceUrl: unsafe[index] },
+  } : product);
   const markup = renderCategoryPage(category, withNote, CATEGORY_GUIDES[category.id], meta, categories);
   assert(markup.split(escapeHtml(note)).length - 1 === 2, "both the shortlist and full model index must expose escaped price notes");
+  for (const url of unsafe) assert(!markup.includes(url), "an unsafe historical price source must not be published");
 }
 
 function assertGeoConfigContract(categories, products) {
@@ -354,15 +360,26 @@ function assertCategoryPageContracts(categories, products, meta) {
       .filter((product) => product.category === category.id)
       .sort((left, right) => left.rank - right.rank || left.id.localeCompare(right.id));
     const topFive = categoryProducts.slice(0, 5);
+    const pick = categoryProducts.find((product) => product.topPick);
+    const pickLinks = [...markup.matchAll(/<a class="editorial-pick-link"[^>]*>([\s\S]*?)<\/a>/g)];
+    assert(pick && pickLinks.length === 1, `${file} should link one catalog recommendation`);
+    const pickAnchor = `catalog-product-${pick.id.replace(/[^a-zA-Z0-9_-]/g, "-")}`;
+    const pickName = `${pick.brand} ${pick.model}`;
+    assert(attributeValue(pickLinks[0][0], "href") === `#${pickAnchor}`
+      && visibleText(pickLinks[0][1]) === pickName,
+      `${file} should feature the actual top pick ${pick.id} regardless of rank`);
     const expectedHeading = categoryPageHeading(meta.dataDate.slice(0, 4), category.label);
     const h1 = visibleText(markup.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/i)?.[0] || "");
     const hrefs = elements(markup, "a").map((tag) => attributeValueOf(tag, "href")).filter(Boolean);
 
     assert(title === expectedHeading, `${file} title should be ${expectedHeading}`);
-    assert(description && decodeEntities(description).includes(category.label), `${file} description should identify ${category.label}`);
+    for (const value of [category.label, `${categoryProducts.length} 款`, pickName, CATEGORY_GUIDES[category.id].intro.split("。")[0]]) {
+      assert(decodeEntities(description).includes(value), `${file} description should include ${value}`);
+    }
     assert(canonical === `${siteUrl}categories/${category.id}/`, `${file} canonical mismatch`);
     assert(metaContent(markup, "property", "og:title") === title, `${file} og:title should match title`);
     assert(metaContent(markup, "property", "og:description") === description, `${file} og:description should match description`);
+    assert(metaContent(markup, "name", "twitter:description") === description, `${file} Twitter description mismatch`);
     assert(metaContent(markup, "property", "og:url") === canonical, `${file} og:url should match canonical`);
     assert(h1 === expectedHeading, `${file} H1 should match its title and preserve label spacing`);
     assert(text.includes(category.label), `${file} visible H1/content should identify ${category.label}`);
@@ -425,6 +442,19 @@ function assertCategoryPageContracts(categories, products, meta) {
       const productArticleText = visibleText(productArticle);
       const normalizedProductArticleText = productArticleText.replace(/[,，]/g, "");
       assert(productArticleText, `${file} is missing the editorial card for ${product.id}`);
+      const historyLinks = elements(productArticle, "a").filter((tag) => attributeValue(tag, "class") === "editorial-history-link");
+      const low = product.historicalLow;
+      const hasSource = low.status === "found" && /^https?:\/\//i.test(low.sourceUrl);
+      assert(historyLinks.length === Number(hasSource), `${file} historical source count mismatch for ${product.id}`);
+      if (hasSource) {
+        const link = historyLinks[0];
+        assert(decodeEntities(attributeValue(link, "href")) === new URL(low.sourceUrl).href
+          && attributeValue(link, "target") === "_blank"
+          && productArticleText.includes(`查看史低來源 （查核日 ${low.checkedAt}`)
+          && (new URL(low.sourceUrl).href !== new URL(product.buyUrl).href || productArticleText.includes("商品頁價格可能已變動"))
+          && ["noopener", "noreferrer", "nofollow"].every((rel) => attributeValue(link, "rel").split(/\s+/).includes(rel)),
+          `${file} historical source mismatch for ${product.id}`);
+      }
       for (const value of [product.brand, product.model, product.bestFor, product.recommendation, product.pros[0], product.cons[0]]) {
         assert(normalizedProductArticleText.includes(String(value).replace(/[,，]/g, "")), `${file} is missing source-backed content for ${product.id}: ${value}`);
       }
@@ -464,7 +494,15 @@ function assertCategoryPageContracts(categories, products, meta) {
       const start = catalogItems[index].index;
       const end = catalogItems[index + 1]?.index || markup.indexOf("\n        </ol>", start);
       assert(end > start, `${file} cannot isolate the static catalog item for ${product.id}`);
-      const catalogItemText = visibleText(markup.slice(start, end));
+      const catalogItem = markup.slice(start, end);
+      const catalogItemText = visibleText(catalogItem);
+      const hasBadge = catalogItem.includes('class="editorial-pick-badge">綜合推薦<');
+      assert(hasBadge === Boolean(product.topPick), `${file} recommendation badge mismatch for ${product.id}`);
+      const specList = catalogItem.match(/<ul class="editorial-catalog-specs"[^>]*>([\s\S]*?)<\/ul>/)?.[1] || "";
+      const specs = [...specList.matchAll(/<li>([\s\S]*?)<\/li>/g)].map((match) => match[1]);
+      assert(specs.length >= 2 && specs.length <= 3 && new Set(specs).size === specs.length
+        && specs.every((spec) => product.specs.some((source) => escapeHtml(source) === spec)),
+        `${file} catalog item ${product.id} must contain two or three distinct source specifications`);
       for (const value of [product.brand, product.model, product.name, product.description, product.releaseDate]) {
         assert(catalogItemText.includes(String(value)), `${file} catalog item ${product.id} is missing source-backed content: ${value}`);
       }
@@ -533,6 +571,7 @@ function assertCategoryPageContracts(categories, products, meta) {
     }
     const collectionPage = nodes.find((node) => typeIncludes(node, "CollectionPage"));
     assert(collectionPage?.name === expectedHeading, `${file} CollectionPage name should match visible H1`);
+    assert(collectionPage.description === decodeEntities(description), `${file} CollectionPage description mismatch`);
     assert(collectionPage?.mainEntity?.["@id"] === itemList["@id"], `${file} CollectionPage mainEntity should target the complete catalog ItemList`);
     assertSafePublicMarkup(markup, file);
 
@@ -582,9 +621,14 @@ function assertHomepageGeoContract(categories, products) {
   }
 
   const hrefs = elements(markup, "a").map((tag) => attributeValueOf(tag, "href")).filter(Boolean);
+  const disclosure = markup.split("<!-- geo-home-ai-disclosure:start -->")[1].split("<!-- geo-home-ai-disclosure:end -->")[0];
+  assert(disclosure.includes('href="#categoryGuides"') && markup.includes('id="categoryGuides"'), "homepage header should link to the directory");
   for (const category of categories) {
     const expected = `${siteUrl}categories/${category.id}/`;
     assert(hrefs.some((href) => new URL(href, siteUrl).href === expected), `index is missing a crawlable link to ${expected}`);
+    const entry = markup.split(`href="./categories/${category.id}/"`)[1]?.split("</li>")[0];
+    assert(CATEGORY_GUIDES[category.id].criteria.every(({ title }) => entry?.includes(escapeHtml(title))),
+      `index is missing the selection criteria for ${category.id}`);
   }
   const categoryHrefs = hrefs.filter((href) => {
     const url = new URL(href, siteUrl);
@@ -662,6 +706,8 @@ async function assertLiveChecks() {
   await assertPublished(`${siteUrl}index.html`, new Response("新版", { headers }), "新版");
   await assertPublished(`${siteUrl}products/vacuum.js?v=test`,
     new Response("新版", { headers: { "Content-Type": "application/javascript" } }), "新版");
+  await assertPublished(`${siteUrl}assets/css/app.css?v=test`,
+    new Response("新版", { headers: { "Content-Type": "text/css" } }), "新版");
   for (const response of [
     new Response("新版", { status: 503, headers }),
     new Response("新版", { headers: { ...headers, "X-Robots-Tag": "googlebot: noindex" } }),

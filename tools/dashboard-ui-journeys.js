@@ -201,6 +201,15 @@ async function runProductLoadSchedulingJourney(browser) {
     if (topPickCount !== EXPECTED_CATEGORY_COUNT) {
       throw new Error(`${name}: expected ${EXPECTED_CATEGORY_COUNT} top picks, got ${topPickCount}`);
     }
+    await page.locator('.ai-disclosure a[href="#categoryGuides"]').click();
+    await page.waitForFunction(() => {
+      const heading = document.querySelector("#categoryGuideHeading").getBoundingClientRect();
+      return location.hash === "#categoryGuides" && heading.top >= 0 && heading.bottom <= innerHeight;
+    }, undefined, { timeout: 5000 });
+    if (await page.locator(".product-card").count() !== 12
+      || await page.locator('#categoryGuides a[href^="./categories/"]').count() !== EXPECTED_CATEGORY_COUNT) {
+      throw new Error(`${name}: jumping to the guides should preserve the initial product count and all directory links`);
+    }
     assertNoRuntimeIssues(page, name);
   } finally {
     await page.close();

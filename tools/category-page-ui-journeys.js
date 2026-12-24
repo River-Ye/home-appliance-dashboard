@@ -108,6 +108,16 @@ async function assertNoJavaScriptCategoryPage(browser, category, name, viewport)
     if (await catalog.locator(".editorial-catalog-item").count() !== categoryProducts.length) {
       throw new Error(`${name}: no-JS catalog does not contain all ${categoryProducts.length} products`);
     }
+    if (await catalog.locator(".editorial-catalog-specs:visible").count() !== categoryProducts.length) {
+      throw new Error(`${name}: no-JS catalog should show specifications for every model`);
+    }
+    const pick = categoryProducts.find((product) => product.topPick);
+    const pickAnchor = `#catalog-product-${pick.id.replace(/[^a-zA-Z0-9_-]/g, "-")}`;
+    const pickLink = main.locator(`a.editorial-pick-link[href="${pickAnchor}"]`);
+    if (!await pickLink.isVisible() || !(await pickLink.innerText()).includes(pick.model)
+      || !await catalog.locator(`${pickAnchor} .editorial-pick-badge`).isVisible()) {
+      throw new Error(`${name}: no-JS recommendation must identify and link to ${pick.model}`);
+    }
     const catalogText = (await catalog.innerText()).replace(/\s+/g, " ");
     for (const product of categoryProducts) {
       if (!catalogText.includes(product.model)) {

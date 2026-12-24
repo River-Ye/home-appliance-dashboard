@@ -76,7 +76,7 @@
 ## GEO / AI 搜尋維護
 
 - `tools/category-guides.js` 是 37 類導讀、選購重點與 FAQ 的人工維護來源；商品事實仍以 `assets/js/config.js` 與 `products/*.js` 為準。
-- 每個分類頁會從同一份商品資料產生可直接擷取的「完整型號索引」，讓無 JavaScript 爬蟲也能讀到全部 1342 款的品牌、型號、名稱、參考價、上市日期與摘要。
+- 首頁可直接跳至分類指南，查看各類的三項選購重點。停用 JavaScript 仍可閱讀全部 1342 款的品牌、型號、名稱、重點規格、參考價、上市日期與摘要。各分類會標出綜合推薦款與適用對象，前五名詳卡若有已查得的歷史低價，會附上來源連結。
 - 站名、首頁 title、description、H1 與 AI 揭露契約集中在 `tools/geo-config.js`，供首頁檢查、JSON-LD、分類產生器與 `llms.txt` 共用。
 - 首頁初始 HTML 提供各類綜合推薦與型號連結。啟用 JavaScript 後可在工作台直接跳至商品。推薦內容與互動卡片共用商品資料及範本。
 - 分類的 Sitemap `lastmod` 和 JSON-LD `dateModified` 以本批資料日為準。產生器會比對 `catalog_maintenance_latest.json` 的固定 `baselineRef`，只變動全站資料日期或快取版本時沿用該分類原日期。請在含基準 commit 的 Git 工作區產生和驗證。
@@ -84,7 +84,7 @@
 - `llms.txt` 只是提供網站用途、查核方式與分類入口的補充說明，不保證任何搜尋排名、AI 引用或收錄結果。
 - Pages 同時公開 `release_date_research.json`、`historical_price_research.json`、`dimension_research.json`、`product_issue_research.json`、`product_issue_report_evidence.json`、`product_issue_review_manifest.json` 六份證據檔。
 - Pages 部署成功後才通知 IndexNow；此步驟失敗不會阻擋部署，但仍需檢查 workflow log。GEO 功能不新增追蹤碼，並維持既有禁止未授權追蹤的規則。
-- 每次部署後，`npm run check:deployed-search` 會比對正式站首頁、`index.html`、每個分類、程式與商品腳本、Google 擁有權驗證檔、`robots.txt` 和 `sitemap.xml` 的 HTTP 狀態、類型、索引限制與檔案內容。快取更新期間只重試失敗網址，持續異常會讓工作流程失敗，已部署的版本仍在線上。
+- 每次部署後，`npm run check:deployed-search` 會比對正式站首頁、`index.html`、每個分類、樣式表、程式與商品腳本、Google 擁有權驗證檔、`robots.txt` 和 `sitemap.xml` 的 HTTP 狀態、類型、索引限制與檔案內容。快取更新期間只重試失敗網址，持續異常會讓工作流程失敗，已部署的版本仍在線上。
 - 每次 `main` 部署通過正式站檢查後，`tools/submit-google-sitemap.js` 會透過 Search Console API 提交 [Sitemap](https://appliance.riverye.com/sitemap.xml)，再讀回網址、`lastSubmitted` 與錯誤數。提交失敗、只讀到舊紀錄或 Google 回報錯誤，都會讓工作流程失敗，已上線的網站不受影響。`isPending=true` 代表 Google 已收件、仍在處理。請分別查看 [Sitemap 狀態](https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fappliance.riverye.com%2F)與[網頁索引報表](https://search.google.com/search-console/index?resource_id=sc-domain%3Aappliance.riverye.com)，提交成功不保證收錄或排名。
 - `github-pages` 環境的 `GOOGLE_SITEMAP_PROVIDER` 和 `GOOGLE_SITEMAP_ACCOUNT` 分別指定 Workload Identity Provider 與服務帳戶。專用帳戶透過 HTML 檔驗證[本站 HTTPS 資源](https://search.google.com/search-console/users?resource_id=https%3A%2F%2Fappliance.riverye.com%2F)的擁有權。若提交回傳 HTTP 403，請檢查該資源的權限、根目錄驗證檔與 Search Console API 啟用狀態。Google Cloud 只信任本 repo 的 `main` 分支在 `pages.yml` 內以 `github-pages` 環境執行的推送與手動發布。使用 OIDC 交換短期權杖，無須保存私鑰。
 
