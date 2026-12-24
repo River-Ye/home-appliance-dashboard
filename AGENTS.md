@@ -466,5 +466,6 @@
 - Commit message 使用繁體中文且簡短描述實際行為；包含 merge commit message，不要只寫分支名稱。
 - Push 後檢查 GitHub Pages build 狀態。
 - Pages 成功後檢查 IndexNow 步驟 log；它可 non-blocking 失敗，但不可忽略或把失敗誤報為成功。
+- 保留 `tools/geo-config.js` 指定的 `GOOGLE_VERIFICATION_FILE` 於網站根目錄和 Pages 發布檔案，供 Google 定期複查本站 HTTPS 資源的擁有權。
 - 正式站檢查通過後，以 OIDC 短期權杖自動提交 Google Sitemap。檢查 `Submit and verify Google sitemap` 的本次 `lastSubmitted`、`isPending` 與錯誤數。不得以舊紀錄、IndexNow 回應或已收件推定 Google 已收錄。
 - 最後回報公開頁面連結、commit hash、做了哪些驗證。

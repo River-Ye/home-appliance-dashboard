@@ -17,9 +17,6 @@ concurrency:
 
 jobs:
   build:
-    needs: google-file
-    outputs:
-      proof: ${{ needs.google-file.outputs.proof }}
     name: Check and upload
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
@@ -74,16 +71,12 @@ jobs:
         run: npm run check:quality
 
       - name: Prepare Pages artifact
-        env:
-          PROOF: ${{ needs.google-file.outputs.proof }}
         shell: bash
         run: |
           set -euo pipefail
           rm -rf _site
           mkdir -p _site
-          [[ "$PROOF" =~ ^google[0-9a-f]{16}\.html$ ]]
-          printf 'google-site-verification: %s' "$PROOF" > "_site/$PROOF"
-          cp index.html favicon.svg favicon.ico social-preview.png CNAME .nojekyll robots.txt sitemap.xml llms.txt 949a77c30a2a9346e8a7475117ff39b6.txt _site/
+          cp index.html favicon.svg favicon.ico social-preview.png CNAME .nojekyll robots.txt sitemap.xml llms.txt googlefb4b7e2fdfd6b430.html 949a77c30a2a9346e8a7475117ff39b6.txt _site/
           cp release_date_research.json historical_price_research.json dimension_research.json _site/
           cp product_issue_research.json product_issue_report_evidence.json product_issue_review_manifest.json _site/
           cp -R assets products categories _site/
@@ -134,22 +127,6 @@ jobs:
         timeout-minutes: 15
         run: npm run check:deployed-search
 
-      - name: Confirm public verification file
-        env:
-          PROOF: ${{ needs.build.outputs.proof }}
-        run: |
-          set -euo pipefail
-          [[ "$PROOF" =~ ^google[0-9a-f]{16}\.html$ ]]
-          for delay in 0 5 15 30 60; do
-            sleep "$delay"
-            if [[ $(curl -fsS --max-time 10 -o proof.txt -w '%{http_code}' "https://appliance.riverye.com/$PROOF") == 200 ]] &&
-               [[ $(cat proof.txt) == "google-site-verification: $PROOF" ]]; then
-              echo "Verified public file $PROOF"
-              exit 0
-            fi
-          done
-          exit 1
-
   google-sitemap:
     name: Google Search Console
     needs: deploy
@@ -170,23 +147,6 @@ jobs:
         with:
           node-version: 24
 
-      - name: Authenticate for HTTPS ownership verification
-        id: verification
-        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
-        with:
-          workload_identity_provider: ${{ vars.GOOGLE_SITEMAP_PROVIDER }}
-          service_account: ${{ vars.GOOGLE_SITEMAP_ACCOUNT }}
-          token_format: access_token
-          access_token_scopes: https://www.googleapis.com/auth/siteverification.verify_only
-          access_token_lifetime: 300s
-          create_credentials_file: false
-          export_environment_variables: false
-
-      - name: Verify the HTTPS property with Google
-        env:
-          GOOGLE_ACCESS_TOKEN: ${{ steps.verification.outputs.access_token }}
-        run: node tools/verify-google-site.js verify
-
       - name: Authenticate to Google Search Console
         id: google
         uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
@@ -204,40 +164,3 @@ jobs:
         env:
           GOOGLE_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
         run: node tools/submit-google-sitemap.js
-
-  google-file:
-    name: Request Google HTML verification file
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      deployment: false
-    permissions:
-      contents: read
-      id-token: write
-    outputs:
-      proof: ${{ steps.issue.outputs.proof }}
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@v6
-        with:
-          node-version: 24
-      - name: Authenticate for HTTPS ownership verification
-        id: verification
-        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
-        with:
-          workload_identity_provider: ${{ vars.GOOGLE_SITEMAP_PROVIDER }}
-          service_account: ${{ vars.GOOGLE_SITEMAP_ACCOUNT }}
-          token_format: access_token
-          access_token_scopes: https://www.googleapis.com/auth/siteverification.verify_only
-          access_token_lifetime: 300s
-          create_credentials_file: false
-          export_environment_variables: false
-
-      - name: Get public HTML filename
-        id: issue
-        env:
-          GOOGLE_ACCESS_TOKEN: ${{ steps.verification.outputs.access_token }}
-        run: node tools/verify-google-site.js issue

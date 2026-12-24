@@ -1,7 +1,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { setTimeout: sleep } = require("node:timers/promises");
-const { SITE_URL, publicUrls } = require("./geo-config");
+const { SITE_URL, GOOGLE_VERIFICATION_FILE, publicUrls } = require("./geo-config");
 const { readDashboardProducts } = require("./read-dashboard-products");
 
 const contentTypes = {
@@ -33,6 +33,7 @@ async function main() {
   ];
   let pending = [
     ...pages, `${SITE_URL}index.html`, `${SITE_URL}robots.txt`, `${SITE_URL}sitemap.xml`,
+    `${SITE_URL}${GOOGLE_VERIFICATION_FILE}`,
     ...scripts.map((file) => `${SITE_URL}${file}?v=${encodeURIComponent(meta.cacheVersion)}`),
   ];
   // Retry only failed URLs across the 600-second Pages cache lifetime.
@@ -55,7 +56,7 @@ async function main() {
       }));
     }
     if (!failed.length) {
-      console.log(`Verified ${pages.length} canonical pages, index.html, robots.txt, sitemap.xml and ${scripts.length} scripts against checkout`);
+      console.log(`Verified ${pages.length} canonical pages, index.html, robots.txt, sitemap.xml, Google verification file and ${scripts.length} scripts against checkout`);
       return;
     }
     pending = failed;

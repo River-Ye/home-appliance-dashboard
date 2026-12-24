@@ -13,6 +13,7 @@ const SOCIAL_PREVIEW = Object.freeze({
   height: 909,
   alt: `${SITE_NAME}：家電與比較表插圖`,
 });
+const GOOGLE_VERIFICATION_FILE = "googlefb4b7e2fdfd6b430.html";
 const INDEXNOW_KEY = "949a77c30a2a9346e8a7475117ff39b6";
 const INDEXNOW_KEY_FILE = `${INDEXNOW_KEY}.txt`;
 const PUBLIC_EVIDENCE_RESOURCES = Object.freeze([
@@ -51,6 +52,7 @@ module.exports = {
   HOME_H1,
   AI_DISCLOSURE,
   SOCIAL_PREVIEW,
+  GOOGLE_VERIFICATION_FILE,
   INDEXNOW_KEY,
   INDEXNOW_KEY_FILE,
   PUBLIC_EVIDENCE_FILES,

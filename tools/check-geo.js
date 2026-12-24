@@ -29,6 +29,7 @@ const {
   HOME_PAGE_TITLE,
   HOME_H1,
   AI_DISCLOSURE,
+  GOOGLE_VERIFICATION_FILE,
   PUBLIC_EVIDENCE_FILES,
   PUBLIC_EVIDENCE_RESOURCES,
   homePageDescription,
@@ -769,6 +770,10 @@ function assertPagesWorkflow(categories) {
   assert(artifactStep.includes("favicon.ico"), "Pages artifact should include the browser fallback favicon");
   const proof = findIndexNowProof();
   assert(artifactStep.includes(proof.filename) || artifactStep.includes("*.txt"), `Pages artifact should include ${proof.filename}`);
+  assert(/^google[0-9a-f]{16}\.html$/.test(GOOGLE_VERIFICATION_FILE), "invalid Google verification filename");
+  assert(read(GOOGLE_VERIFICATION_FILE).trim() === `google-site-verification: ${GOOGLE_VERIFICATION_FILE}`,
+    "Google verification file content mismatch");
+  assert(artifactStep.includes(GOOGLE_VERIFICATION_FILE), "Pages artifact must include the Google verification file");
   for (const evidenceFile of expectedEvidenceFiles) {
     assert(artifactStep.includes(evidenceFile), `Pages artifact should include ${evidenceFile}`);
   }
