@@ -1181,7 +1181,7 @@
       "amount": 103.99,
       "converted": 3442,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
       "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。同版本供貨待確認，保留先前參考價。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1275,11 +1275,11 @@
     "channel": "global",
     "price": {
       "currency": "USD",
-      "amount": 69.99,
-      "converted": 2317,
+      "amount": 79.99,
+      "converted": 2648,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
-      "note": "2026-12-15 F51BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 69.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "note": "2026-12-24 Quntis 官網 F51BK 兩次查得 USD 79.99，同款標示有庫存。不同地區頁面另見 USD 69.99。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1287,7 +1287,7 @@
     },
     "image": "https://www.quntis.com/cdn/shop/files/31279278096450.jpg?v=1710310541&width=1000",
     "buyUrl": "https://www.quntis.com/products/monitor-light-bar-pro-with-remote-control-eye-care-technology-computer-monitor-lamp-with-auto-dimming-no-screen-glare",
-    "buyLabel": "Quntis 官方商店（當日價格／供貨待確認）",
+    "buyLabel": "Quntis 官方商店",
     "specs": [
       "類型：桌機螢幕掛燈；直線51cm前照款",
       "配光：45°非對稱前照",
@@ -1373,9 +1373,9 @@
     "price": {
       "currency": "USD",
       "amount": 85.99,
-      "converted": 2847,
+      "converted": 2846,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "note": "2026-12-13 Quntis FR52GY 同規格原購買頁公開價 USD 85.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1472,7 +1472,7 @@
       "amount": 84.99,
       "converted": 2813,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "note": "2026-12-13 Quntis F45BK 同規格原購買頁公開價 USD 84.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1566,11 +1566,11 @@
     "channel": "global",
     "price": {
       "currency": "USD",
-      "amount": 69.99,
-      "converted": 2317,
+      "amount": 66.99,
+      "converted": 2217,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
-      "note": "2026-12-13 Quntis I51GY 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "note": "2026-12-24 Quntis 官網 I51GY 兩次查得 USD 66.99，同款標示有庫存。不同地區頁面另見 USD 69.99。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1663,11 +1663,11 @@
     "channel": "global",
     "price": {
       "currency": "USD",
-      "amount": 63.99,
-      "converted": 2118,
+      "amount": 75.99,
+      "converted": 2515,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
-      "note": "2026-12-15 G66BK 原頁明列 12 月 15 日出貨，尚無即時出貨證據。 保留先前參考價 USD 63.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "note": "2026-12-24 Quntis 官網 G66BK 兩次查得 USD 75.99，同款標示有庫存。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1675,7 +1675,7 @@
     },
     "image": "https://www.quntis.com/cdn/shop/files/6391ace427ade714b70fb966024ae804_ebcf4812-c01f-4e7e-9f43-eeca728139a7.jpg?v=1751596993&width=2000",
     "buyUrl": "https://www.quntis.com/products/quntis-led-monitor-light-bar-for-curved-screens-eye-caring-screen-lamp-with-backlight-remote-control-adjustable-brightness",
-    "buyLabel": "Quntis 官方商店（當日價格／供貨待確認）",
+    "buyLabel": "Quntis 官方商店",
     "specs": [
       "類型：桌機螢幕掛燈；66cm雙頭折疊前照＋白背光款",
       "配光：45°前照；雙頭可調，180°折疊",
@@ -1760,11 +1760,11 @@
     "channel": "global",
     "price": {
       "currency": "USD",
-      "amount": 69.99,
-      "converted": 2317,
+      "amount": 75.99,
+      "converted": 2515,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
-      "note": "2026-12-13 Quntis I66BK 同規格原購買頁公開價 USD 69.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "note": "2026-12-24 Quntis 官網 I66BK 兩次查得 USD 75.99，同款標示有庫存。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1860,8 +1860,8 @@
       "amount": 89.99,
       "converted": 2979,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
-      "note": "2026-12-13 Quntis IMS45BK 同規格原購買頁公開價 USD 89.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
+      "note": "2026-12-24 官方標示缺貨，保留先前參考價 USD 89.99。未含國際運費及進口稅，供電、插頭與台灣保固須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -1869,7 +1869,7 @@
     },
     "image": "https://www.quntis.com/cdn/shop/files/6391ace427ade714b70fb966024ae804_8b814843-403b-46ae-b664-ae018bcb129c.jpg?v=1764655647&width=2000",
     "buyUrl": "https://www.quntis.com/products/quntis-monitor-light-bar-with-dual-control-adjustable-brightness-color-temperature-11-rgb-modes",
-    "buyLabel": "Quntis 官方商店",
+    "buyLabel": "Quntis 官方商店（缺貨）",
     "specs": [
       "類型：桌機螢幕掛燈；45cm曲線前照＋音樂同步RGB款",
       "配光：45°非對稱前照",

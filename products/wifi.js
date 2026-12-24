@@ -447,17 +447,17 @@
     ],
     "releaseDate": "2024-05-16",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 10111,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ TP-Link Deco BE65 2入: 蝦皮商城 - 順發3C SUNFAR TP-LINK Deco BE65 BE11000 無線網路 WIFI MESH 三頻 路由器 分享器 2入組 非採用通路或含排除條件；LBJ TP-Link Deco BE65 2入: 樂天市場 - JT3C JT3C TP-LINK Deco BE65 Wi-Fi 7 BE11000 三頻 2.5G 真Mesh無線網路網狀路由器(Wi-Fi7 分享器/支援VPN) - 2入組 非採用通路或含排除條件；LBJ TP-Link Deco BE65 2入: 樂天市場 - 良興EcLife購物網 良興EcLife購物網 TP-LINK Deco BE65 (2入) BE11000 完整家庭 Mesh WiFi 7系統原價 12600 (省 601) 非採用通路或含排除條件。"
+      "converted": 10111,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAN08-A900H851Z",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome TP-Link Deco BE65 2入組 BE11000 路由器",
+      "evidenceSnippet": "PChome DRAN08-A900H851Z 的TP-Link Deco BE65 2入組 BE11000 路由器，Lowcast 共記錄 94 天，2026-11-04 的價格為期間最低 NT$10,111。當日同品號 API 公開價相同，庫存 20 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "限兩入組。相近品號 DRAN08-A900H8512 為單入，不納入比較。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -698,105 +698,6 @@
     }
   },
   {
-    "id": "wifi-linksys-velop-pro-axe5400",
-    "category": "wifi",
-    "rank": 8,
-    "budget": "value",
-    "channel": "tw",
-    "brand": "Linksys",
-    "model": "Velop Pro AXE5400",
-    "name": "Wi-Fi 6E 三頻無線網狀路由器一入",
-    "price": {
-      "currency": "TWD",
-      "amount": 2990,
-      "converted": 2990,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current"
-    },
-    "image": "https://cs-a.ecimg.tw/items/DRAFL7A900IJMF6/000001_1744352670.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFL7-A900IJMF6",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "specs": [
-      "Wi-Fi 6E",
-      "AXE5400 三頻",
-      "Mesh：支援 Velop Mesh，可加購節點",
-      "Gigabit 有線埠"
-    ],
-    "description": "Linksys Velop Pro AXE5400 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
-    "pros": [
-      "可作為多台串接/全屋覆蓋候選",
-      "台灣可信通路新品，價格與圖片可查核"
-    ],
-    "cons": [
-      "Mesh 效果仍受擺位、牆面與回程頻段影響",
-      "多 Gigabit 或 Wi-Fi 7 效益需終端裝置與網路速率配合"
-    ],
-    "bestFor": "想用較低單顆價格進 Wi-Fi 6E Mesh 生態的人。",
-    "recommendation": "低價 6E Mesh：有 6GHz 頻段，適合先買一顆試訊號，再逐步補節點。",
-    "score": 86,
-    "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
-    "tags": [
-      "Mesh",
-      "Wi-Fi 6E",
-      "Linksys",
-      "三頻"
-    ],
-    "releaseDate": "2023-07-16",
-    "historicalLow": {
-      "status": "found",
-      "amount": 2840,
-      "currency": "TWD",
-      "converted": 2840,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFL7-A900IJMF6",
-      "sourceTitle": "PChome 24h 購物：Linksys Velop Pro AXE5400 WiFi 6E 三頻 無線網狀路由器(一入)",
-      "evidenceSnippet": "PChome 24h 購物於 2026-08-20 顯示同型號可信新品公開價 NT$2,840，低於既有史低 NT$2,990。",
-      "sourceKind": "retailer_page",
-      "confidence": "medium",
-      "checkedAt": "2026-08-20",
-      "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
-    },
-    "issueResearch": {
-      "status": "no_common_issue",
-      "checkedAt": "2026-08-29",
-      "summary": "截至查核日，查無達門檻的集中負評／災情",
-      "issues": [],
-      "checkedSources": [
-        {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Linksys Velop Pro AXE5400\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
-          "platform": "Mobile01",
-          "query": "site:mobile01.com \"Linksys Velop Pro AXE5400\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
-        },
-        {
-          "platform": "PTT",
-          "query": "site:ptt.cc \"Linksys Velop Pro AXE5400\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "ptt.cc"
-        },
-        {
-          "platform": "Dcard",
-          "query": "site:dcard.tw \"Linksys Velop Pro AXE5400\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "dcard.tw"
-        },
-        {
-          "platform": "YouTube",
-          "query": "\"Linksys Velop Pro AXE5400\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22Linksys%20Velop%20Pro%20AXE5400%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
-        }
-      ]
-    }
-  },
-  {
     "id": "wifi-synology-wrx560",
     "category": "wifi",
     "rank": 9,
@@ -844,17 +745,17 @@
     ],
     "releaseDate": "2022-11-02",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 6399,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Synology WRX560: Momo富邦購物 【Synology 群暉科技】WRX560 雙頻 WiFi 6 Mesh 路由器/分享器 型號/規格不相符；LBJ Synology WRX560: 樂天市場 - 昌運監視器官方旗艦店 昌運監視器 Synology群暉 WRX560路由器 5.9GHz 雙頻 Wi-Fi 6 2.5GbE高速傳輸 型號/規格不相符；LBJ Synology WRX560: 家樂福線上購物網 昌運監視器 Synology群暉 WRX560路由器 5.9GHz 雙頻 Wi-Fi 6 2.5GbE高速傳輸 型號/規格不相符。"
+      "converted": 6399,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAGCM-A900FQ3JZ",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Synology WRX560 AX3000 雙頻路由器",
+      "evidenceSnippet": "PChome DRAGCM-A900FQ3JZ 的Synology WRX560 AX3000 雙頻路由器，Lowcast 共記錄 94 天，2026-12-17 的價格為期間最低 NT$6,399。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "限單機，排除多機套裝與配件。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -902,8 +803,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6885,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 6884,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -984,8 +885,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5793,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 5792,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1104,7 +1005,7 @@
       "currency": "USD",
       "amount": 109,
       "converted": 3608,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1589,8 +1490,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4701,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 4700,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1695,8 +1596,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10163,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 10161,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2856,105 +2757,6 @@
     }
   },
   {
-    "id": "wifi-linksys-mx5502-3pack",
-    "category": "wifi",
-    "rank": 30,
-    "budget": "premium",
-    "channel": "tw",
-    "brand": "Linksys",
-    "model": "MX5502-AH 3入",
-    "name": "AX5400 Velop Mesh Wi-Fi 6 三入組",
-    "price": {
-      "currency": "TWD",
-      "amount": 10990,
-      "converted": 10990,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
-    },
-    "image": "https://cs-a.ecimg.tw/items/DRAFE5A900JUA8C/000001_1774227439.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8Linksys-MX5502-AH-AX5400-Velop-Mesh-WiFi-6%E9%9B%99%E9%A0%BB%E7%B6%B2-12019533.html",
-    "buyLabel": "Yahoo購物中心（原刊登已停售）",
-    "specs": [
-      "Wi-Fi 6",
-      "AX5400 雙頻",
-      "Mesh：支援 Velop Mesh，三入組",
-      "Gigabit 有線埠"
-    ],
-    "description": "Linksys MX5502-AH 3入 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
-    "pros": [
-      "可作為多台串接/全屋覆蓋候選",
-      "台灣可信通路新品，價格與圖片可查核"
-    ],
-    "cons": [
-      "Mesh 效果仍受擺位、牆面與回程頻段影響",
-      "多 Gigabit 或 Wi-Fi 7 效益需終端裝置與網路速率配合",
-      "原Yahoo三入組賣場已停售；標準原廠MX5502二入與通路三入組不可混比，組合內容及替代可購來源仍待確認。"
-    ],
-    "bestFor": "偏好 Linksys Velop，且家中需要三顆覆蓋的人。",
-    "recommendation": "Velop 三入候選：覆蓋完整，但以 Wi-Fi 6 規格來看價格偏高。",
-    "score": 78,
-    "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
-    "tags": [
-      "Mesh",
-      "三入組",
-      "Linksys",
-      "Wi-Fi 6"
-    ],
-    "releaseDate": "找不到",
-    "historicalLow": {
-      "status": "found",
-      "amount": 9680,
-      "currency": "TWD",
-      "converted": 9680,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1272070343&cgp=10010",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：昌運監視器Linksys MX5502-AH AX5400 Velop Mesh WiFi 6雙頻網狀路由器三入(3入)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「東森購物 / 昌運監視器Linksys MX5502-AH AX5400 Velop Mesh WiFi 6雙頻網狀路由器三入(3入)」最低價為 NT$9,680，最低點日期 2026-04-10。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
-    },
-    "issueResearch": {
-      "status": "no_common_issue",
-      "checkedAt": "2026-08-29",
-      "summary": "截至查核日，查無達門檻的集中負評／災情",
-      "issues": [],
-      "checkedSources": [
-        {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Linksys MX5502-AH 3入\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
-          "platform": "Mobile01",
-          "query": "site:mobile01.com \"Linksys MX5502-AH 3入\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
-        },
-        {
-          "platform": "PTT",
-          "query": "site:ptt.cc \"Linksys MX5502-AH 3入\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "ptt.cc"
-        },
-        {
-          "platform": "Dcard",
-          "query": "site:dcard.tw \"Linksys MX5502-AH 3入\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "dcard.tw"
-        },
-        {
-          "platform": "YouTube",
-          "query": "\"Linksys MX5502-AH 3入\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22Linksys%20MX5502-AH%203%E5%85%A5%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
-        }
-      ]
-    }
-  },
-  {
     "id": "wifi-synology-rt6600ax",
     "category": "wifi",
     "rank": 31,
@@ -3444,11 +3246,11 @@
     "name": "AX6000 Wi-Fi 6 雲端安全路由器",
     "price": {
       "currency": "TWD",
-      "amount": 5311,
-      "converted": 5311,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "amount": 5927,
+      "converted": 5927,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 Yahoo購物中心同USG LITE 60AX公開價NT$5,311，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 Yahoo購物中心同USG LITE 60AX公開價NT$5,927，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAF0IA900HO2DR/000001_1777023675.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12327907",
@@ -4224,13 +4026,13 @@
       "currency": "TWD",
       "amount": 3299,
       "converted": 3299,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同RT-BE3600HP公開價NT$3,299，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ5A900K6OV8/000001_1783069758.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900K6OV8",
-    "buyLabel": "PChome 24h｜同型號新品",
+    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7",
       "BE3600 雙頻",
@@ -4617,13 +4419,13 @@
       "currency": "TWD",
       "amount": 2149,
       "converted": 2149,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Costco好市多同Archer BE3600公開單品價NT$2,149（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-24 重查好市多原賣場時頁面載入錯誤，無法確認該商品的會員價格或庫存。保留先前會員參考價，購買前請重新確認。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h75/h55/366793139191838.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/TP-Link-BE3600-Dual-Band-Wi-Fi-7-Router-Archer-BE3600/p/154268",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
     "specs": [
       "Wi-Fi 7 / BE3600",
       "雙頻",
@@ -4962,16 +4764,16 @@
     "releaseDate": "2025-05-20",
     "historicalLow": {
       "status": "found",
-      "amount": 4511,
+      "amount": 4411,
       "currency": "TWD",
-      "converted": 4511,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFKP-A900JM7MV",
-      "sourceTitle": "PChome 24h 購物：TP-Link Wi-Fi 7 BE9700 三頻 10G 無線網路路由器 wifi分享器(EasyMesh/VPN/Archer BE600)",
-      "evidenceSnippet": "PChome 24h 購物於 2026-11-04 顯示同型號可信新品公開價 NT$4,511，低於既有史低 NT$4,711。",
-      "sourceKind": "retailer_page",
+      "converted": 4411,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAFKP-A900JM7MV",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome TP-Link Archer BE600 BE9700 三頻路由器",
+      "evidenceSnippet": "PChome DRAFKP-A900JM7MV 的TP-Link Archer BE600 BE9700 三頻路由器，Lowcast 共記錄 94 天，2026-11-11 的價格為期間最低 NT$4,411。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-04",
-      "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "checkedAt": "2026-12-24",
+      "note": "限 10G 埠台灣版單機。採通路公開價格紀錄，未另扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -6075,11 +5877,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 2599,
-    "converted": 2599,
+    "amount": 2799,
+    "converted": 2799,
     "basis": "retailer_current",
-    "confidence": "2026-12-22 核對 PChome 商品原頁、同型號商品編號與庫存",
-    "note": "台灣 PChome 單台公開價，不含折價券及點數。購買時請確認主圖與完整品名為 BE225，勿與 BE220 或多入組混用。"
+    "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-24 PChome 同Archer BE225公開價NT$2,799，未另扣個人券、點數與信用卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DRAN5XA900KMK99/000001_1793089636.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DRAN5X-A900KMK99",
@@ -6274,6 +6076,104 @@
         "targetHost": "reddit.com",
         "query": "site:reddit.com \"Archer GE230\" (problem OR issue OR defect OR failure)",
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20GE230%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "wifi-linksys-ln1601-ah",
+  "category": "wifi",
+  "brand": "Linksys",
+  "model": "LN1601-AH",
+  "name": "Velop Micro 7 BE5000 雙頻 Mesh 路由器（香港單入版）",
+  "rank": 63,
+  "budget": "mid",
+  "channel": "global",
+  "price": {
+    "currency": "HKD",
+    "amount": 899,
+    "converted": 3797,
+    "basis": "retailer_current",
+    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-24 匯率換算",
+    "note": "香港單入版原廠行貨，未含國際運費及進口稅。購買前請確認跨境配送、變壓器電壓、插頭與台灣保固。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "需自行接上數據機，使用瀏覽器設定。賣場未說明是否提供到府安裝。"
+  },
+  "image": "https://www.obstore.com.hk/cdn/shop/files/LN1601-AH_f4f1ec7d-d985-41d3-a8ef-342edf026e50.jpg?v=1772797196&width=1200",
+  "buyUrl": "https://www.obstore.com.hk/products/linksys-velop-micro-7-mesh-be5000-wifi-7-system?variant=45167245066431",
+  "buyLabel": "OB Store 香港（單入）",
+  "specs": [
+    "Wi-Fi 7 雙頻 BE5000，使用 2.4 GHz 與 5 GHz，支援 MLO 多重連接",
+    "Mesh：支援 Linksys Cognitive Mesh，可作主路由器或子節點，單入包裝",
+    "每台只有 1 個 2.5 Gbps 自動偵測 WAN／LAN 埠",
+    "支援 WPA3，使用 LinksysNOW 網頁介面設定，無需安裝 App"
+  ],
+  "description": "這款香港單入版可先獨立使用，再透過配對鍵加入相容的 Cognitive Mesh 節點。主機接上數據機後就沒有空閒網路埠，選購前要先確認有線設備的接法。",
+  "pros": [
+    "主機與子節點可使用同一款硬體，方便分次擴充",
+    "可直接用瀏覽器設定，支援 2.5 Gbps 網際網路連線"
+  ],
+  "cons": [
+    "沒有 6 GHz 頻段，無線回程與終端裝置共用雙頻頻寬",
+    "香港售價未含國際運費及進口稅，台灣保固與跨境維修需另行確認"
+  ],
+  "bestFor": "以手機和筆電無線上網為主，想從單顆開始擴充 Wi-Fi 7 Mesh，且可自行處理香港採購及售後的人。",
+  "recommendation": "若電視、NAS 或桌機需要直接接網路線，優先挑有獨立 LAN 埠的機種。已有 Velop 設備時，先確認支援 Cognitive Mesh 再添購。",
+  "score": 79,
+  "voltage": "原廠 USB-PD 變壓器輸入電壓 100–240V、50/60Hz，輸出 9V、3A。香港版需確認隨附可換式插頭是否適用台灣插座。",
+  "warranty": "此賣場列 Tech Data Distribution (HK) Ltd. 提供香港一年保固，未確認台灣保固，送修可能需自行寄回香港。",
+  "tags": [
+    "Wi-Fi 7",
+    "Cognitive Mesh",
+    "雙頻",
+    "單入",
+    "海外參考"
+  ],
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "HKD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-24",
+    "note": "香港 OB Store 的 899 港元為當日售價。香港格價網未能核實 LN1601-AH 單入行貨的歷次低點與日期，中田較低報價需要訂貨，未作史低。海外價格未含國際運費與進口稅，電壓、插頭及台灣保固請另行確認。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-24",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"LN1601-AH\" (problem OR issue OR disconnect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22LN1601-AH%22%20(problem%20OR%20issue%20OR%20disconnect%20OR%20failure)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
       }
     ]
   }

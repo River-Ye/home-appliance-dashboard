@@ -1,16 +1,16 @@
 const EXPECTED_CATEGORY_COUNT = 37;
-const EXPECTED_PRODUCT_COUNT = 1338;
+const EXPECTED_PRODUCT_COUNT = 1342;
 const MIN_PRODUCTS_PER_CATEGORY = 20;
 const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["tv", 49],
   ["soundbar", 39],
   ["fan", 23],
   ["circulator", 25],
-  ["dehumidifier", 48],
-  ["purifier", 32],
+  ["dehumidifier", 49],
+  ["purifier", 34],
   ["aircon", 30],
   ["robot", 56],
-  ["vacuum", 38],
+  ["vacuum", 40],
   ["washer", 28],
   ["dryer", 29],
   ["washerdryer", 39],
@@ -29,7 +29,7 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["waterheater", 48],
   ["bidet", 23],
   ["smartlock", 56],
-  ["wifi", 62],
+  ["wifi", 61],
   ["network-switch", 20],
   ["standingdesk", 28],
   ["chair", 32],

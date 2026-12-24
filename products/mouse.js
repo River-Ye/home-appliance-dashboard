@@ -317,12 +317,12 @@
       "amount": 4629,
       "converted": 4629,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 Razer 台灣官網 RZ01-05240100-R3A1 單品公開價 4,629 元，可直接加入購物車。未扣點數或搭購折抵。"
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-24 Razer 台灣單機頁引導向零售商購買，未列該版本直購價。保留先前參考價，請向通路確認實際供貨及售價。"
     },
     "image": "https://assets3.razerzone.com/e_Wgt84QExereiAe4BgOEYV8IVs=/1500x1000/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh8b%2Fhf1%2F9821719822366%2F241001-basilisk-v3-pro-35k-1500x1000-1.jpg",
     "buyUrl": "https://www.razer.com/tw-zh/gaming-mice/razer-basilisk-v3-pro-35k/RZ01-05240100-R3A1",
-    "buyLabel": "Razer 台灣官方商城（黑色單品）",
+    "buyLabel": "Razer 台灣官方商城（黑色單品，價格待確認）",
     "specs": [
       "類型：一般平置多鍵右手電競滑鼠，35K黑色RZ01-05240100-R3A1；不是舊30K Pro或Phantom版",
       "握型／慣用手：右手專用人體工學輪廓與拇指支撐，較大的本體應先試握",
@@ -504,8 +504,8 @@
       "amount": 6290,
       "converted": 6290,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Razer 台灣官網 DeathAdder V4 Pro 黑色單品 RZ01-05330100-R3A1 公開價 6,290 元，可直接加入購物車。未採其他顏色、滑鼠墊組合或會員回饋。"
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-24 Razer 台灣黑色款引導向零售商購買，推薦配件的售價不作主機報價。保留先前參考價，請向通路確認實際供貨及售價。"
     },
     "installation": {
       "status": "not_stated",
@@ -513,7 +513,7 @@
     },
     "image": "https://www.inpad.com.tw/data/goods/gallery/202508/1754894482151200184.jpg",
     "buyUrl": "https://www.razer.com/tw-zh/gaming-mice/razer-deathadder-v4-pro/RZ01-05330100-R3A1",
-    "buyLabel": "Razer 台灣官網（黑色）",
+    "buyLabel": "Razer 台灣官網（黑色，價格待確認）",
     "specs": [
       "類型：一般平置電競滑鼠，DeathAdder V4 Pro 黑色；完整SKU RZ01-05330100-R3A1",
       "握型／慣用手：右手人體工學",
@@ -638,16 +638,16 @@
       "amount": 3490,
       "converted": 3490,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-04 全聯全電商同型黑色SKU主價3490元；折100券、再折回饋及會員活動未扣。免運、預計5工作天出貨，保固年限未明列請先確認。原名人3C頁TLS驗證失敗，改用可讀且可加車的同型號新品通路。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 燦坤速速GO 單件 NT$3,490。黑色 35K 非 SE，貨號 252745。須先選擇門市，當地庫存與配送範圍以門市回覆為準。未扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "桌面USB接收器／線材接電腦；不含桌機、作業系統設定或另購配件費用。"
     },
     "image": "https://assets3.razerzone.com/z0xgzxp0bayiFKdy_ha8n3jf9PM=/1500x1000/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh08%2Fh61%2F9765618188318%2Fviper-v3-pro-black-500x500.png",
-    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/711473",
-    "buyLabel": "全聯全電商 台灣新品通路",
+    "buyUrl": "https://fast.tk3c.com/product/252745",
+    "buyLabel": "燦坤速速GO（須選門市）",
     "specs": [
       "類型：一般平置電競滑鼠，Viper V3 Pro 黑色 35K 非SE；完整SKU RZ01-05120100-R3A1",
       "握型／慣用手：右手用對稱外型，左側側鍵；適合抓握或指握仍須依手長試握",
@@ -675,7 +675,7 @@
     "bestFor": "偏好右手對稱外形、重視輕量化與無線高回報率的FPS玩家。",
     "recommendation": "先試握再選高回報率，普通HyperSpeed及商店單售HyperPolling接收器不可替代專用原配；收貨後測試休眠喚醒、充電与多埠連接，異常走台灣售後。",
     "voltage": "USB-C充電；最長95小時@1000Hz、62小時@2000Hz、40小時@4000Hz、17小時@8000Hz；V/A未標示",
-    "warranty": "全聯全電商台灣新品；商品頁未明列保固年限，購前確認授權與台灣保固適用。",
+    "warranty": "燦坤速速GO 未列明保固年限，購買前請向門市核對台灣保固及送修條件。",
     "tags": [
       "電競",
       "輕量化",
@@ -3110,8 +3110,8 @@
       "amount": 1990,
       "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Sony 台灣商店 MSE-G500/B 黑色目前僅提供貨到通知。保留先前參考價，現價及交期請向通路確認。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 Sony 台灣 MSE-G500/B 黑色無線滑鼠 限時優惠價$1,990。未計入贈品與註冊回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3119,7 +3119,7 @@
     },
     "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/GG25_MSE-G500_Primary_image?$primaryshotPreset$&fmt=png-alpha",
     "buyUrl": "https://store.sony.com.tw/product/MSE-G500/B",
-    "buyLabel": "Sony 台灣官方商店（黑色，貨到通知）",
+    "buyLabel": "Sony 台灣官方商店（黑色）",
     "specs": [
       "類型：標準型無線電競滑鼠，MSE-G500/B 黑色成品",
       "握型／慣用手：官方明示對稱型右手專用；抓握適應仍取決於手型，建議先試握",
@@ -3580,11 +3580,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 2230,
-    "converted": 2230,
+    "amount": 2190,
+    "converted": 2190,
     "basis": "retailer_current",
-    "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-14 PChome 同RZ01-05230100-R3M1公開價NT$2,230，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+    "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-24 PChome 同RZ01-05230100-R3M1公開價NT$2,190，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。已計入同頁單件下單折扣。"
   },
   "installation": {
     "status": "not_stated",

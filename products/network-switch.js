@@ -218,16 +218,16 @@
     "releaseDate": "2016-04-13",
     "historicalLow": {
       "status": "found",
-      "amount": 999,
+      "amount": 981,
       "currency": "TWD",
-      "converted": 999,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1282775652&cgp=999",
-      "sourceTitle": "LBJ 歷史價格：NETGEAR GS308 8埠 Gigabit 無網管金屬殼",
-      "evidenceSnippet": "LBJ price_data 對 GS308 exact listing 記錄 NT$999，日期範圍 2026-07-24–2026-08-24（查核 2026-08-24）。",
+      "converted": 981,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAFBY-A900KAR24",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome NETGEAR GS308 8 埠 Gigabit 無網管交換器",
+      "evidenceSnippet": "PChome DRAFBY-A900KAR24 的NETGEAR GS308 8 埠 Gigabit 無網管交換器，Lowcast 共記錄 88 天，2026-11-13 的價格為期間最低 NT$981。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-08-24",
-      "note": "採用同型號、同埠數與同速率的台灣新品公開價格曲線；排除 NT$1、多選項、平台券、會員／信用卡回饋、點數、福利品、展示機、拆封品、二手、整新與詢價資料。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "限 GS308，排除網管版及 PoE 機種。採通路公開價格紀錄，未另扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

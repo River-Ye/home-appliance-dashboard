@@ -421,8 +421,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16550,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 16548,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Breville Joule Oven Air Fryer Pro 同規格原購買頁公開價 USD 499.95，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -520,15 +520,15 @@
     "name": "微波大師 27L 氣炸烤箱微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 6990,
-      "converted": 6990,
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 8990,
+      "converted": 8990,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "OM27-M54 質感黑原頁仍標示預購，未確認現貨。保留先前參考價，現價及交期請向通路確認。"
+      "note": "2026-12-24 PChome 單件 NT$8,990。質感黑 27 L 單機。夜間優惠已結束，登錄贈品未折抵。未扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900I9LQ2/000001_1782379010.jpg",
-    "buyUrl": "https://www.relonintl.com.tw/products/om27-m54",
-    "buyLabel": "only 台灣官方商城（預購）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900I9LQ2",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "27L",
       "尺寸：寬 52.3 x 深 48.8 x 高 30 cm",
@@ -537,7 +537,7 @@
       "乾果/舒肥/優格",
       "質感黑"
     ],
-    "description": "only OM27-M54 是多功能氣炸烤箱/微波爐類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "only 微波大師在 27 L 腔體內整合微波、烘烤與氣炸功能，也能製作乾果和優格。規劃家電櫃時，除了機身深度，還要預留開門及散熱空間。",
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -550,7 +550,7 @@
     "recommendation": "同類推薦：補入水波爐、氣炸微波與多合一款，方便依容量和烹調功能取捨。",
     "score": 87,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "台灣原廠保固一年，請保留購買證明。配件不在保固範圍內。",
     "tags": [
       "多合一",
       "CP 值",
@@ -1921,11 +1921,11 @@
     "name": "蒸烘烤變頻微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 43920,
-      "converted": 43920,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "amount": 41724,
+      "converted": 41724,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同VE8966公開價NT$43,920，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 PChome 同VE8966公開價NT$41,724，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
@@ -2333,8 +2333,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14896,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 14894,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 449.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },

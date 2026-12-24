@@ -15,11 +15,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/480af7b355-Gd-11679958.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 16900,
-      "converted": 16900,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 15900,
+      "converted": 15900,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同WT-VDN12HM公開價NT$16,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 PChome 同WT-VDN12HM公開價NT$15,900，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h",
@@ -125,11 +125,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/2E9A754FA4-SP-22052141.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 19900,
-      "converted": 19900,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 18812,
+      "converted": 18812,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同WT-TD16HW公開價NT$19,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 PChome 同WT-TD16HW公開價NT$18,812，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h 購物",
@@ -559,9 +559,9 @@
       "currency": "TWD",
       "amount": 17512,
       "converted": 17512,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T08:59:59+08:00。"
+      "note": "2026-12-24 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T08:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",

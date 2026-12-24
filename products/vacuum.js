@@ -314,13 +314,13 @@
       "currency": "TWD",
       "amount": 15200,
       "converted": 15200,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 Yahoo購物中心同Switch S7 Stretch公開價NT$15,200，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
+      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAXB5A900JFCJP/000001_1762402803.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Tineco-%E6%B7%BB%E5%8F%AF-Switch-S7-Stretch%E5%A4%9A%E5%B7%A5%E5%B9%B3%E8%BA%BA%E6%B4%97%E5%9C%B0%E5%90%B8%E5%A1%B5%E5%99%A8-22000Pa-5%E5%88%86%E9%90%98%E9%80%9F%E4%B9%BE-11979820.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "22000Pa",
       "平躺洗地",
@@ -934,17 +934,17 @@
     ],
     "releaseDate": "2024-06-11",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 23000,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ LG CordZero A9X-STEAM: Momo富邦購物 (店+)【LG 樂金】A9X-STEAM 拆封新品 CordZero A9 X 蒸氣濕拖無線吸塵器 雪霧白 (吸拖洗地機/自動集塵) 型號/規格不相符；LBJ LG CordZero A9X-STEAM: Momo富邦購物 【LG 樂金】CordZero A9X蒸氣濕拖自動集塵無線吸塵器/吸頭收納x除蟎(A9X-STEAM 雪霧白) 型號/規格不相符；LBJ LG CordZero A9X-STEAM: 博客來 【限時優惠】LG 樂金 A9X系列 A9X-STEAM CordZero A9 X系列 All-in-One 蒸氣濕拖無線吸塵器-雪霧白 (自動集塵) 馬達保固10年 型號/規格不相符。"
+      "converted": 23000,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAX8K-A900HLXAQ",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome LG CordZero A9X-STEAM 雪霧白蒸氣濕拖吸塵器",
+      "evidenceSnippet": "PChome DMAX8K-A900HLXAQ 的LG CordZero A9X-STEAM 雪霧白蒸氣濕拖吸塵器，Lowcast 共記錄 89 天，2026-11-13 的價格為期間最低 NT$23,000。當日同品號 API 公開價相同，庫存 18 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "限蒸氣濕拖集塵版，排除 A9X-AUTO 與拆封機。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1192,13 +1192,13 @@
       "currency": "TWD",
       "amount": 2841,
       "converted": 2841,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 Yahoo購物中心同SV-SP3710公開價NT$2,841，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
+      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900JJ4LU/000001_1765270758.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/siroca-%E8%B6%85%E8%BC%95%E9%87%8F%E7%84%A1%E7%B7%9A%E5%90%B8%E5%A1%B5%E5%99%A8SV-SP3710-11742436.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "超輕量",
       "無線吸塵",
@@ -1485,13 +1485,13 @@
       "currency": "TWD",
       "amount": 14250,
       "converted": 14250,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-02 Yahoo購物中心同S7 Stretch Steam公開價NT$14,250，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
+      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAXB5A900JP6TZ/000001_1770084365.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Tineco-%E6%B7%BB%E5%8F%AF-S7-Stretch-Steam-%E8%92%B8%E6%B0%A3%E6%97%97%E8%89%A6%E6%B4%97%E5%9C%B0%E6%A9%9F-160%E5%BA%A6%E8%92%B8%E6%B0%A3%E7%A1%AC%E6%B1%A1%E6%B8%85%E6%BD%94-80mi-12078414.html",
-    "buyLabel": "Yahoo購物中心",
+    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
     "specs": [
       "160度蒸氣",
       "80min 續航",
@@ -1583,13 +1583,13 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "原頁已轉至無線吸塵器分類，未確認 SV50 黑色單機的售價及供貨。未採用雙電池組或福利品報價。保留先前參考價，現價及交期請向通路確認。",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 單件 NT$19,900。PencilVac Fluffycones 黑色單機，排除雙電池方案與整新品。未扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX00A900JPJ7H/000001_1777291832.jpg",
-    "buyUrl": "https://shop.dyson.tw/vacuums/cordless-vacuums/dyson-pencilvac-fluffycones-black-sale-492694-01",
-    "buyLabel": "Dyson 官方（原頁轉至分類頁）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900JB7FR",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "筆型",
       "Fluffycones",
@@ -1609,7 +1609,7 @@
     "recommendation": "補充推薦：PencilVac Fluffycones 筆型吸塵器 的優勢在極輕巧、日常隨手吸很方便，但仍建議把集塵容量較小納入取捨。",
     "score": 85,
     "voltage": "110V 台灣通路",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "台灣公司貨，PChome 商品頁列兩年保固。",
     "tags": [
       "Dyson",
       "輕量",
@@ -1617,17 +1617,17 @@
     ],
     "releaseDate": "2025",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 19900,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Dyson SV50: 蝦皮商城 - 瘋旅遊 Crazy Travel 適用Dyson吸塵器 Pencilvac Fluffycones SV50 濾網 鉛筆濾網 濾網 過濾芯 戴森濾網 最低價 NT$285 低於現價合理比例，疑似月付/配件/錯類；LBJ Dyson SV50: 蝦皮商城 - 愛濾屋-清淨專家 濾網領航 台灣製造 品質出眾 適用Dyson戴森Pencilvac Fluffycones SV50 SV50FF筆型/鉛筆吸塵器HEPA集塵濾網芯 最低價 NT$325 低於現價合理比例，疑似月付/配件/錯類；LBJ Dyson SV50: Momo富邦購物 (店+)適用Dyson戴森Pencilvac Fluffycones SV50 SV50FF筆型吸塵器HEPA集塵濾網芯 最低價 NT$350 低於現價合理比例，疑似月付/配件/錯類。"
+      "converted": 19900,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAX00-A900JB7FR",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Dyson PencilVac Fluffycones SV50 黑色筆型吸塵器",
+      "evidenceSnippet": "PChome DMAX00-A900JB7FR 的Dyson PencilVac Fluffycones SV50 黑色筆型吸塵器，Lowcast 共記錄 96 天，2026-12-23 的價格為期間最低 NT$19,900。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "限黑色單機，不採耗材或雙電池組。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1681,13 +1681,13 @@
       "currency": "TWD",
       "amount": 13300,
       "converted": 13300,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-20 Yahoo 購物中心自營 S9 Artist Pro 單件 NT$13,300，未扣點數或信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
+      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAXB5A900JCN6G/000001_1760586651.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11979819",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyLabel": "Yahoo 購物中心（自營）（當日價格／供貨待確認）",
     "specs": [
       "22000Pa",
       "AI 助航",
@@ -2072,14 +2072,14 @@
     "name": "V8 Cyclone 無線吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 8999,
-      "converted": 8999,
-      "confidence": "2026-11-04 Chrome人工核對Dyson台灣官方同型號原商品主區公開特價，加入購物車可用；未扣會員券、信用卡、點數或贈品。",
+      "amount": 9900,
+      "converted": 9900,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "同SV55／630933-01官方單機優惠8999元，可加入購物車且不含贈品；本體包裝仍列軟絨毛滾筒、迷你電動吸頭、隙縫吸頭、壁掛架及充電器。不是原9900送雙禮方案，未含另購延長保固。"
+      "note": "2026-12-24 Dyson 台灣商城 單件 NT$9,900。630933-01 單機含 Fluffy 軟絨毛滾筒，活動贈置物架，不計贈品折價。未扣個人券、點數或刷卡回饋。"
     },
     "image": "https://dysonshop.blob.core.windows.net/products/dyson-v8-cyclone-sv55-vacuum-sale/hero-1787682803-480x480.jpg",
-    "buyUrl": "https://shop.dyson.tw/vacuums/cordless-vacuums/dyson-v8-cyclone-sv55-vacuum-discount-630933-01",
+    "buyUrl": "https://shop.dyson.tw/vacuums/cordless-vacuums/dyson-v8-cyclone-vacuum-sv55-630933-01",
     "buyLabel": "Dyson 台灣官方商城",
     "installation": {
       "status": "not_stated",
@@ -2091,7 +2091,7 @@
       "最長約 60 分鐘續航；充電最長約 4 小時；電池可拆換",
       "全機密封過濾系統可捕捉 99.99% 小至 0.3 微米微塵；15 個雙層多圓錐氣旋",
       "集塵筒 0.54L；機身尺寸 1,150 x 250 x 210mm；淨重 2.37kg",
-      "包裝含 Fluffy 軟絨毛滾筒吸頭、迷你電動吸頭、隙縫清潔吸頭、壁掛架與充電器；本次8999元方案無額外贈品"
+      "包裝含 Fluffy 軟絨毛滾筒吸頭、迷你電動吸頭、隙縫清潔吸頭、壁掛架與充電器。活動贈品依原廠當期公告"
     ],
     "description": "V8 Cyclone SV55 是新版 V8 乾式無線主力，將吸力提升至 150AW、續航延長至最長 60 分鐘，並改為單鍵啟動與可換電池；台灣官方現售 Fluffy 組適合想壓在萬元內兼顧硬地板、床墊與寵物毛髮的人。",
     "pros": [
@@ -2102,7 +2102,7 @@
     ],
     "cons": [
       "沒有雷射顯塵、灰塵數量顯示或自動吸力調節等 V12／V15 智慧功能",
-      "官方 NT$8,999 單機方案只有 Fluffy 主吸頭，沒有電動碳纖維地毯主吸頭",
+      "此單機方案只有 Fluffy 主吸頭，沒有電動碳纖維地毯主吸頭",
       "0.54L 集塵筒仍需手動倒塵，壁掛座也沒有自動集塵",
       "強效模式續航遠短於 60 分鐘標稱值，實際時間會隨吸頭與地面類型變動",
       "官網贈品與組合內容可能隨檔期變動，購買前需重新核對"
@@ -2121,17 +2121,17 @@
     ],
     "releaseDate": "2025-09-05",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 8999,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "已查 Dyson 台灣官方商城、momo、PChome、Yahoo購物中心、LINE 購物與飛比 exact-model SV55；官方 Fluffy 組只能確認本輪 NT$9,900 公開特價，頁面未列可重現的最低點日期。排除 momo 滿件折 NT$1,000、Yahoo 券／會員價、遠傳門號方案價、福利品 NT$8,999 與不同吸頭／贈品組，現價不得直接推定為史低。"
+      "converted": 8999,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAX00-A900J52LH",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Dyson V8 Cyclone SV55 黑色無線吸塵器",
+      "evidenceSnippet": "PChome DMAX00-A900J52LH 的Dyson V8 Cyclone SV55 黑色無線吸塵器，Lowcast 共記錄 96 天，2026-12-14 的價格為期間最低 NT$8,999。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "同為黑色單機，附軟絨毛滾筒、迷你電動與隙縫吸頭。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2267,8 +2267,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26482,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 26479,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2309,14 +2309,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22510,
+      "converted": 22507,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-23 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-24 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3343,8 +3343,8 @@
       "amount": 5290,
       "converted": 5290,
       "basis": "retailer_current",
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 Yahoo 購物中心自營 XJC-G040 單件 NT$5,290，未扣點數或信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3352,7 +3352,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX3NA900JT0RG/000001_1773215570.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12098351",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyLabel": "Yahoo 購物中心（自營）（當日價格／供貨待確認）",
     "specs": [
       "類型：充電式無線乾式吸塵器，可組合直立／手持；台灣公司貨XJC-G040",
       "馬達／吸頭：無刷直流馬達；地板吸頭可水平伸入家具下並轉向，並非濕拖或洗地機",
@@ -3716,6 +3716,265 @@
         }
       ]
     }
+  },
+{
+  "id": "vacuum-electrolux-efp81835s",
+  "category": "vacuum",
+  "brand": "Electrolux",
+  "model": "EFP81835S",
+  "name": "極適家居 800 自動集塵無線濕拖吸塵器（晨光白）",
+  "rank": 39,
+  "budget": "mid",
+  "score": 85,
+  "releaseDate": "找不到",
+  "voltage": "台灣版手冊列充電器建議電壓 100–240V，電池額定 25.2V。集塵塔輸入電壓與頻率請依台灣版銘牌確認。",
+  "warranty": "台灣伊萊克斯無線吸塵器保修兩年。充電電池、充電座、吸頭及耗材不在一般免費保修範圍內。",
+  "installation": {
+    "status": "not_stated",
+    "note": "通路提供宅配，未列到府安裝。請在插座旁預留集塵塔及取放吸頭的空間。"
+  },
+  "specs": [
+    "類型：無線乾式吸塵，另附水箱式旋轉濕拖吸頭",
+    "自動集塵塔搭配 2L 集塵袋，機身集塵盒 0.4L",
+    "兩顆可替換電池，每顆 25.2V、4,000mAh，單顆充電約 240 分鐘",
+    "單電池低速吸地最長 45 分鐘，雙電池手持最低檔合計最長 180 分鐘",
+    "附拋光滾刷、毛髮截斷、UV 床墊與濕拖吸頭",
+    "收納尺寸：寬 26 x 深 36 x 高 97.8 cm（含集塵塔）"
+  ],
+  "description": "平時用滾刷吸地，想擦拭硬地板時可換上旋轉拖布。放回集塵塔後可自動清空集塵盒，另一顆電池也能同時充電。",
+  "pros": [
+    "雙電池可輪替，吸完客廳後能接著清理其他房間",
+    "附床墊吸頭與毛髮截斷吸頭，能分開清潔寢具和地面"
+  ],
+  "cons": [
+    "拖布要另行清洗，集塵袋需定期更換",
+    "有買家覺得手持偏重，長時間清潔高處前建議先試握"
+  ],
+  "bestFor": "以乾式吸塵為主，想減少倒灰次數，偶爾需要擦拭硬地板的家庭。",
+  "recommendation": "評估整屋吸地時間時，先用單顆電池低速 45 分鐘估算。若常要收集湯汁和濕碎屑，可比較有獨立污水箱的 EFW81713。",
+  "tags": [
+    "自動集塵",
+    "雙電池",
+    "旋轉濕拖",
+    "UV 床墊吸頭"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 11111,
+    "converted": 11111,
+    "basis": "retailer_current",
+    "confidence": "2026-12-24 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 11 月 16 日至 12 月 31 日單件折扣價。未折抵點數、贈品或銀行回饋。"
+  },
+  "image": "https://www.electrolux.com.tw/globalassets/appliances/vacuum-cleaner/efp81835s/2406178xgb.png?width=375",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAXBD-A900JXCLO",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 11111,
+    "currency": "TWD",
+    "converted": 11111,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAXBD-A900JXCLO",
+    "sourceTitle": "Lowcast｜PChome DMAXBD-A900JXCLO 伊萊克斯 EFP81835S",
+    "evidenceSnippet": "同一單機刊登的 93 天紀錄顯示，2026 年 10 月 22 日為 14,900 元，10 月 23 日起至 12 月 23 日最低 11,111 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-24",
+    "note": "此價在最近 30 天多次出現，可等合適的配送時段再買。未計贈品、點數及個人回饋，無法回溯每天的庫存。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-24",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"EFP81835S\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22EFP81835S%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"EFP81835S\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFP81835S%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"EFP81835S\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFP81835S%22"
+      }
+    ]
   }
+},
+{
+  "id": "vacuum-electrolux-efw81713",
+  "category": "vacuum",
+  "brand": "Electrolux",
+  "model": "EFW81713",
+  "name": "極適家居 800 三合一熱烘吸拖洗地機（冷峽灰）",
+  "rank": 40,
+  "budget": "mid",
+  "score": 84,
+  "releaseDate": "找不到",
+  "voltage": "台灣版手冊建議充電器使用 110V，電池額定 21.6V。電源頻率未明列，請確認充電座銘牌。",
+  "warranty": "台灣伊萊克斯洗地機保修一年。充電電池、充電座、水箱、滾刷及耗材不在一般免費保修範圍內。",
+  "installation": {
+    "status": "not_stated",
+    "note": "通路提供宅配，未列到府安裝。請預留充電座、吸頭及水箱拆洗空間。"
+  },
+  "specs": [
+    "類型：雙滾刷洗地機，可換 LED 地板吸頭乾吸或拆成手持吸塵器",
+    "洗地最長 35 分鐘，原廠測試在 25 分鐘時需補水",
+    "淨水箱 0.65L，污水箱 0.57L，乾吸集塵盒 0.4L",
+    "雙滾刷每分鐘 700 轉，回座可自清潔並以 70°C 熱風烘乾滾刷",
+    "21.6V、4,300mAh 鋰電池，充電約 270 分鐘",
+    "尺寸：寬 28.5 x 深 21.6 x 高 110 cm",
+    "重量：5.19 kg（整機淨重）"
+  ],
+  "description": "硬地板上打翻飲料時，雙滾刷可以同時收集液體和碎屑。換上 LED 地板吸頭後可乾吸地毯，也能取下手持主機清潔桌面及窄縫。",
+  "pros": [
+    "淨水、污水分開收集，髒污感測可調整吸力",
+    "滾刷可在充電座上清洗和熱風烘乾"
+  ],
+  "cons": [
+    "整機重逾 5 公斤，跨樓層搬動要考量負擔",
+    "使用後仍要倒掉污水並清洗水箱，長時間洗地需中途補水"
+  ],
+  "bestFor": "常清理餐桌下濕碎屑，同時希望保留地板乾吸和局部手持功能的家庭。",
+  "recommendation": "需要回收地面液體時選雙滾刷洗地頭。70°C 指回座烘乾滾刷的熱風溫度，地板清潔用水的溫度另依原廠說明。",
+  "tags": [
+    "雙滾刷",
+    "乾濕兩用",
+    "熱風烘乾",
+    "可拆手持"
+  ],
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 7111,
+    "converted": 7111,
+    "basis": "retailer_current",
+    "confidence": "2026-12-24 核對 PChome 商品原頁、同型號商品編號與庫存",
+    "note": "PChome 12 月 24 至 25 日單件折扣價，未折抵個人折價券、點數或刷卡回饋。"
+  },
+  "image": "https://www.electrolux.com.tw/globalassets/appliances/vacuum-cleaner/efw81713/efw81713-fr-1500.png?width=375",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAXBD-A900KCKBU",
+  "buyLabel": "PChome 24h購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 7111,
+    "currency": "TWD",
+    "converted": 7111,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAXBD-A900KCKBU",
+    "sourceTitle": "Lowcast｜PChome DMAXBD-A900KCKBU 伊萊克斯 EFW81713 冷峽灰",
+    "evidenceSnippet": "同一台灣新品刊登的 90 天紀錄顯示，2026 年 12 月 15 日及 17 日均為 7,111 元，16 日回到 7,888 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-24",
+    "note": "同款折扣曾多次出現。採歷史刊登紀錄，無法確認當日庫存，未計個人折價券、點數及刷卡回饋。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-24",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"EFW81713\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22EFW81713%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"EFW81713\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFW81713%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"EFW81713\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFW81713%22"
+      }
+    ]
+  }
+}
 ]);
 })();

@@ -1862,8 +1862,8 @@
       "amount": 3399,
       "converted": 3399,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "Razer 台灣官方商店 Firefly V2 Pro 黑色原款 公開售價 NT$3,399。結帳前可確認一般與快速配送的費用及交期。"
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-24 Razer 台灣原商品頁未能核對黑色版的單件價格和購買按鈕。保留先前參考價，請向通路確認實際供貨及售價。"
     },
     "installation": {
       "status": "not_stated",
@@ -1871,7 +1871,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0PA900HEDG3/000001_1755496431.jpg",
     "buyUrl": "https://www.razer.com/tw-zh/gaming-mouse-mats/razer-firefly-v2-pro/RZ02-04920100-R3M1",
-    "buyLabel": "Razer 台灣官方商店",
+    "buyLabel": "Razer 台灣官方商店（價格與供貨待確認）",
     "specs": [
       "類型：硬質滑鼠墊；Firefly V2 Pro 黑色原款",
       "表面材質：微紋理硬質表面；官方未列明聚合物成分",
@@ -2482,17 +2482,17 @@
     "recommendation": "小型玻璃辦公候選；先接受玻璃滑動聲與手感差異，向通路確認平面尺寸及自己滑鼠的感測／鼠腳相容性，不以白色開箱評價代替黑版。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 999,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "台灣官方及PChome同DMP300黑版現價均999元；精確型號歷史價格查詢未找到有日期、同配色且可信新品條件可還原的低點。海外商城白色售完及黑白價格範圍不移植作黑版史低。"
+      "converted": 999,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCANOI-A900K4YMZ",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome darkFlash DMP300 曜石黑玻璃滑鼠墊",
+      "evidenceSnippet": "PChome DCANOI-A900K4YMZ 的darkFlash DMP300 曜石黑玻璃滑鼠墊，Lowcast 共記錄 96 天，2026-12-23 的價格為期間最低 NT$999。當日同品號 API 公開價相同，庫存 1 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "限曜石黑版本，追蹤期間未變價，不混白色款。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2638,16 +2638,16 @@
       "amount": 1150,
       "converted": 1150,
       "basis": "retailer_current",
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營 G-SR-SE Rouge II 單件 NT$1,150。深紅色 Rouge II，賣場列 ZC05。未扣個人券、點數及信用卡回饋。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 單件 NT$1,150。深紅色 Rouge II，商品頁列 470 × 390 × 3.5 mm。未扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊，無到府安裝；需確認桌面空間、滑鼠感測器及鼠腳相容性。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCAN33A900I3E5M/000001_1776047902.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/ZOWIE-G-SR-SE-Rouge-II-%E9%9B%BB%E7%AB%B6%E6%BB%91%E9%BC%A0%E5%A2%8A-ZC05-12234816.html",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900I4LO5",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "類型：平衡型布面滑鼠墊；G-SR-SE Rouge II L",
       "表面材質：ComfortGlide 抗潮布面彩色印刷",
@@ -2710,7 +2710,7 @@
     },
     "score": 89,
     "voltage": "非電器，不需供電；被動式滑鼠墊",
-    "warranty": "Yahoo 台灣自營賣場列七日新品瑕疵保障。正常耗損、清潔損傷與後續保固請先向通路確認。",
+    "warranty": "台灣 PChome 新品，原頁未明列保固年限。布面及邊緣耗損的處理條件請先向通路確認。",
     "tags": [
       "電競推薦",
       "平衡取向",

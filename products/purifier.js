@@ -604,15 +604,15 @@
     "name": "Blue Signature SP4i 極夜藍空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 17591,
-      "converted": 17591,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 19990,
+      "converted": 19990,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-24 PChome 同Blue Signature SP4i公開價NT$19,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900J9KNK/000001_1780654611.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J9KNK",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "22-39 坪",
       "智慧清淨",
@@ -996,21 +996,22 @@
     "name": "ClassicPro CP7i 空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 22900,
-      "converted": 22900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 22,900，購前請先確認供貨與實際金額。"
+      "amount": 22990,
+      "converted": 22990,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 單件 NT$22,990。Blueair ClassicPro CP7i 主機，排除替換濾網。未扣個人券、點數或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU1FA900IJCA6/000001_1780654549.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0004905/goodsDetail/TP00049050000130",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAU1F-A900IJCA6",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "最大適用 31 坪",
       "高效濾淨",
       "中大坪數",
       "智慧清淨"
     ],
-    "description": "Blueair ClassicPro CP7i 是空氣清淨機類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "Blueair ClassicPro CP7i 結合粒子過濾與紫藍光抑菌。賣場提供多種適用坪數，選購時要先確認房間大小與所需換氣次數。",
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -1023,7 +1024,7 @@
     "recommendation": "同類推薦：補入不同坪數、涼暖合一與抑菌機種，方便比濾網與適用面積。",
     "score": 82,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "台灣 PChome 商品頁標示五年保固，請先核對登錄條件與耗材除外條款。",
     "tags": [
       "Blueair",
       "中大坪數",
@@ -1031,17 +1032,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 20231,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Blueair ClassicPro CP7i: 蝦皮商城 - 淨博-外銷歐美日專業空氣清淨濾網 適用Blueair ClassicPro CP7i 6700i CP9i 6900i空氣清淨機替換用高效HEPA濾網濾芯 非採用通路或含排除條件；LBJ Blueair ClassicPro CP7i: 誠品線上 Blueair ClassicPro空氣清淨機CP7i(16-33坪) 型號/規格不相符；LBJ Blueair ClassicPro CP7i: Momo富邦購物 (店+)【Blueair】ClassicPro 高效抑菌空氣清淨機CP7i (適用坪數16-33坪) 型號/規格不相符。"
+      "converted": 20231,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAU1F-A900IJCA6",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Blueair ClassicPro CP7i 空氣清淨機",
+      "evidenceSnippet": "PChome DMAU1F-A900IJCA6 的Blueair ClassicPro CP7i 空氣清淨機，Lowcast 共記錄 91 天，2026-12-14 的價格為期間最低 NT$20,231。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "僅採主機，排除標有 CP7i 的相容濾網。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2075,15 +2076,15 @@
     "name": "HushJet Purifier Compact 噴射氣流空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 9900,
-      "converted": 9900,
-      "confidence": "2026-11-01 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
+      "amount": 10900,
+      "converted": 10900,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-01 Dyson官方所選HJ10冰川藍主商品特價9900元，14900是原價；贈360度活性碳濾網，未扣領券及其他多入／濾網價格。 原生瀏覽器核對HJ10冰川藍單機特價9900、加入購物車可用且未停用、正文無預購標示；本島三日送達為頁尾一般配送說明，不當作個別訂單交期保證。"
+      "note": "2026-12-24 Dyson 台灣商城 單件 NT$10,900。冰川藍 293084-01 單機，活動贈濾網及品牌傘，未計入加購延保。未扣個人券、點數或刷卡回饋。"
     },
     "image": "https://dysonshop.blob.core.windows.net/products/dyson-hushjet-purifier-compact-black-teal-1fliter/hero-1784558247-480x480.jpg",
-    "buyUrl": "https://shop.dyson.tw/fans-and-heaters/purifiers/dyson-hushjet-purifier-compact-black-teal-1fliter-293084-01",
-    "buyLabel": "Dyson 台灣官方",
+    "buyUrl": "https://shop.dyson.tw/fans-and-heaters/purifiers/dyson-hushjet-purifier-compact-black-teal-293084-01",
+    "buyLabel": "Dyson 台灣官方商城",
     "specs": [
       "適用 9-12 坪",
       "HushJet 星形噴嘴氣流技術",
@@ -2496,11 +2497,11 @@
     "name": "4–8 坪抗敏系列空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 3990,
-      "converted": 3990,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 3111,
+      "converted": 3111,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同HPA-100APTW公開價NT$3,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 PChome 同HPA-100APTW公開價NT$3,111，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3235,6 +3236,248 @@
         "targetHost": "reddit.com",
         "query": "site:reddit.com \"F-P75MH\" (problem OR issue OR defect OR failure)",
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P75MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "purifier-dyson-bp10",
+  "brand": "Dyson",
+  "category": "purifier",
+  "model": "BP10",
+  "name": "HushJet Big+Quiet 航空噴射空氣清淨機（星曜紫）",
+  "rank": 34,
+  "score": 86,
+  "budget": "premium",
+  "specs": [
+    "懸浮微粒 CADR 1,200 m³/h，第 10 段水平射流，依 GB/T 18801-2022 測試",
+    "底座直徑 37 cm，高 97.3 cm，淨重 14.1 kg",
+    "最大風量 334 L/s，電源線 1.8 m",
+    "靜電、甲醛與活性碳三合一濾網，支援 UV 與負離子",
+    "LCD 顯示 PM2.5、PM10、甲醛、二氧化碳等感測數據"
+  ],
+  "description": "BP10 適合開放式客餐廳。相較 MP01，它提供更大的循環風量，還能顯示二氧化碳濃度，方便判斷何時開窗換氣。",
+  "pros": [
+    "高速時潔淨空氣輸出量高",
+    "能在機身查看二氧化碳讀數"
+  ],
+  "cons": [
+    "機身近一公尺高，移動前要考量 14.1 kg 重量",
+    "三合一濾網的更換成本較高"
+  ],
+  "bestFor": "空間相通、希望加快空氣循環的大客廳。",
+  "recommendation": "先量好底座與出風路徑。數個隔間宜分房配置，不能用單一最大風量推估每間房的效果。",
+  "tags": [
+    "大空間",
+    "二氧化碳感測",
+    "三合一濾網"
+  ],
+  "releaseDate": "2026-12-16",
+  "voltage": "台灣版 110V，myfone 列明相同料號，頻率請以機身銘牌為準。",
+  "warranty": "台灣公司貨保固兩年，保留購買憑證，耗材與加購延保另計。",
+  "installation": {
+    "status": "not_stated",
+    "note": "未列到府安裝。預留進風與出風空間，偏遠地區配送先洽商城。"
+  },
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 33900,
+    "converted": 33900,
+    "confidence": "2026-12-24 核對台灣單機售價與可購狀態",
+    "basis": "retailer_current",
+    "note": "Dyson 台灣官網標準單機，內附一組三合一濾網。未計入舊換新、延長保固、雙機組或額外濾網方案。"
+  },
+  "image": "https://dysonshop.blob.core.windows.net/products/dyson-hushjet-big-quiet-cool-pure-ioniser-uv-steel-violet-deep-bronze/hero-1797385505-480x480.jpg",
+  "buyUrl": "https://shop.dyson.tw/fans-and-heaters/purifiers/dyson-hushjet-big-quiet-cool-pure-ioniser-uv-steel-violet-deep-bronze-485155-01",
+  "buyLabel": "Dyson 台灣官方商城",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-24",
+    "note": "Lowcast 的星曜紫單機刊登含額外濾網，另有搭配 HJ10 的雙機組。飛比有即時賣價，未查到相同標準配備的可靠歷史價格。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-24",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com Dyson \"BP10\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dyson%20%22BP10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com Dyson \"BP10\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20Dyson%20%22BP10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "purifier-dyson-mp01",
+  "brand": "Dyson",
+  "category": "purifier",
+  "model": "MP01",
+  "name": "HushJet 航空噴射空氣清淨機（晨曦粉）",
+  "rank": 35,
+  "score": 87,
+  "budget": "premium",
+  "specs": [
+    "懸浮微粒 CADR 700 m³/h，第 10 段水平射流，依 GB/T 18801-2022 測試",
+    "底座直徑 30 cm，高 76.2 cm，淨重 10 kg",
+    "最大風量 190 L/s，電源線 1.8 m",
+    "靜電、甲醛與活性碳三合一濾網，支援 UV 與負離子",
+    "LCD 顯示 PM2.5、PM10、甲醛、溫度與濕度等資訊"
+  ],
+  "description": "MP01 的底座比 BP10 窄 7 公分，在沙發旁較容易安排位置。想兼顧客廳空氣清淨與定向送風，可以先從這款評估。",
+  "pros": [
+    "底座較省空間",
+    "機身可直接查看細懸浮微粒和溫濕度"
+  ],
+  "cons": [
+    "高速潔淨空氣輸出量低於 BP10",
+    "重 10 kg，跨樓層移動仍費力"
+  ],
+  "bestFor": "以單一客廳或開放式工作室為主、希望減少占地的使用者。",
+  "recommendation": "先核對 653895-01 晨曦粉與標準濾網配置。若長時間使用低風速，選購時要為清淨能力預留餘裕。",
+  "tags": [
+    "客廳",
+    "定向送風",
+    "三合一濾網"
+  ],
+  "releaseDate": "2026-12-16",
+  "voltage": "台灣版 110V，myfone 列明相同料號，頻率請以機身銘牌為準。",
+  "warranty": "台灣公司貨保固兩年，保留購買憑證，耗材與加購延保另計。",
+  "installation": {
+    "status": "not_stated",
+    "note": "未列到府安裝。預留進風與出風空間，偏遠地區配送先洽商城。"
+  },
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 22900,
+    "converted": 22900,
+    "confidence": "2026-12-24 核對台灣單機售價與可購狀態",
+    "basis": "retailer_current",
+    "note": "Dyson 台灣官網標準單機，內附一組三合一濾網。未計入舊換新、延長保固、雙機組或額外濾網方案。"
+  },
+  "image": "https://dysonshop.blob.core.windows.net/products/dyson-hushjet-cool-pure-ioniser-uv-stone-pink-satin-copper/hero-1797385422-480x480.jpg",
+  "buyUrl": "https://shop.dyson.tw/fans-and-heaters/purifiers/dyson-hushjet-cool-pure-ioniser-uv-stone-pink-satin-copper-653895-01",
+  "buyLabel": "Dyson 台灣官方商城",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-24",
+    "note": "Lowcast 晨曦粉頁為雙濾網方案，另有星曜紫或搭配 HJ10 的組合。飛比即時報價未附相同晨曦粉標準版的歷史紀錄。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-24",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com Dyson \"MP01\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dyson%20%22MP01%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com Dyson \"MP01\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20Dyson%20%22MP01%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
   }

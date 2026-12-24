@@ -1985,8 +1985,8 @@
       "currency": "TWD",
       "amount": 14391,
       "converted": 14391,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 PChome 同CQ-65QX250公開價NT$14,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T08:59:59+08:00。",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 同CQ-65QX250公開價NT$14,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",

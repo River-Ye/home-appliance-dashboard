@@ -253,16 +253,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 7990,
+      "amount": 7911,
       "currency": "TWD",
-      "converted": 7990,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=589539302&cgp=7990",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：Panasonic 國際牌 微電腦瞬熱便座 DL-PSTK09TWW-TW 含標準安裝 大型配送",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「蝦皮商城 - 蝦皮直營 - 3C家電館 / Panasonic 國際牌 微電腦瞬熱便座 DL-PSTK09TWW-TW 含標準安裝 大型配送」最低價為 NT$7,990，最低點日期 2026-07-09。",
+      "converted": 7911,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAL8L-A900H03A0",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic DL-PSTK09TWW-TW 瞬熱式溫水洗淨便座",
+      "evidenceSnippet": "PChome DMAL8L-A900H03A0 的Panasonic DL-PSTK09TWW-TW 瞬熱式溫水洗淨便座，Lowcast 共記錄 78 天，2026-12-13 的價格為期間最低 NT$7,911。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "同一台灣版含基本安裝，現場追加項目另計。採通路公開價格紀錄，未另扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1906,8 +1906,8 @@
     "price": {
       "currency": "USD",
       "amount": 479.99,
-      "converted": 15889,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 15887,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Swash CL1700 同規格原購買頁公開價 USD 479.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1946,14 +1946,14 @@
       "status": "found",
       "amount": 383.99,
       "currency": "USD",
-      "converted": 12711,
+      "converted": 12710,
       "sourceUrl": "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/",
       "sourceTitle": "Brondell US：Swash CL1700 Advanced Bidet Seat",
       "evidenceSnippet": "Brondell US 官方 exact-model 頁於 2026-08-28 顯示 Swash CL1700 sale price US$383.99。",
       "sourceKind": "official_sale",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-23 USD/TWD 匯率換算。"
+      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-24 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-23T00:00:00+08:00",
-    "total": 1338,
-    "researchedThisRun": 4,
-    "found": 393,
-    "missing": 945,
+    "checkedAt": "2026-12-24T00:00:00+08:00",
+    "total": 1342,
+    "researchedThisRun": 6,
+    "found": 394,
+    "missing": 948,
     "byConfidence": {
-      "official": 193,
-      "not_found": 942,
+      "official": 192,
+      "not_found": 945,
       "retailer_explicit": 27,
       "credible_article": 57,
       "high": 91,
-      "medium": 25,
+      "medium": 27,
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究。既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-23 僅新增 Mitsubishi Electric MJ-EV220KX-TW、Philips AC2220/80、Panasonic F-P75MH、LG 45GX950A-B 的獨立逐型號研究。既有 1334 筆證據、決策與實際查核日期原樣保留，405 筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-24 移除 2 筆經原廠確認停產的 Linksys 商品，補入 Dyson BP10、Dyson MP01、CHIMEI RH-18F5WM、Electrolux EFP81835S、Electrolux EFW81713、Linksys LN1601-AH 的獨立逐型號研究。其餘 1336 筆證據、決策與實際查核日期原樣保留，405 筆逐人回報不新增、不改寫。"
   },
   "results": [
     {
@@ -23586,28 +23586,6 @@
       "auditDisposition": "retained"
     },
     {
-      "id": "wifi-linksys-velop-pro-axe5400",
-      "category": "wifi",
-      "brand": "Linksys",
-      "model": "Velop Pro AXE5400",
-      "name": "Wi-Fi 6E 三頻無線網狀路由器一入",
-      "previousReleaseDate": "2023-07-16",
-      "releaseDate": "2023-07-16",
-      "sourceUrl": "https://www.linksys.com/blogs/press/linksys-announces-velop-pro-6e-mesh-system-with-high-performance-connectivity-at-a-competitive-price",
-      "sourceTitle": "Linksys Announces Velop Pro 6E Mesh System with High-Performance Connectivity at a Competitive Price",
-      "evidenceSnippet": "Linksys official press release announces Velop Pro 6E and says it will be available July 16th.",
-      "confidence": "official",
-      "sourceKind": "agent_web_research",
-      "query": "\"Linksys\" \"Velop Pro AXE5400\" (上市 OR 發售 OR launch OR release OR available)",
-      "auditQueries": [
-        "\"Linksys\" \"Velop Pro AXE5400\" (上市 OR 發售 OR launch OR release OR available)",
-        "\"Velop Pro AXE5400\" (\"上市日\" OR \"發售日\" OR \"発売日\" OR \"available from\" OR \"release date\")"
-      ],
-      "reason": "Rechecked the exact model with two independent query forms and reopened the cited source. The source still supports 2023-07-16 under the launch/release evidence policy.",
-      "checkedAt": "2026-08-28",
-      "auditDisposition": "retained"
-    },
-    {
       "id": "wifi-synology-wrx560",
       "category": "wifi",
       "brand": "Synology",
@@ -24068,35 +24046,6 @@
       "reason": "Rechecked the exact model with two independent query forms and reopened the cited source. The source still supports 2025 under the launch/release evidence policy.",
       "checkedAt": "2026-08-28",
       "auditDisposition": "retained"
-    },
-    {
-      "id": "wifi-linksys-mx5502-3pack",
-      "category": "wifi",
-      "brand": "Linksys",
-      "model": "MX5502-AH 3入",
-      "name": "AX5400 Velop Mesh Wi-Fi 6 三入組",
-      "previousReleaseDate": "2021-12",
-      "releaseDate": "找不到",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "confidence": "not_found",
-      "sourceKind": "not_found",
-      "query": "\"Linksys\" \"MX5502-AH\" (上市 OR 發售 OR launch OR release OR available)",
-      "auditQueries": [
-        "\"Linksys\" \"MX5502-AH\" (上市 OR 發售 OR launch OR release OR available)",
-        "\"MX5502-AH\" (\"上市日\" OR \"發售日\" OR \"発売日\" OR \"available from\" OR \"release date\")"
-      ],
-      "reason": "The source only says Atlas Pro 6 had recently launched and does not state December 2021. The MX5502-AH three-pack also cannot inherit the MX5502-JP release date.",
-      "checkedAt": "2026-08-28",
-      "auditDisposition": "degraded_to_not_found",
-      "checkedSources": [
-        {
-          "url": "https://www.dcfever.com/news/readnews.php?id=32064",
-          "title": "Linksys Atlas Pro 6 Mesh WiFi 路由器試玩",
-          "outcome": "The article confirms the family was recently launched but provides no exact date for MX5502-AH three-pack."
-        }
-      ]
     },
     {
       "id": "wifi-synology-rt6600ax",
@@ -41559,6 +41508,225 @@
       ],
       "query": "\"45GX950A-B\" 台灣 上市 發售 新品 日期",
       "checkedAt": "2026-12-23",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-dyson-bp10",
+      "brand": "Dyson",
+      "category": "purifier",
+      "model": "BP10",
+      "name": "HushJet Big+Quiet 航空噴射空氣清淨機（星曜紫）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://www.cdns.com.tw/articles/1505745",
+      "sourceTitle": "中華日報｜Dyson把飛機引擎裝進清淨機！全新HushJet™ 噴射機系列重磅登場",
+      "evidenceSnippet": "2026 年 12 月 15 日報導明列 BP10 與 MP01 兩個型號於 12 月 16 日在台灣正式上市，通路包含官方商城與百貨專櫃。",
+      "confidence": "medium",
+      "sourceKind": "media",
+      "reason": "上市日期另與 Mobile01 台灣新品報導相符。",
+      "auditQueries": [
+        "Dyson \"MP01\" \"BP10\" 台灣 日 上市 正式 12月"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://shop.dyson.tw/fans-and-heaters/purifiers/dyson-hushjet-big-quiet-cool-pure-ioniser-uv-steel-violet-deep-bronze-485155-01",
+          "title": "Dyson BP10",
+          "outcome": "核對產品身分，沒有明示上市日期。"
+        },
+        {
+          "url": "https://www.cdns.com.tw/articles/1505745",
+          "title": "中華日報 2026 年 12 月 15 日報導",
+          "outcome": "次日正式在台上市。"
+        },
+        {
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+          "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台",
+          "outcome": "文中明確預告 12 月 16 日開賣。"
+        }
+      ],
+      "query": "Dyson \"MP01\" \"BP10\" 台灣 日 上市 正式 12月",
+      "checkedAt": "2026-12-24",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-dyson-mp01",
+      "brand": "Dyson",
+      "category": "purifier",
+      "model": "MP01",
+      "name": "HushJet 航空噴射空氣清淨機（晨曦粉）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://www.cdns.com.tw/articles/1505745",
+      "sourceTitle": "中華日報｜Dyson把飛機引擎裝進清淨機！全新HushJet™ 噴射機系列重磅登場",
+      "evidenceSnippet": "2026 年 12 月 15 日報導明列 BP10 與 MP01 兩個型號於 12 月 16 日在台灣正式上市，通路包含官方商城與百貨專櫃。",
+      "confidence": "medium",
+      "sourceKind": "media",
+      "reason": "上市日期另與 Mobile01 台灣新品報導相符。",
+      "auditQueries": [
+        "Dyson \"MP01\" \"BP10\" 台灣 日 上市 正式 12月"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://shop.dyson.tw/fans-and-heaters/purifiers/dyson-hushjet-cool-pure-ioniser-uv-stone-pink-satin-copper-653895-01",
+          "title": "Dyson MP01",
+          "outcome": "核對產品身分，沒有明示上市日期。"
+        },
+        {
+          "url": "https://www.cdns.com.tw/articles/1505745",
+          "title": "中華日報 2026 年 12 月 15 日報導",
+          "outcome": "次日正式在台上市。"
+        },
+        {
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+          "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台",
+          "outcome": "文中明確預告 12 月 16 日開賣。"
+        }
+      ],
+      "query": "Dyson \"MP01\" \"BP10\" 台灣 日 上市 正式 12月",
+      "checkedAt": "2026-12-24",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dh-chimei-rh-18f5wm",
+      "brand": "CHIMEI",
+      "category": "dehumidifier",
+      "model": "RH-18F5WM",
+      "name": "18L Wi-Fi 智能除濕機（額定 17.5 L/日）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "奇美規格頁與 Yahoo 自營頁沒有明示上市時間，型錄及比價資訊不足以定年。",
+      "auditQueries": [
+        "\"RH-18F5WM\" 上市 時間 年 月 奇美 2025 發表 發售"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://electronics.chimei.com.tw/dehumidifier/dehumidifier/rh-18f5wm",
+          "title": "CHIMEI RH-18F5WM",
+          "outcome": "核對產品身分，沒有明示上市日期。"
+        },
+        {
+          "url": "https://tw.buy.yahoo.com/gdsale/CHIMEI-%E5%A5%87%E7%BE%8E18L-%E6%99%BA%E8%83%BD%E9%99%A4%E6%BF%95%E6%A9%9F-RH-18F5WM-11754849.html",
+          "title": "CHIMEI 奇美18L 智能除濕機 RH-18F5WM | 10.1-14L | Yahoo購物中心",
+          "outcome": "通路未提供發售日。"
+        }
+      ],
+      "query": "\"RH-18F5WM\" 上市 時間 年 月 奇美 2025 發表 發售",
+      "checkedAt": "2026-12-24",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "vacuum-electrolux-efp81835s",
+      "category": "vacuum",
+      "brand": "Electrolux",
+      "model": "EFP81835S",
+      "name": "極適家居 800 自動集塵無線濕拖吸塵器（晨光白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.electrolux.com.tw/appliances/cordless-vacuums/efp81835s/",
+      "sourceTitle": "台灣伊萊克斯｜極適家居 800 EFP81835S 晨光白",
+      "evidenceSnippet": "原廠列水箱式濕拖、雙電池與集塵塔，未載首次發售日期。",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "reason": "台灣官網僅介紹現行機型，百貨促銷、手冊及選購文日期皆不能認定為上市日。",
+      "auditQueries": [
+        "\"EFP81835S\" site:electrolux.com.tw \"上市\"",
+        "\"伊萊克斯\" \"EFP81835S\" 2024 \"上市\" 800 自動集塵",
+        "\"EFP81835S\" 伊萊克斯 2025 2026 上市 發表"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.electrolux.com.tw/appliances/cordless-vacuums/efp81835s/",
+          "title": "台灣伊萊克斯 EFP81835S",
+          "outcome": "現行型號未明載發售日期。"
+        },
+        {
+          "url": "https://electrolux.bynder.com/asset/f498b627-ce59-4d4b-a426-7e29ebc50474/240926NGYN-pdf.pdf#page=11",
+          "title": "EFP81835S 原廠手冊",
+          "outcome": "確認電池規格，文件日期不當成上市日期。"
+        }
+      ],
+      "query": "\"EFP81835S\" site:electrolux.com.tw \"上市\"",
+      "checkedAt": "2026-12-24",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "vacuum-electrolux-efw81713",
+      "category": "vacuum",
+      "brand": "Electrolux",
+      "model": "EFW81713",
+      "name": "極適家居 800 三合一熱烘吸拖洗地機（冷峽灰）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.electrolux.com.tw/appliances/wet-dry-vacuum/efw81713/",
+      "sourceTitle": "台灣伊萊克斯｜極適家居 800 三合一熱烘吸拖洗地機 EFW81713",
+      "evidenceSnippet": "台灣官網列產品功能，未載首次開賣日期。",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "reason": "媒體報導列出全新機種與建議價，但未明列該機種首次上市時間，故不採文章日期。",
+      "auditQueries": [
+        "\"EFW81713\" site:electrolux.com.tw \"上市\"",
+        "\"伊萊克斯\" \"EFW81713\" \"上市\" 800 2025 洗地機",
+        "\"EFW81713\" 台灣 上市 新品 伊萊克斯 2025 -site:electrolux.com.tw"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.electrolux.com.tw/appliances/wet-dry-vacuum/efw81713/",
+          "title": "台灣伊萊克斯 EFW81713",
+          "outcome": "確認冷峽灰款，頁面未明列首賣日。"
+        },
+        {
+          "url": "https://www.stufftaiwan.com/2025/02/06/%E4%BC%8A%E8%90%8A%E5%85%8B%E6%96%AF%E3%80%8C%E6%A5%B5%E9%81%A9%E5%AE%B6%E5%B1%85800%E4%B8%89%E5%90%88%E4%B8%80%E7%86%B1%E7%83%98%E5%90%B8%E6%8B%96%E6%B4%97%E5%9C%B0%E6%A9%9F%E3%80%8D-%E6%8E%83/",
+          "title": "史塔夫科技事務所｜伊萊克斯極適家居 800 三合一熱烘吸拖洗地機",
+          "outcome": "文內提到推出全新機型，沒有明載開賣日，保留未知。"
+        }
+      ],
+      "query": "\"EFW81713\" site:electrolux.com.tw \"上市\"",
+      "checkedAt": "2026-12-24",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "wifi-linksys-ln1601-ah",
+      "category": "wifi",
+      "brand": "Linksys",
+      "model": "LN1601-AH",
+      "name": "Velop Micro 7 BE5000 雙頻 Mesh 路由器（香港單入版）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://support.linksys.com/kb/article/8307-hk/",
+      "sourceTitle": "Linksys 香港｜LN1600 Velop Micro 7 路由器支援",
+      "evidenceSnippet": "原廠包裝清單列 LN1601 為單入，沒有香港版首次發售日期。",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "reason": "原廠僅列韌體更新日，媒體曾預告系列開發時程，但未找到 LN1601-AH 正式上市日期。",
+      "auditQueries": [
+        "\"LN1601-AH\" \"上市\" Linksys 香港",
+        "\"Velop Micro 7\" Linksys 香港 新品 首賣 正式推出 發表",
+        "\"LN1601-AH\" \"launched\" Linksys HK site:linksys.com"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://support.linksys.com/kb/article/8307-hk/",
+          "title": "Linksys 香港｜LN1600 系列",
+          "outcome": "確認單入規格，未標明上市日。"
+        },
+        {
+          "url": "https://www.linksys.com/pages/velop-micro-7-mesh-system",
+          "title": "Linksys Velop Micro 7 Mesh System",
+          "outcome": "原廠產品介紹沒有香港版首賣日期。"
+        },
+        {
+          "url": "https://www.obstore.com.hk/products/linksys-velop-micro-7-mesh-be5000-wifi-7-system?variant=45167245066431",
+          "title": "Velop Micro 7 Mesh 網狀 BE5000 WiFi 7 系統",
+          "outcome": "確認香港單入版本，不以售價、庫存或上架日期推定上市時間。"
+        }
+      ],
+      "query": "\"LN1601-AH\" \"上市\" Linksys 香港",
+      "checkedAt": "2026-12-24",
       "auditDisposition": "newly_researched"
     }
   ]

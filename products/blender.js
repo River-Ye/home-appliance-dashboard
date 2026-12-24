@@ -405,7 +405,7 @@
       "currency": "USD",
       "amount": 99.99,
       "converted": 3310,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Ninja BN701 同規格原購買頁公開價 USD 99.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -449,7 +449,7 @@
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-23 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-24 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -590,22 +590,22 @@
     "name": "VITA PREP3 多功能營養調理機",
     "price": {
       "currency": "TWD",
-      "amount": 23375,
-      "converted": 23375,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 24750,
+      "converted": 24750,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 23,375，購前請先確認供貨與實際金額。"
+      "note": "2026-12-24 PChome 單件 NT$24,750。VITA PREP 3 台灣公司貨，含 2 L 容杯，廠商預計 12 月 28 日出貨。未扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY9TA900G068X/000001_1782790517.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/product/622427",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAY9T-A900G068X",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "3 匹馬力",
       "高轉速",
       "美國原廠貨",
       "商家用"
     ],
-    "description": "Vitamix VITA PREP 3 是商用級高馬力調理機，2026-07-30 改以 momo 台灣公司貨現貨頁整理售價與保固。",
+    "description": "Vitamix VITA PREP 3 是三匹馬力的商用級調理機，適合常做大份量濃湯或堅果醬的人。",
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -618,7 +618,7 @@
     "recommendation": "同類推薦：補入 Vitamix、Blendtec 與加熱破壁機，方便比較馬力、容量與保固。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "momo 標示 1 年保固",
+    "warranty": "賣場保固欄列一年，內文另列馬達七年、主機三年、杯子刀座一年。請向台灣代理商核對保證書與使用限制。",
     "tags": [
       "Vitamix",
       "旗艦",
@@ -626,17 +626,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 23375,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-30",
-      "note": "momo exact-model 頁於 2026-07-30 顯示公開 9 折現價 NT$24,300，但單次當期價格沒有可重現的歷史曲線或最低點日期，不能推定為史低；另查 BigGo、FindPrice 與 LBJ 仍未找到可採用的同型號可信新品歷史最低價。"
+      "converted": 23375,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAY9T-A900G068X",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Vitamix VITA PREP 3 三匹馬力商用調理機",
+      "evidenceSnippet": "PChome DMAY9T-A900G068X 的Vitamix VITA PREP 3 三匹馬力商用調理機，Lowcast 共記錄 79 天，2026-11-10 的價格為期間最低 NT$23,375。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "限台灣公司貨整機，排除容杯零件。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1022,17 +1022,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 28200,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Blendtec Connoisseur 825: Momo富邦購物 【Blendtec】美國製3.8匹數位調理機果汁機冰沙機(CONNOISSEUR 825 SPACESAVER) 型號/規格不相符；LBJ Blendtec Connoisseur 825: Momo富邦購物 【Blendtec】高效能食物調理機 鑑賞家825-尊爵黑(CONNOISSEUR825公司貨附5角容杯x1) 型號/規格不相符；LBJ Blendtec Connoisseur 825: Yahoo購物中心 【Blendtec】 高效能食物調理機 鑑賞家825-尊爵黑(CONNOISSEUR825公司貨附5角容杯x1) 型號/規格不相符。"
+      "converted": 28200,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/QBAO0G-A900A6DWK",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Blendtec Connoisseur 825 SpaceSaver 調理機",
+      "evidenceSnippet": "PChome QBAO0G-A900A6DWK 的Blendtec Connoisseur 825 SpaceSaver 調理機，Lowcast 共記錄 45 天，2026-10-31 的價格為期間最低 NT$28,200。當日同品號 API 公開價相同，庫存 1 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "只採 3.8 匹 SpaceSaver 版本，現時供貨另查。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1476,15 +1476,15 @@
     "name": "免清洗多功能破壁豆漿機",
     "price": {
       "currency": "TWD",
-      "amount": 9480,
-      "converted": 9480,
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 7971,
+      "converted": 7971,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-24 PChome 單件 NT$7,971。九陽遠航灰單機，排除外箱瑕疵及加贈點心機的刊登。未扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY01A900GFJCO/000001_1780310319.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAY01-A900GFJCO",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAYGB-A900H26GE",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "免清洗",
       "破壁豆漿",
@@ -1504,7 +1504,7 @@
     "recommendation": "補充推薦：免清洗多功能破壁豆漿機 的優勢在自動清洗省事，但仍建議把體積較大納入取捨。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "台灣通路列一年保固，請保留發票並核對隨附保證書。",
     "tags": [
       "免清洗",
       "豆漿",
@@ -1513,16 +1513,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 8342,
+      "amount": 7971,
       "currency": "TWD",
-      "converted": 8342,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAY01-A900GFJCO",
-      "sourceTitle": "PChome 24h 購物：【Joyoung九陽】免清洗多功能破壁豆漿機DJ10M-K96G",
-      "evidenceSnippet": "PChome 24h 購物於 2026-11-04 顯示同型號可信新品公開價 NT$8,342，低於既有史低 NT$8,532。",
+      "converted": 7971,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAYGB-A900H26GE",
+      "sourceTitle": "Joyoung DJ10M-K96G 原商品頁",
+      "evidenceSnippet": "2026-12-24 原商品主標題：免清洗多功能破壁豆漿機DJ10M-K96G(遠航灰)；PChome DMAYGB-A900H26GE 商品主區與同一貨號 API 價格均為 NT$7,971，庫存 1，可加入購物車。九陽遠航灰單機，排除外箱瑕疵及加贈點心機的刊登。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-04",
-      "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "checkedAt": "2026-12-24",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

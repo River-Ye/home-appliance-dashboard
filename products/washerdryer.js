@@ -335,9 +335,9 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T23:59:59+08:00。"
+      "note": "2026-12-24 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-25T10:00:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1296,9 +1296,9 @@
       "currency": "TWD",
       "amount": 21912,
       "converted": 21912,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T08:59:59+08:00。"
+      "note": "2026-12-24 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T08:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -2340,10 +2340,10 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900KAQP8/000007_1794412889.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 82900,
-      "converted": 82900,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 PChome 同WD-S1818PB公開價NT$82,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 79112,
+      "converted": 79112,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 同WD-S1818PB公開價NT$79,112，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2452,11 +2452,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPAI1LA900IXKBU/000007_1752484626.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 92900,
-      "converted": 92900,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 88112,
+      "converted": 88112,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同WD-S2220B公開價NT$92,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 PChome 同WD-S2220B公開價NT$88,112，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -2665,8 +2665,8 @@
       "currency": "TWD",
       "amount": 37716,
       "converted": 37716,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 PChome 同NA-SD10TB公開價NT$37,716，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T08:59:59+08:00。",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 同NA-SD10TB公開價NT$37,716，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -3084,16 +3084,16 @@
       "currency": "TWD",
       "amount": 16999,
       "converted": 16999,
-      "confidence": "小米台灣官方商城 2026-08-28 exact-model 現售頁公開售價；頁面可直接選購",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "note": "2026-12-24 PChome 單件 NT$16,999。小米台灣 12.5 kg 洗脫烘，頁面列拆箱定位，贈品未折價。未扣個人券、點數或刷卡回饋。"
     },
     "image": "https://i02.appmifile.com/848_item_tw/10/08/2026/71e821007cadfa79a8a0ff484e14242a!600x600!85.png",
-    "buyUrl": "https://www.mi.com/tw/buy/product/mijia-front-load-washer-dryer-pro-12-5-kg",
-    "buyLabel": "小米台灣官方商城（來源待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1R-A900KCT9U",
+    "buyLabel": "PChome 24h購物",
     "installation": {
       "status": "not_stated",
-      "note": "小米台灣另有洗衣機授權到府安裝服務與收費條款，但 exact-model 購買頁未明示基本安裝是否包含；樓層搬運、舊機拆卸、進排水、插座與特殊施工費用需於下單前確認。"
+      "note": "賣場列拆箱定位，指定地區可約快速安裝。基本接管、舊機拆卸、樓層搬運及特殊施工是否加價須先確認。"
     },
     "specs": [
       "洗/乾容量：12.5kg / 8kg",
@@ -3109,12 +3109,12 @@
     "pros": [
       "NT$16,999 即有 12.5/8kg、1400rpm 與自動投入，規格價格比突出",
       "3D 濕度感測、蒸氣、清新防皺與 App 遠端控制功能完整",
-      "台灣官方商城現售，整機 2 年、直驅馬達 12 年原廠保固"
+      "整機兩年、直驅馬達十二年原廠保固"
     ],
     "cons": [
       "乾衣 8kg 小於洗衣 12.5kg，滿載洗衣時通常需分批乾燥",
       "2026-08-28 才在台灣首發，尚缺長期在地使用與維修經驗",
-      "淨重 71kg，購買頁未明示基本安裝是否包含，搬運與施工邊界要先確認"
+      "淨重 71 kg，先確認搬運動線與水電施工範圍"
     ],
     "bestFor": "預算約兩萬元、需要大容量洗衣與中容量乾衣，且已使用米家生態系的家庭。",
     "recommendation": "新品高 CP 候選：WD125MJA12TW 的容量、智慧功能與原廠保固很有競爭力；因台灣首發且長期口碑仍待累積，先不取代既有 Top Pick。",
@@ -3130,17 +3130,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 14459,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-28",
-      "note": "本機 2026-08-28 才正式發售；小米官方與 PChome NT$16,999 只證明首發現價。BigGo exact-model 查無結果、FindPrice 無符合商品、LBJ 無符合商品與歷史 pid，未找到具日期可重現的可信新品歷史價格，故不以首發現價推定史低。"
+      "converted": 14459,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1R-A900KCT9U",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome 小米米家 WD125MJA12TW 智慧洗脫烘滾筒洗衣機 Pro 12.5 公斤",
+      "evidenceSnippet": "PChome DPAI1R-A900KCT9U 的小米米家 WD125MJA12TW 智慧洗脫烘滾筒洗衣機 Pro 12.5 公斤，Lowcast 共記錄 93 天，2026-12-18 的價格為期間最低 NT$14,459。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "通路規格與貨號均對應 WD125MJA12TW，排除其他容量。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3871,18 +3871,18 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 64210,
-      "converted": 64210,
+      "amount": 65228,
+      "converted": 65228,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 樂天商品頁僅顯示安全驗證，無法核實同款售價與供貨。 保留先前參考價 TWD 64,210，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 單件 NT$65,228。曜墨灰右開，單件 92 折至 2026-12-31 23:59，含基本安裝。未扣個人券、點數或刷卡回饋。"
     },
-    "buyUrl": "https://www.rakuten.com.tw/shop/dianqilife/product/fu0uxriv4/",
-    "buyLabel": "樂天市場 家電生活館",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLN2",
+    "buyLabel": "PChome 24h購物",
     "image": "https://tshop.r10s.com/d25/642/e87d/16a3/02dd/ad99/dd4a/4aa5f0b6a10748f462393f.jpg?_ex=486x486",
     "installation": {
       "status": "included_basic",
-      "note": "右開 SKU 刊登明示含基本安裝及舊機回收。通路預估約 7–14 天送達，最終運費依訂單。請先確認樓層搬運、進排水、接地、門向與加作費用。"
+      "note": "賣場列明拆箱定位、既有水龍頭接管及舊機回收。偏遠地區、吊掛、增設水龍頭或變更管線須另估。"
     },
     "specs": [
       "洗/乾容量：15kg / 8kg",
@@ -3929,7 +3929,7 @@
       "sourceKind": "not_found",
       "confidence": "not_found",
       "checkedAt": "2026-11-18",
-      "note": "同門向 Lowcast PChome SKU 的歷史曲線低點 NT$65,228，高於本次已核實含基本安裝的公開現價；比價撿便宜與飛比的較低數字尚無同日同款可購、價格條件與配送安裝證據。現價不直接推為史低。"
+      "note": "2026-11-18 查得右開款 PChome 歷史曲線低點 NT$65,228，高於當時樂天含基本安裝的 NT$64,210。比價網站的更低報價缺少同日庫存或安裝條件，未列為史低。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -1,12 +1,12 @@
 {
   "summary": {
-    "checkedAt": "2026-12-23T00:00:00+08:00",
-    "total": 1338,
+    "checkedAt": "2026-12-24T00:00:00+08:00",
+    "total": 1342,
     "commonIssueProducts": 56,
-    "noCommonIssueProducts": 1282,
+    "noCommonIssueProducts": 1286,
     "pendingManualReview": 0,
     "commonIssues": 57,
-    "searchUnavailable": 610,
+    "searchUnavailable": 608,
     "threshold": {
       "minimumDistinctUsers": 6,
       "minimumPlatforms": 2,
@@ -73,9 +73,10 @@
       "2026-12-20 僅新增 HITACHI RD-380VJ、HITACHI RD-520VJ、ASUS PG32UCWM 的獨立逐型號研究；既有1323筆證據、決策與實際查核日期原樣保留，398筆逐人回報不新增、不改寫。",
       "2026-12-21 僅新增 HITACHI RD-340VJ、HITACHI RD-460VJ、Honeywell HN16LN、ASUS PG32UCDM3、Ecovacs DEEBOT T90S PRO 的獨立逐型號研究；既有1326筆證據、決策與實際查核日期原樣保留，保留原有398筆逐人回報，新增7筆 PG32UCDM3 海外到貨損傷的一手紀錄。",
       "2026-12-22 僅新增 TP-Link Archer BE225、TP-Link Archer GE230、Panasonic NA-V150TT 的獨立逐型號研究；同步 KBKCK3UH6 名稱與選項標示，保留舊查核的原始摘錄、決策與日期，405筆逐人回報不新增、不改寫。",
-      "2026-12-23 僅新增 Mitsubishi Electric MJ-EV220KX-TW、Philips AC2220/80、Panasonic F-P75MH、LG 45GX950A-B 的獨立逐型號研究。既有 1334 筆證據、決策與實際查核日期原樣保留，405 筆逐人回報不新增、不改寫。"
+      "2026-12-23 僅新增 Mitsubishi Electric MJ-EV220KX-TW、Philips AC2220/80、Panasonic F-P75MH、LG 45GX950A-B 的獨立逐型號研究。既有 1334 筆證據、決策與實際查核日期原樣保留，405 筆逐人回報不新增、不改寫。",
+      "2026-12-24 移除 2 筆經原廠確認停產的 Linksys 商品，補入 Dyson BP10、Dyson MP01、CHIMEI RH-18F5WM、Electrolux EFP81835S、Electrolux EFW81713、Linksys LN1601-AH 的獨立逐型號研究。其餘 1336 筆證據、決策與實際查核日期原樣保留，405 筆逐人回報不新增、不改寫。"
     ],
-    "researchedThisRun": 4
+    "researchedThisRun": 6
   },
   "results": [
     {
@@ -98259,125 +98260,6 @@
       "rejectedCandidates": []
     },
     {
-      "id": "wifi-linksys-velop-pro-axe5400",
-      "category": "wifi",
-      "brand": "Linksys",
-      "model": "Velop Pro AXE5400",
-      "name": "Wi-Fi 6E 三頻無線網狀路由器一入",
-      "identity": {
-        "canonicalModel": "Velop Pro AXE5400",
-        "lookupLabel": "Linksys Velop Pro AXE5400",
-        "aliases": [
-          "Linksys Velop Pro AXE5400",
-          "Linksys AXE5400"
-        ],
-        "evidenceUrl": "https://24h.pchome.com.tw/prod/DRAFL7-A900IJMF6"
-      },
-      "workflowStatus": "completed",
-      "manualReview": {
-        "status": "completed",
-        "decision": "no_common_issue",
-        "reviewedAt": "2026-08-29",
-        "checkedPlatforms": [
-          "Reddit",
-          "Mobile01",
-          "PTT",
-          "Dcard",
-          "YouTube"
-        ],
-        "queries": [
-          {
-            "platform": "Reddit",
-            "query": "site:reddit.com \"Linksys Velop Pro AXE5400\" (problem OR issue OR defect OR failure)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-            "targetHost": "reddit.com"
-          },
-          {
-            "platform": "Mobile01",
-            "query": "site:mobile01.com \"Linksys Velop Pro AXE5400\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "mobile01.com"
-          },
-          {
-            "platform": "PTT",
-            "query": "site:ptt.cc \"Linksys Velop Pro AXE5400\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "ptt.cc"
-          },
-          {
-            "platform": "Dcard",
-            "query": "site:dcard.tw \"Linksys Velop Pro AXE5400\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "dcard.tw"
-          },
-          {
-            "platform": "YouTube",
-            "query": "\"Linksys Velop Pro AXE5400\" problem issue defect failure broken 災情 故障 異常",
-            "queryUrl": "https://www.youtube.com/results?search_query=%22Linksys%20Velop%20Pro%20AXE5400%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-            "targetHost": "youtube.com"
-          }
-        ],
-        "candidateDisposition": "Velop Pro AXE5400：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-        "representativeSources": [],
-        "candidateReviews": [],
-        "reviewerNote": "Velop Pro AXE5400：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-        "attestation": "manual_cross_site_search_reviewed_no_candidate"
-      },
-      "issueResearch": {
-        "status": "no_common_issue",
-        "checkedAt": "2026-08-29",
-        "summary": "截至查核日，查無達門檻的集中負評／災情",
-        "issues": [],
-        "checkedSources": [
-          {
-            "platform": "Reddit",
-            "query": "site:reddit.com \"Linksys Velop Pro AXE5400\" (problem OR issue OR defect OR failure)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-            "targetHost": "reddit.com"
-          },
-          {
-            "platform": "Mobile01",
-            "query": "site:mobile01.com \"Linksys Velop Pro AXE5400\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "mobile01.com"
-          },
-          {
-            "platform": "PTT",
-            "query": "site:ptt.cc \"Linksys Velop Pro AXE5400\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "ptt.cc"
-          },
-          {
-            "platform": "Dcard",
-            "query": "site:dcard.tw \"Linksys Velop Pro AXE5400\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Linksys%20Velop%20Pro%20AXE5400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "dcard.tw"
-          },
-          {
-            "platform": "YouTube",
-            "query": "\"Linksys Velop Pro AXE5400\" problem issue defect failure broken 災情 故障 異常",
-            "queryUrl": "https://www.youtube.com/results?search_query=%22Linksys%20Velop%20Pro%20AXE5400%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-            "targetHost": "youtube.com"
-          }
-        ]
-      },
-      "searchChecks": [
-        {
-          "platform": "Yahoo Search",
-          "query": "(\"Linksys Velop Pro AXE5400\" OR \"Linksys AXE5400\") (problem OR issue OR defect OR failure OR 災情 OR 故障 OR 負評) (site:mobile01.com OR site:dcard.tw OR site:ptt.cc OR site:reddit.com OR site:snbforums.com OR site:52asus.com)",
-          "searchUrl": "https://search.yahoo.com/search?p=(%22Linksys%20Velop%20Pro%20AXE5400%22%20OR%20%22Linksys%20AXE5400%22)%20(problem%20OR%20issue%20OR%20defect%20OR%20failure%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)%20(site%3Amobile01.com%20OR%20site%3Adcard.tw%20OR%20site%3Aptt.cc%20OR%20site%3Areddit.com%20OR%20site%3Asnbforums.com%20OR%20site%3A52asus.com)",
-          "result": "search_unavailable",
-          "resultCount": 0,
-          "candidateUrls": [],
-          "candidates": [],
-          "inspectedAt": "2026-08-29T00:00:00+08:00",
-          "error": "fetch failed"
-        }
-      ],
-      "evidence": [],
-      "rejectedCandidates": []
-    },
-    {
       "id": "wifi-synology-wrx560",
       "category": "wifi",
       "brand": "Synology",
@@ -103129,125 +103011,6 @@
           "platform": "Yahoo Search",
           "query": "(\"NETGEAR Nighthawk RS100\" OR \"NETGEAR RS100\") (problem OR issue OR defect OR failure OR 災情 OR 故障 OR 負評) (site:mobile01.com OR site:dcard.tw OR site:ptt.cc OR site:reddit.com OR site:snbforums.com OR site:52asus.com)",
           "searchUrl": "https://search.yahoo.com/search?p=(%22NETGEAR%20Nighthawk%20RS100%22%20OR%20%22NETGEAR%20RS100%22)%20(problem%20OR%20issue%20OR%20defect%20OR%20failure%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)%20(site%3Amobile01.com%20OR%20site%3Adcard.tw%20OR%20site%3Aptt.cc%20OR%20site%3Areddit.com%20OR%20site%3Asnbforums.com%20OR%20site%3A52asus.com)",
-          "result": "search_unavailable",
-          "resultCount": 0,
-          "candidateUrls": [],
-          "candidates": [],
-          "inspectedAt": "2026-08-29T00:00:00+08:00",
-          "error": "fetch failed"
-        }
-      ],
-      "evidence": [],
-      "rejectedCandidates": []
-    },
-    {
-      "id": "wifi-linksys-mx5502-3pack",
-      "category": "wifi",
-      "brand": "Linksys",
-      "model": "MX5502-AH 3入",
-      "name": "AX5400 Velop Mesh Wi-Fi 6 三入組",
-      "identity": {
-        "canonicalModel": "MX5502-AH",
-        "lookupLabel": "Linksys MX5502-AH 3入",
-        "aliases": [
-          "Linksys MX5502-AH 3入",
-          "Linksys MX5502-AH"
-        ],
-        "evidenceUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8Linksys-MX5502-AH-AX5400-Velop-Mesh-WiFi-6%E9%9B%99%E9%A0%BB%E7%B6%B2-12019533.html"
-      },
-      "workflowStatus": "completed",
-      "manualReview": {
-        "status": "completed",
-        "decision": "no_common_issue",
-        "reviewedAt": "2026-08-29",
-        "checkedPlatforms": [
-          "Reddit",
-          "Mobile01",
-          "PTT",
-          "Dcard",
-          "YouTube"
-        ],
-        "queries": [
-          {
-            "platform": "Reddit",
-            "query": "site:reddit.com \"Linksys MX5502-AH 3入\" (problem OR issue OR defect OR failure)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-            "targetHost": "reddit.com"
-          },
-          {
-            "platform": "Mobile01",
-            "query": "site:mobile01.com \"Linksys MX5502-AH 3入\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "mobile01.com"
-          },
-          {
-            "platform": "PTT",
-            "query": "site:ptt.cc \"Linksys MX5502-AH 3入\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "ptt.cc"
-          },
-          {
-            "platform": "Dcard",
-            "query": "site:dcard.tw \"Linksys MX5502-AH 3入\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "dcard.tw"
-          },
-          {
-            "platform": "YouTube",
-            "query": "\"Linksys MX5502-AH 3入\" problem issue defect failure broken 災情 故障 異常",
-            "queryUrl": "https://www.youtube.com/results?search_query=%22Linksys%20MX5502-AH%203%E5%85%A5%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-            "targetHost": "youtube.com"
-          }
-        ],
-        "candidateDisposition": "MX5502-AH 3入：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-        "representativeSources": [],
-        "candidateReviews": [],
-        "reviewerNote": "MX5502-AH 3入：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-        "attestation": "manual_cross_site_search_reviewed_no_candidate"
-      },
-      "issueResearch": {
-        "status": "no_common_issue",
-        "checkedAt": "2026-08-29",
-        "summary": "截至查核日，查無達門檻的集中負評／災情",
-        "issues": [],
-        "checkedSources": [
-          {
-            "platform": "Reddit",
-            "query": "site:reddit.com \"Linksys MX5502-AH 3入\" (problem OR issue OR defect OR failure)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-            "targetHost": "reddit.com"
-          },
-          {
-            "platform": "Mobile01",
-            "query": "site:mobile01.com \"Linksys MX5502-AH 3入\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "mobile01.com"
-          },
-          {
-            "platform": "PTT",
-            "query": "site:ptt.cc \"Linksys MX5502-AH 3入\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "ptt.cc"
-          },
-          {
-            "platform": "Dcard",
-            "query": "site:dcard.tw \"Linksys MX5502-AH 3入\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Linksys%20MX5502-AH%203%E5%85%A5%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "dcard.tw"
-          },
-          {
-            "platform": "YouTube",
-            "query": "\"Linksys MX5502-AH 3入\" problem issue defect failure broken 災情 故障 異常",
-            "queryUrl": "https://www.youtube.com/results?search_query=%22Linksys%20MX5502-AH%203%E5%85%A5%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-            "targetHost": "youtube.com"
-          }
-        ]
-      },
-      "searchChecks": [
-        {
-          "platform": "Yahoo Search",
-          "query": "(\"Linksys MX5502-AH 3入\" OR \"Linksys MX5502-AH\") (problem OR issue OR defect OR failure OR 災情 OR 故障 OR 負評) (site:mobile01.com OR site:dcard.tw OR site:ptt.cc OR site:reddit.com OR site:snbforums.com OR site:52asus.com)",
-          "searchUrl": "https://search.yahoo.com/search?p=(%22Linksys%20MX5502-AH%203%E5%85%A5%22%20OR%20%22Linksys%20MX5502-AH%22)%20(problem%20OR%20issue%20OR%20defect%20OR%20failure%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)%20(site%3Amobile01.com%20OR%20site%3Adcard.tw%20OR%20site%3Aptt.cc%20OR%20site%3Areddit.com%20OR%20site%3Asnbforums.com%20OR%20site%3A52asus.com)",
           "result": "search_unavailable",
           "resultCount": 0,
           "candidateUrls": [],
@@ -261013,6 +260776,2110 @@
             "targetHost": "reddit.com",
             "query": "site:reddit.com \"45GX950A-B\" (problem OR issue OR defect OR failure)",
             "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%2245GX950A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "purifier-dyson-bp10",
+      "brand": "Dyson",
+      "category": "purifier",
+      "model": "BP10",
+      "name": "HushJet Big+Quiet 航空噴射空氣清淨機（星曜紫）",
+      "identity": {
+        "canonicalModel": "BP10",
+        "lookupLabel": "Dyson BP10",
+        "aliases": [
+          "Dyson BP10",
+          "【新品上市】Dyson HushJet™ 航空噴射空氣清淨機 BP10 / Dyson 噴射機 (星曜紫)"
+        ],
+        "evidenceUrl": "https://shop.dyson.tw/fans-and-heaters/purifiers/dyson-hushjet-big-quiet-cool-pure-ioniser-uv-steel-violet-deep-bronze-485155-01"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:01.799Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 3,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+            "https://www.mobile01.com/topicdetail.php?f=731&t=7324062",
+            "https://www.mobile01.com/topicdetail.php?f=731&p=11&t=7324062"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+              "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台",
+              "snippet": "發表文列兩款售價，前兩則回覆著重造型及定價。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7324062",
+              "title": "Dyson BP10 開箱實測",
+              "snippet": "撕紙測試中感測器有反應，作者另示範遙控器與手機操控。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&p=11&t=7324062",
+              "title": "BP10 開箱討論末頁",
+              "snippet": "兩人談到機身偏大及小宅擺放，其中一人考慮選 MP01。"
+            }
+          ],
+          "inspectedAt": "2026-12-23T23:38:10.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:02.429Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:12.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:02.586Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:14.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com Dyson \"BP10\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dyson%20%22BP10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:02.728Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com Dyson \"BP10\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20Dyson%20%22BP10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:16.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+          "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台",
+          "locator": "首篇與第 2、3 樓",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Deelin",
+            "幸福人生遊四海",
+            "程蝶依"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "發表文列兩款售價，前兩則回覆著重造型及定價。",
+          "specificReason": "新品規格與購買觀感，沒有使用 BP10 後遇到故障的描述。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "新品規格與購買觀感，沒有使用 BP10 後遇到故障的描述。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7324062",
+          "title": "Dyson BP10 開箱實測",
+          "locator": "Deelin 首篇，文章編號 93824364，感測及操控段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Deelin"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "撕紙測試中感測器有反應，作者另示範遙控器與手機操控。",
+          "specificReason": "單篇開箱測試沒有反覆失靈描述，不能以引用次數計人。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "單篇開箱測試沒有反覆失靈描述，不能以引用次數計人。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=11&t=7324062",
+          "title": "BP10 開箱討論末頁",
+          "locator": "查詢網址顯示第 8 頁，72 至 73 樓",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "神阪光",
+            "jadelee10"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "兩人談到機身偏大及小宅擺放，其中一人考慮選 MP01。",
+          "specificReason": "看完尺寸比較的選購意見，未交代持有 BP10 或實際故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "看完尺寸比較的選購意見，未交代持有 BP10 或實際故障。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "purifier-dyson-bp10",
+        "brand": "Dyson",
+        "category": "purifier",
+        "model": "BP10",
+        "name": "HushJet Big+Quiet 航空噴射空氣清淨機（星曜紫）",
+        "status": "completed",
+        "reviewedAt": "2026-12-24",
+        "reviewBatch": "purifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "BP10 發表文、實測與回覆中的體積意見和購買考量，未構成同款故障回報。",
+        "reviewerNote": "以 Dyson BP10 搜尋四站。核對 Mobile01 作者、原文與回應，合併行動版及重複分頁。PTT 的音樂遊戲分數等同字串已排除。",
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+            "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台",
+            "locator": "首篇與第 2、3 樓",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Deelin",
+              "幸福人生遊四海",
+              "程蝶依"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "發表文列兩款售價，前兩則回覆著重造型及定價。",
+            "specificReason": "新品規格與購買觀感，沒有使用 BP10 後遇到故障的描述。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7324062",
+            "title": "Dyson BP10 開箱實測",
+            "locator": "Deelin 首篇，文章編號 93824364，感測及操控段落",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Deelin"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "撕紙測試中感測器有反應，作者另示範遙控器與手機操控。",
+            "specificReason": "單篇開箱測試沒有反覆失靈描述，不能以引用次數計人。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=11&t=7324062",
+            "title": "BP10 開箱討論末頁",
+            "locator": "查詢網址顯示第 8 頁，72 至 73 樓",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "神阪光",
+              "jadelee10"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "兩人談到機身偏大及小宅擺放，其中一人考慮選 MP01。",
+            "specificReason": "看完尺寸比較的選購意見，未交代持有 BP10 或實際故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dyson \"BP10\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dyson%20%22BP10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dyson \"BP10\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20Dyson%20%22BP10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+            "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7324062",
+            "title": "Dyson BP10 開箱實測"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=11&t=7324062",
+            "title": "BP10 開箱討論末頁"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-24",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dyson \"BP10\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dyson%20%22BP10%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dyson \"BP10\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dyson%20%22BP10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dyson \"BP10\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20Dyson%20%22BP10%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "purifier-dyson-mp01",
+      "brand": "Dyson",
+      "category": "purifier",
+      "model": "MP01",
+      "name": "HushJet 航空噴射空氣清淨機（晨曦粉）",
+      "identity": {
+        "canonicalModel": "MP01",
+        "lookupLabel": "Dyson MP01",
+        "aliases": [
+          "Dyson MP01",
+          "【新品上市】Dyson HushJet™ 航空噴射空氣清淨機 MP01 / Dyson 噴射機 (晨曦粉)"
+        ],
+        "evidenceUrl": "https://shop.dyson.tw/fans-and-heaters/purifiers/dyson-hushjet-cool-pure-ioniser-uv-stone-pink-satin-copper-653895-01"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:05.098Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 2,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+            "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7323949"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+              "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台",
+              "snippet": "報導列出 MP01 的兩種配色與開賣日期，並比較兩機的適用空間。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7323949",
+              "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台（第 2 頁）",
+              "snippet": "留言針對外型與工業設計表示看法，未說明已經購入哪一款。"
+            }
+          ],
+          "inspectedAt": "2026-12-23T23:38:19.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:05.210Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:21.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:05.336Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:23.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com Dyson \"MP01\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dyson%20%22MP01%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:05.449Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com Dyson \"MP01\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20Dyson%20%22MP01%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:25.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+          "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台",
+          "locator": "Deelin 首篇，兩款機型配色與售價段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Deelin"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "報導列出 MP01 的兩種配色與開賣日期，並比較兩機的適用空間。",
+          "specificReason": "新品介紹沒有可歸於 MP01 晨曦粉版本的故障或維修個案。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "新品介紹沒有可歸於 MP01 晨曦粉版本的故障或維修個案。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7323949",
+          "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台（第 2 頁）",
+          "locator": "第 18 至 20 樓，文章 93826194、93827175、93827495",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "robertwu0518",
+            "Motor123",
+            "有錢人小迷糊"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "留言針對外型與工業設計表示看法，未說明已經購入哪一款。",
+          "specificReason": "雙機討論的外觀喜好無法確認為 MP01 使用者親身故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "雙機討論的外觀喜好無法確認為 MP01 使用者親身故障。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "purifier-dyson-mp01",
+        "brand": "Dyson",
+        "category": "purifier",
+        "model": "MP01",
+        "name": "HushJet 航空噴射空氣清淨機（晨曦粉）",
+        "status": "completed",
+        "reviewedAt": "2026-12-24",
+        "reviewBatch": "purifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "MP01 有發表報導和外型討論，未見多位買家對相同故障的具體敘述。",
+        "reviewerNote": "按 Dyson MP01 分查四站，核對 Mobile01 原發表文與第二頁，排除 PTT 變形金剛玩具的同名型號。未把 BP10 測試當成本款使用心得。",
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+            "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台",
+            "locator": "Deelin 首篇，兩款機型配色與售價段落",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Deelin"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "報導列出 MP01 的兩種配色與開賣日期，並比較兩機的適用空間。",
+            "specificReason": "新品介紹沒有可歸於 MP01 晨曦粉版本的故障或維修個案。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7323949",
+            "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台（第 2 頁）",
+            "locator": "第 18 至 20 樓，文章 93826194、93827175、93827495",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "robertwu0518",
+              "Motor123",
+              "有錢人小迷糊"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "留言針對外型與工業設計表示看法，未說明已經購入哪一款。",
+            "specificReason": "雙機討論的外觀喜好無法確認為 MP01 使用者親身故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dyson \"MP01\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dyson%20%22MP01%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dyson \"MP01\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20Dyson%20%22MP01%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7323949",
+            "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7323949",
+            "title": "Dyson HushJet 噴射機系列空氣清淨機正式登台（第 2 頁）"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-24",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dyson \"MP01\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dyson%20%22MP01%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dyson \"MP01\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dyson%20%22MP01%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dyson \"MP01\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20Dyson%20%22MP01%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dh-chimei-rh-18f5wm",
+      "brand": "CHIMEI",
+      "category": "dehumidifier",
+      "model": "RH-18F5WM",
+      "name": "18L Wi-Fi 智能除濕機（額定 17.5 L/日）",
+      "identity": {
+        "canonicalModel": "RH-18F5WM",
+        "lookupLabel": "CHIMEI RH-18F5WM",
+        "aliases": [
+          "CHIMEI RH-18F5WM",
+          "CHIMEI 奇美18L 智能除濕機 RH-18F5WM | 10.1-14L | Yahoo購物中心"
+        ],
+        "evidenceUrl": "https://electronics.chimei.com.tw/dehumidifier/dehumidifier/rh-18f5wm"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:07.116Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:27.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:07.239Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:29.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:07.358Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:31.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RH-18F5WM\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-18F5WM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:07.476Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 未返回同時符合網站與完整機型的結果，另行分站搜尋。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RH-18F5WM\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-18F5WM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:38:33.000Z",
+          "note": "分站搜尋並核對機型，另附 Google 重查入口。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [],
+      "reports": [],
+      "manualReview": {
+        "id": "dh-chimei-rh-18f5wm",
+        "brand": "CHIMEI",
+        "category": "dehumidifier",
+        "model": "RH-18F5WM",
+        "name": "18L Wi-Fi 智能除濕機（額定 17.5 L/日）",
+        "status": "completed",
+        "reviewedAt": "2026-12-24",
+        "reviewBatch": "dehumidifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate",
+        "candidateDisposition": "RH-18F5WM 在四個指定網站查詢均未找到可核對的完整型號使用者回報，商品介紹與賣場規格不計。",
+        "reviewerNote": "逐項核對 RH-18F5WM 限站查詢與一般心得搜尋，結果以品牌、賣場和比價資料為主。未將其他容量或相似型號的評論計入。",
+        "candidateReviews": [],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-18F5WM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-18F5WM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-18F5WM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-18F5WM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": []
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-24",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-18F5WM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-18F5WM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-18F5WM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-18F5WM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vacuum-electrolux-efp81835s",
+      "category": "vacuum",
+      "brand": "Electrolux",
+      "model": "EFP81835S",
+      "name": "極適家居 800 自動集塵無線濕拖吸塵器（晨光白）",
+      "identity": {
+        "canonicalModel": "EFP81835S",
+        "lookupLabel": "Electrolux EFP81835S",
+        "aliases": [
+          "Electrolux EFP81835S",
+          "【Electrolux 伊萊克斯】極適家居800無線濕拖吸塵器 (EFP81835S)"
+        ],
+        "evidenceUrl": "https://www.electrolux.com.tw/appliances/cordless-vacuums/efp81835s/"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:40:06.322Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:40:06.591Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:40:06.802Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"EFP81835S\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22EFP81835S%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:40:06.908Z",
+          "rawResultCount": 6,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 2,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=728&t=7087692",
+            "https://www.mobile01.com/topicdetail.php?f=728&t=7208365"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7087692",
+              "title": "買新的吸塵器有什麼好建議嗎？",
+              "snippet": "作者舊機出現故障，打算改買能自動集塵的機種，EFP81835S 是其三個候選之一。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7208365",
+              "title": "吸塵器選親民價格還是大品牌？",
+              "snippet": "樓主把 EFP81835S 列入選購清單，對日後維修有疑慮。第六樓提及以前用過的伊萊克斯機身偏重。"
+            }
+          ],
+          "inspectedAt": "2026-12-23T23:40:17.000Z",
+          "note": "按網域與完整型號搜尋並閱讀原文，附可重查的 Google 入口。同頁不同參數的網址以樓層與文章編號去重，另核對通路評價。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:40:17.000Z",
+          "note": "按網域與完整型號搜尋並閱讀原文，附可重查的 Google 入口。同頁不同參數的網址以樓層與文章編號去重，另核對通路評價。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:40:19.000Z",
+          "note": "按網域與完整型號搜尋並閱讀原文，附可重查的 Google 入口。同頁不同參數的網址以樓層與文章編號去重，另核對通路評價。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"EFP81835S\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFP81835S%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:40:16.000Z",
+          "note": "按網域與完整型號搜尋並閱讀原文，附可重查的 Google 入口。同頁不同參數的網址以樓層與文章編號去重，另核對通路評價。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"EFP81835S\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFP81835S%22",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 3,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=728&t=7087692",
+            "https://www.mobile01.com/topicdetail.php?f=728&p=4&t=7087692",
+            "https://www.mobile01.com/topicdetail.php?f=728&t=7208365"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7087692",
+              "title": "買新的吸塵器有什麼好建議嗎？",
+              "snippet": "作者舊機出現故障，打算改買能自動集塵的機種，EFP81835S 是其三個候選之一。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=728&p=4&t=7087692",
+              "title": "買新的吸塵器有什麼好建議嗎？（第 4 頁）",
+              "snippet": "買家指明購入 EFP81835S，實際覺得偏重，並擔心拖頭管線可能發臭，但表示當時並未出現異味。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7208365",
+              "title": "吸塵器選親民價格還是大品牌？",
+              "snippet": "樓主把 EFP81835S 列入選購清單，對日後維修有疑慮。第六樓提及以前用過的伊萊克斯機身偏重。"
+            }
+          ],
+          "inspectedAt": "2026-12-23T23:42:21.000Z",
+          "note": "按網域與完整型號搜尋並閱讀原文，附可重查的 Google 入口。同頁不同參數的網址以樓層與文章編號去重，另核對通路評價。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7087692",
+          "title": "買新的吸塵器有什麼好建議嗎？",
+          "locator": "樓主 AINSLIE，文章 91174896，2025-02-24",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "AINSLIE"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者舊機出現故障，打算改買能自動集塵的機種，EFP81835S 是其三個候選之一。",
+          "specificReason": "故障描述來自舊機。作者尚未購買這台，不能視為同型號使用經驗。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "故障描述來自舊機。作者尚未購買這台，不能視為同型號使用經驗。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=728&p=4&t=7087692",
+          "title": "買新的吸塵器有什麼好建議嗎？（第 4 頁）",
+          "locator": "第 32 樓 iamaboyaa，文章 91210973，2025-03-03",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "iamaboyaa"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "買家指明購入 EFP81835S，實際覺得偏重，並擔心拖頭管線可能發臭，但表示當時並未出現異味。",
+          "specificReason": "能辨識的一名買家反映重量，異味只是擔憂。不能從其他網站的遮蔽帳號計出足夠的獨立使用者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "能辨識的一名買家反映重量，異味只是擔憂。不能從其他網站的遮蔽帳號計出足夠的獨立使用者。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7208365",
+          "title": "吸塵器選親民價格還是大品牌？",
+          "locator": "樓主 EMALEE 文章 92582601、第 6 樓 TinYe 文章 92585505，2025-12-22",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "EMALEE",
+            "TinYe"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "樓主把 EFP81835S 列入選購清單，對日後維修有疑慮。第六樓提及以前用過的伊萊克斯機身偏重。",
+          "specificReason": "樓主尚在挑選，沒有報修經驗。回覆者只提及品牌，不能認定其持有的就是 EFP81835S。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "樓主尚在挑選，沒有報修經驗。回覆者只提及品牌，不能認定其持有的就是 EFP81835S。"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMAXBD-A900JXCLO",
+          "title": "PChome｜極適家居 800 晨光白 EFP81835S",
+          "locator": "商品評價第 5 至 8、10、12、13 頁，例如 2026-12-12 楊**、11-03 蔡**、09-05 廖**",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "鄺**",
+            "張**",
+            "楊**",
+            "蔡**",
+            "廖**",
+            "黃**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "數筆評價提到手持偏重，另有使用者提到運轉聲較大、洗過拖布後需要擰乾，或床包容易被吸住。",
+          "specificReason": "評價只顯示姓氏，張姓回覆多次出現，不能逐則當作可辨識且互不重複的人。音量、拖布含水量和重量各屬不同問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "評價只顯示姓氏，張姓回覆多次出現，不能逐則當作可辨識且互不重複的人。音量、拖布含水量和重量各屬不同問題。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "vacuum-electrolux-efp81835s",
+        "category": "vacuum",
+        "brand": "Electrolux",
+        "model": "EFP81835S",
+        "name": "極適家居 800 自動集塵無線濕拖吸塵器（晨光白）",
+        "status": "completed",
+        "reviewedAt": "2026-12-24",
+        "reviewBatch": "vacuum",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "EFP81835S 確有一位 Mobile01 買家提到手感偏重。PChome 也有相關心得，但部分同姓帳號經遮蔽，無法辨識為六名獨立使用者。其餘音量與拖布濕度意見分開看待。",
+        "reviewerNote": "按 EFP81835S 查 Mobile01、PTT、Dcard、Reddit，讀取兩個 Mobile01 討論串（含第 32 樓），以及 PChome 共 37 頁 110 則評價。未把舊機故障、未指明型號的品牌使用經驗、預期性疑慮或純星等當成回報。已將手感問題列入選購提醒。",
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7087692",
+            "title": "買新的吸塵器有什麼好建議嗎？",
+            "locator": "樓主 AINSLIE，文章 91174896，2025-02-24",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "AINSLIE"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者舊機出現故障，打算改買能自動集塵的機種，EFP81835S 是其三個候選之一。",
+            "specificReason": "故障描述來自舊機。作者尚未購買這台，不能視為同型號使用經驗。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&p=4&t=7087692",
+            "title": "買新的吸塵器有什麼好建議嗎？（第 4 頁）",
+            "locator": "第 32 樓 iamaboyaa，文章 91210973，2025-03-03",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "iamaboyaa"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "買家指明購入 EFP81835S，實際覺得偏重，並擔心拖頭管線可能發臭，但表示當時並未出現異味。",
+            "specificReason": "能辨識的一名買家反映重量，異味只是擔憂。不能從其他網站的遮蔽帳號計出足夠的獨立使用者。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7208365",
+            "title": "吸塵器選親民價格還是大品牌？",
+            "locator": "樓主 EMALEE 文章 92582601、第 6 樓 TinYe 文章 92585505，2025-12-22",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "EMALEE",
+              "TinYe"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "樓主把 EFP81835S 列入選購清單，對日後維修有疑慮。第六樓提及以前用過的伊萊克斯機身偏重。",
+            "specificReason": "樓主尚在挑選，沒有報修經驗。回覆者只提及品牌，不能認定其持有的就是 EFP81835S。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMAXBD-A900JXCLO",
+            "title": "PChome｜極適家居 800 晨光白 EFP81835S",
+            "locator": "商品評價第 5 至 8、10、12、13 頁，例如 2026-12-12 楊**、11-03 蔡**、09-05 廖**",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "鄺**",
+              "張**",
+              "楊**",
+              "蔡**",
+              "廖**",
+              "黃**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "數筆評價提到手持偏重，另有使用者提到運轉聲較大、洗過拖布後需要擰乾，或床包容易被吸住。",
+            "specificReason": "評價只顯示姓氏，張姓回覆多次出現，不能逐則當作可辨識且互不重複的人。音量、拖布含水量和重量各屬不同問題。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"EFP81835S\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22EFP81835S%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"EFP81835S\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFP81835S%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFP81835S\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFP81835S%22"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7087692",
+            "title": "買新的吸塵器有什麼好建議嗎？"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&p=4&t=7087692",
+            "title": "買新的吸塵器有什麼好建議嗎？（第 4 頁）"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7208365",
+            "title": "吸塵器選親民價格還是大品牌？"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMAXBD-A900JXCLO",
+            "title": "PChome｜極適家居 800 晨光白 EFP81835S"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-24",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"EFP81835S\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22EFP81835S%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"EFP81835S\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFP81835S%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"EFP81835S\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFP81835S%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFP81835S\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFP81835S%22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vacuum-electrolux-efw81713",
+      "category": "vacuum",
+      "brand": "Electrolux",
+      "model": "EFW81713",
+      "name": "極適家居 800 三合一熱烘吸拖洗地機（冷峽灰）",
+      "identity": {
+        "canonicalModel": "EFW81713",
+        "lookupLabel": "Electrolux EFW81713",
+        "aliases": [
+          "Electrolux EFW81713",
+          "Electrolux 伊萊克斯 極適家居800 三合一熱烘吸拖洗地機 冷峽灰 EFW81713"
+        ],
+        "evidenceUrl": "https://www.electrolux.com.tw/appliances/wet-dry-vacuum/efw81713/"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:39:20.034Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:39:20.143Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:39:20.285Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"EFW81713\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22EFW81713%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:39:20.407Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳的結果未同時符合指定網站和完整型號，另做分站搜尋並查閱討論原頁。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:39:27.000Z",
+          "note": "按網域與完整型號搜尋並閱讀原文，附可重查的 Google 入口。同頁不同參數的網址以樓層與文章編號去重，另核對通路評價。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:39:28.000Z",
+          "note": "按網域與完整型號搜尋並閱讀原文，附可重查的 Google 入口。同頁不同參數的網址以樓層與文章編號去重，另核對通路評價。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:39:29.000Z",
+          "note": "按網域與完整型號搜尋並閱讀原文，附可重查的 Google 入口。同頁不同參數的網址以樓層與文章編號去重，另核對通路評價。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"EFW81713\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFW81713%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:39:25.000Z",
+          "note": "按網域與完整型號搜尋並閱讀原文，附可重查的 Google 入口。同頁不同參數的網址以樓層與文章編號去重，另核對通路評價。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"EFW81713\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFW81713%22",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=728&t=7318397"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7318397",
+              "title": "一萬內無線吸塵器！LG、國際牌、伊萊克斯該選哪台？",
+              "snippet": "回覆者推薦較高階的 EFW81713，列出促銷資訊，原提問的伊萊克斯機型是 EFS71425WH。"
+            }
+          ],
+          "inspectedAt": "2026-12-23T23:42:22.000Z",
+          "note": "按網域與完整型號搜尋並閱讀原文，附可重查的 Google 入口。同頁不同參數的網址以樓層與文章編號去重，另核對通路評價。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7318397",
+          "title": "一萬內無線吸塵器！LG、國際牌、伊萊克斯該選哪台？",
+          "locator": "第 3 樓 天國一輝小寶寶，文章 93765206，2026-11-24",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "天國一輝小寶寶"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "回覆者推薦較高階的 EFW81713，列出促銷資訊，原提問的伊萊克斯機型是 EFS71425WH。",
+          "specificReason": "提及完整型號的段落只列選購建議與售價，沒有使用者親身發生的異常。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "提及完整型號的段落只列選購建議與售價，沒有使用者親身發生的異常。"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMAXBD-A900KCKBU",
+          "title": "PChome｜極適家居 800 冷峽灰 EFW81713",
+          "locator": "商品評價第 1、2 頁，2026-12-19 鄒**、11-30 葉**、11-27 李**",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "鄒**",
+            "葉**",
+            "李**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一則留言覺得洗地效果普通，另一則提醒清洗後要擦乾或晾乾，另有買家表示聲音稍大但可接受。",
+          "specificReason": "清潔表現、乾燥保養及噪音屬不同意見，且帳號遮蔽，無法核出同一問題的跨站獨立回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "清潔表現、乾燥保養及噪音屬不同意見，且帳號遮蔽，無法核出同一問題的跨站獨立回報。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "vacuum-electrolux-efw81713",
+        "category": "vacuum",
+        "brand": "Electrolux",
+        "model": "EFW81713",
+        "name": "極適家居 800 三合一熱烘吸拖洗地機（冷峽灰）",
+        "status": "completed",
+        "reviewedAt": "2026-12-24",
+        "reviewBatch": "vacuum",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "EFW81713 在 Mobile01 的回覆是選購建議，PChome 分別提及洗地力道、乾燥與運轉聲，沒有跨站同型號的重複故障證據。",
+        "reviewerNote": "以 EFW81713 查 Mobile01、PTT、Dcard、Reddit，檢閱 Mobile01 原文與 PChome 11 頁 33 則評價。Mobile01 同一篇的預設頁與 p=1 均指向第 3 樓同一則留言，只列一次。未把其他 800 系列吸塵器的心得併入。",
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7318397",
+            "title": "一萬內無線吸塵器！LG、國際牌、伊萊克斯該選哪台？",
+            "locator": "第 3 樓 天國一輝小寶寶，文章 93765206，2026-11-24",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "天國一輝小寶寶"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "回覆者推薦較高階的 EFW81713，列出促銷資訊，原提問的伊萊克斯機型是 EFS71425WH。",
+            "specificReason": "提及完整型號的段落只列選購建議與售價，沒有使用者親身發生的異常。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMAXBD-A900KCKBU",
+            "title": "PChome｜極適家居 800 冷峽灰 EFW81713",
+            "locator": "商品評價第 1、2 頁，2026-12-19 鄒**、11-30 葉**、11-27 李**",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "鄒**",
+              "葉**",
+              "李**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "一則留言覺得洗地效果普通，另一則提醒清洗後要擦乾或晾乾，另有買家表示聲音稍大但可接受。",
+            "specificReason": "清潔表現、乾燥保養及噪音屬不同意見，且帳號遮蔽，無法核出同一問題的跨站獨立回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"EFW81713\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22EFW81713%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"EFW81713\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFW81713%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFW81713\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFW81713%22"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&t=7318397",
+            "title": "一萬內無線吸塵器！LG、國際牌、伊萊克斯該選哪台？"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMAXBD-A900KCKBU",
+            "title": "PChome｜極適家居 800 冷峽灰 EFW81713"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-24",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"EFW81713\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22EFW81713%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"EFW81713\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFW81713%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"EFW81713\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFW81713%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"EFW81713\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFW81713%22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wifi-linksys-ln1601-ah",
+      "category": "wifi",
+      "brand": "Linksys",
+      "model": "LN1601-AH",
+      "name": "Velop Micro 7 BE5000 雙頻 Mesh 路由器（香港單入版）",
+      "identity": {
+        "canonicalModel": "LN1601-AH",
+        "lookupLabel": "Linksys LN1601-AH",
+        "aliases": [
+          "Linksys LN1601-AH",
+          "Linksys Velop Micro 7 LN1601-AH"
+        ],
+        "evidenceUrl": "https://www.obstore.com.hk/products/linksys-velop-micro-7-mesh-be5000-wifi-7-system?variant=45167245066431"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:54:49.611Z",
+          "note": "分站搜尋未見指明香港單入版 LN1601-AH 的使用者回報。保留可重查的 Google 搜尋入口。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:54:51.678Z",
+          "note": "分站搜尋未見指明香港單入版 LN1601-AH 的使用者回報。保留可重查的 Google 搜尋入口。"
+        },
+        {
+          "platform": "HKEPC",
+          "targetHost": "hkepc.com",
+          "query": "site:hkepc.com \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+          "searchUrl": "https://www.google.com/search?q=site%3Ahkepc.com%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:54:53.764Z",
+          "note": "分站搜尋未見指明香港單入版 LN1601-AH 的使用者回報。保留可重查的 Google 搜尋入口。"
+        },
+        {
+          "platform": "LIHKG",
+          "targetHost": "lihkg.com",
+          "query": "site:lihkg.com \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+          "searchUrl": "https://www.google.com/search?q=site%3Alihkg.com%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:54:48.759Z",
+          "note": "分站搜尋未見指明香港單入版 LN1601-AH 的使用者回報。保留可重查的 Google 搜尋入口。"
+        },
+        {
+          "platform": "香港討論區",
+          "targetHost": "discuss.com.hk",
+          "query": "site:discuss.com.hk \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adiscuss.com.hk%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:54:50.955Z",
+          "note": "分站搜尋未見指明香港單入版 LN1601-AH 的使用者回報。保留可重查的 Google 搜尋入口。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"LN1601-AH\" (problem OR issue OR disconnect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22LN1601-AH%22%20(problem%20OR%20issue%20OR%20disconnect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:54:49.014Z",
+          "note": "分站搜尋未見指明香港單入版 LN1601-AH 的使用者回報。保留可重查的 Google 搜尋入口。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-23T23:54:51.519Z",
+          "note": "分站搜尋未見指明香港單入版 LN1601-AH 的使用者回報。保留可重查的 Google 搜尋入口。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "YOHO",
+          "url": "https://www.yohohongkong.com/en-us/product/241191-Linksys-Velop-Micro-7-BE5000-Mesh-Wi-Fi-7-1",
+          "title": "Linksys Velop Micro 7 Dual Band BE5000 Mesh Wi-Fi 7 Router (1PC) | YOHO",
+          "locator": "商品編號 241191 下方 4 user(s) review(s)，共一頁",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "****9664",
+            "****0217",
+            "Fox2021",
+            "JC913"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "單入裝頁面有三則評論肯定連線、機身或安裝體驗，另一則只有評分。",
+          "specificReason": "頁面僅標 Velop Micro 7 單入，未列 -AH 料號。四則都沒有故障描述，無可計入的同型號異常回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "頁面僅標 Velop Micro 7 單入，未列 -AH 料號。四則都沒有故障描述，無可計入的同型號異常回報。"
+        },
+        {
+          "platform": "Centralfield",
+          "url": "https://centralfield.com/product/13544/Linksys-Velop-Micro-7-LN1601-AH-%281%E4%BB%B6%E8%A3%9D%29-BE5000-Mesh-Wi-Fi-7-Router",
+          "title": "中田｜Linksys Velop Micro 7 LN1601-AH（1 件裝）BE5000",
+          "locator": "商品 13544，顧客評價區",
+          "exactModel": true,
+          "reviewedAuthors": [],
+          "independentAuthors": 0,
+          "sourceExcerpt": "此頁明列 LN1601-AH 單入版，顧客評價區暫無公開評論。",
+          "specificReason": "賣家規格與訂貨資訊均不屬於使用者回報，沒有可核對的評論或作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-24",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "賣家規格與訂貨資訊均不屬於使用者回報，沒有可核對的評論或作者。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "wifi-linksys-ln1601-ah",
+        "category": "wifi",
+        "brand": "Linksys",
+        "model": "LN1601-AH",
+        "name": "Velop Micro 7 BE5000 雙頻 Mesh 路由器（香港單入版）",
+        "status": "completed",
+        "reviewedAt": "2026-12-24",
+        "reviewBatch": "wifi",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "LN1601-AH 在中田的商品頁沒有公開評價。友和香港單入版的四則評價未提及故障，且原頁未列區域料號。",
+        "reviewerNote": "以 LN1601-AH 查 Mobile01、PTT、Dcard、Reddit，另查 HKEPC、LIHKG 和香港討論區，再以 LN1601 或 Velop Micro 7 查閱同系列討論與香港通路原頁。未把其他區域版本、加購節點或多入套裝列為相同款式。",
+        "candidateReviews": [
+          {
+            "platform": "YOHO",
+            "url": "https://www.yohohongkong.com/en-us/product/241191-Linksys-Velop-Micro-7-BE5000-Mesh-Wi-Fi-7-1",
+            "title": "Linksys Velop Micro 7 Dual Band BE5000 Mesh Wi-Fi 7 Router (1PC) | YOHO",
+            "locator": "商品編號 241191 下方 4 user(s) review(s)，共一頁",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "****9664",
+              "****0217",
+              "Fox2021",
+              "JC913"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "單入裝頁面有三則評論肯定連線、機身或安裝體驗，另一則只有評分。",
+            "specificReason": "頁面僅標 Velop Micro 7 單入，未列 -AH 料號。四則都沒有故障描述，無可計入的同型號異常回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Centralfield",
+            "url": "https://centralfield.com/product/13544/Linksys-Velop-Micro-7-LN1601-AH-%281%E4%BB%B6%E8%A3%9D%29-BE5000-Mesh-Wi-Fi-7-Router",
+            "title": "中田｜Linksys Velop Micro 7 LN1601-AH（1 件裝）BE5000",
+            "locator": "商品 13544，顧客評價區",
+            "exactModel": true,
+            "reviewedAuthors": [],
+            "independentAuthors": 0,
+            "sourceExcerpt": "此頁明列 LN1601-AH 單入版，顧客評價區暫無公開評論。",
+            "specificReason": "賣家規格與訂貨資訊均不屬於使用者回報，沒有可核對的評論或作者。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-24",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "HKEPC",
+          "LIHKG",
+          "香港討論區",
+          "Reddit",
+          "Dcard",
+          "YOHO",
+          "Centralfield"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"LN1601-AH\" (problem OR issue OR disconnect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22LN1601-AH%22%20(problem%20OR%20issue%20OR%20disconnect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "YOHO",
+            "url": "https://www.yohohongkong.com/en-us/product/241191-Linksys-Velop-Micro-7-BE5000-Mesh-Wi-Fi-7-1",
+            "title": "Linksys Velop Micro 7 Dual Band BE5000 Mesh Wi-Fi 7 Router (1PC) | YOHO"
+          },
+          {
+            "platform": "Centralfield",
+            "url": "https://centralfield.com/product/13544/Linksys-Velop-Micro-7-LN1601-AH-%281%E4%BB%B6%E8%A3%9D%29-BE5000-Mesh-Wi-Fi-7-Router",
+            "title": "中田｜Linksys Velop Micro 7 LN1601-AH（1 件裝）BE5000"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-24",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"LN1601-AH\" (problem OR issue OR disconnect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22LN1601-AH%22%20(problem%20OR%20issue%20OR%20disconnect%20OR%20failure)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
           }
         ]
       }

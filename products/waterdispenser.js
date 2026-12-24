@@ -168,17 +168,17 @@
     "category": "waterdispenser",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 16826,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ 3M HFRO 800G: 樂天市場 - 大大淨水 3M HFRO 直出式逆滲透純水機 800G 搭不鏽鋼鵝頸龍頭 大大淨水 型號/規格不相符；LBJ 3M HFRO 800G: 蝦皮商城 - 大大淨水生活館 3M HFRO 直出式逆滲透純水機 800G 搭不鏽鋼鵝頸龍頭 型號/規格不相符；LBJ 3M HFRO 800G: Momo富邦購物 【3M】HFRO 櫥下型無桶直出式RO逆滲透純水機/淨水器 800G(到府安裝+鵝頸龍頭) 型號/規格不相符。"
+      "converted": 16826,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMCI0L-A900KAGVT",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome 3M HFRO 800G 櫥下型逆滲透純水機",
+      "evidenceSnippet": "PChome DMCI0L-A900KAGVT 的3M HFRO 800G 櫥下型逆滲透純水機，Lowcast 共記錄 93 天，2026-11-12 的價格為期間最低 NT$16,826。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "同為附鵝頸龍頭與到府安裝的整機，排除單售濾心。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2185,8 +2185,8 @@
     "price": {
       "currency": "USD",
       "amount": 314.99,
-      "converted": 10427,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 10426,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Circle Reverse Osmosis 同規格原購買頁公開價 USD 314.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2224,14 +2224,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9600,
+      "converted": 9598,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-23 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-24 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2417,17 +2417,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 32752,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-08",
-      "note": "已查賀眾牌官方型錄、PChome、FindPrice、BigGo 與 LBJ exact-model 查詢；NT$36,800 只證明本輪現價，未取得可重現的歷史曲線與明確最低點日期，因此不以現價推定史低。"
+      "converted": 32752,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAWI0-A900ITF3M",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome 賀眾牌 UR-3902AW-1 PREMIER 廚下冰溫瞬熱飲水機",
+      "evidenceSnippet": "PChome DMAWI0-A900ITF3M 的賀眾牌 UR-3902AW-1 PREMIER 廚下冰溫瞬熱飲水機，Lowcast 共記錄 87 天，2026-11-10 的價格為期間最低 NT$32,752。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "限 110V 雙源淨化版，排除其他型號及濾芯報價。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3001,14 +3001,15 @@
     "name": "IH1000 瞬熱熱飲機＋3US-MAX-S01H 淨水組",
     "price": {
       "currency": "TWD",
-      "amount": 38900,
-      "converted": 38900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 樂天商品頁僅顯示安全驗證，無法核實同款售價與供貨。 保留先前參考價 TWD 38,900，購前請先確認供貨與實際金額。"
+      "amount": 34900,
+      "converted": 34900,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 單件 NT$34,900。IH1000 搭配 3US-MAX-S01H 淨水組，含原廠標準安裝。未扣個人券、點數或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://i2.momoshop.com.tw/1782109092/goodsimg/0014/461/520/14461520_R_m.webp",
-    "buyUrl": "https://www.rakuten.com.tw/shop/dadawater/product/891110122/",
-    "buyLabel": "樂天市場－大大淨水直營店",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMCI21-A900KMXY2",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "IH1000 無熱缸變頻瞬熱＋3US-MAX-S01H 生飲淨水組",
       "25°C 加熱至 95°C 約 20 秒；熱水連續流量約 450 mL/min",
@@ -3091,6 +3092,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "原廠標準安裝隨貨，貨到後另約。特殊檯面鑽孔、水電改管及額外前置設備先詢價。"
     }
   },
   {

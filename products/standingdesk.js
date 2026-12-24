@@ -723,8 +723,8 @@
       "currency": "TWD",
       "amount": 6840,
       "converted": 6840,
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-23 賣場標示預購，預計出貨日 2026/12/30 至 2027/01/01。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-24 賣場標示預購，預計出貨日 2026/12/31 至 2027/01/04。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15SP/000001_1779286467.jpg",
@@ -823,8 +823,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-23 賣場標示預購，預計出貨日 2026/12/30 至 2027/01/01。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-24 賣場標示預購，預計出貨日 2026/12/31 至 2027/01/04。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
@@ -1060,16 +1060,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 12340,
+      "amount": 9990,
       "currency": "TWD",
-      "converted": 12340,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900KKHI5",
-      "sourceTitle": "COUGAR E-Ares 120 RGB 原商品頁",
-      "evidenceSnippet": "2026-12-04 原商品主標題：E-Ares 120 RGB 電動升降桌 電競桌 電腦桌；PChome DCBB6O-A900KKHI5 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 2；採公開價 NT$12,340。 低於原有同款紀錄。",
-      "sourceKind": "retailer_page",
+      "converted": 9990,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBB6O-A900KKHI5",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome COUGAR E-Ares 120 RGB 電動升降桌",
+      "evidenceSnippet": "PChome DCBB6O-A900KKHI5 的COUGAR E-Ares 120 RGB 電動升降桌，Lowcast 共記錄 69 天，2026-10-31 的價格為期間最低 NT$9,990。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-04",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+      "checkedAt": "2026-12-24",
+      "note": "限 120 RGB 完整桌款，排除桌架與配件。採通路公開價格紀錄，未另扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

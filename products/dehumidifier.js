@@ -152,16 +152,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 18500,
+      "amount": 18392,
       "currency": "TWD",
-      "converted": 18500,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ4N-A900JMY77",
-      "sourceTitle": "PChome 24h 購物：LG 樂金 22公升 一級能效 PuriCare™ 雙變頻除濕機 DE221MWE0",
-      "evidenceSnippet": "PChome 24h 購物於 2026-09-02 顯示同型號可信新品公開價 NT$18,500，低於既有史低 NT$19,999。",
-      "sourceKind": "retailer_page",
+      "converted": 18392,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ07-A900JOMT2",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome LG DE221MWE0 22 公升雙變頻除濕機",
+      "evidenceSnippet": "PChome DMBQ07-A900JOMT2 的LG DE221MWE0 22 公升雙變頻除濕機，Lowcast 共記錄 91 天，2026-11-03 的價格為期間最低 NT$18,392。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-09-02",
-      "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "checkedAt": "2026-12-24",
+      "note": "同款 22 公升時尚版，不另扣退稅或節能補助。採通路公開價格紀錄，未另扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1424,16 +1424,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 3511,
+      "amount": 3411,
       "currency": "TWD",
-      "converted": 3511,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1237488911&cgp=4480",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：Whirlpool 惠而浦 6公升高效除濕機WDEE06TW",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「PCHome購物 / Whirlpool 惠而浦 6公升高效除濕機WDEE06TW」最低價為 NT$3,511，最低點日期 2025-11-04。",
+      "converted": 3411,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ3S-A900KBUJ9",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Whirlpool WDEE06TW 6 公升除濕機",
+      "evidenceSnippet": "PChome DMBQ3S-A900KBUJ9 的Whirlpool WDEE06TW 6 公升除濕機，Lowcast 共記錄 91 天，2026-11-17 的價格為期間最低 NT$3,411。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "限 WDEE06TW 單機，不另扣退稅或節能補助。採通路公開價格紀錄，未另扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1485,11 +1485,11 @@
     "name": "6公升高效除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 3990,
-      "converted": 3990,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 4223,
+      "converted": 4223,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同DW-WL6NT-W公開價NT$3,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T23:59:59+08:00。"
+      "note": "2026-12-24 PChome 同DW-WL6NT-W公開價NT$4,223，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ08A900IXL3K/000001_1753349026.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900IXL3K",
@@ -5055,6 +5055,127 @@
         "targetHost": "reddit.com",
         "query": "site:reddit.com \"MJ-EV220KX-TW\" (problem OR issue OR defect OR failure)",
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV220KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "dh-chimei-rh-18f5wm",
+  "brand": "CHIMEI",
+  "category": "dehumidifier",
+  "model": "RH-18F5WM",
+  "name": "18L Wi-Fi 智能除濕機（額定 17.5 L/日）",
+  "rank": 50,
+  "score": 83,
+  "budget": "mid",
+  "specs": [
+    "額定除濕量 17.5 L/日（27°C、相對濕度 60%），系列標示 18L",
+    "消耗功率 290 W，能源因數 2.53 L/kWh",
+    "水箱 3.7 L，支援外接水管連續排水及滿水停機",
+    "濕度 30% 至 80% 共 11 段，支援 Wi-Fi 排程與機內乾燥",
+    "機身寬 39.5 × 高 55.5 × 深 29 cm，重 15 kg"
+  ],
+  "description": "這款奇美除濕機可用手機排程，也能接管排水。比較同級機型時，請用原廠標準測試下每日 17.5 公升的數字。",
+  "pros": [
+    "濕度設定分 11 段",
+    "可接管排水，適合長時間乾衣"
+  ],
+  "cons": [
+    "水箱 3.7 公升，潮濕天可能需多次倒水",
+    "連續排水需要事先安排管線與落差"
+  ],
+  "bestFor": "有室內曬衣區或能安排固定排水的家庭。",
+  "recommendation": "若常用乾衣模式，先確認排水路徑。通路的能效級數標示不一致，可依原廠列出的能源因數比較耗電。",
+  "tags": [
+    "Wi-Fi",
+    "連續排水",
+    "機內乾燥"
+  ],
+  "releaseDate": "找不到",
+  "voltage": "台灣 110V／60Hz，消耗功率 290 W。",
+  "warranty": "奇美台灣一般住家全機一年，官網註冊後壓縮機三年。離島收送運費自付。",
+  "installation": {
+    "status": "not_stated",
+    "note": "未列到府安裝。外接水管與排水施工如有需要，須另向通路確認費用。"
+  },
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 14900,
+    "converted": 14900,
+    "confidence": "2026-12-24 核對台灣單機售價與可購狀態",
+    "basis": "retailer_current",
+    "note": "Yahoo 自營賣場 11754849，未計入登記回饋、點數或信用卡優惠。"
+  },
+  "image": "https://img.yec.tw/zp/MerchandiseImages/44278C946C-SP-20871625.jpg",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/CHIMEI-%E5%A5%87%E7%BE%8E18L-%E6%99%BA%E8%83%BD%E9%99%A4%E6%BF%95%E6%A9%9F-RH-18F5WM-11754849.html",
+  "buyLabel": "Yahoo 購物中心（自營）",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-24",
+    "note": "Lowcast 查無 RH-18F5WM 追蹤紀錄，飛比列出即時賣價及混列其他機型的賣場，未找到可信新品同款歷史曲線。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-24",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RH-18F5WM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-18F5WM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RH-18F5WM\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-18F5WM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RH-18F5WM\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-18F5WM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
   }

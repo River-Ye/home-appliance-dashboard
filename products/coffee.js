@@ -1527,10 +1527,10 @@
     "name": "啡行家半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 5990,
-      "converted": 5990,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 Yahoo購物中心同EM450.M公開價NT$5,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 6490,
+      "converted": 6490,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 Yahoo購物中心同EM450.M公開價NT$6,490，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900J5HMT/000007_1755771859.jpg",
@@ -2179,11 +2179,11 @@
     "name": "La Specialista Arte Evo 半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 26900,
-      "converted": 26900,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "amount": 27900,
+      "converted": 27900,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome 24h 官方直營 EC9255M 單台 NT$26,900，含原廠一年保固，未扣會員券、點數或刷卡回饋。"
+      "note": "2026-12-24 PChome 同EC9255M公開價NT$27,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",
@@ -2217,17 +2217,17 @@
     "recommendation": "半自動新品推薦：EC9255M 用約 5 分鐘冷萃、三段溫控與內建磨豆擴充飲品與調整範圍；但仍需手動填壓、奶泡與清潔。",
     "releaseDate": "2026",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 24087,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-12-22",
-      "note": "PChome 官方直營原頁與庫存資料可核對當日單台售價，欣格家居則顯示售完。另查 FindPrice、BigGo 與飛比，未找到同規格新品可重現的歷史低點。"
+      "converted": 24087,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAT03-A900K4F0K",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome DeLonghi EC9255M 半自動義式咖啡機",
+      "evidenceSnippet": "PChome DMAT03-A900K4F0K 的DeLonghi EC9255M 半自動義式咖啡機，Lowcast 共記錄 92 天，2026-12-12 的價格為期間最低 NT$24,087。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "採官方直營 EC9255M 單機，排除 EC9255MEX2 及個人折價券。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -215,9 +215,9 @@
       "currency": "TWD",
       "amount": 11305,
       "converted": 11305,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 Yahoo購物中心同HT-B600公開價NT$11,305，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T19:58:59+08:00。"
+      "note": "2026-12-24 Yahoo購物中心同HT-B600公開價NT$11,305，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T19:58:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMC1Q/000001_1781726516.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613",
@@ -315,9 +315,9 @@
       "currency": "TWD",
       "amount": 19314,
       "converted": 19314,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 Yahoo購物中心同HT-A7100公開價NT$19,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T19:58:59+08:00。"
+      "note": "2026-12-24 Yahoo購物中心同HT-A7100公開價NT$19,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T19:58:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
@@ -1121,8 +1121,8 @@
       "currency": "TWD",
       "amount": 9491,
       "converted": 9491,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 Yahoo購物中心同HT-S40R公開價NT$9,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T19:58:59+08:00。",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 Yahoo購物中心同HT-S40R公開價NT$9,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T19:58:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
@@ -1619,9 +1619,9 @@
       "currency": "TWD",
       "amount": 25180,
       "converted": 25180,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 Yahoo購物中心同HT-A8000公開價NT$25,180，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T19:58:59+08:00。"
+      "note": "2026-12-24 Yahoo購物中心同HT-A8000公開價NT$25,180，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T19:58:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165",
@@ -2023,8 +2023,8 @@
     "price": {
       "currency": "USD",
       "amount": 999.99,
-      "converted": 33103,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 33098,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 120 同規格原購買頁公開價 USD 999.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2125,8 +2125,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.99,
-      "converted": 16551,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 16549,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 60 同規格原購買頁公開價 USD 499.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2573,14 +2573,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 36062,
+      "converted": 36019,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-23 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-24 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2777,17 +2777,17 @@
     "recommendation": "小空間音質推薦：不是靠超長機身或多件套取勝，而是以 AMBEO 處理、完整串流與可後加重低音提供不同擴充路線。",
     "releaseDate": "2023-09-01",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 18710,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-20",
-      "note": "已查台灣官方商城、PChome exact-model 公司貨頁與台灣比價入口；目前 NT$19,900 為可購現價，未找到帶日期、可公開重現且排除會員個人化折扣的可信新品史低，故不把現價冒充史低。"
+      "converted": 18710,
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1205111408&cgp=28042",
+      "sourceTitle": "LBJ 比價撿便宜｜Yahoo 購物中心 Sennheiser AMBEO Soundbar Mini",
+      "evidenceSnippet": "Yahoo 購物中心 10760816 的 Sennheiser AMBEO Soundbar Mini，LBJ 記錄 2025-12-13 最低 NT$18,710。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "限 Mini 7.1.4 單機，未計點數、個人券或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3168,16 +3168,16 @@
     "releaseDate": "2026-07",
     "historicalLow": {
       "status": "found",
-      "amount": 17300,
+      "amount": 17111,
       "currency": "TWD",
-      "converted": 17300,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAIAM-A900K9HQX",
-      "sourceTitle": "ASUS ROG Gjallar 原商品頁",
-      "evidenceSnippet": "2026-11-20 PChome DCAIAM-A900K9HQX 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 20；採公開價 NT$17,300。 下單再折可由同頁公開單件／門檻活動與 SKU API 互證，未計入個人券、點數與信用卡回饋。 公開活動至 2026-11-23T23:59:59+08:00。 低於原有同款紀錄。",
-      "sourceKind": "retailer_page",
+      "converted": 17111,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCAIAM-A900K9HQX",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome ASUS ROG Gjallar 聲霸與重低音套裝",
+      "evidenceSnippet": "PChome DCAIAM-A900K9HQX 的ASUS ROG Gjallar 聲霸與重低音套裝，Lowcast 共記錄 95 天，2026-11-11 的價格為期間最低 NT$17,111。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-20",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員特價與信用卡回饋。"
+      "checkedAt": "2026-12-24",
+      "note": "限含重低音喇叭的完整組合。採通路公開價格紀錄，未另扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3652,9 +3652,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23139,
+      "converted": 23136,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -3752,11 +3752,11 @@
       "amount": 19900,
       "converted": 19900,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同Smart Soundbar公開價NT$19,900，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-24 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAANJ-A900HZBZV",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "類型：單件式智慧聲霸；2024無編號Smart Soundbar，非Smart Soundbar 600或Smart Ultra Soundbar",
       "音效：Dolby Atmos、Bose TrueSpace；五個發音單體含兩個向上發聲，支援A.I. Dialogue Mode",

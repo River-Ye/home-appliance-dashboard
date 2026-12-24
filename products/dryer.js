@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 9143,
       "converted": 9143,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-23T08:59:59+08:00。",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2423,11 +2423,11 @@
     "name": "20kg AI Heat Pump 免曬衣乾衣機",
     "price": {
       "currency": "TWD",
-      "amount": 43900,
-      "converted": 43900,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 42655,
+      "converted": 42655,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同WR-20DW公開價NT$43,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 PChome 同WR-20DW公開價NT$42,655，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAI1LA900HQ772/000001_1762826049.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900HQ772",
@@ -2840,11 +2840,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 27900,
-      "converted": 27900,
+      "amount": 24900,
+      "converted": 24900,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 PChome 同KD-FKH10DT公開價NT$27,900，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 同KD-FKH10DT公開價NT$24,900，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -2942,11 +2942,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 32900,
-      "converted": 32900,
+      "amount": 31612,
+      "converted": 31612,
       "basis": "retailer_current",
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 PChome 同WR-10XW公開價NT$32,900，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 同WR-10XW公開價NT$31,612，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2990,16 +2990,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 32000,
+      "amount": 31612,
       "currency": "TWD",
-      "converted": 32000,
+      "converted": 31612,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900KI8KB",
       "sourceTitle": "LG WR-10XW 原商品頁",
-      "evidenceSnippet": "2026-11-21 PChome DPAI1L-A900KI8KB 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 8；採公開價 NT$32,000。 公開活動至 2026-11-30T23:59:59+08:00。 低於原有同款紀錄。",
+      "evidenceSnippet": "2026-12-24 原商品主標題：AI Dryer 10公斤熱泵式免曬衣乾衣機 WR-10XW(雲朵白)；PChome DPAI1L-A900KI8KB 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 15；採公開價 NT$31,612。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-21",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員特價與信用卡回饋。"
+      "checkedAt": "2026-12-24",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

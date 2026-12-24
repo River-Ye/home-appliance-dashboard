@@ -799,15 +799,15 @@
     "name": "Enki 電競椅",
     "price": {
       "currency": "TWD",
-      "amount": 13410,
-      "converted": 13410,
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 14900,
+      "converted": 14900,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 賣場標示預購，預計出貨日 2026/12/25 至 2026/12/29。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-24 PChome 單件 NT$14,900。Enki 黑色，廠商出貨，不含安裝。未扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKFOA900BWWGS/000001_1755481797.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCAKFO-A900BWWGS",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSBC07-A900FB87J",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "電競椅",
       "高背",
@@ -816,19 +816,19 @@
     ],
     "description": "Razer Enki 價格比 Iskur V2 低，適合想要 Razer 電競椅但控制預算的人。",
     "pros": [
-      "Razer 價格較好入手",
-      "外型低調",
-      "台灣通路提供預購與廠商出貨"
+      "椅背與座面適合長時間桌前使用",
+      "黑色外型低調",
+      "台灣通路列原廠保固"
     ],
     "cons": [
       "調整與腰撐不如高階款",
       "久坐透氣性普通"
     ],
-    "bestFor": "想買 Razer 品牌、但預算約一萬元的人。",
+    "bestFor": "預算約一萬五千元、能自行組裝且偏好 Razer 黑色電競椅的人。",
     "recommendation": "Razer CP 推薦：品牌加成仍在，價格比旗艦款好下手。",
     "score": 81,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "通路列原廠保固，請在購買前確認年限及各組件的適用條件。",
     "tags": [
       "Razer",
       "CP 值",
@@ -876,6 +876,10 @@
           ]
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "賣場標示不含安裝，另請人組裝的費用需事先確認。"
     }
   },
   {
@@ -889,10 +893,10 @@
     "name": "Aeron 全功能人體工學椅 C Size",
     "price": {
       "currency": "TWD",
-      "amount": 36900,
-      "converted": 36900,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同Aeron C Size公開價NT$36,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 35055,
+      "converted": 35055,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 同Aeron C Size公開價NT$35,055，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBV09A900IUC3Q/000001_1754552553.jpg",
@@ -927,16 +931,16 @@
     "releaseDate": "1994",
     "historicalLow": {
       "status": "found",
-      "amount": 36900,
+      "amount": 35055,
       "currency": "TWD",
-      "converted": 36900,
+      "converted": 35055,
       "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBV09-A900IUC3Q",
-      "sourceTitle": "Lowcast 比價趨勢｜PChome Herman Miller 【世代家具】Aeron 人體工學椅 - 全功能｜石墨黑｜C SIZE｜原廠授權代理商",
-      "evidenceSnippet": "Lowcast 86 天記錄中，2026-12-15 的石墨黑全功能 C SIZE 收盤價為 NT$36,900。12/16 PChome DCBV09-A900IUC3Q 同額，可宅配與加入購物車，API 庫存 1 件。",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Herman Miller Aeron C Size 全功能石墨黑人體工學椅",
+      "evidenceSnippet": "PChome DCBV09-A900IUC3Q 的Herman Miller Aeron C Size 全功能石墨黑人體工學椅，Lowcast 共記錄 94 天，2026-12-23 的價格為期間最低 NT$35,055。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-16",
-      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
+      "checkedAt": "2026-12-24",
+      "note": "限原廠授權通路 C 號石墨黑全功能款，12 月 24 日 PChome 同品號亦為此價且有貨。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1088,8 +1092,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-23 賣場標示預購，預計出貨日 2027/01/03 至 2027/01/05。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-24 賣場標示預購，預計出貨日 2027/01/04 至 2027/01/06。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",

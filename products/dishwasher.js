@@ -852,11 +852,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR25A900IUNDB/000001_1747970581.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 25600,
-      "converted": 25600,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 20992,
+      "converted": 20992,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同H500公開價NT$25,600，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 PChome 同H500公開價NT$20,992，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -897,16 +897,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 20480,
+      "amount": 19968,
       "currency": "TWD",
-      "converted": 20480,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR25-A900IUNDB",
-      "sourceTitle": "Haier H500 原商品頁",
-      "evidenceSnippet": "2026-11-27 PChome DMBR25-A900IUNDB 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 1；採公開價 NT$20,480。 公開活動至 2026-12-31T23:59:59+08:00。 低於原有同款紀錄。",
-      "sourceKind": "retailer_page",
+      "converted": 19968,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBR25-A900IUNDB",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Haier H500 HDWE16-48SC5SA 16 人份洗碗機",
+      "evidenceSnippet": "PChome DMBR25-A900IUNDB 的Haier H500 HDWE16-48SC5SA 16 人份洗碗機，Lowcast 共記錄 91 天，2026-11-11 的價格為期間最低 NT$19,968。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-27",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+      "checkedAt": "2026-12-24",
+      "note": "同款獨嵌兩用機，價格不含安裝。採通路公開價格紀錄，未另扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2542,17 +2542,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 80275,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-31",
-      "note": "已查 Bosch 台灣官方商城、momo、HOTAI購與公開比價資料；NT$84,500 是本次可信新品現價，但沒有可驗證的同型號價格歷史，因此不以現價推定史低。"
+      "converted": 80275,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBR13-A900K8SQ5",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Bosch SMV8ZCX00X 14 人份全嵌式沸石洗碗機",
+      "evidenceSnippet": "PChome DMBR13-A900K8SQ5 的Bosch SMV8ZCX00X 14 人份全嵌式沸石洗碗機，Lowcast 共記錄 93 天，2026-10-29 的價格為期間最低 NT$80,275。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "同款含基本安裝，須自備門板，不含額外施工。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

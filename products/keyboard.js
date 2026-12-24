@@ -42,8 +42,8 @@
       "amount": 6490,
       "converted": 6490,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Sony 台灣商店目前提供貨到通知。保留先前參考價，購買前請確認供貨及實際售價。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 Sony 台灣 KBD-G900/B 黑色英文鍵帽 限時優惠價$6,490。未計入贈品與註冊回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -51,7 +51,7 @@
     },
     "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/GG25_KBD-G900_Primary_image?$primaryshotPreset$&fmt=png-alpha",
     "buyUrl": "https://store.sony.com.tw/product/KBD-G900/B",
-    "buyLabel": "Sony Store 台灣（貨到通知）",
+    "buyLabel": "Sony 台灣官方商店（黑色）",
     "specs": [
       "類型：霍爾磁軸有線電競鍵盤",
       "配列：75%緊湊配列，無獨立數字鍵區",
@@ -707,11 +707,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 4840,
-      "converted": 4840,
+      "amount": 4790,
+      "converted": 4790,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 PChome 同RZ03-04981500-R3T1公開價NT$4,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 同RZ03-04981500-R3T1公開價NT$4,790，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "installation": {
       "status": "not_stated",

@@ -1286,12 +1286,12 @@
       "currency": "TWD",
       "amount": 11900,
       "converted": 11900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 Yahoo購物中心同SR-C238BV公開價NT$11,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心自營（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo購物中心自營",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-250L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C238BV-10096667.html",
     "specs": [
       "冰箱：【SANLUX 台灣三洋】250L 一級變頻雙門電冰箱 SR-C238BV",
@@ -2997,25 +2997,25 @@
       "保鮮室模式切換、急凍鋁盤及觸控面板利於日常分區"
     ],
     "cons": [
-      "本卡為原廠建議售價，實際成交價與可信現貨交期待授權經銷確認；PChome仍標預購",
+      "本卡列原廠建議售價，實際成交價、到貨時間與安裝費用請洽授權經銷商。",
       "2026年現行能源2級，不當作現行一級補助機",
-      "190cm高及65cm深仍須留開門與散熱空間；上市／可靠史低／明示淨重未確認"
+      "機身高 190 公分、深 65 公分，另須預留開門與散熱空間。上市日及淨重未確認。"
     ],
     "bestFor": "需要60cm內窄身、下冷凍分區與330L容量，並能接受現行能源2級的家庭。",
     "recommendation": "與既有HRBN5366DF 313L並列比較容量、建議售價及現行能效；下單前透過HITACHI台灣官方經銷／服務入口確認現售交期、保證書與安裝邊界。27400元是建議售價，不作通路現價或歷史最低價。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 24100,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-20",
-      "note": "已查FindPrice exact HRBN5366DF1XGRTW比價、Feebee exact查詢、PChome API及HOTAI購原頁；FindPrice只有現時比價並混入分期548元／條件促銷23948元，沒有可驗證歷史低點；Feebee受阻；25208為通路觀察價，但未完成現售與授權確認，不採為本卡價格或史低。 本卡27400元另採原廠建議售價，絕不作現價或史低。"
+      "converted": 24100,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAC95-A900KJNL1",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome HITACHI HRBN5366DF1XGRTW 330 公升漸層琉璃黑冰箱",
+      "evidenceSnippet": "PChome DPAC95-A900KJNL1 的HITACHI HRBN5366DF1XGRTW 330 公升漸層琉璃黑冰箱，Lowcast 共記錄 73 天，2026-12-22 的價格為期間最低 NT$24,100。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "採右開漸層琉璃黑通路紀錄，排除左開、鏡面與原廠建議售價。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -5332,11 +5332,11 @@
   "name": "430 公升大冷凍雙門除菌變頻冰箱",
   "price": {
     "currency": "TWD",
-    "amount": 24900,
-    "converted": 24900,
+    "amount": 23655,
+    "converted": 23655,
     "basis": "retailer_current",
-    "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-21 PChome 同SJ-PX43-SS公開價NT$24,900，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-24 PChome 同SJ-PX43-SS公開價NT$23,655，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",

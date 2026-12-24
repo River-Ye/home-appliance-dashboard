@@ -301,11 +301,11 @@
     "name": "跨越奇兵旗艦越障掃拖王者",
     "price": {
       "currency": "TWD",
-      "amount": 31980,
-      "converted": 31980,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 32980,
+      "converted": 32980,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同Saros 20公開價NT$31,980，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 PChome 同Saros 20公開價NT$32,980，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JMMCO/000001_1769061975.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JMMCO",
@@ -399,11 +399,11 @@
     "name": "雙越野高智商旗艦級掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 25980,
-      "converted": 25980,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 26980,
+      "converted": 26980,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同Qrevo Edge 2 Pro公開價NT$25,980，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 PChome 同Qrevo Edge 2 Pro公開價NT$26,980，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JPHOP/000001_1782870240.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JPHOP",
@@ -498,11 +498,11 @@
     "name": "滾筒全自動洗拖烘掃地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 18999,
-      "converted": 18999,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 16888,
+      "converted": 16888,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同Qrevo Curv 2 Flow公開價NT$18,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 PChome 同Qrevo Curv 2 Flow公開價NT$16,888，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JA04J/000001_1783562731.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
@@ -598,8 +598,8 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-23 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JRDAS/000001_1771917633.jpg",
@@ -1381,8 +1381,8 @@
     "price": {
       "currency": "EUR",
       "amount": 949,
-      "converted": 33622,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 33540,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
       "note": "2026-12-13 德國官網已選黑色標準基站套裝，公開價 949 歐元，可加入購物車。未選配件組合。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1479,8 +1479,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18263,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 18260,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
@@ -2056,11 +2056,11 @@
     "name": "自清潔掃拖一體全能機器人",
     "price": {
       "currency": "TWD",
-      "amount": 11000,
-      "converted": 11000,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "amount": 11112,
+      "converted": 11112,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同Omni E25公開價NT$11,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-24 PChome 同Omni E25公開價NT$11,112，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900IUBA2/000001_1782120226.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900IUBA2",
@@ -2547,13 +2547,13 @@
       "currency": "TWD",
       "amount": 6990,
       "converted": 6990,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "全國電子 LG R5-PROPLUS1 單台 NT$6,990，提供宅配或門市取貨。",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-24 全國電子同款貨號 2143844 僅提供到貨通知。保留先前參考價，請向通路確認實際供貨及售價。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUC1E/000001_1768835646.jpg",
     "buyUrl": "https://www.elifemall.com.tw/product/2143844",
-    "buyLabel": "全國電子",
+    "buyLabel": "全國電子（到貨通知）",
     "specs": [
       "乾吸濕拖同步進行",
       "360° LiDAR 雷射導航",
@@ -2644,8 +2644,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18206,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 18204,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2842,8 +2842,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13241,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-23 匯率換算",
+      "converted": 13239,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
@@ -4403,19 +4403,19 @@
     "name": "旗艦滾筒活水掃拖機器人（台灣R5765U）",
     "price": {
       "currency": "TWD",
-      "amount": 32980,
-      "converted": 32980,
+      "amount": 30980,
+      "converted": 30980,
       "basis": "retailer_current",
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "MOVA 台灣 Z70 Ultra Roller Complete 黑色原商品主區 NT$32,980，原價 NT$52,980，加入購物車可用。選購導覽另有不同價格，採原商品頁可驗證價。"
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-24 PChome 單件 NT$30,980。MOVA Z70 Ultra Roller Complete 黑色 R5765U，含基站，未含另購上下水模組。未扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "excluded",
       "note": "水箱版自行放置、Wi-Fi配對及加水；上下水配件與施工另購，本價不含上下水安裝。"
     },
     "image": "https://tw.mova.tech/cdn/shop/files/Z70.jpg?v=1786086555",
-    "buyUrl": "https://tw.mova.tech/products/mova-z70-ultra-roller-complete",
-    "buyLabel": "MOVA台灣官方商城",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMBL5W-A900KBZVM",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "類型：活水滾筒掃拖；台灣型號 R5765U／Complete配件組",
       "吸力：36,000Pa（原廠標示；不同品牌測試不可直接等同清潔效果）",
@@ -4484,17 +4484,17 @@
       ]
     },
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 29431,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-09",
-      "note": "已查MOVA台灣官價、PChome exact型號及BigGo/FindPrice價格入口；後兩者無法取回，未得完整可靠歷史序列。PChome頁仍顯9/7–9/8限時95折31,331元，已過期且只證短期促銷，不足斷言全歷史最低；採台灣官方32,980為現價，不推定史低。"
+      "converted": 29431,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBL5W-A900KBZVM",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome MOVA Z70 Ultra Roller Complete 黑色 R5765U",
+      "evidenceSnippet": "PChome DMBL5W-A900KBZVM 的MOVA Z70 Ultra Roller Complete 黑色 R5765U，Lowcast 共記錄 92 天，2026-11-02 的價格為期間最低 NT$29,431。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-24",
+      "note": "原頁型號 R5765U 黑色全機，不採單品耗材。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     }
   },
   {
@@ -5424,17 +5424,17 @@
   "recommendation": "中階雙旋拖布補充：和S70/Z70的滾筒清潔型態分開比較；先確認基座水箱開啟空間、地毯與線材環境，保留退換貨期測試。非台灣Top Pick。",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 9499,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-12-15",
-    "note": "2026-12-15 摘要 NT$9,499 未在本次可見的歷史日期點重現，亦未核實原日現貨與單件價。"
+    "converted": 9499,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBL5W-A900KC594",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome MOVA E50 Pro Ultra 白色 R6710T",
+    "evidenceSnippet": "PChome DMBL5W-A900KC594 的MOVA E50 Pro Ultra 白色 R6710T，Lowcast 共記錄 89 天，2026-11-02 的價格為期間最低 NT$9,499。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-24",
+    "note": "原頁規格為 R6710T 白色，含基座，排除配件報價。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
   },
   "issueResearch": {
     "status": "no_common_issue",

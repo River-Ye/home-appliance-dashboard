@@ -1119,11 +1119,11 @@
     "name": "LX Pro 桌上型單螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 4750,
-      "converted": 4750,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 4412,
+      "converted": 4412,
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome 24h LX Pro 經典銀單臂，單件滿 2,000 元下單再折 240 元，折後 NT$4,750，優惠至 2026-12-28。未扣會員券或回饋。"
+      "note": "2026-12-24 PChome 同LX Pro公開價NT$4,412，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-25T10:00:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCAGUSA900K7CD8/000001_1789035732.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGUS-A900K7CD8",
@@ -2160,14 +2160,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11940,
+      "converted": 11903,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-23 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-24 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
