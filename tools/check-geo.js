@@ -15,6 +15,7 @@ const {
   categoryModifiedDate,
 } = require("./generate-category-pages");
 const { submitIndexNow } = require("./submit-indexnow");
+const { submitGoogleSitemap } = require("./submit-google-sitemap");
 const {
   EXPECTED_CATEGORY_COUNT,
   EXPECTED_PRODUCT_COUNT,
@@ -691,6 +692,34 @@ function assertIndexNowContract(categories) {
   for (const url of urls) assert(payload.urlList.includes(url), `IndexNow payload is missing ${url}`);
 }
 
+async function assertGoogleSitemapSubmission() {
+  const token = "test-only-token";
+  const path = `${siteUrl}sitemap.xml`;
+  const endpoint = "https://www.googleapis.com/webmasters/v3/sites/https%3A%2F%2Fappliance.riverye.com%2F/sitemaps/https%3A%2F%2Fappliance.riverye.com%2Fsitemap.xml";
+  const current = { path, lastSubmitted: new Date().toISOString(), errors: "0", isPending: false, contents: [{ type: "web", submitted: "38" }] };
+  const old = { ...current, lastSubmitted: new Date(Date.now() - 4000).toISOString() };
+  const calls = [];
+  const run = (read, status = 204) => submitGoogleSitemap(token, async (url, options) => {
+    calls.push({ url, ...options });
+    if (options.method === "PUT") return new Response(status === 204 ? null : token, { status });
+    return read();
+  }, async () => {});
+  const log = await run(() => Response.json(calls.length === 2 ? old : { ...current, lastSubmitted: new Date().toISOString() }));
+  assert(calls.map((call) => call.method).join() === "PUT,GET,GET", "retry stale Google reads without resubmitting");
+  assert(calls.every((call) => call.url === endpoint && !call.body && call.redirect === "error"
+    && call.signal instanceof AbortSignal && call.headers.Authorization === `Bearer ${token}`), "Google API request mismatch");
+  assert(log.includes("lastSubmitted=") && log.includes("web=38") && !log.includes(token), "Google receipt must identify the fresh submission safely");
+  const pending = await run(() => Response.json({ path, lastSubmitted: new Date().toISOString(), isPending: true }));
+  assert(pending.includes("isPending=true") && !pending.includes("web=38"), "pending submission must stay distinct from processing");
+  assert(pending.includes("errors=unknown"), "do not claim zero errors when Google omitted the count");
+  await rejects(submitGoogleSitemap(""), /GOOGLE_ACCESS_TOKEN/);
+  await rejects(run(null, 403), { message: "Google Search Console PUT failed (HTTP 403)" });
+  await rejects(run(() => new Response(token, { status: 401 })), { message: "Google Search Console GET failed (HTTP 401)" });
+  await rejects(run(() => Response.json(old)), /lastSubmitted/);
+  await rejects(run(() => Response.json({ ...current, path: token })), /path/);
+  await rejects(run(() => Response.json({ ...current, lastSubmitted: new Date().toISOString(), errors: "1" })), /errors/);
+}
+
 async function assertIndexNowResponseHandling(expectedCanonicalCount) {
   for (const status of [200, 202]) {
     let request;
@@ -729,7 +758,8 @@ async function assertIndexNowResponseHandling(expectedCanonicalCount) {
 
 function assertPagesWorkflow(categories) {
   const workflow = read(".github/workflows/pages.yml");
-  const [buildJob, deployJob = ""] = workflow.split("\n  deploy:\n");
+  const [buildJob, deployJob = "", googleJob = ""] = workflow.split(/\n  (?:deploy|google-sitemap):\n/);
+  assert(workflow.includes("cancel-in-progress: false"), "a later push must not interrupt a published version's Google submission");
   assert(/^  build:$/m.test(buildJob) && buildJob.includes("uses: actions/upload-pages-artifact@"), "Pages artifact upload must finish in the build job");
   assert(/^    needs: build$/m.test(deployJob), "Pages deployment must depend on the completed build job");
   const artifactStep = workflow.match(/- name: Prepare Pages artifact([\s\S]*?)(?=\n\s+- name:)/)?.[1] || "";
@@ -747,7 +777,19 @@ function assertPagesWorkflow(categories) {
   const deploymentIndex = workflow.indexOf("uses: actions/deploy-pages@");
   const indexNowNameIndex = workflow.search(/- name:.*IndexNow/i);
   assert(deploymentIndex >= 0, "Pages deployment step is missing");
-  assert(workflow.indexOf("run: npm run check:deployed-search") > deploymentIndex, "Pages must verify production after deployment");
+  const verified = deployJob.indexOf("run: npm run check:deployed-search");
+  const auth = googleJob.indexOf("uses: google-github-actions/auth@");
+  const submit = googleJob.indexOf("run: node tools/submit-google-sitemap.js");
+  assert(verified > deployJob.indexOf("uses: actions/deploy-pages@") && /^    needs: deploy$/m.test(googleJob)
+    && auth >= 0 && submit > auth, "Google must submit the sitemap after a verified deployment");
+  assert(!buildJob.includes("id-token: write") && !googleJob.includes("pages: write"),
+    "build must not request OIDC tokens and Google must not deploy Pages");
+  for (const setting of ["deployment: false", "name: github-pages", "id-token: write",
+    "token_format: access_token", "access_token_scopes: https://www.googleapis.com/auth/webmasters",
+    "create_credentials_file: false", "GOOGLE_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}"]) {
+    assert(googleJob.includes(setting), `missing Google submission setting: ${setting}`);
+  }
+  assert(!googleJob.includes("continue-on-error: true"), "a Google submission failure must fail the job");
   assert(indexNowNameIndex > deploymentIndex, "IndexNow notification should run after Pages deployment");
   const indexNowStep = workflow.slice(indexNowNameIndex).split(/\n\s+- name:/, 1)[0];
   assert(indexNowStep.includes("continue-on-error: true"), "IndexNow submission failure must not fail the deployed Pages job");
@@ -774,11 +816,12 @@ async function main() {
   await checkAsync("deployment checks reject blocked, stale or unavailable pages", assertLiveChecks);
   check("robots, sitemap, and llms discovery files match the catalog", () => assertDiscoveryFiles(categories, meta));
   check("IndexNow proof and dry-run payload cover all canonical URLs", () => assertIndexNowContract(categories));
+  await checkAsync("Google sitemap submission requires a fresh Search Console receipt", assertGoogleSitemapSubmission);
   await checkAsync(
     "IndexNow accepts 200/202 and rejects other responses",
     () => assertIndexNowResponseHandling(expectedUrls(categories).length),
   );
-  check("Pages artifact and post-deploy IndexNow workflow are complete", () => assertPagesWorkflow(categories));
+  check("Pages artifact, IndexNow and Google sitemap workflow are complete", () => assertPagesWorkflow(categories));
 
   if (failures.length) {
     console.error(`\nGEO contract check failed (${failures.length}):`);

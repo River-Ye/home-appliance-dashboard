@@ -12,7 +12,8 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  # Finish verification and sitemap submission for an already published version.
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -126,6 +127,26 @@ jobs:
         timeout-minutes: 15
         run: npm run check:deployed-search
 
+  google-sitemap:
+    name: Google Search Console
+    needs: deploy
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      deployment: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
       - name: Authenticate to Google Search Console
         id: google
         uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
@@ -138,22 +159,8 @@ jobs:
           create_credentials_file: false
           export_environment_variables: false
 
-      - name: Register HTTPS property with the dedicated Search Console account
-        timeout-minutes: 1
+      - name: Submit and verify Google sitemap
+        timeout-minutes: 3
         env:
           GOOGLE_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
-        run: |
-          node --input-type=module <<'JS'
-          const site = "https://appliance.riverye.com/";
-          const endpoint = "https://www.googleapis.com/webmasters/v3/sites/" + encodeURIComponent(site);
-          const headers = { Authorization: "Bearer " + process.env.GOOGLE_ACCESS_TOKEN };
-          for (const method of ["PUT", "GET"]) {
-            const response = await fetch(endpoint, { headers, method, redirect: "error", signal: AbortSignal.timeout(15000) });
-            if (!response.ok) throw new Error("Search Console " + method + " HTTP " + response.status);
-            if (method === "GET") {
-              const info = await response.json();
-              if (info.siteUrl !== site) throw new Error("Unexpected property");
-              console.log("Search Console HTTPS registration: " + info.permissionLevel);
-            }
-          }
-          JS
+        run: node tools/submit-google-sitemap.js

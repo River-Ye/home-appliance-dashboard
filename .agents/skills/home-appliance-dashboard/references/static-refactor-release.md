@@ -70,4 +70,4 @@ curl -I https://river-ye.github.io/home-appliance-dashboard/
 
 After deployment, verify the required `npm run check:deployed-search` step against the production pages, robots.txt and sitemap.xml. Check Google indexing separately in Search Console. The workflow also submits the homepage and every configured category URL to IndexNow (currently 38 canonical URLs total). This notification is non-blocking, so inspect the `Notify IndexNow` log even when the workflow is green and report any rejection or network failure.
 
-Report the public page URL, commit hash, checks run, Pages result, representative generated assets and evidence-file checks, and the IndexNow log result.
+Check the required `Submit and verify Google sitemap` log for a fresh `lastSubmitted`, `isPending` and errors. A receipt confirms submission only. Report it with the public page URL, commit hash, checks run, Pages result, representative generated assets and evidence-file checks, and the IndexNow log result.
