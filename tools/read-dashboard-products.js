@@ -21,7 +21,7 @@ function runFile(context, file) {
   vm.runInContext(fs.readFileSync(file, "utf8"), context, { filename: file });
 }
 
-function readDashboardProducts(root = path.resolve(__dirname, "..")) {
+function readDashboardProducts(root = path.resolve(__dirname, ".."), { withTemplates = false } = {}) {
   const context = createDashboardContext();
   const configFile = path.join(root, "assets/js/config.js");
   runFile(context, configFile);
@@ -39,7 +39,12 @@ function readDashboardProducts(root = path.resolve(__dirname, "..")) {
     runFile(context, productFile);
   }
 
+  if (withTemplates) {
+    runFile(context, path.join(root, "assets/js/utils.js"));
+    runFile(context, path.join(root, "assets/js/templates.js"));
+  }
   return {
+    templates: dashboard.templates,
     categories: dashboard.categories,
     products: dashboard.products,
     exchange: dashboard.exchange,

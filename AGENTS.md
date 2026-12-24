@@ -78,6 +78,7 @@
 - 分類指南連回互動工作台時使用 `/#category=<id>` fragment 初始化篩選；不得產生可爬取的 `index.html?category=...` 內部連結，避免參數頁分散 canonical 與檢索訊號。首頁需在非同步商品載入前保存此 fragment，頁內錨點不得讓分類狀態遺失；既有 query 分享網址仍由 `assets/js/url-state.js` 向後相容。
 - Pages 必須公開六份證據 JSON：`release_date_research.json`、`historical_price_research.json`、`dimension_research.json`、`product_issue_research.json`、`product_issue_report_evidence.json`、`product_issue_review_manifest.json`。
 - Pages 成功部署後才執行 IndexNow；通知為 non-blocking，失敗不得讓已完成的 Pages 部署失敗，但維護者仍需檢查 workflow log 並釐清原因。
+- 首頁 `geo-top-picks` 由產生器維護，保留無 JavaScript 的綜合推薦與型號連結。產生器須能讀取本批 `baselineRef`，分類內容未變時沿用原 `lastmod` 與 `dateModified`。每次部署後確認 `npm run check:deployed-search` 通過，Google 收錄情況另查 Search Console。
 - GEO / AI 搜尋優化不得新增 Google Analytics、Google Ads 轉換或其他追蹤，也不得衍生逐商品薄內容頁。
 
 ## 目前資料規模

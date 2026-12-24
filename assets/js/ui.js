@@ -142,18 +142,9 @@
   }
 
   function renderTopPicks(visible) {
-    const topPickIds = new Set(products.filter((product) => product.topPick).map((product) => product.id));
-    const picks = visible.filter((product) => topPickIds.has(product.id));
+    const picks = visible.filter((product) => product.topPick);
     const container = document.getElementById("topPicks");
-    if (!picks.length) {
-      container.innerHTML = "";
-      container.classList.remove("is-loading");
-      container.setAttribute("aria-busy", "false");
-      return;
-    }
     container.innerHTML = picks.map(templates.topPickMarkup).join("");
-    container.classList.remove("is-loading");
-    container.setAttribute("aria-busy", "false");
   }
 
   function initializeProductImages() {

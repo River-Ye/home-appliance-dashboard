@@ -1,5 +1,6 @@
 const fs = require("fs");
 const path = require("path");
+const { execFileSync } = require("node:child_process");
 const { CATEGORY_GUIDES } = require("./category-guides");
 const {
   SITE_URL,
@@ -227,7 +228,7 @@ function categoryStructuredData(category, products, meta, description) {
         name: heading,
         description,
         inLanguage: "zh-Hant-TW",
-        dateModified: meta.dataDate,
+        dateModified: meta.dateModified || meta.dataDate,
         isPartOf: { "@id": `${SITE_URL}#website` },
         publisher: { "@id": `${SITE_URL}#editorial-team` },
         breadcrumb: { "@id": `${url}#breadcrumb` },
@@ -519,11 +520,20 @@ ${jsonLdStringify(structuredData).split("\n").map((line) => `      ${line}`).joi
 `;
 }
 
-function renderSitemap(categories, meta) {
-  const urls = [SITE_URL, ...categories.map((category) => categoryUrl(category.id))];
+function categoryModifiedDate(previous, current, dataDate) {
+  const date = previous.match(/"dateModified": "(\d{4}-\d{2}-\d{2})"/)?.[1];
+  // Ignore only the site-wide batch stamp, generated timestamp and static asset versions.
+  const content = (html) => html
+    .replace(/"dateModified": "[^"]+"/, "")
+    .replace(/<span>資料更新 [\d-]+<\/span>/, "")
+    .replace(/(href="\.\.\/\.\.\/(?:assets\/css\/[^"]+\.css|favicon\.svg))\?v=[^"]+/g, "$1");
+  return date && content(previous) === content(current) ? date : dataDate;
+}
+
+function renderSitemap(modifiedDates) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((url) => `  <url>\n    <loc>${url}</loc>\n    <lastmod>${meta.dataDate}</lastmod>\n  </url>`).join("\n")}
+${[...modifiedDates].map(([url, date]) => `  <url>\n    <loc>${url}</loc>\n    <lastmod>${date}</lastmod>\n  </url>`).join("\n")}
 </urlset>
 `;
 }
@@ -662,24 +672,34 @@ function updateHomepageCatalogCopy(source, categoryCount, productCount) {
       `由 AI 協作整理 ${categoryCount} 類、${productCount} 款可信新品，快速比較價格、規格、入手時機與同型號負評。`,
     )
     .replace(/正在載入 \d+ 類商品資料。/, `正在載入 ${categoryCount} 類商品資料。`)
+    .replace(/(<strong id="categoryCount">)\d+/, `$1${categoryCount}`)
+    .replace(/(<strong id="(?:productCount|visibleCount|mobileVisibleCount)">)\d+/g, `$1${productCount}`)
+    .replace(/(<strong id="renderedCount">已載入 0 \/ )\d+/, `$1${productCount}`)
     .replace(/(<p class="eyebrow">)\d+ 類快速答案(<\/p>)/, `$1${categoryCount} 類快速答案$2`)
     .replace(/(<p class="eyebrow">)\d+ 類可獨立閱讀指南(<\/p>)/, `$1${categoryCount} 類可獨立閱讀指南$2`);
 }
 
 function prepareOutputs() {
-  const { categories, products, meta } = readDashboardProducts(root);
+  const { categories, products, meta, templates } = readDashboardProducts(root, { withTemplates: true });
   validateGuides(categories);
+  const { baselineRef } = JSON.parse(fs.readFileSync(path.join(root, "catalog_maintenance_latest.json"), "utf8"));
+  if (!/^[a-f0-9]{40}$/.test(baselineRef)) throw new Error("Expected a full catalog baseline SHA");
+  const git = (...args) => execFileSync("git", args, { cwd: root, encoding: "utf8" });
+  const previousIds = new Set(git("ls-tree", "--name-only", `${baselineRef}:categories`).trim().split("\n"));
+  const modifiedDates = new Map([[SITE_URL, meta.dataDate]]);
   for (const category of categories) {
+    const file = categoryPagePath(category.id);
     const categoryProducts = products.filter((product) => product.category === category.id);
-    generatedFiles.set(categoryPagePath(category.id), renderCategoryPage(
-      category,
-      categoryProducts,
-      CATEGORY_GUIDES[category.id],
-      meta,
-      categories,
-    ));
+    const render = (dateModified) => renderCategoryPage(
+      category, categoryProducts, CATEGORY_GUIDES[category.id], { ...meta, dateModified }, categories,
+    );
+    const current = render(meta.dataDate);
+    const previous = previousIds.has(category.id) ? git("show", `${baselineRef}:categories/${category.id}/index.html`) : "";
+    const modified = categoryModifiedDate(previous, current, meta.dataDate);
+    modifiedDates.set(categoryUrl(category.id), modified);
+    generatedFiles.set(file, modified === meta.dataDate ? current : render(modified));
   }
-  generatedFiles.set(path.join(root, "sitemap.xml"), renderSitemap(categories, meta));
+  generatedFiles.set(path.join(root, "sitemap.xml"), renderSitemap(modifiedDates));
   generatedFiles.set(path.join(root, "llms.txt"), renderLlms(categories, products, meta));
   generatedFiles.set(path.join(root, "assets", "css", "app.css"), renderHomepageStylesheet());
 
@@ -691,6 +711,10 @@ function prepareOutputs() {
   index = replaceGeneratedBlock(index, "<!-- geo-structured-data:start -->", "<!-- geo-structured-data:end -->", structuredDataScript);
   index = replaceGeneratedBlock(index, "<!-- geo-home-h1:start -->", "<!-- geo-home-h1:end -->", renderHomepageH1());
   index = replaceGeneratedBlock(index, "<!-- geo-home-ai-disclosure:start -->", "<!-- geo-home-ai-disclosure:end -->", renderHomepageAiDisclosure());
+  const picks = products.filter((product) => product.topPick).map((product) => (
+    `<a class="pick-card" href="./categories/${escapeHtml(product.category)}/#${catalogProductAnchor(product.id)}">\n  ${templates.topPickContent(product)}\n</a>`
+  )).join("\n");
+  index = replaceGeneratedBlock(index, "<!-- geo-top-picks:start -->", "<!-- geo-top-picks:end -->", picks);
   index = replaceGeneratedBlock(index, "<!-- geo-category-links:start -->", "<!-- geo-category-links:end -->", renderHomepageCategoryLinks(categories, products));
   generatedFiles.set(indexPath, index);
   return { categories };
@@ -775,6 +799,7 @@ module.exports = {
   jsonLdStringify,
   collectOutputDrift,
   collectUnexpectedCategoryEntries,
+  categoryModifiedDate,
   renderCategoryPage,
   renderHomepageCategoryLinks,
   renderHomepageStylesheet,

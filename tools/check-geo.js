@@ -2,6 +2,8 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const { spawnSync } = require("child_process");
+const { rejects } = require("node:assert/strict");
+const { assertPublished } = require("./check-deployed-search");
 const { readDashboardProducts } = require("./read-dashboard-products");
 const { CATEGORY_GUIDES } = require("./category-guides");
 const {
@@ -10,6 +12,7 @@ const {
   escapeHtml,
   jsonLdStringify,
   renderCategoryPage,
+  categoryModifiedDate,
 } = require("./generate-category-pages");
 const { submitIndexNow } = require("./submit-indexnow");
 const {
@@ -104,10 +107,13 @@ function attributeValueOf(tag, name) {
 }
 
 function canonicalHref(markup) {
-  const tag = elements(markup, "link").find((candidate) => (
-    attributeValueOf(candidate, "rel").split(/\s+/).includes("canonical")
-  ));
-  return tag ? attributeValueOf(tag, "href") : "";
+  const canonicals = elements(markup, "link").filter((tag) => /\bcanonical\b/i.test(attributeValue(tag, "rel")));
+  assert(canonicals.length === 1, "expected a single canonical link");
+  const robots = elements(markup, "meta").filter((tag) => /^(robots|googlebot)$/i.test(attributeValue(tag, "name")));
+  assert(robots.length === 1 && attributeValue(robots[0], "name") === "robots"
+    && attributeValue(robots[0], "content") === "index, follow, max-image-preview:large",
+    "expected a single permissive robots directive");
+  return attributeValue(canonicals[0], "href");
 }
 
 function decodeEntities(value) {
@@ -264,8 +270,7 @@ function assertGuideAndEscapingContracts(categories, products, meta) {
 
 function assertGeoConfigContract(categories, products) {
   assert(SITE_NAME === "家電推薦比較工作台", "SITE_NAME must preserve the public brand name");
-  assert(HOME_PAGE_TITLE === "台灣家電推薦與價格比較｜規格、史低與負評查核", "HOME_PAGE_TITLE mismatch");
-  assert(HOME_H1 === "家電推薦與價格比較工作台", "HOME_H1 mismatch");
+  assert(HOME_PAGE_TITLE.startsWith(SITE_NAME) && HOME_H1 === SITE_NAME, "title and H1 should identify the site by name");
   assert(AI_DISCLOSURE === "本站內容與網站由 AI 協助研究、整理與製作；依公開規則查核，仍可能有錯漏。", "AI disclosure copy mismatch");
   assert(
     homePageDescription(categories.length, products.length)
@@ -542,8 +547,21 @@ function assertCategoryPageContracts(categories, products, meta) {
   assert(canonicals.size === categories.length, "category page canonicals should all be unique");
 }
 
-function assertHomepageGeoContract(categories) {
+function assertHomepageGeoContract(categories, products) {
   const markup = read("index.html");
+  assert(canonicalHref(markup) === siteUrl, "homepage canonical mismatch");
+  assert(markup.includes(`id="categoryCount">${categories.length}</strong>`)
+    && markup.includes(`id="productCount">${products.length}</strong>`), "initial HTML should show real catalog totals");
+  const picks = markup.split("<!-- geo-top-picks:start -->")[1]?.split("<!-- geo-top-picks:end -->")[0] || "";
+  const pickText = visibleText(picks);
+  assert(elements(picks, "a").length === categories.length, "initial HTML should link every top pick");
+  for (const product of products.filter((item) => item.topPick)) {
+    const anchor = `catalog-product-${product.id}`;
+    assert(picks.includes(`href="./categories/${product.category}/#${anchor}"`)
+      && read(categoryPageFile(product.category)).includes(`id="${anchor}"`)
+      && pickText.includes(`${product.brand} ${product.model}`.replace(/\s+/g, " "))
+      && pickText.includes(product.recommendation.replace(/\s+/g, " ")), `missing static recommendation or target for ${product.id}`);
+  }
   for (const marker of [
     "geo-home-metadata:start",
     "geo-home-metadata:end",
@@ -551,6 +569,8 @@ function assertHomepageGeoContract(categories) {
     "geo-home-h1:end",
     "geo-home-ai-disclosure:start",
     "geo-home-ai-disclosure:end",
+    "geo-top-picks:start",
+    "geo-top-picks:end",
   ]) {
     assert(markup.split(`<!-- ${marker} -->`).length === 2, `index should contain exactly one ${marker} generated marker`);
   }
@@ -566,7 +586,7 @@ function assertHomepageGeoContract(categories) {
   }
   const categoryHrefs = hrefs.filter((href) => {
     const url = new URL(href, siteUrl);
-    return url.origin === new URL(siteUrl).origin && /^\/categories\/[a-z0-9-]+\/$/.test(url.pathname);
+    return !url.hash && url.origin === new URL(siteUrl).origin && /^\/categories\/[a-z0-9-]+\/$/.test(url.pathname);
   });
   assert(categoryHrefs.length === categories.length, `index should contain exactly ${categories.length} crawlable category guide links`);
 
@@ -600,7 +620,7 @@ function assertDiscoveryFiles(categories, meta) {
 
   assert(robots.includes("User-agent: *"), "robots.txt should address all crawlers");
   assert(robots.includes("Allow: /"), "robots.txt should allow crawling");
-  assert(!/^Disallow:\s*\/$/m.test(robots), "robots.txt should not block the site");
+  assert(!/^\s*Disallow\s*:\s*\S/im.test(robots), "robots.txt should not block any paths or crawlers");
   assert(robots.includes(`Sitemap: ${siteUrl}sitemap.xml`), "robots.txt sitemap URL mismatch");
 
   const entries = sitemapEntries(sitemap);
@@ -609,7 +629,9 @@ function assertDiscoveryFiles(categories, meta) {
   const actualUrls = new Set(entries.map((entry) => entry.location));
   for (const url of urls) assert(actualUrls.has(url), `sitemap is missing ${url}`);
   for (const entry of entries) {
-    assert(entry.lastmod === meta.dataDate, `sitemap lastmod for ${entry.location} should be ${meta.dataDate}`);
+    const page = read(new URL(entry.location).pathname.slice(1) + "index.html");
+    const modified = graphNodes(jsonLdDocuments(page)).find((node) => node.dateModified)?.dateModified;
+    assert(entry.lastmod === modified && entry.lastmod <= meta.dataDate, `sitemap lastmod mismatch for ${entry.location}`);
   }
 
   for (const phrase of [SITE_NAME, HOME_H1, AI_DISCLOSURE, "查核方法", "資料限制", "補充", "不保證"]) {
@@ -623,6 +645,27 @@ function assertDiscoveryFiles(categories, meta) {
     const url = `${siteUrl}categories/${category.id}/`;
     assert(llms.includes(url), `llms.txt is missing category page ${url}`);
   }
+}
+
+function assertCategoryDates() {
+  const old = '"dateModified": "2026-07-01" <span>資料更新 2026-07-01</span> <link href="../../assets/css/editorial.css?v=old"> NT$300';
+  const next = old.replaceAll("2026-07-01", "2026-07-02").replace("?v=old", "?v=new");
+  assert(categoryModifiedDate(old, next, "2026-07-02") === "2026-07-01", "cache and batch stamps must not advance lastmod");
+  assert(categoryModifiedDate(old, next.replace("300", "280"), "2026-07-02") === "2026-07-02", "price change must advance lastmod");
+}
+
+async function assertLiveChecks() {
+  const headers = { "Content-Type": "text/html; charset=utf-8" };
+  await assertPublished(siteUrl, new Response("新版", { headers }), "新版");
+  await assertPublished(`${siteUrl}index.html`, new Response("新版", { headers }), "新版");
+  await assertPublished(`${siteUrl}products/vacuum.js?v=test`,
+    new Response("新版", { headers: { "Content-Type": "application/javascript" } }), "新版");
+  for (const response of [
+    new Response("新版", { status: 503, headers }),
+    new Response("新版", { headers: { ...headers, "X-Robots-Tag": "googlebot: noindex" } }),
+    new Response("新版", { headers: { "Content-Type": "text/plain" } }),
+    new Response("舊版", { headers }),
+  ]) await rejects(assertPublished(siteUrl, response, "新版"));
 }
 
 function assertIndexNowContract(categories) {
@@ -704,6 +747,7 @@ function assertPagesWorkflow(categories) {
   const deploymentIndex = workflow.indexOf("uses: actions/deploy-pages@");
   const indexNowNameIndex = workflow.search(/- name:.*IndexNow/i);
   assert(deploymentIndex >= 0, "Pages deployment step is missing");
+  assert(workflow.indexOf("run: npm run check:deployed-search") > deploymentIndex, "Pages must verify production after deployment");
   assert(indexNowNameIndex > deploymentIndex, "IndexNow notification should run after Pages deployment");
   const indexNowStep = workflow.slice(indexNowNameIndex).split(/\n\s+- name:/, 1)[0];
   assert(indexNowStep.includes("continue-on-error: true"), "IndexNow submission failure must not fail the deployed Pages job");
@@ -725,7 +769,9 @@ async function main() {
   check("category generator detects committed-output drift", () => assertGeneratorDriftContract(categories));
   check(`generated output is exactly ${categories.length} category pages`, () => assertGeneratedPageSet(categories));
   check("category pages expose unique, source-backed, static GEO content", () => assertCategoryPageContracts(categories, products, meta));
-  check("homepage exposes trust signals, category links, and JSON-LD graph", () => assertHomepageGeoContract(categories));
+  check("homepage exposes static recommendations, trust signals, category links, and JSON-LD graph", () => assertHomepageGeoContract(categories, products));
+  check("category lastmod follows substantive changes", assertCategoryDates);
+  await checkAsync("deployment checks reject blocked, stale or unavailable pages", assertLiveChecks);
   check("robots, sitemap, and llms discovery files match the catalog", () => assertDiscoveryFiles(categories, meta));
   check("IndexNow proof and dry-run payload cover all canonical URLs", () => assertIndexNowContract(categories));
   await checkAsync(

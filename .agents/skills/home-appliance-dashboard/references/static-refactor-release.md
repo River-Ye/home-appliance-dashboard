@@ -17,6 +17,7 @@ Use this reference for frontend refactors, validation-tool changes, docs drift p
 - Keep the shared site name, homepage title, description, H1, and AI disclosure contract in `tools/geo-config.js` so visible copy, metadata, JSON-LD, generated guides, and `llms.txt` remain aligned.
 - Keep category-guide links back to the dashboard on `/#category=<id>` fragment state. Do not emit crawlable `index.html?category=...` links; preserve that fragment before asynchronous product loading and keep existing query-based shared URLs working in `assets/js/url-state.js`.
 - Run `npm run check:geo` to catch missing or extra category pages, output drift, metadata and structured-data errors, unsafe links, unauthorized tracking, Pages artifact omissions, and IndexNow contract failures.
+- Keep the generated `geo-top-picks` links usable without JavaScript. Generate with the catalog's immutable `baselineRef` available so unchanged category pages retain their previous sitemap and JSON-LD modification dates.
 - `llms.txt` is supplemental context for crawlers and AI systems. It is not a ranking standard and does not guarantee indexing, ranking, or citation.
 - Publish all six evidence files with Pages: `release_date_research.json`, `historical_price_research.json`, `dimension_research.json`, `product_issue_research.json`, `product_issue_report_evidence.json`, and `product_issue_review_manifest.json`.
 - Do not add per-product thin pages or new analytics, conversion tracking, or other tracking as part of GEO work.
@@ -67,6 +68,6 @@ curl -I https://appliance.riverye.com/product_issue_review_manifest.json
 curl -I https://river-ye.github.io/home-appliance-dashboard/
 ```
 
-The workflow submits the homepage and every configured category URL to IndexNow only after Pages succeeds (currently 38 canonical URLs total). This notification is non-blocking, so inspect the `Notify IndexNow` log even when the workflow is green; report any rejection or network failure without treating it as a Pages deployment failure.
+After deployment, verify the required `npm run check:deployed-search` step against the production pages, robots.txt and sitemap.xml. Check Google indexing separately in Search Console. The workflow also submits the homepage and every configured category URL to IndexNow (currently 38 canonical URLs total). This notification is non-blocking, so inspect the `Notify IndexNow` log even when the workflow is green and report any rejection or network failure.
 
 Report the public page URL, commit hash, checks run, Pages result, representative generated assets and evidence-file checks, and the IndexNow log result.

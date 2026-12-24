@@ -76,6 +76,16 @@ async function assertNoJavaScriptCategoryPage(browser, category, name, viewport)
   const page = await context.newPage();
   const runtime = attachRuntimeIssueCollector(page);
   try {
+    if (category.id === "tv") {
+      await page.goto(pathToFileURL(path.join(root, "index.html")).href, { waitUntil: "domcontentloaded" });
+      const pick = products.find((product) => product.category === category.id && product.topPick);
+      const link = page.locator(`#topPicks a[href="./categories/tv/#catalog-product-${pick.id}"]`);
+      if (!await link.isVisible() || !(await link.innerText()).includes(pick.model)
+        || await page.locator("#filters").isVisible()) {
+        throw new Error(`${name}: homepage should show a usable recommendation without JavaScript`);
+      }
+      await assertNoHorizontalOverflow(page, name);
+    }
     await page.goto(categoryFileUrl(category.id), { waitUntil: "domcontentloaded" });
     const h1 = page.locator("h1").first();
     if (!await h1.isVisible()) throw new Error(`${name}: visible H1 is missing`);

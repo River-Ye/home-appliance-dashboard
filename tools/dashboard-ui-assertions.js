@@ -1,6 +1,7 @@
 const {
   EXPECTED_PRODUCT_COUNT,
 } = require("./dashboard-contract");
+const { HOME_H1 } = require("./geo-config");
 
 const EXPECTED_PRODUCT_COUNT_TEXT = String(EXPECTED_PRODUCT_COUNT);
 
@@ -484,7 +485,7 @@ async function assertOptimizationContracts(page, name, viewport) {
     };
   });
 
-  if (result.h1 !== "家電推薦與價格比較工作台") throw new Error(`${name}: homepage H1 mismatch ${JSON.stringify(result.h1)}`);
+  if (result.h1 !== HOME_H1) throw new Error(`${name}: homepage H1 mismatch ${JSON.stringify(result.h1)}`);
   if (!result.badgeText.includes("AI 協作製作") || !result.badgeAboveFold) {
     throw new Error(`${name}: AI disclosure badge is not visible above the fold ${JSON.stringify(result)}`);
   }

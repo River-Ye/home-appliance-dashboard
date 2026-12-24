@@ -119,6 +119,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("mainContent").setAttribute("aria-busy", "true");
     if ("requestIdleCallback" in window) {
       window.requestIdleCallback(loadDashboard, { timeout: 500 });
     } else {

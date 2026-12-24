@@ -78,10 +78,14 @@
 - `tools/category-guides.js` 是 37 類導讀、選購重點與 FAQ 的人工維護來源；商品事實仍以 `assets/js/config.js` 與 `products/*.js` 為準。
 - 每個分類頁會從同一份商品資料產生可直接擷取的「完整型號索引」，讓無 JavaScript 爬蟲也能讀到全部 1342 款的品牌、型號、名稱、參考價、上市日期與摘要。
 - 站名、首頁 title、description、H1 與 AI 揭露契約集中在 `tools/geo-config.js`，供首頁檢查、JSON-LD、分類產生器與 `llms.txt` 共用。
+- 首頁初始 HTML 提供各類綜合推薦與型號連結。啟用 JavaScript 後可在工作台直接跳至商品。推薦內容與互動卡片共用商品資料及範本。
+- 分類的 Sitemap `lastmod` 和 JSON-LD `dateModified` 以本批資料日為準。產生器會比對 `catalog_maintenance_latest.json` 的固定 `baselineRef`，只變動全站資料日期或快取版本時沿用該分類原日期。請在含基準 commit 的 Git 工作區產生和驗證。
 - 修改商品、分類、分類指南或首頁 CSS 來源後，先執行 `npm run generate:categories`。`assets/css/app.css`、`categories/<id>/index.html`、`sitemap.xml`、`llms.txt`，以及 `index.html` 內 `geo-structured-data`／`geo-category-links` marker 之間的區塊都是產生結果，不可手動修改。
 - `llms.txt` 只是提供網站用途、查核方式與分類入口的補充說明，不保證任何搜尋排名、AI 引用或收錄結果。
 - Pages 同時公開 `release_date_research.json`、`historical_price_research.json`、`dimension_research.json`、`product_issue_research.json`、`product_issue_report_evidence.json`、`product_issue_review_manifest.json` 六份證據檔。
 - Pages 部署成功後才通知 IndexNow；此步驟失敗不會阻擋部署，但仍需檢查 workflow log。GEO 功能不新增追蹤碼，並維持既有禁止未授權追蹤的規則。
+- 每次部署後，`npm run check:deployed-search` 會比對正式站首頁、`index.html`、每個分類、程式與商品腳本、`robots.txt` 和 `sitemap.xml` 的 HTTP 狀態、類型、索引限制與檔案內容。快取更新期間只重試失敗網址，持續異常會讓工作流程失敗，已部署的版本仍在線上。
+- Google 會定期重讀[已提交的 Sitemap](https://search.google.com/search-console/sitemaps?resource_id=sc-domain%3Aappliance.riverye.com)。一般更新保留同一網址，重大更新可在 Search Console 檢查線上網址並要求重新檢索。用[網頁索引報表](https://search.google.com/search-console/index?resource_id=sc-domain%3Aappliance.riverye.com)確認收錄。部署檢查與 IndexNow 均無法保證 Google 收錄或排名。
 
 ## 維護檢查
 

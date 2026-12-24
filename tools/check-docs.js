@@ -288,7 +288,8 @@ function main() {
   assert(JSON.stringify(sitemapLocations) === JSON.stringify(expectedSitemapLocations), "sitemap canonical URL set mismatch");
   const sitemapLastmods = [...sitemap.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((match) => match[1]);
   assert(sitemapLastmods.length === expectedSitemapLocations.length, "sitemap should include one lastmod per canonical URL");
-  assert(sitemapLastmods.every((value) => value === meta.dataDate), "sitemap lastmod should use the catalog data date");
+  assert(sitemapLastmods[0] === meta.dataDate && sitemapLastmods.every((value) => /^\d{4}-\d{2}-\d{2}$/.test(value) && value <= meta.dataDate),
+    "sitemap dates must not exceed the homepage data date");
   const artifactStepMatch = pagesWorkflow.match(/- name: Prepare Pages artifact([\s\S]*?)(?=\n\s+- name:)/);
   assert(artifactStepMatch, "Pages artifact preparation step is missing");
   assert(pagesWorkflow.includes("npm run check:quality"), "Pages workflow should run the Lighthouse quality gate");

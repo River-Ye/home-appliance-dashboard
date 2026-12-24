@@ -218,15 +218,9 @@
     `;
   }
 
-  function topPickMarkup(product) {
+  function topPickContent(product) {
     const category = categoryById.get(product.category);
-    return `
-      <button
-        class="pick-card"
-        type="button"
-        data-focus-product="${utils.escapeHtml(product.id)}"
-      >
-        <span class="pick-mark" aria-hidden="true">
+    return `<span class="pick-mark" aria-hidden="true">
           <strong>${utils.escapeHtml(product.brand)}</strong>
           <small>${utils.escapeHtml(category.label)}</small>
         </span>
@@ -234,9 +228,13 @@
           <p class="eyebrow">${utils.escapeHtml(category.label)} 綜合推薦</p>
           <h3>${utils.escapeHtml(product.brand)} ${utils.escapeHtml(product.model)}</h3>
           <p>${utils.escapeHtml(product.recommendation)}</p>
-        </div>
-      </button>
-    `;
+        </div>`;
+  }
+
+  function topPickMarkup(product) {
+    return `<button class="pick-card" type="button" data-focus-product="${utils.escapeHtml(product.id)}">
+      ${topPickContent(product)}
+    </button>`;
   }
 
   function cardMarkup(product) {
@@ -410,6 +408,7 @@
     issueResearchMarkup,
     imageMarkup,
     specItemMarkup,
+    topPickContent,
     topPickMarkup,
     cardMarkup,
     compareTableMarkup,

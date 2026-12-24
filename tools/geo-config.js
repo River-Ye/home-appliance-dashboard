@@ -3,8 +3,8 @@ const SITE_HOST = new URL(SITE_URL).host;
 const REPO_URL = "https://github.com/River-Ye/home-appliance-dashboard";
 const SITE_NAME = "家電推薦比較工作台";
 const EDITORIAL_TEAM = "家電推薦比較工作台專案編輯團隊";
-const HOME_PAGE_TITLE = "台灣家電推薦與價格比較｜規格、史低與負評查核";
-const HOME_H1 = "家電推薦與價格比較工作台";
+const HOME_PAGE_TITLE = `${SITE_NAME}｜台灣家電價格、規格、史低與負評查核`;
+const HOME_H1 = SITE_NAME;
 const AI_DISCLOSURE = "本站內容與網站由 AI 協助研究、整理與製作；依公開規則查核，仍可能有錯漏。";
 const SOCIAL_PREVIEW = Object.freeze({
   url: `${SITE_URL}social-preview.png`,

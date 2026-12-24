@@ -10,6 +10,7 @@
     "check:data": "node tools/verify-data.js",
     "check:docs": "node tools/check-docs.js",
     "check:geo": "node tools/check-geo.js",
+    "check:deployed-search": "node tools/check-deployed-search.js",
     "check:ui": "node tools/verify-dashboard.js",
     "check:ui:full": "node tools/verify-dashboard.js --full",
     "check:quality": "node tools/check-quality.js",

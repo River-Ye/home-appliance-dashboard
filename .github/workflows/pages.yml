@@ -117,3 +117,8 @@ jobs:
         continue-on-error: true
         timeout-minutes: 1
         run: node tools/submit-indexnow.js
+
+      - name: Verify published search pages
+        if: steps.deployment.outcome == 'success'
+        timeout-minutes: 15
+        run: npm run check:deployed-search
