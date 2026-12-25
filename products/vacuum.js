@@ -312,15 +312,15 @@
     "name": "無線多工平躺速乾洗地吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 15200,
-      "converted": 15200,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 15999,
+      "converted": 15999,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-25 PChome 24h 購物 NT$15,999。Tineco Switch S7 Stretch 一機五用版。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAXB5A900JFCJP/000001_1762402803.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/Tineco-%E6%B7%BB%E5%8F%AF-Switch-S7-Stretch%E5%A4%9A%E5%B7%A5%E5%B9%B3%E8%BA%BA%E6%B4%97%E5%9C%B0%E5%90%B8%E5%A1%B5%E5%99%A8-22000Pa-5%E5%88%86%E9%90%98%E9%80%9F%E4%B9%BE-11979820.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAXB5-A900JFCJP",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "22000Pa",
       "平躺洗地",
@@ -410,11 +410,11 @@
     "name": "乾濕全能洗地吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 22900,
-      "converted": 22900,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "amount": 22700,
+      "converted": 22700,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 自營 V12s Detect Slim Submarine 公開單件價 NT$22,900，未計入贈品、個人優惠或信用卡回饋。"
+      "note": "2026-12-25 Yahoo購物中心同V12s Detect Slim Submarine公開價NT$22,700，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBF05A900GCL8W/000001_1780460543.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12162271",
@@ -1190,22 +1190,22 @@
     "name": "超輕量無線吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 2841,
-      "converted": 2841,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 3280,
+      "converted": 3280,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-25 PChome 24h 購物 NT$3,280。Siroca SV-SP3710 直立手持兩用機。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900JJ4LU/000001_1765270758.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/siroca-%E8%B6%85%E8%BC%95%E9%87%8F%E7%84%A1%E7%B7%9A%E5%90%B8%E5%A1%B5%E5%99%A8SV-SP3710-11742436.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSBE1A-A900JJ4LU",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "超輕量",
       "無線吸塵",
       "小空間",
       "入門價位"
     ],
-    "description": "Siroca SV-SP3710 是吸塵器類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "Siroca SV-SP3710 是可以拆作手持使用的輕量無線吸塵器，適合小空間的日常乾式清潔。",
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -1483,15 +1483,15 @@
     "name": "蒸氣旗艦洗地機",
     "price": {
       "currency": "TWD",
-      "amount": 14250,
-      "converted": 14250,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 14999,
+      "converted": 14999,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-25 PChome 24h 購物 NT$14,999。Tineco S7 Stretch Steam 蒸氣版。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAXB5A900JP6TZ/000001_1770084365.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/Tineco-%E6%B7%BB%E5%8F%AF-S7-Stretch-Steam-%E8%92%B8%E6%B0%A3%E6%97%97%E8%89%A6%E6%B4%97%E5%9C%B0%E6%A9%9F-160%E5%BA%A6%E8%92%B8%E6%B0%A3%E7%A1%AC%E6%B1%A1%E6%B8%85%E6%BD%94-80mi-12078414.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAXB5-A900JP6TZ",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "160度蒸氣",
       "80min 續航",
@@ -1679,15 +1679,15 @@
     "name": "AI 美型長續航平躺速乾洗地機",
     "price": {
       "currency": "TWD",
-      "amount": 13300,
-      "converted": 13300,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 13999,
+      "converted": 13999,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-25 PChome 24h 購物 NT$13,999。Tineco S9 Artist Pro 單機。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAXB5A900JCN6G/000001_1760586651.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11979819",
-    "buyLabel": "Yahoo 購物中心（自營）（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAXB5-A900JCN6G",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "22000Pa",
       "AI 助航",
@@ -1973,15 +1973,15 @@
     "name": "無線吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 9900,
-      "converted": 9900,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 6999,
+      "converted": 6999,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-25 Costco 好市多 NT$6,999。好市多商品編號 153289，網頁公開含運價，購買須符合會員資格。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h52/h5d/351316137377822.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBH01-A900I8NBF",
-    "buyLabel": "PChome 24h（當日價格／供貨待確認）",
+    "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/Electrolux-Cordless-Vacuum-Cleaner-WQ71-2BSWF/p/153289",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "無線吸塵器",
       "直立／手持使用",
@@ -2001,7 +2001,7 @@
     "recommendation": "如果需要同時清理地板和家具縫隙，可比較這款的手持操作和續航時間。",
     "score": 84,
     "voltage": "110V 台灣通路",
-    "warranty": "PChome 商品頁標示保固 2 年，範圍依品牌保固條款。",
+    "warranty": "好市多台灣同型號列保固 2 年，範圍依品牌保固條款。",
     "tags": [
       "無線",
       "中階",
@@ -2267,8 +2267,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26479,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 26425,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-25 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2309,14 +2309,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22507,
+      "converted": 22461,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-24 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-25 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2891,7 +2891,7 @@
     ],
     "description": "米家台灣正式款蒸氣洗地機，以 26,000Pa、160°C 鍋爐出口蒸氣、100°C 熱洗與快速烘乾，補進現有目錄缺少的萬元級高規格蒸氣洗地選項。",
     "pros": [
-      "NT$11,499 即有 26,000Pa、蒸氣、100°C 熱水自清潔與快速烘乾，規格價格比突出",
+      "具備 26,000 Pa 吸力、蒸氣、100°C 熱水自清潔及快速烘乾",
       "1L 清水箱、最長 40 分鐘、雙側貼邊與防纏設計適合較大硬地板空間",
       "台灣官方規格明示 110–120V／50–60Hz，並有台灣售後保固"
     ],
@@ -2902,7 +2902,7 @@
       "台灣主機／清潔基座保固僅 1 年，且新品尚缺長期價格與使用者口碑"
     ],
     "bestFor": "硬地板比例高、家有寵物或幼兒、常處理油污與黏性污漬，且能接受較重機身與每次清潔維護的家庭。",
-    "recommendation": "蒸氣洗地 CP 值推薦：NT$11,499 提供 26,000Pa、160°C 蒸氣、100°C 熱洗與快速烘乾；但 6.1kg、1 年保固與新機長期口碑空白，先不列 Top Pick。",
+    "recommendation": "重視蒸氣洗地、熱水自清潔與快速烘乾時可考慮。機身重 6.1 kg、保固 1 年，長期使用評價仍有限。購前請先確認庫存和實際售價。",
     "score": 88,
     "voltage": "清潔基座 F302HW-JZ 輸入 110–120V、50/60Hz；台灣官方規格與公司貨通路均可核對",
     "warranty": "Xiaomi 台灣保固：主機 F302HW／清潔基座 F302HW-JZ 1 年、電源線 6 個月；滾刷與濾網等耗材不保固",
@@ -3340,19 +3340,19 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 5290,
-      "converted": 5290,
+      "amount": 5216,
+      "converted": 5216,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo 購物中心自營 NT$5,216。正負零 XJC-G040 白色，Yahoo 自營單件 95 折。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "不需固定安裝；使用隨附原廠AC適配器充電，依原廠說明選擇平穩乾燥位置收納。未列到府安裝服務。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX3NA900JT0RG/000001_1773215570.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12098351",
-    "buyLabel": "Yahoo 購物中心（自營）（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/正負零-0-XJC-G040-無線吸塵器-12101553.html",
+    "buyLabel": "Yahoo 購物中心自營",
     "specs": [
       "類型：充電式無線乾式吸塵器，可組合直立／手持；台灣公司貨XJC-G040",
       "馬達／吸頭：無刷直流馬達；地板吸頭可水平伸入家具下並轉向，並非濕拖或洗地機",
@@ -3414,7 +3414,7 @@
     },
     "score": 80,
     "voltage": "台灣官方XJC-G040原廠AC適配器輸入100–240V、50/60Hz、0.6A；輸出DC15V、1.0A。使用所附台灣公司貨充電器。",
-    "warranty": "Yahoo 官方直營白色版標示原廠保固一年，維修與備品請向台灣總代理群光電子確認。",
+    "warranty": "台灣公司貨白色版，保固依隨附保固卡及台灣總代理群光電子條款。",
     "tags": [
       "輕量乾式",
       "手持／直立",
@@ -3761,11 +3761,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 11111,
-    "converted": 11111,
+    "amount": 14900,
+    "converted": 14900,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對 PChome 商品原頁、同型號商品編號與庫存",
-    "note": "PChome 11 月 16 日至 12 月 31 日單件折扣價。未折抵點數、贈品或銀行回饋。"
+    "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-25 PChome 同EFP81835S公開價NT$14,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
   },
   "image": "https://www.electrolux.com.tw/globalassets/appliances/vacuum-cleaner/efp81835s/2406178xgb.png?width=375",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAXBD-A900JXCLO",
@@ -3972,6 +3972,146 @@
         "targetHost": "mobile01.com",
         "query": "site:mobile01.com \"EFW81713\"",
         "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFW81713%22"
+      }
+    ]
+  }
+},
+{
+  "id": "vacuum-dreame-v50-pro",
+  "brand": "Dreame",
+  "category": "vacuum",
+  "model": "V50 Pro",
+  "name": "主動式割毛無線吸塵器（收納充電座版）",
+  "rank": 41,
+  "score": 85,
+  "budget": "mid",
+  "specs": [
+    "乾式手持吸塵器 VXV11A，Pro 版額定功率 620W，最高吸力 220 AW",
+    "台灣版 VSRX 貼邊割毛軟絨地刷、140° 綠光顯塵、髒污感測及自動調節吸力",
+    "集塵桶 0.5 L，可拆式電池，原廠標示最長續航 90 分鐘，充電約 4 小時",
+    "尺寸：含收納充電座 29 × 35.5 × 110 cm，電源線長 150 cm",
+    "重量：原廠標示機身 1.6 kg，未另列裝上地刷和延長管後的總重"
+  ],
+  "description": "用綠光照出硬地板上的細灰，再由地刷切斷纏繞的毛髮。隨附直立充電座能收納工具，但倒灰仍要自己來。",
+  "pros": [
+    "割毛地刷與可換式電池適合長髮或有寵物的家庭",
+    "可換用除蟎刷、軟毛刷與萬用吸頭清潔布面及窄縫"
+  ],
+  "cons": [
+    "無自動集塵功能，無法共用 S50 Station 集塵座",
+    "一般地刷只適合乾燥表面，最高吸力下的可用時間短於標示最長續航"
+  ],
+  "bestFor": "想清理長髮、寵物毛和家具縫隙，能接受手動倒灰的人。",
+  "recommendation": "平常以乾吸為主可選這組。若需要回收地上液體，先確認另購模組的適用範圍，標準地刷不可直接吸水。",
+  "tags": [
+    "乾式吸塵",
+    "主動割毛",
+    "可拆電池",
+    "收納充電座"
+  ],
+  "voltage": "主機 28.8V，台灣版變壓器 XHD045-340090TWV 輸入 100–240V／50–60Hz，輸出 34V／0.9A。",
+  "warranty": "追覓台灣官網單機頁列 24 個月原廠保固，其他通路可能不同。電池適用期間及耗材排除項目依訂單與保固條款。",
+  "installation": {
+    "status": "not_stated",
+    "note": "使用收納充電座，需在插座旁預留擺放與抽取空間。未列到府組裝，另購模組及服務費另計。"
+  },
+  "releaseDate": "找不到",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 7911,
+    "converted": 7911,
+    "basis": "retailer_current",
+    "confidence": "2026-12-25 核對台灣官方商品頁、公開售價與可購狀態",
+    "note": "台灣官網單購收納充電座版，不採購買其他主商品才享有的加購價。吸水洗地模組另售。"
+  },
+  "image": "https://img.shoplineapp.com/media/image_clips/6ac4b82e450c441d2d022ebd/original.jpg?1791277102=&owner_id=61dbf2e6069266001658ea21",
+  "buyUrl": "https://www.dreametech.com.tw/products/dreame-v50-pro",
+  "buyLabel": "追覓台灣官方商城",
+  "historicalLow": {
+    "status": "found",
+    "amount": 7911,
+    "currency": "TWD",
+    "converted": 7911,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAXB2-A900KPIBL",
+    "sourceTitle": "Lowcast｜PChome DMAXB2-A900KPIBL 追覓 V50 Pro 主動式割毛手持吸塵器",
+    "evidenceSnippet": "PChome 同一 V50 Pro 新品刊登的 34 天紀錄，2026 年 12 月 21、22 日均為 7,911 元，23 日回到 7,980 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-25",
+    "note": "採台灣同款單機歷史刊登價，未能確認當日庫存。其他主商品的加購折扣、個人券、點數及刷卡回饋不計。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-25",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com Dreame \"V50 Pro\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22V50%20Pro%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com Dreame \"V50 Pro\" 吸塵器",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw Dreame \"V50 Pro\" 吸塵器",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc Dreame \"V50 Pro\" 吸塵器",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Dreame V50 Pro\" cordless vacuum failure",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Dreame%20V50%20Pro%22%20cordless%20vacuum%20failure"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"追覓\" \"V50 Pro\" 割毛 災情",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B%20%E7%81%BD%E6%83%85"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"追覓\" \"V50 Pro\" 割毛 災情",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B%20%E7%81%BD%E6%83%85"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"追覓\" \"V50 Pro\" 割毛",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B"
       }
     ]
   }

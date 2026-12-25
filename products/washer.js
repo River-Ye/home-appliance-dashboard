@@ -235,11 +235,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/7A7EBA14D6-SP-22052251.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 20812,
-      "converted": 20812,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "amount": 19772,
+      "converted": 19772,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同WT-TD18OB公開價NT$20,812，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-25 Yahoo購物中心同WT-TD18OB公開價NT$19,772，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:00:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -559,9 +559,9 @@
       "currency": "TWD",
       "amount": 17512,
       "converted": 17512,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T08:59:59+08:00。"
+      "note": "2026-12-25 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -2399,16 +2399,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 18810,
+      "amount": 18392,
       "currency": "TWD",
-      "converted": 18810,
+      "converted": 18392,
       "sourceUrl": "https://price.shhwa.cc/product/pchome/QBAR29-A900A63AZ",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Panasonic 國際牌 變頻12公斤洗脫滾筒洗衣機 NA-V120HW-G",
-      "evidenceSnippet": "Lowcast 同刊登 QBAR29-A900A63AZ 逐日價格於 2026-11-14 收在 NT$18,810。同日 PChome 同 SKU 原商品公開價格相同，API Qty 2。",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic NA-V120HW-G 12 公斤洗脫滾筒洗衣機",
+      "evidenceSnippet": "PChome QBAR29-A900A63AZ 的 Panasonic NA-V120HW-G 12 公斤洗脫滾筒洗衣機，Lowcast 共記錄 93 天，2026-11-09 的價格為期間最低 NT$18,392。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-25",
+      "note": "限 G 色款單台洗脫機，排除洗脫烘及堆疊組合。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2845,16 +2845,16 @@
     },
     "historicalLow": {
       "status": "found",
-      "amount": 31860,
+      "amount": 30510,
       "currency": "TWD",
-      "converted": 31860,
+      "converted": 30510,
       "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAIGJ-A900JLZ3V",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Panasonic 國際牌 變頻15公斤滾筒洗脫洗衣機 NA-V150SW-W(冰鑽白)",
-      "evidenceSnippet": "Lowcast 同刊登 DPAIGJ-A900JLZ3V 逐日價格於 2026-11-14 收在 NT$31,860。同日 PChome 同 SKU 原商品公開價格相同，API Qty 18。",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic NA-V150SW-W 15 公斤冰鑽白滾筒洗衣機",
+      "evidenceSnippet": "PChome DPAIGJ-A900JLZ3V 的 Panasonic NA-V150SW-W 15 公斤冰鑽白滾筒洗衣機，Lowcast 共記錄 94 天，2026-10-14 的價格為期間最低 NT$30,510。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-25",
+      "note": "限冰鑽白洗脫版，不採相近的直立式或洗脫烘機種。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     }
   },
 {

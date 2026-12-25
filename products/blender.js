@@ -404,8 +404,8 @@
     "price": {
       "currency": "USD",
       "amount": 99.99,
-      "converted": 3310,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 3303,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Ninja BN701 同規格原購買頁公開價 USD 99.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -442,14 +442,14 @@
       "status": "found",
       "amount": 79.99,
       "currency": "USD",
-      "converted": 2648,
+      "converted": 2642,
       "sourceUrl": "https://deal.ai/p/ninja-bn701-professional-plus-blender-6aef3cebb87d9ffb97235f94",
       "sourceTitle": "Deal.ai – Ninja BN701 Professional Plus Blender price history (Abt Electronics)",
       "evidenceSnippet": "Deal.ai 的 BN701 72 oz 逐店紀錄於 2026-11-15 20:34 UTC 擷取 Abt Electronics 新品有貨 US$79.99。Abt 美國原商品頁同型 BN701、UPC 622356561884，11/18 仍為公開售價 US$79.99（原廠即時折讓至 11/21）。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-24 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-25 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -1513,16 +1513,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 7971,
+      "amount": 7759,
       "currency": "TWD",
-      "converted": 7971,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAYGB-A900H26GE",
-      "sourceTitle": "Joyoung DJ10M-K96G 原商品頁",
-      "evidenceSnippet": "2026-12-24 原商品主標題：免清洗多功能破壁豆漿機DJ10M-K96G(遠航灰)；PChome DMAYGB-A900H26GE 商品主區與同一貨號 API 價格均為 NT$7,971，庫存 1，可加入購物車。九陽遠航灰單機，排除外箱瑕疵及加贈點心機的刊登。 低於原有同款紀錄。",
-      "sourceKind": "retailer_page",
+      "converted": 7759,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAYGB-A900H26GE",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Joyoung 九陽 DJ10M-K96G 遠航灰破壁豆漿機",
+      "evidenceSnippet": "PChome DMAYGB-A900H26GE 的 Joyoung 九陽 DJ10M-K96G 遠航灰破壁豆漿機，Lowcast 共記錄 87 天，2026-11-16 的價格為期間最低 NT$7,759。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-24",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+      "checkedAt": "2026-12-25",
+      "note": "限遠航灰單機，排除附贈點心機的不同商品組與外箱瑕疵品。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1574,14 +1574,15 @@
     "name": "高速熱能營養調理機",
     "price": {
       "currency": "TWD",
-      "amount": 3290,
-      "converted": 3290,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 3,290，購前請先確認供貨與實際金額。"
+      "amount": 3690,
+      "converted": 3690,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 24h 購物 NT$3,690。Tefal SP21 冷熱調理機，通路列出 BL961570。未另扣個人券、點數或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYE4A900JTMQR/000001_1773730782.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/product/13713955",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAYE4-A900JTMQR",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "冷熱雙全",
       "一鍵清洗",

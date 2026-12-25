@@ -1987,15 +1987,15 @@
     "name": "桌上型洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 12999,
-      "converted": 12999,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 賣場標示預購，最晚出貨日為 2027/01/01。保留先前參考價，實際售價及交期請向通路確認。",
+      "amount": 9999,
+      "converted": 9999,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 同桌上型洗碗機公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR24A900JFSR7/000001_1762761618.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR24-A900JFSR7",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "桌上型",
       "尺寸：寬 55 x 深 35 x 高 59.8 cm",
@@ -2025,16 +2025,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 11874,
+      "amount": 9999,
       "currency": "TWD",
-      "converted": 11874,
-      "sourceUrl": "https://biggo.com.tw/s/%E5%B0%8F%E7%B1%B3%20%E6%A1%8C%E4%B8%8A%E5%9E%8B%20%E6%B4%97%E7%A2%97%E6%A9%9F",
-      "sourceTitle": "BigGo 搜尋：小米 桌上型 洗碗機",
-      "evidenceSnippet": "BigGo displayed the same PChome item at NT$12,999 with a NT$1,125 increase, and the same search snapshot showed NT$11,874.",
-      "sourceKind": "price_history",
+      "converted": 9999,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR24-A900JFSR7",
+      "sourceTitle": "Xiaomi 桌上型洗碗機 原商品頁",
+      "evidenceSnippet": "2026-12-25 原商品主標題：桌上型洗碗機 (原廠公司貨/含二年保固)；PChome DMBR24-A900JFSR7 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 4；採公開價 NT$9,999。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-07-09",
-      "note": "已由 worker 查核 BigGo、FindPrice、LBJ 與 PChome；採 BigGo 對同一 PChome 商品追蹤到的前低 NT$11,874。低價訂金、詢價、不同型號或無法確認新品官方保固候選均排除。"
+      "checkedAt": "2026-12-25",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3892,16 +3892,16 @@
   "releaseDate": "2026",
   "historicalLow": {
     "status": "found",
-    "amount": 21474,
+    "amount": 21060,
     "currency": "TWD",
-    "converted": 21474,
+    "converted": 21060,
     "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBR24-A900KN2DX",
-    "sourceTitle": "Lowcast 比價趨勢：PChome Panasonic 國際牌 6人份桌上型洗碗機【NP-TMB1K5-1H】",
-    "evidenceSnippet": "Lowcast 同一刊登 DMBR24-A900KN2DX 於 2026-11-05 收盤價為 NT$21,474。當日 PChome 同 SKU 公開價格同值，API Qty 2。",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic NP-TMB1K5-1H 六人份桌上型洗碗機",
+    "evidenceSnippet": "PChome DMBR24-A900KN2DX 的 Panasonic NP-TMB1K5-1H 六人份桌上型洗碗機，Lowcast 共記錄 54 天，2026-11-10 的價格為期間最低 NT$21,060。",
     "sourceKind": "price_history",
     "confidence": "medium",
-    "checkedAt": "2026-11-16",
-    "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+    "checkedAt": "2026-12-25",
+    "note": "限 1H 版桌上型主機，不計舊機拆除與追加工程。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
   },
   "issueResearch": {
     "status": "no_common_issue",

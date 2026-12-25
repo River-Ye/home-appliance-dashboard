@@ -1095,11 +1095,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 2690,
-        "converted": 2690,
+        "amount": 2990,
+        "converted": 2990,
         "basis": "retailer_current",
-        "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-21 Yahoo購物中心同MZ600公開價NT$2,690，未另扣個人券、點數與信用卡回饋。"
+        "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-25 Yahoo購物中心同MZ600公開價NT$2,990，未另扣個人券、點數與信用卡回饋。"
       },
       "buyLabel": "Yahoo購物中心"
     });
@@ -1338,6 +1338,22 @@
         "台灣官網未列單枕淨重",
         "高單價且拆封退換須先確認"
       ]
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-ikea-bruksvara-high");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 499,
+        "converted": 499,
+        "basis": "retailer_current",
+        "confidence": "2026-11-05 人工核對同型號原SKU公開報價；供貨與優惠條件見註記。",
+        "note": "2026-11-05 人工覆核：IKEA台灣原exact-SKU與尺寸主商品現價499元，線上購物明示有庫存；昨日折價未再現，不採選單其他尺寸加減價。運費依原頁另計。 不扣個人化折價券、點數、信用卡回饋或贈品價值。"
+      },
+      "buyLabel": "IKEA 台灣（205.603.64）",
+      "description": "這款大尺寸高枕可用 60°C 水洗，適合希望方便清潔的人。"
     });
   }
 

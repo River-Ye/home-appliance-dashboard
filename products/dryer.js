@@ -17,8 +17,8 @@
       "currency": "TWD",
       "amount": 9143,
       "converted": 9143,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T08:59:59+08:00。",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 同NH-80RZ-W公開價NT$9,143，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -222,10 +222,10 @@
     "image": "https://img.yec.tw/cl/api/res/1.2/iFm9i1b_52efUsXGHSir.Q--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/dcbb/item/p0214264894319-item-d588xf4x1000x1000-m.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 21800,
-      "converted": 21800,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營 8TWGD5010PW 公開單件價 NT$21,800，未計入贈品、個人優惠或信用卡回饋。此連結為天然瓦斯版，桶裝瓦斯需另選對應賣場。",
+      "amount": 20710,
+      "converted": 20710,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同8TWGD5010PW公開價NT$20,710，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:00:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1898,10 +1898,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/04F73DE2ED-SP-21351939.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 36900,
-      "converted": 36900,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同DV10DB7440GB/DV10DB7440GW公開價NT$36,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 35055,
+      "converted": 35055,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同DV10DB7440GB/DV10DB7440GW公開價NT$35,055，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:00:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2002,10 +2002,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/254DF81A1E-SP-20893325.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 49900,
-      "converted": 49900,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同WQB245A0TC公開價NT$49,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 45908,
+      "converted": 45908,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同WQB245A0TC公開價NT$45,908，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:32:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",

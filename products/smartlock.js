@@ -215,9 +215,9 @@
       "currency": "TWD",
       "amount": 24129,
       "converted": 24129,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同ByYou Pro Apple公開價NT$24,129，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同ByYou Pro Apple公開價NT$24,129，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS40A900ITUBT/000001_1747374050.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS40-A900ITUBT",
@@ -640,17 +640,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 15200,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-12-15",
-      "note": "2026-12-15 最低摘要 NT$15,200 缺同額日期點及原日可購條件。"
+      "converted": 15200,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DQBS4N-A900I7LS6",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Philips 7300 五合一把手式電子鎖",
+      "evidenceSnippet": "PChome DQBS4N-A900I7LS6 的 Philips 7300 五合一把手式電子鎖，Lowcast 共記錄 50 天，2026-11-12 的價格為期間最低 NT$15,200。同一天 PChome 商品 API 的價格相同，庫存 9 件。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "限同品號含安裝版。通路名稱同時出現藍牙與 Wi-Fi，連線方式及所需配件須另確認。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1094,11 +1094,11 @@
     "name": "EASYKEY DDL801 推拉式智能門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 21950,
-      "converted": 21950,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 19900,
+      "converted": 19900,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同DDL801公開價NT$21,950，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-25 PChome 同DDL801公開價NT$19,900，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-12T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JBQF3/000001_1782804231.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JBQF3",
@@ -1131,16 +1131,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 20852,
+      "amount": 19900,
       "currency": "TWD",
-      "converted": 20852,
+      "converted": 19900,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JBQF3",
-      "sourceTitle": "PChome 24h 購物：【 智能鎖】EASYKEY DDL801 推拉式智能門鎖 星空灰 (指紋│卡片│密碼│鑰匙│WIFI/含安裝)",
-      "evidenceSnippet": "PChome 24h 購物於 2026-10-30 顯示同型號可信新品公開價 NT$20,852，低於既有史低 NT$22,900。",
+      "sourceTitle": "Philips DDL801 原商品頁",
+      "evidenceSnippet": "2026-12-25 原商品主標題：【 智能鎖】EASYKEY DDL801 推拉式智能門鎖 星空灰 (指紋│卡片│密碼│鑰匙│WIFI/含安裝)；PChome DQBS4N-A900JBQF3 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 20；採公開價 NT$19,900。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-10-30",
-      "note": "採用 PChome 24h 購物當日可購商品的同型號新品公開價；不含會員券、點數、信用卡回饋、二手、福利、展示、拆封或整新品。"
+      "checkedAt": "2026-12-25",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1660,9 +1660,9 @@
       "currency": "TWD",
       "amount": 10200,
       "converted": 10200,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同X9公開價NT$10,200，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同X9公開價NT$10,200，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JJ8LG/000001_1765347346.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JJ8LG",
@@ -1758,9 +1758,9 @@
       "currency": "TWD",
       "amount": 25175,
       "converted": 25175,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同Halo公開價NT$25,175，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同Halo公開價NT$25,175，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JUBVW/000001_1774253039.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JUBVW",
@@ -2023,9 +2023,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40711,
+      "converted": 40617,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
       "note": "2026-12-13 Lockin V7 Max 同規格原購買頁公開價 HKD 9,638，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -2109,9 +2109,9 @@
       "currency": "TWD",
       "amount": 20825,
       "converted": 20825,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同SHP-P52公開價NT$20,825，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同SHP-P52公開價NT$20,825，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JXYBS/000001_1776909348.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JXYBS",
@@ -2303,9 +2303,9 @@
       "currency": "TWD",
       "amount": 23750,
       "converted": 23750,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同ML660公開價NT$23,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同ML660公開價NT$23,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE4EA900DXNUC/000001_1643338134.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE4E-A900DXNUC",
@@ -2500,9 +2500,9 @@
       "currency": "TWD",
       "amount": 27540,
       "converted": 27540,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同FA9000公開價NT$27,540，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同FA9000公開價NT$27,540，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IAVXZ/000001_1740465068.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IAVXZ",
@@ -2700,9 +2700,9 @@
       "currency": "TWD",
       "amount": 14250,
       "converted": 14250,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同MI-6450公開價NT$14,250，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同MI-6450公開價NT$14,250，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900ILR3T/000001_1767087495.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900ILR3T",
@@ -2900,8 +2900,8 @@
       "currency": "TWD",
       "amount": 13775,
       "converted": 13775,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 PChome 同FB63M公開價NT$13,775，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 同FB63M公開價NT$13,775，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I8ITU/000001_1753416985.jpg",
@@ -3095,9 +3095,9 @@
       "currency": "TWD",
       "amount": 39900,
       "converted": 39900,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同FB90公開價NT$39,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同FB90公開價NT$39,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J43AP/000001_1764829802.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900J43AP",
@@ -3489,9 +3489,9 @@
       "currency": "TWD",
       "amount": 11400,
       "converted": 11400,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同Latch Plus公開價NT$11,400，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同Latch Plus公開價NT$11,400，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE2SA900B5V4Y/000001_1614234907.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE2S-A900B5V4Y",
@@ -3722,16 +3722,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 17800,
+      "amount": 16910,
       "currency": "TWD",
-      "converted": 17800,
+      "converted": 16910,
       "sourceUrl": "https://price.shhwa.cc/product/pchome/DQBS4N-A900K0KZV",
-      "sourceTitle": "Lowcast 比價趨勢：PChome SHARP 夏普 Tiko One 指紋/卡片/密碼/鑰匙 電子鎖 原廠公司貨",
-      "evidenceSnippet": "Lowcast 同刊登 DQBS4N-A900K0KZV 逐日價格於 2026-11-14 收在 NT$17,800。同日 PChome 同 SKU 原商品公開價格相同，API Qty 2。",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome SHARP Tiko One 指紋電子鎖",
+      "evidenceSnippet": "PChome DQBS4N-A900K0KZV 的 SHARP Tiko One 指紋電子鎖，Lowcast 共記錄 94 天，2026-10-01 的價格為期間最低 NT$16,910。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-25",
+      "note": "同款原廠公司貨含基本安裝，特殊門型施工另計。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3981,8 +3981,8 @@
       "currency": "TWD",
       "amount": 6165,
       "converted": 6165,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 PChome 同Z公開價NT$6,165，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 同Z公開價NT$6,165，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS3CA900HOV94/000001_1722063380.jpg",
@@ -4079,9 +4079,9 @@
       "currency": "TWD",
       "amount": 23750,
       "converted": 23750,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同T9 Plus+公開價NT$23,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同T9 Plus+公開價NT$23,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K03FM/000001_1778558520.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K03FM",
@@ -4177,9 +4177,9 @@
       "currency": "TWD",
       "amount": 30248,
       "converted": 30248,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同TK公開價NT$30,248，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同TK公開價NT$30,248，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JG66I/000001_1771990337.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JG66I",
@@ -4275,9 +4275,9 @@
       "currency": "TWD",
       "amount": 14155,
       "converted": 14155,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同T12公開價NT$14,155，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同T12公開價NT$14,155，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IDEPI/000001_1748323634.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IDEPI",
@@ -4377,8 +4377,8 @@
       "currency": "TWD",
       "amount": 19890,
       "converted": 19890,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 PChome 同DJS-SK07公開價NT$19,890，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 同DJS-SK07公開價NT$19,890，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J5GYW/000001_1755762130.jpg",
@@ -4475,9 +4475,9 @@
       "currency": "TWD",
       "amount": 32138,
       "converted": 32138,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同Z2公開價NT$32,138，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同Z2公開價NT$32,138，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JISCM/000001_1780306235.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JISCM",
@@ -4573,9 +4573,9 @@
       "currency": "TWD",
       "amount": 31160,
       "converted": 31160,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 PChome 同A50公開價NT$31,160，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同A50公開價NT$31,160，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2WIC/000001_1783308785.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K2WIC",
@@ -4671,8 +4671,8 @@
       "currency": "TWD",
       "amount": 30210,
       "converted": 30210,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 PChome 同A90公開價NT$30,210，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 同A90公開價NT$30,210，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2STR/000001_1783309040.jpg",

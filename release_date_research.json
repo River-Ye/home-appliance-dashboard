@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-24T00:00:00+08:00",
-    "total": 1342,
-    "researchedThisRun": 6,
+    "checkedAt": "2026-12-25T00:00:00+08:00",
+    "total": 1350,
+    "researchedThisRun": 8,
     "found": 394,
-    "missing": 948,
+    "missing": 956,
     "byConfidence": {
       "official": 192,
-      "not_found": 945,
+      "not_found": 953,
       "retailer_explicit": 27,
       "credible_article": 57,
       "high": 91,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究。既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-24 移除 2 筆經原廠確認停產的 Linksys 商品，補入 Dyson BP10、Dyson MP01、CHIMEI RH-18F5WM、Electrolux EFP81835S、Electrolux EFW81713、Linksys LN1601-AH 的獨立逐型號研究。其餘 1336 筆證據、決策與實際查核日期原樣保留，405 筆逐人回報不新增、不改寫。"
+    "scopeNote": "2026-12-25 新增 CHIMEI RH-06G0RM、CHIMEI RH-12G5UM、LG AS601LSG0、LG AS101LSG0、SHARP FP-S70T-W、Dreame X60 Ultra Extreme、Dreame Aqua 10 Roller、Dreame V50 Pro 的逐型號研究。既有 1342 筆覆核及日期保留，405 筆逐人證據未變動。"
   },
   "results": [
     {
@@ -41727,6 +41727,273 @@
       ],
       "query": "\"LN1601-AH\" \"上市\" Linksys 香港",
       "checkedAt": "2026-12-24",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dh-chimei-rh-06g0rm",
+      "category": "dehumidifier",
+      "brand": "CHIMEI",
+      "model": "RH-06G0RM",
+      "name": "Nu Cozy 小乾靜 6 公升除濕機",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "奇美未明示此型號的發售日期，能效規範年份及商城刊登時間均不能作為上市年。",
+      "auditQueries": [
+        "\"RH-06G0RM\" 新上市 發表 除濕機 奇美 2026"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.chimei.com.tw/dehumidifier/dehumidifier/rh-06g0rm",
+          "title": "CHIMEI RH-06G0RM 商品與上市資料",
+          "outcome": "奇美未明示此型號的發售日期，能效規範年份及商城刊登時間均不能作為上市年。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBQ09-A900IC6K7",
+          "title": "CHIMEI RH-06G0RM 商品與上市資料",
+          "outcome": "奇美未明示此型號的發售日期，能效規範年份及商城刊登時間均不能作為上市年。"
+        }
+      ],
+      "query": "\"RH-06G0RM\" 新上市 發表 除濕機 奇美 2026",
+      "checkedAt": "2026-12-25",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dh-chimei-rh-12g5um",
+      "category": "dehumidifier",
+      "brand": "CHIMEI",
+      "model": "RH-12G5UM",
+      "name": "Nu Cozy 大乾靜 12 公升除濕機",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "奇美未明示此型號的發售日期，能效規範年份及商城刊登時間均不能作為上市年。",
+      "auditQueries": [
+        "\"RH-12G5UM\" 新上市 首發 奇美 除濕機 2026"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.chimei.com.tw/dehumidifier/dehumidifier/rh-12g5um",
+          "title": "CHIMEI RH-12G5UM 商品與上市資料",
+          "outcome": "奇美未明示此型號的發售日期，能效規範年份及商城刊登時間均不能作為上市年。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBQ09-A900JN4RT",
+          "title": "CHIMEI RH-12G5UM 商品與上市資料",
+          "outcome": "奇美未明示此型號的發售日期，能效規範年份及商城刊登時間均不能作為上市年。"
+        }
+      ],
+      "query": "\"RH-12G5UM\" 新上市 首發 奇美 除濕機 2026",
+      "checkedAt": "2026-12-25",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-lg-as601lsg0",
+      "category": "purifier",
+      "brand": "LG",
+      "model": "AS601LSG0",
+      "name": "PuriCare WallFit 邊淨機（象牙白，單風扇）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "LG 台灣介紹 WallFit 與募資成果，未明示此完整型號的正式開賣日期。",
+      "auditQueries": [
+        "\"AS601LSG0\" WallFit 台灣 上市 日期 開賣"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.lg.com/tw/air-care/air-purifiers/as601lsg0/",
+          "title": "LG AS601LSG0 商品與上市資料",
+          "outcome": "LG 台灣介紹 WallFit 與募資成果，未明示此完整型號的正式開賣日期。"
+        },
+        {
+          "url": "https://www.lg.com/tw/about-lg/press-and-media/lg-new-air-care-solutions-for-small-space-20260901/",
+          "title": "LG AS601LSG0 商品與上市資料",
+          "outcome": "LG 台灣介紹 WallFit 與募資成果，未明示此完整型號的正式開賣日期。"
+        }
+      ],
+      "query": "\"AS601LSG0\" WallFit 台灣 上市 日期 開賣",
+      "checkedAt": "2026-12-25",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-lg-as101lsg0",
+      "category": "purifier",
+      "brand": "LG",
+      "model": "AS101LSG0",
+      "name": "PuriCare WallFit 邊淨機（象牙白，雙風扇）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "LG 台灣介紹 WallFit 與募資成果，未明示此完整型號的正式開賣日期。",
+      "auditQueries": [
+        "\"AS101LSG0\" WallFit 台灣 上市 日期 開賣"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.lg.com/tw/air-care/air-purifiers/as101lsg0/",
+          "title": "LG AS101LSG0 商品與上市資料",
+          "outcome": "LG 台灣介紹 WallFit 與募資成果，未明示此完整型號的正式開賣日期。"
+        },
+        {
+          "url": "https://www.lg.com/tw/about-lg/press-and-media/lg-new-air-care-solutions-for-small-space-20260901/",
+          "title": "LG AS101LSG0 商品與上市資料",
+          "outcome": "LG 台灣介紹 WallFit 與募資成果，未明示此完整型號的正式開賣日期。"
+        }
+      ],
+      "query": "\"AS101LSG0\" WallFit 台灣 上市 日期 開賣",
+      "checkedAt": "2026-12-25",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-sharp-fp-s70t-w",
+      "category": "purifier",
+      "brand": "SHARP",
+      "model": "FP-S70T-W",
+      "name": "Purefit middle 清淨方雙向速淨空氣美學機（奶油白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "台灣夏普上市公告確認木紋款及建議售價，但未另列實際開賣日，保留未知。",
+      "auditQueries": [
+        "\"FP-S70T\" 12月 即日 開賣 上市 全台 12月1日"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://tw.sharp/products/fp-s70t?v=1924",
+          "title": "SHARP FP-S70T-W 商品與上市資料",
+          "outcome": "台灣夏普上市公告確認木紋款及建議售價，但未另列實際開賣日，保留未知。"
+        },
+        {
+          "url": "https://tw.sharp/news/2026-12-01",
+          "title": "SHARP FP-S70T-W 商品與上市資料",
+          "outcome": "台灣夏普上市公告確認木紋款及建議售價，但未另列實際開賣日，保留未知。"
+        }
+      ],
+      "query": "\"FP-S70T\" 12月 即日 開賣 上市 全台 12月1日",
+      "checkedAt": "2026-12-25",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "robot-dreame-x60-ultra-extreme",
+      "brand": "Dreame",
+      "category": "robot",
+      "model": "X60 Ultra Extreme",
+      "name": "雙關節外擴掃拖機器人（光澤黑水箱版）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.dreametech.com.tw/products/x60-ultra-extreme",
+      "sourceTitle": "追覓 X60 Ultra Extreme 仿生雙關節外擴AI掃拖旗艦機",
+      "evidenceSnippet": "商品頁可直接選購黑、白兩色，沒有列出台灣首賣日期。",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "reason": "查到的新加坡上市報導、台灣節慶折扣及贈品出貨時間，均無法證明台灣正式發售日期。",
+      "auditQueries": [
+        "site:dreametech.com.tw \"X60 Ultra Extreme\" 首賣 台灣 2026 年",
+        "\"X60 Ultra Extreme\" \"正式上市\" 台灣 追覓 2026 7 月"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.dreametech.com.tw/products/x60-ultra-extreme",
+          "title": "追覓 X60 Ultra Extreme 仿生雙關節外擴AI掃拖旗艦機",
+          "outcome": "商品頁可直接選購黑、白兩色，沒有列出台灣首賣日期。"
+        },
+        {
+          "url": "https://www.dreametech.com.tw/pages/x60-ultra-extreme",
+          "title": "追覓台灣｜X60 Ultra Extreme 藍眼「伸」士",
+          "outcome": "產品介紹及限時優惠沒有標示首批正式開賣日期。"
+        }
+      ],
+      "query": "site:dreametech.com.tw \"X60 Ultra Extreme\" 首賣 台灣 2026 年",
+      "checkedAt": "2026-12-25",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "robot-dreame-aqua-10-roller",
+      "brand": "Dreame",
+      "category": "robot",
+      "model": "Aqua 10 Roller",
+      "name": "滾筒式活水掃拖機器人（水箱版）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.dreametech.com.tw/products/aqua-10-roller",
+      "sourceTitle": "追覓 Aqua 10 Roller 滾筒式活水掃拖國民機",
+      "evidenceSnippet": "台灣官方頁有販售一般版，未明載首賣日期。",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "reason": "查到節慶活動與產品功能介紹，不能用限時折扣或消費者分享日期代替上市日。",
+      "auditQueries": [
+        "site:dreametech.com.tw \"Aqua 10 Roller\" \"上市\" 國民機",
+        "\"Aqua 10 Roller\" \"上市\" 台灣 掃拖國民機 追覓"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.dreametech.com.tw/products/aqua-10-roller",
+          "title": "追覓 Aqua 10 Roller 滾筒式活水掃拖國民機",
+          "outcome": "台灣官方頁有販售一般版，未明載首賣日期。"
+        },
+        {
+          "url": "https://www.dreametech.com.tw/pages/aqua-10-roller",
+          "title": "追覓台灣｜Aqua 10 Roller 滾筒式活水掃拖國民機",
+          "outcome": "核對規格及版本，介紹圖未明列首賣日。"
+        }
+      ],
+      "query": "site:dreametech.com.tw \"Aqua 10 Roller\" \"上市\" 國民機",
+      "checkedAt": "2026-12-25",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "vacuum-dreame-v50-pro",
+      "brand": "Dreame",
+      "category": "vacuum",
+      "model": "V50 Pro",
+      "name": "主動式割毛無線吸塵器（收納充電座版）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.dreametech.com.tw/products/dreame-v50-pro",
+      "sourceTitle": "追覓 V50 Pro 主動式割毛手持吸塵器（充電座）",
+      "evidenceSnippet": "台灣官方收納充電座版頁面未明示上市日期。",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "reason": "加購區預計出貨日期、其他國家銷售時間及一般版 V50 資料均不作為台灣 V50 Pro 的上市日。",
+      "auditQueries": [
+        "site:dreametech.com.tw \"V50 Pro\" 首賣 上市 主動式割毛",
+        "\"V50 Pro\" \"上市\" 台灣 追覓 主動式割毛 2026"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.dreametech.com.tw/products/dreame-v50-pro",
+          "title": "追覓 V50 Pro 主動式割毛手持吸塵器（充電座）",
+          "outcome": "台灣官方收納充電座版頁面未明示上市日期。"
+        },
+        {
+          "url": "https://www.dreametech.com.tw/pages/v50pro",
+          "title": "追覓台灣｜V50 Pro 割毛吸塵器",
+          "outcome": "查到版本比較與規格，沒有標示台灣首賣日。"
+        }
+      ],
+      "query": "site:dreametech.com.tw \"V50 Pro\" 首賣 上市 主動式割毛",
+      "checkedAt": "2026-12-25",
       "auditDisposition": "newly_researched"
     }
   ]

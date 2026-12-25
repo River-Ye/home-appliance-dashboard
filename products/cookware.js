@@ -118,10 +118,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWN3A900JOVE3/000001_1783576740.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 759,
-      "converted": 759,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 PChome 同小牛石英陶瓷 26cm公開價NT$759，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。",
+      "amount": 799,
+      "converted": 799,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 同小牛石英陶瓷 26cm公開價NT$799，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -738,10 +738,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMQA900JO5Y3/000001_1769140380.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 13616,
-      "converted": 13616,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Yahoo購物中心同圓形鑄鐵鍋 26cm公開價NT$13,616，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T09:59:59+08:00。",
+      "amount": 13276,
+      "converted": 13276,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同圓形鑄鐵鍋 26cm公開價NT$13,276，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T09:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1046,11 +1046,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEDG3BA900GQDVZ/000001_1776769920.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1099,
-      "converted": 1099,
+      "amount": 968,
+      "converted": 968,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同饗樂系列不沾鍋具4件組公開價NT$1,099，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同饗樂系列不沾鍋具4件組公開價NT$968，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:00:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -1150,9 +1150,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900I0PS9/000001_1763364607.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1350,
-      "converted": 1350,
-      "confidence": "PChome 2026-07-11 API 查核價"
+      "amount": 1799,
+      "converted": 1799,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "2026-12-25 PChome 同雅登雙鍋組 18cm公開價NT$1,799，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1355,11 +1357,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWGAA900B4V1I/000001_1670815636.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1341,
-      "converted": 1341,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 1490,
+      "converted": 1490,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同OG-42BK公開價NT$1,341，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同OG-42BK公開價NT$1,490，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1659,21 +1661,22 @@
     "name": "陶晶壺型鍋 1.7L",
     "price": {
       "currency": "TWD",
-      "amount": 6864,
-      "converted": 6864,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
+      "amount": 5999,
+      "converted": 5999,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 恆隆行 P3860 公開活動價 NT$5,999，WMF Fusiontec Mineral 12.5 cm、1.7 L 鉑金色單鍋贈刀叉。未折算贈品、點數或刷卡回饋，活動結束後價格及供貨請重查。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900JMZA5/000001_1768290148.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/WMF%E5%BE%B7%E5%9C%8B%E8%A3%BDFusiontecMineral%E5%A3%BA%E5%9E%8B%E9%8D%8B12-5cm1-7L%E9%89%91%E9%87%91%E8%89%B2%E9%99%B6%E6%99%B6%E9%8D%8B-11964316.html",
-    "buyLabel": "Yahoo購物中心（原刊登已停售）",
+    "buyUrl": "https://inv.hengstyle.com/5f7969d8/P3860",
+    "buyLabel": "恆隆行（公開活動頁）",
     "specs": [
       "12.5cm",
       "1.7L",
       "Fusiontec",
       "陶晶鍋"
     ],
-    "description": "WMF Fusiontec Mineral 12.5cm 補進本分類比較池，重點是12.5cm、1.7L、Fusiontec，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "WMF Fusiontec Mineral 鉑金色壺型鍋容量 1.7 L，口徑 12.5 cm。活動贈品不列入單鍋比價。",
     "pros": [
       "材質耐用且好清潔",
       "適合單人小鍋"
@@ -1686,7 +1689,7 @@
     "recommendation": "補充推薦：陶晶壺型鍋 1.7L 的優勢在材質耐用且好清潔，但仍建議把容量偏小納入取捨。",
     "score": 85,
     "voltage": "無需用電",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "恆隆行台灣活動頁，保固範圍、保養及售後服務依品牌與購買憑證。",
     "tags": [
       "Fusiontec",
       "小鍋",
@@ -1695,16 +1698,16 @@
     "releaseDate": "2021-10-30",
     "historicalLow": {
       "status": "found",
-      "amount": 6240,
+      "amount": 5999,
       "currency": "TWD",
-      "converted": 6240,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAWMJ-A900JMZA5",
-      "sourceTitle": "PChome 商品頁：WMF 德國製Fusiontec Mineral 壺型鍋 12.5cm 1.7L (鉑金色)陶晶鍋 單人鍋 泡麵鍋 / WMF 德國製Fusiontec Mineral 壺型鍋 12.5cm 1.7L (銅金色) 陶晶鍋 單人鍋 泡麵鍋",
-      "evidenceSnippet": "PChome 商品 API 於 2026-07-10 回傳同一商品頁「WMF 德國製Fusiontec Mineral 壺型鍋 12.5cm 1.7L (鉑金色)陶晶鍋 單人鍋 泡麵鍋 / WMF 德國製Fusiontec Mineral 壺型鍋 12.5cm 1.7L (銅金色) 陶晶鍋 單人鍋 泡麵鍋」查核價 NT$6,240，低於原先記錄史低。",
+      "converted": 5999,
+      "sourceUrl": "https://inv.hengstyle.com/5f7969d8/P3860",
+      "sourceTitle": "WMF Fusiontec Mineral 12.5cm 原商品頁",
+      "evidenceSnippet": "2026-12-25 原商品主標題：WMF FUSIONTEC MINERAL 壺型鍋 12.5cm 1.7L 鉑金色（P3860）；恆隆行 P3860 明列 WMF Fusiontec Mineral 壺型鍋 12.5 cm、1.7 L、鉑金色，單件公開活動價 NT$5,999。加入購物車可用，另有立即結帳，刀叉為贈品，未折算價值。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-07-10",
-      "note": "採用 PChome 24h 同一商品頁可公開查核現價作為本次觀測到的最低價；同型號/規格並排除會員個人化折扣、信用卡回饋、點數、二手、福利品、展示機、箱損、拆封與整新品。"
+      "checkedAt": "2026-12-25",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2149,13 +2152,13 @@
       "currency": "TWD",
       "amount": 2699,
       "converted": 2699,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 重查好市多時轉至維護頁，無法核對最新價格與供貨。保留先前會員參考價，購買前請重新確認。"
+      "note": "2026-12-25 Costco好市多同A1 Saute Pan 26cm公開單品價NT$2,699（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h82/h10/325943411802142.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Circulon-A1-Non-Stick-Saute-Pan-With-Glass-Lid-26-cm/p/151585",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "26 公分深煎鍋",
       "約 4.35 公升",

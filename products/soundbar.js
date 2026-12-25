@@ -152,16 +152,16 @@
     "releaseDate": "2026-04",
     "historicalLow": {
       "status": "found",
-      "amount": 31255,
+      "amount": 29610,
       "currency": "TWD",
-      "converted": 31255,
+      "converted": 29610,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1282582787&cgp=31255",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：Samsung三星 5.1.2聲道 藍牙聲霸(HW-Q800H/ZW)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Yahoo購物中心 / Samsung三星 5.1.2聲道 藍牙聲霸(HW-Q800H/ZW)」最低價為 NT$31,255，最低點日期 2026-07-09。",
+      "sourceTitle": "LBJ 比價撿便宜｜Yahoo 購物中心 Samsung HW-Q800H/ZW 5.1.2 聲道聲霸",
+      "evidenceSnippet": "Yahoo 自營賣場 12124622、商品 40213352 的 Samsung HW-Q800H/ZW，LBJ 追蹤編號 1282582787 於 2026-11-11 記錄期間低點 NT$29,610。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "checkedAt": "2026-12-25",
+      "note": "限 5.1.2 聲道的台灣版聲霸組，排除其他尾碼及額外後環繞喇叭組合。採可重現的公開價格紀錄，不計個人折價券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -213,11 +213,11 @@
     "name": "BRAVIA Theatre Bar 6 3.1.2 聲道",
     "price": {
       "currency": "TWD",
-      "amount": 11305,
-      "converted": 11305,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 10472,
+      "converted": 10472,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 Yahoo購物中心同HT-B600公開價NT$11,305，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T19:58:59+08:00。"
+      "note": "2026-12-25 Yahoo購物中心同HT-B600公開價NT$10,472，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMC1Q/000001_1781726516.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613",
@@ -313,11 +313,11 @@
     "name": "BRAVIA Theatre Bar 7 5.0.2 聲道 Soundbar",
     "price": {
       "currency": "TWD",
-      "amount": 19314,
-      "converted": 19314,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 18297,
+      "converted": 18297,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 Yahoo購物中心同HT-A7100公開價NT$19,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T19:58:59+08:00。"
+      "note": "2026-12-25 Yahoo購物中心同HT-A7100公開價NT$18,297，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
@@ -1119,10 +1119,10 @@
     "name": "5.1 聲道 Soundbar 家庭劇院組",
     "price": {
       "currency": "TWD",
-      "amount": 9491,
-      "converted": 9491,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 Yahoo購物中心同HT-S40R公開價NT$9,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T19:58:59+08:00。",
+      "amount": 8492,
+      "converted": 8492,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同HT-S40R公開價NT$8,492，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
@@ -1136,7 +1136,7 @@
       "尺寸：主機 寬 90 x 深 7.45 x 高 5.2 cm；後環繞喇叭 寬 8.3 x 深 7.45 x 高 18 cm；無線擴大器 寬 16 x 深 16 x 高 5.2 cm；重低音 寬 19.2 x 深 36.6 x 高 38.7 cm",
       "重量：主機 2 kg；無線擴大器 0.8 kg；重低音 7.8 kg"
     ],
-    "description": "Sony HT-S40R 是Soundbar類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "Sony HT-S40R 是含實體後環繞與重低音的 5.1 聲道組合，規劃擺位時要為後方喇叭及擴大器預留空間。",
     "pros": [
       "安裝門檻低",
       "可快速補強電視音場"
@@ -1617,11 +1617,11 @@
     "name": "BRAVIA Theatre Bar 8 聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 25180,
-      "converted": 25180,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 23855,
+      "converted": 23855,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 Yahoo購物中心同HT-A8000公開價NT$25,180，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T19:58:59+08:00。"
+      "note": "2026-12-25 Yahoo購物中心同HT-A8000公開價NT$23,855，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165",
@@ -2023,8 +2023,8 @@
     "price": {
       "currency": "USD",
       "amount": 999.99,
-      "converted": 33098,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 33032,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 120 同規格原購買頁公開價 USD 999.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2125,8 +2125,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.99,
-      "converted": 16549,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 16516,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Marshall Heston 60 同規格原購買頁公開價 USD 499.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2573,14 +2573,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 36019,
+      "converted": 35920,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-24 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-25 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3652,9 +3652,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23136,
+      "converted": 23089,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-25 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {

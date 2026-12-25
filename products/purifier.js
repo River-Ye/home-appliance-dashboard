@@ -113,13 +113,13 @@
       "currency": "TWD",
       "amount": 9990,
       "converted": 9990,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同BlueMax 3450i公開價NT$9,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-25 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I5SSZ/000001_1780654673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I5SSZ",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "14-29 坪",
       "Wi-Fi",
@@ -1290,22 +1290,22 @@
     "name": "Purifier Cool De-NOx 甲醛 NOx 偵測涼風空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 20900,
-      "converted": 20900,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。",
+      "amount": 25900,
+      "converted": 25900,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 金亞家電 Dyson TP12 白金色單機 NT$25,900。購買時請選白金，未扣個人券、點數或贈品價值。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900HTKRG/000001_1767758629.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/Dyson-%E6%88%B4%E6%A3%AE-Purifier-Cool-%E7%94%B2%E9%86%9BNOx-%E5%81%B5%E6%B8%AC%E6%B6%BC%E9%A2%A8%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9FTP12-%E4%BA%8C%E8%89%B2%E5%8F%AF%E9%81%B8-11903396.html",
-    "buyLabel": "Yahoo購物中心（原刊登已停售）",
+    "buyUrl": "https://www.okonline.com.tw/product/detail/2686352",
+    "buyLabel": "金亞家電（白金色）",
     "specs": [
       "涼風清淨",
       "甲醛/NOx 偵測",
       "塔扇型",
       "白金色"
     ],
-    "description": "Dyson TP12 是空氣清淨機類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "Dyson TP12 可偵測甲醛與二氧化氮，兼具塔扇送風功能。這裡比較白金色單機，購買時請確認選色與隨附濾網。",
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -1315,10 +1315,10 @@
       "標示適用坪數需和實際空間打折看待"
     ],
     "bestFor": "過敏、寵物、開放式客廳或想補強臥室空氣品質的人。",
-    "recommendation": "同類推薦：補入不同坪數、涼暖合一與抑菌機種，方便比濾網與適用面積。",
+    "recommendation": "適合需要清淨與涼風功能的客廳。選購時可對照適用面積、濾網價格與更換頻率。",
     "score": 79,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "金亞家電台灣通路，購前請確認原廠保固年限、登錄條件及送修方式。",
     "tags": [
       "涼風",
       "偵測",
@@ -3478,6 +3478,370 @@
         "targetHost": "reddit.com",
         "query": "site:reddit.com Dyson \"MP01\" (problem OR issue OR defect OR failure)",
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20Dyson%20%22MP01%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "purifier-lg-as601lsg0",
+  "category": "purifier",
+  "brand": "LG",
+  "model": "AS601LSG0",
+  "name": "PuriCare WallFit 邊淨機（象牙白，單風扇）",
+  "rank": 36,
+  "budget": "premium",
+  "score": 84,
+  "specs": [
+    "單風扇，上下雙向送風，CASR 7.40 m³/min",
+    "Aero Series V 濾網 1 顆，H13，附前置濾網",
+    "輸入功率 37 W，噪音 23–49 dB",
+    "PM1.0 與異味感測，支援 ThinQ、濾網壽命監測及兒童安全鎖",
+    "尺寸：寬 56 × 高 54 × 深 18 cm，淨重 9.5 kg"
+  ],
+  "description": "機身深度只有 18 公分，適合靠牆擺放。寬度比雙風扇版少 45.1 公分，日後每次換一顆主濾網。",
+  "pros": [
+    "只需要 56 公分機身寬度",
+    "能透過手機查看濾網使用狀態"
+  ],
+  "cons": [
+    "單風扇版的潔淨空氣輸出量較低",
+    "上下送風處要避開窗簾與層板"
+  ],
+  "bestFor": "走道較窄、需要省下機身前後空間的房間。",
+  "recommendation": "先確認擺放處可保留上下送風空間，依實際房間大小與常用風速選擇。",
+  "tags": [
+    "薄型",
+    "單風扇",
+    "ThinQ"
+  ],
+  "voltage": "台灣版 110V／60Hz。",
+  "warranty": "LG 台灣家用空氣清淨機全機保固 2 年，變頻馬達 10 年。耗材及非家用條件另計。",
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行擺放並依說明書裝妥濾網，未標示到府安裝或額外施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 15900,
+    "converted": 15900,
+    "basis": "retailer_current",
+    "confidence": "2026-12-25 LG 台灣官方商城同型號公開報價與庫存標示",
+    "note": "LG 台灣官方商城單機價，依商品頁公開報價與庫存欄位記錄。部分瀏覽器存取受限，結帳前請確認供貨，未扣會員折價與回饋。"
+  },
+  "image": "https://shopping.line-scdn.net/0hdD7svECkO2sKCidupY5EPFJXJxpifGJ8dTIhSX1Pewl8OzlCNBx3c1l9OglCTjRuQDZ2Xk1hLjpBezpCbgd1bElqOQ5COzVuQAc2ZkZ5LCVCWn1BfRwydnNQbSdX",
+  "buyUrl": "https://www.lg.com/tw/air-care/air-purifiers/as601lsg0/",
+  "buyLabel": "LG 台灣官方商城",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-25",
+    "note": "飛比列出現行報價，Lowcast 無此型號可核實的歷史序列，未以官網劃線價或募資優惠推算。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-25",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AS601LSG0\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS601LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AS601LSG0\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AS601LSG0%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AS601LSG0\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AS601LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "purifier-lg-as101lsg0",
+  "category": "purifier",
+  "brand": "LG",
+  "model": "AS101LSG0",
+  "name": "PuriCare WallFit 邊淨機（象牙白，雙風扇）",
+  "rank": 37,
+  "budget": "premium",
+  "score": 85,
+  "specs": [
+    "雙風扇，上下雙向送風，CASR 12.80 m³/min",
+    "Aero Series V 濾網 2 顆，H13，附前置濾網",
+    "輸入功率 85 W，噪音 25–53 dB",
+    "PM1.0 與異味感測，支援 ThinQ、濾網壽命監測及兒童安全鎖",
+    "尺寸：寬 101.1 × 高 54 × 深 18 cm，淨重 17.1 kg"
+  ],
+  "description": "雙風扇版把兩組濾網並排，適合有長面空牆的客餐廳。機身深度與單風扇版相同，寬度增加到一公尺以上。",
+  "pros": [
+    "潔淨空氣輸出量高於單風扇版",
+    "機身淺，減少占用走道空間"
+  ],
+  "cons": [
+    "兩顆主濾網增加更換開銷",
+    "淨重 17.1 公斤，跨房移動不便"
+  ],
+  "bestFor": "有足夠牆面，希望兼顧通道寬度與風量的家庭。",
+  "recommendation": "量好踢腳板、插座和兩側空間，再比較兩顆濾網的更換成本。隔間較多時需分區評估。",
+  "tags": [
+    "薄型",
+    "雙風扇",
+    "雙濾網"
+  ],
+  "voltage": "台灣版 110V／60Hz。",
+  "warranty": "LG 台灣家用空氣清淨機全機保固 2 年，變頻馬達 10 年。耗材及非家用條件另計。",
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行擺放並依說明書裝妥濾網，未標示到府安裝或額外施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 19900,
+    "converted": 19900,
+    "basis": "retailer_current",
+    "confidence": "2026-12-25 LG 台灣官方商城同型號公開報價與庫存標示",
+    "note": "LG 台灣官方商城單機價，依商品頁公開報價與庫存欄位記錄。部分瀏覽器存取受限，結帳前請確認供貨，未扣會員折價與回饋。"
+  },
+  "image": "https://shopping.line-scdn.net/0heYiIHPcROnZUMCZ70rVFIQxtJgc8RmNhKwggVCN1ehQiAThcDip2QxdmZDl6CXlLHS0pQClbLycfQTtfMD10cRdQOBMcATRzHg81bgdHZBYiYHxfawQzay1qbDoJ",
+  "buyUrl": "https://www.lg.com/tw/air-care/air-purifiers/as101lsg0/",
+  "buyLabel": "LG 台灣官方商城",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-25",
+    "note": "飛比列出現行報價，Lowcast 無此型號可核實的歷史序列，未以官網劃線價或募資優惠推算。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-25",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AS101LSG0\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS101LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AS101LSG0\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AS101LSG0%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AS101LSG0\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AS101LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "purifier-sharp-fp-s70t-w",
+  "category": "purifier",
+  "brand": "SHARP",
+  "model": "FP-S70T-W",
+  "name": "Purefit middle 清淨方雙向速淨空氣美學機（奶油白）",
+  "rank": 38,
+  "budget": "mid",
+  "score": 83,
+  "specs": [
+    "雙側進氣，強／中／靜音風量 420／306／60 m³/h",
+    "強／中／靜音額定功率 36／23.5／4 W",
+    "nanoHD Plus 集塵濾網 FZ-S80H2E，活性碳濾網 FZ-D40D2E",
+    "可定時開關機，附兒童安全鎖及濾網清潔提醒",
+    "尺寸：寬 28.5 × 深 28.5 × 高 52.5 cm，重量約 7.2 kg"
+  ],
+  "description": "奶油白木紋款採左右雙向進氣，適合希望保留地板空間的家庭。與 FP-S72T 同系列，省去 App 寵物模式。",
+  "pros": [
+    "機身底部寬深各 28.5 公分",
+    "原廠列明集塵與活性碳濾網型號"
+  ],
+  "cons": [
+    "兩側都要保留進氣空間",
+    "沒有 FP-S72T 的寵物模式",
+    "指定通路販售，供貨與實價需另查"
+  ],
+  "bestFor": "想用實體按鍵控制、無須遠端寵物模式的家庭。",
+  "recommendation": "確認兩側不會被沙發或櫃子擋住，並向指定通路詢問整機及兩側濾網的價格。",
+  "tags": [
+    "雙向進氣",
+    "木紋",
+    "指定通路"
+  ],
+  "voltage": "台灣版 110V／60Hz。",
+  "warranty": "台灣夏普家用空氣清淨機整機保固 1 年，馬達 5 年，須保留保證書與購買憑證。",
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行擺放並依說明書裝妥濾網，未標示到府安裝或額外施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 14900,
+    "converted": 14900,
+    "basis": "official_suggested",
+    "confidence": "2026-12-25 台灣原廠官方建議售價",
+    "note": "台灣夏普上市公告的官方建議售價，限指定通路，尚未核實現貨或實際售價。"
+  },
+  "image": "https://tw.sharp/sites/default/files/styles/resize_640x640/public/2026-11/FP-S70T-W.png?itok=lb5sgBVb",
+  "buyUrl": "https://tw.sharp/news/2026-12-01",
+  "buyLabel": "查看官方資料",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-25",
+    "note": "Lowcast 未見同款價格走勢，飛比所列是替換濾網。原廠建議售價不作史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-25",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"FP-S70T-W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FP-S70T-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"FP-S70T-W\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22FP-S70T-W%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"FP-S70T-W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22FP-S70T-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
   }

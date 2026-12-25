@@ -216,8 +216,8 @@
       "amount": 1190,
       "converted": 1190,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "羅技台灣旗艦店 943-000781 已售完。保留先前參考價，購買前請確認供貨及實際售價。"
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 943-000781 單件 NT$1,190，未扣個人優惠、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -225,7 +225,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g840-455396.jpg?v=1729180679&width=1220",
     "buyUrl": "https://store.logitech.tw/products/g840?variant=40438095970327",
-    "buyLabel": "羅技台灣旗艦店（943-000781 售完）",
+    "buyLabel": "羅技台灣旗艦店（943-000781）",
     "specs": [
       "類型：布面長桌墊；G840 XL 黑色 943-000781",
       "表面材質：布面",
@@ -2288,17 +2288,17 @@
     "recommendation": "辦公推薦；擦拭前依HP文件確認清潔液相容性，不把耐擦拭次數當消毒功效保證，購前核對台灣保固。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1039,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "Cimri原頁同8X597AA的近3個月記錄列2026-06-03 1206.89 TRY、07-01 1278.24 TRY，但歷史賣家、新品及折扣條件未還原，不能認定可靠史低。Kieskeurig原頁Chrome403，搜尋摘要價不能採；亦不沿用搜尋曾出現但原頁已無的645.40 TRY。"
+      "converted": 1039,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DHAG9F-A900HACFH",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome HP 205 Sanitizable Desk Mat 8X597AA",
+      "evidenceSnippet": "PChome DHAG9F-A900HACFH 的 HP 205 Sanitizable Desk Mat 8X597AA，Lowcast 共記錄 96 天，2026-11-10 的價格為期間最低 NT$1,039。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "限 8X597AA 桌墊單件，採先前有日期的價格，不以本次活動回推。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

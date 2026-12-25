@@ -223,10 +223,10 @@
     "name": "BRAVIA 7 65 型 Mini LED 4K Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 56899,
-      "converted": 56899,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同Y-65XR70公開價NT$56,899，未另扣個人券、點數與信用卡回饋。",
+      "amount": 54055,
+      "converted": 54055,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同Y-65XR70公開價NT$54,055，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T06:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADFNA900K7VQ8/000001_1784011502.jpg",
@@ -1265,11 +1265,11 @@
     "name": "65 型 4K SQD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 56990,
-      "converted": 56990,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "amount": 54141,
+      "converted": 54141,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同65C8L公開價NT$56,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-25 Yahoo購物中心同65C8L公開價NT$54,141，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K2L4V/000001_1784823240.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12177125",
@@ -1283,7 +1283,7 @@
       "量子點背光",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "TCL 65C8L 是電視類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "TCL 65C8L 採用 65 吋 4K Mini LED 面板與 Google TV。含底座深度為 36.8 cm，選購前應核對電視櫃的可用深度。",
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1366,10 +1366,10 @@
     "name": "65 型 4K QD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 30990,
-      "converted": 30990,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同65A400M公開價NT$30,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 29441,
+      "converted": 29441,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同65A400M公開價NT$29,441，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K39X4/000001_1781238906.jpg",
@@ -1384,7 +1384,7 @@
       "中階價格帶",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "TCL 65A400M 是電視類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "TCL 65A400M 是 65 吋 4K Google TV。含底座的機身寬 144.6 cm、深 29.5 cm，規劃擺放時須另留線材空間。",
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1983,10 +1983,10 @@
     "name": "65型 4K QLED 120Hz Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 14391,
-      "converted": 14391,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 PChome 同CQ-65QX250公開價NT$14,391，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T08:59:59+08:00。",
+      "amount": 15981,
+      "converted": 15981,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 同CQ-65QX250公開價NT$15,981，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T08:59:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
@@ -4155,19 +4155,19 @@
     "name": "65 吋 Mini RGB evo AI 4K 智慧顯示器 86系列",
     "price": {
       "currency": "TWD",
-      "amount": 52155,
-      "converted": 52155,
+      "amount": 47334,
+      "converted": 47334,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 myfone 網路限定價含標準安裝與舊機回收，樓層搬運或特殊施工可能加價。未預扣 12/16 前結帳 97 折。"
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo 購物中心自營 NT$47,334。LG 65 吋同型號含基本安裝，單件活動價。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
-      "note": "myfone明示價格包含標準安裝與舊機回收。無電梯2樓起約100–200元/樓，特殊搬運與施工另報價；偏遠地區與外島不送或須另詢。標準安裝不等於免費壁掛，壁掛架、牆體與拆舊架另確認。"
+      "note": "Yahoo 自營標示含基本安裝，舊機回收、壁掛、架材與樓層搬運加價需另確認。"
     },
     "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_1088/037/668/ECP0108803766894_1_21078722.jpg",
-    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203766917",
-    "buyLabel": "myfone 公開價（含標準安裝）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12191684",
+    "buyLabel": "Yahoo 購物中心自營",
     "specs": [
       "65 吋 Mini RGB evo LCD／4K Ultra HD 3840 x 2160",
       "顯色：RGB Primary Color Pro；DCI-P3與Adobe RGB雙色域100%認證",
@@ -4548,11 +4548,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 65900,
-    "converted": 65900,
+    "amount": 62605,
+    "converted": 62605,
     "basis": "retailer_current",
-    "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-    "note": "Yahoo 自營 75Z770ST 公開單件價 NT$65,900，未計入贈品、個人優惠或信用卡回饋。含桌上型基本安裝，憑發票原廠保固三年。"
+    "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-25 Yahoo購物中心同75Z770ST公開價NT$62,605，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T06:59:59+08:00。"
   },
   "installation": {
     "status": "included_basic",
@@ -4933,11 +4933,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 42990,
-    "converted": 42990,
+    "amount": 40841,
+    "converted": 40841,
     "basis": "retailer_current",
-    "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-21 Yahoo購物中心同65C7L公開價NT$42,990，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-25 Yahoo購物中心同65C7L公開價NT$40,841，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T06:59:59+08:00。"
   },
   "installation": {
     "status": "included_basic",

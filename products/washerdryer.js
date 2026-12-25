@@ -15,10 +15,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/3a594d8137-Gd-10216764.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 18612,
-      "converted": 18612,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 Yahoo購物中心同WD-S90VDW公開價NT$18,612，未另扣個人券、點數與信用卡回饋。",
+      "amount": 17682,
+      "converted": 17682,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同WD-S90VDW公開價NT$17,682，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:00:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1296,9 +1296,9 @@
       "currency": "TWD",
       "amount": 21912,
       "converted": 21912,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T08:59:59+08:00。"
+      "note": "2026-12-25 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -1616,10 +1616,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/41046DB844-SP-12334280.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 37260,
-      "converted": 37260,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同NA-V150MDH公開價NT$37,260，未另扣個人券、點數與信用卡回饋。",
+      "amount": 35025,
+      "converted": 35025,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同NA-V150MDH公開價NT$35,025，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:00:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1933,11 +1933,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/c6118894bf-Gd-10375207.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 15888,
-      "converted": 15888,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "amount": 15094,
+      "converted": 15094,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同ES-ND10DH公開價NT$15,888，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-25 Yahoo購物中心同ES-ND10DH公開價NT$15,094，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:00:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（自營）",
@@ -2665,8 +2665,8 @@
       "currency": "TWD",
       "amount": 37716,
       "converted": 37716,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 PChome 同NA-SD10TB公開價NT$37,716，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T08:59:59+08:00。",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 同NA-SD10TB公開價NT$37,716，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2770,11 +2770,11 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900JQKW2/000007_1772511081.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 78210,
-      "converted": 78210,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "amount": 73013,
+      "converted": 73013,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同WD-S22FHDB公開價NT$78,210，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-25 Yahoo購物中心同WD-S22FHDB公開價NT$73,013，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:00:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（自營）",
@@ -2817,16 +2817,16 @@
     "releaseDate": "2026-03-13",
     "historicalLow": {
       "status": "found",
-      "amount": 73055,
+      "amount": 73013,
       "currency": "TWD",
-      "converted": 73055,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1273677534&cgp=74300",
-      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 LG WD-S22FHDB 22 公斤 AI 熱泵蒸洗脫烘",
-      "evidenceSnippet": "Yahoo 購物中心 LG WD-S22FHDB 22 公斤 AI 熱泵蒸洗脫烘（品號 12053523）。LBJ 價格歷史顯示，2026-11-12 的最低價為 NT$73,055。",
-      "sourceKind": "price_history",
+      "converted": 73013,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12053523",
+      "sourceTitle": "LG WD-S22FHDB 原商品頁",
+      "evidenceSnippet": "2026-12-25 原商品主標題：LG 樂金 22公斤 AI熱泵蒸洗脫烘滾筒洗衣機-尊爵黑(WD-S22FHDB)(送基本安裝)；Yahoo 原商品主區賣場 12053523 已核對同型號／選定組合、可用購買按鈕與公開價 NT$73,013。公開單件活動至 2026-12-28T07:00:59+08:00。未計入個人券、點數及信用卡回饋。 低於原有同款紀錄。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-12-20",
-      "note": "採尊爵黑整機含基本安裝，未計追加施工。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
+      "checkedAt": "2026-12-25",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2929,16 +2929,16 @@
     "releaseDate": "2024",
     "historicalLow": {
       "status": "found",
-      "amount": 58432,
+      "amount": 57104,
       "currency": "TWD",
-      "converted": 58432,
+      "converted": 57104,
       "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAIER-A900KLOGO",
-      "sourceTitle": "Lowcast 比價趨勢：PChome Panasonic 國際牌 17公斤熱泵式滾筒洗脫烘夜幕黑洗衣機【NA-V170RPH-K】",
-      "evidenceSnippet": "Lowcast 同刊登 DPAIER-A900KLOGO 逐日價格於 2026-11-14 收在 NT$58,432。同日 PChome 同 SKU 原商品主區公開價格相同，API Qty 3。",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic NA-V170RPH-K 17 公斤夜幕黑熱泵洗脫烘",
+      "evidenceSnippet": "PChome DPAIER-A900KLOGO 的 Panasonic NA-V170RPH-K 17 公斤夜幕黑熱泵洗脫烘，Lowcast 共記錄 56 天，2026-11-11 的價格為期間最低 NT$57,104。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-15",
-      "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-25",
+      "note": "限夜幕黑單筒洗脫烘，排除其他容量與雙塔組合。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2991,11 +2991,11 @@
     "name": "10/7kg i-DOS 智慧聯網洗脫烘",
     "price": {
       "currency": "TWD",
-      "amount": 50000,
-      "converted": 50000,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "amount": 46000,
+      "converted": 46000,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同WNC554A0TC公開價NT$50,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-25 Yahoo購物中心同WNC554A0TC公開價NT$46,000，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:32:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAID7A900IHEVX/000001_1776657918.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/BOSCH%E5%8D%9A%E4%B8%96-10-7%E5%85%AC%E6%96%A4%E9%AB%98%E6%95%88%E6%99%BA%E6%85%A7%E6%BB%BE%E7%AD%92%E6%B4%97%E8%84%AB%E7%83%98-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-220V%E6%8B%89%E9%9B%BB-WNC554A0TC-11546320.html",
@@ -3420,17 +3420,17 @@
     "recommendation": "雙控熱泵新支線參考：比較重點是洗衣容量、實際兩迴路和安裝空間；原有單筒與舊堆疊款仍保留，各有省空間與省預算定位。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 74304,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-23",
-      "note": "NA-V1515SP：已讀FindPrice exact-model比價與LBJ熱泵烘衣機清單，只有現價/多色混列/分期月繳，未核到同容量白色完整套組有可重現日期的歷史最低點；不以目前價、網友私下報價或滿額/信用卡/登錄現金回饋當史低。"
+      "converted": 74304,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAIGJ-A900JGWHL",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic NA-V1515SP-W 冰鑽白洗衣 15 公斤與烘衣 15 公斤雙塔組",
+      "evidenceSnippet": "PChome DPAIGJ-A900JGWHL 的 Panasonic NA-V1515SP-W 冰鑽白洗衣 15 公斤與烘衣 15 公斤雙塔組，Lowcast 共記錄 94 天，2026-11-12 的價格為期間最低 NT$74,304。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "限冰鑽白完整雙塔組，含基本運送、安裝與舊機回收，排除夜幕黑及單機報價。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "score": 88,
     "voltage": "台灣官方同型號說明書：AC 110V／60Hz；洗衣390W、溫水洗1250W、烘衣1065W。兩機各自需15A以上專用插座，接地與漏電保護；不得共用大功率電器插座。",

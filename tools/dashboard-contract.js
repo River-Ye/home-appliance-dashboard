@@ -1,16 +1,16 @@
 const EXPECTED_CATEGORY_COUNT = 37;
-const EXPECTED_PRODUCT_COUNT = 1342;
+const EXPECTED_PRODUCT_COUNT = 1350;
 const MIN_PRODUCTS_PER_CATEGORY = 20;
 const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["tv", 49],
   ["soundbar", 39],
   ["fan", 23],
   ["circulator", 25],
-  ["dehumidifier", 49],
-  ["purifier", 34],
+  ["dehumidifier", 51],
+  ["purifier", 37],
   ["aircon", 30],
-  ["robot", 56],
-  ["vacuum", 40],
+  ["robot", 58],
+  ["vacuum", 41],
   ["washer", 28],
   ["dryer", 29],
   ["washerdryer", 39],
@@ -170,6 +170,7 @@ const NO_COMMON_ISSUE_SUMMARY = "截至查核日，查無達門檻的集中負�
 const PRICE_BASIS_VALUES = new Set(["retailer_current", "official_suggested"]);
 const INSTALLATION_STATUS_VALUES = new Set(["included_basic", "excluded", "not_stated"]);
 const OFFICIAL_SUGGESTED_PRICE_HOSTS = new Set([
+  "tw.sharp",
   "tecohome.com.tw",
   "rinnai.com.tw",
   "sakura.com.tw",

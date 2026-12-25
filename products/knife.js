@@ -675,17 +675,17 @@
     "category": "knife",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 4221,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-11",
-      "note": "既有史低證據是 3 件組，目標商品是單品，套裝條件不一致。 已撤銷錯誤史低；本輪重新查核仍找不到同型號、同尺寸／容量／規格且可公開驗證的可信新品整機史低。"
+      "converted": 4221,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DEAGY2-A900G9G4W",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome WÜSTHOF Gourmet 17cm 三德刀",
+      "evidenceSnippet": "PChome DEAGY2-A900G9G4W 的 WÜSTHOF Gourmet 17cm 三德刀，Lowcast 共記錄 87 天，2026-11-02 的價格為期間最低 NT$4,221。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "僅採刃長 17 公分、總長 29.5 公分的單把三德刀，排除三件組。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -940,11 +940,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEAGRWA900GMT17/000001_1714111453.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1539,
-      "converted": 1539,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 1711,
+      "converted": 1711,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同關孫六槌目紋 18cm公開價NT$1,539，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同關孫六槌目紋 18cm公開價NT$1,711，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",

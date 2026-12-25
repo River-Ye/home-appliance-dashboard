@@ -778,14 +778,15 @@
     "name": "De'Longhi ECAM350.25.SB Dinamica 全自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 30900,
-      "converted": 30900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 41500,
+      "converted": 41500,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo 購物中心 NT$41,500。良鎂咖啡精品館同型號台灣 120V／60Hz，原廠保固一年，含免費到府安裝。未另扣個人券、點數或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT03A900J0QWV/000001_1779441345.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900J0QWV",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0980264007035",
+    "buyLabel": "Yahoo 購物中心",
     "specs": [
       "類型：全自動",
       "使用原料：咖啡豆；另設咖啡粉槽",
@@ -1114,7 +1115,7 @@
       "status": "not_stated",
       "note": "台灣官方商店提供E6專用教學與台灣總代理售後，公開頁未明示56900是否包含到府安裝/教學及標準範圍，先確認交機安排、偏遠配送與額外服務費。使用接地插座並確認迴路負載及檯面散熱/補水空間。"
     },
-    "image": "https://api.jura.com/media/global/images/home-products/e-linie-2022/e6/e6-platin-ec-15440/e6_ec_platin_packshot.jpg?cb=243930",
+    "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/9087138/0/639329255851670000?v=1",
     "buyUrl": "https://store.eurocafe.com.tw/SalePage/Index/9087138",
     "buyLabel": "JURA 台灣總代理（補貨中）",
     "specs": [
@@ -2179,11 +2180,11 @@
     "name": "La Specialista Arte Evo 半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 27900,
-      "converted": 27900,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 25668,
+      "converted": 25668,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同EC9255M公開價NT$27,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-25 PChome 同EC9255M公開價NT$25,668，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",

@@ -505,10 +505,10 @@
     "name": "16 公升變頻高效型除濕機磁石黑",
     "price": {
       "currency": "TWD",
-      "amount": 17640,
-      "converted": 17640,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 Yahoo購物中心同F-YV32NXK公開價NT$17,640，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
+      "amount": 15606,
+      "converted": 15606,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同F-YV32NXK公開價NT$15,606，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900IKOCC/000001_1744795213.jpg",
@@ -520,7 +520,7 @@
       "一級能效",
       "磁石黑"
     ],
-    "description": "Panasonic F-YV32NXK 是除濕機類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "Panasonic F-YV32NXK 是磁石黑變頻除濕機，能源效率為一級。比較時請核對額定除濕能力與使用環境。",
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -701,10 +701,10 @@
     "name": "8 公升清淨除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 11892,
-      "converted": 11892,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 Yahoo購物中心同F-Y16FH公開價NT$11,892，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
+      "amount": 10583,
+      "converted": 10583,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo購物中心同F-Y16FH公開價NT$10,583，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0FA900B1HPU/000001_1782813379.jpg",
@@ -716,7 +716,7 @@
       "小坪數",
       "省空間"
     ],
-    "description": "Panasonic F-Y16FH 是除濕機類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "Panasonic F-Y16FH 結合除濕與空氣清淨，適合希望用一台機器兼顧兩項需求的小空間。",
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -1485,11 +1485,11 @@
     "name": "6公升高效除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 4223,
-      "converted": 4223,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 3990,
+      "converted": 3990,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同DW-WL6NT-W公開價NT$4,223，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-25 PChome 同DW-WL6NT-W公開價NT$3,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ08A900IXL3K/000001_1753349026.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900IXL3K",
@@ -5176,6 +5176,248 @@
         "targetHost": "reddit.com",
         "query": "site:reddit.com \"RH-18F5WM\" (problem OR issue OR defect OR failure)",
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-18F5WM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "dh-chimei-rh-06g0rm",
+  "category": "dehumidifier",
+  "brand": "CHIMEI",
+  "model": "RH-06G0RM",
+  "name": "Nu Cozy 小乾靜 6 公升除濕機",
+  "rank": 51,
+  "budget": "value",
+  "score": 81,
+  "specs": [
+    "額定除濕量：6 L／日（27°C、相對濕度 60%）",
+    "能源效率 1 級，109 W，能源因數 2.29 L/kWh",
+    "2 L 水箱，滿水停機，可外接連續排水",
+    "40%、50%、60% 或連續運轉，手動調整導風板",
+    "尺寸：寬 29 × 高 48 × 深 24 cm，機重 11.6 kg"
+  ],
+  "description": "適合小房間定時除濕。機身寬 29 公分，水箱僅 2 公升，雨季長時間開機前要先確認排水。",
+  "pros": [
+    "機身窄，適合床邊以外的有限空間",
+    "可設 2、4 或 6 小時關機"
+  ],
+  "cons": [
+    "單向輪轉彎需要挪動機身",
+    "衣物量多時，6 公升日除濕量可能不足"
+  ],
+  "bestFor": "重視占地與預算的小臥室。",
+  "recommendation": "先選 50% 或 60% 試用。若水箱經常裝滿，可評估連續排水或容量較大的機型。",
+  "tags": [
+    "小房間",
+    "6 公升",
+    "連續排水"
+  ],
+  "voltage": "台灣版 110V／60Hz。",
+  "warranty": "台灣非營業用全機保固 1 年。保留購買憑證，壓縮機條件以奇美保證書為準。",
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "插電使用，連續排水需自行安排排水位置及管線。通路未列到府施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 4688,
+    "converted": 4688,
+    "basis": "retailer_current",
+    "confidence": "2026-12-25 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 單機公開價，未扣折價券、信用卡回饋、點數與節能退稅。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ09A900IC6K7/000001_1738914154.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ09-A900IC6K7",
+  "buyLabel": "PChome 24h 購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 4688,
+    "currency": "TWD",
+    "converted": 4688,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ09-A900IC6K7",
+    "sourceTitle": "Lowcast 奇美 RH-06G0RM（DMBQ09-A900IC6K7）歷史走勢",
+    "evidenceSnippet": "2026 年 12 月 19 日至 24 日的六天紀錄均為 NT$4,688，型號及商品編號相符。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-25",
+    "note": "採同一商品編號的 Lowcast 公開日價紀錄。歷史當日庫存無法獨立還原，金額不含個人折扣及回饋。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-25",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RH-06G0RM\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-06G0RM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RH-06G0RM\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-06G0RM%22"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RH-06G0RM\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-06G0RM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "dh-chimei-rh-12g5um",
+  "category": "dehumidifier",
+  "brand": "CHIMEI",
+  "model": "RH-12G5UM",
+  "name": "Nu Cozy 大乾靜 12 公升除濕機",
+  "rank": 52,
+  "budget": "mid",
+  "score": 84,
+  "specs": [
+    "額定除濕量：12 L／日（27°C、相對濕度 60%）",
+    "能源效率 1 級，180 W，能源因數 2.77 L/kWh",
+    "3.8 L 水箱，滿水停機，可外接連續排水",
+    "40% 至 70% 每 5% 可選，另有連續模式與自動風擺",
+    "尺寸：寬 36 × 高 59.5 × 深 26 cm，機重 14 kg"
+  ],
+  "description": "比小乾靜多了自動風擺、萬向輪與更細的濕度設定。每天需要在客廳和臥室間移動時，轉向比較方便。",
+  "pros": [
+    "可設 1 至 8 小時定時",
+    "配備兒童安全鎖與萬向輪"
+  ],
+  "cons": [
+    "機重 14 公斤，跨門檻需留意",
+    "衣物密集晾曬仍要安排氣流與排水"
+  ],
+  "bestFor": "想把室內濕度控制在 55% 左右，並偶爾室內晾衣的家庭。",
+  "recommendation": "先量好機身與出風空間。需要長時間乾衣時，請依說明書確認排水管坡度與排水位置。",
+  "tags": [
+    "12 公升",
+    "自動風擺",
+    "萬向輪"
+  ],
+  "voltage": "台灣版 110V／60Hz。",
+  "warranty": "台灣整機保固 1 年，壓縮機 3 年。通路列首年免費到府收送，依服務範圍辦理。",
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "插電使用，連續排水需自行安排排水位置及管線。通路未列到府施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 8688,
+    "converted": 8688,
+    "basis": "retailer_current",
+    "confidence": "2026-12-25 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 單機公開價，未扣折價券、信用卡回饋、點數與節能退稅。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ09A900JN4RT/000001_1768359813.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ09-A900JN4RT",
+  "buyLabel": "PChome 24h 購物",
+  "historicalLow": {
+    "status": "found",
+    "amount": 8422,
+    "currency": "TWD",
+    "converted": 8422,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ09-A900JN4RT",
+    "sourceTitle": "Lowcast 奇美 RH-12G5UM（DMBQ09-A900JN4RT）歷史走勢",
+    "evidenceSnippet": "同一商品編號 2026 年 9 月 22 至 23 日記錄 NT$8,422，12 月 19 日起記錄 NT$8,488。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-25",
+    "note": "採同一商品編號的 Lowcast 公開日價紀錄。歷史當日庫存無法獨立還原，金額不含個人折扣及回饋。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-25",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RH-12G5UM\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-12G5UM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"RH-12G5UM\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-12G5UM%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"RH-12G5UM\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-12G5UM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
   }

@@ -114,10 +114,10 @@
     "name": "BE5000 雙頻 Wi-Fi 7 真 Mesh 網狀路由器二入組",
     "price": {
       "currency": "TWD",
-      "amount": 5499,
-      "converted": 5499,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同Deco BE25 2入公開價NT$5,499，未另扣個人券、點數與信用卡回饋。",
+      "amount": 5699,
+      "converted": 5699,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 同Deco BE25 2入公開價NT$5,699，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1TA900I6ACS/000001_1771826403.jpg",
@@ -803,8 +803,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6884,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 6871,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -885,8 +885,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5792,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 5781,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1004,8 +1004,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3608,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 3600,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1490,8 +1490,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4700,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 4691,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1596,8 +1596,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10161,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 10141,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2396,7 +2396,7 @@
       "Wi-Fi 7 效益需終端裝置與網路速率配合"
     ],
     "bestFor": "想最低成本進 Wi-Fi 7 與 2.5G 的小空間使用者。",
-    "recommendation": "以 NT$2,299 提供雙 2.5G、Wi-Fi 7 與 EasyMesh，適合低成本升級；多節點前仍要核對相容清單。",
+    "recommendation": "提供雙 2.5G、Wi-Fi 7 與 EasyMesh，適合想控制升級預算的人。建置多節點前仍要核對相容清單。",
     "score": 79,
     "voltage": "110V 台灣通路；多數使用外接變壓器",
     "warranty": "台灣公司貨 3 年（依 PChome／供應商頁面）",
@@ -3630,13 +3630,13 @@
       "currency": "TWD",
       "amount": 990,
       "converted": 990,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "PChome 24h X30 SE 單件 NT$990。採主商品 X30 SE 雙頻 AX3000，商品別名與標題有出入，下單前請再次確認型號。未扣點數、個人券或刷卡回饋。",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo 購物中心自營 NT$990。TOTOLINK X30 SE 單台。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ8A900JNW9S/000001_1768979044.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ8-A900JQ5IG",
-    "buyLabel": "PChome 24h 購物",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/TOTOLINK-X30-SE-AX3000-WiFi6-Mesh-%E7%B6%B2%E7%8B%80%E8%B7%AF%E7%94%B1%E5%99%A8%E7%B3%BB%E7%B5%B1-%E5%88%86%E4%BA%AB%E5%99%A8-%E8%81%AF%E7%99%BC%E7%A7%91%E6%99%B6-11961659.html",
+    "buyLabel": "Yahoo 購物中心自營",
     "specs": [
       "Wi-Fi 6",
       "AX3000 雙頻",
@@ -3656,7 +3656,7 @@
     "recommendation": "最低價參考：價格很殺，但不作為主要推薦，適合預算優先且能接受售後風險的人。",
     "score": 73,
     "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "台灣通路單機，原廠保固年限與範圍依購買憑證及品牌條款。",
     "tags": [
       "Mesh",
       "最低價",
@@ -4026,13 +4026,13 @@
       "currency": "TWD",
       "amount": 3299,
       "converted": 3299,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-25 PChome 24h 購物 NT$3,299。華碩 RT-BE3600HP 單機，未含其他 Mesh 節點。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ5A900K6OV8/000001_1783069758.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900K6OV8",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFLT-A900KFRPV",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "Wi-Fi 7",
       "BE3600 雙頻",
@@ -4419,13 +4419,13 @@
       "currency": "TWD",
       "amount": 2149,
       "converted": 2149,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 重查好市多原賣場時頁面載入錯誤，無法確認該商品的會員價格或庫存。保留先前會員參考價，購買前請重新確認。",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Costco好市多同Archer BE3600公開單品價NT$2,149（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h75/h55/366793139191838.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/TP-Link-BE3600-Dual-Band-Wi-Fi-7-Router-Archer-BE3600/p/154268",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "Wi-Fi 7 / BE3600",
       "雙頻",
@@ -4918,11 +4918,11 @@
     "name": "BE6800 雙頻 Wi-Fi 7 AiMesh 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 6999,
-      "converted": 6999,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "amount": 7999,
+      "converted": 7999,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同RT-BE86U公開價NT$6,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-25 PChome 同RT-BE86U公開價NT$7,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/c591d551-742d-40f9-8c16-f5386255909e/",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900HUUKE",
@@ -6092,9 +6092,9 @@
   "price": {
     "currency": "HKD",
     "amount": 899,
-    "converted": 3797,
+    "converted": 3789,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-24 匯率換算",
+    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-25 匯率換算",
     "note": "香港單入版原廠行貨，未含國際運費及進口稅。購買前請確認跨境配送、變壓器電壓、插頭與台灣保固。"
   },
   "installation": {

@@ -1286,12 +1286,12 @@
       "currency": "TWD",
       "amount": 11900,
       "converted": 11900,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 Yahoo購物中心同SR-C238BV公開價NT$11,900，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-25 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心自營",
+    "buyLabel": "Yahoo購物中心自營（當日價格／供貨待確認）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-250L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C238BV-10096667.html",
     "specs": [
       "冰箱：【SANLUX 台灣三洋】250L 一級變頻雙門電冰箱 SR-C238BV",
@@ -5232,15 +5232,15 @@
       "amount": 89608,
       "converted": 89608,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。"
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 24h 購物 NT$89,608。日立 662 公升 R-GG670YJ 紫霧琉璃鏡 XM，單件 92 折至 12 月 31 日。未另扣個人券、點數或信用卡回饋。"
     },
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPACEM-A900KNLS0",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAC46-A900KKFEA",
+    "buyLabel": "PChome 24h 購物",
     "image": "https://img.pchome.com.tw/cs/items/DPACEMA900KNLS0/000001_1793703115.jpg",
     "installation": {
-      "status": "included_basic",
-      "note": "原頁標示價格含標準安裝。廠商約配，偏遠地區及外島不送。搬運、門寬、樓層與回收應在配送前確認。"
+      "status": "not_stated",
+      "note": "同款冰箱列廠商配送，未確認標準安裝費是否已含，搬運、樓層、門寬與舊機回收請先向通路確認。"
     },
     "specs": [
       "日本製六門、總有效容量 662 L：冷藏 344 L、製冰 29 L、上層冷凍 31 L、下層冷凍 134 L、蔬果 124 L",
@@ -5275,17 +5275,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 89608,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-12-15",
-      "note": "2026-12-15 12/01 原頁 NT$89,608，標題列 RGG670YJXM 但規格欄標黑色，與所選紫霧琉璃鏡版本有疑義。"
+      "converted": 89608,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAC46-A900KKFEA",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome HITACHI R-GG670YJ XM 662 公升紫霧琉璃鏡六門冰箱",
+      "evidenceSnippet": "PChome DPAC46-A900KKFEA 的 HITACHI R-GG670YJ XM 662 公升紫霧琉璃鏡六門冰箱，Lowcast 共記錄 71 天，2026-12-23 的價格為期間最低 NT$89,608。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "新查的同款刊登明列紫霧琉璃鏡 XM，不採顏色資料互相矛盾的其他品號。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

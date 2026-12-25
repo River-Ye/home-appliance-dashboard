@@ -2160,14 +2160,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11903,
+      "converted": 11907,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-24 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-25 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2523,8 +2523,8 @@
       "amount": 1599,
       "converted": 1599,
       "basis": "retailer_current",
-      "confidence": "2026-11-04 Raymii台灣官方商城原生exact-model主購買區查核",
-      "note": "2026-11-04下午原生主頁單件1599元、數量1且加入購物車可用；不扣LINE會員購物金、個人券或點數。運費與出貨時程未在主購買區明示，依通路配送規則確認。靜態搜尋快取售完不代表本輪原生狀態。"
+      "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-25 Raymii 台灣官方商城顯示售完，僅可登記貨到通知。NT$1,599 為先前單件參考價。"
     },
     "installation": {
       "status": "not_stated",
@@ -2532,7 +2532,7 @@
     },
     "image": "https://shoplineimg.com/5a4d78b3080f06964f003689/65f4430e637bb80011287c44/800x.webp?source_format=png",
     "buyUrl": "https://store.raymii.com.tw/products/raymii-halo-neo-1m-aluminum-monitor-arm",
-    "buyLabel": "Raymii台灣官方商城",
+    "buyLabel": "Raymii 台灣官方商城（已售完）",
     "specs": [
       "支援螢幕：15–42吋；非49/57吋超寬大螢幕專用",
       "承重範圍：0–15kg，氣壓式零負重懸停；曲面螢幕依官方建議預留3kg餘裕，1000R需更高承重款",
@@ -2543,9 +2543,9 @@
       "連接：USB3.0 x1及Type-C x1延伸埠，額定供電未標示；HALO-NEO-1M無RGB燈效",
       "本體尺寸與淨重：查不到；官頁440 x 230 x 145mm為包裝尺寸，4.8kg標作淨重/毛重而無法區分，不當本體規格"
     ],
-    "description": "台灣官店可購的15kg級單螢幕氣壓支架，提供零負重懸停與USB延伸埠，適合標準桌機螢幕的日常升降調整。15–42吋與承重需同時滿足，曲面重心需另留餘裕。",
+    "description": "台灣官網列出的15kg級單螢幕氣壓支架，提供零負重懸停與USB延伸埠，適合標準桌機螢幕的日常升降調整。15–42吋與承重需同時滿足，曲面重心需另留餘裕。",
     "pros": [
-      "1599元台灣官方單件公售價，保固與客服入口明確",
+      "台灣官方保固與客服入口明確",
       "0–15kg承重兼顧較輕螢幕，支援標準VESA75/100",
       "夾桌與穿桌厚度範圍明確，方便先核對桌面條件"
     ],

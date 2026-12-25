@@ -195,17 +195,17 @@
     "recommendation": "冷暖推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 47368,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 47368,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAF98-A900KNXR0",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome HITACHI RAS-40NTB / RAC-40NP 冷暖分離式冷氣",
+      "evidenceSnippet": "PChome DPAF98-A900KNXR0 的 HITACHI RAS-40NTB / RAC-40NP 冷暖分離式冷氣，Lowcast 共記錄 33 天，2026-11-10 的價格為期間最低 NT$47,368。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "同一組室內機和室外機，通路標示含標準安裝，追加管線等費用另計。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -447,17 +447,17 @@
     "recommendation": "冷暖推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 43180,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 43180,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAFGV-A900JSGZL",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic CS-VX40FA2 / CU-UX40FHA2 冷暖分離式冷氣",
+      "evidenceSnippet": "PChome DPAFGV-A900JSGZL 的 Panasonic CS-VX40FA2 / CU-UX40FHA2 冷暖分離式冷氣，Lowcast 共記錄 93 天，2026-11-11 的價格為期間最低 NT$43,180。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "限 VX 系列室內外機組，原頁列基本安裝內容，施工及跨區費用須另確認。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -573,17 +573,17 @@
     "recommendation": "冷暖推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 48884,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 48884,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAFCP-A900KI9JR",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic CS-VX50FA2 / CU-UX50FHA2 冷暖分離式冷氣",
+      "evidenceSnippet": "PChome DPAFCP-A900KI9JR 的 Panasonic CS-VX50FA2 / CU-UX50FHA2 冷暖分離式冷氣，Lowcast 共記錄 59 天，2026-11-10 的價格為期間最低 NT$48,884。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "限 VX 系列室內外機組，售價含標準安裝，額外施工另計。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -654,12 +654,12 @@
     "name": "Panasonic CS-VX80FA2 / CU-UX80FHA2 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 86700,
-      "converted": 86700,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 78200,
+      "converted": 78200,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-14 玉明電器 CS-VX80FA2 / CU-UX80FHA2 完整機組公開售價 86,700 元，含基本安裝與 5 公尺內銅管及控制線，其他施工另計。下單前須確認供貨。"
+      "note": "2026-12-25 玉明電器 CS-VX80FA2 / CU-UX80FHA2 室內外機組公開特價 NT$78,200，含基本安裝與 5 公尺內銅管及控制線。其他施工另計，下單前請確認服務區與安裝條件。未另扣會員券或刷卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -699,17 +699,17 @@
     "recommendation": "冷暖推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 71145,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 71145,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAFGV-A900JSH0F",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic CS-VX80FA2 / CU-UX80FHA2 冷暖分離式冷氣",
+      "evidenceSnippet": "PChome DPAFGV-A900JSH0F 的 Panasonic CS-VX80FA2 / CU-UX80FHA2 冷暖分離式冷氣，Lowcast 共記錄 90 天，2026-11-12 的價格為期間最低 NT$71,145。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "限 VX 系列室內外機組，原頁列基本安裝內容，施工及跨區費用須另確認。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2330,17 +2330,17 @@
     "recommendation": "冷專推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 16163,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 16163,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAFD1-A900KOHY2",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome GREE GKS-23CI / GKS-23CO 冷專分離式冷氣",
+      "evidenceSnippet": "PChome DPAFD1-A900KOHY2 的 GREE GKS-23CI / GKS-23CO 冷專分離式冷氣，Lowcast 共記錄 41 天，2026-11-15 的價格為期間最低 NT$16,163。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "限 23 級距室內外完整機組，含標準安裝，追加工程另計。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2454,17 +2454,17 @@
     "recommendation": "冷專推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 24437,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 24437,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAFD1-A900KOHY7",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome GREE GKS-41CI / GKS-41CO 冷專分離式冷氣",
+      "evidenceSnippet": "PChome DPAFD1-A900KOHY7 的 GREE GKS-41CI / GKS-41CO 冷專分離式冷氣，Lowcast 共記錄 43 天，2026-11-15 的價格為期間最低 NT$24,437。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "限 41 級距室內外完整機組，含標準安裝，追加工程另計。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2578,17 +2578,17 @@
     "recommendation": "冷專推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 36847,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 36847,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAFD1-A900KOHYT",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome GREE GKS-63CI / GKS-63CO 冷專分離式冷氣",
+      "evidenceSnippet": "PChome DPAFD1-A900KOHYT 的 GREE GKS-63CI / GKS-63CO 冷專分離式冷氣，Lowcast 共記錄 39 天，2026-11-15 的價格為期間最低 NT$36,847。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "限 63 級距室內外完整機組，含標準安裝，追加工程另計。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2953,17 +2953,17 @@
     "recommendation": "冷暖推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 59750,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 59750,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAFDY-A900JSGLE",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome LG LSN72DDHST / LSU72DHST 極淨 2.0 冷暖分離式冷氣",
+      "evidenceSnippet": "PChome DPAFDY-A900JSGLE 的 LG LSN72DDHST / LSU72DHST 極淨 2.0 冷暖分離式冷氣，Lowcast 共記錄 94 天，2026-12-24 的價格為期間最低 NT$59,750。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "同一組室內機和室外機，原頁列五米銅管基本安裝與舊機回收，偏遠地區另計。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3033,20 +3033,20 @@
     "name": "GENERAL ASCG022KMTC / AOCG022KMTC 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 22020,
-      "converted": 22020,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 24500,
+      "converted": 24500,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "myfone 室內機 ASCG022KMTC 與室外機 AOCG022KMTC 完整組網路價 NT$22,020，含標準安裝及舊機回收。先前 NT$18,618 的歷史紀錄不含安裝。"
+      "note": "2026-12-25 雅光電器 ASCG022KMTC / AOCG022KMTC 室內外機完整組 NT$24,500，安裝費是否包含請向通路確認。先前 NT$18,618 歷史紀錄不含安裝。"
     },
     "installation": {
-      "status": "included_basic",
-      "note": "myfone 含標準安裝與舊機回收。無電梯 2 樓起每層另收 NT$100–200，偏遠地區及外島不配送。超長配管、鑽孔、架台、配電及危險施工費用另確認。"
+      "status": "not_stated",
+      "note": "雅光電器商品主頁未明列是否含基本安裝。配管、鑽孔、架台、配電、回收及危險施工可能另計，下單前請確認配送範圍與施工報價。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAF24A900IR3AW/000001_1746523973.jpg",
-    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203693081",
-    "buyLabel": "台灣大哥大 myfone 網路門市",
+    "buyUrl": "https://www.yk01.com.tw/products/ascg022kmtc-aocg022kmtc",
+    "buyLabel": "雅光電器",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 ASCG022KMTC；室外機 AOCG022KMTC",
@@ -3061,21 +3061,21 @@
       "冷媒：R32",
       "運轉音：室內機冷房高 38／靜 20 dB(A)；室外機冷房 45 dB(A)",
       "智慧功能：家用 App 控制器為選購品",
-      "安裝／配管：液管 φ6.35 mm／氣管 φ9.52 mm；最大配管 20 m；myfone 含標準安裝與舊機回收。無電梯 2 樓起每層另收 NT$100–200，偏遠地區及外島不配送。超長配管、鑽孔、架台、配電及危險施工費用另確認。"
+      "安裝／配管：液管 φ6.35 mm／氣管 φ9.52 mm；最大配管 20 m；雅光電器商品主頁未明列是否含基本安裝。配管、鑽孔、架台、配電、回收及危險施工可能另計，下單前請確認配送範圍與施工報價。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 4 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "一對一變頻冷暖分離式室內外機組，原廠適用上限 4 坪，雅光電器標示 2 至 3 坪。安裝範圍和追加費用需另確認。",
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.23、能源效率第 1 級",
       "尺寸：室內機 寬 83.4 x 深 22.2 x 高 27 cm；室外機 寬 66.3 x 深 29 x 高 54.1 cm；重量：室內機 10 kg；室外機 23 kg"
     ],
     "cons": [
-      "標準安裝以外的配管與特殊施工可能另收費",
+      "基本安裝是否包含待確認，配管與特殊施工可能另收費",
       "西曬、頂樓、挑高或開放空間不可只按坪數上限選機",
       "官方無響室噪音值與實際環境仍會不同"
     ],
     "bestFor": "小房間或書房，且能先確認 220V 專用迴路、排水、室外機位置與配管路徑的台灣住宅",
-    "recommendation": "冷暖推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
+    "recommendation": "小空間冷暖機組，購前請先由合格空調技師依熱負載場勘並確認含安裝的完整費用。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
@@ -3130,14 +3130,14 @@
     },
     "score": 88,
     "voltage": "單相 220V／60Hz 台灣住宅規格；安裝前須確認專用迴路、線徑、接地與無熔絲開關",
-    "warranty": "myfone 標示保固期限依台灣原廠公告，購買前請向原廠確認本組機型適用的保固年限與登錄條件。",
+    "warranty": "雅光電器台灣通路，購前請向通路與原廠確認本組適用的保固年限與登錄條件。",
     "tags": [
       "一對一分離式變頻冷暖",
       "4坪內",
       "small",
       "R32",
       "一級能效",
-      "含基本安裝",
+      "安裝範圍未明",
       "日系品牌"
     ]
   },
@@ -3159,20 +3159,20 @@
     "name": "GENERAL ASCG050KMTC / AOCG050KMTC 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 52475,
-      "converted": 52475,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 32651,
+      "converted": 32651,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-25 PChome 24h 購物 NT$32,651。室內外機完整一對一冷暖組合，含標準安裝，單件 92 折至 2027-01-04。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
-      "status": "excluded",
-      "note": "PChome 公開完整組價含運送、拆箱定位與舊機回收，未含基本安裝；銅管、鑽孔、室外機架、配電與危險施工須另行估價。"
+      "status": "included_basic",
+      "note": "PChome 標準安裝與舊機回收已包含。延長銅管、鑽孔、室外機架、配電、樓層搬運與特殊施工可能加價，偏遠地區及外島不送。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAF24A900IR3M5/000001_1746525491.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPAF24-A900IR3M5",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAFDI-A900KQ1B7",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 ASCG050KMTC；室外機 AOCG050KMTC",
@@ -3187,7 +3187,7 @@
       "冷媒：R32",
       "運轉音：室內機冷房高 50／靜 34 dB(A)；室外機冷房 53 dB(A)",
       "智慧功能：家用 App 控制器為選購品",
-      "安裝／配管：液管 φ6.35 mm／氣管 φ12.7 mm；最大配管 30 m；PChome 公開完整組價含運送、拆箱定位與舊機回收，未含基本安裝；銅管、鑽孔、室外機架、配電與危險施工須另行估價。"
+      "安裝／配管：液管 φ6.35 mm／氣管 φ12.7 mm；最大配管 30 m；PChome 標準安裝與舊機回收已包含。延長銅管、鑽孔、室外機架、配電、樓層搬運與特殊施工可能加價，偏遠地區及外島不送。"
     ],
     "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 8 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
     "pros": [
@@ -3196,7 +3196,7 @@
       "尺寸：室內機 寬 83.4 x 深 23.9 x 高 27 cm；室外機 寬 79.9 x 深 29 x 高 63.2 cm；重量：室內機 11 kg；室外機 38 kg"
     ],
     "cons": [
-      "公開價未包含基本安裝",
+      "通路標題寫 8 坪，規格欄寫 7 坪內，應依現場熱負載選機",
       "西曬、頂樓、挑高或開放空間不可只按坪數上限選機",
       "官方無響室噪音值與實際環境仍會不同"
     ],
@@ -3256,7 +3256,7 @@
     },
     "score": 88,
     "voltage": "單相 220V／60Hz 台灣住宅規格；安裝前須確認專用迴路、線徑、接地與無熔絲開關",
-    "warranty": "GENERAL 台灣公司貨；PChome 標示全機保固 10 年，實際年限與零件範圍依原廠保證書",
+    "warranty": "GENERAL 台灣一對一冷暖組，PChome 此刊登列原廠保固 1 年，延長保固及各零件年限依保證書。",
     "tags": [
       "一對一分離式變頻冷暖",
       "8坪內",

@@ -498,11 +498,11 @@
     "name": "滾筒全自動洗拖烘掃地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 16888,
-      "converted": 16888,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 18999,
+      "converted": 18999,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同Qrevo Curv 2 Flow公開價NT$16,888，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-25 PChome 同Qrevo Curv 2 Flow公開價NT$18,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JA04J/000001_1783562731.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
@@ -513,7 +513,7 @@
       "自動洗烘",
       "全能基站"
     ],
-    "description": "Roborock Qrevo Curv 2 Flow 是次旗艦級掃拖機器人，這筆以 2026-07-11 台灣通路可查售價與規格整理。",
+    "description": "Roborock Qrevo Curv 2 Flow 採滾筒拖地，搭配可自動清洗及烘乾的基站。請預留基站與水箱取放空間。",
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -598,8 +598,8 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-25 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JRDAS/000001_1771917633.jpg",
@@ -1380,10 +1380,10 @@
     "name": "滾筒洗地旗艦掃拖機器人",
     "price": {
       "currency": "EUR",
-      "amount": 949,
-      "converted": 33540,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-24 匯率換算",
-      "note": "2026-12-13 德國官網已選黑色標準基站套裝，公開價 949 歐元，可加入購物車。未選配件組合。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "amount": 899,
+      "converted": 31785,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
+      "note": "2026-12-25 Narwal 德國官網 Flow 2 黑色標準基站套裝 EUR 899。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
     "image": "https://de.narwal.com/cdn/shop/files/narwal-flow-2-saugroboter-mit-selbstreinigung-9224922_1200x1200.png?v=1781597108",
@@ -1426,7 +1426,7 @@
       "sourceKind": "not_found",
       "confidence": "not_found",
       "checkedAt": "2026-08-28",
-      "note": "已查 Narwal 德國官方 exact-model 標準套裝、BigGo、FindPrice 與 LBJ；官方頁可重現本輪 €1,099 標價，但所有變體目前售罄，且未取得帶日期的可信新品歷史低點，未以現價推定史低。原 Boulanger 頁現已改由第三方 techzedeal 販售且價格 €1,299.99，故不再作現價來源。"
+      "note": "先前查核 Narwal 德國官網、BigGo、FindPrice 與 LBJ，未取得黑色標準套裝可驗證且有日期的歷史低點。未採第三方賣家或其他基站組合報價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1479,8 +1479,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18260,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 18223,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-25 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
@@ -1676,13 +1676,13 @@
       "currency": "TWD",
       "amount": 12999,
       "converted": 12999,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營，Roomba Plus 505 Combo 單件公開價 NT$12,999。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900ITF7U/000001_1782802931.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12225717",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyLabel": "Yahoo 購物中心（自營）（原刊登已停售）",
     "specs": [
       "熱旋風",
       "延邊避障",
@@ -2545,15 +2545,15 @@
     "name": "R5 變頻濕拖掃地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 6990,
-      "converted": 6990,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 全國電子同款貨號 2143844 僅提供到貨通知。保留先前參考價，請向通路確認實際供貨及售價。",
+      "amount": 9411,
+      "converted": 9411,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 Yahoo 購物中心 NT$9,411。領侁電器同款白色 LG R5-PROPLUS1，公司貨保固一年。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM2ZA900IUC1E/000001_1768835646.jpg",
-    "buyUrl": "https://www.elifemall.com.tw/product/2143844",
-    "buyLabel": "全國電子（到貨通知）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0214265457626",
+    "buyLabel": "Yahoo 購物中心",
     "specs": [
       "乾吸濕拖同步進行",
       "360° LiDAR 雷射導航",
@@ -2644,8 +2644,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18204,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 18167,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-25 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2779,17 +2779,17 @@
     ],
     "releaseDate": "2026-03-12",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 17900,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-16",
-      "note": "已查 Dyson 台灣官網、LBJ、FindPrice 與可信新品通路；目前僅能確認台灣官方現價 NT$24,900，未找到同型號、同規格且排除會員／信用卡／點數優惠的可公開重現歷史價格曲線，因此不以現價推定史低。"
+      "converted": 17900,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBL2X-A900JUBGO",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Dyson Spot+Scrub Ai RB05 黑色掃拖機器人",
+      "evidenceSnippet": "PChome DMBL2X-A900JUBGO 的 Dyson Spot+Scrub Ai RB05 黑色掃拖機器人，Lowcast 共記錄 97 天，2026-12-14 的價格為期間最低 NT$17,900。同日 Dyson 台灣商城也有黑色 217994-01 單機，售價 NT$17,900，可下單。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "限台灣 RB05 黑色單機，排除單售邊刷、滾筒與額外配件組。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認PChome 低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2842,8 +2842,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13239,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-24 匯率換算",
+      "converted": 13212,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-25 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
@@ -3824,17 +3824,17 @@
     "recommendation": "活水滾筒均衡推薦：相較同系列 Pro 保留主要清潔與越障能力，以較低價格提供清楚的功能分層。",
     "releaseDate": "2026",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 12699,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-28",
-      "note": "已查 PChome、Momo 小米官方旗艦店、LBJ 與 FindPrice 的 exact-model PV32GL；PChome 與 Momo 的 NT$15,999 只能證明本輪現價，LBJ 結果為相容耗材而非主機，未找到具日期且可重現的可信新品歷史價格曲線，故不以現價推定史低。"
+      "converted": 12699,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBL53-A900KAFM1",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Xiaomi 掃拖機器人 6 PV32GL",
+      "evidenceSnippet": "PChome DMBL53-A900KAFM1 的 Xiaomi 掃拖機器人 6 PV32GL，Lowcast 共記錄 91 天，2026-11-11 的價格為期間最低 NT$12,699。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "依小米台灣產品規格核對標準版名稱，採 9 公分機身、80°C 熱洗的完整組，不採 Pro 與 Max 版本。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3916,17 +3916,17 @@
     "recommendation": "污漬辨識進階推薦：用約兩萬元補上主動複拖、鏡頭與升降雷達，和標準版及 6 Max 形成清楚的三級比較。",
     "releaseDate": "2026",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 17019,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-28",
-      "note": "已查 PChome、Momo、小米蝦皮官方旗艦店、LBJ 與 FindPrice 的 exact-model PV21GL；NT$19,949／20,999 均只證明本輪現價，LBJ 結果為相容耗材而非主機，未找到具日期且可重現的可信新品歷史價格曲線，故不以現價推定史低。"
+      "converted": 17019,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBL53-A900KAFL2",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Xiaomi 掃拖機器人 6 Pro PV21GL",
+      "evidenceSnippet": "PChome DMBL53-A900KAFL2 的 Xiaomi 掃拖機器人 6 Pro PV21GL，Lowcast 共記錄 93 天，2026-11-11 的價格為期間最低 NT$17,019。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-25",
+      "note": "依小米台灣產品規格核對 Pro 版名稱，採主動複拖、85°C 熱洗的完整組，不採標準版與 Max 版。只採追蹤期間公開價，未另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -5603,6 +5603,256 @@
         "targetHost": "reddit.com",
         "query": "site:reddit.com \"DEEBOT T90S PRO\" (problem OR issue OR defect OR failure)",
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DEEBOT%20T90S%20PRO%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "robot-dreame-x60-ultra-extreme",
+  "brand": "Dreame",
+  "category": "robot",
+  "model": "X60 Ultra Extreme",
+  "name": "雙關節外擴掃拖機器人（光澤黑水箱版）",
+  "rank": 58,
+  "score": 92,
+  "budget": "premium",
+  "specs": [
+    "主機 RLX89DE，原廠標示最高吸力 42,000 Pa，雙滾刷、雙關節外擴拖布及外擴邊刷",
+    "雙鏡頭避障、藍光髒污偵測、升降式雷射導航，支援 2.4 GHz Wi-Fi",
+    "主機直徑 35 cm，雷達降下高 8.9 cm、升起高 11.1 cm，重量未標示",
+    "基座 RCXE0907 寬 39 × 深 45.3 × 高 49.9 cm，清水箱 4.2 L、污水箱 3 L、集塵袋 3.2 L，重量未標示",
+    "6,400 mAh 電池，充電約 3 小時，回座可集塵、熱水洗布和烘乾"
+  ],
+  "description": "與 X60 Track 的履帶式拖布不同，這款以可伸出的雙關節圓形拖布清理櫃腳和窄縫。雷達能縮回機身，讓機器進到較低的家具下方。",
+  "pros": [
+    "邊刷與拖布可分別伸出，方便清理牆邊及櫃底",
+    "基座能自動清空集塵盒、補水及清洗拖布"
+  ],
+  "cons": [
+    "基座從上方取水箱，裝進櫃內需額外留高",
+    "官方文案分別列出 16 和 18 公分的外擴距離，不能據此保證能清到特定櫃底深度"
+  ],
+  "bestFor": "家具底部低、沿牆有凹槽，且家中有多段門檻的家庭。",
+  "recommendation": "先量家具底部淨高及門檻的高度與間距。原廠的 5＋5 公分指分段越障，單道 10 公分門檻不能照此估算。",
+  "tags": [
+    "雙關節拖布",
+    "升降雷達",
+    "分段越障",
+    "水箱版"
+  ],
+  "voltage": "台灣基座 110V／50–60Hz，集塵 650W、熱水清洗 640W，主機 14.4V／75W。",
+  "warranty": "台灣說明書列發票日起 12 個月保固。Dreame Care 適用資格依活動及購買紀錄，電池為一年，耗材與配件另計。",
+  "installation": {
+    "status": "not_stated",
+    "note": "水箱版需在基座兩側各留超過 5 cm、前方超過 1 m，上方至少 30 cm。自動上下水裝置另購，施工條件和費用另詢。"
+  },
+  "releaseDate": "找不到",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 29911,
+    "converted": 29911,
+    "basis": "retailer_current",
+    "confidence": "2026-12-25 核對台灣官方商品頁、公開售價與可購狀態",
+    "note": "台灣官網光澤黑單機含水箱式基座，另購踢腳板配件、上下水裝置與施工費不計入。加購區的手持吸塵器另有交期。"
+  },
+  "image": "https://shoplineimg.com/61dbf2e6069266001658ea21/6a717e39379933ec0b0082ff/800x.webp?source_format=jpg",
+  "buyUrl": "https://www.dreametech.com.tw/products/x60-ultra-extreme",
+  "buyLabel": "追覓台灣官方商城",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-25",
+    "note": "PChome 同款價格紀錄出現較低金額，但無法對應日期與顏色，原頁也標示預購。另有 momo 檔期價，暫無可確認的同版最低價。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-25",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com Dreame \"X60 Ultra Extreme\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22X60%20Ultra%20Extreme%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"X60 Ultra Extreme\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22X60%20Ultra%20Extreme%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"X60 Ultra Extreme\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22X60%20Ultra%20Extreme%22"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"X60 Ultra Extreme\" Dreame problem",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22X60%20Ultra%20Extreme%22%20Dreame%20problem"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"X60 Ultra Extreme\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22X60%20Ultra%20Extreme%22"
+      }
+    ]
+  }
+},
+{
+  "id": "robot-dreame-aqua-10-roller",
+  "brand": "Dreame",
+  "category": "robot",
+  "model": "Aqua 10 Roller",
+  "name": "滾筒式活水掃拖機器人（水箱版）",
+  "rank": 59,
+  "score": 87,
+  "budget": "mid",
+  "specs": [
+    "主機 RLH21LE，原廠標示最高吸力 30,000 Pa，27 cm 滾筒邊拖邊刮除髒水",
+    "主機 35 × 35 × 12 cm，清水箱 100 mL、污水箱 140 mL，重量未標示",
+    "基座 RCHE0433 寬 42 × 深 44 × 高 50 cm，清水箱 4 L、污水箱 3.5 L、集塵袋 3.2 L，重量未標示",
+    "動態雷射導航、雙線雷射感測、可外擴邊刷，基座可自動集塵及洗烘滾筒",
+    "5,200 mAh 電池，充電約 3.5 小時"
+  ],
+  "description": "拖地時，機身持續向滾筒供應清水並分開收集污水。和同牌的履帶款相比，這款提供兩萬元以內的滾筒選擇，適合經常清理餐桌附近的硬地板。",
+  "pros": [
+    "清水和污水分開儲存，拖地時同步清潔滾筒",
+    "回座自動集塵與烘乾，可減少手洗拖布次數"
+  ],
+  "cons": [
+    "主機高 12 cm，較低的床底可能進不去",
+    "每次使用後仍要清理污水箱，另需定期維護滾筒和濾網"
+  ],
+  "bestFor": "家裡以磁磚等硬地板為主，想用活水滾筒清理常見污漬的家庭。",
+  "recommendation": "先確認床底、基座開蓋與清理水箱的空間。原廠標示的 100°C 是基座清洗滾筒的溫度，地板清潔時不會直接使用沸水。",
+  "tags": [
+    "活水滾筒",
+    "清污分流",
+    "自動洗烘",
+    "水箱版"
+  ],
+  "voltage": "台灣基座 110V／50–60Hz，集塵 650W、熱水清洗 390W，主機 14.4V／75W。",
+  "warranty": "台灣原廠基本保固 12 個月，官網目前列出延長至 24 個月的限時優惠。適用期間及耗材排除範圍依購買憑證及原廠條款。",
+  "installation": {
+    "status": "not_stated",
+    "note": "水箱版放置在平整耐水地面，基座上方預留至少 30 cm 取放水箱。自動加注清潔液模組需另購，施工與安裝費用另詢。"
+  },
+  "releaseDate": "找不到",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 16911,
+    "converted": 16911,
+    "basis": "retailer_current",
+    "confidence": "2026-12-25 核對台灣官方商品頁、公開售價與可購狀態",
+    "note": "台灣官網一般版含水箱式基座，未含上下水套組或加購品。通路另有 Pro 版，下單前請核對完整機號。"
+  },
+  "image": "https://img.shoplineapp.com/media/image_clips/698c46d88656d6860c7221d1/original.jpg?1770800855=&owner_id=61dbf2e6069266001658ea21",
+  "buyUrl": "https://www.dreametech.com.tw/products/aqua-10-roller",
+  "buyLabel": "追覓台灣官方商城",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-25",
+    "note": "PChome 同一商品編號在名稱與別名分別列一般版和 Pro 版，無法將其歷史紀錄歸給一般版。momo 過往價格又高於官網現價，保留未確認。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-25",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com Dreame \"Aqua 10 Roller\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22Aqua%2010%20Roller%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Dreame\" \"Aqua 10 Roller\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Dreame%22%20%22Aqua%2010%20Roller%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Aqua 10 Roller\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Aqua%2010%20Roller%22"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Aqua 10 Roller\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Aqua%2010%20Roller%22"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Dreame Aqua 10 Roller\" -pro (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Dreame%20Aqua%2010%20Roller%22%20-pro%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"Aqua 10 Roller\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%22Aqua%2010%20Roller%22%20site%3Amobile01.com"
       }
     ]
   }

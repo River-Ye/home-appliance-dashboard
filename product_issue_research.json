@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-24T00:00:00+08:00",
-    "total": 1342,
+    "checkedAt": "2026-12-25T00:00:00+08:00",
+    "total": 1350,
     "commonIssueProducts": 56,
-    "noCommonIssueProducts": 1286,
+    "noCommonIssueProducts": 1294,
     "pendingManualReview": 0,
     "commonIssues": 57,
     "searchUnavailable": 608,
@@ -74,9 +74,10 @@
       "2026-12-21 僅新增 HITACHI RD-340VJ、HITACHI RD-460VJ、Honeywell HN16LN、ASUS PG32UCDM3、Ecovacs DEEBOT T90S PRO 的獨立逐型號研究；既有1326筆證據、決策與實際查核日期原樣保留，保留原有398筆逐人回報，新增7筆 PG32UCDM3 海外到貨損傷的一手紀錄。",
       "2026-12-22 僅新增 TP-Link Archer BE225、TP-Link Archer GE230、Panasonic NA-V150TT 的獨立逐型號研究；同步 KBKCK3UH6 名稱與選項標示，保留舊查核的原始摘錄、決策與日期，405筆逐人回報不新增、不改寫。",
       "2026-12-23 僅新增 Mitsubishi Electric MJ-EV220KX-TW、Philips AC2220/80、Panasonic F-P75MH、LG 45GX950A-B 的獨立逐型號研究。既有 1334 筆證據、決策與實際查核日期原樣保留，405 筆逐人回報不新增、不改寫。",
-      "2026-12-24 移除 2 筆經原廠確認停產的 Linksys 商品，補入 Dyson BP10、Dyson MP01、CHIMEI RH-18F5WM、Electrolux EFP81835S、Electrolux EFW81713、Linksys LN1601-AH 的獨立逐型號研究。其餘 1336 筆證據、決策與實際查核日期原樣保留，405 筆逐人回報不新增、不改寫。"
+      "2026-12-24 移除 2 筆經原廠確認停產的 Linksys 商品，補入 Dyson BP10、Dyson MP01、CHIMEI RH-18F5WM、Electrolux EFP81835S、Electrolux EFW81713、Linksys LN1601-AH 的獨立逐型號研究。其餘 1336 筆證據、決策與實際查核日期原樣保留，405 筆逐人回報不新增、不改寫。",
+      "2026-12-25 新增 CHIMEI RH-06G0RM、CHIMEI RH-12G5UM、LG AS601LSG0、LG AS101LSG0、SHARP FP-S70T-W、Dreame X60 Ultra Extreme、Dreame Aqua 10 Roller、Dreame V50 Pro 的逐型號研究。既有 1342 筆覆核及日期保留，405 筆逐人證據未變動。"
     ],
-    "researchedThisRun": 6
+    "researchedThisRun": 8
   },
   "results": [
     {
@@ -262880,6 +262881,3508 @@
             "targetHost": "dcard.tw",
             "query": "site:dcard.tw \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
             "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dh-chimei-rh-06g0rm",
+      "category": "dehumidifier",
+      "brand": "CHIMEI",
+      "model": "RH-06G0RM",
+      "name": "Nu Cozy 小乾靜 6 公升除濕機",
+      "identity": {
+        "canonicalModel": "RH-06G0RM",
+        "lookupLabel": "CHIMEI RH-06G0RM",
+        "aliases": [
+          "CHIMEI RH-06G0RM",
+          "Nu Cozy 小乾靜 6 公升除濕機"
+        ],
+        "evidenceUrl": "https://www.chimei.com.tw/dehumidifier/dehumidifier/rh-06g0rm"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:46.621Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:46.884Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:47.017Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RH-06G0RM\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-06G0RM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:47.172Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.ptt.cc/bbs/E-appliance/M.1742732072.A.120.html"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.ptt.cc/bbs/E-appliance/M.1742732072.A.120.html",
+              "title": "[問題] 象印烘被機VS.奇美除濕機",
+              "snippet": "在房間乾衣的採購比較中列出奇美六公升款。"
+            }
+          ],
+          "inspectedAt": "2026-12-24T23:37:54.336Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RH-06G0RM\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-06G0RM%22",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://m.mobile01.com/topicdetail.php?f=168&t=7320211"
+          ],
+          "candidates": [
+            {
+              "url": "https://m.mobile01.com/topicdetail.php?f=168&t=7320211",
+              "title": "浴室用的小型除濕機推薦",
+              "snippet": "回覆連到奇美 RH-06G0RM，提及接排水管的便利性。"
+            }
+          ],
+          "inspectedAt": "2026-12-24T23:37:54.336Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:37:56.246Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RH-06G0RM\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-06G0RM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:37:56.658Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=168&t=7320211",
+          "title": "浴室用的小型除濕機推薦",
+          "locator": "2 樓，文章 93784654",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "ab8071919"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "回覆連到奇美 RH-06G0RM，提及接排水管的便利性。",
+          "specificReason": "作者明說沒用過這款，個人運轉經驗來自 LG。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "作者明說沒用過這款，個人運轉經驗來自 LG。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1742732072.A.120.html",
+          "title": "[問題] 象印烘被機VS.奇美除濕機",
+          "locator": "E-appliance 主文型號二及需求段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "jurry126"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "在房間乾衣的採購比較中列出奇美六公升款。",
+          "specificReason": "描述的問題是房間晾衣不易乾，未提購入奇美後發生故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "描述的問題是房間晾衣不易乾，未提購入奇美後發生故障。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "dh-chimei-rh-06g0rm",
+        "category": "dehumidifier",
+        "brand": "CHIMEI",
+        "model": "RH-06G0RM",
+        "name": "Nu Cozy 小乾靜 6 公升除濕機",
+        "status": "completed",
+        "reviewedAt": "2026-12-25",
+        "reviewBatch": "dehumidifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "RH-06G0RM 的原始討論已逐篇核對。兩篇分別是選購提問與未使用過機器的建議，均無本人故障回報。",
+        "reviewerNote": "針對 RH-06G0RM，比對 PTT、Mobile01 的主文、回覆和型號連結，另查 Dcard、Reddit。未找到六名獨立使用者反映同一故障。",
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://m.mobile01.com/topicdetail.php?f=168&t=7320211",
+            "title": "浴室用的小型除濕機推薦",
+            "locator": "2 樓，文章 93784654",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "ab8071919"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "回覆連到奇美 RH-06G0RM，提及接排水管的便利性。",
+            "specificReason": "作者明說沒用過這款，個人運轉經驗來自 LG。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1742732072.A.120.html",
+            "title": "[問題] 象印烘被機VS.奇美除濕機",
+            "locator": "E-appliance 主文型號二及需求段落",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "jurry126"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "在房間乾衣的採購比較中列出奇美六公升款。",
+            "specificReason": "描述的問題是房間晾衣不易乾，未提購入奇美後發生故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-06G0RM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-06G0RM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-06G0RM\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-06G0RM%22"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-06G0RM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-06G0RM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://m.mobile01.com/topicdetail.php?f=168&t=7320211",
+            "title": "浴室用的小型除濕機推薦"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1742732072.A.120.html",
+            "title": "[問題] 象印烘被機VS.奇美除濕機"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-25",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-06G0RM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-06G0RM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-06G0RM\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-06G0RM%22"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-06G0RM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-06G0RM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-06G0RM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-06G0RM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dh-chimei-rh-12g5um",
+      "category": "dehumidifier",
+      "brand": "CHIMEI",
+      "model": "RH-12G5UM",
+      "name": "Nu Cozy 大乾靜 12 公升除濕機",
+      "identity": {
+        "canonicalModel": "RH-12G5UM",
+        "lookupLabel": "CHIMEI RH-12G5UM",
+        "aliases": [
+          "CHIMEI RH-12G5UM",
+          "Nu Cozy 大乾靜 12 公升除濕機"
+        ],
+        "evidenceUrl": "https://www.chimei.com.tw/dehumidifier/dehumidifier/rh-12g5um"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:37:44.917Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:37:45.208Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:37:45.331Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RH-12G5UM\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-12G5UM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:37:45.452Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RH-12G5UM\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-12G5UM%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:37:57.850Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.ptt.cc/bbs/E-appliance/M.1770320437.A.4A5.html"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.ptt.cc/bbs/E-appliance/M.1770320437.A.4A5.html",
+              "title": "[挑選] 水箱好洗的除濕機",
+              "snippet": "使用者依水箱結構考慮 RH-12G5UM，想了解實際噪音。"
+            }
+          ],
+          "inspectedAt": "2026-12-24T23:37:58.368Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:37:59.693Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RH-12G5UM\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-12G5UM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:00.192Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1770320437.A.4A5.html",
+          "title": "[挑選] 水箱好洗的除濕機",
+          "locator": "E-appliance 主文商品三",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "fawn0089"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "使用者依水箱結構考慮 RH-12G5UM，想了解實際噪音。",
+          "specificReason": "共振來自既有日立機器，沒有使用奇美後的噪音回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "共振來自既有日立機器，沒有使用奇美後的噪音回報。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "dh-chimei-rh-12g5um",
+        "category": "dehumidifier",
+        "brand": "CHIMEI",
+        "model": "RH-12G5UM",
+        "name": "Nu Cozy 大乾靜 12 公升除濕機",
+        "status": "completed",
+        "reviewedAt": "2026-12-25",
+        "reviewBatch": "dehumidifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "RH-12G5UM 的原始討論已逐篇核對。水箱設計的討論屬採購比較，原文中的共振機型為日立。",
+        "reviewerNote": "針對 RH-12G5UM，逐段區別既有機器和待購型號，PTT 作者尚在選購，另三站也無可併計的具名回報。",
+        "candidateReviews": [
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1770320437.A.4A5.html",
+            "title": "[挑選] 水箱好洗的除濕機",
+            "locator": "E-appliance 主文商品三",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "fawn0089"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "使用者依水箱結構考慮 RH-12G5UM，想了解實際噪音。",
+            "specificReason": "共振來自既有日立機器，沒有使用奇美後的噪音回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-12G5UM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-12G5UM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-12G5UM\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-12G5UM%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-12G5UM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-12G5UM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1770320437.A.4A5.html",
+            "title": "[挑選] 水箱好洗的除濕機"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-25",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-12G5UM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22RH-12G5UM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"RH-12G5UM\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RH-12G5UM%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"RH-12G5UM\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RH-12G5UM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"RH-12G5UM\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-12G5UM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "purifier-lg-as601lsg0",
+      "category": "purifier",
+      "brand": "LG",
+      "model": "AS601LSG0",
+      "name": "PuriCare WallFit 邊淨機（象牙白，單風扇）",
+      "identity": {
+        "canonicalModel": "AS601LSG0",
+        "lookupLabel": "LG AS601LSG0",
+        "aliases": [
+          "LG AS601LSG0",
+          "PuriCare WallFit 邊淨機（象牙白，單風扇）"
+        ],
+        "evidenceUrl": "https://www.lg.com/tw/air-care/air-purifiers/as601lsg0/"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:50.170Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:50.307Z",
+          "rawResultCount": 7,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:50.542Z",
+          "rawResultCount": 7,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"AS601LSG0\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS601LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:50.692Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"AS601LSG0\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AS601LSG0%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:05.618Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:05.898Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:07.646Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"AS601LSG0\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AS601LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:08.166Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [],
+      "reports": [],
+      "manualReview": {
+        "id": "purifier-lg-as601lsg0",
+        "category": "purifier",
+        "brand": "LG",
+        "model": "AS601LSG0",
+        "name": "PuriCare WallFit 邊淨機（象牙白，單風扇）",
+        "status": "completed",
+        "reviewedAt": "2026-12-25",
+        "reviewBatch": "purifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate",
+        "candidateDisposition": "逐站核對 AS601LSG0，未找到明確寫出這款單風扇機型的原始負評。",
+        "reviewerNote": "針對 AS601LSG0，排除同為 AS601 開頭的 AeroBooster 和 WallFit 雙風扇版本，未見達門檻的回報。",
+        "candidateReviews": [],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AS601LSG0\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS601LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AS601LSG0\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AS601LSG0%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AS601LSG0\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AS601LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": []
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-25",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AS601LSG0\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS601LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AS601LSG0\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AS601LSG0%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AS601LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AS601LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AS601LSG0\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AS601LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "purifier-lg-as101lsg0",
+      "category": "purifier",
+      "brand": "LG",
+      "model": "AS101LSG0",
+      "name": "PuriCare WallFit 邊淨機（象牙白，雙風扇）",
+      "identity": {
+        "canonicalModel": "AS101LSG0",
+        "lookupLabel": "LG AS101LSG0",
+        "aliases": [
+          "LG AS101LSG0",
+          "PuriCare WallFit 邊淨機（象牙白，雙風扇）"
+        ],
+        "evidenceUrl": "https://www.lg.com/tw/air-care/air-purifiers/as101lsg0/"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:52.366Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:52.490Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:52.597Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"AS101LSG0\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS101LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:36:52.729Z",
+          "rawResultCount": 7,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"AS101LSG0\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AS101LSG0%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:01.585Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:01.827Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:03.665Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"AS101LSG0\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AS101LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:03.965Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [],
+      "reports": [],
+      "manualReview": {
+        "id": "purifier-lg-as101lsg0",
+        "category": "purifier",
+        "brand": "LG",
+        "model": "AS101LSG0",
+        "name": "PuriCare WallFit 邊淨機（象牙白，雙風扇）",
+        "status": "completed",
+        "reviewedAt": "2026-12-25",
+        "reviewBatch": "purifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate",
+        "candidateDisposition": "查核雙風扇 AS101LSG0 的四站搜尋結果，未發現可回到原文的同型號使用回報。",
+        "reviewerNote": "僅採 AS101LSG0 整機，沒有將單風扇版、募資留言總數或濾材評分併入。",
+        "candidateReviews": [],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AS101LSG0\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS101LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AS101LSG0\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AS101LSG0%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AS101LSG0\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AS101LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": []
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-25",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AS101LSG0\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS101LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"AS101LSG0\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AS101LSG0%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"AS101LSG0\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AS101LSG0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"AS101LSG0\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AS101LSG0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "purifier-sharp-fp-s70t-w",
+      "category": "purifier",
+      "brand": "SHARP",
+      "model": "FP-S70T-W",
+      "name": "Purefit middle 清淨方雙向速淨空氣美學機（奶油白）",
+      "identity": {
+        "canonicalModel": "FP-S70T-W",
+        "lookupLabel": "SHARP FP-S70T-W",
+        "aliases": [
+          "SHARP FP-S70T-W",
+          "Purefit middle 清淨方雙向速淨空氣美學機（奶油白）"
+        ],
+        "evidenceUrl": "https://tw.sharp/products/fp-s70t?v=1924"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:15.994Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:16.630Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:16.765Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"FP-S70T-W\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FP-S70T-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:16.897Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 回傳項目未同時命中指定網域與完整型號，另以獨立分站搜尋查核。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"FP-S70T-W\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22FP-S70T-W%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:09.891Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:10.411Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:11.751Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"FP-S70T-W\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22FP-S70T-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:38:13.264Z",
+          "note": "依完整型號分站比對，附相同查詢的 Google 重查入口。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [],
+      "reports": [],
+      "manualReview": {
+        "id": "purifier-sharp-fp-s70t-w",
+        "category": "purifier",
+        "brand": "SHARP",
+        "model": "FP-S70T-W",
+        "name": "Purefit middle 清淨方雙向速淨空氣美學機（奶油白）",
+        "status": "completed",
+        "reviewedAt": "2026-12-25",
+        "reviewBatch": "purifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate",
+        "candidateDisposition": "以 FP-S70T-W 搜尋 Mobile01、PTT、Dcard 及 Reddit，沒有可核對的同款原始回報。",
+        "reviewerNote": "針對 FP-S70T-W，限奶油白 W 版，未將摩卡棕 H 版、FP-S72T 的寵物模式或共用濾網評價算入。",
+        "candidateReviews": [],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"FP-S70T-W\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FP-S70T-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"FP-S70T-W\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22FP-S70T-W%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"FP-S70T-W\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22FP-S70T-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ],
+        "representativeSources": []
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-25",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"FP-S70T-W\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FP-S70T-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"FP-S70T-W\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22FP-S70T-W%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"FP-S70T-W\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22FP-S70T-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"FP-S70T-W\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22FP-S70T-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "robot-dreame-x60-ultra-extreme",
+      "brand": "Dreame",
+      "category": "robot",
+      "model": "X60 Ultra Extreme",
+      "name": "雙關節外擴掃拖機器人（光澤黑水箱版）",
+      "identity": {
+        "canonicalModel": "X60 Ultra Extreme",
+        "lookupLabel": "Dreame X60 Ultra Extreme",
+        "aliases": [
+          "Dreame X60 Ultra Extreme",
+          "追覓 X60 Ultra Extreme 仿生雙關節外擴AI掃拖旗艦機",
+          "RLX89DE",
+          "RCXE0907"
+        ],
+        "evidenceUrl": "https://www.dreametech.com.tw/products/x60-ultra-extreme"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:52.259Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:52.489Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:52.721Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com Dreame \"X60 Ultra Extreme\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22X60%20Ultra%20Extreme%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:52.860Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"X60 Ultra Extreme\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22X60%20Ultra%20Extreme%22",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=728&p=2&t=7282196"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=728&p=2&t=7282196",
+              "title": "MOVA V70 Ultra Complete X 旗艦掃拖機器人正式登台｜雙機械臂搭配 42,000Pa 吸力，挑戰掃拖機器人新標竿 (第2頁) - Mobile01",
+              "snippet": "詢問 MOVA V70 Ultra Complete X 與 X60 Ultra Extreme 的差異。"
+            }
+          ],
+          "inspectedAt": "2026-12-24T23:37:38.880Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"X60 Ultra Extreme\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22X60%20Ultra%20Extreme%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:37:38.054Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"X60 Ultra Extreme\" Dreame problem",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22X60%20Ultra%20Extreme%22%20Dreame%20problem",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 5,
+          "candidateUrls": [
+            "https://www.reddit.com/r/RobotVacuums/comments/1xdjgh1/dreame_x60_ultra_extreme_two_units_became/",
+            "https://www.reddit.com/r/Dreame_Tech/comments/1xdjdkp/dreame_x60_ultra_extreme_two_units_became/",
+            "https://www.reddit.com/r/Dreame_Tech/comments/1xl8ku4/dreame_x60_variant_dustbins/",
+            "https://www.reddit.com/r/RobotVacuums/comments/1y13elr/pulled_the_trigger_on_the_dreame_x60_did_i_make/",
+            "https://www.reddit.com/r/RobotVacuums/comments/1uqd5fc"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.reddit.com/r/RobotVacuums/comments/1xdjgh1/dreame_x60_ultra_extreme_two_units_became/",
+              "title": "Dreame X60 Ultra Extreme — two units became unresponsive while docked",
+              "snippet": "新加坡買家表示第一次掃拖完回座後離線，替換機也在充電後無反應。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1xdjdkp/dreame_x60_ultra_extreme_two_units_became/",
+              "title": "Dreame X60 Ultra Extreme — two units became completely unresponsive while docked. Anyone else? : r/Dreame_Tech",
+              "snippet": "新加坡 Dasher 購入的兩台機器，第一次回座或充電後無法重新開機。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1xl8ku4/dreame_x60_variant_dustbins/",
+              "title": "Dreame x60 variant dustbins? : r/Dreame_Tech",
+              "snippet": "使用者想備用集塵盒，發現 Extreme 的盒體較細長，濾網形狀也有差別。"
+            },
+            {
+              "url": "https://www.reddit.com/r/RobotVacuums/comments/1y13elr/pulled_the_trigger_on_the_dreame_x60_did_i_make/",
+              "title": "Pulled the trigger on the Dreame X60. Did I make the right choice? : r/RobotVacuums",
+              "snippet": "回覆者表示考慮 X60 或有伸縮臂的 Ultra Extreme，詢問之後的使用感想。"
+            },
+            {
+              "url": "https://www.reddit.com/r/RobotVacuums/comments/1uqd5fc",
+              "title": "X60 Pro Ultra and X60 Ultra Extreme in Taiwan",
+              "snippet": "作者談到 X60 Pro Ultra 和台灣 X60 Ultra Extreme 的命名差異。"
+            }
+          ],
+          "inspectedAt": "2026-12-24T23:37:40.190Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"X60 Ultra Extreme\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22X60%20Ultra%20Extreme%22",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.dcard.tw/%40mr_nick/post/262274856"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.dcard.tw/%40mr_nick/post/262274856",
+              "title": "現在掃拖機這麼誇張？會爬門檻、縮雷達，連拖布都自己拆 ！追覓 X60 Ultra Extreme 黑科技實測 - Nick老師 (@mr_nick) | Dcard",
+              "snippet": "介紹升降雷達、門檻通過能力與拖布拆裝，附優惠連結。"
+            }
+          ],
+          "inspectedAt": "2026-12-24T23:37:38.503Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=728&p=2&t=7282196",
+          "title": "MOVA V70 Ultra Complete X 旗艦掃拖機器人正式登台｜雙機械臂搭配 42,000Pa 吸力，挑戰掃拖機器人新標竿 (第2頁) - Mobile01",
+          "locator": "第 19 樓，文章 93395257",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "八月二十"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "詢問 MOVA V70 Ultra Complete X 與 X60 Ultra Extreme 的差異。",
+          "specificReason": "作者正在比較兩款掃拖機，未敘述購買或使用後發生的異常。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "作者正在比較兩款掃拖機，未敘述購買或使用後發生的異常。"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/%40mr_nick/post/262274856",
+          "title": "現在掃拖機這麼誇張？會爬門檻、縮雷達，連拖布都自己拆 ！追覓 X60 Ultra Extreme 黑科技實測 - Nick老師 (@mr_nick) | Dcard",
+          "locator": "Nick老師的 10 月 9 日貼文 262274856",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "mr_nick"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "介紹升降雷達、門檻通過能力與拖布拆裝，附優惠連結。",
+          "specificReason": "貼文以功能展示及推薦為主，沒有同款多次故障經驗。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "貼文以功能展示及推薦為主，沒有同款多次故障經驗。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/RobotVacuums/comments/1xdjgh1/dreame_x60_ultra_extreme_two_units_became/",
+          "title": "Dreame X60 Ultra Extreme — two units became unresponsive while docked",
+          "locator": "r/RobotVacuums，首篇 First unit 及 Replacement unit",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "meow_hulkie"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "新加坡買家表示第一次掃拖完回座後離線，替換機也在充電後無反應。",
+          "specificReason": "同一人接連遇到兩次狀況，只計一名。未明示台灣 RCXE0907 基座或台灣保固。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "同一人接連遇到兩次狀況，只計一名。未明示台灣 RCXE0907 基座或台灣保固。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1xdjdkp/dreame_x60_ultra_extreme_two_units_became/",
+          "title": "Dreame X60 Ultra Extreme — two units became completely unresponsive while docked. Anyone else? : r/Dreame_Tech",
+          "locator": "r/Dreame_Tech，主文首次啟用及換貨時間線",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "meow_hulkie"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "新加坡 Dasher 購入的兩台機器，第一次回座或充電後無法重新開機。",
+          "specificReason": "與 r/RobotVacuums 文章 1xdjgh1 為同一帳號、同一換貨經歷，不能另計人數或網站。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "與 r/RobotVacuums 文章 1xdjgh1 為同一帳號、同一換貨經歷，不能另計人數或網站。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1xl8ku4/dreame_x60_variant_dustbins/",
+          "title": "Dreame x60 variant dustbins? : r/Dreame_Tech",
+          "locator": "首篇尺寸說明及 DreameSupport 回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "clairenix",
+            "DreameSupport"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "使用者想備用集塵盒，發現 Extreme 的盒體較細長，濾網形狀也有差別。",
+          "specificReason": "討論相容耗材選購，未描述充電異常，也沒有提到集塵盒損壞。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "討論相容耗材選購，未描述充電異常，也沒有提到集塵盒損壞。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/RobotVacuums/comments/1y13elr/pulled_the_trigger_on_the_dreame_x60_did_i_make/",
+          "title": "Pulled the trigger on the Dreame X60. Did I make the right choice? : r/RobotVacuums",
+          "locator": "aussieboyaussie 等待降價的留言",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "aussieboyaussie"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "回覆者表示考慮 X60 或有伸縮臂的 Ultra Extreme，詢問之後的使用感想。",
+          "specificReason": "尚未買到該型號，預期風險和對其他廠牌的疑慮都不算親身故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "尚未買到該型號，預期風險和對其他廠牌的疑慮都不算親身故障。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/RobotVacuums/comments/1uqd5fc",
+          "title": "X60 Pro Ultra and X60 Ultra Extreme in Taiwan",
+          "locator": "首篇比較歐洲和台灣型號段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "FarConcern2308"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者談到 X60 Pro Ultra 和台灣 X60 Ultra Extreme 的命名差異。",
+          "specificReason": "以產品發表和市場名稱為主，不能由名稱推定兩個國家版本可互用。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "以產品發表和市場名稱為主，不能由名稱推定兩個國家版本可互用。"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBL3E-A900KIGUY",
+          "title": "PChome｜X60 Ultra Extreme 雙關節掃拖旗艦機",
+          "locator": "三則商品評價，2026 年 10 月 19 日、11 月 11 和 21 日",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "陳**",
+            "余**",
+            "施**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "黑色款買家提及等待出貨，白色款有人反映開箱發現機櫃內有髒污。",
+          "specificReason": "到貨時間、開箱清潔狀況和回座失去反應屬於不同問題，且買家帳號僅顯示姓氏。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "到貨時間、開箱清潔狀況和回座失去反應屬於不同問題，且買家帳號僅顯示姓氏。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "robot-dreame-x60-ultra-extreme",
+        "brand": "Dreame",
+        "category": "robot",
+        "model": "X60 Ultra Extreme",
+        "name": "雙關節外擴掃拖機器人（光澤黑水箱版）",
+        "status": "completed",
+        "reviewedAt": "2026-12-25",
+        "reviewBatch": "robot",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "X60 Ultra Extreme 在新加坡有一人回報換機後仍無法開機。兩個討論版的作者相同，集塵盒規格、到貨時間與開箱髒污另計，未見跨站同一故障的集中回報。",
+        "reviewerNote": "比對 X60 Ultra Extreme 名稱及地區版，閱讀 Mobile01、Dcard、Reddit 討論和 PChome 三則評價。Dcard 主題索引與原貼只採原貼，Reddit 兩篇以帳號及故障時間線去重。新加坡機器未確認與台灣 110V 基座同版。",
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&p=2&t=7282196",
+            "title": "MOVA V70 Ultra Complete X 旗艦掃拖機器人正式登台｜雙機械臂搭配 42,000Pa 吸力，挑戰掃拖機器人新標竿 (第2頁) - Mobile01",
+            "locator": "第 19 樓，文章 93395257",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "八月二十"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "詢問 MOVA V70 Ultra Complete X 與 X60 Ultra Extreme 的差異。",
+            "specificReason": "作者正在比較兩款掃拖機，未敘述購買或使用後發生的異常。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/%40mr_nick/post/262274856",
+            "title": "現在掃拖機這麼誇張？會爬門檻、縮雷達，連拖布都自己拆 ！追覓 X60 Ultra Extreme 黑科技實測 - Nick老師 (@mr_nick) | Dcard",
+            "locator": "Nick老師的 10 月 9 日貼文 262274856",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "mr_nick"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "介紹升降雷達、門檻通過能力與拖布拆裝，附優惠連結。",
+            "specificReason": "貼文以功能展示及推薦為主，沒有同款多次故障經驗。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1xdjgh1/dreame_x60_ultra_extreme_two_units_became/",
+            "title": "Dreame X60 Ultra Extreme — two units became unresponsive while docked",
+            "locator": "r/RobotVacuums，首篇 First unit 及 Replacement unit",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "meow_hulkie"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "新加坡買家表示第一次掃拖完回座後離線，替換機也在充電後無反應。",
+            "specificReason": "同一人接連遇到兩次狀況，只計一名。未明示台灣 RCXE0907 基座或台灣保固。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1xdjdkp/dreame_x60_ultra_extreme_two_units_became/",
+            "title": "Dreame X60 Ultra Extreme — two units became completely unresponsive while docked. Anyone else? : r/Dreame_Tech",
+            "locator": "r/Dreame_Tech，主文首次啟用及換貨時間線",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "meow_hulkie"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "新加坡 Dasher 購入的兩台機器，第一次回座或充電後無法重新開機。",
+            "specificReason": "與 r/RobotVacuums 文章 1xdjgh1 為同一帳號、同一換貨經歷，不能另計人數或網站。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1xl8ku4/dreame_x60_variant_dustbins/",
+            "title": "Dreame x60 variant dustbins? : r/Dreame_Tech",
+            "locator": "首篇尺寸說明及 DreameSupport 回覆",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "clairenix",
+              "DreameSupport"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "使用者想備用集塵盒，發現 Extreme 的盒體較細長，濾網形狀也有差別。",
+            "specificReason": "討論相容耗材選購，未描述充電異常，也沒有提到集塵盒損壞。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1y13elr/pulled_the_trigger_on_the_dreame_x60_did_i_make/",
+            "title": "Pulled the trigger on the Dreame X60. Did I make the right choice? : r/RobotVacuums",
+            "locator": "aussieboyaussie 等待降價的留言",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "aussieboyaussie"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "回覆者表示考慮 X60 或有伸縮臂的 Ultra Extreme，詢問之後的使用感想。",
+            "specificReason": "尚未買到該型號，預期風險和對其他廠牌的疑慮都不算親身故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1uqd5fc",
+            "title": "X60 Pro Ultra and X60 Ultra Extreme in Taiwan",
+            "locator": "首篇比較歐洲和台灣型號段落",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "FarConcern2308"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者談到 X60 Pro Ultra 和台灣 X60 Ultra Extreme 的命名差異。",
+            "specificReason": "以產品發表和市場名稱為主，不能由名稱推定兩個國家版本可互用。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMBL3E-A900KIGUY",
+            "title": "PChome｜X60 Ultra Extreme 雙關節掃拖旗艦機",
+            "locator": "三則商品評價，2026 年 10 月 19 日、11 月 11 和 21 日",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "陳**",
+              "余**",
+              "施**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "黑色款買家提及等待出貨，白色款有人反映開箱發現機櫃內有髒污。",
+            "specificReason": "到貨時間、開箱清潔狀況和回座失去反應屬於不同問題，且買家帳號僅顯示姓氏。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dreame \"X60 Ultra Extreme\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22X60%20Ultra%20Extreme%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"X60 Ultra Extreme\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22X60%20Ultra%20Extreme%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"X60 Ultra Extreme\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22X60%20Ultra%20Extreme%22"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"X60 Ultra Extreme\" Dreame problem",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22X60%20Ultra%20Extreme%22%20Dreame%20problem"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"X60 Ultra Extreme\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22X60%20Ultra%20Extreme%22"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=728&p=2&t=7282196",
+            "title": "MOVA V70 Ultra Complete X 旗艦掃拖機器人正式登台｜雙機械臂搭配 42,000Pa 吸力，挑戰掃拖機器人新標竿 (第2頁) - Mobile01"
+          },
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/%40mr_nick/post/262274856",
+            "title": "現在掃拖機這麼誇張？會爬門檻、縮雷達，連拖布都自己拆 ！追覓 X60 Ultra Extreme 黑科技實測 - Nick老師 (@mr_nick) | Dcard"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1xdjgh1/dreame_x60_ultra_extreme_two_units_became/",
+            "title": "Dreame X60 Ultra Extreme — two units became unresponsive while docked"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1xdjdkp/dreame_x60_ultra_extreme_two_units_became/",
+            "title": "Dreame X60 Ultra Extreme — two units became completely unresponsive while docked. Anyone else? : r/Dreame_Tech"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1xl8ku4/dreame_x60_variant_dustbins/",
+            "title": "Dreame x60 variant dustbins? : r/Dreame_Tech"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1y13elr/pulled_the_trigger_on_the_dreame_x60_did_i_make/",
+            "title": "Pulled the trigger on the Dreame X60. Did I make the right choice? : r/RobotVacuums"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1uqd5fc",
+            "title": "X60 Pro Ultra and X60 Ultra Extreme in Taiwan"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMBL3E-A900KIGUY",
+            "title": "PChome｜X60 Ultra Extreme 雙關節掃拖旗艦機"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-25",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dreame \"X60 Ultra Extreme\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22X60%20Ultra%20Extreme%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dreame \"X60 Ultra Extreme\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22X60%20Ultra%20Extreme%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"X60 Ultra Extreme\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22X60%20Ultra%20Extreme%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"X60 Ultra Extreme\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22X60%20Ultra%20Extreme%22"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"X60 Ultra Extreme\" Dreame problem",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22X60%20Ultra%20Extreme%22%20Dreame%20problem"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"X60 Ultra Extreme\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22X60%20Ultra%20Extreme%22"
+          }
+        ]
+      }
+    },
+    {
+      "id": "robot-dreame-aqua-10-roller",
+      "brand": "Dreame",
+      "category": "robot",
+      "model": "Aqua 10 Roller",
+      "name": "滾筒式活水掃拖機器人（水箱版）",
+      "identity": {
+        "canonicalModel": "Aqua 10 Roller",
+        "lookupLabel": "Dreame Aqua 10 Roller",
+        "aliases": [
+          "Dreame Aqua 10 Roller",
+          "追覓 Aqua 10 Roller 滾筒式活水掃拖國民機",
+          "RLH21LE",
+          "RCHE0433"
+        ],
+        "evidenceUrl": "https://www.dreametech.com.tw/products/aqua-10-roller"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:55.510Z",
+          "rawResultCount": 7,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:55.629Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:55.821Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com Dreame \"Aqua 10 Roller\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22Aqua%2010%20Roller%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:56.009Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Dreame\" \"Aqua 10 Roller\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Dreame%22%20%22Aqua%2010%20Roller%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:10.327Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Aqua 10 Roller\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Aqua%2010%20Roller%22",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:10.734Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Aqua 10 Roller\"",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Aqua%2010%20Roller%22",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.dcard.tw/f/talk/p/261516172"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.dcard.tw/f/talk/p/261516172",
+              "title": "#請益 適合小資族的掃地機器人 - 閒聊 forum | Dcard",
+              "snippet": "留言建議比較追覓 Aqua 10 Roller 的價位與其他品牌旗艦功能。"
+            }
+          ],
+          "inspectedAt": "2026-12-24T23:39:12.780Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Dreame Aqua 10 Roller\" -pro (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Dreame%20Aqua%2010%20Roller%22%20-pro%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 12,
+          "candidateUrls": [
+            "https://www.reddit.com/r/Dreame_Tech/comments/1pbrwqj",
+            "https://www.reddit.com/r/Dreame_Tech/comments/1pumdhm/dream_aqua_10_roller_leaking/",
+            "https://www.reddit.com/r/RobotVacuums/comments/1nisysr/dreame_aqua_10_roller_doesnt_use_detergent_for/",
+            "https://www.reddit.com/r/Dreame_Tech/comments/1nnjrib/dream_aqua_10_roller_clickig_noise/",
+            "https://www.reddit.com/r/Dreame_Tech/comments/1s0ifz4",
+            "https://www.reddit.com/r/Dreame_Tech/comments/1wnmpb1/dreame_aqua_10_roller/",
+            "https://www.reddit.com/r/RobotVacuums/comments/1pzsmye",
+            "https://www.reddit.com/r/Dreame_Tech/comments/1qnj9d5",
+            "https://www.reddit.com/r/Dreame_Tech/comments/1oyiip4",
+            "https://www.reddit.com/r/Dreame_Tech/comments/1q4xq7i",
+            "https://www.reddit.com/r/Dreame_Tech/comments/1nrqxim",
+            "https://www.reddit.com/r/Dreame_Tech/comments/1qcsv9o"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1pbrwqj",
+              "title": "Aqua roller 10 ultra leaking? : r/Dreame_Tech",
+              "snippet": "樓主標題指向 Ultra 版本，談到漏水與集塵。回覆另提水箱和機身交界處滴水。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1pumdhm/dream_aqua_10_roller_leaking/",
+              "title": "Dream Aqua 10 Roller leaking : r/Dreame_Tech",
+              "snippet": "主文提到漏水打算退款，回覆者描述滾筒清洗時，機身與水箱之間有水滴。"
+            },
+            {
+              "url": "https://www.reddit.com/r/RobotVacuums/comments/1nisysr/dreame_aqua_10_roller_doesnt_use_detergent_for/",
+              "title": "Dreame Aqua 10 Roller doesn't use detergent for mopping, only for cleaning the roller? : r/RobotVacuums",
+              "snippet": "整理客服與應用程式對清潔液用途的說明，開頭已補充啟用選項時可使用清潔劑。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1nnjrib/dream_aqua_10_roller_clickig_noise/",
+              "title": "Dream Aqua 10 Roller clickig noise : r/Dreame_Tech",
+              "snippet": "作者詢問運轉時出現的喀聲是否正常，未確定原因。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1s0ifz4",
+              "title": "My robot fails to pick up most of the dirt. : r/Dreame_Tech",
+              "snippet": "回覆者指明 Aqua 10 Roller，一側越障輪卡在下方，使吸口離地且無法順利回座。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1wnmpb1/dreame_aqua_10_roller/",
+              "title": "Dreame Aqua 10 roller : r/Dreame_Tech",
+              "snippet": "發文比較數個韌體版號並詢問移動時有停頓是否正常。"
+            },
+            {
+              "url": "https://www.reddit.com/r/RobotVacuums/comments/1pzsmye",
+              "title": "Looking for advice for roller mop : r/RobotVacuums",
+              "snippet": "作者表示買入 Aqua 10 Roller 後發現漏水，打算退款並詢問可替代的機型。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1qnj9d5",
+              "title": "Aqua 10 roller. Half too dry : r/Dreame_Tech",
+              "snippet": "使用者清理噴嘴後，仍發現滾筒兩半的含水量不均。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1oyiip4",
+              "title": "Aqua 10 leaking fix : r/Dreame_Tech",
+              "snippet": "主文只寫 Aqua 10，提到重新裝入污水箱後漏水。回覆再次描述水箱與機身銜接處滴水。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1q4xq7i",
+              "title": "Solution for emptying dustbin : r/Dreame_Tech",
+              "snippet": "作者分享在集塵盒濾網增加一層材料後，基座較能清空附著的毛髮。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1nrqxim",
+              "title": "Dreame Aqua 10 Roller : r/Dreame_Tech",
+              "snippet": "發文者想購買這台機器，因讀到社群的抱怨而詢問長期使用者是否滿意。"
+            },
+            {
+              "url": "https://www.reddit.com/r/Dreame_Tech/comments/1qcsv9o",
+              "title": "Pre-purchase question: Aqua 10 Roller vs X50 Ultra : r/Dreame_Tech",
+              "snippet": "在 Aqua 10 Roller 和 X50 Ultra 間猶豫，提到讀過漏水討論。"
+            }
+          ],
+          "inspectedAt": "2026-12-24T23:39:11.170Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"Aqua 10 Roller\" site:mobile01.com",
+          "searchUrl": "https://www.google.com/search?q=%22Aqua%2010%20Roller%22%20site%3Amobile01.com",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=168&t=7251366"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=168&t=7251366",
+              "title": "家具選物心得｜沙發、床墊、家電（附踩坑紀錄） - Mobile01",
+              "snippet": "分享在家中使用 Aqua 10 Roller 上下水套組跨越浴室門檻及清潔寵物活動地面的感想。"
+            }
+          ],
+          "inspectedAt": "2026-12-24T23:41:45.043Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=168&t=7251366",
+          "title": "家具選物心得｜沙發、床墊、家電（附踩坑紀錄） - Mobile01",
+          "locator": "文章 93030816，首篇家電第一項",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "我今天心情好"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "分享在家中使用 Aqua 10 Roller 上下水套組跨越浴室門檻及清潔寵物活動地面的感想。",
+          "specificReason": "談到資安考量與選擇自動進排水的理由，並未回報實際發生資料外洩或水箱漏水。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "談到資安考量與選擇自動進排水的理由，並未回報實際發生資料外洩或水箱漏水。"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/talk/p/261516172",
+          "title": "#請益 適合小資族的掃地機器人 - 閒聊 forum | Dcard",
+          "locator": "中國科技大學，B10，6 月 5 日 21:24",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "中國科技大學"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "留言建議比較追覓 Aqua 10 Roller 的價位與其他品牌旗艦功能。",
+          "specificReason": "只是提供選購意見，沒有陳述購入該款或親自遇到的故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "只是提供選購意見，沒有陳述購入該款或親自遇到的故障。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1pbrwqj",
+          "title": "Aqua roller 10 ultra leaking? : r/Dreame_Tech",
+          "locator": "No-Egg-6466 首篇及 Alternative-Link-128 的德文回覆",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "No-Egg-6466",
+            "Alternative-Link-128"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "樓主標題指向 Ultra 版本，談到漏水與集塵。回覆另提水箱和機身交界處滴水。",
+          "specificReason": "Ultra 名稱與台灣標準款有別。德文回覆者也在另一篇貼文說明同一情形，只在該處記錄一次。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "Ultra 名稱與台灣標準款有別。德文回覆者也在另一篇貼文說明同一情形，只在該處記錄一次。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1pumdhm/dream_aqua_10_roller_leaking/",
+          "title": "Dream Aqua 10 Roller leaking : r/Dreame_Tech",
+          "locator": "flxwitte 主文與 Alternative-Link-128 的德文回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "flxwitte",
+            "Alternative-Link-128"
+          ],
+          "independentAuthors": 2,
+          "sourceExcerpt": "主文提到漏水打算退款，回覆者描述滾筒清洗時，機身與水箱之間有水滴。",
+          "specificReason": "標題和回覆可對上商品名，但尚無台版銘牌資訊。兩位作者都在 Reddit，不能算成不同網站。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "標題和回覆可對上商品名，但尚無台版銘牌資訊。兩位作者都在 Reddit，不能算成不同網站。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/RobotVacuums/comments/1nisysr/dreame_aqua_10_roller_doesnt_use_detergent_for/",
+          "title": "Dreame Aqua 10 Roller doesn't use detergent for mopping, only for cleaning the roller? : r/RobotVacuums",
+          "locator": "主文開頭修訂及清潔液選項說明",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "howdoesthisworkfuck"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "整理客服與應用程式對清潔液用途的說明，開頭已補充啟用選項時可使用清潔劑。",
+          "specificReason": "屬設定是否生效的釐清，無法判斷為水箱結構漏水或加注故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "屬設定是否生效的釐清，無法判斷為水箱結構漏水或加注故障。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1nnjrib/dream_aqua_10_roller_clickig_noise/",
+          "title": "Dream Aqua 10 Roller clickig noise : r/Dreame_Tech",
+          "locator": "flxwitte 主文的運作聲響提問",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "flxwitte"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者詢問運轉時出現的喀聲是否正常，未確定原因。",
+          "specificReason": "同一帳號另外發過漏水文，本篇討論聲響，不能合併成相同故障或另計為漏水回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "同一帳號另外發過漏水文，本篇討論聲響，不能合併成相同故障或另計為漏水回報。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1s0ifz4",
+          "title": "My robot fails to pick up most of the dirt. : r/Dreame_Tech",
+          "locator": "raeaa 倒數說明越障輪及回充狀況的回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "raeaa"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "回覆者指明 Aqua 10 Roller，一側越障輪卡在下方，使吸口離地且無法順利回座。",
+          "specificReason": "單一使用者的輪組卡住，不能和主文機種未明的吸塵效果差合併。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "單一使用者的輪組卡住，不能和主文機種未明的吸塵效果差合併。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1wnmpb1/dreame_aqua_10_roller/",
+          "title": "Dreame Aqua 10 roller : r/Dreame_Tech",
+          "locator": "主文詢問韌體版本 3655、3855 和 3955",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Creative-Breath7788"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "發文比較數個韌體版號並詢問移動時有停頓是否正常。",
+          "specificReason": "未交代本人的機號、版本及發生條件，不能認定為重現的越障輪卡住問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "未交代本人的機號、版本及發生條件，不能認定為重現的越障輪卡住問題。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/RobotVacuums/comments/1pzsmye",
+          "title": "Looking for advice for roller mop : r/RobotVacuums",
+          "locator": "首段退貨理由",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "serealkillerx"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者表示買入 Aqua 10 Roller 後發現漏水，打算退款並詢問可替代的機型。",
+          "specificReason": "獨立的漏水敘述，僅在 Reddit 出現。未說明台灣電力版本，亦未指出主機還是基座漏水。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "獨立的漏水敘述，僅在 Reddit 出現。未說明台灣電力版本，亦未指出主機還是基座漏水。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1qnj9d5",
+          "title": "Aqua 10 roller. Half too dry : r/Dreame_Tech",
+          "locator": "主文的滾筒濕度及噴嘴清潔段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "l8tes78"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "使用者清理噴嘴後，仍發現滾筒兩半的含水量不均。",
+          "specificReason": "出水分布不均與水箱外漏不同，不能依文字都包含水而合計人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "出水分布不均與水箱外漏不同，不能依文字都包含水而合計人數。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1oyiip4",
+          "title": "Aqua 10 leaking fix : r/Dreame_Tech",
+          "locator": "作者卸下污水箱後的描述，及 Alternative-Link-128 回覆",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "Hour-Bumblebee5581",
+            "Alternative-Link-128"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "主文只寫 Aqua 10，提到重新裝入污水箱後漏水。回覆再次描述水箱與機身銜接處滴水。",
+          "specificReason": "主文沒有指出 Roller 版本。德文回覆與 1pumdhm 同一帳號與經驗，已去重。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "主文沒有指出 Roller 版本。德文回覆與 1pumdhm 同一帳號與經驗，已去重。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1q4xq7i",
+          "title": "Solution for emptying dustbin : r/Dreame_Tech",
+          "locator": "首篇關於濾網與集塵盒的段落",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "Stellarat"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者分享在集塵盒濾網增加一層材料後，基座較能清空附著的毛髮。",
+          "specificReason": "主文未確認是台灣 Aqua 10 Roller，改裝個案也不足以判定正常配置下集塵系統故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "主文未確認是台灣 Aqua 10 Roller，改裝個案也不足以判定正常配置下集塵系統故障。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1nrqxim",
+          "title": "Dreame Aqua 10 Roller : r/Dreame_Tech",
+          "locator": "主文購買前詢問滿意度段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "pegalus"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "發文者想購買這台機器，因讀到社群的抱怨而詢問長期使用者是否滿意。",
+          "specificReason": "樓主轉述所見意見，尚未購機。沒有新增獨立使用者的漏水經驗。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "樓主轉述所見意見，尚未購機。沒有新增獨立使用者的漏水經驗。"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Dreame_Tech/comments/1qcsv9o",
+          "title": "Pre-purchase question: Aqua 10 Roller vs X50 Ultra : r/Dreame_Tech",
+          "locator": "主文兩機比較及房型需求",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "TramEatsYouAlive"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "在 Aqua 10 Roller 和 X50 Ultra 間猶豫，提到讀過漏水討論。",
+          "specificReason": "發文時仍在選購，不將閱讀他人經驗的疑慮視作另一名機主的回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "發文時仍在選購，不將閱讀他人經驗的疑慮視作另一名機主的回報。"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBL3E-A900KGAQJ",
+          "title": "PChome｜Aqua 10 Roller 商品評價",
+          "locator": "第 1 至 5 頁，末頁陳** 於 2026 年 11 月 11 日的留言",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "吳**",
+            "陳**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一筆表示有缺件且未獲回應，另一筆肯定便利性，其他評價未提供可判讀的故障文字。",
+          "specificReason": "商品頁與 API 別名分別出現一般版和 Pro，版本存疑。缺件或客服回應也不是滲水回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "商品頁與 API 別名分別出現一般版和 Pro，版本存疑。缺件或客服回應也不是滲水回報。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "robot-dreame-aqua-10-roller",
+        "brand": "Dreame",
+        "category": "robot",
+        "model": "Aqua 10 Roller",
+        "name": "滾筒式活水掃拖機器人（水箱版）",
+        "status": "completed",
+        "reviewedAt": "2026-12-25",
+        "reviewBatch": "robot",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "Aqua 10 Roller 的海外討論有漏水、出水不均與集塵問題。漏水回報集中在 Reddit，部分源自 Ultra 或版本不明的機器，沒有找到台灣同型號跨網站達門檻的相同問題。",
+        "reviewerNote": "按 Aqua 10 Roller 查 Mobile01、PTT、Dcard 和 Reddit，區分 Pro、Ultra、Track、上下水套組及台灣 RLH21LE。檢閱兩個台灣討論頁、十二個 Reddit 討論串及 PChome 五頁共十三則評價。相同作者在不同文章重述水箱滴水只算一次，海外用戶未註明台版機號，不把機名近似當成台灣機種故障統計。",
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=168&t=7251366",
+            "title": "家具選物心得｜沙發、床墊、家電（附踩坑紀錄） - Mobile01",
+            "locator": "文章 93030816，首篇家電第一項",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "我今天心情好"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "分享在家中使用 Aqua 10 Roller 上下水套組跨越浴室門檻及清潔寵物活動地面的感想。",
+            "specificReason": "談到資安考量與選擇自動進排水的理由，並未回報實際發生資料外洩或水箱漏水。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/f/talk/p/261516172",
+            "title": "#請益 適合小資族的掃地機器人 - 閒聊 forum | Dcard",
+            "locator": "中國科技大學，B10，6 月 5 日 21:24",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "中國科技大學"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "留言建議比較追覓 Aqua 10 Roller 的價位與其他品牌旗艦功能。",
+            "specificReason": "只是提供選購意見，沒有陳述購入該款或親自遇到的故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1pbrwqj",
+            "title": "Aqua roller 10 ultra leaking? : r/Dreame_Tech",
+            "locator": "No-Egg-6466 首篇及 Alternative-Link-128 的德文回覆",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "No-Egg-6466",
+              "Alternative-Link-128"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "樓主標題指向 Ultra 版本，談到漏水與集塵。回覆另提水箱和機身交界處滴水。",
+            "specificReason": "Ultra 名稱與台灣標準款有別。德文回覆者也在另一篇貼文說明同一情形，只在該處記錄一次。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1pumdhm/dream_aqua_10_roller_leaking/",
+            "title": "Dream Aqua 10 Roller leaking : r/Dreame_Tech",
+            "locator": "flxwitte 主文與 Alternative-Link-128 的德文回覆",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "flxwitte",
+              "Alternative-Link-128"
+            ],
+            "independentAuthors": 2,
+            "sourceExcerpt": "主文提到漏水打算退款，回覆者描述滾筒清洗時，機身與水箱之間有水滴。",
+            "specificReason": "標題和回覆可對上商品名，但尚無台版銘牌資訊。兩位作者都在 Reddit，不能算成不同網站。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1nisysr/dreame_aqua_10_roller_doesnt_use_detergent_for/",
+            "title": "Dreame Aqua 10 Roller doesn't use detergent for mopping, only for cleaning the roller? : r/RobotVacuums",
+            "locator": "主文開頭修訂及清潔液選項說明",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "howdoesthisworkfuck"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "整理客服與應用程式對清潔液用途的說明，開頭已補充啟用選項時可使用清潔劑。",
+            "specificReason": "屬設定是否生效的釐清，無法判斷為水箱結構漏水或加注故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1nnjrib/dream_aqua_10_roller_clickig_noise/",
+            "title": "Dream Aqua 10 Roller clickig noise : r/Dreame_Tech",
+            "locator": "flxwitte 主文的運作聲響提問",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "flxwitte"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "作者詢問運轉時出現的喀聲是否正常，未確定原因。",
+            "specificReason": "同一帳號另外發過漏水文，本篇討論聲響，不能合併成相同故障或另計為漏水回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1s0ifz4",
+            "title": "My robot fails to pick up most of the dirt. : r/Dreame_Tech",
+            "locator": "raeaa 倒數說明越障輪及回充狀況的回覆",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "raeaa"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "回覆者指明 Aqua 10 Roller，一側越障輪卡在下方，使吸口離地且無法順利回座。",
+            "specificReason": "單一使用者的輪組卡住，不能和主文機種未明的吸塵效果差合併。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1wnmpb1/dreame_aqua_10_roller/",
+            "title": "Dreame Aqua 10 roller : r/Dreame_Tech",
+            "locator": "主文詢問韌體版本 3655、3855 和 3955",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Creative-Breath7788"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "發文比較數個韌體版號並詢問移動時有停頓是否正常。",
+            "specificReason": "未交代本人的機號、版本及發生條件，不能認定為重現的越障輪卡住問題。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1pzsmye",
+            "title": "Looking for advice for roller mop : r/RobotVacuums",
+            "locator": "首段退貨理由",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "serealkillerx"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "作者表示買入 Aqua 10 Roller 後發現漏水，打算退款並詢問可替代的機型。",
+            "specificReason": "獨立的漏水敘述，僅在 Reddit 出現。未說明台灣電力版本，亦未指出主機還是基座漏水。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1qnj9d5",
+            "title": "Aqua 10 roller. Half too dry : r/Dreame_Tech",
+            "locator": "主文的滾筒濕度及噴嘴清潔段落",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "l8tes78"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "使用者清理噴嘴後，仍發現滾筒兩半的含水量不均。",
+            "specificReason": "出水分布不均與水箱外漏不同，不能依文字都包含水而合計人數。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1oyiip4",
+            "title": "Aqua 10 leaking fix : r/Dreame_Tech",
+            "locator": "作者卸下污水箱後的描述，及 Alternative-Link-128 回覆",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "Hour-Bumblebee5581",
+              "Alternative-Link-128"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "主文只寫 Aqua 10，提到重新裝入污水箱後漏水。回覆再次描述水箱與機身銜接處滴水。",
+            "specificReason": "主文沒有指出 Roller 版本。德文回覆與 1pumdhm 同一帳號與經驗，已去重。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1q4xq7i",
+            "title": "Solution for emptying dustbin : r/Dreame_Tech",
+            "locator": "首篇關於濾網與集塵盒的段落",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "Stellarat"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者分享在集塵盒濾網增加一層材料後，基座較能清空附著的毛髮。",
+            "specificReason": "主文未確認是台灣 Aqua 10 Roller，改裝個案也不足以判定正常配置下集塵系統故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1nrqxim",
+            "title": "Dreame Aqua 10 Roller : r/Dreame_Tech",
+            "locator": "主文購買前詢問滿意度段落",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "pegalus"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "發文者想購買這台機器，因讀到社群的抱怨而詢問長期使用者是否滿意。",
+            "specificReason": "樓主轉述所見意見，尚未購機。沒有新增獨立使用者的漏水經驗。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1qcsv9o",
+            "title": "Pre-purchase question: Aqua 10 Roller vs X50 Ultra : r/Dreame_Tech",
+            "locator": "主文兩機比較及房型需求",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "TramEatsYouAlive"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "在 Aqua 10 Roller 和 X50 Ultra 間猶豫，提到讀過漏水討論。",
+            "specificReason": "發文時仍在選購，不將閱讀他人經驗的疑慮視作另一名機主的回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMBL3E-A900KGAQJ",
+            "title": "PChome｜Aqua 10 Roller 商品評價",
+            "locator": "第 1 至 5 頁，末頁陳** 於 2026 年 11 月 11 日的留言",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "吳**",
+              "陳**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "一筆表示有缺件且未獲回應，另一筆肯定便利性，其他評價未提供可判讀的故障文字。",
+            "specificReason": "商品頁與 API 別名分別出現一般版和 Pro，版本存疑。缺件或客服回應也不是滲水回報。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dreame \"Aqua 10 Roller\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22Aqua%2010%20Roller%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"Dreame\" \"Aqua 10 Roller\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Dreame%22%20%22Aqua%2010%20Roller%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"Aqua 10 Roller\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Aqua%2010%20Roller%22"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"Aqua 10 Roller\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Aqua%2010%20Roller%22"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"Dreame Aqua 10 Roller\" -pro (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Dreame%20Aqua%2010%20Roller%22%20-pro%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"Aqua 10 Roller\" site:mobile01.com",
+            "queryUrl": "https://www.google.com/search?q=%22Aqua%2010%20Roller%22%20site%3Amobile01.com"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=168&t=7251366",
+            "title": "家具選物心得｜沙發、床墊、家電（附踩坑紀錄） - Mobile01"
+          },
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/f/talk/p/261516172",
+            "title": "#請益 適合小資族的掃地機器人 - 閒聊 forum | Dcard"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1pbrwqj",
+            "title": "Aqua roller 10 ultra leaking? : r/Dreame_Tech"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1pumdhm/dream_aqua_10_roller_leaking/",
+            "title": "Dream Aqua 10 Roller leaking : r/Dreame_Tech"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1nisysr/dreame_aqua_10_roller_doesnt_use_detergent_for/",
+            "title": "Dreame Aqua 10 Roller doesn't use detergent for mopping, only for cleaning the roller? : r/RobotVacuums"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1nnjrib/dream_aqua_10_roller_clickig_noise/",
+            "title": "Dream Aqua 10 Roller clickig noise : r/Dreame_Tech"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1s0ifz4",
+            "title": "My robot fails to pick up most of the dirt. : r/Dreame_Tech"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1wnmpb1/dreame_aqua_10_roller/",
+            "title": "Dreame Aqua 10 roller : r/Dreame_Tech"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/RobotVacuums/comments/1pzsmye",
+            "title": "Looking for advice for roller mop : r/RobotVacuums"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1qnj9d5",
+            "title": "Aqua 10 roller. Half too dry : r/Dreame_Tech"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1oyiip4",
+            "title": "Aqua 10 leaking fix : r/Dreame_Tech"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1q4xq7i",
+            "title": "Solution for emptying dustbin : r/Dreame_Tech"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1nrqxim",
+            "title": "Dreame Aqua 10 Roller : r/Dreame_Tech"
+          },
+          {
+            "platform": "Reddit",
+            "url": "https://www.reddit.com/r/Dreame_Tech/comments/1qcsv9o",
+            "title": "Pre-purchase question: Aqua 10 Roller vs X50 Ultra : r/Dreame_Tech"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMBL3E-A900KGAQJ",
+            "title": "PChome｜Aqua 10 Roller 商品評價"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-25",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dreame \"Aqua 10 Roller\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22Aqua%2010%20Roller%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dreame \"Aqua 10 Roller\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22Aqua%2010%20Roller%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"Dreame\" \"Aqua 10 Roller\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Dreame%22%20%22Aqua%2010%20Roller%22"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"Aqua 10 Roller\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Aqua%2010%20Roller%22"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"Aqua 10 Roller\"",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Aqua%2010%20Roller%22"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"Dreame Aqua 10 Roller\" -pro (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Dreame%20Aqua%2010%20Roller%22%20-pro%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "\"Aqua 10 Roller\" site:mobile01.com",
+            "queryUrl": "https://www.google.com/search?q=%22Aqua%2010%20Roller%22%20site%3Amobile01.com"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vacuum-dreame-v50-pro",
+      "brand": "Dreame",
+      "category": "vacuum",
+      "model": "V50 Pro",
+      "name": "主動式割毛無線吸塵器（收納充電座版）",
+      "identity": {
+        "canonicalModel": "V50 Pro",
+        "lookupLabel": "Dreame V50 Pro",
+        "aliases": [
+          "Dreame V50 Pro",
+          "追覓 V50 Pro 主動式割毛手持吸塵器（充電座）",
+          "VXV11A 搭配 XHD045-340090TWV",
+          "V50 Pro 收納充電座"
+        ],
+        "evidenceUrl": "https://www.dreametech.com.tw/products/dreame-v50-pro"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:57.877Z",
+          "rawResultCount": 7,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:57.985Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:58.113Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com Dreame \"V50 Pro\" (problem OR issue OR defect OR failure)",
+          "searchUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22V50%20Pro%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:58.234Z",
+          "rawResultCount": 10,
+          "note": "Bing RSS 的結果未同時符合目標網站及完整型號，另按網域查詢並核對候選原文。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com Dreame \"V50 Pro\" 吸塵器",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=754&p=1&t=7139497"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=754&p=1&t=7139497",
+              "title": "vivo X200 FE體驗｜人像規格點滿的「輕」旗艦！ - Mobile01",
+              "snippet": "文章評測 vivo X200 FE 小型手機，討論手機電池及相機。"
+            }
+          ],
+          "inspectedAt": "2026-12-24T23:39:59.772Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw Dreame \"V50 Pro\" 吸塵器",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:58.445Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc Dreame \"V50 Pro\" 吸塵器",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 3,
+          "candidateUrls": [
+            "https://www.ptt.cc/bbs/MobileComm/M.1750053093.A.F0D.html",
+            "https://www.ptt.cc/bbs/Headphone/M.1679230826.A.20F.html",
+            "https://www.ptt.cc/bbs/MobileComm/M.1740464127.A.1D8.html"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.ptt.cc/bbs/MobileComm/M.1750053093.A.F0D.html",
+              "title": "[新聞] 小旗艦終於要來了！vivo X200 FE 6/23 台 - 看板 MobileComm - 批踢踢實業坊",
+              "snippet": "新聞談 vivo X200 FE 在台發表，列出處理器及手機螢幕。"
+            },
+            {
+              "url": "https://www.ptt.cc/bbs/Headphone/M.1679230826.A.20F.html",
+              "title": "[心得] 湯老師v50 pro + YT小舖 Gilgamesh 8股 - 看板 Headphone - 批踢踢實業坊",
+              "snippet": "作者分享音響器材和線材搭配，標題包含小寫 v50 pro。"
+            },
+            {
+              "url": "https://www.ptt.cc/bbs/MobileComm/M.1740464127.A.1D8.html",
+              "title": "[情報] vivo V50 台灣發表 - 看板 MobileComm - 批踢踢實業坊",
+              "snippet": "作者指 vivo 手機在台發表 V50，並提到沒有 V50 Pro。"
+            }
+          ],
+          "inspectedAt": "2026-12-24T23:39:59.626Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Dreame V50 Pro\" cordless vacuum failure",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Dreame%20V50%20Pro%22%20cordless%20vacuum%20failure",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:39:58.778Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"追覓\" \"V50 Pro\" 割毛 災情",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B%20%E7%81%BD%E6%83%85",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:41:44.655Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"追覓\" \"V50 Pro\" 割毛 災情",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B%20%E7%81%BD%E6%83%85",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:41:44.671Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"追覓\" \"V50 Pro\" 割毛",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-24T23:41:45.089Z",
+          "note": "按網站搜尋並覆核候選原頁，附相同查詢字串的 Google 重查入口。彙整頁與重複網址不另計。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=754&p=1&t=7139497",
+          "title": "vivo X200 FE體驗｜人像規格點滿的「輕」旗艦！ - Mobile01",
+          "locator": "Martin，文章 91791789 的第一段與鏡頭說明",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "Martin"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "文章評測 vivo X200 FE 小型手機，討論手機電池及相機。",
+          "specificReason": "同字串落在手機討論區，該文不涉及追覓的手持吸塵器或充電座。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "同字串落在手機討論區，該文不涉及追覓的手持吸塵器或充電座。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/MobileComm/M.1750053093.A.F0D.html",
+          "title": "[新聞] 小旗艦終於要來了！vivo X200 FE 6/23 台 - 看板 MobileComm - 批踢踢實業坊",
+          "locator": "MobileComm 主文的發表會新聞",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "gaiaesque"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "新聞談 vivo X200 FE 在台發表，列出處理器及手機螢幕。",
+          "specificReason": "文章所屬手機品牌及產品線不同，不能用來判斷 V50 Pro 割毛地刷可靠度。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "文章所屬手機品牌及產品線不同，不能用來判斷 V50 Pro 割毛地刷可靠度。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Headphone/M.1679230826.A.20F.html",
+          "title": "[心得] 湯老師v50 pro + YT小舖 Gilgamesh 8股 - 看板 Headphone - 批踢踢實業坊",
+          "locator": "Headphone 主文，湯老師 V50 Pro 及耳機線心得",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "peter1995"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者分享音響器材和線材搭配，標題包含小寫 v50 pro。",
+          "specificReason": "同名音訊器材與吸塵器無關，未將聆聽感想當成吸塵器噪音。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "同名音訊器材與吸塵器無關，未將聆聽感想當成吸塵器噪音。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/MobileComm/M.1740464127.A.1D8.html",
+          "title": "[情報] vivo V50 台灣發表 - 看板 MobileComm - 批踢踢實業坊",
+          "locator": "MobileComm 主文台灣發表資訊",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "qwe80321"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者指 vivo 手機在台發表 V50，並提到沒有 V50 Pro。",
+          "specificReason": "同字串用來說明手機市場版本，完全沒有提及 Dreame 主機。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "同字串用來說明手機市場版本，完全沒有提及 Dreame 主機。"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMAXB2-A900KPIBL",
+          "title": "PChome｜Dreame V50 Pro 主動式割毛手持吸塵器",
+          "locator": "商品評價，張**，2026 年 12 月 9 日",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "張**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "頁面僅一則五星評價，未附任何使用情況或故障說明。",
+          "specificReason": "無文字評分無法證明是否有具體問題，亦不能用作完整帳號識別。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-25",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "無文字評分無法證明是否有具體問題，亦不能用作完整帳號識別。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "vacuum-dreame-v50-pro",
+        "brand": "Dreame",
+        "category": "vacuum",
+        "model": "V50 Pro",
+        "name": "主動式割毛無線吸塵器（收納充電座版）",
+        "status": "completed",
+        "reviewedAt": "2026-12-25",
+        "reviewBatch": "vacuum",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "V50 Pro 的手機和耳機同名結果已逐頁區分，PChome 的追覓吸塵器頁只有一則沒有文字的評分，不能推論故障類型。",
+        "reviewerNote": "用 Dreame V50 Pro 與追覓割毛吸塵器交叉搜尋四站，核對 PChome 同名手持吸塵器原頁。另有 V50 不帶 Pro 的機種，說明書分列不同的台灣變壓器，不混用紀錄。",
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=754&p=1&t=7139497",
+            "title": "vivo X200 FE體驗｜人像規格點滿的「輕」旗艦！ - Mobile01",
+            "locator": "Martin，文章 91791789 的第一段與鏡頭說明",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "Martin"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "文章評測 vivo X200 FE 小型手機，討論手機電池及相機。",
+            "specificReason": "同字串落在手機討論區，該文不涉及追覓的手持吸塵器或充電座。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/MobileComm/M.1750053093.A.F0D.html",
+            "title": "[新聞] 小旗艦終於要來了！vivo X200 FE 6/23 台 - 看板 MobileComm - 批踢踢實業坊",
+            "locator": "MobileComm 主文的發表會新聞",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "gaiaesque"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "新聞談 vivo X200 FE 在台發表，列出處理器及手機螢幕。",
+            "specificReason": "文章所屬手機品牌及產品線不同，不能用來判斷 V50 Pro 割毛地刷可靠度。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/Headphone/M.1679230826.A.20F.html",
+            "title": "[心得] 湯老師v50 pro + YT小舖 Gilgamesh 8股 - 看板 Headphone - 批踢踢實業坊",
+            "locator": "Headphone 主文，湯老師 V50 Pro 及耳機線心得",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "peter1995"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者分享音響器材和線材搭配，標題包含小寫 v50 pro。",
+            "specificReason": "同名音訊器材與吸塵器無關，未將聆聽感想當成吸塵器噪音。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/MobileComm/M.1740464127.A.1D8.html",
+            "title": "[情報] vivo V50 台灣發表 - 看板 MobileComm - 批踢踢實業坊",
+            "locator": "MobileComm 主文台灣發表資訊",
+            "exactModel": false,
+            "reviewedAuthors": [
+              "qwe80321"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者指 vivo 手機在台發表 V50，並提到沒有 V50 Pro。",
+            "specificReason": "同字串用來說明手機市場版本，完全沒有提及 Dreame 主機。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMAXB2-A900KPIBL",
+            "title": "PChome｜Dreame V50 Pro 主動式割毛手持吸塵器",
+            "locator": "商品評價，張**，2026 年 12 月 9 日",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "張**"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "頁面僅一則五星評價，未附任何使用情況或故障說明。",
+            "specificReason": "無文字評分無法證明是否有具體問題，亦不能用作完整帳號識別。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-25",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit",
+          "PChome"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dreame \"V50 Pro\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22V50%20Pro%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dreame \"V50 Pro\" 吸塵器",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dreame \"V50 Pro\" 吸塵器",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dreame \"V50 Pro\" 吸塵器",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"Dreame V50 Pro\" cordless vacuum failure",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Dreame%20V50%20Pro%22%20cordless%20vacuum%20failure"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"追覓\" \"V50 Pro\" 割毛 災情",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B%20%E7%81%BD%E6%83%85"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"追覓\" \"V50 Pro\" 割毛 災情",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B%20%E7%81%BD%E6%83%85"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"追覓\" \"V50 Pro\" 割毛",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=754&p=1&t=7139497",
+            "title": "vivo X200 FE體驗｜人像規格點滿的「輕」旗艦！ - Mobile01"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/MobileComm/M.1750053093.A.F0D.html",
+            "title": "[新聞] 小旗艦終於要來了！vivo X200 FE 6/23 台 - 看板 MobileComm - 批踢踢實業坊"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/Headphone/M.1679230826.A.20F.html",
+            "title": "[心得] 湯老師v50 pro + YT小舖 Gilgamesh 8股 - 看板 Headphone - 批踢踢實業坊"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/MobileComm/M.1740464127.A.1D8.html",
+            "title": "[情報] vivo V50 台灣發表 - 看板 MobileComm - 批踢踢實業坊"
+          },
+          {
+            "platform": "PChome",
+            "url": "https://24h.pchome.com.tw/prod/DMAXB2-A900KPIBL",
+            "title": "PChome｜Dreame V50 Pro 主動式割毛手持吸塵器"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-25",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dreame \"V50 Pro\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dreame%20%22V50%20Pro%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com Dreame \"V50 Pro\" (problem OR issue OR defect OR failure)",
+            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20Dreame%20%22V50%20Pro%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com Dreame \"V50 Pro\" 吸塵器",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw Dreame \"V50 Pro\" 吸塵器",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc Dreame \"V50 Pro\" 吸塵器",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20Dreame%20%22V50%20Pro%22%20%E5%90%B8%E5%A1%B5%E5%99%A8"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"Dreame V50 Pro\" cordless vacuum failure",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Dreame%20V50%20Pro%22%20cordless%20vacuum%20failure"
+          },
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"追覓\" \"V50 Pro\" 割毛 災情",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B%20%E7%81%BD%E6%83%85"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"追覓\" \"V50 Pro\" 割毛 災情",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B%20%E7%81%BD%E6%83%85"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"追覓\" \"V50 Pro\" 割毛",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22%E8%BF%BD%E8%A6%93%22%20%22V50%20Pro%22%20%E5%89%B2%E6%AF%9B"
           }
         ]
       }

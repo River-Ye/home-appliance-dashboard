@@ -3580,11 +3580,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 2190,
-    "converted": 2190,
+    "amount": 2230,
+    "converted": 2230,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-24 PChome 同RZ01-05230100-R3M1公開價NT$2,190，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。已計入同頁單件下單折扣。"
+    "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-25 PChome 同RZ01-05230100-R3M1公開價NT$2,230，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。"
   },
   "installation": {
     "status": "not_stated",
@@ -3679,11 +3679,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 3912,
-    "converted": 3912,
+    "amount": 4990,
+    "converted": 4990,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 三井黑色款標示門市庫存，未核實同規格可直接線上下單。 保留先前參考價 TWD 3,912，購前請先確認供貨與實際金額。"
+    "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-25 三井 3C ROG Harpe II Ace 黑色 MAAS051 單件 NT$4,990，可線上選購。未扣會員券、點數或贈品價值。"
   },
   "installation": {
     "status": "not_stated",
@@ -3691,7 +3691,7 @@
   },
   "image": "https://shop.asus.com/media/catalog/product/5/3/53c1a25da96a63ad3bfc3b0e2d96848e.png",
   "buyUrl": "https://www.sanjing3c.com.tw/prod-MAAS051.html",
-  "buyLabel": "三井 3C（線上供貨待確認）",
+  "buyLabel": "三井 3C（黑色）",
   "specs": [
     "類型：標準型無線電競滑鼠，P723 黑色，料號 90MP0490-BMUA00",
     "握型／慣用手：右手半對稱；側腰收窄，建議依手長和抓握習慣試握",

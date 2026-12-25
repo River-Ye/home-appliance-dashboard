@@ -402,17 +402,17 @@
       "currency": "TWD",
       "amount": 659,
       "converted": 659,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同LS108G公開價NT$659，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-25 PChome 24h 購物 NT$659。TP-Link LS108G 台灣通路單機，標示原廠三年保固。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
       "note": "通路價格只含交換器本體，不含弱電箱施工、機架固定、網路配線、插座增設或通風改造。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN25A900AN2BW/000001_1775803975.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAN25-A900AN2BW",
-    "buyLabel": "PChome 24h",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFLU-A900K5Q8T",
+    "buyLabel": "PChome 24h 購物",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "1g",
@@ -783,17 +783,17 @@
       "currency": "TWD",
       "amount": 1999,
       "converted": 1999,
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-25 PChome 24h 購物 NT$1,999。TP-Link TL-SG108-M2 八埠 2.5G 單機，台灣通路新品。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
       "note": "通路價格只含交換器本體，不含弱電箱施工、機架固定、網路配線、插座增設或通風改造。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN3CA900BI9V0/000001_1772767490.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAN3C-A900BI9V0",
-    "buyLabel": "PChome 24h（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0Z-A900FK2PR",
+    "buyLabel": "PChome 24h 購物",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "2_5g",

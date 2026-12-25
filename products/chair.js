@@ -893,10 +893,10 @@
     "name": "Aeron 全功能人體工學椅 C Size",
     "price": {
       "currency": "TWD",
-      "amount": 35055,
-      "converted": 35055,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 PChome 同Aeron C Size公開價NT$35,055，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-24T23:59:59+08:00。",
+      "amount": 36900,
+      "converted": 36900,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-25 PChome 同Aeron C Size公開價NT$36,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBV09A900IUC3Q/000001_1754552553.jpg",
@@ -1092,8 +1092,8 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 賣場標示預購，預計出貨日 2027/01/04 至 2027/01/06。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "2026-12-25 賣場標示預購，預計出貨日 2027/01/05 至 2027/01/07。保留先前參考價，實際售價及交期請向通路確認。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",

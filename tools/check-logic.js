@@ -2470,6 +2470,17 @@ async function main() {
     }),
     "composite heat-pump sources should match when every exact component model appears separately",
   );
+  const sharpSuggested = { basis: "official_suggested" };
+  assert(
+    hasOfficialSuggestedPriceSource({
+      price: sharpSuggested,
+      buyUrl: "https://tw.sharp/news/2026-12-01",
+    }) && !hasOfficialSuggestedPriceSource({
+      price: sharpSuggested,
+      buyUrl: "https://tw.sharp.retailer.invalid/news/2026-12-01",
+    }),
+    "SHARP suggested prices require the verified Taiwan domain",
+  );
   assert(
     hasOfficialSuggestedPriceSource({
       price: { basis: "official_suggested" },
