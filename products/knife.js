@@ -225,7 +225,8 @@
       "converted": 1510,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -328,7 +329,8 @@
       "converted": 729,
       "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -416,6 +418,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAGRW-A900JUUQL",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -519,6 +527,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAGY1-A900JBVOD",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1341,6 +1355,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEES09-A900IWZUQ",
+      "value": 5,
+      "count": 5,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1949,7 +1969,8 @@
       "converted": 749,
       "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h71/h7a/368495609872414.jpg",
     "buyUrl": "https://www.costco.com.tw/p/665347",
@@ -2146,9 +2167,10 @@
       "currency": "TWD",
       "amount": 1499,
       "converted": 1499,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "IKEA 台灣商品編號 006.314.66，線上有庫存。採一般售價 NT$1,499，未扣卡友折扣或個人優惠。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：IKEA 台灣商品編號 006.314.66，線上有庫存。採一般售價 NT$1,499，未扣卡友折扣或個人優惠。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://www.ikea.com/us/en/images/products/fjallroding__1512561_pe1010446_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/kitchen-tools/knives/fjallroding-art-00631466",

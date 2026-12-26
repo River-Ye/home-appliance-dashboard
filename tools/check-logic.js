@@ -1131,6 +1131,20 @@ async function main() {
         `an exact Yahoo preorder must be tracked without rewriting the current price: ${title}`,
       );
     }
+    for (const [sku, expected] of [["11864251", "tracking_out_of_stock"], ["00000000", "verified_available"]]) {
+      const product = { ...preorderProduct, price: { ...preorderProduct.price } };
+      const raw = { sourceRows: [], structuredPriceChanges: [], historicalLowChanges: [], discontinuedCandidates: [] };
+      global.fetch = async () => new Response(`
+        <title>LG DD121QWE0</title>
+        <script type="application/ld+json">
+          {"@type":"Product","offers":{"price":"13400","priceCurrency":"TWD","availability":"https://schema.org/InStock"}}
+        </script>
+        <script id="gqlstate-data">{"Shopping_Product:${sku}":{"shippingDate":{"type":"1","preOrderHint":"預購商品依序出貨"}}}</script>
+      `, { headers: { "content-type": "text/html" } });
+      await auditNonPchome(product, raw);
+      assert(raw.sourceRows[0].status === expected && product.price.amount === (sku === "11864251" ? 12730 : 13400),
+        "only the selected Yahoo SKU's preorder shipping notice overrides its InStock markup");
+    }
     const pchomePreorder = {
       ...preorderProduct,
       buyUrl: "https://24h.pchome.com.tw/prod/DMBQ07-A900HQ3L5",
@@ -1146,6 +1160,21 @@ async function main() {
       && pchomePreorder.price.amount === 12730 && pchomePreorder.historicalLow.amount === 12000
       && pchomePreorderRaw.historicalLowChanges.length === 0,
       "PChome preorder text must override positive stock without changing current or historical prices");
+    global.fetch = async (url) => new Response(JSON.stringify({ product: {
+      Id: "DMBQ07-A900HQ3L5-000", Name: "LG DD121QWE0", Price: { P: 11000 }, Qty: 5,
+      PreOrdDate: new URL(url).searchParams.get("fields").includes("PreOrdDate") ? "2027/01/15" : "",
+    } }), { headers: { "content-type": "application/json" } });
+    await auditPchome(pchomePreorder, pchomePreorderRaw);
+    assert(pchomePreorderRaw.sourceRows[1].status === "tracking_out_of_stock"
+      && pchomePreorder.price.amount === 12730 && pchomePreorder.historicalLow.amount === 12000,
+      "PChome preorder dates must override a positive Qty even without a preorder title");
+    const backInStock = { ...pchomePreorder, price: { ...pchomePreorder.price, retained: true, note: "保留先前參考價" } };
+    global.fetch = async () => new Response(JSON.stringify({ product: {
+      Id: "DMBQ07-A900HQ3L5-000", Name: "LG DD121QWE0", Price: { P: 12730 }, Qty: 1,
+    } }), { headers: { "content-type": "application/json" } });
+    await auditPchome(backInStock, pchomePreorderRaw);
+    assert(!backInStock.price.retained && !backInStock.price.note.includes("保留先前參考價"),
+      "an available matching SKU should clear its prior stock note even when the amount is unchanged");
     assert(isPreorderListing("【Pre-order】LG DD121QWE0")
       && !isPreorderListing("LG DD121QWE0 現貨；配件預購另計"),
       "only preorder listing prefixes should suppress current product prices");
@@ -3018,6 +3047,16 @@ async function main() {
   );
   assert(utils.escapeHtml(`<a href="x">O'Reilly & Co</a>`) === "&lt;a href=&quot;x&quot;&gt;O&#039;Reilly &amp; Co&lt;/a&gt;", "escapeHtml should escape dangerous characters");
 
+  const rated = {
+    ...products[0], buyUrl: "https://24h.pchome.com.tw/prod/EXAMPLE",
+    retailerRating: { sourceUrl: "https://24h.pchome.com.tw/prod/EXAMPLE", value: 4.8, count: 23, checkedAt: "2026-12-26" },
+  };
+  const ratingText = "PChome 4.8 / 5（23 則，2026-12-26）";
+  assert(templates.cardMarkup(rated).includes(ratingText), "show the listing rating, count and date together");
+  assert(templates.compareTableMarkup([rated]).includes(ratingText), "compare retailer ratings independently of editorial scores");
+  assert(!templates.cardMarkup({ ...rated, buyUrl: "https://example.org/other" }).includes(ratingText), "never transfer ratings to another listing");
+  assert(!templates.cardMarkup({ ...rated, retailerRating: null }).includes("賣場評分"), "do not invent a missing rating");
+
   const foundLowProduct = products.find((product) => product.historicalLow?.status === "found");
   const missingLowProduct = products.find((product) => (
     product.price?.basis === "retailer_current" && product.historicalLow?.status === "not_found"
@@ -3026,6 +3065,17 @@ async function main() {
   assert(missingLowProduct, "fixture should contain a missing historical low product");
   assert(templates.historicalLowInfo(foundLowProduct).sourceUrl, "found historical low should expose a source URL");
   assert(templates.historicalLowInfo(missingLowProduct).label === "無法判定", "missing historical low should show unknown label");
+  for (const [flag, label] of [["retained", "先前參考價"], ["preorder", "預購報價"]]) {
+    const reference = {
+      ...foundLowProduct,
+      price: { ...foundLowProduct.price, basis: "retailer_current", converted: 1, [flag]: true },
+    };
+    const card = templates.cardMarkup(reference);
+    assert(card.includes(label) && !card.includes("查核時價格"), "unavailable price should disclose its status");
+    assert(templates.compareTableMarkup([reference]).includes(label), "comparison should disclose unavailable pricing");
+    assert(templates.historicalLowInfo(reference).label === "待確認" && templates.historicalLowInfo(reference).sourceUrl,
+      "a reference price must keep the low source without triggering a buy signal");
+  }
   const officialSuggestedProduct = products.find((product) => product.price?.basis === "official_suggested");
   assert(officialSuggestedProduct, "catalog fixture must include at least one official suggested price");
   assert(

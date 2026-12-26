@@ -29,6 +29,12 @@
     return product.releaseDate || "找不到";
   }
 
+  function pendingPriceLabel(price) {
+    if (price?.basis !== "retailer_current") return "";
+    if (price.retained) return "先前參考價";
+    return price.preorder ? "預購報價" : "";
+  }
+
   function historicalLowInfo(product) {
     const low = product.historicalLow || {};
     if (product.price?.basis === "official_suggested") {
@@ -43,15 +49,18 @@
         sourceUrl: hasLow ? (low.sourceUrl || "") : "",
       };
     }
-    if (product.price?.basis !== "retailer_current") {
+    const pending = pendingPriceLabel(product.price);
+    if (pending || product.price?.basis !== "retailer_current") {
       const hasLow = low.status === "found" && typeof low.converted === "number" && low.converted > 0;
       return {
         className: "unknown",
-        label: "待覆核",
+        label: pending ? "待確認" : "待覆核",
         lowText: hasLow
           ? `歷史最低價：${utils.formatTwd(low.converted)}`
           : "歷史最低價：找不到",
-        detail: "目前價格基準未標示，不計算與通路史低的差額",
+        detail: pending
+          ? "請確認目前售價及供貨，不判斷入手時機"
+          : "目前價格基準未標示，不計算與通路史低的差額",
         sourceUrl: hasLow ? (low.sourceUrl || "") : "",
       };
     }
@@ -155,6 +164,15 @@
     return `<a href="${utils.escapeHtml(safeUrl)}" target="_blank" rel="noreferrer">${utils.escapeHtml(label)}</a>`;
   }
 
+  function retailerRatingText(product) {
+    const rating = product.retailerRating;
+    if (!rating || rating.sourceUrl !== product.buyUrl) return "";
+    const store = rating.sourceUrl.startsWith("https://24h.pchome.com.tw/") ? "PChome"
+      : rating.sourceUrl.startsWith("https://tw.buy.yahoo.com/") ? "Yahoo 購物中心" : "";
+    if (!store) return "";
+    return `${store} ${rating.value.toFixed(1)} / 5（${rating.count} 則，${rating.checkedAt}）`;
+  }
+
   function issueResearchText(product) {
     const research = product.issueResearch || {};
     if (research.status !== "common_issue") {
@@ -238,11 +256,13 @@
   }
 
   function cardMarkup(product) {
+    const rating = retailerRatingText(product);
     const category = categoryById.get(product.category);
     const isCompared = state.compare.has(product.id);
     const officialSuggested = product.price.basis === "official_suggested";
     const retailerCurrent = product.price.basis === "retailer_current";
-    const priceNote = officialSuggested
+    const pending = pendingPriceLabel(product.price);
+    const priceNote = pending ? "售價及交期請向賣場確認" : officialSuggested
       ? "台灣官方公開建議售價，非通路成交價"
       : retailerCurrent && product.price.currency === "TWD"
         ? product.channel === "global" ? "海外通路新台幣報價；未含國際運費/進口稅" : "台灣通路報價"
@@ -252,7 +272,7 @@
     const priceLabel = officialSuggested
       ? "官方建議售價"
       : retailerCurrent
-        ? "查核時價格"
+        ? pending || "查核時價格"
         : "公開售價";
     const installationText = product.installation
       ? `${({ included_basic: "含基本安裝", excluded: "不含安裝", not_stated: "安裝未標示" })[product.installation.status] || "安裝未標示"}；${product.installation.note}`
@@ -297,6 +317,7 @@
               <span class="field-label">通路風險</span>
               <strong>${utils.escapeHtml(utils.channelLabel(product.channel))}</strong>
               <small>${utils.escapeHtml(product.channel === "global" ? "需自行確認運費、關稅、電壓與保固" : "台灣可信新品通路")}</small>
+              ${rating ? `<small>賣場評分 ${utils.escapeHtml(rating)}</small>` : ""}
             </div>
           </div>
           ${issueResearchMarkup(product)}
@@ -364,9 +385,10 @@
       { label: "價格基準", get: (product) => product.price.basis === "official_suggested"
         ? "官方建議售價"
         : product.price.basis === "retailer_current"
-          ? "通路報價"
+          ? pendingPriceLabel(product.price) || "通路報價"
           : "未標示" },
       { label: "歷史最低價 / 入手時機", get: historicalLowText },
+      { label: "賣場評分", get: (product) => retailerRatingText(product) || "未確認" },
       { label: "負評／災情", get: issueResearchText },
       { label: "上市/發售", get: releaseDateText },
       { label: "規格", get: (product) => product.specs.join(" / ") },
@@ -401,6 +423,8 @@
   }
 
   dashboard.templates = {
+    retailerRatingText,
+    pendingPriceLabel,
     releaseDateText,
     historicalLowInfo,
     historicalLowText,

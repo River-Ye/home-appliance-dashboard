@@ -639,7 +639,8 @@
       "converted": 3580,
       "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-24 賣場標示預購，預計出貨日 2026/12/31 至 2027/01/04。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
@@ -844,7 +845,8 @@
       "converted": 1349,
       "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-24 重查好市多時轉至維護頁，無法核對最新價格與供貨。保留先前會員參考價，購買前請重新確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "Costco 好市多（需會員）（當日價格／供貨待確認）",
@@ -1138,6 +1140,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Tefal%E6%B3%95%E5%9C%8B%E7%89%B9%E7%A6%8F-%E9%A5%97%E6%A8%82%E7%B3%BB%E5%88%97%E4%B8%8D%E6%B2%BE%E9%8D%8B%E5%85%B74%E4%BB%B6%E7%B5%84-28cm%E7%82%92%E9%8D%8B-16cm%E6%B9%AF%E9%8D%8B-16cm%E9%8D%8B%E8%93%8B-%E9%8D%8B%E9%8F%9F-10238240.html",
+      "value": 4.5,
+      "count": 11,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1242,6 +1250,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAWMJ-A900I0PS9",
+      "value": 4,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1663,9 +1677,10 @@
       "currency": "TWD",
       "amount": 5999,
       "converted": 5999,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 恆隆行 P3860 公開活動價 NT$5,999，WMF Fusiontec Mineral 12.5 cm、1.7 L 鉑金色單鍋贈刀叉。未折算贈品、點數或刷卡回饋，活動結束後價格及供貨請重查。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-25 恆隆行 P3860 公開活動價 NT$5,999，WMF Fusiontec Mineral 12.5 cm、1.7 L 鉑金色單鍋贈刀叉。未折算贈品、點數或刷卡回饋，活動結束後價格及供貨請重查。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900JMZA5/000001_1768290148.jpg",
     "buyUrl": "https://inv.hengstyle.com/5f7969d8/P3860",
@@ -1763,7 +1778,8 @@
       "converted": 6850,
       "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-24 賣場標示預購，預計出貨日 2026/12/31 至 2027/01/04。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWTGA900FCHLZ/000001_1745980849.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWTG-A900FCHLZ",
@@ -1942,6 +1958,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEES01-A900IQ6X3",
+      "value": 4.9,
+      "count": 7,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2564,9 +2586,10 @@
       "currency": "TWD",
       "amount": 899,
       "converted": 899,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "IKEA 台灣商品編號 605.801.00，線上有庫存。採一般售價 NT$899，未扣卡友折扣或個人優惠。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：IKEA 台灣商品編號 605.801.00，線上有庫存。採一般售價 NT$899，未扣卡友折扣或個人優惠。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://www.ikea.com/us/en/images/products/hemkomst__1257342_pe925736_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/cookware/pans/hemkomst-art-60580100",
@@ -2780,7 +2803,8 @@
       "converted": 2552,
       "confidence": "Coupang 酷澎 2026-08-20 exact-model 5214.28 公開新品價 NT$2,552，頁面顯示 8 件",
       "basis": "retailer_current",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。",
+      "retained": true
     },
     "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/772459132424242-86a3f0c9-b0b5-49df-bd77-11459011362f.jpg",
     "buyUrl": "https://www.tw.coupang.com/products/de-Buyer-%E7%95%A2%E8%80%B6-%E8%BC%95%E7%A4%A6%E8%97%8D%E9%90%B5%E7%B3%BB%E5%88%97-%E5%96%AE%E6%9F%84%E6%B7%B1%E7%85%8E%E7%82%92%E9%8D%8B-5214.28-1960g%2C-28cm%2C-1%E5%80%8B-466833169661956?itemId=466833169694727&vendorItemId=466833169678337",

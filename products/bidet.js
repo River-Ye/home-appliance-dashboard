@@ -103,6 +103,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAL2N-A900HYYVV",
+      "value": 5,
+      "count": 4,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -202,6 +208,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEDW0R-A900I2TTG",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -700,6 +712,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JVX5O",
+      "value": 5,
+      "count": 8,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -799,6 +817,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JW0LW",
+      "value": 5,
+      "count": 8,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -898,6 +922,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAL6I-A900JEKAD",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2010,7 +2040,8 @@
       "converted": 17501,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,501，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,501，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://i1.momoshop.com.tw/1752761457/goodsimg/0014/229/297/14229297_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/14229297",

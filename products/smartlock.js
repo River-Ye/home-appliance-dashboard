@@ -787,6 +787,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JPZMY",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1624,12 +1630,12 @@
     },
     "issueResearch": {
       "status": "common_issue",
-      "checkedAt": "2026-08-29",
-      "summary": "多位 D200i 使用者跨站反映，原本可使用數月的充電電池後續突然在數天至兩週內大量掉電，更換備用或新電池後仍可能重現。",
+      "checkedAt": "2026-12-26",
+      "summary": "9 位 D200i 使用者在 Reddit 與 Aqara 論壇反映電池續航突然縮短，部分使用者換上備用電池後仍有相同情況。",
       "issues": [
         {
           "title": "充電電池異常快速耗盡",
-          "detail": "部分案例每日約掉電 10%、充滿後三天由 100% 降至 40%，或不到一週耗盡；代理商或維修曾判定感測器或硬體失效，也有使用者懷疑韌體或 Hub 更新，根因尚未一致。另有一例電池膨脹，若出現異常發熱、膨脹或續航暴跌，應立即停用該電池並聯絡原廠。",
+          "detail": "有使用者回報每日掉電一至兩成，另有使用者表示換電池後恢復正常。2026 年 11 月一名聯繫台灣經銷商的使用者說，電池取出靜置 48 小時仍有 98%，裝回鎖內卻快速耗電。12 月另有人因耗盡電量一度無法進門。這些案例無法推算發生率或認定單一原因。曾有電池膨脹個案，遇到膨脹應立即停用該電池並聯絡原廠。",
           "reportCount": 9,
           "sources": [
             {
@@ -1641,6 +1647,21 @@
               "platform": "Aqara Forum",
               "title": "D200i Sudden Battery Drain / Degradation",
               "url": "https://forum.aqara.com/t/d200i-sudden-battery-drain-degradation/298455"
+            },
+            {
+              "platform": "Aqara Forum",
+              "title": "D200i Sudden Battery Drain / Degradation — 第 2 頁",
+              "url": "https://forum.aqara.com/t/d200i-sudden-battery-drain-degradation/298455?page=2"
+            },
+            {
+              "platform": "Aqara Forum",
+              "title": "D200i review. After 2 years, facial recognition spoilt causing severe battery depletion in days",
+              "url": "https://forum.aqara.com/t/d200i-review-after-2-years-facial-recognition-spoilt-causing-severe-battery-depletion-in-days/366657"
+            },
+            {
+              "platform": "Reddit",
+              "title": "aqara doorbell battery issues suddenly — hminnnn 的 D200i 留言",
+              "url": "https://www.reddit.com/r/Aqara/comments/1vebkoo/aqara_doorbell_battery_issues_suddenly/"
             }
           ]
         }
@@ -3372,6 +3393,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JLLZ3",
+      "value": 5,
+      "count": 6,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3588,12 +3615,13 @@
       "amount": 9500,
       "converted": 9500,
       "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "MYFEEL 產品館 WAFERLOCK D310 單組售價 NT$9,500，含原廠標準安裝。特殊門型及追加施工費用請另詢。",
-      "basis": "retailer_current"
+      "note": "MYFEEL 產品館標示預購客製品，報價含原廠標準安裝。請先確認門型、交期及追加施工費。",
+      "basis": "retailer_current",
+      "preorder": true
     },
     "image": "https://cs-a.ecimg.tw/items/DECE36A900EXHPC/000001_1776403865.jpg",
     "buyUrl": "https://www.myfeel-tw.com/products/waferlock-d310",
-    "buyLabel": "MYFEEL 產品館",
+    "buyLabel": "MYFEEL 產品館（預購）",
     "specs": [
       "指紋/卡片/密碼",
       "輔助鎖",
@@ -3787,7 +3815,8 @@
       "converted": 8330,
       "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-17 原頁已無此商品的購買按鈕。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K1WBU/000001_1779862478.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K1WBU",
@@ -5455,6 +5484,110 @@
         }
       ]
     }
+  },
+  {
+    "id": "smartlock-aqara-u400-dl-d06d",
+    "category": "smartlock",
+    "brand": "Aqara",
+    "model": "DL-D06D",
+    "name": "U400 智能門鎖黑色套組（含 M100 網關）",
+    "rank": 57,
+    "topPick": false,
+    "budget": "mid",
+    "channel": "tw",
+    "price": {
+      "currency": "TWD",
+      "amount": 12990,
+      "converted": 12990,
+      "basis": "retailer_current",
+      "confidence": "2026-12-26 賈維斯原頁選取黑色 303_6553，主區與商品標籤均列 12,990 元及現貨。",
+      "note": "含 M100 網關，不含安裝。未扣滿額、會員或贈品優惠。"
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "原頁代安裝選項加 2,500 元。先請技師核對門厚、門向、門縫、鎖體、既有孔位與天地栓，特殊改孔與追加施工另詢。自行安裝導致異常的到府檢查與車馬費自付。"
+    },
+    "image": "https://www.jarvis.com.tw/images/detailed/15/1767600360875_DA4-_-_-uwb_3.png",
+    "buyUrl": "https://www.jarvis.com.tw/aqara-smart-home/aqara-secure/aqara-u400-smart-lock-m100-hub/?combination=303_6553",
+    "buyLabel": "賈維斯智能家居（黑色套組）",
+    "specs": [
+      "類型：美規單舌輔助鎖，黑色 DL-D06D，隨附 M100 網關",
+      "解鎖：相容 Apple 裝置可用 UWB 靠近解鎖，另支援指紋、密碼、NFC 與機械鑰匙",
+      "連線：Matter over Thread、藍牙 5.0。Apple 靠近解鎖需相容的 iPhone 或 Apple Watch 及支援 Thread 的 Apple 家庭中樞",
+      "鎖體：門厚 35–55 mm、門縫 2–10 mm，鎖舌後距 60 或 70 mm。外面板 IP65",
+      "尺寸：外面板 167 × 76 × 25.5 mm，內面板 178 × 76 × 46.9 mm",
+      "供電：可充電鋰離子電池，室外 USB-C 5V DC 緊急供電",
+      "隨附：M100 網關、可充電鋰電池、兩把機械鑰匙、鎖舌與固定配件。NFC 卡另購"
+    ],
+    "description": "雙手提滿東西回家時，相容的 iPhone 或 Apple Watch 放在身上便可靠近開鎖。若家人使用不同平台，也能各自用指紋或密碼出入。",
+    "pros": [
+      "隨附 M100，方便在 Aqara Home 管理門鎖",
+      "保留兩把機械鑰匙與外接緊急供電",
+      "鎖舌後距可調，台灣通路提供安裝評估"
+    ],
+    "cons": [
+      "M100 無法取代 Apple 靠近解鎖需要的家庭中樞",
+      "美規單舌結構，既有多點連動鎖與天地栓須先由技師評估",
+      "標價未含施工，通路保固不含運費與到府服務"
+    ],
+    "bestFor": "家中已有相容 Apple 家庭中樞，玄關門可裝美規單舌輔助鎖，且希望免拿出手機就能開門的家庭。",
+    "recommendation": "先量門厚和鎖舌後距，再確認手機、中樞與門向。若要由賣場安裝，套組加選安裝共 15,490 元，特殊施工另計。只需要指紋或密碼的家庭，可一併比較其他鎖體與含安裝的總價。",
+    "releaseDate": "找不到",
+    "historicalLow": {
+      "status": "not_found",
+      "amount": null,
+      "currency": "TWD",
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-26",
+      "note": "查過賈維斯、克里森、飛比及 FindPrice。僅核對到 DL-D06D 黑色含 M100 的台灣單套價格，未找到可重現的歷史低點。滿額折、海外套組與另含施工的報價均排除。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-26",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DL-D06D\" \"U400\" 問題 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DL-D06D%22%20%22U400%22%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DL-D06D\" \"U400\" 問題 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DL-D06D%22%20%22U400%22%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DL-D06D\" \"U400\" issue",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DL-D06D%22%20%22U400%22%20issue"
+        },
+        {
+          "platform": "Best Buy",
+          "targetHost": "bestbuy.com",
+          "query": "site:bestbuy.com \"DL-D06D\" \"U400\" reviews issues lock battery",
+          "queryUrl": "https://www.google.com/search?q=site%3Abestbuy.com%20%22DL-D06D%22%20%22U400%22%20reviews%20issues%20lock%20battery"
+        }
+      ]
+    },
+    "score": 85,
+    "voltage": "門鎖採可充電鋰離子電池，門外 USB-C 緊急供電為直流 5V。M100 與充電配件請依各自銘牌供電。",
+    "warranty": "台灣賈維斯公司貨保固一年，運費及到府服務另計。可先向賈維斯 04-23299401 或 LINE @jarvistw 諮詢。",
+    "tags": [
+      "美規單舌鎖",
+      "UWB 靠近解鎖",
+      "Matter over Thread",
+      "含 M100",
+      "安裝另計"
+    ]
   }
 ]);
 })();

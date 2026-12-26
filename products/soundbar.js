@@ -403,6 +403,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1406,6 +1412,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12157657",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1604,6 +1616,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAALN-A900HP6MR",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1704,6 +1722,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2452,7 +2476,7 @@
       "不一定能取代完整家庭劇院"
     ],
     "bestFor": "想讓小桌面上的左右喇叭合併擺放的人",
-    "recommendation": "桌面空間有限時可將兩支喇叭合併使用。接電視前，請先確認音訊輸出介面與供電方式。",
+    "recommendation": "桌面可將兩支喇叭合併使用。Yahoo 僅一則評價提到音量偏小，若座位離電視較遠，建議先試聽對白。",
     "score": 81,
     "voltage": "通路頁未標示；購買前確認電源規格",
     "warranty": "保固期限與送修方式請向 Yahoo 購物中心自營賣場確認。",
@@ -2478,41 +2502,41 @@
     },
     "issueResearch": {
       "status": "no_common_issue",
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-26",
       "summary": "截至查核日，查無達門檻的集中負評／災情",
       "issues": [],
       "checkedSources": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Soodatek SS0220-CS2000PBK\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Soodatek%20SS0220-CS2000PBK%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"Soodatek SS0220-CS2000PBK\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Soodatek%20SS0220-CS2000PBK%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:mobile01.com \"SS0220-CS2000PBK\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22SS0220-CS2000PBK%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "mobile01.com"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"Soodatek SS0220-CS2000PBK\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Soodatek%20SS0220-CS2000PBK%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:ptt.cc \"SS0220-CS2000PBK\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22SS0220-CS2000PBK%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "ptt.cc"
         },
         {
           "platform": "Dcard",
-          "query": "site:dcard.tw \"Soodatek SS0220-CS2000PBK\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Soodatek%20SS0220-CS2000PBK%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:dcard.tw \"SS0220-CS2000PBK\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22SS0220-CS2000PBK%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "dcard.tw"
         },
         {
-          "platform": "YouTube",
-          "query": "\"Soodatek SS0220-CS2000PBK\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22Soodatek%20SS0220-CS2000PBK%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "Reddit",
+          "query": "site:reddit.com \"SS0220-CS2000PBK\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22SS0220-CS2000PBK%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
+          "targetHost": "reddit.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Soodatek-2-0%E8%81%B2%E9%81%93%E4%BA%8C%E5%90%88%E4%B8%80Soundbar-SS0220-CS2000PBK-11633433.html",
+      "value": 4.3,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2835,7 +2859,13 @@
       "HDMI eARC",
       "AirPlay 2",
       "Chromecast"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10760816",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "soundbar-klipsch-flexus-core-200",
@@ -3254,7 +3284,8 @@
       "converted": 68900,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 Sony 台灣 HT-A8 列出限時優惠價 58,900 元並要求洽專屬展售店，無法確認官網可直接購買。 保留先前參考價 TWD 68,900，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 Sony 台灣 HT-A8 列出限時優惠價 58,900 元並要求洽專屬展售店，無法確認官網可直接購買。 保留先前參考價 TWD 68,900，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -3530,6 +3561,12 @@
           "queryUrl": "https://www.bing.com/search?q=site%3Areddit.com%20%22Lifestyle%20Ultra%20Soundbar%22%20(issue%20OR%20problem%20OR%20defect%20OR%20noise)"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAANJ-A900K048L",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3653,7 +3690,8 @@
       "converted": 23089,
       "basis": "retailer_current",
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
-      "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -3751,7 +3789,8 @@
       "converted": 19900,
       "basis": "retailer_current",
       "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-24 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "retained": true
     },
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAANJ-A900HZBZV",
     "buyLabel": "PChome（當日價格／供貨待確認）",

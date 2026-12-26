@@ -40,16 +40,16 @@
       "amount": 4290,
       "converted": 4290,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "confidence": "2026-12-26 BenQ 台灣商店核對太空黑款售價與庫存",
+      "note": "2026-12-26 BenQ 台灣商店太空黑款 NT$4,290。官網組合含黑色變壓器贈品，出貨日與贈品內容依下單頁為準。"
     },
     "installation": {
       "status": "not_stated",
       "note": "不涉及固定配線施工；自行安裝前須核對螢幕頂邊、夾具、曲率及額定USB供電，購買頁未列到府安裝服務。"
     },
     "image": "https://image.benq.com/is/image/benqco/screenbar-pro-black-01?$ResponsivePreset$&fmt=png-alpha",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10991450",
-    "buyLabel": "Yahoo 購物中心（自營）（當日價格／供貨待確認）",
+    "buyUrl": "https://www.benq.com/zh-tw/lighting/monitor-light/screenbar-pro/buy.html",
+    "buyLabel": "BenQ 台灣商店（太空黑）",
     "specs": [
       "類型：桌機螢幕掛燈",
       "配光：ASYM-Light 非對稱前向桌面照明",
@@ -136,8 +136,8 @@
       "amount": 5790,
       "converted": 5790,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "BenQ 台灣商城 ScreenBar Halo 2 無線旋鈕版。採公開單件售價，未計入會員券、點數或信用卡回饋。"
+      "confidence": "2026-12-26 核對品牌台灣商店商品主區與庫存",
+      "note": "2026-12-26 BenQ 台灣商店 ScreenBar Halo 2 螢幕智能掛燈 售 NT$5,790，有現貨。未扣會員折抵、加購或贈品。"
     },
     "installation": {
       "status": "not_stated",
@@ -233,7 +233,8 @@
       "converted": 3490,
       "basis": "retailer_current",
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 原頁 E1133 掛燈單品 2,990 元仍為預購，預計 1 月中旬到貨。 保留先前參考價 TWD 3,490，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 原頁 E1133 掛燈單品 2,990 元仍為預購，預計 1 月中旬到貨。 保留先前參考價 TWD 3,490，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -616,8 +617,8 @@
       "amount": 3290,
       "converted": 3290,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "BenQ 台灣商城 ScreenBar 標準款。採公開單件售價，未計入會員券、點數或信用卡回饋。"
+      "confidence": "2026-12-26 核對品牌台灣商店商品主區與庫存",
+      "note": "2026-12-26 BenQ 台灣商店 ScreenBar 螢幕智能掛燈 售 NT$3,290，有現貨。未扣會員折抵、加購或贈品。"
     },
     "installation": {
       "status": "not_stated",
@@ -913,7 +914,8 @@
       "converted": 2490,
       "basis": "retailer_current",
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 已選單掛燈含無線控制器與線材，2,199 元為預購價，預計 1 月中旬到貨。 保留先前參考價 TWD 2,490，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 已選單掛燈含無線控制器與線材，2,199 元為預購價，預計 1 月中旬到貨。 保留先前參考價 TWD 2,490，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1105,7 +1107,8 @@
       "amount": 5690,
       "converted": 5690,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 人工核對官方台灣商城／代理商單品選項公開價格，不扣會員折抵、信用卡回饋或加購優惠。"
+      "confidence": "2026-12-26 核對品牌台灣商店商品主區與庫存",
+      "note": "2026-12-26 BenQ 台灣商店 iScreenBar 螢幕智能掛燈 售 NT$5,690，有現貨。未扣會員折抵、加購或贈品。"
     },
     "installation": {
       "status": "not_stated",
@@ -1182,7 +1185,8 @@
       "converted": 3435,
       "basis": "retailer_current",
       "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
-      "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。同版本供貨待確認，保留先前參考價。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。同版本供貨待確認，保留先前參考價。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1861,7 +1865,8 @@
       "converted": 2972,
       "basis": "retailer_current",
       "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
-      "note": "2026-12-24 官方標示缺貨，保留先前參考價 USD 89.99。未含國際運費及進口稅，供電、插頭與台灣保固須另確認。"
+      "note": "2026-12-24 官方標示缺貨，保留先前參考價 USD 89.99。未含國際運費及進口稅，供電、插頭與台灣保固須另確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",

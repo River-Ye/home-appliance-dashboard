@@ -259,7 +259,13 @@
       "金屬外殼",
       "被動式無風扇",
       "3 年保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFBY-A900KAR24",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "network-switch-tplink-tl-sg108",
@@ -386,7 +392,13 @@
       "金屬外殼",
       "無風扇",
       "3 年保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAF2J-A75089227",
+      "value": 5,
+      "count": 406,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "network-switch-tplink-ls108g",
@@ -894,7 +906,13 @@
       "金屬外殼",
       "無風扇",
       "3 年保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSBC0Z-A900FK2PR",
+      "value": 5,
+      "count": 8,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "network-switch-netgear-gs108x",
@@ -1031,7 +1049,13 @@
       "金屬外殼",
       "無風扇",
       "5 年保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFBY-A900HAYMQ",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "network-switch-dlink-dgs-1100-08v2",
@@ -1561,7 +1585,13 @@
       "金屬外殼",
       "無風扇",
       "5 年保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN3C-A900JMZD8",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "network-switch-netgear-ms308",
@@ -1823,7 +1853,13 @@
       "金屬外殼",
       "無風扇",
       "3 年保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAF0I-A900H07T7",
+      "value": 5,
+      "count": 43,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "network-switch-netgear-ms308e",
@@ -1950,7 +1986,13 @@
       "金屬外殼",
       "無風扇",
       "5 年保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJA-A900HYYPE",
+      "value": 5,
+      "count": 5,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "network-switch-tplink-sg3210x-m2",

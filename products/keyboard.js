@@ -710,8 +710,9 @@
       "amount": 4840,
       "converted": 4840,
       "basis": "retailer_current",
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 PChome 同RZ03-04981500-R3T1公開價NT$4,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-25 PChome 同RZ03-04981500-R3T1公開價NT$4,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -809,7 +810,8 @@
       "converted": 2990,
       "basis": "retailer_current",
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 Keychron 台灣官網已選定 KBKCV6MR1，本版本售罄，僅能登記到貨通知。 保留先前參考價 TWD 2,990，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 Keychron 台灣官網已選定 KBKCV6MR1，本版本售罄，僅能登記到貨通知。 保留先前參考價 TWD 2,990，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1006,7 +1008,8 @@
       "converted": 3690,
       "basis": "retailer_current",
       "confidence": "2026-08-31 根代理Chrome確認銀軸中文獨立SKU可售。採頁面未折3690；先前3321九折及另頁3490首購價無法跨狀態還原為通用優惠，不採銀行/會員回饋。",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1201,8 +1204,9 @@
       "amount": 16290,
       "converted": 16290,
       "basis": "retailer_current",
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同90MP03MA-BKTA01公開價NT$16,290，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-01 PChome 同90MP03MA-BKTA01公開價NT$16,290，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1283,7 +1287,13 @@
       "三模連線",
       "8000Hz",
       "熱插拔"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAHH2-A900HOOKK",
+      "value": 5,
+      "count": 54,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "keyboard-keychron-b1-pro",
@@ -1303,7 +1313,8 @@
       "converted": 1290,
       "basis": "retailer_current",
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 Keychron 台灣官網已選定 KBKCB1PK1，本版本售罄，僅能登記到貨通知。 保留先前參考價 TWD 1,290，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 Keychron 台灣官網已選定 KBKCB1PK1，本版本售罄，僅能登記到貨通知。 保留先前參考價 TWD 1,290，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1816,7 +1827,13 @@
       "數字區",
       "線性紅軸",
       "電競推薦"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSBC1T-A900GRO89",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "keyboard-corsair-k70-core-mlx-red",
@@ -1836,7 +1853,8 @@
       "converted": 1811,
       "basis": "retailer_current",
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1936,7 +1954,8 @@
       "converted": 4290,
       "basis": "retailer_current",
       "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 原頁已無此商品的購買按鈕。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-22 原頁已無此商品的購買按鈕。保留先前參考價，實際售價及交期請向通路確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -2035,7 +2054,8 @@
       "converted": 6437,
       "basis": "retailer_current",
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 原配置尚未選定外殼及配列，無法由起售價認定黑色 ANSI 完整成品價格。 保留先前參考價 TWD 6,437，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "2026-12-15 原配置尚未選定外殼及配列，無法由起售價認定黑色 ANSI 完整成品價格。 保留先前參考價 TWD 6,437，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -2928,8 +2948,8 @@
       "amount": 3990,
       "converted": 3990,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Keychron 台灣官網已選定 KBKCK2HF1，單件公開價 3,990 元。"
+      "confidence": "2026-12-26 核對原刊登型號、選定版本、售價與供貨",
+      "note": "2026-12-26 Keychron 台灣官方商店 KBKCK2HF1 黑色木飾特仕版有現貨，原價 4,990 元，特價 3,990 元。"
     },
     "installation": {
       "status": "not_stated",
@@ -3126,7 +3146,8 @@
       "amount": 7490,
       "converted": 7490,
       "basis": "retailer_current",
-      "confidence": "2026-10-23 Chrome實頁：主商品黑色美式RZ03-05520100-R3M1售7490，可加購物車及配送台灣；未採相關非Pro型號6290起價。"
+      "confidence": "2026-12-26 Razer 台灣完整料號頁核對選項、單件價格與供貨",
+      "note": "2026-12-26 Razer 台灣 Huntsman V3 Pro Tenkeyless 8KHz - US - 黑色 單件 NT$7,490，有配送與加入購物車選項，不另扣會員回饋。"
     },
     "image": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/hb9/h24/9980311076894/huntsman-v3-pro-tkl-8khz-b-500x500.png",
     "buyUrl": "https://www.razer.com/tw-zh/gaming-keyboards/razer-huntsman-v3-pro-tenkeyless-8khz/RZ03-05520100-R3M1",
@@ -3633,8 +3654,9 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-03 良興214830原生主價／白色中文雪軸／正常供貨與可用購買動作核對",
-    "note": "良興同雪軸中文單品公開NT$5,490；未扣新會員折50、門市取貨1%、點數、信用卡或贈品價值。原頁正常供貨、部分門市少量庫存，網購交期仍依通路確認。"
+    "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+    "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：良興同雪軸中文單品公開NT$5,490；未扣新會員折50、門市取貨1%、點數、信用卡或贈品價值。原頁正常供貨、部分門市少量庫存，網購交期仍依通路確認。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -3715,6 +3737,122 @@
     "PBT熱昇華",
     "可拆手托"
   ]
-}
+},
+  {
+    "id": "keyboard-razer-huntsman-v3-he-magnetic-tkl-8k-cht",
+    "category": "keyboard",
+    "brand": "Razer",
+    "model": "RZ03-05920800-R3T1",
+    "name": "Huntsman V3 HE Magnetic Tenkeyless 8KHz 繁中霍爾磁軸電競鍵盤",
+    "rank": 38,
+    "budget": "premium",
+    "score": 83,
+    "channel": "tw",
+    "topPick": false,
+    "type": "magnetic",
+    "variantFamily": "Razer Huntsman V3 HE Magnetic Tenkeyless 8KHz",
+    "price": {
+      "currency": "TWD",
+      "amount": 4990,
+      "converted": 4990,
+      "basis": "retailer_current",
+      "confidence": "2026-12-26 Razer 台灣官方商店已選無數字鍵、繁體中文鍵盤，售價 NT$4,990，列有可下單和配送選項。",
+      "note": "單把完整鍵盤，未扣點數、首購券或刷卡優惠。"
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "自行以 USB 連接，進階功能另透過 Razer Synapse 設定。未列到府安裝。"
+    },
+    "image": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/h31/h01/10240652869662/huntsman-v3-he-mag-tkl-8k-500x500.png",
+    "buyUrl": "https://www.razer.com/tw-zh/gaming-keyboards/razer-huntsman-v3-he-magnetic-8khz/RZ03-05920800-R3T1",
+    "buyLabel": "Razer 台灣官方商店（繁中 TKL）",
+    "specs": [
+      "類型：霍爾效應磁軸有線電競鍵盤，全套成品",
+      "配列：TKL 無數字鍵區，保留獨立方向鍵",
+      "鍵帽語言／材質：原生繁體中文版本，雙射出成型 PBT",
+      "軸體：Razer™ 霍爾效應磁軸；可調觸發距離 0.1–4.0 mm，支援快速觸發",
+      "熱插拔：不支援，原廠 FAQ 明確說明",
+      "連線：可拆式 USB Type-C 有線連接",
+      "回報率：最高 8000 Hz，可在 Synapse 設定",
+      "供電／續航：USB 有線供電，無電池續航，額定電壓與電流未標示",
+      "系統／軟體：支援 PC 版 Razer Synapse 與 Synapse Web，最多 6 組內建設定檔",
+      "尺寸：查不到",
+      "重量：查不到",
+      "隨附配件：官網列可拆式 Type-C 線，繁中版其餘盒內配件未標示"
+    ],
+    "description": "Huntsman V3 系列增加霍爾磁軸版本，可把日常打字和競技遊戲的觸發深度分開設定。繁中 TKL 配列能保留方向鍵，右側也能留空間給滑鼠。",
+    "pros": [
+      "輸入深度能依需求調整，可在鍵盤上切換設定檔",
+      "繁中雙射 PBT 鍵帽，台灣官方商店直售"
+    ],
+    "cons": [
+      "不支援熱插拔，沒有無線連線或獨立數字區",
+      "同系列有更新韌體後按鍵暫停反應的個案，無法確認是繁中版本",
+      "繁中型號的機身尺寸與淨重尚無可靠數據"
+    ],
+    "bestFor": "需要繁中鍵帽、可調觸發深度和有線高回報率的競技玩家。",
+    "recommendation": "先以預設觸發點試打，再依遊戲調低按鍵行程。購後測試長時間連線及喚醒，並確認賽事是否允許 Snap Tap 與 Snap Flex。",
+    "releaseDate": "找不到",
+    "historicalLow": {
+      "status": "not_found",
+      "amount": null,
+      "currency": "TWD",
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-26",
+      "note": "飛比與 BigGo 搜尋同一繁中料號時，酷澎快照分別為 4,640、4,890 元。未核實折扣條件及歷史成交日期，保留史低未確認。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-26",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RZ03-05920800-R3T1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RZ03-05920800-R3T1%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RZ03-05920800-R3T1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RZ03-05920800-R3T1%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RZ03-05920800-R3T1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RZ03-05920800-R3T1%22"
+        },
+        {
+          "platform": "Razer Insider",
+          "targetHost": "insider.razer.com",
+          "query": "site:insider.razer.com \"RZ03-05920800-R3T1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Ainsider.razer.com%20%22RZ03-05920800-R3T1%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RZ03-05920800-R3T1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RZ03-05920800-R3T1%22"
+        }
+      ]
+    },
+    "voltage": "USB Type-C 有線供電，原廠繁中商品頁未明列額定 V／A。",
+    "warranty": "Razer 台灣官方商店購買，鍵盤享兩年有限保固，請保留購買證明。",
+    "tags": [
+      "繁中鍵帽",
+      "霍爾磁軸",
+      "TKL",
+      "8000Hz",
+      "電競"
+    ]
+  }
 ]);
 })();

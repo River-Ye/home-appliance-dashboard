@@ -790,6 +790,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAGCM-A900FQ3JZ",
+      "value": 5,
+      "count": 26,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2174,6 +2180,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFEM-A900F9H1Y",
+      "value": 4.9,
+      "count": 76,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2259,6 +2271,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DYANAI-A900HNEUP",
+      "value": 5,
+      "count": 91,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2358,6 +2376,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN09-A900IK1F1",
+      "value": 5,
+      "count": 296,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2556,6 +2580,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11911072",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2754,6 +2784,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJA-A900JUQYP",
+      "value": 4.9,
+      "count": 23,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2938,6 +2974,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900HRBD9",
+      "value": 4.9,
+      "count": 69,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3028,6 +3070,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11189299",
+      "value": 5,
+      "count": 4,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3150,7 +3198,8 @@
       "converted": 7777,
       "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-17 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJAA900IFBVA/000001_1780997121.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJA-A900IFBVA",
@@ -3431,6 +3480,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFKS-A900HEQVN",
+      "value": 5,
+      "count": 7,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -4830,7 +4885,8 @@
       "converted": 25888,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 蝦皮商品頁要求登入，未能核對公開售價或庫存。 保留先前參考價 TWD 25,888，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 蝦皮商品頁要求登入，未能核對公開售價或庫存。 保留先前參考價 TWD 25,888，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/FA249918-389C-497B-9E90-71E3E88A2E99",
     "buyUrl": "https://shopee.tw/ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE25000-Edition-20-WiFi7%E8%B7%AF%E7%94%B1%E5%99%A8-i.28706135.43232449392",
@@ -5011,6 +5067,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900HUUKE",
+      "value": 5,
+      "count": 133,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -5153,7 +5215,8 @@
       "converted": 14999,
       "basis": "retailer_current",
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 14,999，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 14,999，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://i4.momoshop.com.tw/1749042676/goodsimg/0014/057/325/14057325_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/14057325",
@@ -6420,6 +6483,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Deco%20BE65-5G%22%20"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN5B-A900JS1SL",
+    "value": 5,
+    "count": 9,
+    "checkedAt": "2026-12-26"
   }
 }
 ]);

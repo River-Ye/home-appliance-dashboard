@@ -116,7 +116,13 @@
       "Dual TrueSteam",
       "熱泵",
       "台灣 110V"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRUQ",
+      "value": 5,
+      "count": 4,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "garmentcare-lg-e523mw",
@@ -450,7 +456,13 @@
       "5 件",
       "HandySteamer",
       "雪霧白"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRRX",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "garmentcare-lg-r723mg",
@@ -560,7 +572,13 @@
       "5 件",
       "Dual TrueSteam",
       "鏡面"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRSW",
+      "value": 4.9,
+      "count": 9,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "garmentcare-lg-e523ir",
@@ -685,9 +703,10 @@
       "currency": "USD",
       "amount": 2199,
       "converted": 72636,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-26 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-13 LG SC5GMR80H 同規格原購買頁公開價 USD 2,199，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "2026-12-26 LG 美國官網未能確認可購庫存。保留先前參考價，未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "retained": true
     },
     "image": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/80ff5e54-eada-4b61-a822-7b8e27555153/Styler-SC5GMR80H-gallery-01_5000x5000?io=transform:fill,width:1024",
     "buyUrl": "https://www.lg.com/us/washers-dryers/lg-sc5gmr80h-styler-steam-closet",
@@ -797,9 +816,10 @@
       "currency": "USD",
       "amount": 1999,
       "converted": 66030,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-26 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-13 LG SC5MAR4G 同規格原購買頁公開價 USD 1,999，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "2026-12-26 LG 美國官網未能確認可購庫存。保留先前參考價，未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "retained": true
     },
     "image": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/98065e7a-bef7-4fef-9ab3-8354575893da/Styler-SC5MAR4G-gallery-01_5000x5000?io=transform:fill,width:1024",
     "buyUrl": "https://www.lg.com/us/washers-dryers/lg-sc5mar4g-styler-steam-closet",
@@ -1912,7 +1932,8 @@
       "converted": 67061,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
       "note": "2026-12-15 Sofmap 列 328,680 日圓，須調貨，預計約一個半月出貨。 保留先前參考價 JPY 328,680，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://panasonic.jp/content/experience-fragments/panasonic/jp/ja/content/smartcloset/products/HCC-R600AR/lp4_ind1_HCC-R600AR_cxf/master/_jcr_content/root/c_lay014/c_lay001_434717760_c_1343778137/c_lay011/c_gen003.coreimg.png/1743734842467/hcc-r600al-link-864x648-250403.png",
     "buyUrl": "https://www.sofmap.com/product_detail.aspx?sku=24993039",

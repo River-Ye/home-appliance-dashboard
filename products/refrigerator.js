@@ -108,6 +108,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-NR-B271TV-S1-268L-%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-%E6%99%B6%E9%88%A6%E9%8A%80-11252956.html",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -213,6 +219,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-NR-B171TV-S1-167L-%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-%E6%99%B6%E9%88%A6%E9%8A%80-11252958.html",
+      "value": 5,
+      "count": 4,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -318,6 +330,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-217%E5%85%AC%E5%8D%87-%E6%99%BA%E6%85%A7%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-%E6%98%9F%E8%BE%B0%E9%8A%80-GN-L217SVN-11979117.html",
+      "value": 5,
+      "count": 9,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -854,6 +872,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11996796",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1062,6 +1086,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SAMSUNG%E4%B8%89%E6%98%9F-237%E5%85%AC%E5%8D%87-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1-RT22M4015S8-TW-11647216.html",
+      "value": 5,
+      "count": 4,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1167,6 +1197,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-%E6%98%9F%E6%BC%BE%E7%BE%8E%E6%BB%BF%E4%B8%8A%E5%86%B7%E8%97%8F%E4%B8%8B%E5%86%B7%E5%87%8D%E8%AE%8A%E9%A0%BB%E7%8E%BB%E7%92%83%E7%9B%B4%E5%86%B7%E5%BC%8F%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-SR-F12GD-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-%E8%88%8A%E6%A9%9F%E5%9B%9E%E6%94%B6-12028482.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1183,7 +1219,8 @@
       "converted": 16500,
       "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心自營（當日價格／供貨待確認）",
@@ -1272,6 +1309,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/%E9%A0%90%E8%B3%BC%E5%95%86%E5%93%81-%E9%A0%90%E8%A8%884-1%E5%BE%8C%E4%BE%9D%E5%BA%8F%E7%99%BC%E8%B2%A8-SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-430%E5%85%AC%E5%8D%87%E4%B8%80%E7%B4%9A%E8%83%BD%E6%95%88%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-SR-V430-10961354.html",
+      "value": 4.7,
+      "count": 81,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1288,7 +1331,8 @@
       "converted": 11900,
       "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-25 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心自營（當日價格／供貨待確認）",
@@ -1377,6 +1421,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-250L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C238BV-10096667.html",
+      "value": 4.9,
+      "count": 28,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1586,6 +1636,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-192L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C192BV1-10126857.html",
+      "value": 4.9,
+      "count": 32,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2009,6 +2065,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-370L-%E4%B8%80%E7%B4%9A%E8%AE%8A%E9%A0%BB-%E6%98%9F%E7%BE%8E%E6%BB%BF%E5%85%A9%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1-SR-C37D-K5-%E9%88%A6%E9%87%91%E9%BB%91-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-%E8%88%8A%E6%A9%9F-10265782.html",
+      "value": 4.7,
+      "count": 8,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2114,6 +2176,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/%E9%A0%90%E8%B3%BC-SAMPO%E8%81%B2%E5%AF%B6-250L-%E4%B8%80%E7%B4%9A%E8%AE%8A%E9%A0%BB-%E6%98%9F%E7%BE%8E%E6%BB%BF%E5%85%A9%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1-SR-C25D-G6-%E6%98%9F%E8%BE%B0%E7%81%B0-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-10265781.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2337,7 +2405,8 @@
       "converted": 27899,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h27/h0a/121680122413086.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/Panasonic-650-L-Double-Door-Inverter-Fridge-NR-B65CV-S/p/138021",

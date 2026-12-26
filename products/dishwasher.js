@@ -15,37 +15,37 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR1PA900I386D/000001_1738721735.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 19900,
-      "converted": 19900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 Panasonic 商城頁未顯示商品內容，無法核對公開售價或供貨。 保留先前參考價 TWD 19,900，購前請先確認供貨與實際金額。",
-      "basis": "retailer_current"
+      "amount": 22000,
+      "converted": 22000,
+      "basis": "retailer_current",
+      "confidence": "2026-12-26 老王電器同型號主商品價及庫存",
+      "note": "含標準安裝與舊機回收。另查安庭團購網單機 NT$21,300，基本安裝另收 NT$1,200–1,500，請依地址確認。"
     },
     "channel": "tw",
-    "buyLabel": "Panasonic 台灣官方商城（供貨待確認）",
-    "buyUrl": "https://pstw.panasonic.com.tw/Shop/Product/Detail/LCF62QQ5R9LMV776ZM97",
+    "buyLabel": "老王電器（含標準安裝）",
+    "buyUrl": "https://www.unbox.tw/product/%E3%80%90panasonic-%E5%9C%8B%E9%9A%9B%E3%80%91%E8%87%AA%E5%8B%95%E6%B4%97%E7%A2%97%E6%A9%9F-np-k1ywhr2tw",
     "specs": [
-      "洗碗機：Panasonic NP-K1YWHR2TW，6人份桌上型；官方服務站另行聯繫免費安裝",
+      "洗碗機：Panasonic NP-K1YWHR2TW，6 人份桌上型",
       "尺寸：寬 55 x 深 34.4 x 高 59.8 cm",
-      "容量/安裝型式依商品頁標示",
-      "Panasonic 台灣官方商城公開CLUB會員優惠價；需免費加入會員",
-      "排除福利品與配件"
+      "開門深度 57.9 cm，重量約 20 kg",
+      "110 V／60 Hz，1,180 W",
+      "須接進排水，含標準安裝"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "這款六人份桌上型洗碗機適合小家庭。關門時深度 34.4 cm，開門後需要 57.9 cm，量檯面時也要留出前方走道和水管空間。",
     "pros": [
-      "從入門免安裝到高階嵌入式都有覆蓋",
-      "品牌售後與零件取得性納入考量",
-      "同型號以可信通路低價查核"
+      "桌上型可保留櫥櫃空間",
+      "深度 34.4 cm，適合較淺的流理台",
+      "報價含標準安裝與舊機回收"
     ],
     "cons": [
-      "需確認進排水、櫃體尺寸與門片開啟空間",
-      "嵌入式與 220V 機種安裝成本較高",
-      "容量標示需對照實際餐具習慣"
+      "開門後需要 57.9 cm 深度",
+      "六人份仍須按常用鍋具、餐盤尺寸估算",
+      "進排水改接及特殊施工可能另計"
     ],
     "bestFor": "想依家庭人數、廚房形式與安裝條件挑選洗碗機的人。",
-    "recommendation": "本類 Top Pick：Panasonic NP-K1YWHR2TW 價格、台灣售後與 6 人份容量最均衡，適合多數小家庭或雙人家庭。",
-    "voltage": "多數為 110V 或依機型不同；需確認插座、專用迴路、進排水與櫃體尺寸",
-    "warranty": "Panasonic 台灣官方售後；保固期限與免費安裝範圍以下單時原廠條款為準",
+    "recommendation": "適合希望保留櫥櫃的小家庭。先量檯面寬度與開門空間，確認進排水位置，再用含安裝的總價比較。",
+    "voltage": "台灣 110 V／60 Hz，1,180 W。安裝前確認插座、迴路及接地。",
+    "warranty": "台灣原廠公司貨，年限與保固範圍依原廠保證書。保留發票或訂單，店家可代聯絡原廠維修。",
     "score": 94,
     "budget": "value",
     "tags": [
@@ -110,7 +110,7 @@
     },
     "installation": {
       "status": "included_basic",
-      "note": "官方訂購說明明示物流只配送，服務站將在訂單成立後3–5個工作天內聯繫免費安裝；不代表送貨當天完成安裝，額外管材與特殊施工的適用範圍下單前向原廠確認。"
+      "note": "老王電器含標準安裝與舊機回收，通路標示約 3–7 天。特殊水龍頭、管線延長與額外施工需另詢，先提供現場照片確認。"
     }
   },
   {
@@ -338,7 +338,8 @@
       "converted": 15111,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -546,7 +547,8 @@
       "converted": 28888,
       "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1677,6 +1679,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR0P-A900JBV02",
+      "value": 5,
+      "count": 4,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1776,6 +1784,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR17-A900IHTZ3",
+      "value": 4.8,
+      "count": 5,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3143,7 +3157,8 @@
       "converted": 22464,
       "basis": "retailer_current",
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 22,464，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 22,464，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://www.haierpro.com.tw/wp-content/uploads/haier海爾變頻獨嵌兩用洗碗機-正面.png",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14498165",
@@ -3360,7 +3375,8 @@
       "converted": 39888,
       "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "installation": {
       "status": "included_basic",
@@ -3460,7 +3476,8 @@
       "converted": 49888,
       "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "installation": {
       "status": "included_basic",
@@ -3955,7 +3972,8 @@
     "converted": 44010,
     "basis": "retailer_current",
     "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 44,010，購前請先確認供貨與實際金額。"
+    "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 44,010，購前請先確認供貨與實際金額。",
+    "retained": true
   },
   "image": "https://panasonic.scene7.com/is/image/Panasonic/ast-3092347?fmt=png-alpha&wid=644&hei=644",
   "buyUrl": "https://www.momoshop.com.tw/product/15855420",

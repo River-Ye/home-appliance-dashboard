@@ -21,7 +21,8 @@
       "converted": 19900,
       "confidence": "2026-12-22 預購價，交期待確認",
       "note": "萬家福銀灰 HEPA 版預購價 NT$19,900，採客訂交貨，配送日期由專人另行聯繫。未扣除結帳優惠。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "preorder": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900JVQDR/000001_1775552057.jpg",
     "buyUrl": "https://online.uni-prosperity.com.tw/zh/dyson%E6%88%B4%E6%A3%AE/4110007400101.html",
@@ -43,7 +44,7 @@
       "集塵筒容量較小"
     ],
     "bestFor": "日常灰塵、毛髮、地板與床墊快速清潔。",
-    "recommendation": "綜合推薦：Dyson V12 輕量、雷射偵測與清潔評價穩，台灣通路售後清楚，比更大機種更常被拿起來用。",
+    "recommendation": "銀灰 HEPA 版適合常做局部清潔、重視輕量手感的人。萬家福這組為預購，先確認交期、無痕軟毛塵刷及伸縮軟管是否隨附。",
     "score": 93,
     "voltage": "110V 台灣公司貨",
     "warranty": "萬家福台灣商品頁標示銀灰 SV46 保固兩年，請留存購買憑證，實際範圍依保證書。",
@@ -118,13 +119,14 @@
       "currency": "TWD",
       "amount": 17111,
       "converted": 17111,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-26 預購，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 賣場標示預購，最晚出貨日為 2027/01/15。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-26 PChome 預購報價 NT$15,886，預計出貨 2027/01/15。保留先前參考價，交期請向賣場確認。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLX9W/000001_1744871467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLX9W",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（預購）",
     "specs": [
       "280W 吸力",
       "自動集塵",
@@ -201,6 +203,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLX9W",
+      "value": 4.9,
+      "count": 76,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -216,13 +224,14 @@
       "currency": "TWD",
       "amount": 11111,
       "converted": 11111,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 賣場標示預購，最晚出貨日為 2027/01/15。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-26 預購，保留先前參考價",
+      "note": "2026-12-26 PChome 預購報價 NT$11,111，預計出貨 2027/01/15。保留先前參考價，交期請向賣場確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900JI8XJ/000001_1764582934.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900JI8XJ",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（預購）",
     "specs": [
       "無線吸塵",
       "濕拖吸頭",
@@ -299,6 +308,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900JI8XJ",
+      "value": 5,
+      "count": 26,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -397,6 +412,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAXB5-A900JFCJP",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -900,13 +921,14 @@
       "currency": "TWD",
       "amount": 25111,
       "converted": 25111,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-26 預購，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 賣場標示預購，最晚出貨日為 2027/01/15。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-26 PChome 預購報價 NT$25,111，預計出貨 2027/01/15。保留先前參考價，交期請向賣場確認。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLXAQ/000001_1744871444.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLXAQ",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（預購）",
     "specs": [
       "280W 吸力",
       "蒸氣濕拖",
@@ -983,6 +1005,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLXAQ",
+      "value": 5,
+      "count": 47,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1099,7 +1127,8 @@
       "converted": 6111,
       "basis": "retailer_current",
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 6,111，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 6,111，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1666,6 +1695,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900JB7FR",
+      "value": 5,
+      "count": 80,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1764,6 +1799,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAXB5-A900JCN6G",
+      "value": 5,
+      "count": 19,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2270,7 +2311,8 @@
       "converted": 26425,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://m.media-amazon.com/images/I/61Yuy5vtWFL._AC_SL1500_.jpg",
     "buyUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
@@ -2459,6 +2501,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900K78B0",
+      "value": 4.9,
+      "count": 7,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2579,10 +2627,10 @@
       "currency": "TWD",
       "amount": 9990,
       "converted": 9990,
-      "confidence": "Jarvis 家電 2026-08-14 exact-model 台灣新品頁公開售價",
+      "confidence": "2026-12-26 賈維斯 PV-XH4P 商品頁標示現貨與單件售價",
       "basis": "retailer_current"
     },
-    "image": "https://www.hitachi-homeappliances.com.tw/upload/products/pgroup23542504032531.jpg",
+    "image": "https://www.jarvis.com.tw/images/detailed/15/pvxh4p-main.jpg",
     "buyUrl": "https://www.jarvis.com.tw/appliances/hitachi/vacuum-hitachi/hitachi-pvxh4p/",
     "buyLabel": "Jarvis 家電",
     "installation": {
@@ -2688,7 +2736,8 @@
       "converted": 13900,
       "confidence": "新光三越 skm online 2026-08-20 exact-model 台灣新品頁公開售價",
       "basis": "retailer_current",
-      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。 2026-10-31 原新光三越頁404，改連三星台灣exact型號官方產品／購買地點頁；本次原頁未顯示可購價格，保留舊13900元參考價，並非本次確認現價或庫存。"
+      "note": "2026-11-04 原來源本輪顯示無庫存／售完，尚未確認其他可信通路可購現價；金額保留為先前參考價，通路缺貨不等同原廠停產。 2026-10-31 原新光三越頁404，改連三星台灣exact型號官方產品／購買地點頁；本次原頁未顯示可購價格，保留舊13900元參考價，並非本次確認現價或庫存。",
+      "retained": true
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/vs70h18gzg-tw/gallery/tw-jet-fit-stick-vs70h18gzg-tw-550961394?$624_468_PNG$",
     "buyUrl": "https://www.samsung.com/tw/vacuum-cleaners/stick/vs70h-stick-vc-with-super-lightweight-powerful-jet-fit-180w-satin-greige-vs70h18gzg-tw/",
@@ -2779,7 +2828,8 @@
       "converted": 12499,
       "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-19 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-19 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "retained": true
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/Roborock_F25_ACE_Pro_ID.png?v=1766373303&width=600",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/Roborock-Floor-Scrubber-F25-ACE-Pro-WD5M14A/p/163011",
@@ -2871,7 +2921,8 @@
       "converted": 10924,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 10,924，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 10,924，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://i4.momoshop.com.tw/1786613003/goodsimg/0015/540/464/15540464_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/15540464",
@@ -3248,7 +3299,8 @@
       "converted": 17111,
       "basis": "retailer_current",
       "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "12 月 23 日官網標示預購 NT$17,688，預計 1 月下旬依序出貨。保留先前參考價，現價及交期請向通路確認。"
+      "note": "12 月 23 日官網標示預購 NT$17,688，預計 1 月下旬依序出貨。保留先前參考價，現價及交期請向通路確認。",
+      "retained": true
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/F25_Ultra_Steam_Gen_2_1_1200x1200.png?v=1790784065",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2",
@@ -3438,8 +3490,9 @@
       "currency": "TWD",
       "amount": 6612,
       "converted": 6612,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 PChome 同F204公開價NT$6,612，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-15 PChome 同F204公開價NT$6,612，未另扣個人券、點數與信用卡回饋。",
+      "retained": true
     },
     "installation": {
       "status": "excluded",
@@ -3844,6 +3897,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFP81835S%22"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMAXBD-A900JXCLO",
+    "value": 4.9,
+    "count": 111,
+    "checkedAt": "2026-12-26"
   }
 },
 {
@@ -3974,6 +4033,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFW81713%22"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMAXBD-A900KCKBU",
+    "value": 5,
+    "count": 33,
+    "checkedAt": "2026-12-26"
   }
 },
 {

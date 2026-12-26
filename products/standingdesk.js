@@ -17,23 +17,23 @@
     "name": "智慧記憶電動升降桌 120x60",
     "price": {
       "currency": "TWD",
-      "amount": 8999,
-      "converted": 8999,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 9999,
+      "converted": 9999,
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,999，購前請先確認供貨與實際金額。"
+      "confidence": "2026-12-26 核對同料號兩站售價及 PChome 公開庫存",
+      "note": "2026-12-26 核對 PChome 南紡及 Water3F 的 F2WW12060 白架原木款，兩站均為 NT$9,999。未扣折價券、會員折扣或贈品。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1TA900HSZZ8/000001_1738574919.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=12281947",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSBC1T-A900HSZZ8",
+    "buyLabel": "PChome 24h 購物（南紡購物中心）",
     "specs": [
-      "電動升降",
-      "高度記憶",
-      "120x60cm",
-      "小宅友善",
+      "單馬達電動升降，4 段高度記憶、遇阻回退",
+      "桌面 120 x 60 cm，白色桌架與原木色桌板",
+      "整桌最大承載 50 kg",
+      "高度：PChome 標示 73–123 cm，Water3F 同料號標示 73–121 cm，請向出貨商確認",
       "桌板厚度：未標示"
     ],
-    "description": "Loctek F2 是萬元上下最容易入手的完整電動升降桌，適合家用與租屋族先建立坐站工作流。",
+    "description": "F2 以 120 x 60 cm 圓角桌面搭配四組高度記憶，適合小書房。兩家通路標示的升降上限相差 2 cm，站姿需要超過 121 cm 時請先確認。",
     "pros": [
       "價格落在甜蜜點",
       "品牌辨識度高",
@@ -44,10 +44,10 @@
       "穩定性不如高階四腳款"
     ],
     "bestFor": "小書房、租屋處或第一次買升降桌的人。",
-    "recommendation": "本類 Top Pick：價格、品牌、記憶升降與小宅尺寸最均衡，先買它通常不容易踩雷。",
+    "recommendation": "若坐姿時需要低於 73 cm 的桌高，建議先試坐。搭配螢幕支架時要確認桌板厚度與夾具空間，並把螢幕、支架等設備重量一併計入承重。",
     "score": 91,
-    "voltage": "110V 台灣通路",
-    "warranty": "momo同F2原頁：升降桌保固5年、電機2年；不泛稱所有元件5年",
+    "voltage": "PChome 商品規格標示輸入 100–240V，頻率未標示。",
+    "warranty": "Water3F 同料號標示原廠保固 5 年，馬達及電機 2 年。向 PChome 出貨商確認適用範圍及送修方式。",
     "tags": [
       "CP 值",
       "記憶高度",
@@ -106,8 +106,8 @@
       ]
     },
     "installation": {
-      "status": "excluded",
-      "note": "momo同F2 120x60白桌架＋原木桌板規格列自行組裝，廠商配送須專人約定；特殊地區配送費用依通路說明。"
+      "status": "not_stated",
+      "note": "PChome 標示廠商出貨、宅配到府，未明列含組裝。下單前先確認到府安裝、樓層搬運與偏遠地區費用。"
     }
   },
   {
@@ -508,6 +508,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900HUGSO",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -625,7 +631,8 @@
       "converted": 7690,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,690，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,690，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900IW7RS/000001_1768543932.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14070530",
@@ -723,13 +730,14 @@
       "currency": "TWD",
       "amount": 6840,
       "converted": 6840,
-      "confidence": "2026-12-26 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-26 賣場標示預購，預計出貨日 2027/01/02 至 2027/01/05。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-26 預購，保留先前參考價",
+      "note": "2026-12-26 PChome 預購報價 NT$7,300，預計出貨 2027/01/02 至 2027/01/05。保留先前參考價，交期請向賣場確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15SP/000001_1779286467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15SP",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（預購）",
     "specs": [
       "電動升降",
       "商品尺寸：約長 120 × 寬 60 × 高 71 cm",
@@ -823,13 +831,14 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-26 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-26 賣場標示預購，預計出貨日 2027/01/02 至 2027/01/05。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-26 預購，保留先前參考價",
+      "note": "2026-12-26 PChome 預購報價 NT$8,100，預計出貨 2027/01/02 至 2027/01/05。保留先前參考價，交期請向賣場確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15T1",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（預購）",
     "specs": [
       "電動升降",
       "商品尺寸：約長 140 × 寬 60 × 高 71 cm",
@@ -1321,19 +1330,19 @@
     "name": "LUMI 落地型鋼化玻璃電動升降桌 深色",
     "price": {
       "currency": "TWD",
-      "amount": 13491,
-      "converted": 13491,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "amount": 12816,
+      "converted": 12816,
+      "basis": "retailer_current",
+      "confidence": "2026-12-26 核對原刊登型號、選定版本、售價與供貨",
+      "note": "2026-12-26 PChome 深色 LUMI 的規格圖明示黑色。網路價 14,990 元，單件 95 折後再享滿額 9 折，頁面折扣價 12,816 元，活動至 12/31。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEDD8CA900FK2JV/000001_1663900736.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEDD8C-A900FK2JV",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h 購物（黑色）",
     "specs": [
-      "電動升降",
-      "鋼化玻璃桌面",
-      "落地型",
-      "電競風格",
+      "電動無段升降 76–121 cm",
+      "黑色鋼化玻璃桌面，120 x 60 cm",
+      "淨重 40 kg，承重上限 59 kg",
       "桌板厚度：未標示"
     ],
     "description": "Apexgaming LUMI 深色款採鋼化玻璃桌面，色系偏沉穩，適合黑灰桌機與電競週邊。",
@@ -1349,8 +1358,8 @@
     "bestFor": "想要展示型桌面與電競房氛圍的人。",
     "recommendation": "桌搭推薦：LUMI 深色款外觀是主要賣點，重視實用 CP 可先看 Loctek/iRocks。",
     "score": 76,
-    "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "voltage": "100–240V AC，50／60Hz",
+    "warranty": "PChome 商品規格圖明列馬達保固一年，其餘零件請向出貨商確認。",
     "tags": [
       "玻璃桌面",
       "電競",
@@ -1407,6 +1416,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "通路標示自行組裝。整桌淨重 40 kg，搬運前請確認通道、樓梯與安裝空間。"
     }
   },
   {
@@ -1507,6 +1520,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYGC",
+      "value": 5,
+      "count": 5,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2320,9 +2339,10 @@
       "currency": "TWD",
       "amount": 7999,
       "converted": 7999,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "IKEA 台灣商品編號 796.218.98，線上有庫存。採一般售價 NT$7,999，未扣卡友折扣或個人優惠。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：IKEA 台灣商品編號 796.218.98，線上有庫存。採一般售價 NT$7,999，未扣卡友折扣或個人優惠。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://www.ikea.com/us/en/images/products/trotten-spr-79621898__1517363_pe1012267_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/office-workspace/office-desks-and-tables/trotten-spr-79621898",
@@ -2427,9 +2447,10 @@
       "currency": "TWD",
       "amount": 7999,
       "converted": 7999,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "IKEA 台灣商品編號 796.209.50，線上有庫存。採一般售價 NT$7,999，未扣卡友折扣或個人優惠。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：IKEA 台灣商品編號 796.209.50，線上有庫存。採一般售價 NT$7,999，未扣卡友折扣或個人優惠。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://www.ikea.com/us/en/images/products/travsport-spr-79620950__1545052_pe1019554_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/home-workspace/home-desks/travsport-spr-79620950",
@@ -2642,7 +2663,8 @@
       "converted": 31300,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 31,300，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 31,300，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://i2.momoshop.com.tw/1776874802/goodsimg/0013/206/513/13206513_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/13206513",
@@ -2749,8 +2771,9 @@
       "amount": 22790,
       "converted": 22790,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同CGR-E-ODYSSEY150公開價NT$22,790，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-13 PChome 同CGR-E-ODYSSEY150公開價NT$22,790，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "retained": true
     },
     "installation": {
       "status": "excluded",

@@ -39,6 +39,8 @@ const EXPLICIT_DISCONTINUATION_PATTERNS = [
 ];
 
 const REVIEWED_PCHOME_BINDINGS = new Map([
+  ["standingdesk-loctek-f2-120", "DSBC1T-A900HSZZ8"],
+  ["standingdesk-apexgaming-lumi", "DEDD8C-A900FK2JV"],
   ["refrigerator-mitsubishi-mr-wz54n", "DPAC34-A900KEBDC"],
   ["blender-extra-8-dmay0g-a900agmd8", "DMAY0G-A900AGMD8"],
   ["blender-extra-9-qbao0f-a900as2dj", "QBAO0F-A900AS2DJ"],
@@ -117,6 +119,8 @@ const REVIEWED_PCHOME_BINDINGS = new Map([
   ["waterdispenser-haier-hr-wf-4tcro600", "DSBE1F-A900IHRME"],
   ["washer-heran-hwm-1061v", "DPAIB6-A900IM3H3"],
   ["washer-panasonic-na-90eb-w", "DPAI1H-A900ALPGU"],
+  ["washer-panasonic-na-v170tt", "DPAI1H-A900KGQWD"],
+  ["washer-toshiba-aw-t26d1600xta-mg", "DPAI1G-A900K9EPD"],
   ["washerdryer-lg-wd-s2220b", "DPAI1L-A900IXKBU"],
   ["washerdryer-panasonic-na-sd10tb", "DPAI1H-A900JXCDB"],
   ["wifi-asus-zenwifi-bd5-2pack", "DSBC0Z-A900I6OJ2"],

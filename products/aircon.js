@@ -654,12 +654,12 @@
     "name": "Panasonic CS-VX80FA2 / CU-UX80FHA2 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 78200,
-      "converted": 78200,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 86700,
+      "converted": 86700,
+      "confidence": "2026-12-26 玉明電器室內外機整組未登入售價",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-25 玉明電器 CS-VX80FA2 / CU-UX80FHA2 室內外機組公開特價 NT$78,200，含基本安裝與 5 公尺內銅管及控制線。其他施工另計，下單前請確認服務區與安裝條件。未另扣會員券或刷卡回饋。"
+      "note": "玉明電器整組 NT$86,700，含基本安裝與 5 公尺內銅管及控制線。額外施工另計，購買前先確認服務區域。"
     },
     "installation": {
       "status": "included_basic",
@@ -667,7 +667,7 @@
     },
     "image": "https://www.3uo.tw/wp-content/uploads/CS-VX80FA2-CU-UX80FHA2.jpg",
     "buyUrl": "https://www.3uo.tw/ecommerce/CS-VX80FA2/",
-    "buyLabel": "玉明電器 exact-pair 完整室內外機新品公開價",
+    "buyLabel": "玉明電器（完整室內外機組）",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 CS-VX80FA2；室外機 CU-UX80FHA2",

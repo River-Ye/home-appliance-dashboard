@@ -187,6 +187,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=8331428",
+      "value": 4.9,
+      "count": 5,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -285,6 +291,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9844648",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -675,6 +687,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/VORNADO-%E6%B2%83%E6%8B%BF%E5%A4%9A-RTRHD-TW%E6%B8%A6%E6%B5%81%E7%A9%BA%E6%B0%A3%E5%BE%AA%E7%92%B0%E6%A9%9F-11214006.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -771,6 +789,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAB3X-A900JY5I9",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -869,6 +893,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/%E7%BE%8E%E5%9C%8BVORNADO%E6%B2%83%E6%8B%BF%E5%A4%9A-%E6%B8%A6%E6%B5%81%E7%A9%BA%E6%B0%A3%E5%BE%AA%E7%92%B0%E6%A9%9F735B-9938572.html",
+      "value": 5,
+      "count": 5,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -953,6 +983,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/%E7%BE%8E%E5%9C%8BVORNADO-%E6%B2%83%E6%8B%BF%E5%A4%9A-DC%E7%9B%B4%E6%B5%81%E6%B8%A6%E6%B5%81%E7%A9%BA%E6%B0%A3%E5%BE%AA%E7%92%B0%E6%A9%9F6303DC-%E7%99%BD-%E9%81%A9%E7%94%A8%E5%9D%AA%E6%95%B88-12%E5%9D%AA-9554814.html",
+      "value": 5,
+      "count": 4,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1051,6 +1087,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/VORNADO-%E6%B2%83%E6%8B%BF%E5%A4%9AEXO61HD-TW-%E6%B8%A6%E6%B5%81%E7%A9%BA%E6%B0%A3%E5%BE%AA%E7%92%B0%E6%A9%9F-11143058.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1345,6 +1387,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMABLX-A900HI682",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1371,7 +1419,7 @@
       "吸頂",
       "循環"
     ],
-    "description": "SAMPO SK-S24181WL 補進本分類比較池，重點是18 吋、DC 馬達、吸頂，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "聲寶 SK-S24181WL 是 18 吋吸頂循環扇，可遙控調整 9 段風速。適合要保留走道空間的房間，購買前請確認天花板固定條件與安裝費。",
     "pros": [
       "不占地面空間",
       "適合固定房間循環"
@@ -1441,6 +1489,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "PChome 此款售價不含安裝，吸頂固定及配線費用另詢。"
     }
   },
   {
@@ -1458,7 +1510,8 @@
       "converted": 6400,
       "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-19 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-19 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLYA900H2H5C/000001_1782200669.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMABLY-A900H2H5C",
@@ -2358,6 +2411,12 @@
         "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Xiaomi%20%22BPLDS10DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11778796",
+    "value": 5,
+    "count": 6,
+    "checkedAt": "2026-12-26"
   }
 },
 {
@@ -2458,6 +2517,12 @@
         "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Xiaomi%20%22BPLDS11DM%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11772612",
+    "value": 5,
+    "count": 1,
+    "checkedAt": "2026-12-26"
   }
 }
 ]);

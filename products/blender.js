@@ -37,6 +37,7 @@
       "耐用口碑強"
     ],
     "cons": [
+      "配件安全提醒：大侑公告 Ascent 600 mL 隨行杯、225 mL 調理碗可能與刀座分離，造成割傷。請立即停用受影響的杯碗及刀座，洽大侑索取維修包。公告範圍不含主機及 2 L 大壺。",
       "價格高",
       "聲音大"
     ],
@@ -132,6 +133,7 @@
       "比 A3500i 划算"
     ],
     "cons": [
+      "配件安全提醒：大侑公告 Ascent 600 mL 隨行杯、225 mL 調理碗可能與刀座分離，造成割傷。請立即停用受影響的杯碗及刀座，洽大侑索取維修包。公告範圍不含主機及 2 L 大壺。",
       "介面與預設較少",
       "仍屬高價"
     ],
@@ -390,6 +392,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAY51-A900JCIJ6",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -779,6 +787,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAY0G-A900AGMD8",
+      "value": 5,
+      "count": 4,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -813,6 +827,7 @@
       "可依加熱/冷打需求分流"
     ],
     "cons": [
+      "配件安全提醒：大侑公告 Ascent 600 mL 隨行杯、225 mL 調理碗可能與刀座分離，造成割傷。請立即停用受影響的杯碗及刀座，洽大侑索取維修包。公告範圍不含主機及 2 L 大壺。",
       "高轉速機種噪音明顯",
       "入門款耐用度與售後需確認"
     ],
@@ -877,6 +892,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/QBAO0F-A900AS2DJ",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1561,6 +1582,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAYGB-A900H26GE",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1757,6 +1784,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAYDL-A900IH6GZ",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1855,6 +1888,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/%E4%B9%9D%E9%99%BD-L18M-Y6G-%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%AE%8A%E9%A0%BB%E8%BC%95%E9%9F%B3%E5%86%B7%E7%86%B1%E8%AA%BF%E7%90%86%E6%A9%9F-11812394.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {

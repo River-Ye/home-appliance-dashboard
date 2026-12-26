@@ -221,6 +221,12 @@
     "installation": {
       "status": "included_basic",
       "note": "原刊登標示到府安裝＋鵝頸龍頭，未見完整標準施工與特殊管線／偏遠地區加價範圍；下單前向3M／通路確認。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMCI0L-A900KAGVT",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -435,6 +441,12 @@
     "installation": {
       "status": "included_basic",
       "note": "含原廠免費基本安裝，限台灣本島；偏遠地區、非標準配件、額外施工及耗材另計，外島暫無安裝服務。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMCI1N-A900HIJUW",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -954,6 +966,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMCI24-A900K16I2",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1491,7 +1509,8 @@
       "converted": 59800,
       "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -2171,6 +2190,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/BWT%E5%BE%B7%E5%9C%8B%E5%80%8D%E4%B8%96-%E6%99%BA%E6%85%A7%E5%9E%8B%E6%AB%A5%E4%B8%8B%E5%8A%A0%E7%86%B1%E5%99%A8-DWH30A-9802406.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2796,7 +2821,8 @@
       "converted": 44900,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 44,900，購前請先確認供貨與實際金額。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a804134b3229c7ed3e5b867/original.jpg?1786790196=&owner_id=68a29a8bdcaaa0001d99fdb7",
     "buyUrl": "https://www.lg.com/tw/water-purifier/all-water-purifier/wu525bs/",
@@ -4306,7 +4332,8 @@
       "converted": 18800,
       "basis": "retailer_current",
       "note": "2026-10-27資料頁仍列18800元，但購物入口404；保留舊參考價，實際可購狀態待確認。",
-      "confidence": "2026-10-27 人工覆核同型號同版本公開價與銷售狀態；價格條件與保留參考價原因見註記。"
+      "confidence": "2026-10-27 人工覆核同型號同版本公開價與銷售狀態；價格條件與保留參考價原因見註記。",
+      "retained": true
     },
     "buyUrl": "https://www.yushan-water.com.tw/product-detail-3831092.html",
     "buyLabel": "玉山淨水（購買入口待確認／參考價）",

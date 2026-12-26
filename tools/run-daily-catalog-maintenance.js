@@ -300,12 +300,17 @@ function pchomeEvidenceTitle(record, product) {
   return titles.reduce((best, title) => (score(title) > score(best) ? title : best), titles[0] || clean(product?.name));
 }
 
-function updatePrice(product, amount) {
+function updatePrice(product, amount, sourceLabel = "PChome") {
   const previous = Number(product.price.amount);
   product.price.amount = amount;
   product.price.converted = amount;
   product.price.basis = "retailer_current";
-  product.price.confidence = `PChome ${MAINTENANCE_DATE} exact-model 公開價；有正值 Price.Low 時優先於 Price.P`;
+  delete product.price.retained;
+  delete product.price.preorder;
+  product.price.confidence = sourceLabel === "PChome"
+    ? `PChome ${MAINTENANCE_DATE} exact-model 公開價；有正值 Price.Low 時優先於 Price.P`
+    : `${sourceLabel} ${MAINTENANCE_DATE} exact-model 公開結構化價格`;
+  product.price.note = `${MAINTENANCE_DATE} ${sourceLabel} 同款公開價 NT$${amount.toLocaleString("en-US")}，未另扣會員優惠或信用卡回饋。`;
   return previous;
 }
 
@@ -332,7 +337,7 @@ function promoteCurrentHistoricalLow(product, amount, sourceUrl, title, sourceLa
 async function auditPchome(product, raw) {
   const productId = pchomeProductId(product.buyUrl);
   if (!productId) return false;
-  const apiUrl = `https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=${encodeURIComponent(productId)}&fields=Id,Name,Nick,Pic,Price,Qty`;
+  const apiUrl = `https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=${encodeURIComponent(productId)}&fields=Id,Name,Nick,Pic,Price,Qty,PreOrdDate`;
   try {
     const response = await fetchWithTimeout(apiUrl, { headers: { accept: "application/json" } });
     if (!response.ok) {
@@ -354,7 +359,8 @@ async function auditPchome(product, raw) {
     const amount = selectPchomeCurrentPrice(record.Price);
     let status = "verified_available";
     if (excluded) status = "excluded_listing";
-    else if ((quantity !== null && quantity <= 0) || [record.Name, record.Nick].some(isPreorderListing)) status = "tracking_out_of_stock";
+    else if ((quantity !== null && quantity <= 0) || record.PreOrdDate || [record.Name, record.Nick].some(isPreorderListing)) status = "tracking_out_of_stock";
+    else if (quantity === null) status = "stock_unverified";
     else if (!sourceIdentityApproved) status = "model_unverified";
     else if (amount === null) status = "invalid_price";
 
@@ -369,6 +375,7 @@ async function auditPchome(product, raw) {
       manualBindingApproved,
       excluded,
       quantity,
+      ...(record.PreOrdDate ? { preorderDate: record.PreOrdDate } : {}),
       catalogPrice: product.price.amount,
       observedPrice: amount,
       networkPrice: record.Price?.P ?? null,
@@ -380,7 +387,7 @@ async function auditPchome(product, raw) {
     if (status === "verified_available"
       && product.price?.basis !== "official_suggested"
       && product.price.currency === "TWD"
-      && Number(product.price.amount) !== amount) {
+      && (Number(product.price.amount) !== amount || product.price.retained || product.price.preorder)) {
       updatePrice(product, amount);
     }
     if (status === "verified_available" && product.price?.basis !== "official_suggested") {
@@ -451,6 +458,10 @@ function structuredPriceCandidates(text, productUrl, checkedAt = Date.now()) {
     try {
       const state = JSON.parse(activeHtml.match(/<script[^>]+id=["']gqlstate-data["'][^>]*>([\s\S]*?)<\/script>/i)?.[1] || "null");
       const product = state?.[`Shopping_Product:${yahooId}`];
+      // Yahoo can publish an InStock offer even when the selected listing ships by preorder.
+      if (product?.shippingDate?.type === "1" && /預購/.test(product.shippingDate.preOrderHint)) {
+        return [{ amount: null, currency: "TWD", availability: "PreOrder", source: "yahoo_shipping_date" }];
+      }
       const currentPrice = Number(product?.currentPrice);
       const promotionPrice = Number(product?.promotionPrice);
       const publicPromotion = candidates.find((candidate) => candidate.amount === promotionPrice);
@@ -513,15 +524,12 @@ async function auditNonPchome(product, raw) {
     : null;
   if (trustedPrice !== null
     && product.price?.basis !== "official_suggested"
-    && Number(product.price.amount) !== trustedPrice) {
-    const previous = Number(product.price.amount);
-    product.price.amount = trustedPrice;
-    product.price.converted = trustedPrice;
-    product.price.basis = "retailer_current";
-    const hostname = new URL(product.buyUrl).hostname;
-    product.price.confidence = `${hostname === "tw.buy.yahoo.com" ? "Yahoo購物中心" : "Costco 好市多"} ${MAINTENANCE_DATE} exact-model 公開結構化價格`;
-    raw.structuredPriceChanges.push({ id: product.id, before: previous, after: trustedPrice, sourceUrl: product.buyUrl });
-    const sourceLabel = hostname === "tw.buy.yahoo.com" ? "Yahoo購物中心" : "Costco 好市多";
+    && (Number(product.price.amount) !== trustedPrice || product.price.retained || product.price.preorder)) {
+    const sourceLabel = new URL(product.buyUrl).hostname === "tw.buy.yahoo.com" ? "Yahoo購物中心" : "Costco 好市多";
+    const previous = updatePrice(product, trustedPrice, sourceLabel);
+    if (previous !== trustedPrice) {
+      raw.structuredPriceChanges.push({ id: product.id, before: previous, after: trustedPrice, sourceUrl: product.buyUrl });
+    }
     const historicalChange = promoteCurrentHistoricalLow(product, trustedPrice, product.buyUrl, page.title || product.name, sourceLabel);
     if (historicalChange) raw.historicalLowChanges.push(historicalChange);
   }
@@ -795,7 +803,7 @@ function syncHistoricalResearchRows(research, products) {
       priceLabel: product.price.basis === "official_suggested"
         ? "官方建議售價"
         : product.price.basis === "retailer_current"
-          ? "通路現價"
+          ? product.price.retained ? "先前參考價" : product.price.preorder ? "預購報價" : "通路現價"
           : "價格基準未標示",
       currentBuyUrl: product.buyUrl,
       currentBuyLabel: product.buyLabel,

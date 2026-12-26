@@ -1,17 +1,17 @@
 const EXPECTED_CATEGORY_COUNT = 37;
-const EXPECTED_PRODUCT_COUNT = 1355;
+const EXPECTED_PRODUCT_COUNT = 1360;
 const MIN_PRODUCTS_PER_CATEGORY = 20;
 const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["tv", 49],
   ["soundbar", 39],
   ["fan", 23],
   ["circulator", 25],
-  ["dehumidifier", 52],
+  ["dehumidifier", 53],
   ["purifier", 39],
   ["aircon", 30],
   ["robot", 58],
   ["vacuum", 41],
-  ["washer", 28],
+  ["washer", 29],
   ["dryer", 29],
   ["washerdryer", 39],
   ["garmentcare", 20],
@@ -28,16 +28,16 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["dishwasher", 40],
   ["waterheater", 48],
   ["bidet", 23],
-  ["smartlock", 56],
+  ["smartlock", 57],
   ["wifi", 63],
   ["network-switch", 20],
   ["standingdesk", 28],
   ["chair", 32],
-  ["monitor", 79],
+  ["monitor", 80],
   ["monitor-light", 20],
   ["monitorarm", 27],
   ["mouse", 47],
-  ["keyboard", 37],
+  ["keyboard", 38],
   ["mousepad", 33],
 ]);
 const DATE_PATTERN = /^(找不到|\d{4}(?:[-/.]\d{1,2}(?:[-/.]\d{1,2})?)?)$/;
@@ -45,7 +45,7 @@ const WASHER_DRYER_CAPACITY_PATTERN = /^洗\/乾容量：\d+(?:\.\d+)?kg \/ \d+(
 const DIMENSION_CATEGORY_COUNTS = new Map([
   ["tv", 49],
   ["soundbar", 39],
-  ["washer", 28],
+  ["washer", 29],
   ["dryer", 29],
   ["washerdryer", 39],
   ["garmentcare", 20],
@@ -62,7 +62,7 @@ const DIMENSION_CATEGORY_COUNTS = new Map([
   ["network-switch", 20],
   ["monitor-light", 20],
   ["mouse", 47],
-  ["keyboard", 37],
+  ["keyboard", 38],
   ["mousepad", 33],
 ]);
 const DIMENSION_CATEGORIES = new Set(DIMENSION_CATEGORY_COUNTS.keys());
@@ -84,7 +84,7 @@ const WEIGHT_CATEGORY_COUNTS = new Map([
   ["waterheater", 48],
   ["monitor-light", 20],
   ["mouse", 47],
-  ["keyboard", 37],
+  ["keyboard", 38],
   ["mousepad", 33],
   ["bedsheet", 30],
   ["comforter", 32],
@@ -103,7 +103,7 @@ const PERIPHERAL_TYPES = {
 };
 const PERIPHERAL_BUDGET_COUNTS = {
   mouse: new Map([["value", 6], ["mid", 17], ["premium", 24]]),
-  keyboard: new Map([["value", 6], ["mid", 14], ["premium", 17]]),
+  keyboard: new Map([["value", 6], ["mid", 14], ["premium", 18]]),
   mousepad: new Map([["value", 6], ["mid", 12], ["premium", 15]]),
 };
 const PERIPHERAL_SPEC_PREFIXES = {

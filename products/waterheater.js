@@ -3476,7 +3476,8 @@
       "confidence": "中詮 RECHI AT-062AI11(YDLE) exact-model 標準安裝含稅總價 2026-08-14 exact-model 公開新品價",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。",
+      "retained": true
     },
     "installation": {
       "status": "included_basic",
@@ -3591,7 +3592,8 @@
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-15 樂天商品頁僅顯示安全驗證，無法核實同款售價與供貨。 保留先前參考價 TWD 71,250，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 樂天商品頁僅顯示安全驗證，無法核實同款售價與供貨。 保留先前參考價 TWD 71,250，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -3706,7 +3708,8 @@
       "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
+      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。",
+      "retained": true
     },
     "installation": {
       "status": "included_basic",
@@ -4504,10 +4507,11 @@
       "currency": "TWD",
       "amount": 151800,
       "converted": 151800,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-26 原頁存取受限，未確認當日售價及供貨",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "A.O. Smith 台灣官網 CAHP-1.5DT-80 熱泵整機售價 151,800 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。"
+      "note": "保留先前參考價。原頁存取受限，未確認當日售價及供貨，購買前請向通路確認。先前紀錄：A.O. Smith 台灣官網 CAHP-1.5DT-80 熱泵整機售價 151,800 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。",
+      "retained": true
     },
     "installation": {
       "status": "excluded",
@@ -4619,10 +4623,11 @@
       "currency": "TWD",
       "amount": 162800,
       "converted": 162800,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-26 原頁存取受限，未確認當日售價及供貨",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "A.O. Smith 台灣官網 CAHP-1.5DT-120 熱泵整機售價 162,800 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。"
+      "note": "保留先前參考價。原頁存取受限，未確認當日售價及供貨，購買前請向通路確認。先前紀錄：A.O. Smith 台灣官網 CAHP-1.5DT-120 熱泵整機售價 162,800 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。",
+      "retained": true
     },
     "installation": {
       "status": "excluded",
@@ -5178,7 +5183,13 @@
       "A.O. Smith",
       "空氣源熱泵",
       "施工另估"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10722181",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "waterheater-sakura-dh1670h",
@@ -5375,7 +5386,13 @@
       "H版新溫控",
       "天然瓦斯",
       "安裝另確認"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAL1N-A900KIFI0",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
 {
   "id": "waterheater-sakura-eh0810m6",

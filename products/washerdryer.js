@@ -215,6 +215,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1P-A900E4O8Q",
+      "value": 4.7,
+      "count": 27,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -965,6 +971,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/HITACHI%E6%97%A5%E7%AB%8B10%E5%85%AC%E6%96%A4%E6%97%A5%E6%9C%AC%E5%8E%9F%E8%A3%9DAI%E6%99%BA%E6%85%A7%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%84%AB%E7%83%98%E6%B4%97%E8%A1%A3%E6%A9%9FBWDV100EJ-11998155.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1392,6 +1404,12 @@
     "installation": {
       "status": "included_basic",
       "note": "來源明示含基本運送+拆箱定位+回收舊機，不擴張為額外水電工程免費。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900AMJJK",
+      "value": 4.8,
+      "count": 99,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2440,6 +2458,12 @@
     "installation": {
       "status": "included_basic",
       "note": "PChome 原頁列基本安裝、定位和符合回收範圍的舊機拆除回收。離島不配送，偏遠區域和追加施工費由安裝商確認。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900KAQP8",
+      "value": 5,
+      "count": 7,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2865,6 +2889,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12053523",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3289,7 +3319,8 @@
       "converted": 34900,
       "basis": "retailer_current",
       "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -3754,6 +3785,12 @@
           "queryUrl": "https://www.google.com/search?q=%22BD-SZ150KJ%22%20site%3Aptt.cc"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLH4",
+      "value": 5,
+      "count": 9,
+      "checkedAt": "2026-12-26"
     }
   },
   {

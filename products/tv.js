@@ -836,6 +836,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAD0O-1900IEK5W",
+      "value": 5,
+      "count": 5,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1998,10 +2004,10 @@
       "65 吋",
       "4K",
       "QLED",
-      "120Hz",
+      "120 Hz DLG，未確認原生面板更新率",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "CHiQ CQ-65QX250 補進本分類比較池，重點是65 吋、4K、QLED，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "CHiQ CQ-65QX250 是 65 吋 4K QLED Google TV。通路標示的 120 Hz 使用 DLG 技術，原生面板更新率及各解析度下的輸入限制請另確認。",
     "pros": [
       "120Hz 規格價格漂亮",
       "適合預算型客廳"
@@ -2071,6 +2077,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPADTO-A900JNMOP",
+      "value": 5,
+      "count": 8,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2176,6 +2188,12 @@
     "installation": {
       "status": "excluded",
       "note": "僅含運送，不含安裝或樓層搬運，偏遠地區請先確認配送範圍。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11481685",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2193,7 +2211,8 @@
       "converted": 19710,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DPADW5A900JHKJS/000001_1763963052.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADW5-A900JHKJS",
@@ -2489,6 +2508,12 @@
     "installation": {
       "status": "included_basic",
       "note": "含基本運送、拆箱定位與舊機回收。偏遠地區運送及壁掛施工可能另計，廠商約配。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPADT3-A900IXUIE",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3453,7 +3478,8 @@
       "converted": 42900,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "installation": {
       "status": "included_basic",
@@ -4997,24 +5023,21 @@
         "targetHost": "mobile01.com",
         "query": "site:mobile01.com \"TCL\" \"65C7L\" (問題 OR 故障 OR 心得)",
         "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22TCL%22%20%2265C7L%22%20%28%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%29",
-        "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review",
-        "queryEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-query-mobile01.json"
+        "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review"
       },
       {
         "platform": "PTT",
         "targetHost": "ptt.cc",
         "query": "site:ptt.cc \"TCL\" \"65C7L\" (問題 OR 故障 OR 心得)",
         "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22TCL%22%20%2265C7L%22%20%28%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%29",
-        "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review",
-        "queryEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-query-ptt.json"
+        "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review"
       },
       {
         "platform": "Reddit",
         "targetHost": "reddit.com",
         "query": "site:reddit.com \"TCL\" \"65C7L\" (problem OR issue OR defect OR failure)",
         "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22TCL%22%20%2265C7L%22%20%28problem%20OR%20issue%20OR%20defect%20OR%20failure%29",
-        "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review",
-        "queryEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-query-reddit.json"
+        "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review"
       }
     ]
   },

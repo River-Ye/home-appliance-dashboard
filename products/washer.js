@@ -113,6 +113,12 @@
     "installation": {
       "status": "not_stated",
       "note": "新刊登列六都指定區域快速安裝及贈拆箱定位；本輪未完整確認各地區進排水接管與安裝免費邊界，偏遠、特殊搬運及追加施工費用下單前向通路確認。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900KAQPU",
+      "value": 5,
+      "count": 5,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -329,6 +335,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/LG-%E6%A8%82%E9%87%91-18%E5%85%AC%E6%96%A4-AI-DD-%E7%9B%B4%E9%A9%85%E8%AE%8A%E9%A0%BB%E6%B4%97%E8%A1%A3%E6%A9%9F-%E7%91%AA%E7%91%99%E9%BB%91-WT-TD18OB-11981706.html",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -765,6 +777,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/LG-%E6%A8%82%E9%87%91-WD-S13VBW-13%E5%85%AC%E6%96%A4%E8%92%B8%E6%B4%97%E8%84%ABWiFi%E6%BB%BE%E7%AD%92%E6%B4%97%E8%A1%A3%E6%A9%9F-%E5%86%B0%E7%A3%81%E7%99%BD-%E5%AE%A2%E7%B4%84%E8%B3%A3%E5%A0%B4-%E7%8D%A8%E5%AE%B6%E9%80%81%E9%9B%99%E5%A5%BD%E7%A6%AE--11368468.html",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -871,6 +889,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SAMPO-%E8%81%B2%E5%AF%B610%E5%85%AC%E6%96%A4%E7%AA%84%E8%BA%AB%E8%AE%8A%E9%A0%BB%E5%96%AE%E6%A7%BD%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%A1%A3%E6%A9%9F-%E9%A6%99%E6%AA%B3%E9%87%91-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-%E8%88%8A%E6%A9%9F%E5%9B%9E%E6%94%B6-10764299.html",
+      "value": 4.7,
+      "count": 23,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1087,6 +1111,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1P-A900G9MWZ",
+      "value": 4.8,
+      "count": 310,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1193,6 +1223,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Whirlpool-%E6%83%A0%E8%80%8C%E6%B5%A6-7%E5%85%AC%E6%96%A4-%E7%9B%B4%E7%AB%8B%E6%B4%97%E8%A1%A3%E6%A9%9F-WM07PW-9291102.html",
+      "value": 4.7,
+      "count": 19,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1299,6 +1335,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11587728",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1405,6 +1447,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SAMPO-%E8%81%B2%E5%AF%B610%E5%85%AC%E6%96%A4%E7%AA%84%E8%BA%AB%E8%AE%8A%E9%A0%BB%E5%96%AE%E6%A7%BD%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%A1%A3%E6%A9%9F-ES-K10DF-%E9%A6%99%E6%AA%B3%E9%87%91-9713719.html",
+      "value": 4.9,
+      "count": 9,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1511,6 +1559,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-13KG-%E5%8F%B0%E7%81%A3%E8%A3%BD%E8%AE%8A%E9%A0%BB%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%A1%A3%E6%A9%9F-WM-MD13-10764300.html",
+      "value": 4.5,
+      "count": 11,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1937,6 +1991,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/HERAN%E7%A6%BE%E8%81%AF-6-5KG%E5%85%A8%E8%87%AA%E5%8B%95%E6%B4%97%E8%A1%A3%E6%A9%9F-HWM-0691-10425979.html",
+      "value": 4.9,
+      "count": 5,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2473,7 +2533,8 @@
       "converted": 13674,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 13,674，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 13,674，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/wa80f16b9btw/gallery/tw-wa80f25-wa80f16b9btw-547168133?$1164_776_PNG$",
     "buyUrl": "https://www.momoshop.com.tw/product/14090998",
@@ -2670,6 +2731,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBM1P-A900IE3KH",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2684,11 +2751,11 @@
     "name": "15kg DDM 變頻直立式洗衣機",
     "price": {
       "currency": "TWD",
-      "amount": 18905,
-      "converted": 18905,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 19490,
+      "converted": 19490,
+      "confidence": "PChome 2026-12-26 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同AW-T26D1600XTA(MG)公開價NT$18,905，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-26 PChome 24h 同款 AW-T26D1600XTA(MG) 公開價 NT$19,490，未扣會員優惠或信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAI1GA900K9EPD/000001_1785143567.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD",
@@ -2958,6 +3025,129 @@
     "confidence": "2026-12-22 核對 Yahoo 自營賣場主商品及同型號公開價",
     "note": "晨霧米單件公開活動價，未另扣登記回饋、點數及信用卡優惠。配送由廠商聯繫約定，實際時間以物流通知為準。"
   }
-}
+},
+  {
+    "id": "washer-panasonic-na-v170tt",
+    "category": "washer",
+    "brand": "Panasonic",
+    "model": "NA-V170TT",
+    "name": "17 公斤強效抑菌變頻直立式洗衣機（晨霧米）",
+    "rank": 29,
+    "budget": "mid",
+    "score": 84,
+    "channel": "tw",
+    "releaseDate": "找不到",
+    "price": {
+      "currency": "TWD",
+      "amount": 19888,
+      "converted": 19888,
+      "basis": "retailer_current",
+      "confidence": "2026-12-26 核對 PChome 17 公斤晨霧米單機頁與同編號 API",
+      "note": "12 月 24 日至 27 日公開單件 88 折，網路價 NT$22,600，未另計折價券或登記回饋。"
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "PChome 含基本運送、安裝及舊機回收，不送離島。若需更換舊式水龍頭須另找水電，搬樓或管線延長費用請先確認。"
+    },
+    "image": "https://img.pchome.com.tw/cs/items/DPAI1HA900KGQWD/000001_1794310020.jpg",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900KGQWD",
+    "buyLabel": "PChome 24h｜17 公斤晨霧米",
+    "specs": [
+      "洗衣容量：17 公斤，直立上掀式洗脫機",
+      "變頻馬達、泡洗淨、雙絲屑過濾",
+      "ECONAVI 智慧護衣、nanoAg 銀離子及自動槽洗淨",
+      "尺寸：寬 60 x 深 68.1 x 高 108.5 cm",
+      "機身重量：46 kg（全聯同型號規格）",
+      "台灣版 110V／60Hz，BSMI R31017"
+    ],
+    "description": "與同系列 15 公斤機型相比，機身寬度及深度相同，單次洗衣容量多 2 公斤。適合常集中洗床單或全家衣物、又無法加寬安裝位置的家庭。",
+    "pros": [
+      "60 公分寬的機身提供 17 公斤洗衣容量",
+      "上掀式開門，前方不需預留滾筒門的迴轉空間"
+    ],
+    "cons": [
+      "機身超過一公尺高，取槽底衣物前宜先試伸手深度",
+      "僅洗衣與脫水，沒有熱風烘衣功能"
+    ],
+    "bestFor": "洗衣陽台寬度有限，仍需一次洗較多衣物的家庭。",
+    "recommendation": "選購晨霧米請核對 NA-V170TT-LW。PChome 列高 108.1 公分，原廠及全聯列 108.5 公分，安裝時以較高值預留空間，另量掀蓋高度、進水龍頭及排水口位置。",
+    "tags": [
+      "17kg",
+      "直立式",
+      "變頻",
+      "台灣製"
+    ],
+    "voltage": "台灣 110V／60Hz，BSMI R31017。",
+    "warranty": "台灣 PChome 晨霧米版列原廠全機 1 年、電路板與運轉組 3 年、馬達 5 年，依原廠保證書為準。",
+    "historicalLow": {
+      "status": "found",
+      "amount": 19436,
+      "converted": 19436,
+      "currency": "TWD",
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1H-A900KGQWD",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic NA-V170TT-LW（DPAI1H-A900KGQWD）",
+      "evidenceSnippet": "晨霧米 NA-V170TT-LW 同一 PChome 刊登的 46 天記錄中，2026 年 11 月 11 至 12 日為 NT$19,436，11 月 13 日回到 NT$19,888。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "採 17 公斤晨霧米新品單機價格走勢，不另扣登記回饋或信用卡優惠。未涵蓋所有通路，無法另證歷史低點當時的庫存。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-26",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"NA-V170TT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NA-V170TT%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"NA-V170TT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NA-V170TT%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"NA-V170TT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NA-V170TT%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"NA-V170TT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22NA-V170TT%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"NA-V170TT-LW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NA-V170TT-LW%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"NA-V170TT-LW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NA-V170TT-LW%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"NA-V170TT-LW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NA-V170TT-LW%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"NA-V170TT-LW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22NA-V170TT-LW%22"
+        }
+      ]
+    }
+  }
 ]);
 })();

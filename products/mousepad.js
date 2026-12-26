@@ -22,8 +22,8 @@
       "amount": 499,
       "converted": 499,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同DESK MAT - Studio Series／SKU 956-000045（玫瑰粉）主商品區公開NT$499與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-26 核對品牌台灣商店商品主區與庫存",
+      "note": "2026-12-26 羅技台灣旗艦店 DESK MAT 玫瑰粉（956-000045）售 NT$499，有現貨。未扣個人優惠或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -119,8 +119,8 @@
       "amount": 999,
       "converted": 999,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同G740／SKU 943-000809（既有單一版本）主商品區公開NT$999與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+      "note": "2026-12-26 羅技台灣旗艦店 943-000809 現貨 NT$999，未扣會員折抵、贈品或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -216,8 +216,8 @@
       "amount": 1190,
       "converted": 1190,
       "basis": "retailer_current",
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "羅技台灣旗艦店 943-000781 單件 NT$1,190，未扣個人優惠、點數與信用卡回饋。"
+      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+      "note": "2026-12-26 羅技台灣旗艦店 943-000781 現貨 NT$1,190，未扣會員折抵、贈品或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -313,8 +313,8 @@
       "amount": 599,
       "converted": 599,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同G440／SKU 943-000795（既有單一版本）主商品區公開NT$599與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+      "note": "2026-12-26 羅技台灣旗艦店 943-000795 現貨 NT$599，未扣會員折抵、贈品或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -506,8 +506,8 @@
       "amount": 199,
       "converted": 199,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同MOUSE PAD - Studio Series／SKU 956-000031（石墨黑）主商品區公開NT$199與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+      "note": "2026-12-26 羅技台灣旗艦店 956-000031 現貨 NT$199，未扣會員折抵、贈品或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -603,8 +603,8 @@
       "amount": 1190,
       "converted": 1190,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同943-000735／SKU 943-000735（粉）主商品區公開NT$1,190與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+      "note": "2026-12-26 羅技台灣旗艦店 943-000735 現貨 NT$1,190，未扣會員折抵、贈品或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -892,8 +892,8 @@
       "amount": 399,
       "converted": 399,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同G240／SKU 943-000788（既有單一版本）主商品區公開NT$399與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+      "note": "2026-12-26 羅技台灣旗艦店 943-000788 現貨 NT$399，未扣會員折抵、贈品或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -989,8 +989,8 @@
       "amount": 330,
       "converted": 330,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "Razer 台灣官方商店 Pro Glide 中型 公開售價 NT$330。查核時有免費配送及門市取貨選項，較快送達的配送方案另收 NT$600。"
+      "confidence": "2026-12-26 Razer 台灣完整料號頁核對選項、單件價格與供貨",
+      "note": "2026-12-26 Razer 台灣 Pro Glide - 中 單件 NT$330，有配送與加入購物車選項，不另扣會員回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1086,8 +1086,8 @@
       "amount": 3049,
       "converted": 3049,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "Razer 台灣官網黑色 Atlas 單件優惠價 NT$3,049，原價 NT$3,390。可選免運配送，較快的配送方式另收 NT$300。"
+      "confidence": "2026-12-26 Razer 台灣完整料號頁核對選項、單件價格與供貨",
+      "note": "2026-12-26 Razer 台灣 Atlas - 黑色 單件 NT$3,049，有配送與加入購物車選項，不另扣會員回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1280,8 +1280,9 @@
       "amount": 899,
       "converted": 899,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 PChome 同RZ02-03332300-R3M1公開價NT$899，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-14 PChome 同RZ02-03332300-R3M1公開價NT$899，未另扣個人券、點數與信用卡回饋。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1377,8 +1378,9 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 PChome 同RZ02-03330400-R3M1公開價NT$990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-14 PChome 同RZ02-03330400-R3M1公開價NT$990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1475,7 +1477,8 @@
       "converted": 690,
       "basis": "retailer_current",
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1669,7 +1672,8 @@
       "converted": 990,
       "basis": "retailer_current",
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1862,8 +1866,8 @@
       "amount": 3399,
       "converted": 3399,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 Razer 台灣原商品頁未能核對黑色版的單件價格和購買按鈕。保留先前參考價，請向通路確認實際供貨及售價。"
+      "confidence": "2026-12-26 Razer 台灣完整料號頁核對選項、單件價格與供貨",
+      "note": "2026-12-26 Razer 台灣 Firefly V2 Pro - 黑色 單件 NT$3,399，有配送與加入購物車選項，不另扣會員回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1871,7 +1875,7 @@
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBF0PA900HEDG3/000001_1755496431.jpg",
     "buyUrl": "https://www.razer.com/tw-zh/gaming-mouse-mats/razer-firefly-v2-pro/RZ02-04920100-R3M1",
-    "buyLabel": "Razer 台灣官方商店（價格與供貨待確認）",
+    "buyLabel": "Razer 台灣官方商店",
     "specs": [
       "類型：硬質滑鼠墊；Firefly V2 Pro 黑色原款",
       "表面材質：微紋理硬質表面；官方未列明聚合物成分",
@@ -2057,7 +2061,8 @@
       "converted": 247,
       "basis": "retailer_current",
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -2328,7 +2333,13 @@
       "長桌墊",
       "防潑水",
       "再生聚酯"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DHAG9F-A900HACFH",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "mousepad-ikea-blaskata",
@@ -2347,8 +2358,9 @@
       "amount": 399,
       "converted": 399,
       "basis": "retailer_current",
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "IKEA 台灣商品編號 405.695.23，線上有庫存。採一般售價 NT$399，未扣卡友折扣或個人優惠。"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：IKEA 台灣商品編號 405.695.23，線上有庫存。採一般售價 NT$399，未扣卡友折扣或個人優惠。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -2522,7 +2534,13 @@
       "玻璃",
       "小桌面",
       "可擦拭"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCANOI-A900K4YMZ",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "mousepad-zowie-g-sr-iii",
@@ -2541,8 +2559,8 @@
       "amount": 1150,
       "converted": 1150,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "ZOWIE 台灣官方商店 G-SR III L 公開售價 NT$1,150。未另扣會員優惠、點數或刷卡回饋。"
+      "confidence": "2026-12-26 核對品牌台灣商店商品主區與庫存",
+      "note": "2026-12-26 ZOWIE 台灣商店 ZOWIE G-SR III 電競滑鼠墊 售 NT$1,150，有現貨。未扣會員折抵、加購或贈品。"
     },
     "installation": {
       "status": "not_stated",
@@ -2833,8 +2851,9 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "PC PARTY 凱璇資訊 QcK Performance Speed L 黑色 公開售價 NT$1,290。下單請選 L 號 63430，XL 號 63431 的尺寸不同。"
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：PC PARTY 凱璇資訊 QcK Performance Speed L 黑色 公開售價 NT$1,290。下單請選 L 號 63430，XL 號 63431 的尺寸不同。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -2930,8 +2949,8 @@
       "amount": 2290,
       "converted": 2290,
       "basis": "retailer_current",
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "羅技台灣旗艦店 943-001617 單件 NT$2,290，未扣個人優惠、點數與信用卡回饋。"
+      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+      "note": "2026-12-26 羅技台灣旗艦店 943-001617 現貨 NT$2,290，未扣會員折抵、贈品或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -3027,7 +3046,8 @@
       "amount": 4590,
       "converted": 4590,
       "basis": "retailer_current",
-      "confidence": "2026-10-23 Chrome實頁：黑色RZ02-05760100-R3M1主商品4590、可加購物車，1間RazerStore有庫存且可配送台灣。"
+      "confidence": "2026-12-26 Razer 台灣完整料號頁核對選項、單件價格與供貨",
+      "note": "2026-12-26 Razer 台灣 Atlas Pro - 黑色 單件 NT$4,590，有配送與加入購物車選項，不另扣會員回饋。"
     },
     "image": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/h57/h91/10049737130014/atlas-pro-black-2-500x500.png",
     "buyUrl": "https://www.razer.com/tw-zh/gaming-mouse-mats/razer-atlas-pro/RZ02-05760100-R3M1",
@@ -3124,7 +3144,8 @@
       "amount": 3090,
       "converted": 3090,
       "basis": "retailer_current",
-      "confidence": "2026-10-23 Chrome實讀台灣RazerStore所選Balance XXL黑色完整SKU3090，可加入購物車並配送台灣；非L或3XL價格。"
+      "confidence": "2026-12-26 Razer 台灣完整料號頁核對選項、單件價格與供貨",
+      "note": "2026-12-26 Razer 台灣 Gigantus V2 Pro - 平衡 - XXL - 黑色 單件 NT$3,090，有配送與加入購物車選項，不另扣會員回饋。"
     },
     "installation": {
       "status": "not_stated",

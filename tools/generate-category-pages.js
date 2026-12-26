@@ -105,10 +105,11 @@ function historicalLowText(product) {
       : "找不到";
     return `歷史最低價：${lowText}；目前為官方建議售價，不與通路史低計算差額。`;
   }
-  if (product.price?.basis !== "retailer_current") {
+  if (product.pendingPrice || product.price?.basis !== "retailer_current") {
     const lowText = historicalLow.status === "found"
       ? formatTwd(Number(historicalLow.converted))
       : "找不到";
+    if (product.pendingPrice) return `歷史最低價：${lowText}；售價及供貨待確認，不判斷入手時機。`;
     return `歷史最低價：${lowText}；目前價格基準未標示，不計算與通路史低的差額。`;
   }
   if (historicalLow.status !== "found") {
@@ -274,7 +275,7 @@ function productMarkup(product, index) {
   const priceHeading = officialSuggested
     ? "官方建議售價"
     : retailerCurrent
-      ? "查核時價格"
+      ? product.pendingPrice || "查核時價格"
       : "公開售價";
   const priceDetail = officialSuggested
     ? "非通路成交價；以官方資料為準"
@@ -284,7 +285,7 @@ function productMarkup(product, index) {
   const priceBasis = officialSuggested
     ? "官方建議售價"
     : retailerCurrent
-      ? "通路報價"
+      ? product.pendingPrice || "通路報價"
       : "未標示";
   const installationStatus = ({
     included_basic: "含基本安裝",
@@ -319,7 +320,8 @@ function productMarkup(product, index) {
             </div>
             <p class="editorial-verdict"><strong>推薦理由</strong>${escapeHtml(product.recommendation)}</p>
             <dl class="editorial-facts">
-              <div><dt>本站比較分數</dt><dd>${escapeHtml(product.score)} / 100</dd></div>
+              <div><dt>本站比較分數</dt><dd>${escapeHtml(product.score)} / 100</dd></div>${product.ratingText ? `
+              <div><dt>賣場評分</dt><dd>${escapeHtml(product.ratingText)}</dd></div>` : ""}
               <div><dt>適合對象</dt><dd>${escapeHtml(product.bestFor)}</dd></div>
               <div><dt>上市／發售</dt><dd>${escapeHtml(product.releaseDate)}</dd></div>
               <div><dt>電壓／保固</dt><dd>${escapeHtml(`${product.voltage}；${product.warranty}`)}</dd></div>
@@ -359,7 +361,7 @@ function catalogProductMarkup(product, index) {
   const priceBasis = product.price?.basis === "official_suggested"
     ? "官方建議售價"
     : product.price?.basis === "retailer_current"
-      ? "通路報價"
+      ? product.pendingPrice || "通路報價"
       : "價格基準未標示";
   const priceDetail = product.price.currency === "TWD"
     ? priceBasis
@@ -373,7 +375,8 @@ function catalogProductMarkup(product, index) {
                   <ul class="editorial-catalog-specs" aria-label="商品重點">${specs}</ul>
                   <p class="editorial-catalog-meta"><strong>${escapeHtml(formatTwd(product.price.converted))}</strong><span>${escapeHtml(priceDetail)}</span><span>上市／發售 ${escapeHtml(product.releaseDate)}</span></p>${product.price.note ? `
                   <p class="editorial-catalog-description">${escapeHtml(product.price.note)}</p>` : ""}
-                  <p class="editorial-catalog-description">${escapeHtml(product.description)}</p>
+                  <p class="editorial-catalog-description">${escapeHtml(product.description)}</p>${product.ratingText ? `
+                  <p class="editorial-catalog-description">賣場評分 ${escapeHtml(product.ratingText)}</p>` : ""}
                 </div>
               </li>`;
 }
@@ -517,7 +520,7 @@ ${jsonLdStringify(structuredData).split("\n").map((line) => `      ${line}`).joi
           <div><p class="editorial-kicker">Method & limits</p><h2 id="methodHeading">查核方法與資料限制</h2></div>
         </div>
         <div class="editorial-method-copy">
-          <p><strong>查核方法：</strong>價格與購買連結以品牌或可信新品通路為準；上市／發售日期、歷史最低價與負評／災情各自保留來源證據。Top 5 沿用完整工作台的推薦排序，本站比較分數不是消費者評分。</p>
+          <p><strong>查核方法：</strong>價格與購買連結以品牌或可信新品通路為準；上市／發售日期、歷史最低價與負評／災情各自保留來源證據。前五名沿用工作台的推薦排序。本站比較分數與賣場星等分開列出，星等也可能反映配送或服務。</p>
           <p><strong>資料限制：</strong>價格、庫存、規格與保固可能變動；「查無達門檻的集中負評／災情」不代表完全沒有負評。海外商品另需自行確認國際運費、進口稅、電壓、插頭及台灣保固。</p>
           <p><strong>AI 協作說明：</strong>${escapeHtml(AI_DISCLOSURE)}</p>
           <p><strong>編輯責任：</strong>${escapeHtml(EDITORIAL_TEAM)} 公開規則、資料日期與原始碼，不宣稱未經證實的專家資格，也不保證搜尋排名或 AI 引用。</p>
@@ -711,7 +714,12 @@ function prepareOutputs() {
   const modifiedDates = new Map([[SITE_URL, meta.dataDate]]);
   for (const category of categories) {
     const file = categoryPagePath(category.id);
-    const categoryProducts = products.filter((product) => product.category === category.id);
+    const categoryProducts = products.filter((product) => product.category === category.id)
+      .map((product) => ({
+        ...product,
+        ratingText: templates.retailerRatingText(product),
+        pendingPrice: templates.pendingPriceLabel(product.price),
+      }));
     const render = (dateModified) => renderCategoryPage(
       category, categoryProducts, CATEGORY_GUIDES[category.id], { ...meta, dateModified }, categories,
     );

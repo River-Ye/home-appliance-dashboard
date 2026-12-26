@@ -317,12 +317,12 @@
       "amount": 4629,
       "converted": 4629,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 Razer 台灣單機頁引導向零售商購買，未列該版本直購價。保留先前參考價，請向通路確認實際供貨及售價。"
+      "confidence": "2026-12-26 Razer 台灣完整料號頁核對選項、單件價格與供貨",
+      "note": "2026-12-26 Razer 台灣 Basilisk V3 Pro 35K 黑色款單件特價 NT$4,629，原價 NT$5,690，有配送與加入購物車選項。"
     },
     "image": "https://assets3.razerzone.com/e_Wgt84QExereiAe4BgOEYV8IVs=/1500x1000/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh8b%2Fhf1%2F9821719822366%2F241001-basilisk-v3-pro-35k-1500x1000-1.jpg",
     "buyUrl": "https://www.razer.com/tw-zh/gaming-mice/razer-basilisk-v3-pro-35k/RZ01-05240100-R3A1",
-    "buyLabel": "Razer 台灣官方商城（黑色單品，價格待確認）",
+    "buyLabel": "Razer 台灣官方商城（黑色單品）",
     "specs": [
       "類型：一般平置多鍵右手電競滑鼠，35K黑色RZ01-05240100-R3A1；不是舊30K Pro或Phantom版",
       "握型／慣用手：右手專用人體工學輪廓與拇指支撐，較大的本體應先試握",
@@ -504,8 +504,8 @@
       "amount": 6290,
       "converted": 6290,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 Razer 台灣黑色款引導向零售商購買，推薦配件的售價不作主機報價。保留先前參考價，請向通路確認實際供貨及售價。"
+      "confidence": "2026-12-26 Razer 台灣完整料號頁核對選項、單件價格與供貨",
+      "note": "2026-12-26 Razer 台灣 DeathAdder V4 Pro - 黑色 單件 NT$6,290，有配送與加入購物車選項，不另扣會員回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -513,7 +513,7 @@
     },
     "image": "https://www.inpad.com.tw/data/goods/gallery/202508/1754894482151200184.jpg",
     "buyUrl": "https://www.razer.com/tw-zh/gaming-mice/razer-deathadder-v4-pro/RZ01-05330100-R3A1",
-    "buyLabel": "Razer 台灣官網（黑色，價格待確認）",
+    "buyLabel": "Razer 台灣官網（黑色）",
     "specs": [
       "類型：一般平置電競滑鼠，DeathAdder V4 Pro 黑色；完整SKU RZ01-05330100-R3A1",
       "握型／慣用手：右手人體工學",
@@ -772,8 +772,8 @@
       "amount": 2190,
       "converted": 2190,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同G309／SKU 910-007202（黑）主商品區公開NT$2,190與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+      "note": "2026-12-26 羅技台灣旗艦店 910-007202 現貨 NT$2,190，未扣會員折抵、贈品或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -1605,7 +1605,8 @@
       "converted": 599,
       "basis": "retailer_current",
       "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "羅技台灣旗艦店 910-004917 已售完。保留先前參考價，購買前請確認供貨及實際售價。"
+      "note": "羅技台灣旗艦店 910-004917 已售完。保留先前參考價，購買前請確認供貨及實際售價。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1798,7 +1799,8 @@
       "converted": 888,
       "basis": "retailer_current",
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -2688,6 +2690,12 @@
           "targetHost": "mobile01.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9175424",
+      "value": 4.9,
+      "count": 55,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2822,8 +2830,8 @@
       "amount": 2490,
       "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "羅技台灣旗艦店 910-007262 單件 NT$2,490，未扣個人優惠、點數與信用卡回饋。"
+      "confidence": "2026-12-26 核對品牌台灣商店商品主區與庫存",
+      "note": "2026-12-26 羅技台灣旗艦店 MX ERGO S（910-007262）售 NT$2,490，有現貨。未扣個人優惠或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -3186,8 +3194,8 @@
       "amount": 2490,
       "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同G304 X SUPERLIGHT／SKU 910-007742（黑）主商品區公開NT$2,490與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+      "note": "2026-12-26 羅技台灣旗艦店 910-007742 現貨 NT$2,490，未扣會員折抵、贈品或點數。"
     },
     "image": "https://store.logitech.tw/cdn/shop/files/High_Resolution_PNG-G304_X_PLUS_Black_TOP_DOWN.png?v=1781171820",
     "buyUrl": "https://store.logitech.tw/products/g304x-superlight?variant=45152974733335",
@@ -3282,8 +3290,8 @@
       "amount": 6390,
       "converted": 6390,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同PRO X3 SUPERSTRIKE／SKU 910-007881（黑）主商品區公開NT$6,390與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+      "note": "2026-12-26 羅技台灣旗艦店 910-007881 現貨 NT$6,390，未扣會員折抵、贈品或點數。"
     },
     "image": "https://cdn.shopify.com/s/files/1/0568/7787/5223/files/High_Resolution_PNG-PRO_X3_Superstrike_Black_3QTR_L_WH_1500x1500px_1.jpg?v=1789980952",
     "buyUrl": "https://store.logitech.tw/products/pro-x3-superstrike?variant=45533947297815",
@@ -3379,7 +3387,8 @@
       "amount": 4990,
       "converted": 4990,
       "basis": "retailer_current",
-      "confidence": "2026-10-23 web原頁：Razer台灣官方商店黑色exact RZ01-05630100-R3A1，產品價格4990，可加入購物車及寄台灣；非會員券或組合包。"
+      "confidence": "2026-12-26 Razer 台灣完整料號頁核對選項、單件價格與供貨",
+      "note": "2026-12-26 Razer 台灣 Viper V4 Pro - 黑色 單件 NT$4,990，有配送與加入購物車選項，不另扣會員回饋。"
     },
     "image": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/h7a/h5c/10038664921118/260324-viper-v4-pro-black-1500x1000-1.jpg",
     "buyUrl": "https://www.razer.com/tw-zh/gaming-mice/razer-viper-v4-pro/RZ01-05630100-R3A1",
@@ -3480,7 +3489,8 @@
       "amount": 5980,
       "converted": 5980,
       "basis": "retailer_current",
-      "confidence": "2026-10-23 Chrome實頁：黑色exact RZ01-05670100-R3A1主商品5980、可加入購物車，1間RazerStore有庫存，可配送台灣。"
+      "confidence": "2026-12-26 Razer 台灣完整料號頁核對選項、單件價格與供貨",
+      "note": "2026-12-26 Razer 台灣 Basilisk V4 Pro - 黑色 單件 NT$5,980，有配送與加入購物車選項，不另扣會員回饋。"
     },
     "image": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/hd0/hb2/10458042105886/basilisk-v4-pro-black-500x500.png",
     "buyUrl": "https://www.razer.com/tw-zh/gaming-mice/razer-basilisk-v4-pro/RZ01-05670100-R3A1",
@@ -3583,8 +3593,9 @@
     "amount": 2230,
     "converted": 2230,
     "basis": "retailer_current",
-    "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-25 PChome 同RZ01-05230100-R3M1公開價NT$2,230，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。"
+    "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+    "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-25 PChome 同RZ01-05230100-R3M1公開價NT$2,230，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -3682,8 +3693,9 @@
     "amount": 4990,
     "converted": 4990,
     "basis": "retailer_current",
-    "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-25 三井 3C ROG Harpe II Ace 黑色 MAAS051 單件 NT$4,990，可線上選購。未扣會員券、點數或贈品價值。"
+    "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+    "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-25 三井 3C ROG Harpe II Ace 黑色 MAAS051 單件 NT$4,990，可線上選購。未扣會員券、點數或贈品價值。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -3983,7 +3995,8 @@
     "converted": 2690,
     "basis": "retailer_current",
     "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+    "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -4080,8 +4093,8 @@
     "amount": 1790,
     "converted": 1790,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-15 羅技台灣旗艦店同M850 L／SKU 910-007723（石墨黑）主商品區公開NT$1,790與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+    "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+    "note": "2026-12-26 羅技台灣旗艦店 910-007723 現貨 NT$1,790，未扣會員折抵、贈品或點數。"
   },
   "installation": {
     "status": "not_stated",
@@ -4185,7 +4198,8 @@
     "converted": 5490,
     "basis": "retailer_current",
     "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-23 FK2-EW 黑色原頁仍列 12 月中預計到貨，未確認已交貨或可直接購買。保留先前參考價，請先向通路確認交期。"
+    "note": "2026-12-23 FK2-EW 黑色原頁仍列 12 月中預計到貨，未確認已交貨或可直接購買。保留先前參考價，請先向通路確認交期。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -4282,7 +4296,8 @@
     "converted": 5490,
     "basis": "retailer_current",
     "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 U2-EW 黑色款仍為預購，通路預估 2026年12月 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。"
+    "note": "2026-12-15 U2-EW 黑色款仍為預購，通路預估 2026年12月 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -4379,7 +4394,8 @@
     "converted": 5490,
     "basis": "retailer_current",
     "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 EC1-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。"
+    "note": "2026-12-15 EC1-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -4483,7 +4499,8 @@
     "converted": 5490,
     "basis": "retailer_current",
     "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 EC2-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。"
+    "note": "2026-12-15 EC2-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -4587,7 +4604,8 @@
     "converted": 5490,
     "basis": "retailer_current",
     "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 EC3-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。"
+    "note": "2026-12-15 EC3-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -4691,7 +4709,8 @@
     "converted": 5490,
     "basis": "retailer_current",
     "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 ZA13-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。"
+    "note": "2026-12-15 ZA13-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -4800,8 +4819,8 @@
     "amount": 1290,
     "converted": 1290,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-15 羅技台灣旗艦店同G304 X LIGHTSPEED／SKU 910-007884（黑）主商品區公開NT$1,290與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+    "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
+    "note": "2026-12-26 羅技台灣旗艦店 910-007884 現貨 NT$1,290，未扣會員折抵、贈品或點數。"
   },
   "installation": {
     "status": "not_stated",

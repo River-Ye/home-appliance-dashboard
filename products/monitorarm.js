@@ -322,7 +322,8 @@
       "converted": 2749,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,749，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,749，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB69A900INQG2/000001_1745485048.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13989541",
@@ -506,6 +507,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JZFGW",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1325,7 +1332,8 @@
       "converted": 2840,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,840，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,840，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DCAX3NA900HNTEF/000001_1724123227.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13335413",
@@ -1510,6 +1518,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/%E6%A8%82%E6%AD%8CLoctek-%E4%BA%BA%E9%AB%94%E5%B7%A5%E5%AD%B8-%E8%9E%A2%E5%B9%95%E6%94%AF%E6%9E%B6D5S-12033991.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1608,6 +1622,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAGU1-A900I6WCY",
+      "value": 4.9,
+      "count": 79,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1706,6 +1726,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAGU1-A900IX2MD",
+      "value": 4.8,
+      "count": 16,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2431,9 +2457,10 @@
       "currency": "TWD",
       "amount": 5990,
       "converted": 5990,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
       "basis": "retailer_current",
-      "note": "全聯全電商 AAS01R 單支 NT$5,990，廠商宅配，未另計個人優惠。"
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：全聯全電商 AAS01R 單支 NT$5,990，廠商宅配，未另計個人優惠。",
+      "retained": true
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/BB9364DD-2E84-41A8-B533-24BEFCE681DC",
     "buyUrl": "https://pxbox.es.pxmart.com.tw/product/750114",
@@ -2524,7 +2551,8 @@
       "converted": 1599,
       "basis": "retailer_current",
       "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-25 Raymii 台灣官方商城顯示售完，僅可登記貨到通知。NT$1,599 為先前單件參考價。"
+      "note": "2026-12-25 Raymii 台灣官方商城顯示售完，僅可登記貨到通知。NT$1,599 為先前單件參考價。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -2628,7 +2656,8 @@
     "converted": 6690,
     "basis": "retailer_current",
     "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 原頁黑色上下雙臂款仍列 11 月下旬出貨，日期已過，須重新確認交期。 保留先前參考價 TWD 6,690，購前請先確認供貨與實際金額。"
+    "note": "2026-12-15 原頁黑色上下雙臂款仍列 11 月下旬出貨，日期已過，須重新確認交期。 保留先前參考價 TWD 6,690，購前請先確認供貨與實際金額。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",

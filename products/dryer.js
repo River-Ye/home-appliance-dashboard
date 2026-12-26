@@ -106,6 +106,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900I7ZB7",
+      "value": 4.9,
+      "count": 74,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -210,6 +216,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-7%E5%85%AC%E6%96%A4-%E8%90%BD%E5%9C%B0%E5%9E%8B%E4%B9%BE%E8%A1%A3%E6%A9%9F-NH-70G-9194341.html",
+      "value": 4.9,
+      "count": 42,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -642,6 +654,12 @@
     "installation": {
       "status": "included_basic",
       "note": "PChome 商品規格列基本安裝。排風管、瓦斯管及束環未附，換門及追加材料／施工另行報價；外島不配送，偏遠區域依安裝商確認。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1P-A900B8S4H",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1262,6 +1280,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-7%E5%85%AC%E6%96%A4%E4%B9%BE%E8%A1%A3%E6%A9%9F-SD-7C-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-%E9%81%8B%E9%80%81%E5%88%B0%E5%BA%9C-9971420.html",
+      "value": 5,
+      "count": 5,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1470,6 +1494,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-7%E5%85%AC%E6%96%A4-%E6%9E%B6%E4%B8%8A%E5%9E%8B%E4%B9%BE%E8%A1%A3%E6%A9%9F-NH-L70G-L-%E5%85%89%E6%9B%9C%E7%81%B0-9325579.html",
+      "value": 4.6,
+      "count": 9,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1681,6 +1711,12 @@
     "installation": {
       "status": "included_basic",
       "note": "PChome 主頁明示含基本安裝，不含偏遠地區及山區。特殊搬運、樓層與空趟費依通路條款，離島不配送。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI2S-A900HDQZZ",
+      "value": 4.8,
+      "count": 16,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1784,6 +1820,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/HERAN%E7%A6%BE%E8%81%AF-8KG-%E4%B9%BE%E8%A1%A3%E6%A9%9F-HDM-0841-11396347.html",
+      "value": 5,
+      "count": 6,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2210,7 +2252,8 @@
       "converted": 52900,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 52,900，購前請先確認供貨與實際金額。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAI1NA900JUUYX/000001_1774598663.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940002685",
@@ -2826,7 +2869,13 @@
       "含基本安裝",
       "噪音風險",
       "洗衣家務"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-10%E5%85%AC%E6%96%A4%E7%86%B1%E6%B3%B5%E6%A9%9F%E4%B9%BE%E8%A1%A3%E6%A9%9F-ASD-100UA-10415249.html",
+      "value": 4,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "dryer-sharp-kd-fkh10dt",

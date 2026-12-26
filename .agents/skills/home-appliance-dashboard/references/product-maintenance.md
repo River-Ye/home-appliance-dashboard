@@ -9,7 +9,7 @@ Use this reference for recurring catalog work: new products, price/link/image up
 - Keep every category at 20+ products, preserve required brand/category coverage, and update research JSON files whenever evidence-backed fields change.
 - On every full catalog review, map each existing exact model or family to the brand's current Taiwan lineup and look for a direct successor. Add an eligible successor without removing the old model. `covered_existing` proves brand coverage only; it never proves that the generation check is complete. Record the per-category successor decision or concrete rejection reason in `categoryScan`, including when nothing is added.
 - Original fixed rosters and quotas may expand when the user explicitly requests eligible successor additions. Preserve eligible current old models and update the exact category/type/budget counts in `tools/dashboard-contract.js`, config, evidence, and documentation. Keep strict exact-count checks and all power, variant, historical-low, and manual cross-site issue-evidence gates; do not replace quotas with minimums or delete current models to recover original counts.
-- Current peripheral totals are mouse 47 (value/mid/premium 6/17/24), keyboard 37 (6/14/17), and mousepad 33 (6/12/15), enforced through category totals and `PERIPHERAL_BUDGET_COUNTS`. Their original 30 and 6/12/12 rosters remain historical baselines.
+- Current peripheral totals are mouse 47 (value/mid/premium 6/17/24), keyboard 38 (6/14/18), and mousepad 33 (6/12/15), enforced through category totals and `PERIPHERAL_BUDGET_COUNTS`. Their original 30 and 6/12/12 rosters remain historical baselines.
 - Start a new data date with `npm run maintain:catalog -- --draft --date=YYYY-MM-DD --baseline-ref=origin/main`. Review `.maintenance-draft.json`, record every category as `manually_reviewed`, then rerun with `--write`; the daily workflow uploads a draft instead of failing or mutating data when same-date decisions do not yet exist.
 
 ## Price, Link, And Image Audits
@@ -18,9 +18,11 @@ Use this reference for recurring catalog work: new products, price/link/image up
 - For PChome products, use the product API before trusting bulk HTML fetch results:
 
 ```text
-https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=<PID>&fields=Id,Name,Nick,Pic,Price,Qty
+https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=<PID>&fields=Id,Name,Nick,Pic,Price,Qty,PreOrdDate
 ```
 
+- Require positive PChome stock and check `PreOrdDate` plus the listing title. Check Yahoo preorder and shipping information for the selected SKU. Mark retained retailer amounts with `price.retained` and actual preorder offers with `price.preorder`. Explain either in `price.note` and withhold purchase timing until the exact current offer is confirmed.
+- For `retailerRating`, record the exact listing URL, score, count and check date. Clear the rating when changing links. Store ratings are separate from editorial scores and cross-site issue reports.
 - PChome `Price.Low` is the public discount price rendered as `折扣價` when it is a positive number; prefer it over `Price.P` (`網路價`). Use `Price.P` only when `Price.Low` is absent or non-positive. The full runner enforces the product-ID binding and tracks `Qty: 0` without writing it; use `npm run audit:pchome-prices` only for a focused read-only PChome audit.
 - When the original page contradicts the API, manually record the page's preorder status or expired/unreproducible discount conditions before finalizing. Do not apply an expired promotion or label a preorder as current stock. Yahoo promotions expire at their actual `endTs` instant, not at midnight on the same calendar date.
 - Automatic non-PChome price writes are restricted to a single exact-model, same-currency structured price from the explicitly trusted Yahoo Taiwan or Costco Taiwan host. Costco availability must belong to the main product SKU and offer URL; unrelated recommendations or hidden page templates cannot establish stock. Out-of-stock, ambiguous prices, blocked pages, and model-unverified pages stay as report exceptions.

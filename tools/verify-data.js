@@ -1019,6 +1019,23 @@ function validateProduct(product, categoryIds, failures) {
   assert(Array.isArray(product.tags), `${product.id} tags must be an array`, failures);
   assert(product.price && typeof product.price.converted === "number" && product.price.converted > 0, `${product.id} must have positive TWD price`, failures);
   assert(product.buyUrl && /^https?:\/\//.test(product.buyUrl), `${product.id} buyUrl must be http(s)`, failures);
+  if (product.price?.retained !== undefined || product.price?.preorder !== undefined) {
+    assert(product.price.basis === "retailer_current" && Boolean(product.price.note)
+      && [product.price.retained, product.price.preorder].filter((flag) => flag !== undefined).length === 1
+      && (product.price.retained === true || product.price.preorder === true),
+      `${product.id} needs one explicit price status and a note`, failures);
+  }
+  if (product.retailerRating !== undefined) {
+    const rating = product.retailerRating;
+    assert(rating?.sourceUrl === product.buyUrl && /^https:\/\/(?:24h\.pchome\.com\.tw\/prod\/|tw\.buy\.yahoo\.com\/gdsale\/)/.test(product.buyUrl),
+      `${product.id} rating must match the original retailer listing`, failures);
+    assert(Number.isFinite(rating?.value) && rating.value >= 1 && rating.value <= 5
+      && Number.isSafeInteger(rating.count) && rating.count > 0,
+    `${product.id} invalid retailer rating or sample count`, failures);
+    assert(/^\d{4}-\d{2}-\d{2}$/.test(rating?.checkedAt) && Number.isFinite(Date.parse(rating.checkedAt))
+      && new Date(rating.checkedAt).toISOString().slice(0, 10) === rating.checkedAt,
+    `${product.id} invalid retailer rating date`, failures);
+  }
   assert(DATE_PATTERN.test(String(product.releaseDate || "")), `${product.id} releaseDate has invalid format: ${product.releaseDate}`, failures);
   validatePriceAndInstallationContract(product, failures);
   validateAirconProduct(product, failures);
@@ -1630,7 +1647,7 @@ function validateHistoricalPriceResearch(root, products, failures, incremental =
       row.priceLabel === (product.price.basis === "official_suggested"
         ? "官方建議售價"
         : product.price.basis === "retailer_current"
-          ? "通路現價"
+          ? product.price.retained ? "先前參考價" : product.price.preorder ? "預購報價" : "通路現價"
           : "價格基準未標示"),
       `${product.id} historical price research price label mismatch`,
       failures,

@@ -619,8 +619,9 @@
         "amount": 1599,
         "converted": 1599,
         "basis": "retailer_current",
-        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-        "note": "3M 官方商城加高支撐型，貨號 ANTI 005，單顆售價。"
+        "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+        "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：3M 官方商城加高支撐型，貨號 ANTI 005，單顆售價。",
+        "retained": true
       },
       "buyLabel": "3M 台灣官方商城（ANTI 005）"
     });
@@ -634,8 +635,9 @@
         "amount": 1299,
         "converted": 1299,
         "basis": "retailer_current",
-        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-        "note": "3M 官方商城加高型，貨號 ANTI 004，單顆售價。"
+        "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+        "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：3M 官方商城加高型，貨號 ANTI 004，單顆售價。",
+        "retained": true
       },
       "buyLabel": "3M 台灣官方商城（ANTI 004）"
     });
@@ -649,8 +651,9 @@
         "amount": 1199,
         "converted": 1199,
         "basis": "retailer_current",
-        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-        "note": "3M 官方商城標準型，貨號 ANTI 003，單顆售價。"
+        "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+        "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：3M 官方商城標準型，貨號 ANTI 003，單顆售價。",
+        "retained": true
       },
       "buyLabel": "3M 台灣官方商城（ANTI 003）"
     });
@@ -708,6 +711,7 @@
         "converted": 1608,
         "basis": "retailer_current",
         "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+        "retained": true,
         "note": "2026-12-15 HOLA 同規格乳膠枕補貨中，無法下單，未採用 1,608 元出清標價。 保留先前參考價 TWD 1,608，購前請先確認供貨與實際金額。"
       },
       "buyLabel": "HOLA（補貨中）"
@@ -1114,6 +1118,7 @@
         "converted": 3199,
         "basis": "retailer_current",
         "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+        "retained": true,
         "note": "2026-12-15 原頁兩顆合售 5,599 元，每顆均價不能用作單顆售價。 保留先前參考價 TWD 3,199，購前請先確認供貨與實際金額。"
       },
       "buyLabel": "Emma 台灣官方（原頁雙入，單入價待確認）"
@@ -1160,6 +1165,7 @@
         "converted": 499,
         "basis": "retailer_current",
         "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+        "retained": true,
         "note": "IKEA 台灣貨號 704.443.67 線上缺貨，保留先前參考價。實體分店的存貨及價格請另確認。"
       },
       "buyLabel": "IKEA 台灣（704.443.67）（線上缺貨）",
@@ -1254,8 +1260,9 @@
         "amount": 6880,
         "converted": 6880,
         "basis": "retailer_current",
-        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-        "note": "丹普台灣官方商城，Small 54 × 32 公分，貨號 0001209107。"
+        "confidence": "2026-12-26 原頁存取受限，未確認當日售價及供貨",
+        "note": "保留先前參考價。原頁存取受限，未確認當日售價及供貨，購買前請向通路確認。先前紀錄：丹普台灣官方商城，Small 54 × 32 公分，貨號 0001209107。",
+        "retained": true
       },
       "buyLabel": "TEMPUR 台灣官方商城（SMALL）",
       "specs": [
@@ -1317,8 +1324,9 @@
         "amount": 11920,
         "converted": 11920,
         "basis": "retailer_current",
-        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-        "note": "丹普台灣官方商城，SmartCool Medium 63 × 43 公分，貨號 0000555473。"
+        "confidence": "2026-12-26 原頁存取受限，未確認當日售價及供貨",
+        "note": "保留先前參考價。原頁存取受限，未確認當日售價及供貨，購買前請向通路確認。先前紀錄：丹普台灣官方商城，SmartCool Medium 63 × 43 公分，貨號 0000555473。",
+        "retained": true
       },
       "buyLabel": "TEMPUR 台灣官方商城（SmartCool MEDIUM）",
       "specs": [

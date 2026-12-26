@@ -312,6 +312,12 @@
     },
     {
       id: "comforter-best-tencel-qfav6za9009hy1d",
+      retailerRating: {
+        "sourceUrl": "https://24h.pchome.com.tw/prod/QFAV6Z-A9009HY1D",
+        "value": 4.7,
+        "count": 3,
+        "checkedAt": "2026-12-26"
+      },
       category: "comforter",
       brand: "BEST 貝思特",
       model: "QFAV6Z-A9009HY1D",
@@ -830,6 +836,12 @@
     },
     {
       id: "comforter-tanaka-silk-deatiwa900ayfmu",
+      retailerRating: {
+        "sourceUrl": "https://24h.pchome.com.tw/prod/DEATIW-A900AYFMU",
+        "value": 5,
+        "count": 5,
+        "checkedAt": "2026-12-26"
+      },
       category: "comforter",
       brand: "田中保暖試驗所",
       model: "DEATIW-A900AYFMU",
@@ -966,6 +978,12 @@
     },
     {
       id: "comforter-belle-vie-wool-deatiba900c15xv",
+      retailerRating: {
+        "sourceUrl": "https://24h.pchome.com.tw/prod/DEATIB-A900C15XV",
+        "value": 5,
+        "count": 3,
+        "checkedAt": "2026-12-26"
+      },
       category: "comforter",
       brand: "BELLE VIE",
       model: "DEATIB-A900C15XV",
@@ -1158,8 +1176,9 @@
         "amount": 8490,
         "converted": 8490,
         "basis": "retailer_current",
-        "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-        "note": "3M 官方商城 NZ370-M 標準雙人 180 × 210 公分單件價。"
+        "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+        "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：3M 官方商城 NZ370-M 標準雙人 180 × 210 公分單件價。",
+        "retained": true
       },
       "buyLabel": "3M 台灣官方旗艦店"
     });
@@ -2363,6 +2382,7 @@
         "converted": 9231,
         "basis": "retailer_current",
         "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+        "retained": true,
         "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
       },
       "buyLabel": "PChome（當日價格／供貨待確認）"
@@ -2438,6 +2458,7 @@
         "converted": 3590,
         "basis": "retailer_current",
         "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+        "retained": true,
         "note": "2026-12-15 無印良品該規格網路商店已售完，門市庫存請另查。 保留先前參考價 TWD 3,590，購前請先確認供貨與實際金額。"
       },
       "buyLabel": "無印良品（線上售完）"
@@ -2453,6 +2474,7 @@
         "converted": 4590,
         "basis": "retailer_current",
         "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
+        "retained": true,
         "note": "無印良品原頁已失效，未確認同尺寸替代通路。保留先前參考價，購買前請確認供貨及實際售價。"
       },
       "buyLabel": "無印良品（原頁失效）"
@@ -2496,6 +2518,7 @@
         "converted": 3799,
         "basis": "retailer_current",
         "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
+        "retained": true,
         "note": "IKEA 台灣貨號 105.373.88 線上缺貨，保留先前參考價。實體分店的存貨及價格請另確認。"
       },
       "buyLabel": "IKEA 台灣官方商城（線上缺貨）",
@@ -2705,6 +2728,7 @@
         "converted": 3999,
         "basis": "retailer_current",
         "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+        "retained": true,
         "note": "IKEA 台灣商城 506.369.61 線上缺貨，門市庫存另查。保留先前參考價，現價及交期請向通路確認。"
       },
       "installation": {

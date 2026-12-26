@@ -101,6 +101,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900IGHHM",
+      "value": 4.8,
+      "count": 26,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -118,7 +124,8 @@
       "converted": 31261,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JNELR/000001_1769062030.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JNELR",
@@ -216,7 +223,8 @@
       "converted": 31111,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 31,111，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 31,111，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "installation": {
       "status": "excluded",
@@ -484,6 +492,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JPHOP",
+      "value": 4.8,
+      "count": 63,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -598,13 +612,14 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-26 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-26 賣場標示預購，依實際到貨順序出貨。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-26 預購，保留先前參考價",
+      "note": "2026-12-26 Yahoo 購物中心 預購報價 NT$18,050，預計出貨 2026/12/30。保留先前參考價，交期請向賣場確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JRDAS/000001_1771917633.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ECOVACS-%E7%A7%91%E6%B2%83%E6%96%AF-DEEBOT-X11-PRO%E7%84%A1%E9%99%90%E7%BA%8C%E8%88%AA%E6%BB%BE%E7%AD%92%E6%B4%97%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-%E6%8E%83%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-11797803.html",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo 購物中心（預購）",
     "specs": [
       "滾筒洗地",
       "自動上下水",
@@ -621,7 +636,7 @@
       "大型基站需要確認家中擺放空間"
     ],
     "bestFor": "想一次買到品牌最高階掃拖體驗、家中面積較大或有毛髮與拖地需求的人。",
-    "recommendation": "ECOVACS 旗艦補強：若可安裝上下水，這台比一般水箱版更接近真正免維護。",
+    "recommendation": "先確認基站的進排水位置和施工費。Yahoo 有一位買家說使用十幾天後故障，未描述故障部位。購買前可先問清楚主機與上下水組件如何送修。",
     "score": 95,
     "voltage": "110V 台灣通路",
     "warranty": "依 Yahoo購物中心與台灣供應商頁面標示。",
@@ -646,41 +661,41 @@
     },
     "issueResearch": {
       "status": "no_common_issue",
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-26",
       "summary": "截至查核日，查無達門檻的集中負評／災情",
       "issues": [],
       "checkedSources": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Ecovacs DEEBOT X11 PRO 上下水款\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Ecovacs%20DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"Ecovacs DEEBOT X11 PRO 上下水款\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Ecovacs%20DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:mobile01.com \"DEEBOT X11 PRO 上下水款\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "mobile01.com"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"Ecovacs DEEBOT X11 PRO 上下水款\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Ecovacs%20DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:ptt.cc \"DEEBOT X11 PRO 上下水款\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "ptt.cc"
         },
         {
           "platform": "Dcard",
-          "query": "site:dcard.tw \"Ecovacs DEEBOT X11 PRO 上下水款\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Ecovacs%20DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:dcard.tw \"DEEBOT X11 PRO 上下水款\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "dcard.tw"
         },
         {
-          "platform": "YouTube",
-          "query": "\"Ecovacs DEEBOT X11 PRO 上下水款\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22Ecovacs%20DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "Reddit",
+          "query": "site:reddit.com \"DEEBOT X11 PRO 上下水款\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
+          "targetHost": "reddit.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/ECOVACS-%E7%A7%91%E6%B2%83%E6%96%AF-DEEBOT-X11-PRO%E7%84%A1%E9%99%90%E7%BA%8C%E8%88%AA%E6%BB%BE%E7%AD%92%E6%B4%97%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-%E6%8E%83%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-11797803.html",
+      "value": 3.3,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -796,7 +811,8 @@
       "converted": 12999,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 12,999，購前請先確認供貨與實際金額。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900IT3IU/000001_1763087795.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14001201",
@@ -1090,7 +1106,8 @@
       "converted": 31911,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL3EA900JZ3SP/000001_1780033309.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL3E-A900JZ3SP",
@@ -1188,7 +1205,8 @@
       "converted": 9811,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL3EA900JY4G0/000001_1780033612.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL3E-A900JY4G0",
@@ -1678,7 +1696,8 @@
       "converted": 12999,
       "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900ITF7U/000001_1782802931.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12225717",
@@ -1848,6 +1867,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/%E7%BE%8E%E5%9C%8BiRobot-Roomba-Plus-405-Combo-%E5%85%A8%E8%83%BD%E6%97%8B%E9%A2%A8%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-%E7%B8%BD%E4%BB%A3%E7%90%86%E4%BF%9D%E5%9B%BA1-1%E5%B9%B4-11627286.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2647,7 +2672,8 @@
       "converted": 18167,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "retained": true
     },
     "image": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/RV2820ZE_01.jpg",
     "buyUrl": "https://www.sharkninja.com/shark-powerdetect-2-in-1-robot-vacuum-and-mop-with-nevertouch-pro-base/RV2820ZE.html",
@@ -3139,14 +3165,15 @@
     "name": "ECOVACS DEEBOT X12 PRO OMNI",
     "price": {
       "currency": "TWD",
-      "amount": 24999,
-      "converted": 24999,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "amount": 23750,
+      "converted": 23750,
+      "confidence": "2026-12-26 台灣官網水箱版與 Yahoo 自營水箱款核對",
+      "note": "2026-12-26 Yahoo 自營水箱款單件活動折後 NT$23,750，原價 NT$24,999。未扣個人回饋，不含上下水安裝。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JS61Y/000001_1772592930.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JS61Y",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12060319",
+    "buyLabel": "Yahoo 購物中心（自營，水箱款）",
     "specs": [
       "FocusJet 定點增壓洗地",
       "27cm OZMO Roller 3.0；32 路活水",
@@ -3162,7 +3189,7 @@
       "基站與避障規格完整"
     ],
     "cons": [
-      "接近三萬元，需和 T90 PRO 及他牌旗艦衡量價差",
+      "請比較 T90 PRO 與其他旗艦機種的價差，水箱款仍需手動換水",
       "搜尋到的 X12 相近型號頁未完整明示 PRO OMNI，不能直接當成同型號負評",
       "新機長期可靠度仍需觀察"
     ],
@@ -3170,7 +3197,7 @@
     "recommendation": "新品補充：X12 PRO OMNI 是 X11 系列之後的台灣旗艦比較款；功能完整，但價差與新品長期可靠度仍值得保留觀察期。",
     "score": 93,
     "voltage": "110V 台灣官方通路；基站請使用穩定插座",
-    "warranty": "依 ECOVACS 台灣與 PChome/供應商頁面",
+    "warranty": "台灣公司貨的保固年限、電池及耗材範圍請向 Yahoo 自營及 ECOVACS 台灣確認。",
     "tags": [
       "ECOVACS",
       "FocusJet",
@@ -3333,6 +3360,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12003487",
+      "value": 4.8,
+      "count": 10,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3554,6 +3587,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900K7R6R",
+      "value": 4.9,
+      "count": 48,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3572,7 +3611,8 @@
       "converted": 7999,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,999，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,999，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -3682,7 +3722,8 @@
       "converted": 16900,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -3789,9 +3830,10 @@
       "currency": "TWD",
       "amount": 14999,
       "converted": 14999,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同PV32GL公開價NT$14,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-22 PChome 同PV32GL公開價NT$14,999，未另扣個人券、點數與信用卡回饋。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -3818,7 +3860,7 @@
     "cons": [
       "不含 Pro 的污漬辨識、遠端鏡頭與更高溫基座洗烘",
       "水箱式基座仍須人工補清水、倒污水與更換集塵袋",
-      "新上市型號的長期耗材成本與可靠度仍待累積"
+      "一位買家反映地圖需重畫，通過木地板接縫也有遲滯。家中有溝槽或高低差時，建議先確認實際通行條件"
     ],
     "bestFor": "想取得活水滾筒、熱水洗烘與超薄越障機身，但不需要遠端看家鏡頭的家庭。",
     "recommendation": "活水滾筒均衡推薦：相較同系列 Pro 保留主要清潔與越障能力，以較低價格提供清楚的功能分層。",
@@ -3838,21 +3880,33 @@
     },
     "issueResearch": {
       "status": "no_common_issue",
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-26",
       "summary": "截至查核日，查無達門檻的集中負評／災情",
       "issues": [],
       "checkedSources": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Xiaomi PV32GL\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Xiaomi%20PV32GL%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PV32GL\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PV32GL%22"
         },
         {
-          "platform": "Mobile01",
-          "query": "site:mobile01.com \"Xiaomi PV32GL\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Xiaomi%20PV32GL%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PV32GL\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PV32GL%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"PV32GL\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22PV32GL%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"PV32GL\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22PV32GL%22"
         }
       ]
     },
@@ -4775,6 +4829,12 @@
       "confidence": "medium",
       "checkedAt": "2026-12-12",
       "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900KG6A1",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -4976,6 +5036,12 @@
       "confidence": "medium",
       "checkedAt": "2026-11-15",
       "note": "依同型號台灣新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900KDK7Y",
+      "value": 5,
+      "count": 12,
+      "checkedAt": "2026-12-26"
     }
   },
 {
@@ -4994,7 +5060,8 @@
     "converted": 11111,
     "basis": "retailer_current",
     "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 11,111，購前請先確認供貨與實際金額。"
+    "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 11,111，購前請先確認供貨與實際金額。",
+    "retained": true
   },
   "installation": {
     "status": "included_basic",
@@ -5776,7 +5843,8 @@
     "converted": 16911,
     "basis": "retailer_current",
     "confidence": "2026-12-26 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "追覓台灣商品頁轉至首頁。其他賣場對一般版和 Pro 版標示不一致，NT$16,911 為先前水箱版參考價，請先確認版本與供貨。"
+    "note": "追覓台灣商品頁轉至首頁。其他賣場對一般版和 Pro 版標示不一致，NT$16,911 為先前水箱版參考價，請先確認版本與供貨。",
+    "retained": true
   },
   "image": "https://img.shoplineapp.com/media/image_clips/698c46d88656d6860c7221d1/original.jpg?1770800855=&owner_id=61dbf2e6069266001658ea21",
   "buyUrl": "https://www.dreametech.com.tw/products/aqua-10-roller",

@@ -1,21 +1,19 @@
 {
   "summary": {
     "checkedAt": "2026-12-26T00:00:00+08:00",
-    "total": 1355,
+    "total": 1360,
     "researchedThisRun": 5,
-    "found": 396,
-    "missing": 959,
+    "found": 397,
+    "missing": 963,
     "byConfidence": {
       "official": 193,
-      "not_found": 956,
+      "not_found": 960,
       "retailer_explicit": 27,
       "credible_article": 57,
-      "high": 91,
+      "high": 92,
       "medium": 28,
       "unknown": 3
-    },
-    "sourcePolicy": "本輪僅新增商品完成獨立上市日研究。既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-26 新增 SHARP DW-UW19HT-W、SHARP FU-S42T-L、Panasonic F-P90MH、ASUS 4G-BE58、TP-Link Deco BE65-5G 的逐型號研究。既有 1350 筆覆核及日期保留，405 筆逐人證據未變動。"
+    }
   },
   "results": [
     {
@@ -42195,6 +42193,199 @@
       "query": "\"Deco BE65-5G\" 台灣 新品 上市 推出 發表",
       "checkedAt": "2026-12-26",
       "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "washer-panasonic-na-v170tt",
+      "category": "washer",
+      "brand": "Panasonic",
+      "model": "NA-V170TT",
+      "name": "17 公斤強效抑菌變頻直立式洗衣機（晨霧米）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "台灣官方產品頁和商城未列正式發售日。通路 12 月的特賣日期、比價開始日及標章日期不作上市日期。",
+      "auditQueries": [
+        "\"NA-V170TT\" 台灣 新品 上市 開賣",
+        "\"NA-V170TT-LW\" 台灣 上市 發表"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/inverter/na-v170tts.html",
+          "title": "Panasonic 台灣｜強效抑菌變頻直立式洗衣機 NA-V170TT / NA-V170TTS",
+          "outcome": "台灣官方產品頁和商城未列正式發售日。通路 12 月的特賣日期、比價開始日及標章日期不作上市日期。"
+        },
+        {
+          "url": "https://pmst.panasonic.com.tw/Shop/Product/verticalwashingmachine",
+          "title": "直立式洗衣機 - Panasonic 台灣松下官方購物商城",
+          "outcome": "台灣官方產品頁和商城未列正式發售日。通路 12 月的特賣日期、比價開始日及標章日期不作上市日期。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DPAI1H-A900KGQWD",
+          "title": "Panasonic 國際牌 17公斤強效抑菌變頻直立式洗衣機NA-V170TT-LW(晨霧米) - PChome 24h購物",
+          "outcome": "台灣官方產品頁和商城未列正式發售日。通路 12 月的特賣日期、比價開始日及標章日期不作上市日期。"
+        }
+      ],
+      "query": "\"NA-V170TT\" 台灣 新品 上市 開賣",
+      "checkedAt": "2026-12-26",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dehumidifier-whirlpool-wdee103htw",
+      "category": "dehumidifier",
+      "brand": "Whirlpool",
+      "model": "WDEE103HTW",
+      "name": "Puri-Pro 10 公升第六感智能清淨除濕機（森林綠）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "原廠商品資料與手冊未指明正式上市日。能源署列示的是節能標章有效期，通路新品標題與價格紀錄都不足以定出首賣時間。",
+      "auditQueries": [
+        "\"WDEE103HTW\" 惠而浦 新品 上市 2026 台灣"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://firestore.googleapis.com/v1/projects/whirlpool-master/databases/(default)/documents/tw/products/list/6u0UZ8HSNtY2ZnUi3Nwl",
+          "title": "惠而浦台灣 WDEE103HTW 原廠商品資料",
+          "outcome": "原廠商品資料與手冊未指明正式上市日。能源署列示的是節能標章有效期，通路新品標題與價格紀錄都不足以定出首賣時間。"
+        },
+        {
+          "url": "https://ea03.moeaea.gov.tw/e0410/01/purchasing/product/item.aspx?itemp0=73578",
+          "title": "經濟部能源署 WDEE103HTW 獲證資訊",
+          "outcome": "原廠商品資料與手冊未指明正式上市日。能源署列示的是節能標章有效期，通路新品標題與價格紀錄都不足以定出首賣時間。"
+        },
+        {
+          "url": "https://pxbox.es.pxmart.com.tw/product/1037534",
+          "title": "【Whirlpool 惠而浦】10L一級能效清淨除濕機(WDEE103HTW) - 全聯全電商",
+          "outcome": "原廠商品資料與手冊未指明正式上市日。能源署列示的是節能標章有效期，通路新品標題與價格紀錄都不足以定出首賣時間。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBQ4N-A900KN3A0",
+          "title": "Whirlpool 惠而浦 Puri-Pro 10公升第六感智能清淨除濕機 WDEE103HTW - PChome 24h購物",
+          "outcome": "原廠商品資料與手冊未指明正式上市日。能源署列示的是節能標章有效期，通路新品標題與價格紀錄都不足以定出首賣時間。"
+        }
+      ],
+      "query": "\"WDEE103HTW\" 惠而浦 新品 上市 2026 台灣",
+      "checkedAt": "2026-12-26",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "monitor-asus-pa27ucdv",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "PA27UCDV",
+      "name": "ProArt Display OLED 27 吋 4K 120Hz 專業螢幕",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-11-26",
+      "sourceUrl": "https://press.asus.com/tw/news/press-releases/asus-proart-future-art-festival-pa27ucdv-taiwan-launch/",
+      "sourceTitle": "匯流AI、生活與創作！華碩ProArt未來創藝節 推動新文藝復興 | 華碩新聞中心 ASUS Pressroom | 官方華碩新聞、最新消息與新聞稿",
+      "evidenceSnippet": "2026 年 11 月 26 日台北訊，華碩明示「PA27UCDV 即日起正式在台上市」。",
+      "confidence": "high",
+      "sourceKind": "official_press_release",
+      "checkedAt": "2026-12-26",
+      "query": "site:press.asus.com/tw \"PA27UCDV\" 台灣 發售 開賣",
+      "auditQueries": [
+        "site:press.asus.com/tw \"PA27UCDV\" 台灣 發售 開賣"
+      ],
+      "reason": "華碩台灣新聞稿同時列出完整型號與當日正式上市聲明。",
+      "checkedSources": [
+        {
+          "url": "https://press.asus.com/tw/news/press-releases/asus-proart-future-art-festival-pa27ucdv-taiwan-launch/",
+          "title": "匯流AI、生活與創作！華碩ProArt未來創藝節 推動新文藝復興 | 華碩新聞中心 ASUS Pressroom | 官方華碩新聞、最新消息與新聞稿",
+          "outcome": "新聞稿明示 PA27UCDV 當日上市。"
+        },
+        {
+          "url": "https://www.asus.com/tw/displays-desktops/monitors/proart/proart-display-oled-pa27ucdv/techspec/",
+          "title": "ASUS ProArt Display OLED PA27UCDV｜4K QD-OLED 專業創作者螢幕｜ASUS 台灣 - 產品規格",
+          "outcome": "台灣規格表確認 120Hz 版型號、淨重、電壓與保固。"
+        }
+      ],
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "keyboard-razer-huntsman-v3-he-magnetic-tkl-8k-cht",
+      "category": "keyboard",
+      "brand": "Razer",
+      "model": "RZ03-05920800-R3T1",
+      "name": "Huntsman V3 HE Magnetic Tenkeyless 8KHz 繁中霍爾磁軸電競鍵盤",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "Razer 於 2026-07-30 發表磁軸系列，未指明繁中 TKL 料號 RZ03-05920800-R3T1 的台灣開賣日。",
+      "auditQueries": [
+        "\"RZ03-05920800-R3T1\" 重量 尺寸 保固 台灣 上市 開賣",
+        "site:razer.com/newsroom \"Huntsman V3 HE Magnetic Tenkeyless 8KHz\" availability purchase date"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.razer.com/newsroom/product-news/huntsman-v3-he-magnetic-8khz-line",
+          "title": "Precision Goes Magnetic – Razer Unveils the Huntsman V3 HE Magnetic 8KHz Line - Razer Newsroom",
+          "outcome": "全球發表文章，同時涵蓋 TKL 與 Mini 65%，不能當成繁中版發售日。"
+        },
+        {
+          "url": "https://www.razer.com/tw-zh/gaming-keyboards/razer-huntsman-v3-he-magnetic-8khz/RZ03-05920800-R3T1",
+          "title": "Razer Huntsman V3 HE Magnetic Tenkeyless 8KHz - CHT | 鍵盤",
+          "outcome": "可購繁中版，未提供發售日。"
+        }
+      ],
+      "query": "\"RZ03-05920800-R3T1\" 重量 尺寸 保固 台灣 上市 開賣",
+      "checkedAt": "2026-12-26",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "smartlock-aqara-u400-dl-d06d",
+      "category": "smartlock",
+      "brand": "Aqara",
+      "model": "DL-D06D",
+      "name": "U400 智能門鎖黑色套組（含 M100 網關）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "query": "\"U400\" \"DL-D06D\" 台灣 上市 Aqara 2026",
+      "auditQueries": [
+        "\"U400\" \"DL-D06D\" 台灣 上市 Aqara 2026",
+        "\"Aqara\" \"U400\" 台灣 正式 上市 2026 手錶 M100"
+      ],
+      "sourceKind": "not_found_after_manual_recheck",
+      "reason": "Aqara 2026-01-06 CES 發表消息列出五個已開賣市場，未含台灣。賈維斯與克里森可核對台灣 DL-D06D 現售版本，未明示台灣上市日。",
+      "checkedAt": "2026-12-26",
+      "auditDisposition": "confirmed_not_found",
+      "checkedSources": [
+        {
+          "url": "https://www.aqara.com/us/news-us-2/aqara-introduces-uwb-powered-smart-lock-u400-at-ces-2026/",
+          "title": "Aqara Introduces UWB-Powered Smart Lock U400 at CES 2026",
+          "outcome": "首波銷售市場不含台灣"
+        },
+        {
+          "url": "https://www.aqara.com/en/product/smart-lock-u400/",
+          "title": "Aqara Smart Lock U400",
+          "outcome": "DL-D06D 組內含 M100，未列台灣發售日"
+        },
+        {
+          "url": "https://www.chriseanhome.com/shop/u-0504-%E6%99%BA%E8%83%BD%E9%96%80%E9%8E%96u400-%E9%BB%91%E8%89%B2-5018",
+          "title": "克里森 U400 黑色套裝",
+          "outcome": "黑色 DL-D06D，未列台灣發售日"
+        },
+        {
+          "url": "https://www.jarvis.com.tw/aqara-smart-home/aqara-secure/aqara-u400-smart-lock-m100-hub/?combination=303_6553",
+          "title": "賈維斯 Aqara U400 智能門鎖（含 M100 Hub）",
+          "outcome": "台灣現貨與安裝選項，未列上市日"
+        }
+      ]
     }
   ]
 }

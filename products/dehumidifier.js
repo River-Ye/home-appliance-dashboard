@@ -38,8 +38,9 @@
       "品牌維修方便"
     ],
     "cons": [
-      "無清淨複合功能",
-      "價格高於基本款"
+      "未配備獨立空氣清淨功能",
+      "價格高於基本款",
+      "有買家提到壓縮機啟動時偶有高頻聲，另有低頻共振的個別回報。對聲音敏感者可先試聽啟停過程"
     ],
     "bestFor": "客廳、主臥與日常長時間除濕。",
     "recommendation": "綜合推薦：Panasonic 容量、能效、台灣售後與價格最均衡；除濕機長期穩定比最低價更重要。",
@@ -67,41 +68,41 @@
     },
     "issueResearch": {
       "status": "no_common_issue",
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-26",
       "summary": "截至查核日，查無達門檻的集中負評／災情",
       "issues": [],
       "checkedSources": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Panasonic F-YV32NN\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Panasonic%20F-YV32NN%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"Panasonic F-YV32NN\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Panasonic%20F-YV32NN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"F-YV32NN\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-YV32NN%22"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"Panasonic F-YV32NN\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Panasonic%20F-YV32NN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "ptt.cc"
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"F-YV32NN\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-YV32NN%22"
         },
         {
           "platform": "Dcard",
-          "query": "site:dcard.tw \"Panasonic F-YV32NN\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Panasonic%20F-YV32NN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "dcard.tw"
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"F-YV32NN\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-YV32NN%22"
         },
         {
-          "platform": "YouTube",
-          "query": "\"Panasonic F-YV32NN\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22Panasonic%20F-YV32NN%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"F-YV32NN\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-YV32NN%22"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
+      "value": 4.7,
+      "count": 76,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -590,6 +591,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-16L-nanoe%E8%AE%8A%E9%A0%BB%E5%BE%AE%E9%9B%BB%E8%85%A6%E9%99%A4%E6%BF%95%E6%A9%9F-F-YV32NX-11427351.html",
+      "value": 5,
+      "count": 6,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -688,6 +695,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-16L-W-HEXS%E9%AB%98%E6%95%88%E5%BE%AE%E9%9B%BB%E8%85%A6%E9%99%A4%E6%BF%95%E6%A9%9F-F-YV32MH-10762034.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -786,6 +799,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-8L-HEPA%E6%B8%85%E6%B7%A8%E9%99%A4%E6%BF%95-7996517.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -982,6 +1001,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ07-A900HQ3L5",
+      "value": 5,
+      "count": 547,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1020,7 +1045,7 @@
       "水箱容量與噪音需現場確認"
     ],
     "bestFor": "台灣潮濕環境、衣物乾燥與長時間居家除濕需求。",
-    "recommendation": "同類推薦：補入不同公升數與清淨除濕款，方便依坪數和耗能取捨。",
+    "recommendation": "Yahoo 的兩則評價中，一位買家因遲遲沒收到貨而退訂。選這台時可先確認到貨日，單看星等無法判斷除濕效果。",
     "score": 82,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -1045,41 +1070,41 @@
     },
     "issueResearch": {
       "status": "no_common_issue",
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-26",
       "summary": "截至查核日，查無達門檻的集中負評／災情",
       "issues": [],
       "checkedSources": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"LG DD121QWE0\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22LG%20DD121QWE0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"LG DD121QWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22LG%20DD121QWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:mobile01.com \"DD121QWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DD121QWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "mobile01.com"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"LG DD121QWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22LG%20DD121QWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:ptt.cc \"DD121QWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DD121QWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "ptt.cc"
         },
         {
           "platform": "Dcard",
-          "query": "site:dcard.tw \"LG DD121QWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22LG%20DD121QWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:dcard.tw \"DD121QWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DD121QWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "dcard.tw"
         },
         {
-          "platform": "YouTube",
-          "query": "\"LG DD121QWE0\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22LG%20DD121QWE0%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "Reddit",
+          "query": "site:reddit.com \"DD121QWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DD121QWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
+          "targetHost": "reddit.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-12%E5%85%AC%E5%8D%87-%E6%97%A5UV%E6%AE%BA%E8%8F%8C%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9FDD121QWE0-11864251.html",
+      "value": 3,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1216,7 +1241,7 @@
       "少數同型號使用者反映高濕全速時聲音較明顯"
     ],
     "bestFor": "台灣潮濕環境、衣物乾燥與長時間居家除濕需求。",
-    "recommendation": "同類推薦：補入不同公升數與清淨除濕款，方便依坪數和耗能取捨。",
+    "recommendation": "Yahoo 的一星留言反映未按約配送。若要放臥室，另可留意使用者提到的全速運轉聲，試聽時請用高風量。",
     "score": 79,
     "voltage": "110V 台灣通路",
     "warranty": "Yahoo 自營賣場標示 3 年保固，範圍依原廠及通路條款，請保留購買證明。",
@@ -1241,41 +1266,41 @@
     },
     "issueResearch": {
       "status": "no_common_issue",
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-26",
       "summary": "截至查核日，查無達門檻的集中負評／災情",
       "issues": [],
       "checkedSources": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"LG DD181MWE0\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22LG%20DD181MWE0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"LG DD181MWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22LG%20DD181MWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:mobile01.com \"DD181MWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DD181MWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "mobile01.com"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"LG DD181MWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22LG%20DD181MWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:ptt.cc \"DD181MWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DD181MWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "ptt.cc"
         },
         {
           "platform": "Dcard",
-          "query": "site:dcard.tw \"LG DD181MWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22LG%20DD181MWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "query": "site:dcard.tw \"DD181MWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DD181MWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
           "targetHost": "dcard.tw"
         },
         {
-          "platform": "YouTube",
-          "query": "\"LG DD181MWE0\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22LG%20DD181MWE0%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "Reddit",
+          "query": "site:reddit.com \"DD181MWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DD181MWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C",
+          "targetHost": "reddit.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11955587",
+      "value": 1,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1864,6 +1889,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10812852",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2180,7 +2211,8 @@
       "converted": 7690,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,690，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,690，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://i2.momoshop.com.tw/1781626760/goodsimg/0015/034/893/15034893_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15034893",
@@ -2377,6 +2409,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ0D-A900I5S0N",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2793,7 +2831,8 @@
       "converted": 20900,
       "basis": "retailer_current",
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,900，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,900，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -3807,6 +3846,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-220HC%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KEOFP",
+    "value": 5,
+    "count": 3,
+    "checkedAt": "2026-12-26"
   }
 },
 {
@@ -4182,6 +4227,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EHV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ02-A900JUBX4",
+    "value": 5,
+    "count": 5,
+    "checkedAt": "2026-12-26"
   }
 },
 {
@@ -4307,6 +4358,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV280KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://tw.buy.yahoo.com/gdsale/MITSUBISHI%E4%B8%89%E8%8F%B1-%E6%97%A5%E8%A3%BD28-0L-%E5%A4%A7%E5%AE%B9%E9%87%8F%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-MJ-EV280KX-TW-12013979.html",
+    "value": 5,
+    "count": 3,
+    "checkedAt": "2026-12-26"
   }
 },
 {
@@ -4432,6 +4489,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-380VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I752S",
+    "value": 4.8,
+    "count": 35,
+    "checkedAt": "2026-12-26"
   }
 },
 {
@@ -4682,6 +4745,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-340VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I5L9D",
+    "value": 4.9,
+    "count": 80,
+    "checkedAt": "2026-12-26"
   }
 },
 {
@@ -5057,6 +5126,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22MJ-EV220KX-TW%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ02-A900JSZKM",
+    "value": 4.9,
+    "count": 10,
+    "checkedAt": "2026-12-26"
   }
 },
 {
@@ -5420,6 +5495,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-12G5UM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ09-A900JN4RT",
+    "value": 5,
+    "count": 1,
+    "checkedAt": "2026-12-26"
   }
 },
 {
@@ -5543,7 +5624,113 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DW-UW19HT-W%22%20"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900K0ER8",
+    "value": 5,
+    "count": 3,
+    "checkedAt": "2026-12-26"
   }
-}
+},
+  {
+    "id": "dehumidifier-whirlpool-wdee103htw",
+    "category": "dehumidifier",
+    "brand": "Whirlpool",
+    "model": "WDEE103HTW",
+    "name": "Puri-Pro 10 公升第六感智能清淨除濕機（森林綠）",
+    "rank": 54,
+    "budget": "mid",
+    "score": 82,
+    "channel": "tw",
+    "releaseDate": "找不到",
+    "price": {
+      "currency": "TWD",
+      "amount": 9490,
+      "converted": 9490,
+      "basis": "retailer_current",
+      "confidence": "2026-12-26 核對全聯全電商商品編號 00503392 特價及新品庫存",
+      "note": "單台公開特價。未計下單再折、個人優惠券、支付回饋或節能補助。"
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "全聯列宅配，未註明到府安裝。使用連續排水前須確認管線走向與排水位置，施工費另洽。"
+    },
+    "image": "https://b2eimg.pxec.com.tw/T00503392/418aad8d375540beb2b5306ea62ac116.jpg",
+    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/1037534",
+    "buyLabel": "全聯全電商",
+    "specs": [
+      "額定除濕量：每日 10 L（27°C、相對濕度 60%）",
+      "除濕能效 1 級，能源因數 2.78 L/kWh，額定消耗功率 150 W",
+      "空氣清淨：潔淨空氣提供率（CASR）1.86 m³/min，另有負離子淨化功能",
+      "水箱容量 6 L，防溢容量 5.4 L，可連續排水",
+      "支援智能調節、夜間、乾衣和獨立空氣清淨模式",
+      "尺寸：寬 40 × 深 19 × 高 59 cm，淨重 13.5 kg",
+      "供電：110V／60Hz，適用環境溫度 5 至 35°C"
+    ],
+    "description": "這台 10 公升機種與同系列 12 公升版的機身尺寸相同。兩款水箱標稱容量均為 6 公升，防溢容量則是 5.4 公升。",
+    "pros": [
+      "機身深度僅 19 公分，適合走道旁或牆邊的狹長空間",
+      "濕度合適時仍可單獨啟用空氣清淨"
+    ],
+    "cons": [
+      "空氣清淨量只有每分鐘 1.86 立方公尺，較大空間要另評估清淨需求",
+      "額定每日除濕量高於水箱防溢容量，長時間使用可能需多次倒水"
+    ],
+    "bestFor": "可用深度有限，想兼顧小房間除濕和日常空氣過濾的家庭。",
+    "recommendation": "若常在室內晾衣，可再比較同尺寸、額定日除濕量多 2 公升的 WDEE123HTW。量擺放空間時，另留散熱和取出水箱的距離。",
+    "tags": [
+      "10 公升",
+      "薄型",
+      "獨立清淨",
+      "連續排水"
+    ],
+    "voltage": "台灣版 110V／60Hz，額定 150 W。",
+    "warranty": "台灣全聯商品特色標示全機與主機板 3 年、壓縮機 5 年，保固資訊欄另列 1 年。Yahoo 台灣自營同型號列原廠 3 年，購買前請向全聯確認保固範圍並保留書面回覆。",
+    "historicalLow": {
+      "status": "found",
+      "amount": 8990,
+      "converted": 8990,
+      "currency": "TWD",
+      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1299255275&cgp=9490",
+      "sourceTitle": "LBJ 比價撿便宜｜全聯線上購 Whirlpool WDEE103HTW 10L 歷史價格",
+      "evidenceSnippet": "全聯線上購同型號 WDEE103HTW 的歷史記錄於 2026-12-16 為 NT$8,990，12 月 15 日及 23 日為 NT$9,490。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "採全聯線上購 10 公升單機歷史價格，未另扣今日折價活動、支付優惠或補助。未涵蓋所有通路，無法另證歷史低點當時的庫存。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-26",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"WDEE103HTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22WDEE103HTW%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"WDEE103HTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22WDEE103HTW%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"WDEE103HTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22WDEE103HTW%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"WDEE103HTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22WDEE103HTW%22"
+        }
+      ]
+    }
+  }
 ]);
 })();

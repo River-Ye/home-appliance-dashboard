@@ -3347,53 +3347,65 @@
       "category": "soundbar",
       "brand": "Soodatek",
       "model": "SS0220-CS2000PBK",
-      "reviewedAt": "2026-08-29",
+      "reviewedAt": "2026-12-26",
       "reviewBatch": "soundbar",
       "decision": "no_common_issue",
       "checkedPlatforms": [
-        "Reddit",
         "Mobile01",
         "PTT",
         "Dcard",
-        "YouTube"
+        "Reddit",
+        "Yahoo購物中心"
       ],
       "queries": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Soodatek SS0220-CS2000PBK\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Soodatek%20SS0220-CS2000PBK%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"Soodatek SS0220-CS2000PBK\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Soodatek%20SS0220-CS2000PBK%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"SS0220-CS2000PBK\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22SS0220-CS2000PBK%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"Soodatek SS0220-CS2000PBK\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Soodatek%20SS0220-CS2000PBK%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "ptt.cc"
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"SS0220-CS2000PBK\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22SS0220-CS2000PBK%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
           "platform": "Dcard",
-          "query": "site:dcard.tw \"Soodatek SS0220-CS2000PBK\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Soodatek%20SS0220-CS2000PBK%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "dcard.tw"
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"SS0220-CS2000PBK\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22SS0220-CS2000PBK%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
-          "platform": "YouTube",
-          "query": "\"Soodatek SS0220-CS2000PBK\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22Soodatek%20SS0220-CS2000PBK%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"SS0220-CS2000PBK\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22SS0220-CS2000PBK%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         }
       ],
-      "candidateDisposition": "SS0220-CS2000PBK：Yahoo Search 本輪 exact-model discovery 已完成；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-      "representativeSources": [],
-      "reviewerNote": "SS0220-CS2000PBK：Yahoo Search 本輪 exact-model discovery 已完成；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-      "attestation": "manual_cross_site_search_reviewed_no_candidate",
-      "candidateReviews": []
+      "candidateDisposition": "SS0220-CS2000PBK：一則音量偏好的主觀感受，沒有第二站多人描述相同故障。",
+      "representativeSources": [
+        {
+          "platform": "Yahoo購物中心",
+          "title": "Soodatek SS0220-CS2000PBK 商品評價",
+          "url": "https://tw.buy.yahoo.com/gdsale/Soodatek-2-0%E8%81%B2%E9%81%93%E4%BA%8C%E5%90%88%E4%B8%80Soundbar-SS0220-CS2000PBK-11633433.html"
+        }
+      ],
+      "reviewerNote": "SS0220-CS2000PBK：買家認為音量偏小，未描述失真、斷訊或電源問題。 另查 Mobile01、PTT、Dcard、Reddit，未取得足夠同一症狀的跨站第一人稱證據。",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateReviews": [
+        {
+          "url": "https://tw.buy.yahoo.com/gdsale/Soodatek-2-0%E8%81%B2%E9%81%93%E4%BA%8C%E5%90%88%E4%B8%80Soundbar-SS0220-CS2000PBK-11633433.html",
+          "title": "Soodatek SS0220-CS2000PBK 商品評價",
+          "platform": "Yahoo購物中心",
+          "reviewedAt": "2026-12-26",
+          "exactModel": true,
+          "outcome": "excluded",
+          "sourceExcerpt": "買家認為音量偏小，未描述失真、斷訊或電源問題。",
+          "independentAuthors": 1,
+          "specificReason": "一則音量偏好的主觀感受，沒有第二站多人描述相同故障。"
+        }
+      ]
     },
     {
       "id": "soundbar-jbl-bar-1300-mk2",
@@ -6996,53 +7008,205 @@
       "category": "dehumidifier",
       "brand": "Panasonic",
       "model": "F-YV32NN",
-      "reviewedAt": "2026-08-29",
+      "name": "16 公升高效型變頻除濕機",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
       "reviewBatch": "dehumidifier",
       "decision": "no_common_issue",
-      "checkedPlatforms": [
-        "Reddit",
-        "Mobile01",
-        "PTT",
-        "Dcard",
-        "YouTube"
-      ],
-      "queries": [
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "F-YV32NN 有買家分別提到壓縮機起動高頻音與低頻共振。PTT 兩篇的低頻經驗為同一帳號，其他討論多是購前疑問、正面經驗或他牌回報。",
+      "reviewerNote": "F-YV32NN 的啟動高頻、持續低頻及移動聲響分開判讀，PTT 的 FreedomTrail 不重複計入。亦未將 AI 排名或其他容量機種視為第一人稱證據。",
+      "candidateReviews": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Panasonic F-YV32NN\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Panasonic%20F-YV32NN%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7258431",
+          "title": "請網友幫看一下，AI做的「安靜除濕機」排名推薦 (第2頁)",
+          "locator": "第 15 樓，文章 93129470；另核對樓主 93131531",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "美弘",
+            "Lightwave18"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "美弘肯定本款安靜與除濕力，樓主後續提到半夜被高頻聲吵醒的是另購的 LG 12 公升款。",
+          "specificReason": "同一討論串混有別牌聲音回報，依作者自述的實際購入機種排除 LG。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page_review"
         },
         {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"Panasonic F-YV32NN\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Panasonic%20F-YV32NN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=3&t=7202428",
+          "title": "想請問約15坪空間的除濕機推薦 (第3頁)",
+          "locator": "文章 92552787",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "美弘"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "美弘表示家中使用 32NN 和 36NN 兩台，對除濕效能及遠端控制滿意。",
+          "specificReason": "與同一帳號在另一討論串的正面回覆不重複計數，也未談及本款高頻音。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7258431",
+          "title": "請網友幫看一下，AI做的「安靜除濕機」排名推薦",
+          "locator": "首篇，排名第四項",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Lightwave18"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "樓主貼出 AI 排名，將 F-YV32NN 列入並提及高頻音的可能性。",
+          "specificReason": "排名及疑慮來自轉述，沒有提供樓主實際操作此款的故障經驗。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page_review"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"Panasonic F-YV32NN\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Panasonic%20F-YV32NN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "ptt.cc"
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1762780829.A.0A2.html",
+          "title": "[挑選] 國際牌&LG選擇",
+          "locator": "E-appliance，11/10 weisofta 更正型號、11/16 FreedomTrail 回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "weisofta",
+            "FreedomTrail",
+            "Beakidd"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "FreedomTrail 自述使用 YV32-NN 時聽到低頻運轉聲，另一位僅泛指國際牌共振。",
+          "specificReason": "只有一個可辨識帳號把低頻聲連結到本款，不能把不同品牌、未指明機種或高頻抱怨合併。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1776176353.A.75B.html",
+          "title": "[挑選] 不要有高頻音的16L除濕機選擇",
+          "locator": "E-appliance，主文商品 1 與 04/17 FreedomTrail 回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "jason90814",
+            "FreedomTrail"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "樓主實際退貨的是夏普。FreedomTrail 再度描述 NN 的低頻共振，並區分 MH 和 NN。",
+          "specificReason": "同名作者已在前一篇納入，這則不增加人數。樓主只在比較清單內詢問本款。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page_review"
         },
         {
           "platform": "Dcard",
-          "query": "site:dcard.tw \"Panasonic F-YV32NN\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Panasonic%20F-YV32NN%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "dcard.tw"
+          "url": "https://www.dcard.tw/f/house/p/259432848",
+          "title": "#討論 除濕機品牌選擇",
+          "locator": "居家生活板，主文與醒吾科技大學留言",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "sdorg",
+            "醒吾科技大學"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "主文僅說家中松下後期會共振，沒有型號。指名 F-YV32NN 的留言則肯定安靜度。",
+          "specificReason": "抱怨者和指名本機者不同，不能根據另一人的正面留言反推原作者使用型號。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page_review"
         },
         {
-          "platform": "YouTube",
-          "query": "\"Panasonic F-YV32NN\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22Panasonic%20F-YV32NN%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
+          "title": "Panasonic 國際牌 16公升高效型變頻除濕機 F-YV32NN - PChome 24h購物",
+          "locator": "DMBQ3P-A900J0L88 商品評價第 1 頁，2025/10/23、2026/12/04 及 09/30",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "吳**",
+            "林**",
+            "賴**"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "一位買家提到壓縮機啟動偶有高頻聲。另兩則分別提到靜音模式仍有輕微聲音及機器移動時有聲響。",
+          "specificReason": "單一啟動高頻個案與其他運轉或移動聲響的發生條件不同，不能合併為共同故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_sku_review_section"
         }
       ],
-      "candidateDisposition": "F-YV32NN：Yahoo Search 本輪 exact-model discovery 已完成；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-      "representativeSources": [],
-      "reviewerNote": "F-YV32NN：Yahoo Search 本輪 exact-model discovery 已完成；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-      "attestation": "manual_cross_site_search_reviewed_no_candidate",
-      "candidateReviews": []
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"F-YV32NN\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-YV32NN%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"F-YV32NN\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-YV32NN%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"F-YV32NN\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-YV32NN%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"F-YV32NN\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-YV32NN%22"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7258431",
+          "title": "請網友幫看一下，AI做的「安靜除濕機」排名推薦 (第2頁)"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=3&t=7202428",
+          "title": "想請問約15坪空間的除濕機推薦 (第3頁)"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7258431",
+          "title": "請網友幫看一下，AI做的「安靜除濕機」排名推薦"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1762780829.A.0A2.html",
+          "title": "[挑選] 國際牌&LG選擇"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1776176353.A.75B.html",
+          "title": "[挑選] 不要有高頻音的16L除濕機選擇"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/259432848",
+          "title": "#討論 除濕機品牌選擇"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
+          "title": "Panasonic 國際牌 16公升高效型變頻除濕機 F-YV32NN - PChome 24h購物"
+        }
+      ]
     },
     {
       "id": "dh-lg-de221",
@@ -7561,53 +7725,65 @@
       "category": "dehumidifier",
       "brand": "LG",
       "model": "DD121QWE0",
-      "reviewedAt": "2026-08-29",
+      "reviewedAt": "2026-12-26",
       "reviewBatch": "dehumidifier",
       "decision": "no_common_issue",
       "checkedPlatforms": [
-        "Reddit",
         "Mobile01",
         "PTT",
         "Dcard",
-        "YouTube"
+        "Reddit",
+        "Yahoo購物中心"
       ],
       "queries": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"LG DD121QWE0\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22LG%20DD121QWE0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"LG DD121QWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22LG%20DD121QWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DD121QWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DD121QWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"LG DD121QWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22LG%20DD121QWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "ptt.cc"
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DD121QWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DD121QWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
           "platform": "Dcard",
-          "query": "site:dcard.tw \"LG DD121QWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22LG%20DD121QWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "dcard.tw"
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"DD121QWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DD121QWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
-          "platform": "YouTube",
-          "query": "\"LG DD121QWE0\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22LG%20DD121QWE0%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DD121QWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DD121QWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         }
       ],
-      "candidateDisposition": "DD121QWE0：Yahoo Search 本輪 exact-model discovery 已完成；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-      "representativeSources": [],
-      "reviewerNote": "DD121QWE0：Yahoo Search 本輪 exact-model discovery 已完成；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-      "attestation": "manual_cross_site_search_reviewed_no_candidate",
-      "candidateReviews": []
+      "candidateDisposition": "DD121QWE0：買家描述的是尚未收貨的配送經驗，無法用來判定主機故障。",
+      "representativeSources": [
+        {
+          "platform": "Yahoo購物中心",
+          "title": "LG DD121QWE0 商品評價",
+          "url": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-12%E5%85%AC%E5%8D%87-%E6%97%A5UV%E6%AE%BA%E8%8F%8C%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9FDD121QWE0-11864251.html"
+        }
+      ],
+      "reviewerNote": "DD121QWE0：一位買家因送貨延誤取消交易，另一則沒有敘述機器問題。 另查 Mobile01、PTT、Dcard、Reddit，未取得足夠同一症狀的跨站第一人稱證據。",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateReviews": [
+        {
+          "url": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-12%E5%85%AC%E5%8D%87-%E6%97%A5UV%E6%AE%BA%E8%8F%8C%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9FDD121QWE0-11864251.html",
+          "title": "LG DD121QWE0 商品評價",
+          "platform": "Yahoo購物中心",
+          "reviewedAt": "2026-12-26",
+          "exactModel": true,
+          "outcome": "excluded",
+          "sourceExcerpt": "一位買家因送貨延誤取消交易，另一則沒有敘述機器問題。",
+          "independentAuthors": 1,
+          "specificReason": "買家描述的是尚未收貨的配送經驗，無法用來判定主機故障。"
+        }
+      ]
     },
     {
       "id": "dehumidifier-extra-12-dmbq4y-a900jbqp2",
@@ -7667,52 +7843,46 @@
       "category": "dehumidifier",
       "brand": "LG",
       "model": "DD181MWE0",
-      "reviewedAt": "2026-08-29",
+      "reviewedAt": "2026-12-26",
       "reviewBatch": "dehumidifier",
       "decision": "no_common_issue",
       "checkedPlatforms": [
-        "Reddit",
         "Mobile01",
         "PTT",
         "Dcard",
-        "YouTube",
+        "Reddit",
         "home.gamer.com.tw",
         "24h.pchome.com.tw",
-        "www.dcard.tw"
+        "www.dcard.tw",
+        "Yahoo購物中心"
       ],
       "queries": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"LG DD181MWE0\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22LG%20DD181MWE0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"LG DD181MWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22LG%20DD181MWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DD181MWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DD181MWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"LG DD181MWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22LG%20DD181MWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "ptt.cc"
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DD181MWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DD181MWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
           "platform": "Dcard",
-          "query": "site:dcard.tw \"LG DD181MWE0\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22LG%20DD181MWE0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "dcard.tw"
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"DD181MWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DD181MWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
-          "platform": "YouTube",
-          "query": "\"LG DD181MWE0\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22LG%20DD181MWE0%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DD181MWE0\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DD181MWE0%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         }
       ],
-      "candidateDisposition": "DD181MWE0：Yahoo Search 本輪 exact-model discovery 已完成；候選原頁已逐頁人工覆核，未形成同一問題至少 6 人且跨 2 個原始網站的門檻（不代表完全沒有負評）。",
+      "candidateDisposition": "DD181MWE0：物流履約問題與既有操作聲及水箱回報不同，不能合併計為同一症狀。",
       "representativeSources": [
         {
           "platform": "Mobile01",
@@ -7733,9 +7903,24 @@
           "platform": "www.dcard.tw",
           "title": "DD181MWE0：#發問 準備搬進新家的家電清單請益",
           "url": "https://www.dcard.tw/f/house/p/261465957"
+        },
+        {
+          "platform": "Mobile01",
+          "title": "猶豫要買哪一台除濕機（內有選手）",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7274933"
+        },
+        {
+          "platform": "Mobile01",
+          "title": "LG除濕機DD181MWE0體驗心得 (第2頁)",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7260813"
+        },
+        {
+          "platform": "Yahoo購物中心",
+          "title": "LG DD181MWE0 商品評價",
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11955587"
         }
       ],
-      "reviewerNote": "DD181MWE0：Yahoo Search 本輪 exact-model discovery 已完成；候選原頁已逐頁人工覆核，未形成同一問題至少 6 人且跨 2 個原始網站的門檻（不代表完全沒有負評）。",
+      "reviewerNote": "DD181MWE0：一位買家反映未依約配送，商家回覆已向物流公司反映。 另查 Mobile01、PTT、Dcard、Reddit，未取得足夠同一症狀的跨站第一人稱證據。",
       "attestation": "manual_original_pages_reviewed",
       "candidateReviews": [
         {
@@ -7781,6 +7966,39 @@
           "independentAuthors": 0,
           "specificReason": "屬購買前清單與請益，沒有 exact-model 第一人稱負評，不能計入作者數。",
           "platform": "www.dcard.tw"
+        },
+        {
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7274933",
+          "title": "猶豫要買哪一台除濕機（內有選手）",
+          "platform": "Mobile01",
+          "reviewedAt": "2026-12-26",
+          "exactModel": true,
+          "outcome": "excluded",
+          "sourceExcerpt": "發文者把 DD181MWE0 列入選購名單，詢問看到的漏水傳言。",
+          "independentAuthors": 0,
+          "specificReason": "購買前提問沒有親身漏水經驗，不能新增一位同型號的故障回報者。"
+        },
+        {
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7260813",
+          "title": "LG除濕機DD181MWE0體驗心得 (第2頁)",
+          "platform": "Mobile01",
+          "reviewedAt": "2026-12-26",
+          "exactModel": true,
+          "outcome": "excluded",
+          "sourceExcerpt": "討論水箱清理與替換舊除濕機，對話提及的共振來自用了二十年的另一台機器。",
+          "independentAuthors": 0,
+          "specificReason": "水箱保養建議和舊機異音不構成這台 LG 除濕機的相同故障回報。"
+        },
+        {
+          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11955587",
+          "title": "LG DD181MWE0 商品評價",
+          "platform": "Yahoo購物中心",
+          "reviewedAt": "2026-12-26",
+          "exactModel": true,
+          "outcome": "excluded",
+          "sourceExcerpt": "一位買家反映未依約配送，商家回覆已向物流公司反映。",
+          "independentAuthors": 1,
+          "specificReason": "物流履約問題與既有操作聲及水箱回報不同，不能合併計為同一症狀。"
         }
       ]
     },
@@ -12362,71 +12580,63 @@
       "category": "robot",
       "brand": "Ecovacs",
       "model": "DEEBOT X11 PRO 上下水款",
-      "reviewedAt": "2026-08-29",
+      "reviewedAt": "2026-12-26",
       "reviewBatch": "robot",
       "decision": "no_common_issue",
       "checkedPlatforms": [
-        "Reddit",
         "Mobile01",
         "PTT",
         "Dcard",
-        "YouTube",
+        "Reddit",
         "Yahoo購物中心"
       ],
       "queries": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Ecovacs DEEBOT X11 PRO 上下水款\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Ecovacs%20DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"Ecovacs DEEBOT X11 PRO 上下水款\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Ecovacs%20DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DEEBOT X11 PRO 上下水款\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"Ecovacs DEEBOT X11 PRO 上下水款\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Ecovacs%20DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "ptt.cc"
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DEEBOT X11 PRO 上下水款\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
           "platform": "Dcard",
-          "query": "site:dcard.tw \"Ecovacs DEEBOT X11 PRO 上下水款\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Ecovacs%20DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "dcard.tw"
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"DEEBOT X11 PRO 上下水款\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         },
         {
-          "platform": "YouTube",
-          "query": "\"Ecovacs DEEBOT X11 PRO 上下水款\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22Ecovacs%20DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DEEBOT X11 PRO 上下水款\" 故障 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DEEBOT%20X11%20PRO%20%E4%B8%8A%E4%B8%8B%E6%B0%B4%E6%AC%BE%22%20%E6%95%85%E9%9A%9C%20%E5%95%8F%E9%A1%8C"
         }
       ],
-      "candidateDisposition": "DEEBOT X11 PRO 上下水款：Yahoo Search 本輪 exact-model discovery 已完成；候選原頁已逐頁人工覆核，未形成同一問題至少 6 人且跨 2 個原始網站的門檻（不代表完全沒有負評）。",
+      "candidateDisposition": "DEEBOT X11 PRO 上下水款：同一賣場兩則評價中只有一位提到故障，無部位或成因可比對，既有活動網址亦指向此筆，不重複計數。",
       "representativeSources": [
         {
           "platform": "Yahoo購物中心",
-          "title": "【ECOVACS 科沃斯】DEEBOT X11 PRO 上下水款 無限續航滾筒洗地機器人 | Yahoo購物中心",
-          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?act=ACT260309010&fallbackSearch=1&gdid=11797803&hpp=ACT260309010"
+          "title": "Ecovacs DEEBOT X11 PRO 上下水款 商品評價",
+          "url": "https://tw.buy.yahoo.com/gdsale/ECOVACS-%E7%A7%91%E6%B2%83%E6%96%AF-DEEBOT-X11-PRO%E7%84%A1%E9%99%90%E7%BA%8C%E8%88%AA%E6%BB%BE%E7%AD%92%E6%B4%97%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-%E6%8E%83%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-11797803.html"
         }
       ],
-      "reviewerNote": "DEEBOT X11 PRO 上下水款：Yahoo Search 本輪 exact-model discovery 已完成；候選原頁已逐頁人工覆核，未形成同一問題至少 6 人且跨 2 個原始網站的門檻（不代表完全沒有負評）。",
+      "reviewerNote": "DEEBOT X11 PRO 上下水款：一位買家描述使用十幾天後故障，商家回覆已轉交原廠檢測，未提供檢測結果。 另查 Mobile01、PTT、Dcard、Reddit，未取得足夠同一症狀的跨站第一人稱證據。",
       "attestation": "manual_original_pages_reviewed",
       "candidateReviews": [
         {
-          "productId": "robot-ecovacs-x11-pro-plumbed",
-          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?act=ACT260309010&fallbackSearch=1&gdid=11797803&hpp=ACT260309010",
-          "title": "【ECOVACS 科沃斯】DEEBOT X11 PRO 上下水款 無限續航滾筒洗地機器人 | Yahoo購物中心",
+          "url": "https://tw.buy.yahoo.com/gdsale/ECOVACS-%E7%A7%91%E6%B2%83%E6%96%AF-DEEBOT-X11-PRO%E7%84%A1%E9%99%90%E7%BA%8C%E8%88%AA%E6%BB%BE%E7%AD%92%E6%B4%97%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-%E6%8E%83%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-11797803.html",
+          "title": "Ecovacs DEEBOT X11 PRO 上下水款 商品評價",
           "platform": "Yahoo購物中心",
+          "reviewedAt": "2026-12-26",
           "exactModel": true,
+          "outcome": "excluded",
+          "sourceExcerpt": "一位買家描述使用十幾天後故障，商家回覆已轉交原廠檢測，未提供檢測結果。",
           "independentAuthors": 1,
-          "sourceExcerpt": "Yahoo 評價作者永表示 X11 PRO 上下水款使用十幾天即故障，商家回覆已轉原廠檢測。",
-          "specificReason": "只有一位可辨識購買者且故障症狀未具體描述；同頁另一則評價沒有相同第一人稱問題，單一 Yahoo 網站也未達跨站門檻。",
-          "reviewedAt": "2026-08-18",
-          "outcome": "excluded"
+          "specificReason": "同一賣場兩則評價中只有一位提到故障，無部位或成因可比對，既有活動網址亦指向此筆，不重複計數。"
         }
       ]
     },
@@ -14681,32 +14891,73 @@
       "category": "robot",
       "brand": "Xiaomi",
       "model": "PV32GL",
-      "reviewedAt": "2026-08-29",
+      "name": "Xiaomi 掃拖機器人 6",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
       "reviewBatch": "robot",
       "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "PV32GL 四站完整型號查無候選。台灣小米規格頁將掃拖機器人 6 對應至本型號，PChome 原始評價有一位作者提及地圖及接縫通過問題。",
+      "reviewerNote": "10 月兩則來自同一人，買了兩台仍按一位作者計。PV32GL 與 H50 Pro 分開，未把物流損壞認定為產品故障。",
+      "candidateReviews": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBL53-A900KAFM1",
+          "title": "Xiaomi 小米 掃拖機器人 6 (滾筒掃拖/9cm超薄機身/AI智慧避障/30000Pa吸力/4cm越障/80°C 熱水) - PChome 24h購物",
+          "locator": "DMBL53-A900KAFM1 商品評價第 1 頁，2026/10/09、10/19 及 12/10",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "劉**",
+            "紀**"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "同名買家自述兩次留言皆由本人發表，肯定滾筒拖地，也描述舊地圖使用異常和木地板接縫通過不順。12 月留言僅談清掃省時。",
+          "specificReason": "10 月兩則依作者本人說明合併為一人。木地板接縫最終可通過，文中另一台 H50 Pro 的拖布盤與碰撞問題不列入。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_sku_review_section"
+        }
+      ],
       "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
         "Reddit",
-        "Mobile01"
+        "PChome"
       ],
       "queries": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Xiaomi PV32GL\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Xiaomi%20PV32GL%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PV32GL\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PV32GL%22"
         },
         {
-          "platform": "Mobile01",
-          "query": "site:mobile01.com \"Xiaomi PV32GL\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Xiaomi%20PV32GL%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PV32GL\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PV32GL%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"PV32GL\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22PV32GL%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"PV32GL\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22PV32GL%22"
         }
       ],
-      "candidateDisposition": "PV32GL：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-      "representativeSources": [],
-      "reviewerNote": "PV32GL：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-      "attestation": "manual_cross_site_search_reviewed_no_candidate",
-      "candidateReviews": []
+      "representativeSources": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBL53-A900KAFM1",
+          "title": "Xiaomi 小米 掃拖機器人 6 (滾筒掃拖/9cm超薄機身/AI智慧避障/30000Pa吸力/4cm越障/80°C 熱水) - PChome 24h購物"
+        }
+      ]
     },
     {
       "id": "robot-xiaomi-vacuum-6-pro-pv21gl",
@@ -41637,7 +41888,7 @@
       "category": "smartlock",
       "brand": "Aqara",
       "model": "D200i",
-      "reviewedAt": "2026-08-29",
+      "reviewedAt": "2026-12-26",
       "reviewBatch": "smartlock",
       "decision": "common_issue",
       "checkedPlatforms": [
@@ -41648,18 +41899,18 @@
       "queries": [
         {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"Aqara D200i\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Aqara%20D200i%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Aqara D200i\" 耗電 續航 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Aqara%20D200i%22%20%E8%80%97%E9%9B%BB%20%E7%BA%8C%E8%88%AA%20%E5%95%8F%E9%A1%8C"
         },
         {
           "platform": "Reddit",
-          "query": "\"Aqara D200i\" (problem OR issue OR defect OR negative review)",
-          "queryUrl": "https://www.reddit.com/search/?q=%22Aqara%20D200i%22%20(problem%20OR%20issue%20OR%20defect%20OR%20negative%20review)",
-          "targetHost": "reddit.com"
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com/r/Aqara/ \"D200i\" battery drain",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%2Fr%2FAqara%2F%20%22D200i%22%20battery%20drain"
         }
       ],
-      "candidateDisposition": "D200i：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；逐人原頁 ledger 達同一問題至少 6 人／2 個原始網站，判定 common_issue，證據日期與修補狀態依原頁保留。",
+      "candidateDisposition": "D200i 逐樓核對。舊紀錄的 Emotional-Pay-4433 提到 D200，ivanl1234 只說有同樣問題，francis_kwang 和 Gabin 在混有 U200i、D200 的討論串未明寫機型，四人本次均不計。另有四名明確標示 D200i 且有自身耗電經驗的作者。lesterchan 兩站只計一次，另三份不符合的原頁見排除紀錄。",
       "representativeSources": [
         {
           "platform": "Reddit",
@@ -41670,11 +41921,63 @@
           "platform": "Aqara Forum",
           "title": "D200i Sudden Battery Drain / Degradation",
           "url": "https://forum.aqara.com/t/d200i-sudden-battery-drain-degradation/298455"
+        },
+        {
+          "platform": "Aqara Forum",
+          "title": "D200i Sudden Battery Drain / Degradation — 第 2 頁",
+          "url": "https://forum.aqara.com/t/d200i-sudden-battery-drain-degradation/298455?page=2"
+        },
+        {
+          "platform": "Aqara Forum",
+          "title": "D200i review. After 2 years, facial recognition spoilt causing severe battery depletion in days",
+          "url": "https://forum.aqara.com/t/d200i-review-after-2-years-facial-recognition-spoilt-causing-severe-battery-depletion-in-days/366657"
+        },
+        {
+          "platform": "Reddit",
+          "title": "aqara doorbell battery issues suddenly — hminnnn 的 D200i 留言",
+          "url": "https://www.reddit.com/r/Aqara/comments/1vebkoo/aqara_doorbell_battery_issues_suddenly/"
         }
       ],
-      "reviewerNote": "D200i：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；逐人原頁 ledger 達同一問題至少 6 人／2 個原始網站，判定 common_issue，證據日期與修補狀態依原頁保留。",
+      "reviewerNote": "逐一讀取 Reddit、Mobile01、Aqara 論壇的 D200i 原文，依姓名、型號、使用年限及故障描述去重。Reddit 四位與原廠論壇五位符合，兩站共九位。個別使用者換電池或維修後恢復，未將耗電原因歸為同一韌體或硬體。",
       "attestation": "manual_original_pages_reviewed",
-      "candidateReviews": []
+      "candidateReviews": [
+        {
+          "productId": "smartlock-aqara-d200i",
+          "url": "https://www.mobile01.com/topicdetail.php?f=470&t=7216631",
+          "title": "可用Apple watch解鎖的電子門鎖有哪些（D200i 回覆）",
+          "platform": "Mobile01",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "第 3 樓 siggrapha 表示自己使用 D200i，習慣以人臉快速開門。",
+          "specificReason": "這位使用者回報辨識體驗良好，沒有提及續航下降。其他留言涉及 D200、U300 等不同型號。",
+          "reviewedAt": "2026-12-26",
+          "outcome": "excluded"
+        },
+        {
+          "productId": "smartlock-aqara-d200i",
+          "url": "https://www.reddit.com/r/Aqara/comments/1lpwrnc/aqara_d200i_battery_status_after_battery/",
+          "title": "Aqara D200i battery status after battery replacement",
+          "platform": "Reddit",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "Glittering-Moment863 換電池後，電量顯示逐步回升到滿格，換前使用六個月仍有兩成。",
+          "specificReason": "原文為顯示延遲和網關斷線，與快速耗電分開。留言 lesterchan 已在另一討論串計入。",
+          "reviewedAt": "2026-12-26",
+          "outcome": "excluded"
+        },
+        {
+          "productId": "smartlock-aqara-d200i",
+          "url": "https://www.reddit.com/r/Aqara/comments/1p3xdhw/aqara_d200_door_lock_battery_swollen_after_1_year/",
+          "title": "Aqara D200 Door Lock battery swollen after 1 year… is this normal?? (Pretty scary)",
+          "platform": "Reddit",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "sourceExcerpt": "alexpoon2626 描述兩個 D200 電池輪用時備品膨脹，文末又詢問 D200i 電池。",
+          "specificReason": "標題和內文料號不同，無法確認使用的是 D200i。膨脹也未伴隨同機的異常耗電紀錄。",
+          "reviewedAt": "2026-12-26",
+          "outcome": "excluded"
+        }
+      ]
     },
     {
       "id": "smartlock-lockin-x9",
@@ -56563,53 +56866,129 @@
       "category": "monitor",
       "brand": "SONY",
       "model": "SDM-27U9M2",
-      "reviewedAt": "2026-08-29",
+      "name": "INZONE M9 II 27 吋 4K 160Hz 全陣列背光電競螢幕",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
       "reviewBatch": "monitor",
       "decision": "no_common_issue",
-      "checkedPlatforms": [
-        "Reddit",
-        "Mobile01",
-        "PTT",
-        "Dcard",
-        "YouTube"
-      ],
-      "queries": [
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "SDM-27U9M2 另以官方產品名 INZONE M9 II 搜尋，四篇原文中有一位二代使用者反映 HDR 預設與高光細節問題，未達跨站六人門檻。",
+      "reviewerNote": "SDM-27U9M2 限 M9 II。M9 初代主文不計，另排除重複作者、評測轉述及他牌 OLED 感受。",
+      "candidateReviews": [
         {
           "platform": "Reddit",
-          "query": "site:reddit.com \"SONY SDM-27U9M2\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22SONY%20SDM-27U9M2%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
+          "url": "https://www.reddit.com/r/Monitors/comments/14ql9jg/sony_inzone_m9_local_dimming_problem_is_this/",
+          "title": "Sony Inzone M9 - Local dimming problem? Is this normal?",
+          "locator": "dygcyh 以「I’m on the INZONE M9 II」開頭的回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "dygcyh"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "回覆者明示使用 M9 II，在 PS5 上發現 HDR 遊戲模式有時丟失高光細節，停用區域控光後亮度過渡改善。",
+          "specificReason": "首篇為一代 M9，只認列回覆中自述二代的單一作者，未達跨兩站同問題六人門檻。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/sony/comments/1h7cbwi/inzone_m9_ii_recommended_settings/",
+          "title": "Inzone M9 II - Recommended Settings",
+          "locator": "cmac-212 詢問第一代條紋，youngfarquad69 回覆 USB 更新過程",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "cmac-212",
+            "youngfarquad69"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "cmac-212 的條紋發生於一代，詢問二代有無此問題。另一則為安裝應用程式後完成 USB 更新。",
+          "specificReason": "未將上一代的垂直條紋當作 M9 II 故障，USB 更新的操作經驗也無法佐證 HDR 高光流失。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page"
         },
         {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"SONY SDM-27U9M2\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22SONY%20SDM-27U9M2%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7177586",
+          "title": "SONY INZONE M9II",
+          "locator": "2025-10-05 第 3 樓",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "惡魔印記666"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者使用二代後肯定組裝與出廠調校，另談及其他廠牌 OLED 讓其感到不適。",
+          "specificReason": "對其他設備的視覺不適與本型號無關，文內未回報 M9 II 的 HDR 故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&p=2&t=7062464",
+          "title": "M9II可以算是有誠意的改款吧 (第2頁)",
+          "locator": "2025-07-18 第 11、12 樓",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "惡魔印記666",
+            "kkcity59"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "第 11 樓分享二代購入後字體及色彩體感，第 12 樓提供外站測試。",
+          "specificReason": "第 11 樓與另一篇為相同帳號且非負面回報。媒體評測連結不計為另一位買家。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"SDM-27U9M2\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22SDM-27U9M2%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"SONY SDM-27U9M2\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22SONY%20SDM-27U9M2%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "ptt.cc"
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"SDM-27U9M2\" 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22SDM-27U9M2%22%20%E6%95%85%E9%9A%9C"
         },
         {
-          "platform": "Dcard",
-          "query": "site:dcard.tw \"SONY SDM-27U9M2\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22SONY%20SDM-27U9M2%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "dcard.tw"
-        },
-        {
-          "platform": "YouTube",
-          "query": "\"SONY SDM-27U9M2\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22SONY%20SDM-27U9M2%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"SDM-27U9M2\" flicker failure issue monitor",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22SDM-27U9M2%22%20flicker%20failure%20issue%20monitor"
         }
       ],
-      "candidateDisposition": "SDM-27U9M2：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-      "representativeSources": [],
-      "reviewerNote": "SDM-27U9M2：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-      "attestation": "manual_cross_site_search_reviewed_no_candidate",
-      "candidateReviews": []
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/14ql9jg/sony_inzone_m9_local_dimming_problem_is_this/",
+          "title": "Sony Inzone M9 - Local dimming problem? Is this normal?"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/sony/comments/1h7cbwi/inzone_m9_ii_recommended_settings/",
+          "title": "Inzone M9 II - Recommended Settings"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7177586",
+          "title": "SONY INZONE M9II"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&p=2&t=7062464",
+          "title": "M9II可以算是有誠意的改款吧 (第2頁)"
+        }
+      ]
     },
     {
       "id": "monitor-panasonic-ts-27gf40ctk",
@@ -94844,8 +95223,7 @@
           "reviewedAt": "2026-11-03",
           "sourceExcerpt": "erasermyself明示購買及使用的是HRTN5255MF無1舊版，留言中水流聲也依附此舊款。",
           "independentAuthors": 4,
-          "specificReason": "原作者與留言者使用型號為HRTN5255MF，不能轉借HRTN5255MF1；未計入本型回報人數。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-03/mf240-issue-0.html"
+          "specificReason": "原作者與留言者使用型號為HRTN5255MF，不能轉借HRTN5255MF1；未計入本型回報人數。"
         },
         {
           "url": "https://www.ptt.cc/bbs/E-appliance/M.1729955567.A.D03.html",
@@ -94856,8 +95234,7 @@
           "reviewedAt": "2026-11-03",
           "sourceExcerpt": "cheat以HRTN5255MF-XTW舊型購買挑選文回覆，分享首次插電及低頻運轉聲。",
           "independentAuthors": 1,
-          "specificReason": "明示舊MF無1，且與同作者挑選文重複；不轉借MF1亦不重複計人。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-03/mf240-issue-1.html"
+          "specificReason": "明示舊MF無1，且與同作者挑選文重複；不轉借MF1亦不重複計人。"
         },
         {
           "url": "https://www.ptt.cc/bbs/E-appliance/M.1729133793.A.42B.html",
@@ -94868,8 +95245,7 @@
           "reviewedAt": "2026-11-03",
           "sourceExcerpt": "cheat原挑選文比較HRTN5255MF-XTW、NR-B271TV-S1與SR-C238BV，更新後描述舊日立啟動聲。",
           "independentAuthors": 9,
-          "specificReason": "屬無1舊MF購買比較與同作者補充，非HRTN5255MF1原頁使用回報。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-03/mf240-issue-2.html"
+          "specificReason": "屬無1舊MF購買比較與同作者補充，非HRTN5255MF1原頁使用回報。"
         },
         {
           "url": "https://www.ptt.cc/bbs/E-appliance/M.1592498308.A.CBF.html",
@@ -94880,8 +95256,7 @@
           "reviewedAt": "2026-11-03",
           "sourceExcerpt": "demifay0220明示型號RG36B，抱怨新機製冰水流至冷凍門附近結冰及售後溝通。",
           "independentAuthors": 25,
-          "specificReason": "明示RG36B，不同箱體及自動製冰型號，不能當MF1的使用災情。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-03/mf240-issue-3.html"
+          "specificReason": "明示RG36B，不同箱體及自動製冰型號，不能當MF1的使用災情。"
         },
         {
           "url": "https://www.ptt.cc/bbs/E-appliance/M.1666516051.A.A80.html",
@@ -94892,8 +95267,7 @@
           "reviewedAt": "2026-11-03",
           "sourceExcerpt": "ss19990516比較RHS49NJ、LG GW-BF389SA及Panasonic NR-E417XT-N1，討論廚房空間。",
           "independentAuthors": 25,
-          "specificReason": "不同品牌/型號的購買比較，不含HRTN5255MF1第一人稱問題回報。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-03/mf240-issue-4.html"
+          "specificReason": "不同品牌/型號的購買比較，不含HRTN5255MF1第一人稱問題回報。"
         }
       ],
       "reviewerNote": "本輪逐一人工檢視HRTN5255MF1在Mobile01、PTT、Dcard三站exact型號查詢，domain限制覆查均無exact候選；一般搜尋發現Lukfur把MF1通路報價與舊MF討論混排，已回到其五個PTT原頁逐一核對，均為無1舊MF、RG36B或其他型號並排除。未把舊款作者、轉引或回覆數算入本型；截至查核日未形成六名獨立使用者跨兩原始網站的同一問題，不代表完全沒有負評。",
@@ -95040,8 +95414,7 @@
           "reviewedAt": "2026-11-04",
           "sourceExcerpt": "g6889688樓主說剛逛PChome、純分享新WiFi8；spring91811說自己三台BE25000，tommyke與ulimie等討論價錢、終端支援與IoT；沒有明示購買使用GT-BN98後同一故障。",
           "independentAuthors": 9,
-          "specificReason": "原頁具exact型號但屬上市與規格價值討論；BE25000的自用經驗不屬GT-BN98，不把反對購買的意見當故障回報。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-web-original-notes.txt"
+          "specificReason": "原頁具exact型號但屬上市與規格價值討論；BE25000的自用經驗不屬GT-BN98，不把反對購買的意見當故障回報。"
         },
         {
           "url": "https://www.mobile01.com/topicdetail.php?f=110&p=2&t=7306627",
@@ -95052,8 +95425,7 @@
           "reviewedAt": "2026-11-04",
           "sourceExcerpt": "ulimie說仍用WiFi5與RTN16；Jackboy001列自己測過CODA5310、AX3000T、AX89X等；vincent700523建議買兩台WiFi7，claus950評論外觀。",
           "independentAuthors": 5,
-          "specificReason": "完整第二頁仍為其他既有路由器測試與購買取捨，沒有GT-BN98第一人稱同一問題回報；重複作者與前頁不累加。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-web-original-notes.txt"
+          "specificReason": "完整第二頁仍為其他既有路由器測試與購買取捨，沒有GT-BN98第一人稱同一問題回報；重複作者與前頁不累加。"
         },
         {
           "url": "https://www.reddit.com/r/ASUS/comments/1xd2ei0/announcing_the_rog_rapture_gtbn98_pro_wifi_8/",
@@ -95064,8 +95436,7 @@
           "reviewedAt": "2026-11-04",
           "sourceExcerpt": "ASUS_MKTLeeM的Brand Affiliate公告明寫美國GT-BN98 PRO預購，連到90ig0an0-ma1a0v Pro機種。",
           "independentAuthors": 0,
-          "specificReason": "屬美國PRO區域版本與品牌公告，並非台灣GT-BN98非Pro使用者問題；與ASUSROG同帳號同文去重。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-web-original-notes.txt"
+          "specificReason": "屬美國PRO區域版本與品牌公告，並非台灣GT-BN98非Pro使用者問題；與ASUSROG同帳號同文去重。"
         },
         {
           "url": "https://www.reddit.com/r/ASUSROG/comments/1xd2ex2/announcing_the_rog_rapture_gtbn98_pro_wifi_8/",
@@ -95076,8 +95447,7 @@
           "reviewedAt": "2026-11-04",
           "sourceExcerpt": "ASUS_MKTLeeM再貼GT-BN98 PRO美國預購；安全更新品牌回覆與10G寬頻問答，不是非Pro實機故障。",
           "independentAuthors": 0,
-          "specificReason": "同一品牌帳號跨subreddit轉貼同公告，不計獨立原網站或使用者；PRO型號不同，不將安全建議推定本款集中災情。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-web-original-notes.txt"
+          "specificReason": "同一品牌帳號跨subreddit轉貼同公告，不計獨立原網站或使用者；PRO型號不同，不將安全建議推定本款集中災情。"
         },
         {
           "url": "https://www.reddit.com/r/router/comments/1vpdvgg/asus_bn12/",
@@ -95088,8 +95458,7 @@
           "reviewedAt": "2026-11-04",
           "sourceExcerpt": "purespeed44分享ZenWiFi BN12 Mesh即將上市，留言提自己GTBE98PRO及價格預期。",
           "independentAuthors": 0,
-          "specificReason": "討論主體BN12與GT-BE98PRO，不同型號；GT-BN98Pro只是預告提及，不能跨型號轉借故障或經驗。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-web-original-notes.txt"
+          "specificReason": "討論主體BN12與GT-BE98PRO，不同型號；GT-BN98Pro只是預告提及，不能跨型號轉借故障或經驗。"
         },
         {
           "url": "https://www.reddit.com/r/hardware/comments/1tvix4m/asus_unveils_its_first_wifi_8_router_rog_rapture/",
@@ -95100,8 +95469,7 @@
           "reviewedAt": "2026-11-04",
           "sourceExcerpt": "sr_local分享六月Pro發表；可辨認NoAirBanding/contingencysloth談AX89X和AXE16000，ragnarlodblox明寫BE98Pro，其他回覆談BQ16Pro與BT10。",
           "independentAuthors": 0,
-          "specificReason": "原頁抱怨實際型號為BE98Pro、AX89X、BQ16Pro、BT10或未明型號，且主文是Pro發表預告，非台灣非ProGT-BN98使用問題。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-web-original-notes.txt"
+          "specificReason": "原頁抱怨實際型號為BE98Pro、AX89X、BQ16Pro、BT10或未明型號，且主文是Pro發表預告，非台灣非ProGT-BN98使用問題。"
         },
         {
           "url": "https://www.reddit.com/r/hardware/comments/1vynmjx/asus_unveils_rog_rapture_gtbn98_first_wifi_8/",
@@ -95112,8 +95480,7 @@
           "reviewedAt": "2026-11-04",
           "sourceExcerpt": "原頁多為外觀、價格、WiFi8規格與既有BE系列評論；INVESTEGATE_3D徵求歐洲GT-BN98用戶幫測GT-BE98壁掛架，非自用故障。",
           "independentAuthors": 0,
-          "specificReason": "主文含exact非Pro但未找到明確本型購買使用後的同一問題；BE系列韌體概論、外觀意見與徵測配件不可計本型故障回報。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-web-original-notes.txt"
+          "specificReason": "主文含exact非Pro但未找到明確本型購買使用後的同一問題；BE系列韌體概論、外觀意見與徵測配件不可計本型故障回報。"
         },
         {
           "url": "https://www.reddit.com/r/nagcoza/comments/1xchu37/asus_rog_rapture_gtbn98_review_a_new_monster_for/",
@@ -95124,8 +95491,7 @@
           "reviewedAt": "2026-11-04",
           "sourceExcerpt": "NAG_Magazine官媒帳號貼出自家評測連結並稱拿到GT-BN98介紹WiFi8；這是媒體導流介紹。",
           "independentAuthors": 0,
-          "specificReason": "媒體評測轉介並非可辨認獨立零售使用者的同一問題回報，不以文章、回覆數或按讚計人。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-web-original-notes.txt"
+          "specificReason": "媒體評測轉介並非可辨認獨立零售使用者的同一問題回報，不以文章、回覆數或按讚計人。"
         },
         {
           "url": "https://zentalk.asus.com/t5/networking/gt-bn98-gt-bn25000-%E5%9C%A8-3-0-0-6-102-42021/td-p/512333",
@@ -95137,7 +95503,6 @@
           "sourceExcerpt": "魔法小貓(rootpermalink#11)列GT-BN98/GT-BN25000於42021韌體的QoE負載、6GHz消失、MLO與Mesh問題，10/20更新#37仍同一作者；Alex52自述BE98Pro，jzchen想買BN98Pro非本型持有者，crauseppfx提QoE誤判但未明示exact型號。",
           "independentAuthors": 1,
           "specificReason": "保留exact型號原頁問題線索，OP未明確自述實機持有與逐項第一人稱重現，最多一名獨立候選作者且更新不得重複；其他回覆屬不同Pro型號或型號不明，未形成六名獨立使用者跨兩原始網站同一問題，不列common_issue。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-zentalk-review.json",
           "crossPostKey": "zentalk-magiccat-bn98-42021"
         },
         {
@@ -95149,8 +95514,7 @@
           "reviewedAt": "2026-11-04",
           "sourceExcerpt": "click2258貼ROG Gamescom新品發布名單，列GT-BN98但主要為官方活動新聞，推文談螢幕、顯卡與新品外觀，未描述本型購買使用故障。",
           "independentAuthors": 0,
-          "specificReason": "原始PTT頁確認只是資訊轉介與展會發布，沒有exact GT-BN98第一人稱同一問題回報；不把新品清單與推文數當使用者災情。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-ptt.html"
+          "specificReason": "原始PTT頁確認只是資訊轉介與展會發布，沒有exact GT-BN98第一人稱同一問題回報；不把新品清單與推文數當使用者災情。"
         },
         {
           "url": "https://zentalk.asus.com/t5/%E7%B6%B2%E9%80%9A%E7%94%A2%E5%93%81/2026-10-04-%E6%9B%B4%E6%96%B0-gt-be98-be25000-%E5%9C%A8-3-0-0-6-102-39393/m-p/512229/highlight/true",
@@ -95162,8 +95526,7 @@
           "sourceExcerpt": "同一魔法小貓帳號在舊BE98/BE25000主題中於10/08貼GT-BN98/BN25000的42021問題清單；前方另有BN98Pro41973及BE19000AI段落。",
           "independentAuthors": 1,
           "specificReason": "非新的獨立作者或網站，同一魔法小貓於另一主題重貼同型韌體問題，與512333同crossPostKey去重，Pro與BE型號段落也不轉借。",
-          "crossPostKey": "zentalk-magiccat-bn98-42021",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-zentalk-review.json"
+          "crossPostKey": "zentalk-magiccat-bn98-42021"
         },
         {
           "url": "https://www.snbforums.com/threads/asus-gt-bn98-pro-firmware-version-3-0-0-6-102_41973-2026-09-16.97986/",
@@ -95174,8 +95537,7 @@
           "reviewedAt": "2026-11-04",
           "sourceExcerpt": "jzchen發布GT-BN98_PRO41973官方韌體資訊，正文為版本、SHA及穩定性修正；簽名列多台BE/AP設備。",
           "independentAuthors": 0,
-          "specificReason": "明示Pro區域版本的韌體資訊與帳號簽名，非台灣非Pro GT-BN98使用者故障，搜尋命中的其他BE/BN96X簽名型號亦不同。",
-          "localEvidence": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-04/bn98-web-original-notes.txt"
+          "specificReason": "明示Pro區域版本的韌體資訊與帳號簽名，非台灣非Pro GT-BN98使用者故障，搜尋命中的其他BE/BN96X簽名型號亦不同。"
         }
       ],
       "reviewerNote": "GT-BN98本輪完成Mobile01、PTT、Dcard、Reddit與ASUS ZenTalk exact型號人工查詢。Mobile01兩頁為價值/外觀/規格討論，Reddit六頁為Pro/其他型號、發表評論或媒體；初次限定負評查詢無PTT候選，放寬exact查詢後找到PTT展會新聞並回原頁排除；Dcard無exact候選。SNBForums屬Pro韌體/不同型號的簽名命中。ZenTalk512333確有同型韌體42021問題清單，魔法小貓最多一位候選作者、10/20更新去重，未明確自述持有與每項第一人稱重現；其他回覆為BE98Pro、欲購BN98Pro或型號未明，不當GT-BN98回報。保留此孤立問題線索並提醒韌體風險，未達六名獨立使用者跨兩原始網站同一問題門檻，不代表完全沒有負評。",
@@ -102357,7 +102719,6 @@
           "outcome": "excluded",
           "reviewedAt": "2026-11-23",
           "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-23/new-products/f25gen2-independent-review-originals.json",
           "negativeReportAuthors": [
             "簡小姐"
           ]
@@ -102502,24 +102863,21 @@
           "targetHost": "mobile01.com",
           "query": "site:mobile01.com \"TCL\" \"65C7L\" (問題 OR 故障 OR 心得)",
           "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22TCL%22%20%2265C7L%22%20%28%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%29",
-          "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review",
-          "queryEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-query-mobile01.json"
+          "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review"
         },
         {
           "platform": "PTT",
           "targetHost": "ptt.cc",
           "query": "site:ptt.cc \"TCL\" \"65C7L\" (問題 OR 故障 OR 心得)",
           "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22TCL%22%20%2265C7L%22%20%28%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%29",
-          "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review",
-          "queryEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-query-ptt.json"
+          "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review"
         },
         {
           "platform": "Reddit",
           "targetHost": "reddit.com",
           "query": "site:reddit.com \"TCL\" \"65C7L\" (problem OR issue OR defect OR failure)",
           "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22TCL%22%20%2265C7L%22%20%28problem%20OR%20issue%20OR%20defect%20OR%20failure%29",
-          "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review",
-          "queryEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-query-reddit.json"
+          "searchProvider": "Bing RSS; alternate web search domain queries and native original-page review"
         }
       ],
       "candidateDisposition": "65C7L：本輪原生Chrome逐讀PTT三篇前次403候選並補四篇業代原文；Mobile01六組選購候選及必要分頁逐項核對，Costco同SKU一筆五星無文。所見負面症狀為Sony X90J、三星、C8K或未指型號的Mini LED泛論，不能轉用本65C7L；未達同一問題六位可辨識獨立使用者且跨兩原始網站。Bing RSS曾回無關TCL廣泛結果、Google有CAPTCHA，另以實際web搜尋完整型號發現上述原頁；不把阻擋或空搜尋當零負評。",
@@ -102635,8 +102993,7 @@
           "specificReason": "沒有本型號第一人稱故障；LG舊機故障、價格與是否值得買均不計入65C7L負評。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-ptt-1793262928.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "PTT",
@@ -102655,8 +103012,7 @@
           "specificReason": "65C7L僅被推薦；不得把三星或品牌泛稱可靠性議論當65C7L第一人稱故障。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-ptt-1792655158.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "PTT",
@@ -102675,8 +103031,7 @@
           "specificReason": "65C7L只用於價格對照；下訂/安裝與疑問皆對65C8L/C8K，不轉用為本型號故障。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-ptt-1788108104.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "PTT",
@@ -102693,8 +103048,7 @@
           "specificReason": "商業價目表，非買家第一人稱使用回報，亦無過去固定版本條件可用來建立史低。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-ptt-1775026907.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "PTT",
@@ -102711,8 +103065,7 @@
           "specificReason": "商業販售與價格表，無本型號第一人稱故障；同一賣家跨篇不算獨立使用者。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-ptt-1785598290.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "PTT",
@@ -102729,8 +103082,7 @@
           "specificReason": "商業報價、非原始使用者故障，私訊議價也不作公開史低證據。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-ptt-1782915195.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "PTT",
@@ -102747,8 +103099,7 @@
           "specificReason": "沒有本型號第一人稱故障；不得將C7K訊息、賣家多篇轉載或推銷計入本款災情。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-ptt-1780327374.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "Mobile01",
@@ -102767,8 +103118,7 @@
           "specificReason": "損壞是原先43吋舊機；本款討論為選購/價格，無65C7L第一人稱故障。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-mobile01-7314536.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "Mobile01",
@@ -102787,8 +103137,7 @@
           "specificReason": "價格正確性後續p2另有修正，沒有本型號第一人稱負向故障；不將推薦或推測當人數。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-mobile01-7309015.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "Mobile01",
@@ -102807,8 +103156,7 @@
           "specificReason": "低價候選存在不同尺寸/代購風險，不作65C7L史低；未有本型號故障回報。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-mobile01-7309015-p2.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "Mobile01",
@@ -102828,8 +103176,7 @@
           "specificReason": "wete僅購買分享且無缺陷；Q7C/其他品牌負評與使用回報不轉用65C7L。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-mobile01-7307465.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "Mobile01",
@@ -102848,8 +103195,7 @@
           "specificReason": "未見65C7L第一人稱故障；OLED風險及C8L價格是不同產品議論。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-mobile01-7307465-p2.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "Mobile01",
@@ -102867,8 +103213,7 @@
           "specificReason": "缺exact-model與第一人稱確認，不把泛品牌觀感算65C7L缺陷或獨立使用人數。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-mobile01-7307465-p3.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "Mobile01",
@@ -102887,8 +103232,7 @@
           "specificReason": "非原始買家故障回報；規格彙整與AI內容不計災情人數，也不用它建立規格事實。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-mobile01-7312407.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "Mobile01",
@@ -102907,8 +103251,7 @@
           "specificReason": "原機Sony故障與C8K評論均不同型號；本款只作替代選購，不能算65C7L缺陷。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-mobile01-7288328.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "Mobile01",
@@ -102927,8 +103270,7 @@
           "specificReason": "沒有65C7L原始使用回報；不同產品維修爭論不計。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-mobile01-7288328-p2.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "Mobile01",
@@ -102947,8 +103289,7 @@
           "specificReason": "Liner為正向使用分享，未報缺陷；55吋和Sony/OLED負評、轉述RTINGS不轉用本65吋型號。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-mobile01-7271396-p8.json"
+          "reviewBasis": "manual_native_original_page"
         },
         {
           "platform": "Costco",
@@ -102965,8 +103306,7 @@
           "specificReason": "五星空白評分不能證明零負評，也沒有可辨識的第一人稱故障可計入人數。",
           "outcome": "excluded",
           "reviewedAt": "2026-11-26",
-          "reviewBasis": "manual_native_original_page",
-          "reviewEvidenceSnapshot": "/Users/riverye/.codex/automations/automation/artifacts/catalog-2026-11-26/tcl-costco-specification-native.json"
+          "reviewBasis": "manual_native_original_page"
         }
       ],
       "attestation": "manual_original_pages_reviewed",
@@ -114494,6 +114834,422 @@
           "platform": "PChome",
           "url": "https://24h.pchome.com.tw/prod/DRAN5B-A900JS1SL",
           "title": "Deco BE65-5G Wi-Fi 7 BE9300 三頻 5G/4G無線路由器 2.5G wifi分享器 網狀路由器 LTE路由器"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-whirlpool-wdee103htw",
+      "category": "dehumidifier",
+      "brand": "Whirlpool",
+      "model": "WDEE103HTW",
+      "name": "Puri-Pro 10 公升第六感智能清淨除濕機（森林綠）",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate",
+      "candidateDisposition": "WDEE103HTW 在 Mobile01、PTT、Dcard 及 Reddit 四站的完整型號查詢均未回傳候選。另查 Yahoo 自營 12340014，評價區尚無留言。",
+      "reviewerNote": "WDEE103HTW 是 10 公升版，未將共用手冊的 WDEE123HTW 12 公升款噪音及外觀回報計入，也排除兩款通用濾網。",
+      "candidateReviews": [],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "Yahoo購物中心"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"WDEE103HTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22WDEE103HTW%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"WDEE103HTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22WDEE103HTW%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"WDEE103HTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22WDEE103HTW%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"WDEE103HTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22WDEE103HTW%22"
+        }
+      ],
+      "representativeSources": []
+    },
+    {
+      "id": "washer-panasonic-na-v170tt",
+      "category": "washer",
+      "brand": "Panasonic",
+      "model": "NA-V170TT",
+      "name": "17 公斤強效抑菌變頻直立式洗衣機（晨霧米）",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
+      "reviewBatch": "washer",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "NA-V170TT 和 NA-V170TT-LW 在 Mobile01、PTT、Dcard 與 Reddit 分站查無候選。另核對 PChome 本款兩則評價，未找到同一故障的具體陳述。",
+      "reviewerNote": "核對 NA-V170TT 晨霧米的 17 公斤洗脫機，不採用同頁展示的 15 公斤版及不鏽鋼 NA-V170TTS 回報。兩則遮罩姓名未列作故障作者。",
+      "candidateReviews": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DPAI1H-A900KGQWD",
+          "title": "Panasonic 國際牌 17公斤強效抑菌變頻直立式洗衣機NA-V170TT-LW(晨霧米) - PChome 24h購物",
+          "locator": "商品評價區第 1 頁，2026/12/26 許** 及 2026/12/13 翁**",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "許**",
+            "翁**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "共兩筆，均為五星。可見日期和遮罩姓名，沒有產品故障的文字描述。",
+          "specificReason": "兩筆評分均未呈現可辨識的第一人稱故障陳述，亦無跨站相同問題可計數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_sku_review_section"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"NA-V170TT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NA-V170TT%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"NA-V170TT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NA-V170TT%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"NA-V170TT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NA-V170TT%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"NA-V170TT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22NA-V170TT%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"NA-V170TT-LW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NA-V170TT-LW%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"NA-V170TT-LW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NA-V170TT-LW%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"NA-V170TT-LW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NA-V170TT-LW%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"NA-V170TT-LW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22NA-V170TT-LW%22"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DPAI1H-A900KGQWD",
+          "title": "Panasonic 國際牌 17公斤強效抑菌變頻直立式洗衣機NA-V170TT-LW(晨霧米) - PChome 24h購物"
+        }
+      ]
+    },
+    {
+      "id": "smartlock-aqara-u400-dl-d06d",
+      "category": "smartlock",
+      "brand": "Aqara",
+      "model": "DL-D06D",
+      "name": "U400 智能門鎖黑色套組（含 M100 網關）",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
+      "reviewBatch": "smartlock",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Reddit",
+        "Aqara Forum",
+        "Best Buy"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DL-D06D\" \"U400\" 問題 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DL-D06D%22%20%22U400%22%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DL-D06D\" \"U400\" 問題 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DL-D06D%22%20%22U400%22%20%E5%95%8F%E9%A1%8C%20%E6%95%85%E9%9A%9C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DL-D06D\" \"U400\" issue",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DL-D06D%22%20%22U400%22%20issue"
+        },
+        {
+          "platform": "Best Buy",
+          "targetHost": "bestbuy.com",
+          "query": "site:bestbuy.com \"DL-D06D\" \"U400\" reviews issues lock battery",
+          "queryUrl": "https://www.google.com/search?q=site%3Abestbuy.com%20%22DL-D06D%22%20%22U400%22%20reviews%20issues%20lock%20battery"
+        }
+      ],
+      "candidateDisposition": "DL-D06D 在 Mobile01、PTT 與 Reddit 的完整料號查詢未找到原頁。回讀 Aqara Forum 和 Best Buy，分開購得不同料號的說明與美國同套組網關設定心得，兩者均非可計入的同類故障。",
+      "representativeSources": [
+        {
+          "platform": "Aqara Forum",
+          "title": "My favorite smart device",
+          "url": "https://forum.aqara.com/t/my-favorite-smart-device/247145"
+        },
+        {
+          "platform": "Best Buy",
+          "title": "Aqara U400 Kit Black DL-D06D（SKU 6667505）買家評價",
+          "url": "https://www.bestbuy.com/product/aqara-uwb-smart-lock-u400-kit-with-m100-hub-matter-thread-wifi-apple-home-key-fingerprint-rechargeable-battery-black/JJ8RHCJ2S9/sku/6667505/reviews"
+        }
+      ],
+      "reviewerNote": "DL-D06D 黑色台灣 U400 套組含 M100，與 DL-D16E、其他顏色及未註明料號的 U400 分開。Best Buy 多個網址屬同一 SKU 6667505，只查計一次買家評價。未見六名獨立作者跨兩站回報同一問題，不以星等、商店生成摘要或品牌回覆補足人數。",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateReviews": [
+        {
+          "productId": "smartlock-aqara-u400-dl-d06d",
+          "platform": "Aqara Forum",
+          "title": "My favorite smart device",
+          "url": "https://forum.aqara.com/t/my-favorite-smart-device/247145",
+          "exactModel": false,
+          "independentAuthors": 0,
+          "sourceExcerpt": "第 2 樓 Hello_World 說自己收到的是 DL-D16E，提及 DL-D06D 時是在比對 Best Buy 標的商品型號。",
+          "specificReason": "發文者分享 U400 使用感受而未指出套組碼，回覆者實際持有另一款，文中的 DL-D06D 是零售頁型號，沒有本套組的第一人稱故障回報。",
+          "reviewedAt": "2026-12-26",
+          "outcome": "excluded"
+        },
+        {
+          "productId": "smartlock-aqara-u400-dl-d06d",
+          "platform": "Best Buy",
+          "title": "Aqara U400 Kit Black DL-D06D（SKU 6667505）買家評價",
+          "url": "https://www.bestbuy.com/product/aqara-uwb-smart-lock-u400-kit-with-m100-hub-matter-thread-wifi-apple-home-key-fingerprint-rechargeable-battery-black/JJ8RHCJ2S9/sku/6667505/reviews",
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "DanM 的 Aqara u400 review 表示在 SmartThings 佈建時，為保留完整功能決定搭配附贈的 Thread 網關。",
+          "specificReason": "同一款黑色套組，但 DanM 對電視內建中樞的韌體更新限制來自查閱資料，沒有實際更新失敗紀錄。該則標示獎勵評論，僅留為一位使用者的設定經驗，不計為故障。",
+          "reviewedAt": "2026-12-26",
+          "outcome": "excluded"
+        }
+      ]
+    },
+    {
+      "id": "monitor-asus-pa27ucdv",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "PA27UCDV",
+      "name": "ProArt Display OLED 27 吋 4K 120Hz 專業螢幕",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
+      "reviewBatch": "monitor",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "PA27UCDV 在四個指定討論站未找到可計入的買家故障回報。另查 DC Inside 原文為上市詢問。",
+      "reviewerNote": "以 PA27UCDV 120Hz 版為限，排除 PA27UCDMR、PA27USD 與未入手詢問。未達跨兩站六人門檻。",
+      "candidateReviews": [
+        {
+          "platform": "DC Inside",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=mnt&no=1137343&page=1",
+          "title": "프로아트 pa27ucdv 얘는 정발 되긴 함?",
+          "locator": "螢幕討論區 1137343，2026-12-22 20:03 主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "ㅇㅇ"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "發文者為了 Thunderbolt 功能等待 PA27UCDV，詢問何時在當地正式發售。",
+          "specificReason": "作者仍在等待購買，主文未報告自己使用 PA27UCDV 的故障，不能納入負評人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "DC Inside"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PA27UCDV\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PA27UCDV%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PA27UCDV\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PA27UCDV%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"PA27UCDV\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22PA27UCDV%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"PA27UCDV\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22PA27UCDV%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PA27UCDV\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PA27UCDV%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PA27UCDV\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PA27UCDV%22"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "DC Inside",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=mnt&no=1137343&page=1",
+          "title": "프로아트 pa27ucdv 얘는 정발 되긴 함?"
+        }
+      ]
+    },
+    {
+      "id": "keyboard-razer-huntsman-v3-he-magnetic-tkl-8k-cht",
+      "category": "keyboard",
+      "brand": "Razer",
+      "model": "RZ03-05920800-R3T1",
+      "name": "Huntsman V3 HE Magnetic Tenkeyless 8KHz 繁中霍爾磁軸電競鍵盤",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
+      "reviewBatch": "keyboard",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "RZ03-05920800-R3T1 的完整料號分站查詢未見可計入的原頁。另讀兩篇 Razer Insider 磁軸 TKL 韌體討論，均缺此 SKU。",
+      "reviewerNote": "限定繁中 RZ03-05920800-R3T1，不合併美式版、65% 或光軸 Pro。系列 1.02 韌體反映留作購前提醒，未達跨站門檻。",
+      "candidateReviews": [
+        {
+          "platform": "Razer Insider",
+          "url": "https://insider.razer.com/keyboards-8/huntsman-v3-he-magnetic-tenkeyless-8khz-rz03-0592-freezing-after-firmware-update-1-02-0-r1-91576",
+          "title": "Huntsman V3 HE Magnetic Tenkeyless 8KHz (RZ03-0592) – Freezing After Firmware Update 1.02.0_r1 | Razer Insider",
+          "locator": "2026-09-20 主文及第一則回覆",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "1045245028",
+            "AzrulHisham"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "主文稱 1.02.0_r1 更新後偶發按鍵失效，燈光仍亮。首則回覆也表示需重新插入 USB。",
+          "specificReason": "兩人均未標明完整地域料號，主文僅列 RZ03-0592，不把系列回報算在台灣繁中版。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page"
+        },
+        {
+          "platform": "Razer Insider",
+          "url": "https://insider.razer.com/keyboards-8/huntsman-v3-he-magnetic-tkl-freezes-after-latest-firmware-requires-usb-reconnect-91505",
+          "title": "Huntsman V3 HE Magnetic TKL freezes after latest firmware – requires USB reconnect | Razer Insider",
+          "locator": "2026-09-17 主文及 09-18 首則回覆",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "tm009000",
+            "WatchAP_"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "主文描述多款遊戲中按鍵偶發失效、重新接線後恢復。首則回覆提及美式配列。",
+          "specificReason": "發文者只提供系列代碼，回覆明示 US Layout，均不能確認是 RZ03-05920800-R3T1。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_page"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Reddit",
+        "Razer Insider",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RZ03-05920800-R3T1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RZ03-05920800-R3T1%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RZ03-05920800-R3T1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RZ03-05920800-R3T1%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RZ03-05920800-R3T1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RZ03-05920800-R3T1%22"
+        },
+        {
+          "platform": "Razer Insider",
+          "targetHost": "insider.razer.com",
+          "query": "site:insider.razer.com \"RZ03-05920800-R3T1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Ainsider.razer.com%20%22RZ03-05920800-R3T1%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RZ03-05920800-R3T1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RZ03-05920800-R3T1%22"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Razer Insider",
+          "url": "https://insider.razer.com/keyboards-8/huntsman-v3-he-magnetic-tenkeyless-8khz-rz03-0592-freezing-after-firmware-update-1-02-0-r1-91576",
+          "title": "Huntsman V3 HE Magnetic Tenkeyless 8KHz (RZ03-0592) – Freezing After Firmware Update 1.02.0_r1 | Razer Insider"
+        },
+        {
+          "platform": "Razer Insider",
+          "url": "https://insider.razer.com/keyboards-8/huntsman-v3-he-magnetic-tkl-freezes-after-latest-firmware-requires-usb-reconnect-91505",
+          "title": "Huntsman V3 HE Magnetic TKL freezes after latest firmware – requires USB reconnect | Razer Insider"
         }
       ]
     }

@@ -438,7 +438,13 @@
       "CP 值",
       "內建磨豆",
       "台灣公司貨"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAT01-A900GG8P0",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "coffee-philips-ep3347-84",
@@ -1109,7 +1115,8 @@
       "converted": 56900,
       "basis": "retailer_current",
       "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "JURA 台灣總代理原頁標示售完補貨中。保留先前參考價，購買前請確認供貨及實際售價。"
+      "note": "JURA 台灣總代理原頁標示售完補貨中。保留先前參考價，購買前請確認供貨及實際售價。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -1749,7 +1756,8 @@
       "converted": 8500,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,500，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,500，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://storage.googleapis.com/uni-splendor.appspot.com/images/p/4ef71aab-221e-42be-80b7-67676515bb0d.png",
     "buyUrl": "https://www.momoshop.com.tw/product/14547707",
@@ -2075,7 +2083,8 @@
       "converted": 6565,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT09A900IXUVD/000001_1769478978.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT09-A900IXUVD",
@@ -2276,7 +2285,13 @@
       "旗艦",
       "內建磨豆",
       "台灣公司貨"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "coffee-breville-bes878xl",
@@ -2293,7 +2308,8 @@
       "converted": 28500,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 28,500，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 28,500，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://storage.googleapis.com/uni-splendor.appspot.com/images/p/6cf71d58-a653-465a-a6c3-7089f7f37314.png",
     "buyUrl": "https://www.momoshop.com.tw/product/14956869",

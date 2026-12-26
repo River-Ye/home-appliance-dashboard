@@ -202,6 +202,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAKHP-A900HEQ4H",
+      "value": 4.8,
+      "count": 292,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -399,6 +405,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900HS19G",
+      "value": 5,
+      "count": 7,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -696,6 +708,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBT0K-A900GSDTK",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -786,6 +804,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBE2L-A900HBXCK",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1094,7 +1118,8 @@
       "converted": 7990,
       "confidence": "2026-12-26 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-26 賣場標示預購，預計出貨日 2027/01/06 至 2027/01/08。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ0A-A900IGLW6",
@@ -1291,7 +1316,8 @@
       "converted": 3299,
       "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-20 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-20 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DEBHA6A9007ZPEF/000001_1768553712.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEBHA6-A9007ZPEF",
@@ -1666,6 +1692,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAKI5-A900HAAZA",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1764,6 +1796,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBJ6Z-A900HNDMY",
+      "value": 4.8,
+      "count": 4,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2581,7 +2619,8 @@
       "converted": 8999,
       "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "原連結目前轉至 T50 二代，無法確認一代庫存。保留先前參考價，購買前請確認供貨及實際售價。"
+      "note": "原連結目前轉至 T50 二代，無法確認一代庫存。保留先前參考價，購買前請確認供貨及實際售價。",
+      "retained": true
     },
     "image": "https://www.sidiz.com.tw/cdn/shop/files/SIDIZ_MOMO_T50_5_1200x1200.jpg?v=1699345664",
     "buyUrl": "https://www.sidiz.com.tw/products/sidiz-t50",

@@ -464,6 +464,10 @@ function assertCategoryPageContracts(categories, products, meta) {
         assert(productArticleText.includes("非通路成交價"), `${file} must disclose that ${product.id} is not a retailer transaction price`);
         assert(productArticleText.includes("查看官方資料"), `${file} must link ${product.id} as official data`);
         assert(!productArticleText.includes("查核時價格"), `${file} must not call ${product.id} a checked retailer price`);
+      } else if (product.price?.basis === "retailer_current" && (product.price.retained || product.price.preorder)) {
+        assert(productArticleText.includes(product.price.retained ? "先前參考價" : "預購報價")
+          && !productArticleText.includes("查核時價格") && productArticleText.includes("不判斷入手時機"),
+          `${file} must disclose the pending price for ${product.id}`);
       } else if (product.price?.basis === "retailer_current") {
         assert(productArticleText.includes("查核時價格") && productArticleText.includes("通路報價"), `${file} must label ${product.id} as a retailer-current price`);
       } else {
@@ -509,7 +513,7 @@ function assertCategoryPageContracts(categories, products, meta) {
       const priceBasis = product.price?.basis === "official_suggested"
         ? "官方建議售價"
         : product.price?.basis === "retailer_current"
-          ? "通路報價"
+          ? product.price.retained ? "先前參考價" : product.price.preorder ? "預購報價" : "通路報價"
           : "價格基準未標示";
       assert(catalogItemText.includes(formatTwd(product.price.converted)), `${file} catalog item ${product.id} reference price mismatch`);
       assert(catalogItemText.includes(priceBasis), `${file} catalog item ${product.id} price basis mismatch`);

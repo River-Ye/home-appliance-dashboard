@@ -98,6 +98,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900AU9PA",
+      "value": 4.8,
+      "count": 16,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -115,7 +121,8 @@
       "converted": 9990,
       "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-25 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-25 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I5SSZ/000001_1780654673.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I5SSZ",
@@ -395,6 +402,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900GH5RL",
+      "value": 4.9,
+      "count": 187,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -591,6 +604,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900IJCAP",
+      "value": 5,
+      "count": 4,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -704,13 +723,14 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-26 預購，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-19 賣場標示預購，最晚出貨日為 2027/01/07。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-26 PChome 預購報價 NT$4,990，預計出貨 2027/01/07。保留先前參考價，交期請向賣場確認。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I7DJ1/000001_1780654701.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DJ1",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（預購）",
     "specs": [
       "8-12 坪",
       "WiFi",
@@ -787,6 +807,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DJ1",
+      "value": 5,
+      "count": 30,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -900,13 +926,14 @@
       "currency": "TWD",
       "amount": 16490,
       "converted": 16490,
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-26 預購，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-19 賣場標示預購，最晚出貨日為 2027/01/07。保留先前參考價，實際售價及交期請向通路確認。"
+      "note": "2026-12-26 PChome 預購報價 NT$17,990，預計出貨 2027/01/07。保留先前參考價，交期請向賣場確認。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900J40NE/000001_1780654570.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J40NE",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome（預購）",
     "specs": [
       "15-19 坪",
       "涼暖三合一",
@@ -983,6 +1010,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J40NE",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1979,7 +2012,8 @@
       "converted": 19999,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h75/382511683305502.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Air-Purifiers-Filters-Accessories/Dyson-Purifier-BigQuiet-BP02-Filter-X-3-Pack/p/156487",
@@ -2592,7 +2626,13 @@
       "CADR 100 cfm",
       "小房間",
       "平價"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU00-A77331975",
+      "value": 4.9,
+      "count": 196,
+      "checkedAt": "2026-12-26"
+    }
   },
   {
     "id": "purifier-xiaomi-ac-m25-sc",
@@ -2610,7 +2650,8 @@
       "converted": 5511,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 5,511，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 5,511，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://i1.momoshop.com.tw/1786110782/goodsimg/0015/189/670/15189670_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/15189670",
@@ -2807,7 +2848,8 @@
       "converted": 14900,
       "basis": "retailer_current",
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 14,900，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 14,900，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -3115,6 +3157,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AC2220%2F80%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMAUFV-A900JSCPQ",
+    "value": 4.9,
+    "count": 16,
+    "checkedAt": "2026-12-26"
   }
 },
 {
@@ -3238,6 +3286,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P75MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DCBE35-A900H9M73",
+    "value": 5,
+    "count": 5,
+    "checkedAt": "2026-12-26"
   }
 },
 {

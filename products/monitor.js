@@ -193,6 +193,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Acer-%E5%AE%8F%E7%A2%81-Nitro-VG270U-P6-27%E5%90%8B144Hz-IPS-2K%E9%9B%BB%E7%AB%B6%E8%9E%A2%E5%B9%95-12261413.html",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -220,7 +226,7 @@
       "100Hz",
       "IPS",
       "USB-C",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：含底座 4.4 kg，不含底座未標示"
     ],
     "description": "LG 27U631A-B 是偏工作與日常的 2K 螢幕，USB-C 與 100Hz 讓筆電使用更順。",
     "pros": [
@@ -321,7 +327,7 @@
       "200Hz",
       "IPS",
       "1ms",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：不含底座 3.5 kg，含底座 3.9 kg"
     ],
     "description": "Odyssey G5 這筆以不到五千元給到 27 吋 2K 200Hz，是電競性價比很強的三星選項。",
     "pros": [
@@ -624,7 +630,7 @@
       "240Hz",
       "IPS",
       "1ms",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：不含底座 2.8 kg，淨重 3.2 kg"
     ],
     "description": "24 吋 FHD 240Hz 是競技遊戲常見尺寸，ViewSonic 這台價格也很親民。",
     "pros": [
@@ -798,6 +804,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABQR-A900JJPCW",
+      "value": 5,
+      "count": 25,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1000,6 +1012,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABGV-A900JG58D",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1028,7 +1046,7 @@
       "120Hz",
       "2026 款",
       "平價",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：含底座 3.9 kg，不含底座未標示"
     ],
     "description": "小米 A27Qi 2026 價格低、解析度高，適合預算有限的文書與一般娛樂。",
     "pros": [
@@ -1116,9 +1134,10 @@
       "currency": "TWD",
       "amount": 5968,
       "converted": 5968,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-26 原頁存取受限，未確認當日售價及供貨",
       "basis": "retailer_current",
-      "note": "2026-12-25 GAME 休閒館 ASUS ProArt PA278QEV 27 吋單台 NT$5,968，未另扣會員券、點數或刷卡回饋。"
+      "note": "保留先前參考價。原頁存取受限，未確認當日售價及供貨，購買前請向通路確認。先前紀錄：2026-12-25 GAME 休閒館 ASUS ProArt PA278QEV 27 吋單台 NT$5,968，未另扣會員券、點數或刷卡回饋。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DSABBIA900HKVGI/000001_1718699617.jpg",
     "buyUrl": "https://www.game4fun.com.tw/product/detail/9703?main=05",
@@ -1129,7 +1148,7 @@
       "IPS",
       "ProArt",
       "專業螢幕",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：不含底座約 4.2 kg，淨重約 6.9 kg"
     ],
     "description": "ProArt PA278QEV 適合想要色彩取向但預算有限的人，比電競螢幕更偏創作與文書。",
     "pros": [
@@ -1229,7 +1248,7 @@
       "160Hz",
       "IPS",
       "USB-C",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：不含底座 3.8 kg，含底座 6.6 kg"
     ],
     "description": "XG27UCG 是 4K 高刷新與 USB-C 的高 CP 組合，適合遊戲主機與 PC 共用。",
     "pros": [
@@ -1319,7 +1338,8 @@
       "converted": 10999,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DSABELA900IX8MS/000001_1754810956.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABEL-A900IX8MS",
@@ -1706,6 +1726,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABHU-A900J65DW",
+      "value": 4.6,
+      "count": 10,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1807,6 +1833,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11264826",
+      "value": 4.9,
+      "count": 9,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2134,7 +2166,7 @@
       "電競",
       "ASUS",
       "大尺寸",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：不含底座 4.5 kg，含底座 6.6 kg"
     ],
     "description": "XG32UCWG 適合想要 32 吋 OLED 大畫面，但預算低於頂級 Alienware/ROG 旗艦的人。",
     "pros": [
@@ -2224,7 +2256,8 @@
       "converted": 9999,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,999，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,999，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DSABKBA900K092J/000001_1778642752.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14831560",
@@ -2523,7 +2556,7 @@
       "IPS",
       "USB-C",
       "人體工學支架",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：不含底座 4.2 kg，淨重 6.2 kg"
     ],
     "description": "VG2719U-4K 用低價給到 4K、USB-C 與人體工學支架，工作用途 CP 值突出。",
     "pros": [
@@ -2624,7 +2657,7 @@
       "160Hz",
       "IPS",
       "雙模",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：不含底座 4.5 kg，淨重 5 kg"
     ],
     "description": "VX2740D-4K 提供 4K 160Hz，適合遊戲主機與 PC 玩家。",
     "pros": [
@@ -2798,6 +2831,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABQI-A900J82S0",
+      "value": 4.8,
+      "count": 5,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2885,6 +2924,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABTA-A900JBMD6",
+      "value": 5,
+      "count": 9,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3090,7 +3135,8 @@
       "converted": 5999,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTEA900JE4G6/000001_1761734629.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABTE-A900JE4G6",
@@ -3583,6 +3629,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABTE-A900JSV4E",
+      "value": 4.5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3600,7 +3652,8 @@
       "converted": 25888,
       "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
       "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DSABKBA900K0YA0/000001_1779246107.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900K0YA0",
@@ -3611,7 +3664,7 @@
       "280Hz",
       "QD-OLED",
       "USB-C",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：不含底座 5.2 kg，含底座 7.4 kg"
     ],
     "description": "ROG Strix XG34WCDMS 是高階 34 吋 QD-OLED 寬螢幕，主打極快反應、280Hz 與 USB-C。",
     "pros": [
@@ -3685,6 +3738,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900K0YA0",
+      "value": 5,
+      "count": 20,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -4219,7 +4278,7 @@
       "OLED",
       "240Hz",
       "webOS",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：含底座 13.5 kg，不含底座未標示"
     ],
     "description": "LG 45GX90SA-B 是 45 吋 OLED 21:9 智慧電競螢幕，內建 webOS，兼顧 PC、主機與影音用途。",
     "pros": [
@@ -4232,7 +4291,7 @@
       "大尺寸 21:9 對桌深與坐距要求高"
     ],
     "bestFor": "想把工作桌變成遊戲/影音主戰場，又喜歡 LG OLED 生態的人。",
-    "recommendation": "智慧 45 吋推薦：如果會常看影音，LG webOS 比純 PC 螢幕更方便。",
+    "recommendation": "45 吋曲面螢幕需要較深的桌面。以內建 webOS 看影音可省去開機步驟。官方列出的 13.5 kg 包含底座，選懸臂前仍需查面板重量和曲面支援。",
     "score": 87,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -4599,6 +4658,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABPD-A900H9PEB",
+      "value": 4.5,
+      "count": 8,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -4699,6 +4764,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12003807",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -5112,6 +5183,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABS2-A900K5JBA",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -5469,7 +5546,7 @@
       "1ms GtG、全陣列區域控光、峰值亮度 750 nits、DisplayHDR 600",
       "DCI-P3 95% 以上、G-SYNC Compatible、VRR、PS5 Auto HDR Tone Mapping",
       "HDMI 2.1 x2、DisplayPort 2.1 UHBR10 x1、USB Hub",
-      "重量：未標示（台灣官方購物頁未明確列出本體淨重）"
+      "重量：不含底座約 4.4 kg，含底座約 6.4 kg，VESA 100 × 100 mm"
     ],
     "description": "Sony INZONE M9 II 以 4K 160Hz、全陣列背光與 PS5 專屬協同功能，補進高階主機／PC 雙用螢幕選擇。",
     "pros": [
@@ -5479,11 +5556,11 @@
     ],
     "cons": [
       "價格高於一般 27 吋 4K IPS",
-      "官方購物頁未明確列本體淨重，支架規劃前仍要查保證書或實機",
-      "不是 OLED，暗場光暈仍取決於區域控光表現"
+      "有使用者反映 PS5 搭配部分 HDR 預設時高光細節流失，未達集中負評門檻",
+      "暗場光暈仍取決於區域控光表現"
     ],
     "bestFor": "需要一台同時接高階 PC 與 PS5，並重視 4K 高刷新、HDR 與台灣官方保固的人。",
-    "recommendation": "Sony 日系電競補強：規格與官方售後完整，但屬高價位，購買前應確認桌深、顯示卡輸出與 VESA 支架承重。",
+    "recommendation": "PC 可透過 DisplayPort 使用 160Hz。搭配 PS5 時，建議挑一段同時有亮部與暗部的畫面，比較 HDR 預設與區域控光效果。另裝懸臂時按約 4.4 kg 的面板重量核對承重。",
     "score": 90,
     "voltage": "原廠 AC 變壓器輸入 100–240V、50/60Hz；台灣官方公司貨",
     "warranty": "Sony 台灣官方購物頁明載 36 個月保固",
@@ -5511,39 +5588,27 @@
     },
     "issueResearch": {
       "status": "no_common_issue",
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-26",
       "summary": "截至查核日，查無達門檻的集中負評／災情",
       "issues": [],
       "checkedSources": [
         {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"SONY SDM-27U9M2\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22SONY%20SDM-27U9M2%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
           "platform": "Mobile01",
-          "query": "site:mobile01.com \"SONY SDM-27U9M2\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22SONY%20SDM-27U9M2%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"SDM-27U9M2\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22SDM-27U9M2%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
         },
         {
           "platform": "PTT",
-          "query": "site:ptt.cc \"SONY SDM-27U9M2\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22SONY%20SDM-27U9M2%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "ptt.cc"
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"SDM-27U9M2\" 故障",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22SDM-27U9M2%22%20%E6%95%85%E9%9A%9C"
         },
         {
-          "platform": "Dcard",
-          "query": "site:dcard.tw \"SONY SDM-27U9M2\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22SONY%20SDM-27U9M2%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "dcard.tw"
-        },
-        {
-          "platform": "YouTube",
-          "query": "\"SONY SDM-27U9M2\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22SONY%20SDM-27U9M2%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"SDM-27U9M2\" flicker failure issue monitor",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22SDM-27U9M2%22%20flicker%20failure%20issue%20monitor"
         }
       ]
     }
@@ -5782,7 +5847,8 @@
       "converted": 106603,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 106,603，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 106,603，購前請先確認供貨與實際金額。",
+      "retained": true
     },
     "image": "https://www.apple.com/v/studio-display-xdr/b/images/meta/studio_display_xdr__dvvwjvcv36uu_og.png?202607062342",
     "buyUrl": "https://www.momoshop.com.tw/product/15103887",
@@ -5871,9 +5937,10 @@
       "currency": "TWD",
       "amount": 17900,
       "converted": 17900,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
       "basis": "retailer_current",
-      "note": "PChome 同款單機公開售價，未另扣個人折價券、點數與信用卡回饋。"
+      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：PChome 同款單機公開售價，未另扣個人折價券、點數與信用卡回饋。",
+      "retained": true
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/ls27hg806efxzw/gallery/tw-odyssey-g8-g80hf-ls27hg806efxzw-551950593?$1164_776_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900K2NJE",
@@ -6449,7 +6516,8 @@
       "amount": 32888,
       "converted": 32888,
       "basis": "retailer_current",
-      "confidence": "2026-10-23 BenQ台灣官方商城exact MA270S現價，Chrome驗明NewCondition／InStock；不扣會員、贈品或回饋。"
+      "confidence": "2026-12-26 核對品牌台灣商店商品主區與庫存",
+      "note": "2026-12-26 BenQ 台灣商店 MA270S 27 吋 5K Thunderbolt 4 鏡面面板 售 NT$32,888，有現貨。未扣會員折抵、加購或贈品。"
     },
     "image": "https://image.benq.com/is/image/benqco/ma270s-gallery-1-3",
     "buyUrl": "https://www.benq.com/zh-tw/monitor/home/ma270s/buy.html",
@@ -6541,8 +6609,8 @@
       "amount": 29888,
       "converted": 29888,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "BenQ 台灣官網 MA320UG 32 吋鏡面版單台 NT$29,888，未計會員加購優惠。"
+      "confidence": "2026-12-26 核對品牌台灣商店商品主區與庫存",
+      "note": "2026-12-26 BenQ 台灣商店 MA320UG 32 吋 4K 120Hz 鏡面面板 售 NT$29,888，有現貨。未扣會員折抵、加購或贈品。"
     },
     "image": "https://image.benq.com/is/image/benqco/ma320ug-gallery-1-v2",
     "buyUrl": "https://www.benq.com/zh-tw/monitor/home/ma320ug/buy.html",
@@ -6720,6 +6788,12 @@
           "queryUrl": "https://www.google.com/search?q=%22RD320U%22%20site%3Amobile01.com%2Ftopicdetail"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11255959",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -6841,7 +6915,8 @@
     "converted": 8990,
     "basis": "retailer_current",
     "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 三星台灣官網 32 吋型號仍為預購，預購價 8,990 元，預計 2027 年 1 月 15 日起陸續出貨。 保留先前參考價 TWD 8,990，購前請先確認供貨與實際金額。"
+    "note": "2026-12-15 三星台灣官網 32 吋型號仍為預購，預購價 8,990 元，預計 2027 年 1 月 15 日起陸續出貨。 保留先前參考價 TWD 8,990，購前請先確認供貨與實際金額。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -6938,8 +7013,9 @@
     "amount": 6888,
     "converted": 6888,
     "basis": "retailer_current",
-    "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-23 原賣場已可下單，但主商品只列 CU34G4H，未標示完整的 /96 版本。保留先前參考價，請先確認台灣版本、售價與交期。"
+    "confidence": "2026-12-26 核對原刊登，完整區域版本未確認，保留先前參考價",
+    "note": "2026-12-26 PChome 原刊登僅列 CU34G4H，未明示 /96 尾碼。保留前次參考價，購買前請確認台灣版本及折扣。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -7328,7 +7404,13 @@
     "FHD 488Hz",
     "KVM",
     "台灣公司貨"
-  ]
+  ],
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KGP0K",
+    "value": 5,
+    "count": 4,
+    "checkedAt": "2026-12-26"
+  }
 },
 {
   "id": "monitor-asus-pg259qws-ace",
@@ -7995,6 +8077,118 @@
       }
     ]
   }
-}
+},
+  {
+    "id": "monitor-asus-pa27ucdv",
+    "category": "monitor",
+    "brand": "ASUS",
+    "model": "PA27UCDV",
+    "name": "ProArt Display OLED 27 吋 4K 120Hz 專業螢幕",
+    "rank": 84,
+    "budget": "premium",
+    "score": 87,
+    "channel": "tw",
+    "price": {
+      "currency": "TWD",
+      "amount": 29900,
+      "converted": 29900,
+      "basis": "retailer_current",
+      "confidence": "2026-12-26 華碩台灣 PA27UCDV 商品頁標示 TWD 29,900 及現貨，另核對官方商城料號 90LM04NE-B013D1。",
+      "note": "華碩官方商城單台，未扣登錄好禮、點數或刷卡回饋。"
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "附快拆底座。另購懸臂、上牆施工及到府校色費用未列入。"
+    },
+    "image": "https://dlcdnwebimgs.asus.com/gain/87e96724-e6fc-41f4-b337-1facca1d67df/",
+    "buyUrl": "https://www.asus.com/tw/displays-desktops/monitors/proart/proart-display-oled-pa27ucdv/",
+    "buyLabel": "華碩台灣官方商城",
+    "specs": [
+      "27 吋級（可視 26.5 吋）防眩光低反射 QD-OLED，3840 × 2160，最高 120Hz",
+      "10-bit、99% DCI-P3、100% sRGB，原廠校色 ΔE < 1",
+      "一般亮度 250 cd/m²，HDR 峰值 1,000 cd/m²",
+      "雙 Thunderbolt 4、最高 140W 供電、HDMI 2.1、DisplayPort 1.4 DSC、自動 KVM",
+      "不含底座寬 60.95 × 高 35.11 × 深 4.77 cm，VESA 100 × 100 mm",
+      "重量：不含底座約 4.05 kg，含底座約 6.2 kg"
+    ],
+    "description": "同一張桌上切換工作筆電與桌機時，可用內建 KVM 共用鍵鼠。4K 面板提供 120Hz 更新率，剪輯影片和拖曳時間軸都方便。",
+    "pros": [
+      "可透過 Thunderbolt 4 同時傳輸影像與供電",
+      "提供出廠校色報告，高度可調 13 cm"
+    ],
+    "cons": [
+      "明亮空間要按一般亮度評估，HDR 峰值無法代表全螢幕持續亮度",
+      "長時間顯示固定工具列仍有烙印風險"
+    ],
+    "bestFor": "需要廣色域、常在兩台電腦間切換的剪輯師與影像工作者。",
+    "recommendation": "購買前先確認主機能輸出 4K 120Hz，筆電也要核對所需充電功率。使用支架時按不含底座重量選擇承重範圍，並預留桌深與接線空間。",
+    "releaseDate": "2026-11-26",
+    "historicalLow": {
+      "status": "not_found",
+      "amount": null,
+      "currency": "TWD",
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-26",
+      "note": "飛比的華碩商城報價只有目前金額，BigGo 則改列 PA27UCDMR。無法確認 PA27UCDV 新品的歷史價格走勢。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-26",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PA27UCDV\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PA27UCDV%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PA27UCDV\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PA27UCDV%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"PA27UCDV\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22PA27UCDV%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"PA27UCDV\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22PA27UCDV%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PA27UCDV\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PA27UCDV%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PA27UCDV\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PA27UCDV%22"
+        }
+      ]
+    },
+    "voltage": "AC 100–240V／50–60Hz，適用台灣市電。",
+    "warranty": "華碩台灣列三年保固，含面板烙印，適用條件依原廠判定。",
+    "tags": [
+      "4K",
+      "QD-OLED",
+      "120Hz",
+      "Thunderbolt 4",
+      "KVM"
+    ]
+  }
 ]);
 })();

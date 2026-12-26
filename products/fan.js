@@ -199,6 +199,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMABPM-A900K2ITT",
+      "value": 4.8,
+      "count": 8,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -395,6 +401,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMABP5-A900HDZSK",
+      "value": 4.9,
+      "count": 970,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -591,6 +603,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/QBAF5V-A9009ZZPS",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -787,6 +805,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAB1F-A900IMD5C",
+      "value": 5,
+      "count": 26,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -885,6 +909,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAB30-A900EOQ5X",
+      "value": 4.8,
+      "count": 88,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1373,6 +1403,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAB30-A900J2MUE",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1471,6 +1507,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10476581",
+      "value": 4.8,
+      "count": 5,
+      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2085,7 +2127,13 @@
       "24段風速",
       "遙控",
       "台灣品牌"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMABHZ-A900IH4WH",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-26"
+    }
   },
 {
   "id": "fan-xiaomi-bplds12dm",
@@ -2103,7 +2151,8 @@
     "converted": 2899,
     "basis": "retailer_current",
     "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+    "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -2287,6 +2336,12 @@
         "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20Dyson%20%22AM15%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11843588",
+    "value": 5,
+    "count": 1,
+    "checkedAt": "2026-12-26"
   }
 }
 ]);
