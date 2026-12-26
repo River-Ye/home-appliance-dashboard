@@ -422,7 +422,7 @@
       "currency": "USD",
       "amount": 499.95,
       "converted": 16514,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Breville Joule Oven Air Fryer Pro 同規格原購買頁公開價 USD 499.95，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2127,13 +2127,13 @@
       "currency": "TWD",
       "amount": 1769,
       "converted": 1769,
-      "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-25 好市多商品編號 6232432 的頁面未顯示 GAF858 主商品和購買按鈕，無法確認供貨。保留先前含運參考價，須具會員資格。",
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-26 Costco好市多同GAF858公開單品價NT$1,769（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hd8/h30/308063201099806.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/Gourmia-Digital-Air-Fryer-GAF858/p/6232432",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "8qt / 7.5L",
       "尺寸：寬 29.7 x 深 38.7 x 高 29.2 cm",
@@ -2334,7 +2334,7 @@
       "currency": "USD",
       "amount": 449.99,
       "converted": 14864,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-25 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 449.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },

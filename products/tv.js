@@ -122,11 +122,11 @@
     "name": "65 型 S90F OLED 4K 智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 44900,
-      "converted": 44900,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 46900,
+      "converted": 46900,
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同QA65S90FAEXZW公開價NT$44,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-26 PChome 同QA65S90FAEXZW公開價NT$46,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADEW1900K4WRT/000001_1782056882.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADEW-A900IUE7F",

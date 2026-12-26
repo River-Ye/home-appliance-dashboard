@@ -2865,11 +2865,11 @@
   "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjczODIvcHJvZHVjdHMvNjY5MjYyMjUvMTc3NzI2NzkzNF85MzZjZTA4ZjJjMDJkMjEwNjkzOC5qcGVnIl0sWyJwIiwidGh1bWIiLCIyNDB4MjQwIl1d.jpeg?sha=688491b13cb5f87d",
   "price": {
     "currency": "TWD",
-    "amount": 4884,
-    "converted": 4884,
+    "amount": 5550,
+    "converted": 5550,
     "basis": "retailer_current",
-    "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-14 Pinkoi 俊欣行 Sambonet Titan Pro Green 28cm 單柄平底鍋，原價 5,550 元，品牌 88 折至 12 月 25 日，折後單件 4,884 元。"
+    "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+    "note": "Pinkoi 俊欣行 Titan Pro Green 28 cm 單柄平底鍋，品牌 88 折活動結束，單件恢復 NT$5,550。未扣個人優惠。"
   },
   "channel": "tw",
   "buyLabel": "Pinkoi俊欣行Sambonet台灣獨家代理",

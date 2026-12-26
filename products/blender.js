@@ -405,7 +405,7 @@
       "currency": "USD",
       "amount": 99.99,
       "converted": 3303,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Ninja BN701 同規格原購買頁公開價 USD 99.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -449,7 +449,7 @@
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-25 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-26 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -1219,16 +1219,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 17900,
+      "amount": 16921,
       "currency": "TWD",
-      "converted": 17900,
-      "sourceUrl": "https://www.momoshop.com.tw/TP/TP0002925/goodsDetail/TP00029250000703",
-      "sourceTitle": "Blendtec Total Blender 同版本公開價",
-      "evidenceSnippet": "2026-10-24原頁同型號同版本可信新品公開價NT$17900低於原史低NT$21800；匿名瀏覽器同頁促銷17,900、Total Blender台灣公司貨、2年保固、庫存低於3、數量1–3及啟用直接購買/加車；未扣另列跨店折最高110或券。",
-      "sourceKind": "retailer_page",
+      "converted": 16921,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAYBB-A900K3CZM",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Blendtec Total Blender",
+      "evidenceSnippet": "PChome DMAYBB-A900K3CZM 的 Blendtec Total Blender，Lowcast 共記錄 87 天，2026-12-22 的公開價為期間最低 NT$16,921。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-10-24",
-      "note": "同型號同版本新品公開價；不含會員個人化、信用卡、點數、福利、展示、拆封、二手或整新品。頁面預計2026-10-27出貨；現價隨庫存變動，未實際下單。"
+      "checkedAt": "2026-12-26",
+      "note": "限三匹馬力台灣公司貨，不計 Designer 系列或單售攪拌杯。僅採追蹤期間公開價，未扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2513,17 +2513,17 @@
     "recommendation": "無線隨行與小份量冷飲的補充選擇；需要大容量或長時間攪打者，可比較Ninja BN701、TB401TW等台式機。若要加熱料理，另選支援加熱的款式。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3490,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-29",
-      "note": "人工核對完整象牙白SKU BC251TWIV1官網3590元，並查BC251TWIV1／BC251TW在FindPrice及飛比的價格線索；FindPrice僅基礎TW型號當前索引，飛比直連失敗，完整SKU兩站搜尋無歷史存證。PChome3410元為基礎型號多色頁且API Qty0，不證本選定SKU可購或歷史低點；不以本次現價、海外型號、個人券、點數或回饋製造史低。"
+      "converted": 3490,
+      "sourceUrl": "https://sharkninja.tw/products/blast-max-bc251?variant=44277704523818",
+      "sourceTitle": "SharkNinja 台灣官網｜Ninja BC251TWIV1",
+      "evidenceSnippet": "2026-12-14 查核 SharkNinja 台灣官網 商品 BC251TWIV1（Ninja BC251TWIV1），同款新品公開單件價 NT$3,490，當時可下單。同日公開紀錄見查核來源。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限象牙白 650 ml，未用多色賣場的起價或電子報優惠。採本站歷次查核中可驗證的低點，未另扣個人券、點數與信用卡回饋。原通路頁會隨活動變價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -1396,17 +1396,17 @@
     "category": "knife",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3453,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Wusthof Gourmet 三件組: Yahoo拍賣 - Formosa巧匠工坊 台南刀 (2955個評價) G德國 三叉牌 Wusthof Gourmet 主廚刀 萬用刀 蔬果刀 三件組 德國製 台南市 非採用通路或含排除條件；BigGo DEAGY2-A900G9EBC: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DEAGY2-A900G9EBC/product?p=1；BigGo Wusthof Gourmet 三件組: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/Wusthof%20Gourmet%20%E4%B8%89%E4%BB%B6%E7%B5%84/product?p=1。"
+      "converted": 3453,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAGY2-A900G9EBC",
+      "sourceTitle": "PChome｜Wusthof Gourmet 三件組",
+      "evidenceSnippet": "2026-11-12 查核 PChome 商品 DEAGY2-A900G9EBC（Wusthof Gourmet 三件組），同款新品公開單件價 NT$3,453，當時庫存 2 件。同日公開紀錄見查核來源。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限 17 公分三德刀、鋸齒刀與水果刀三件組，不計單把刀報價。採本站歷次查核中可驗證的低點，未另扣個人券、點數與信用卡回饋。原通路頁會隨活動變價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -1,6 +1,6 @@
 # 家電推薦比較工作台
 
-純前端靜態頁面，整理 2026-12-25 查核的家電推薦清單，並保留好市多可購買候選，涵蓋價格、歷史最低價、負評／災情、入手時機、規格、優缺點、通路連結與海外價格 TWD 換算。
+純前端靜態頁面，整理 2026-12-26 查核的家電推薦清單，並保留好市多可購買候選，涵蓋價格、歷史最低價、負評／災情、入手時機、規格、優缺點、通路連結與海外價格 TWD 換算。
 
 > 本專案由 AI 協助研究、整理資料並製作網頁；內容僅供採購比較參考，購買前請再以通路與品牌官方資訊為準。
 
@@ -12,25 +12,25 @@
 
 ## 內容
 
-- 共 37 類商品，每種商品至少 20 個，共 1350 筆。
-- 另由現有分類與商品資料產生 37 個可獨立索引的 `/categories/<id>/` 選購指南頁；每頁的初始 HTML 均含前 5 名詳細推薦與該類全部型號索引，不為 1350 筆商品建立重複、薄內容的獨立頁面。
+- 共 37 類商品，每種商品至少 20 個，共 1355 筆。
+- 另由現有分類與商品資料產生 37 個可獨立索引的 `/categories/<id>/` 選購指南頁；每頁的初始 HTML 均含前 5 名詳細推薦與該類全部型號索引，不為 1355 筆商品建立重複、薄內容的獨立頁面。
 - 床包 30 款、棉被 32 款、枕頭 33 款；CP 值／均衡／旗艦分別為床包 6／12／12、棉被6／12／14、枕頭6／12／15，位於獨立「臥室寢具」群組，各一款台灣 Top Pick。床包涵蓋單件與床包加枕套組，棉被涵蓋五種主要填充，枕頭只收成人睡眠枕；同系列最多三個官方獨立尺寸或高度／軟硬度 SKU，顏色、花色、件數與贈品不增加款數。
 - 滑鼠 47 款、鍵盤 37 款、滑鼠墊 33 款。新增台灣版 Logitech G304 X LIGHTSPEED 黑色 910-007884，與原版 G304 及 G304 X SUPERLIGHT 分列。CP 值／均衡／旗艦分別為 6／17／24、6／14／17、6／12／15，辦公與電競並重，各一款台灣 Top Pick。完整成品優先台灣可信新品通路；鍵盤不同軸體、滑鼠墊不同平面尺寸可依官方型號／SKU 分列，同款最多三版，純顏色、語言、背光或套裝不增加款數。2026-09-01 01:56 的周邊增量批次以原 943 款為固定 baseline，只新增 90 款。
 - 新增 ZOWIE FK1-DW 大型低背 55g 無線滑鼠，與 ZA12-DW 高背握型分列比較；台灣官方尺寸、保固與單品促銷已核對，個別尾殼裝配與手感回報未達集中問題門檻。
 - 周邊品牌涵蓋 Logitech、Razer、Sony；鍵盤另含 Keychron、HyperX、Ducky、SteelSeries、ASUS、MSI、Corsair、NuPhy、Wooting，滑鼠墊另含 ASUS、ELECOM、KINYO、HP、IKEA、darkFlash、ZOWIE、SteelSeries。品牌篩選依各分類實際收錄顯示，不表示每個品牌都有三類商品。
 - 螢幕燈精選 20 款桌機掛燈，台灣通路優先、可信海外通路補充；排除一般檯燈、筆電燈、單純氣氛燈與配件，不以顏色或套組重複湊數。該次螢幕燈擴充僅新增 20 款，原 923 款沿用固定基準版本；後續全量維護另依最新摘要記錄。
 - 懸臂支架共 27 款；新增 COFO Eda 黑色上下雙臂，核對 17–40 吋、2.5–14kg、VESA／桌板限制與台灣送達起一年保固。官店仍含預購與已過期的出貨日期，實際交期須先確認，不列現貨或 Top Pick。
-- 掃拖機器人共 58 款。Dreame X60 Ultra Extreme 與 Aqua 10 Roller 均採水箱版報價，另含 ECOVACS DEEBOT T90S PRO，列明台灣通路的電力與售後資訊。另收錄 Xiaomi H50 標準版 OV43GL 與 MOVA E50 Pro Ultra R6710T，分別補充入門全能基站與中階雙旋拖布，台灣電力與保固已核對，個別海外與本地故障回報均未達集中問題門檻；兩款不列 Top Pick。新增 MOVA Z70 Ultra Roller Complete 台灣 R5765U，核對 110V／50–60Hz、兩年保固與現售價格，明示組合台階越障及海外個別回報限制。保留既有 S70 與其他型號；E20 依先前官方停止生產公告移除。
+- 掃拖機器人共 58 款。Dreame X60 Ultra Extreme 與 Aqua 10 Roller 均比較水箱版。Aqua 10 Roller 原商品頁轉到首頁，現貨與售價待確認。另含 ECOVACS DEEBOT T90S PRO，列明台灣通路的電力與售後資訊。另收錄 Xiaomi H50 標準版 OV43GL 與 MOVA E50 Pro Ultra R6710T，分別補充入門全能基站與中階雙旋拖布，台灣電力與保固已核對，個別海外與本地故障回報均未達集中問題門檻；兩款不列 Top Pick。新增 MOVA Z70 Ultra Roller Complete 台灣 R5765U，核對 110V／50–60Hz、兩年保固與現售價格，明示組合台階越障及海外個別回報限制。保留既有 S70 與其他型號；E20 依先前官方停止生產公告移除。
 - 洗衣機共 28 款，15 公斤機型包含 Panasonic NA-V150TT 晨霧米直立式及 NA-V150SW 前開溫水單洗款。
 - 洗碗機共 40 款；新增 Bosch SMI6ECS00X 14人份半嵌式自動開門款，台灣110V／60Hz、36kg、含標準安裝但門板施工另計；保留 Bosch SMS8ZCI02X 14人份獨立式沸石款，台灣110V／60Hz、51.7kg，原廠派裝但所選通路基本安裝含價範圍待確認。新增 Haier W32／HDWE16-58GY3TW，明列去檯面後 76.5cm 機高、最低 76.8cm 開孔、220V／60Hz 與另計安裝費；淨重查不到，搬運前需確認。
 - 本輪補齊 Dreame X60 Track 的台灣官方現售、主機 RLR82DE／基站 RCZE0204 與 110V／50–60Hz 手冊證據，保留 Aqua 10 Pro Track 比較；分件淨重、上市日及可靠史低仍查不到，未列 Top Pick。
 - 新增 HITACHI RV-X20DPA，配備 4L 自動集塵座，但拖布仍需手洗；玉明電器標示全機保固一年，購買前須先聯絡確認價格與供貨。
-- 空氣清淨機共 37 款。LG WallFit AS601LSG0 與 AS101LSG0 分列單風扇與雙風扇版。SHARP FP-S70T-W 採台灣原廠建議售價，尚未確認指定通路現貨。另含 Dyson HushJet BP10 和 MP01 台灣單機版。另含 Philips AC2220/80 與 Panasonic F-P75MH，分別提供睡眠模式與寵物模式的選擇。
-- 除濕機共 51 款。奇美 RH-06G0RM 與 RH-12G5UM 額定除濕量分別為每日 6 與 12 L。奇美 RH-18F5WM 通路標稱 18 L，原廠額定除濕量為每日 17.5 L。另含 Mitsubishi Electric MJ-EV220KX-TW 22.5L，四重防護濾網款的建議清淨面積為 1.1 坪，與同容量的 HEPA 款 MJ-EHV220KX-TW 分列。另含 HITACHI RD-340VJ（17L）、RD-460VJ（23L）與 Honeywell HN16LN（23L）。日立高效型和具清淨功能的 VC 系列分列。HN16LN 的壓縮機保固年限依通路與總代理分別標示。另含 Mitsubishi Electric 28L 的 MJ-EHV280KX-TW 與 MJ-EV280KX-TW，兩款濾網與空氣清淨能力不同。另含 HITACHI RD-220HC 11L 與新增的真變頻 RD-260VJ 13L、RD-300VJ 15L。另收錄 3M FD-Y180L Plus 18L，列明通路保固差異及官方能源因數的圖文落差。另收錄 3M FD-Y200L Plus，保留同容量的 FD-Y200L，能源因數分別為 3.03 和 2.67 L/kWh。另收錄 SHARP DW-UX22FT-W 乾淨方 MAX 22L，除濕最大 28 坪，清淨參考面積為 28 平方公尺。另含 Panasonic F-YV20QBH 10L、Whirlpool WDEE123HTW 與 WDEV280STW 28L。WDEE123HTW 分列除濕與清淨適用範圍，並保留噪音及到貨外觀評價限制；WDEV280STW 提供雙變頻大容量選項。
+- 空氣清淨機共 39 款。新增 SHARP FU-S42T-L 與 Panasonic F-P90MH，原廠標示的適用坪數分別約為 9 坪及 11 至 22 坪。LG WallFit AS601LSG0 與 AS101LSG0 分列單風扇與雙風扇版。SHARP FP-S70T-W 採台灣原廠建議售價，尚未確認指定通路現貨。另含 Dyson HushJet BP10 和 MP01 台灣單機版。另含 Philips AC2220/80 與 Panasonic F-P75MH，分別提供睡眠模式與寵物模式的選擇。
+- 除濕機共 52 款。新增 SHARP DW-UW19HT-W，原廠額定除濕量為每日 19 L。奇美 RH-06G0RM 與 RH-12G5UM 額定除濕量分別為每日 6 與 12 L。奇美 RH-18F5WM 通路標稱 18 L，原廠額定除濕量為每日 17.5 L。另含 Mitsubishi Electric MJ-EV220KX-TW 22.5L，四重防護濾網款的建議清淨面積為 1.1 坪，與同容量的 HEPA 款 MJ-EHV220KX-TW 分列。另含 HITACHI RD-340VJ（17L）、RD-460VJ（23L）與 Honeywell HN16LN（23L）。日立高效型和具清淨功能的 VC 系列分列。HN16LN 的壓縮機保固年限依通路與總代理分別標示。另含 Mitsubishi Electric 28L 的 MJ-EHV280KX-TW 與 MJ-EV280KX-TW，兩款濾網與空氣清淨能力不同。另含 HITACHI RD-220HC 11L 與新增的真變頻 RD-260VJ 13L、RD-300VJ 15L。另收錄 3M FD-Y180L Plus 18L，列明通路保固差異及官方能源因數的圖文落差。另收錄 3M FD-Y200L Plus，保留同容量的 FD-Y200L，能源因數分別為 3.03 和 2.67 L/kWh。另收錄 SHARP DW-UX22FT-W 乾淨方 MAX 22L，除濕最大 28 坪，清淨參考面積為 28 平方公尺。另含 Panasonic F-YV20QBH 10L、Whirlpool WDEE123HTW 與 WDEV280STW 28L。WDEE123HTW 分列除濕與清淨適用範圍，並保留噪音及到貨外觀評價限制；WDEV280STW 提供雙變頻大容量選項。
 - 電腦螢幕共 79 款。新增 LG 45GX950A-B，可在 5K2K 165Hz 與 WFHD 330Hz 之間切換。另收錄 ASUS ROG Swift OLED PG32UCDM3（31.5 吋、4K 240Hz），列出海外新機到貨受損的原始回報。另收錄 PG32UCWM，支援 4K 240Hz 和 FHD 480Hz 雙模式。另含 ASUS ROG Strix OLED XG32UQDS（4K、180 Hz）與  Sony INZONE M10S II（SDM-27Q102）。既有 Dell U3226Q 31.5 吋 4K／120Hz QD-OLED 專業校色款，核對台灣官方價、3年OLED烙印保固、100–240V／50–60Hz與不含底座6.43kg；既有款保留比較。另新增 COUGAR E-ODYSSEY 升降桌與 Philips DDL902-MFVP-11HWS 電子鎖；電子鎖已核對現貨供應，並保留安裝預約、供電與門厚套件限制。
 - 烘衣機共 29 款；新增 Panasonic NH-V150SP 15kg獨立熱泵款，台灣110V／60Hz、64kg、含基本安裝與同賣場一年保固；原廠要求15A專用接地插座、漏電斷路器與排水，原24款保留。
 - 洗烘衣機共 39 款，含 Toshiba TWD-T33B135UWTA(WS) 12.5/8kg。另有 Electrolux EWW1143R7WC 11/7kg，110V／60Hz、原廠全機兩年保固，所選 PChome 頁面基本安裝含價範圍待確認。新增 Panasonic NA-LX128EL 左開 12/6kg 日本製熱泵款，核對 110V／60Hz、80kg 與含基本安裝的台灣新品價格，保留既有型號。
-- 無線路由器共 61 款。依 [Linksys 官方停產表](https://www.linksys.com/pages/linksys-product-end-of-life) 移除 MX5502-AH 和 MX6201-AH。新增香港版 Velop Micro 7 LN1601-AH 單入，僅供海外比價。另含 TP-Link Archer BE225 與 Archer GE230，兩款皆支援 EasyMesh，GE230 另有 2.5 Gbps LAN 埠。旅行路由器包含 ASUS RT-BE58 Go 與 TP-Link TL-WR3602BE。既有 ASUS ROG Rapture GT-BN98 四頻 Wi-Fi 8 草案款，台灣上市日為 2026-11-03，保固三年。明示 AiMesh、雙 10G、草案相容性及單一作者韌體問題線索，不列為 Top Pick；保留 D-Link M95、R95、M36 與其他合格舊款。
+- 無線路由器共 63 款。ASUS 4G-BE58 與 TP-Link Deco BE65-5G 均為 Wi-Fi 7 單機，分別支援 4G 和 5G 行動網路，售價不含電信資費。依 [Linksys 官方停產表](https://www.linksys.com/pages/linksys-product-end-of-life) 移除 MX5502-AH 和 MX6201-AH。新增香港版 Velop Micro 7 LN1601-AH 單入，僅供海外比價。另含 TP-Link Archer BE225 與 Archer GE230，兩款皆支援 EasyMesh，GE230 另有 2.5 Gbps LAN 埠。旅行路由器包含 ASUS RT-BE58 Go 與 TP-Link TL-WR3602BE。既有 ASUS ROG Rapture GT-BN98 四頻 Wi-Fi 8 草案款，台灣上市日為 2026-11-03，保固三年。明示 AiMesh、雙 10G、草案相容性及單一作者韌體問題線索，不列為 Top Pick；保留 D-Link M95、R95、M36 與其他合格舊款。
 - 電視共 49 款；TCL 65C7L 65 吋 SQD-Mini LED 的官網與台灣說明書分別列整機淨重 19.9 與 21.1 公斤，上市日尚未確認。新增 TCL 75X11L 75 吋 SQD-Mini LED，核對台灣供電、含／不含底座尺寸、40.5kg 整機淨重與三年保固，既有型號保留比較。
 - Soundbar 共 39 款，含 Sony HT-B500 3.1 聲道雙件組。Sonos Beam Ultra 美國黑色版核對 2026-09-29 發售、7.1.2 聲道、100–240V／50–60Hz 與本體尺寸／淨重，只作海外參考並揭露跨境費用、台灣保固及個別問題回報。保留 Philips TAB8750/96 與其他既有型號。
 - 冰箱共 55 款。新增日立 HRTN8601DF1 星璨銀 570L 雙門右開款，寬 85.5 公分，左右各需預留 5 公分。另收錄 SHARP SJ-PX43-SS 430L 雙門款，核對台灣110V／60Hz、70×72.6×168cm、64kg與含基本運送／定位／回收的公開價，保留既有253L與575L款。含 Panasonic 550L NR-F553WX-W1、520L NR-F523HX-H1，以及既有的 19 款 Panasonic 秋季通路型號與 HITACHI HRBN5366DF1 330L 下冷凍窄身款。HITACHI HRTN5275MF1 260L 與 HRTN5255MF1 240L 窄身雙門款並列比較；240L 款台灣官方手冊明示 110V／60Hz、寬 56 × 深 63.5 × 高 158 cm。上市日與淨重尚未確認，手冊僅列總重量。HRBN5366DF1 的 NT$27,400 仍為原廠右開建議售價，現貨交期與實際成交價待確認。
@@ -55,10 +55,10 @@
 - 針對桌機與手機操作最佳化，包含群組化分類列、sticky 分類列、手機快速操作列、收合式商品細節與重設篩選。
 - 21 類尺寸與 13 類新增重量規格／證據對齊，含螢幕燈、三類鍵鼠周邊與三類寢具；既有家電及寢具使用 cm／kg，周邊使用 mm／g 並保留來源明示軸序。滑鼠墊厚度、床包可包覆高度、棉被填充重量另列；無法確認時明示「查不到」，不使用包裝、毛重或猜測缺漏資料。
 <!-- catalog-maintenance-summary:start -->
-- 2026-12-25 08:07（台灣時間）完成 1350 筆商品、37 類價格與來源全量查核；558 筆 PChome SKU API 已完成（339 筆 exact model、125 筆人工 SKU 綁定可寫入，13 筆型號未自動確認），更新 77 筆公開價格（54 筆下修、23 筆上修），25 筆缺貨／預購保留狀態提醒。
-- 本次增量新增 dh-chimei-rh-06g0rm、dh-chimei-rh-12g5um、purifier-lg-as101lsg0、purifier-lg-as601lsg0、purifier-sharp-fp-s70t-w、robot-dreame-aqua-10-roller、robot-dreame-x60-ultra-extreme、vacuum-dreame-v50-pro；本次增量沒有移除停產產品。已逐類覆核取得的新品來源；尚未確認的逐型號後繼對照與來源限制詳見 categoryScan，所有分類至少 20 筆；停產只採品牌官方明確證據，缺貨、反爬或單次連線錯誤不作為刪除依據。
-- 圖片查核覆蓋 1350 筆；1086 筆來源可由 exact model 或人工 SKU 綁定確認，264 筆來源例外與 0 筆圖片例外保留原資料。史低為 892 筆 `found`、458 筆 `not_found`，本輪首次查得 17 筆、下修 11 筆、其他更新 7 筆；635 筆來源可重現，其餘保留原逐筆證據且未臆測失效。
-- ExchangeRate-API 最新批次為 2026-12-25 00:02 UTC，USD/TWD 33.032038；40 筆外幣商品已重算。完整摘要與例外保存在 `catalog_maintenance_latest.json`。
+- 2026-12-26 08:05（台灣時間）完成 1355 筆商品、37 類價格與來源全量查核；560 筆 PChome SKU API 已完成（344 筆 exact model、128 筆人工 SKU 綁定可寫入，10 筆型號未自動確認），更新 24 筆公開價格（14 筆下修、10 筆上修），25 筆缺貨／預購保留狀態提醒。
+- 本次增量新增 dehumidifier-sharp-dw-uw19ht-w、purifier-panasonic-f-p90mh、purifier-sharp-fu-s42t-l、wifi-asus-4g-be58、wifi-tplink-deco-be65-5g；本次增量沒有移除停產產品。已逐類覆核取得的新品來源；尚未確認的逐型號後繼對照與來源限制詳見 categoryScan，所有分類至少 20 筆；停產只採品牌官方明確證據，缺貨、反爬或單次連線錯誤不作為刪除依據。
+- 圖片查核覆蓋 1355 筆；1112 筆來源可由 exact model 或人工 SKU 綁定確認，243 筆來源例外與 0 筆圖片例外保留原資料。史低為 913 筆 `found`、442 筆 `not_found`，本輪首次查得 16 筆、下修 5 筆、其他更新 6 筆；653 筆來源可重現，其餘保留原逐筆證據且未臆測失效。
+- ExchangeRate-API 最新批次為 2026-12-26 00:02 UTC，USD/TWD 33.031364；40 筆外幣商品已重算。完整摘要與例外保存在 `catalog_maintenance_latest.json`。
 <!-- catalog-maintenance-summary:end -->
 
 2026-10-24 已重查 37 類官方新品入口與 333 格日系品牌邊界，但既有型號與後繼型號的逐筆對應尚未全部完成。各類 `successorReview` 保留實際查到的對應與來源限制；無法存取或確認的部分不視為「沒有後繼款」，既有上市、尺寸與負評證據也保留原查核日期。
@@ -76,7 +76,7 @@
 ## GEO / AI 搜尋維護
 
 - `tools/category-guides.js` 是 37 類導讀、選購重點與 FAQ 的人工維護來源；商品事實仍以 `assets/js/config.js` 與 `products/*.js` 為準。
-- 首頁可直接跳至分類指南，查看各類的三項選購重點。停用 JavaScript 仍可閱讀全部 1350 款的品牌、型號、名稱、重點規格、參考價、上市日期與摘要。各分類會標出綜合推薦款與適用對象，前五名詳卡若有已查得的歷史低價，會附上來源連結。
+- 首頁可直接跳至分類指南，查看各類的三項選購重點。停用 JavaScript 仍可閱讀全部 1355 款的品牌、型號、名稱、重點規格、參考價、上市日期與摘要。各分類會標出綜合推薦款與適用對象，前五名詳卡若有已查得的歷史低價，會附上來源連結。
 - 站名、首頁 title、description、H1 與 AI 揭露契約集中在 `tools/geo-config.js`，供首頁檢查、JSON-LD、分類產生器與 `llms.txt` 共用。
 - 首頁初始 HTML 提供各類綜合推薦與型號連結。啟用 JavaScript 後可在工作台直接跳至商品。推薦內容與互動卡片共用商品資料及範本。
 - 分類的 Sitemap `lastmod` 和 JSON-LD `dateModified` 以本批資料日為準。產生器會比對 `catalog_maintenance_latest.json` 的固定 `baselineRef`，只變動全站資料日期或快取版本時沿用該分類原日期。請在含基準 commit 的 Git 工作區產生和驗證。
@@ -96,9 +96,9 @@ npm run check
 
 - `npm run check:syntax`：檢查公開 JS 與維護工具語法。
 - `npm run check:logic`：檢查排序、篩選、URL 狀態、史低／負評文案、問題摘要搜尋、來源 URL 安全、HTML escape 與商品 loader 純邏輯。
-- `npm run check:data`：檢查 37 類、1350 筆、必要欄位、日期格式、21 類尺寸與 13 類新增重量規格／證據對齊、鍵鼠與寢具逐分類精確款數及預算配額、同款最多三版、型態與版本重複、螢幕燈 20 款、網路交換器 20 款、冷氣 30 組、熱水器 48 台、333 格日系品牌矩陣、價格／安裝 enum、歷史最低價與負評 research 對齊、人工覆核完成清單、逐位反映者、6 人／2 平台門檻、每類至少 20 筆、重複型號與重複購買 URL。
+- `npm run check:data`：檢查 37 類、1355 筆、必要欄位、日期格式、21 類尺寸與 13 類新增重量規格／證據對齊、鍵鼠與寢具逐分類精確款數及預算配額、同款最多三版、型態與版本重複、螢幕燈 20 款、網路交換器 20 款、冷氣 30 組、熱水器 48 台、333 格日系品牌矩陣、價格／安裝 enum、歷史最低價與負評 research 對齊、人工覆核完成清單、逐位反映者、6 人／2 平台門檻、每類至少 20 筆、重複型號與重複購買 URL。
 - `npm run check:docs`：檢查 README、AGENTS、index/config 的商品數、分類數、日期與 cache version 沒有漂移。
-- `npm run check:geo`：檢查 37 個分類頁、1350 款靜態型號索引、metadata、結構化資料、內部連結、sitemap、llms、證據檔、Pages artifact、38 個 canonical IndexNow URL contract 與所有產生結果沒有漂移。
+- `npm run check:geo`：檢查 37 個分類頁、1355 款靜態型號索引、metadata、結構化資料、內部連結、sitemap、llms、證據檔、Pages artifact、38 個 canonical IndexNow URL contract 與所有產生結果沒有漂移。
 - `npm run check:ui`：用 Playwright 驗證桌機/手機搜尋、篩選、排序、lazy loading、比較清單、負評警示與推薦卡高亮。
 - `npm run check:quality`：用 Lighthouse 驗證首頁與代表分類頁；Performance、LCP、CLS、Accessibility 與 SEO 採瀏覽器行動 throttling，TBT 採 Lantern 標準化模擬以排除 CI runner 硬體差異，門檻仍為 200ms。
 - `npm run audit:pchome-prices`：唯讀重查所有 PChome SKU；有正值 `Price.Low` 時優先採折扣價，否則採 `Price.P`。人工確認輸出後才可加 `-- --write --date=YYYY-MM-DD` 寫回。

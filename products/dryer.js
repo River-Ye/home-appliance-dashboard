@@ -960,22 +960,22 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/D9F56C9991-SP-21442967.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 28490,
-      "converted": 28490,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "amount": 28000,
+      "converted": 28000,
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "note": "全國電子 NH-VS100HP-B 銀河藍 10 kg 乾衣機單機 NT$28,000，不含洗衣機。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900HH7L6",
+    "buyLabel": "全國電子",
+    "buyUrl": "https://www.elifemall.com.tw/product/2149292",
     "specs": [
-      "烘衣機：Panasonic 國際牌 10kg淨護完美乾衣機NH-VS100HP-B 銀河藍，含拆箱定位",
+      "烘衣機：Panasonic 國際牌 10 kg 淨護完美熱泵乾衣機 NH-VS100HP-B 銀河藍",
       "容量：10kg",
       "尺寸：寬 59.6 x 深 66.7 x 高 84.5 cm",
-      "乾衣方式：依商品頁標示",
-      "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
-      "PChome 銀河藍 NH-VS100HP-B，含拆箱定位，疊放施工另洽。"
+      "乾衣方式：熱泵除濕式",
+      "請確認排水、電源與散熱空間，疊放前須核對洗衣機與疊架的相容性。",
+      "全國電子列宅配到府，拆箱定位與疊放施工費用須另確認。"
     ],
     "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
     "pros": [
@@ -1003,16 +1003,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 28111,
+      "amount": 28000,
       "currency": "TWD",
-      "converted": 28111,
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-10%E5%85%AC%E6%96%A4%E6%B7%A8%E8%AD%B7%E5%AE%8C%E7%BE%8E%E7%86%B1%E6%B3%B5%E5%BC%8F%E4%B9%BE%E8%A1%A3%E6%A9%9F-NH-VS100HP-B-11072253.html",
-      "sourceTitle": "Yahoo 購物中心 Panasonic NH-VS100HP-B 單機新品公開活動價",
-      "evidenceSnippet": "Yahoo 自營 11072253 完整標示台灣銀河藍 NH-VS100HP-B 單機，公開任選 1 件 NT$28,111 至 2026-12-31 23:59:59。商品原頁同時顯示 InStock、可加入購物車與免運。",
+      "converted": 28000,
+      "sourceUrl": "https://www.elifemall.com.tw/product/2149292",
+      "sourceTitle": "Panasonic NH-VS100HP 原商品頁",
+      "evidenceSnippet": "2026-12-26 原商品主標題：Panasonic淨護完美10KG熱泵除濕式乾衣機 NH-VS100HP-B｜全國電子｜最安心的配送、安裝、服務；全國電子 NH-VS100HP-B 銀河藍 10 kg 乾衣機單機 NT$28,000，不含洗衣機。原商品區售價、庫存及購買選項一致。 低於原有同款紀錄。",
       "sourceKind": "retailer_page",
-      "confidence": "high",
-      "checkedAt": "2026-11-13",
-      "note": "同型單機新品公開售價。此 Yahoo 刊登由廠商聯繫配送，安裝與拆箱定位範圍未標示，現有 PChome 現價與贈拆箱定位可保留。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1053,8 +1053,8 @@
       ]
     },
     "installation": {
-      "status": "included_basic",
-      "note": "PChome 原頁標示贈拆箱定位；台灣本島宅配，疊放安裝不適用此單機賣場，特殊搬運或額外施工先確認。"
+      "status": "not_stated",
+      "note": "商品頁列宅配到府，未明示含拆箱定位或疊放施工。樓層搬運、疊架及安裝費請先向全國電子確認。"
     }
   },
   {

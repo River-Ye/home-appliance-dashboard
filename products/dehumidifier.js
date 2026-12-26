@@ -5421,6 +5421,129 @@
       }
     ]
   }
+},
+{
+  "id": "dehumidifier-sharp-dw-uw19ht-w",
+  "category": "dehumidifier",
+  "brand": "SHARP",
+  "model": "DW-UW19HT-W",
+  "name": "乾淨方 PRO 19 公升雙氣流變頻除濕機（雪霧白）",
+  "rank": 53,
+  "budget": "premium",
+  "score": 85,
+  "specs": [
+    "額定除濕量：19 L／日（27°C、相對濕度 60%）",
+    "變頻壓縮機及變頻風扇，額定功率 259 W，能效 1 級",
+    "能源因數 3.05 L/kWh，弱風運轉聲 35 dB",
+    "5.8 L 水箱，可接側面排水管；40% 至 70% 每 5% 可調",
+    "雙層導風板，支援上吹、廣角及下烘，具 12 小時自動關機功能",
+    "尺寸：寬 37.4 × 高 69.3 × 深 31.5 cm，重 18 kg"
+  ],
+  "description": "與同系列 25 公升機型的機身尺寸相同，額定日除濕量少 6 公升。導風板可朝上吹乾衣物，也可朝下處理潮濕地面。",
+  "pros": [
+    "水箱附提把，另有側面排水口",
+    "萬向輪方便在不同房間移動"
+  ],
+  "cons": [
+    "機身 18 公斤，跨樓層搬運費力",
+    "弱風的噪音值無法代表高風量乾衣時的音量"
+  ],
+  "bestFor": "常在同一樓層移動除濕機，並有室內晾衣需求的家庭。",
+  "recommendation": "把機器放在晾衣架下方前，先量好衣物下緣距離。若每天長時間運轉，應先確認自動關機設定及排水位置。",
+  "tags": [
+    "19 公升",
+    "雙變頻",
+    "連續排水",
+    "衣物乾燥"
+  ],
+  "voltage": "台灣版 AC 110V／60Hz。",
+  "warranty": "台灣夏普本體 3 年、壓縮機 5 年。此型號列入登錄延長壓縮機保固至 10 年名單，資格與期限依原廠規定。",
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "插電使用，連續排水需自行安排排水位置及管線。通路未列到府施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 18900,
+    "converted": 18900,
+    "basis": "retailer_current",
+    "confidence": "2026-12-26 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 19 公升雪霧白單機價，未扣登記贈品與節能補助。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ08A900K0ER8/000001_1778728951.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900K0ER8",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 17900,
+    "currency": "TWD",
+    "converted": 17900,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ08-A900K0ER8",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome SHARP DW-UW19HT-W（DMBQ08-A900K0ER8）",
+    "evidenceSnippet": "PChome DMBQ08-A900K0ER8 同款 DW-UW19HT-W 於 2026 年的記錄顯示 12/1～12/12 $17,900。11 月 1 至 11 日同額，12 月 13 日回到 NT$18,900。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-26",
+    "note": "僅採同一新品賣場的公開價格走勢，未另扣會員、點數、刷卡或贈品價值。已核對目前庫存，無法另證歷史低點當日的庫存。未涵蓋所有通路及上市以來的完整期間。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-26",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"DW-UW19HT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22DW-UW19HT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"DW-UW19HT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22DW-UW19HT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"DW-UW19HT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22DW-UW19HT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"DW-UW19HT-W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22DW-UW19HT-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"DW-UW19HT-W\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DW-UW19HT-W%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"DW-UW19HT-W\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DW-UW19HT-W%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"DW-UW19HT-W\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DW-UW19HT-W%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"DW-UW19HT-W\" ",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DW-UW19HT-W%22%20"
+      }
+    ]
+  }
 }
 ]);
 })();

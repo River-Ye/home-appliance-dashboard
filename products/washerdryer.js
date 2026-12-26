@@ -333,11 +333,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/16E678AC30-SP-17622644.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 11111,
-      "converted": 11111,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 12490,
+      "converted": 12490,
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同WEHC10BBS公開價NT$11,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-25T10:00:59+08:00。"
+      "note": "2026-12-26 PChome 同WEHC10BBS公開價NT$12,490，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",

@@ -1119,11 +1119,11 @@
     "name": "LX Pro 桌上型單螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 4412,
-      "converted": 4412,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 4750,
+      "converted": 4750,
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同LX Pro公開價NT$4,412，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-25T10:00:59+08:00。"
+      "note": "2026-12-26 PChome 同LX Pro公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCAGUSA900K7CD8/000001_1789035732.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGUS-A900K7CD8",
@@ -1422,11 +1422,11 @@
     "name": "17-32 吋 2-9KG 人體工學螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 712,
-      "converted": 712,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 849,
+      "converted": 849,
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 Yahoo購物中心同D5S公開價NT$712，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-26 Yahoo購物中心同D5S公開價NT$849，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGQ5A900JUC1W/000001_1774344481.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%A8%82%E6%AD%8CLoctek-%E4%BA%BA%E9%AB%94%E5%B7%A5%E5%AD%B8-%E8%9E%A2%E5%B9%95%E6%94%AF%E6%9E%B6D5S-12033991.html",
@@ -1452,7 +1452,7 @@
     "recommendation": "低價一般款：只推薦給標準螢幕，寬螢幕用戶請至少看 15kg 或 20kg 以上。",
     "score": 76,
     "voltage": "無需用電；台灣通路",
-    "warranty": "依 PChome/供應商頁面；安裝前確認桌板厚度與 VESA 規格",
+    "warranty": "保固依 Yahoo 自營賣場與台灣供應商條款，安裝前請核對桌板厚度與 VESA 規格。",
     "tags": [
       "懸臂支架",
       "32吋",
@@ -2160,14 +2160,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11907,
+      "converted": 11913,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-25 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-26 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

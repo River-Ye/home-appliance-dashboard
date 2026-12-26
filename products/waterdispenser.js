@@ -698,17 +698,17 @@
     "category": "waterdispenser",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 14499,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ SAKURA P0261 600G: 家樂福線上購物網 【麗水生活】櫻花 Sakura RO膜濾心(600G) F0162 F0186 兩年份/五年份濾芯 (適用P0235 P0261 P0531 專用濾芯) 型號/規格不相符；LBJ SAKURA P0261 600G: 蝦皮商城 - 天溢淨水館TENFULL｜3M｜BRITA｜宮黛｜櫻花Sakura｜海爾 【SAKURA櫻花】淨水器RO膜濾心(600G)F0186【原F0182｜適用P0235｜P0531｜P0261】 型號/規格不相符；LBJ SAKURA P0261 600G: Momo富邦購物 【SAKURA 櫻花】F0186 RO膜濾心600G★適用P0531/P0261/P0265/P0235A 型號/規格不相符。"
+      "converted": 14499,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMCI1I-A900ICM86",
+      "sourceTitle": "PChome｜SAKURA P0261 600G",
+      "evidenceSnippet": "2026-11-12 查核 PChome 商品 DMCI1I-A900ICM86（SAKURA P0261 600G），同款新品公開單件價 NT$14,499，當時庫存 15 件。同日公開紀錄見查核來源。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限 600G 廚下逆滲透淨水器主機，不含額外施工或材料。採本站歷次查核中可驗證的低點，未另扣個人券、點數與信用卡回饋。原通路頁會隨活動變價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2186,7 +2186,7 @@
       "currency": "USD",
       "amount": 314.99,
       "converted": 10405,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Circle Reverse Osmosis 同規格原購買頁公開價 USD 314.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2231,7 +2231,7 @@
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-25 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-26 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3003,24 +3003,24 @@
       "currency": "TWD",
       "amount": 34900,
       "converted": 34900,
-      "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "賣場正文列 3US-MAX-S01H 淨水系統，內容物欄卻寫 3US-MAX-F01H 濾芯編號。另列前置樹脂軟水濾心 1 支。請先核對是否含完整淨水器與前置設備。金額保留為先前套組參考價。",
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "note": "享買淨水列 IH1000 搭配 3US-MAX-S01H 完整淨水組 NT$34,900，另贈樹脂軟水系統。本島宅配頁面列單件運費 NT$150，運費與安裝費用請另確認。",
       "basis": "retailer_current"
     },
     "image": "https://i2.momoshop.com.tw/1782109092/goodsimg/0014/461/520/14461520_R_m.webp",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMCI21-A900KMXY2",
-    "buyLabel": "PChome 24h 購物（淨水組待確認）",
+    "buyUrl": "https://www.xiangmai-shop.com.tw/product-613.html",
+    "buyLabel": "享買淨水（IH1000 淨水組）",
     "specs": [
-      "比較目標為 IH1000 無熱缸變頻瞬熱搭配 3US-MAX-S01H 生飲淨水組，套組內容待確認",
-      "25°C 加熱至 95°C 約 20 秒；熱水連續流量約 450 mL/min",
+      "IH1000 無熱缸瞬熱熱飲機搭配 3US-MAX-S01H 生飲淨水系統",
+      "最大熱水流量 450 mL/min，常溫水最大流量 1 L/min",
       "尺寸：主機寬 26.5 x 深 7.6 x 高 27.7 cm；龍頭寬 4.2 x 深 22.8 x 高 21.9 cm",
       "220V／60Hz；加熱 3000W、待機 6.75W",
-      "主機約 4.5 kg；台灣原廠 1 年保固與到府安裝"
+      "主機含配件約 4.5 kg，3US-MAX-F01H 為替換濾芯"
     ],
-    "description": "IH1000 是 3M 的無熱缸瞬熱模組，採 220V／3000W 高功率設計。此處比較搭配 3US-MAX-S01H 的套組，通路列出的淨水型號不一致，請先確認出貨內容。",
+    "description": "IH1000 採 220V／3000W 瞬熱設計，免設熱水儲桶。套組含 3US-MAX-S01H 淨水系統，冷水鍵供應未加熱的常溫水。",
     "pros": [
       "3M 濾材與台灣售後體系",
-      "無熱缸瞬熱、漏水斷路，另列前置樹脂軟水濾心",
+      "無熱缸瞬熱，具防漏水設計，另贈樹脂軟水系統",
       "主機深度僅 7.6 公分"
     ],
     "cons": [
@@ -3032,14 +3032,14 @@
     "recommendation": "3M 瞬熱補充推薦：濾材與安裝資源成熟；驗收時應實測 95°C 水溫、觸控靈敏度、水壓與漏水保護。",
     "score": 89,
     "voltage": "220V／60Hz、加熱 3000W；需合格專用迴路、接地與相符線徑／斷路器，勿使用一般升壓器",
-    "warranty": "台灣原廠 1 年保固；耗材、軟水前置與額外施工範圍依通路條款",
+    "warranty": "享買淨水列基本保固自安裝完成起 12 個月，實際依品牌與型號條款。濾芯及樹脂等耗材另計。",
     "tags": [
       "瞬熱",
       "3M MAX",
       "無熱缸",
       "3000W",
       "220V",
-      "前置樹脂濾心"
+      "樹脂軟水系統"
     ],
     "releaseDate": "找不到",
     "historicalLow": {
@@ -3094,8 +3094,8 @@
       ]
     },
     "installation": {
-      "status": "included_basic",
-      "note": "本島含原廠標準安裝，貨到後另約，外島不提供。偏遠地區、特殊檯面鑽孔、水電改管及額外前置設備須另詢價。"
+      "status": "not_stated",
+      "note": "享買淨水可安排到府安裝，商品頁未載明已含基本施工。請先確認 220V 專線、水壓、檯面鑽孔及配管報價。"
     }
   },
   {

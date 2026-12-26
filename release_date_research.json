@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-25T00:00:00+08:00",
-    "total": 1350,
-    "researchedThisRun": 8,
-    "found": 394,
-    "missing": 956,
+    "checkedAt": "2026-12-26T00:00:00+08:00",
+    "total": 1355,
+    "researchedThisRun": 5,
+    "found": 396,
+    "missing": 959,
     "byConfidence": {
-      "official": 192,
-      "not_found": 953,
+      "official": 193,
+      "not_found": 956,
       "retailer_explicit": 27,
       "credible_article": 57,
       "high": 91,
-      "medium": 27,
+      "medium": 28,
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究。既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-25 新增 CHIMEI RH-06G0RM、CHIMEI RH-12G5UM、LG AS601LSG0、LG AS101LSG0、SHARP FP-S70T-W、Dreame X60 Ultra Extreme、Dreame Aqua 10 Roller、Dreame V50 Pro 的逐型號研究。既有 1342 筆覆核及日期保留，405 筆逐人證據未變動。"
+    "scopeNote": "2026-12-26 新增 SHARP DW-UW19HT-W、SHARP FU-S42T-L、Panasonic F-P90MH、ASUS 4G-BE58、TP-Link Deco BE65-5G 的逐型號研究。既有 1350 筆覆核及日期保留，405 筆逐人證據未變動。"
   },
   "results": [
     {
@@ -41994,6 +41994,206 @@
       ],
       "query": "site:dreametech.com.tw \"V50 Pro\" 首賣 上市 主動式割毛",
       "checkedAt": "2026-12-25",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dehumidifier-sharp-dw-uw19ht-w",
+      "category": "dehumidifier",
+      "brand": "SHARP",
+      "model": "DW-UW19HT-W",
+      "name": "乾淨方 PRO 19 公升雙氣流變頻除濕機（雪霧白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "台灣產品頁及乾淨方 PRO 比較表未列正式首賣日期。2026 年 3 月嘖嘖更新指預購開跑，不作一般通路正式開賣日。",
+      "auditQueries": [
+        "\"DW-UW19HT-W\" 台灣 新品 上市 推出 發表"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://tw.sharp/products/dw-uw19ht-w",
+          "title": "SHARP DW-UW19HT-W 商品與上市資料",
+          "outcome": "台灣產品頁及乾淨方 PRO 比較表未列正式首賣日期。2026 年 3 月嘖嘖更新指預購開跑，不作一般通路正式開賣日。"
+        },
+        {
+          "url": "https://tw.sharp/pci/inverter-dehumidifier/lifestyle/index.html",
+          "title": "SHARP DW-UW19HT-W 商品與上市資料",
+          "outcome": "台灣產品頁及乾淨方 PRO 比較表未列正式首賣日期。2026 年 3 月嘖嘖更新指預購開跑，不作一般通路正式開賣日。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBQ08-A900K0ER8",
+          "title": "SHARP DW-UW19HT-W 商品與上市資料",
+          "outcome": "台灣產品頁及乾淨方 PRO 比較表未列正式首賣日期。2026 年 3 月嘖嘖更新指預購開跑，不作一般通路正式開賣日。"
+        }
+      ],
+      "query": "\"DW-UW19HT-W\" 台灣 新品 上市 推出 發表",
+      "checkedAt": "2026-12-26",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-sharp-fu-s42t-l",
+      "category": "purifier",
+      "brand": "SHARP",
+      "model": "FU-S42T-L",
+      "name": "Purefit mini 智慧迷你方空氣清淨機（小岩灰）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2024-10-21",
+      "sourceUrl": "https://tw.sharp/news/2024-10-15",
+      "sourceTitle": "SHARP 迷你方雙向速淨 Purefit mini 空氣美學機新品上市",
+      "evidenceSnippet": "台灣夏普在 2024 年 10 月的上市資訊明列可聯網的 FU-S42T-L 小岩灰，10 月 21 日起在實體量販正式開賣，自有通路同步。",
+      "confidence": "official",
+      "sourceKind": "official_brand_announcement",
+      "reason": "依夏普台灣新聞稿的上市相關資訊，採實體量販與自有通路正式開賣日，未採 9 月募資、10 月 15 日發表或網頁發布日期。",
+      "auditQueries": [
+        "\"FU-S42T-L\" 台灣 新品 上市 推出 發表"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://tw.sharp/products/fu-s42t",
+          "title": "SHARP FU-S42T-L 商品與上市資料",
+          "outcome": "依夏普台灣新聞稿的上市相關資訊，採實體量販與自有通路正式開賣日，未採 9 月募資、10 月 15 日發表或網頁發布日期。"
+        },
+        {
+          "url": "https://tw.sharp/sites/default/files/uploads_service/CS%E8%AA%AA%E6%98%8E%E6%9B%B8/%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9F/FU-S42T-L%E3%80%81FU-S40T-T%E3%80%81FU-S40T-W%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E%E6%9B%B8.pdf",
+          "title": "SHARP FU-S42T-L 商品與上市資料",
+          "outcome": "依夏普台灣新聞稿的上市相關資訊，採實體量販與自有通路正式開賣日，未採 9 月募資、10 月 15 日發表或網頁發布日期。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMAU6T-A900J2FZE",
+          "title": "SHARP FU-S42T-L 商品與上市資料",
+          "outcome": "依夏普台灣新聞稿的上市相關資訊，採實體量販與自有通路正式開賣日，未採 9 月募資、10 月 15 日發表或網頁發布日期。"
+        },
+        {
+          "url": "https://tw.sharp/news/2024-10-15",
+          "title": "SHARP 迷你方雙向速淨 Purefit mini 空氣美學機新品上市",
+          "outcome": "台灣夏普在 2024 年 10 月的上市資訊明列可聯網的 FU-S42T-L 小岩灰，10 月 21 日起在實體量販正式開賣，自有通路同步。"
+        }
+      ],
+      "query": "\"FU-S42T-L\" 台灣 新品 上市 推出 發表",
+      "checkedAt": "2026-12-26",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-panasonic-f-p90mh",
+      "category": "purifier",
+      "brand": "Panasonic",
+      "model": "F-P90MH",
+      "name": "nanoe X 18 坪寵物模式空氣清淨機（石墨黑）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2024-01",
+      "sourceUrl": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=6909686",
+      "sourceTitle": "Mobile01 採訪 2024 Panasonic 空調 UX 新品登場及兩款空氣清淨機",
+      "evidenceSnippet": "2024 年台灣新品採訪在兩款清淨機的現場展出段落明列 F-P90MH、F-P75MH 剛於一月中上市，未明示日期。",
+      "confidence": "medium",
+      "sourceKind": "trusted_media",
+      "reason": "採台灣採訪中明示的一月中上市，僅記錄年月。沒有將採訪日當作實際發售日。",
+      "auditQueries": [
+        "\"F-P90MH\" 台灣 新品 上市 推出 發表"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.panasonic.com/tw/consumer/air-conditioner/air-purifier/f-p90mh.html",
+          "title": "Panasonic F-P90MH 商品與上市資料",
+          "outcome": "採台灣採訪中明示的一月中上市，僅記錄年月。沒有將採訪日當作實際發售日。"
+        },
+        {
+          "url": "https://pstw.panasonic.com.tw/Shop/product/detail/4WXNNLQBKH1032CA11KV/F-P90MH",
+          "title": "Panasonic F-P90MH 商品與上市資料",
+          "outcome": "採台灣採訪中明示的一月中上市，僅記錄年月。沒有將採訪日當作實際發售日。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMAU05-A900H3OAE",
+          "title": "Panasonic F-P90MH 商品與上市資料",
+          "outcome": "採台灣採訪中明示的一月中上市，僅記錄年月。沒有將採訪日當作實際發售日。"
+        },
+        {
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=6909686",
+          "title": "Mobile01 採訪 2024 Panasonic 空調 UX 新品登場及兩款空氣清淨機",
+          "outcome": "2024 年台灣新品採訪在兩款清淨機的現場展出段落明列 F-P90MH、F-P75MH 剛於一月中上市，未明示日期。"
+        }
+      ],
+      "query": "\"F-P90MH\" 台灣 新品 上市 推出 發表",
+      "checkedAt": "2026-12-26",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "wifi-asus-4g-be58",
+      "category": "wifi",
+      "brand": "ASUS",
+      "model": "4G-BE58",
+      "name": "BE3600 雙頻 Wi-Fi 7 4G LTE 無線路由器（單入）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "華碩台灣產品與官方商城均列出 4G-BE58，沒有可確認的台灣正式發售日。舊有 RT-BE58U 與 RT-BE58 Go 的日期不適用。",
+      "auditQueries": [
+        "\"4G-BE58\" 台灣 新品 上市 推出 發表"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.asus.com/tw/networking-iot-servers/modem-routers/all-series/4g-be58/",
+          "title": "ASUS 4G-BE58 商品與上市資料",
+          "outcome": "華碩台灣產品與官方商城均列出 4G-BE58，沒有可確認的台灣正式發售日。舊有 RT-BE58U 與 RT-BE58 Go 的日期不適用。"
+        },
+        {
+          "url": "https://shop.asus.com/tw/90ig0a40-mt1c00-4g-be58.html",
+          "title": "ASUS 4G-BE58 商品與上市資料",
+          "outcome": "華碩台灣產品與官方商城均列出 4G-BE58，沒有可確認的台灣正式發售日。舊有 RT-BE58U 與 RT-BE58 Go 的日期不適用。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DRAFJ5-A900K4ITI",
+          "title": "ASUS 4G-BE58 商品與上市資料",
+          "outcome": "華碩台灣產品與官方商城均列出 4G-BE58，沒有可確認的台灣正式發售日。舊有 RT-BE58U 與 RT-BE58 Go 的日期不適用。"
+        }
+      ],
+      "query": "\"4G-BE58\" 台灣 新品 上市 推出 發表",
+      "checkedAt": "2026-12-26",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "wifi-tplink-deco-be65-5g",
+      "category": "wifi",
+      "brand": "TP-Link",
+      "model": "Deco BE65-5G",
+      "name": "BE9300 三頻 Wi-Fi 7 5G 行動網路 Mesh 路由器（單入）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "台灣公告描述 CES 2024 展出產品，未列台灣版的正式通路開賣日。香港開價報導不能證明台灣發售時間。",
+      "auditQueries": [
+        "\"Deco BE65-5G\" 台灣 新品 上市 推出 發表"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.tp-link.com/tw/home-networking/deco/deco-be65-5g/",
+          "title": "TP-Link Deco BE65-5G 商品與上市資料",
+          "outcome": "台灣公告描述 CES 2024 展出產品，未列台灣版的正式通路開賣日。香港開價報導不能證明台灣發售時間。"
+        },
+        {
+          "url": "https://www.tp-link.com/tw/document/25571/",
+          "title": "TP-Link Deco BE65-5G 商品與上市資料",
+          "outcome": "台灣公告描述 CES 2024 展出產品，未列台灣版的正式通路開賣日。香港開價報導不能證明台灣發售時間。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DRAN5B-A900JS1SL",
+          "title": "TP-Link Deco BE65-5G 商品與上市資料",
+          "outcome": "台灣公告描述 CES 2024 展出產品，未列台灣版的正式通路開賣日。香港開價報導不能證明台灣發售時間。"
+        }
+      ],
+      "query": "\"Deco BE65-5G\" 台灣 新品 上市 推出 發表",
+      "checkedAt": "2026-12-26",
       "auditDisposition": "newly_researched"
     }
   ]

@@ -2785,19 +2785,20 @@
     "name": "LG LSN50DDHST / LSU50DHST 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 53900,
-      "converted": 53900,
-      "confidence": "玉明電器 exact-pair 完整室內外機新品公開價 2026-08-14 可公開重現現價；型號與室內外機完整組合已核對",
+      "amount": 47430,
+      "converted": 47430,
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "scope": "complete_system"
+      "scope": "complete_system",
+      "note": "PChome 24h 極淨 2.0 冷暖完整機組 LSN50DDHST／LSU50DHST，公開價 NT$47,430。含五米銅管基本安裝及舊機回收，偏遠配送另計。超長配管、鑽孔、室外機架、排水器與特殊搬運施工須另詢價。"
     },
     "installation": {
       "status": "included_basic",
-      "note": "玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
+      "note": "含五米銅管基本安裝及舊機回收，偏遠配送另計。超長配管、鑽孔、室外機架、排水器與特殊搬運施工須另詢價。"
     },
     "image": "https://www.3uo.tw/wp-content/uploads/LSN50DDHST-LSU50DHST.png",
-    "buyUrl": "https://www.3uo.tw/ecommerce/LSN50DDHST/",
-    "buyLabel": "玉明電器 exact-pair 完整室內外機新品公開價",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAFDY-A900JSGL2",
+    "buyLabel": "PChome 24h 購物（室內外機組）",
     "specs": [
       "型式：一對一分離式變頻冷暖",
       "組合型號：室內機 LSN50DDHST；室外機 LSU50DHST",
@@ -2812,7 +2813,7 @@
       "冷媒：R32",
       "運轉音：查不到（公開 exact-model 規格未列完整室內／室外 dB）",
       "智慧功能：內建 Wi-Fi，可用 LG ThinQ 遠端控制、AI 氣流與管理用電",
-      "安裝／配管：液管 2 分／氣管 4 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
+      "安裝／配管：液管 2 分／氣管 4 分，含五米銅管基本安裝及舊機回收，偏遠配送另計。超長配管、鑽孔、室外機架、排水器與特殊搬運施工須另詢價。"
     ],
     "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 8 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
     "pros": [
@@ -2829,17 +2830,17 @@
     "recommendation": "冷暖推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 47430,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 47430,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAFDY-A900JSGL2",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome LG LSN50DDHST / LSU50DHST 極淨 2.0 冷暖機組",
+      "evidenceSnippet": "PChome DPAFDY-A900JSGL2 的 LG LSN50DDHST / LSU50DHST 極淨 2.0 冷暖機組，Lowcast 共記錄 95 天，2026-12-25 的公開價為期間最低 NT$47,430。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限完整機組含五米銅管基本安裝及舊機回收，偏遠地區另計。momo 白金級安裝組有較低紀錄，原頁回應 403，未確認內容與供貨。僅採追蹤期間公開價，未扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3706,17 +3707,17 @@
     "recommendation": "冷專推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 52900,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 52900,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12339269",
+      "sourceTitle": "Yahoo 購物中心｜TECO MS80IC-HS8 / MA80IC-HS8",
+      "evidenceSnippet": "2026-11-30 查核 Yahoo 購物中心 商品 12339269（TECO MS80IC-HS8 / MA80IC-HS8），同款新品公開單件價 NT$52,900，當時可下單。同日公開紀錄見查核來源。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限東元 13 坪冷專室內外機組，含標準安裝，額外施工另計。採本站歷次查核中可驗證的低點，未另扣個人券、點數與信用卡回饋。原通路頁會隨活動變價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

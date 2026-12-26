@@ -804,7 +804,7 @@
       "currency": "USD",
       "amount": 208,
       "converted": 6871,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -885,8 +885,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5781,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
+      "converted": 5780,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1005,7 +1005,7 @@
       "currency": "USD",
       "amount": 109,
       "converted": 3600,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1328,17 +1328,17 @@
     "rank": 15,
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 18787,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Aruba Instant On AP32: 露天拍賣 - ONGOOD的賣場 (2210個評價) Aruba HPE Networking Instant On AP32 (RW) [全新免運][編號 W90132] 非採用通路或含排除條件；LBJ Aruba Instant On AP32: 露天拍賣 - 恩尚名閣 (212個評價) 【新品】Aruba HPE Networking instant On AP32(S1T23A)WiFi6E 三頻企業級 非採用通路或含排除條件；LBJ Aruba Instant On AP32: 露天拍賣 - 風和資訊 (3631個評價) HPE Aruba Instant On AP32 2x2 11ax WiFi 6E企業型三頻無線基地台(S1T23A) 非採用通路或含排除條件。"
+      "converted": 18787,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJR-A900JB5RW",
+      "sourceTitle": "PChome｜Aruba Instant On AP32",
+      "evidenceSnippet": "2026-12-19 查核 PChome 商品 DRAFJR-A900JB5RW（Aruba Instant On AP32），同款新品公開單件價 NT$18,787，當時庫存 18 件。同日公開紀錄見查核來源。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限 S1T23A 單台無線基地台，當日公開單件下單折扣，不含額外控制器或供電配件。採本站歷次查核中可驗證的低點，未另扣個人券、點數與信用卡回饋。原通路頁會隨活動變價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1490,8 +1490,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4691,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
+      "converted": 4690,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1597,7 +1597,7 @@
       "currency": "USD",
       "amount": 307,
       "converted": 10141,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1694,9 +1694,9 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同RT-BE82U公開價NT$4,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "Yahoo 購物中心 RT-BE82U 單件公開價 NT$4,990，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900IV4B6/000001_1783556530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
@@ -1720,7 +1720,7 @@
     "recommendation": "ASUS 中階推薦：價格和規格落在甜蜜點，適合單台主路由或 AiMesh 主節點。",
     "score": 85,
     "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "依 Yahoo 自營賣場與台灣供應商保固條款，請保留購買憑證。",
     "tags": [
       "AiMesh",
       "ASUS",
@@ -2472,8 +2472,8 @@
       "currency": "TWD",
       "amount": 1990,
       "converted": 1990,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同BE5公開價NT$1,990，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心 BE5 單件公開價 NT$1,990，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJDA900JJ4D4/000001_1765268990.jpg",
@@ -3630,8 +3630,8 @@
       "currency": "TWD",
       "amount": 990,
       "converted": 990,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 Yahoo 購物中心自營 NT$990。TOTOLINK X30 SE 單台。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心 X30 SE 單件公開價 NT$990，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ8A900JNW9S/000001_1768979044.jpg",
@@ -3729,8 +3729,8 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同QHora-301W公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心 QHora-301W 單件公開價 NT$9,999，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAG6JA900AUW3D/000001_1626400932.jpg",
@@ -4612,9 +4612,9 @@
       "currency": "TWD",
       "amount": 27990,
       "converted": 27990,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同ROG Rapture GT-BE19000AI公開價NT$27,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "Yahoo 購物中心 ROG Rapture GT-BE19000AI 單件公開價 NT$27,990，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/FF5DB299-9708-4259-ABF9-167FDC7166BD",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
@@ -5368,8 +5368,8 @@
       "amount": 4999,
       "converted": 4999,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同M95公開價NT$4,999，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "note": "Yahoo 購物中心 M95 單件公開價 NT$4,999，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -6094,7 +6094,7 @@
     "amount": 899,
     "converted": 3789,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-25 匯率換算",
+    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-26 匯率換算",
     "note": "香港單入版原廠行貨，未含國際運費及進口稅。購買前請確認跨境配送、變壓器電壓、插頭與台灣保固。"
   },
   "installation": {
@@ -6174,6 +6174,250 @@
         "targetHost": "dcard.tw",
         "query": "site:dcard.tw \"LN1601-AH\" (災情 OR 斷線 OR 問題 OR 故障)",
         "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22LN1601-AH%22%20(%E7%81%BD%E6%83%85%20OR%20%E6%96%B7%E7%B7%9A%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+      }
+    ]
+  }
+},
+{
+  "id": "wifi-asus-4g-be58",
+  "category": "wifi",
+  "brand": "ASUS",
+  "model": "4G-BE58",
+  "name": "BE3600 雙頻 Wi-Fi 7 4G LTE 無線路由器（單入）",
+  "rank": 64,
+  "budget": "mid",
+  "score": 83,
+  "specs": [
+    "單機 1 台，雙頻 Wi-Fi 7（2.4 GHz、5 GHz），BE3600",
+    "Nano SIM，支援 4G LTE Cat.6，理論下載上限 300 Mbps",
+    "1 個 2.5G WAN/LAN 埠、3 個 Gigabit 埠",
+    "可用行動或有線網路上網，支援 ASUS AiMesh 及有線回程",
+    "隨附電源供應器，輸出 DC 12V／2A"
+  ],
+  "description": "租屋處暫時沒有光纖時，可插入 4G SIM 卡提供家中網路。之後改接固定寬頻，仍可作為一般無線路由器。",
+  "pros": [
+    "同一台可搭配行動網路與有線寬頻",
+    "可另配相容的 AiMesh 節點延伸至其他房間"
+  ],
+  "cons": [
+    "行動連線只到 4G，無 5G 行動數據",
+    "唯一的 2.5G 埠當作 WAN 後，其他有線埠最高為 1G"
+  ],
+  "bestFor": "暫時靠 4G 上網，又希望搬家後能沿用設備的租屋族。",
+  "recommendation": "先在預定位置實測電信商的尖峰時段速度。若要串接兩三台，另購相容 AiMesh 節點，並優先規劃有線回程。",
+  "tags": [
+    "Wi-Fi 7",
+    "AiMesh",
+    "4G LTE",
+    "Nano SIM"
+  ],
+  "voltage": "台灣官網列變壓器輸入 AC 110–240V／50–60Hz，輸出 DC 12V／2A。",
+  "warranty": "華碩台灣官方商城標示本型號 3 年保固，須保留購買憑證。",
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "單機需自行插電、設定電信網路及配置 Mesh。未含 SIM 方案、到府設定或網路布線費用。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 4999,
+    "converted": 4999,
+    "basis": "retailer_current",
+    "confidence": "2026-12-26 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 路由器一台，未扣 P 幣，不含 SIM 卡資費及其他 AiMesh 節點。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DRAFJ5A900K4ITI/000001_1782462168.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900K4ITI",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 4999,
+    "currency": "TWD",
+    "converted": 4999,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAFJ5-A900K4ITI",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome ASUS 4G-BE58（DRAFJ5-A900K4ITI）",
+    "evidenceSnippet": "PChome DRAFJ5-A900K4ITI 同款 4G-BE58 於 2026 年的記錄顯示 9/22 起維持 $4,999。收錄 94 天無價差，查核時仍提供同價單件。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-26",
+    "note": "僅採同一新品賣場的公開價格走勢，未另扣會員、點數、刷卡或贈品價值。查核日單件可下單價與曲線相符。未涵蓋所有通路及上市以來的完整期間。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-26",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"4G-BE58\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%224G-BE58%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"4G-BE58\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%224G-BE58%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"4G-BE58\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%224G-BE58%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"4G-BE58\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%224G-BE58%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"4G-BE58\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%224G-BE58%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"4G-BE58\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%224G-BE58%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"4G-BE58\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%224G-BE58%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"4G-BE58\" ",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%224G-BE58%22%20"
+      }
+    ]
+  }
+},
+{
+  "id": "wifi-tplink-deco-be65-5g",
+  "category": "wifi",
+  "brand": "TP-Link",
+  "model": "Deco BE65-5G",
+  "name": "BE9300 三頻 Wi-Fi 7 5G 行動網路 Mesh 路由器（單入）",
+  "rank": 65,
+  "budget": "premium",
+  "score": 84,
+  "specs": [
+    "單機 1 台，三頻 Wi-Fi 7（2.4、5、6 GHz），BE9300",
+    "Nano SIM，支援 5G 行動網路及 4G LTE，另有 2 個外接行動天線孔",
+    "3 個 2.5G WAN/LAN 自動感應埠，同時僅 1 埠可用作 WAN",
+    "支援 Deco Mesh、AI 漫遊及有線回程，可搭配其他相容 Deco 節點",
+    "台灣下載頁所列 V1 變壓器輸出 DC 12V／3.3A"
+  ],
+  "description": "除了接固定寬頻，也能插入 5G SIM 卡當家中的對外連線。配有三個 2.5G 埠，可讓桌機、儲存設備或其他 Deco 節點使用有線網路。",
+  "pros": [
+    "可整合既有 Deco 網路",
+    "支援 6 GHz 無線頻段，另有多個高速有線埠"
+  ],
+  "cons": [
+    "單機售價高，額外節點和行動方案另計",
+    "室內 5G 接收品質容易受擺放位置影響"
+  ],
+  "bestFor": "有穩定 5G 訊號、需整合多台 Deco 的住家或短期工作空間。",
+  "recommendation": "已有 Deco 時可先買一台放在行動訊號穩定處，另以一至兩顆相容節點補足房間覆蓋。若僅使用固定寬頻，可先比較一般 BE65 套組價格。",
+  "tags": [
+    "Wi-Fi 7",
+    "Deco Mesh",
+    "5G 行動網路",
+    "三頻"
+  ],
+  "voltage": "TP-Link 台灣下載頁所列 Deco BE65-5G（EU）V1 變壓器為 AC 100–240V／50–60Hz、1A，輸出 DC 12V／3.3A。通路未指定硬體版本，收貨時請核對銘牌與台灣插頭。",
+  "warranty": "PChome 標示台灣 3 年保固、3 年換新，適用條件及配件保固依原廠規範。",
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "單機需自行插電、設定電信網路及配置 Mesh。未含 SIM 方案、到府設定或網路布線費用。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 16999,
+    "converted": 16999,
+    "basis": "retailer_current",
+    "confidence": "2026-12-26 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 台灣單機價，不含電信月租、SIM 卡、外接天線與額外節點。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DRAN5BA900JS1SL/000001_1793948551.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DRAN5B-A900JS1SL",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 14000,
+    "currency": "TWD",
+    "converted": 14000,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAN5B-A900JS1SL",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome TP-Link Deco BE65-5G（DRAN5B-A900JS1SL）",
+    "evidenceSnippet": "PChome DRAN5B-A900JS1SL 同款 Deco BE65-5G 於 2026 年的記錄顯示 11/10～11/13 $14,000。11 月 14 日價格回復 NT$16,999，未混用一般 BE65 或兩入組。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-26",
+    "note": "僅採同一新品賣場的公開價格走勢，未另扣會員、點數、刷卡或贈品價值。已核對目前庫存，無法另證歷史低點當日的庫存。未涵蓋所有通路及上市以來的完整期間。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-26",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Deco BE65-5G\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Deco%20BE65-5G%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Deco BE65-5G\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Deco%20BE65-5G%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Deco BE65-5G\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Deco%20BE65-5G%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Deco BE65-5G\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Deco%20BE65-5G%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Deco BE65-5G\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Deco%20BE65-5G%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Deco BE65-5G\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Deco%20BE65-5G%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Deco BE65-5G\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Deco%20BE65-5G%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Deco BE65-5G\" ",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Deco%20BE65-5G%22%20"
       }
     ]
   }

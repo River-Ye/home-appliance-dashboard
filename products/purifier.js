@@ -3845,6 +3845,250 @@
       }
     ]
   }
+},
+{
+  "id": "purifier-sharp-fu-s42t-l",
+  "category": "purifier",
+  "brand": "SHARP",
+  "model": "FU-S42T-L",
+  "name": "Purefit mini 智慧迷你方空氣清淨機（小岩灰）",
+  "rank": 39,
+  "budget": "mid",
+  "score": 82,
+  "specs": [
+    "雙向進氣，CASR 3.95 m³/min，原廠標示約 9 坪",
+    "強風 240 m³/h、46 dB、22.2 W；靜音風量 48 m³/h",
+    "FZ-S40S2E 集塵脫臭二合一濾網 2 件，標示使用壽命 2 年",
+    "Wi-Fi、App 定時，偵測灰塵、異味、PM2.5、溫度與濕度",
+    "尺寸：寬 23.5 × 深 23.5 × 高 37.2 cm，約 3.9 kg"
+  ],
+  "description": "佔地約一張方形小邊桌的一角，適合書房或臥室。小岩灰版支援遠端排程，可從手機查看室內空氣狀況。",
+  "pros": [
+    "小型機身便於跨房移動",
+    "可在 App 設定開關機時間並查看環境數據"
+  ],
+  "cons": [
+    "靜音時的風量只有強風的五分之一",
+    "更換時須備妥兩件濾網，壽命受環境影響"
+  ],
+  "bestFor": "希望床邊保留走道、又要 Wi-Fi 排程的小房間。",
+  "recommendation": "先確認兩側不會被床單或書櫃擋住。若在開放式客餐廳使用，建議先按實際空間評估所需風量。",
+  "tags": [
+    "小房間",
+    "雙向進氣",
+    "Wi-Fi",
+    "雙濾網"
+  ],
+  "voltage": "原廠電源供應器 AC 100–240V／50–60Hz，台灣說明書指定使用 AC 110V 插座。",
+  "warranty": "台灣夏普家用空氣清淨機整機保固 1 年，馬達 5 年。濾網另依耗材條款。",
+  "channel": "tw",
+  "releaseDate": "2024-10-21",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行擺放並依說明書裝妥濾網，未標示到府安裝或額外施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 6990,
+    "converted": 6990,
+    "basis": "retailer_current",
+    "confidence": "2026-12-26 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 小岩灰 Wi-Fi 版，12 月 13 至 31 日單件活動價。未扣個人券。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMAU6TA900J2FZE/000001_1760580908.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAU6T-A900J2FZE",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 6111,
+    "currency": "TWD",
+    "converted": 6111,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAU6T-A900J2FZE",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome SHARP FU-S42T-L（DMAU6T-A900J2FZE）",
+    "evidenceSnippet": "PChome DMAU6T-A900J2FZE 同款 FU-S42T-L 於 2026 年的記錄顯示 11/11 $6,111。11 月 12 日回到 NT$6,666，12 月 14 日起為 NT$6,990。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-26",
+    "note": "僅採同一新品賣場的公開價格走勢，未另扣會員、點數、刷卡或贈品價值。已核對目前庫存，無法另證歷史低點當日的庫存。未涵蓋所有通路及上市以來的完整期間。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-26",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"FU-S42T-L\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FU-S42T-L%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"FU-S42T-L\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FU-S42T-L%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"FU-S42T-L\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FU-S42T-L%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"FU-S42T-L\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FU-S42T-L%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"FU-S42T-L\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22FU-S42T-L%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"FU-S42T-L\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22FU-S42T-L%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"FU-S42T-L\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22FU-S42T-L%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"FU-S42T-L\" ",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22FU-S42T-L%22%20"
+      }
+    ]
+  }
+},
+{
+  "id": "purifier-panasonic-f-p90mh",
+  "category": "purifier",
+  "brand": "Panasonic",
+  "model": "F-P90MH",
+  "name": "nanoe X 18 坪寵物模式空氣清淨機（石墨黑）",
+  "rank": 40,
+  "budget": "premium",
+  "score": 84,
+  "specs": [
+    "原廠基準 18 坪，適用範圍 11 至 22 坪",
+    "複合式圓筒濾網，HEPA 與活性碳濾網型號 F-ZMVS90W",
+    "寵物模式，外層濾網可拆洗",
+    "甲醛與 PM2.5 偵測顯示，支援手機連線控制",
+    "尺寸：高 70 × 寬 31.5 × 深 31.5 cm，約 9.9 kg"
+  ],
+  "description": "機身高 70 公分，底部寬深各 31.5 公分。寵物換毛時可先拆洗外層濾網，減少較大毛屑堆在主濾網表面。",
+  "pros": [
+    "圓筒濾網搭配可清潔外層",
+    "面板顯示偵測資訊，手機也能查看運轉狀態"
+  ],
+  "cons": [
+    "強風時風聲較明顯",
+    "高約 70 公分，側邊需留進氣空間",
+    "賣場有個別買家認為自動偵測不夠靈敏"
+  ],
+  "bestFor": "家有寵物、希望在客廳使用並願意定期清理前置濾網的家庭。",
+  "recommendation": "購前比較同系列 F-P75MH 的適用空間與濾網費用。若家中有大量落地毛髮，仍須搭配日常吸塵。",
+  "tags": [
+    "寵物模式",
+    "圓筒濾網",
+    "手機控制"
+  ],
+  "voltage": "台灣版 AC 110V／60Hz。",
+  "warranty": "PChome 國際牌公司貨賣場標示保固 1 年，耗材依原廠條款。",
+  "channel": "tw",
+  "releaseDate": "2024-01",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行擺放並依說明書裝妥濾網，未標示到府安裝或額外施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 14512,
+    "converted": 14512,
+    "basis": "retailer_current",
+    "confidence": "2026-12-26 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 石墨黑公司貨 12 月 3 至 31 日單件優惠，未扣回饋、折價券與贈品。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMAU05A900H3OAE/000001_1788243969.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAU05-A900H3OAE",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 13911,
+    "currency": "TWD",
+    "converted": 13911,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAU05-A900H3OAE",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic F-P90MH（DMAU05-A900H3OAE）",
+    "evidenceSnippet": "PChome DMAU05-A900H3OAE 同款 F-P90MH 於 2026 年的記錄顯示 11/6～11/15 $13,911。11 月 16 日回到 NT$18,900，12 月 15 日起為 NT$14,512。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-26",
+    "note": "僅採同一新品賣場的公開價格走勢，未另扣會員、點數、刷卡或贈品價值。已核對目前庫存，無法另證歷史低點當日的庫存。未涵蓋所有通路及上市以來的完整期間。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-26",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"F-P90MH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22F-P90MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"F-P90MH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22F-P90MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"F-P90MH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22F-P90MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"F-P90MH\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22F-P90MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"F-P90MH\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-P90MH%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"F-P90MH\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-P90MH%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"F-P90MH\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-P90MH%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"F-P90MH\" 使用 問題",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P90MH%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      }
+    ]
+  }
 }
 ]);
 })();

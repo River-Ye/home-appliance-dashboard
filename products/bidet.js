@@ -454,17 +454,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 22911,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ TOTO TCF47160GTW S7: Momo富邦購物 【TOTO】S7 輕奢款 除菌溫水洗淨便座 TCF47160GTW(電解除菌水/智慧洗淨/溫熱無縫便座/WASHLET/免治馬桶座) 型號/規格不相符；LBJ TOTO TCF47160GTW S7: PCHome購物 TOTO TCF47160GTW S7輕奢款 WASHLET 溫水洗淨便座(噴嘴自潔/智慧洗淨/溫熱便座/S7) 型號/規格不相符；LBJ TOTO TCF47160GTW S7: 蝦皮購物 - 簡單賣生活館 〈原廠保固〉TOTO TCF47160GTW S7系列 輕奢款 附發票 除菌溫水洗淨便座 免治馬桶 溫熱便座 無線遙控 型號/規格不相符。"
+      "converted": 22911,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JNQF2",
+      "sourceTitle": "PChome｜TOTO TCF47160GTW S7",
+      "evidenceSnippet": "2026-12-04 查核 PChome 商品 DMAL6W-A900JNQF2（TOTO TCF47160GTW S7），同款新品公開單件價 NT$22,911，當時庫存 4 件。同日公開紀錄見查核來源。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限 S7 輕奢款便座，未含安裝。採本站歷次查核中可驗證的低點，未另扣個人券、點數與信用卡回饋。原通路頁會隨活動變價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -750,17 +750,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 11300,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ TOTO TCF33161GTW S2: Momo富邦購物 【TOTO】S2 標準款 除菌溫水洗淨便座 TCF33161GTW(電解除菌水/智慧洗淨/溫熱便座/WASHLET/免治馬桶座) 型號/規格不相符；LBJ TOTO TCF33161GTW S2: 蝦皮購物 - 張媽媽衛浴 原廠保固有開發票 TOTO S2 瞬熱式 除菌水 TCF33161GTW 溫水洗淨便座 免治馬桶蓋 實體店面 馬桶蓋 型號/規格不相符；LBJ TOTO TCF33161GTW S2: 蝦皮購物 - 簡單賣生活館 〈原廠保固〉TOTO TCF33161GTW S2 標準款 附發票 除菌溫水洗淨便座 免治馬桶 溫熱便座 型號/規格不相符。"
+      "converted": 11300,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JW0LW",
+      "sourceTitle": "PChome｜TOTO TCF33161GTW S2",
+      "evidenceSnippet": "2026-11-12 查核 PChome 商品 DMAL6W-A900JW0LW（TOTO TCF33161GTW S2），同款新品公開單件價 NT$11,300，當時庫存 4 件。同日公開紀錄見查核來源。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限標準款便座，需自行安裝，排除其他 S2 型號。採本站歷次查核中可驗證的低點，未另扣個人券、點數與信用卡回饋。原通路頁會隨活動變價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1907,7 +1907,7 @@
       "currency": "USD",
       "amount": 479.99,
       "converted": 15855,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-25 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Swash CL1700 同規格原購買頁公開價 USD 479.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1953,7 +1953,7 @@
       "sourceKind": "official_sale",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-25 USD/TWD 匯率換算。"
+      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-26 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",

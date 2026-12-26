@@ -349,16 +349,16 @@
     "releaseDate": "2025",
     "historicalLow": {
       "status": "found",
-      "amount": 15200,
+      "amount": 14079,
       "currency": "TWD",
-      "converted": 15200,
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Tineco-%E6%B7%BB%E5%8F%AF-Switch-S7-Stretch%E5%A4%9A%E5%B7%A5%E5%B9%B3%E8%BA%BA%E6%B4%97%E5%9C%B0%E5%90%B8%E5%A1%B5%E5%99%A8-22000Pa-5%E5%88%86%E9%90%98%E9%80%9F%E4%B9%BE-11979820.html",
-      "sourceTitle": "Tineco Switch S7 Stretch 同型號原通路商品頁",
-      "evidenceSnippet": "2026-11-02 人工核對同型號新品公開價 15200 TWD，低於既有史低 17559。Yahoo所選同型號主商品公開價15200元，原頁可訂購；不扣個人券、信用卡、點數或贈品。本次實讀活動有效至2026-12-31T23:59:59+08:00，不是沿用昨日活動期限。",
-      "sourceKind": "retailer_page",
+      "converted": 14079,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAXB5-A900JFCJP",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Tineco Switch S7 Stretch",
+      "evidenceSnippet": "PChome DMAXB5-A900JFCJP 的 Tineco Switch S7 Stretch，Lowcast 共記錄 95 天，2026-12-12 的公開價為期間最低 NT$14,079。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-11-02",
-      "note": "同型號可信新品公開價；排除個人券、點數、信用卡回饋、二手、福利、展示、拆封與整新品。"
+      "checkedAt": "2026-12-26",
+      "note": "限 22,000 Pa 一機五用版，排除蒸氣版。僅採追蹤期間公開價，未扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1520,16 +1520,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 13880,
+      "amount": 13199,
       "currency": "TWD",
-      "converted": 13880,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=542839592&cgp=13880",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【Tineco 添可】S7 Stretch Steam 蒸氣旗艦洗地機 160°C蒸氣除菌 80分鐘長續航 5分鐘速烘乾",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「蝦皮商城 - 尋覓3C影音 / 【Tineco 添可】S7 Stretch Steam 蒸氣旗艦洗地機 160°C蒸氣除菌 80分鐘長續航 5分鐘速烘乾」最低價為 NT$13,880，最低點日期 2026-07-09。",
+      "converted": 13199,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAXB5-A900JP6TZ",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Tineco S7 Stretch Steam",
+      "evidenceSnippet": "PChome DMAXB5-A900JP6TZ 的 Tineco S7 Stretch Steam，Lowcast 共記錄 90 天，2026-12-12 的公開價為期間最低 NT$13,199。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "checkedAt": "2026-12-26",
+      "note": "限 160 度蒸氣洗地機，排除 Switch 組合。僅採追蹤期間公開價，未扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1716,16 +1716,16 @@
     "releaseDate": "2025-07-17",
     "historicalLow": {
       "status": "found",
-      "amount": 12999,
+      "amount": 12319,
       "currency": "TWD",
-      "converted": 12999,
-      "sourceUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14509178",
-      "sourceTitle": "Tineco S9 Artist Pro 同型號原通路商品頁",
-      "evidenceSnippet": "2026-10-31 人工核對同型號新品公開價 12999 TWD，低於既有史低 13618。(AI全向助航/5分鐘速乾/85度熱水洗/電解水除菌) 載入價格中... Home \\ 品牌旗艦 \\ Ecovacs 科沃斯 \\ Tineco添可洗地機 \\ 洗地機 極光洗地，藝術淨界 Tineco 添可 MOMO獨家限定-S9 Artist Pro平躺速烘吸塵洗地機(AI助航/5分鐘速乾/85度熱水洗/電解水除菌) AI 360°助航 即時電解水，除菌率99.99% 防纏鋼齒設計，告別毛髮纏繞 品號： 14509178 相關商品： Switch S7 15499 元 S9 全配組 14111 元 促銷價 $ 12,999 元 賣貴通報 市售價 $ 24,888 元 品牌名稱 : Tineco 添可 結帳方式 : 信用卡 \\ 無卡分期 \\ 行動支付 \\ 超商付款 \\ 銀聯卡 刷mo卡享3%，回饋上限翻倍至2千 保固資訊 : 2年保固期 更多 配送方式 : momo宅配/離島配送 數量 : 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 折價券 : 特惠商品，不適用折價券 加入追蹤 點點賺 我要推薦 熱門推薦 熱銷排行 購物車 結帳 TOP",
-      "sourceKind": "retailer_page",
+      "converted": 12319,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAXB5-A900JCN6G",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Tineco S9 Artist Pro",
+      "evidenceSnippet": "PChome DMAXB5-A900JCN6G 的 Tineco S9 Artist Pro，Lowcast 共記錄 95 天，2026-12-13 的公開價為期間最低 NT$12,319。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-10-31",
-      "note": "同型號可信新品公開價；排除個人券、點數、信用卡回饋、二手、福利、展示、拆封與整新品。"
+      "checkedAt": "2026-12-26",
+      "note": "限 AI 全向助航 Pro 版，排除其他 S9 機型。僅採追蹤期間公開價，未扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2268,7 +2268,7 @@
       "currency": "USD",
       "amount": 799.99,
       "converted": 26425,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-25 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2316,7 +2316,7 @@
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-25 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-26 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3891,11 +3891,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 7111,
-    "converted": 7111,
+    "amount": 7888,
+    "converted": 7888,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對 PChome 商品原頁、同型號商品編號與庫存",
-    "note": "PChome 12 月 24 至 25 日單件折扣價，未折抵個人折價券、點數或刷卡回饋。"
+    "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-26 PChome 同EFW81713公開價NT$7,888，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
   },
   "image": "https://www.electrolux.com.tw/globalassets/appliances/vacuum-cleaner/efw81713/efw81713-fr-1500.png?width=375",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAXBD-A900KCKBU",

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-26",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -113278,6 +113278,1222 @@
           "platform": "PChome",
           "url": "https://24h.pchome.com.tw/prod/DMAXB2-A900KPIBL",
           "title": "PChome｜Dreame V50 Pro 主動式割毛手持吸塵器"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-sharp-dw-uw19ht-w",
+      "category": "dehumidifier",
+      "brand": "SHARP",
+      "model": "DW-UW19HT-W",
+      "name": "乾淨方 PRO 19 公升雙氣流變頻除濕機（雪霧白）",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "DW-UW19HT-W 分站查無同型號問題文章。原通路三則評價未見集中故障。",
+      "reviewerNote": "逐筆核對 DW-UW19HT-W 的額定 19 公升版本，排除 UX 聯網型及 UW25HT 的經驗；賣場同姓遮罩不計兩個帳號。",
+      "candidateReviews": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ08-A900K0ER8",
+          "title": "19公升 乾淨方PRO 雙氣流變頻美學除濕機 (DW-UW19HT-W)",
+          "locator": "商品評價第 1 頁，2026/09/06 等共 3 則",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "林**",
+            "陳**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一則肯定除濕效果及水箱取用，另兩則只見評分。",
+          "specificReason": "其餘未留具體使用文字，無法認定任何同款故障或獨立回報者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_sku_review_section"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DW-UW19HT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22DW-UW19HT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DW-UW19HT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22DW-UW19HT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"DW-UW19HT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22DW-UW19HT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DW-UW19HT-W\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22DW-UW19HT-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DW-UW19HT-W\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DW-UW19HT-W%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DW-UW19HT-W\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DW-UW19HT-W%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"DW-UW19HT-W\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DW-UW19HT-W%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DW-UW19HT-W\" ",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DW-UW19HT-W%22%20"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ08-A900K0ER8",
+          "title": "19公升 乾淨方PRO 雙氣流變頻美學除濕機 (DW-UW19HT-W)"
+        }
+      ]
+    },
+    {
+      "id": "purifier-sharp-fu-s42t-l",
+      "category": "purifier",
+      "brand": "SHARP",
+      "model": "FU-S42T-L",
+      "name": "Purefit mini 智慧迷你方空氣清淨機（小岩灰）",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
+      "reviewBatch": "purifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "FU-S42T-L 完整型號在專題、交易與購前詢問中出現。44 則賣場評價中，一則提及感測與貼合，沒有跨站達標的同一問題。",
+      "reviewerNote": "只核對 FU-S42T-L 聯網版。兩款 FU-S40T 顏色、共用濾網的單售頁與匿名帳號未計為獨立作者。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/promotion.php?id=2674",
+          "title": "SHARP 迷你方 Purefit 雙向速淨 mini 空氣美學機 小巧淨化力強！ - Mobile01",
+          "locator": "專題報導「迷你方」三種顏色及連網機種段落",
+          "exactModel": true,
+          "reviewedAuthors": [],
+          "independentAuthors": 0,
+          "sourceExcerpt": "Mobile01 專題列出小岩灰 FU-S42T-L 的 Wi-Fi 感測和遠端控制。",
+          "specificReason": "屬商品專題介紹，無可辨識的使用者親述同款異常。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Tainan/M.1775405729.A.224.html",
+          "title": "[交易] SHARP 迷你方 空氣清淨機 - 看板 Tainan - 批踢踢實業坊",
+          "locator": "Tainan 主文交易物品欄",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "GEPT"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "出售台南面交的小岩灰 FU-S42T-L，明列全新未拆。",
+          "specificReason": "賣方明示未開封，無法由出售原因推論產品使用問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/257753842",
+          "title": "#求助 新家&有小寶寶空氣清淨機(內有選手) - 居家生活板 | Dcard",
+          "locator": "居家生活板主文選手 1",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "輔仁大學（匿名）"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "發文者考慮入住新家，第一個候選為 SHARP 聯網版。",
+          "specificReason": "購前比較五款機器的需求，沒有在家使用本機後的異常紀錄。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMAU6T-A900J2FZE",
+          "title": "迷你方Purefit雙向速淨智慧空氣清淨機Wi-Fi版(FU-S42T-L)",
+          "locator": "商品評價共 15 頁，第 7 頁黃** 的淨化、靜音與耗材欄",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "黃**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一位買家認為自動偵測較不靈敏，提到濾網貼合及按鍵聲。",
+          "specificReason": "僅同一遮罩帳號的個別觀察，三項現象分開核對，未找到第二站同型號集中回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_sku_review_section"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"FU-S42T-L\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22FU-S42T-L%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"FU-S42T-L\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22FU-S42T-L%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"FU-S42T-L\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22FU-S42T-L%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"FU-S42T-L\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22FU-S42T-L%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"FU-S42T-L\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22FU-S42T-L%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"FU-S42T-L\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22FU-S42T-L%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"FU-S42T-L\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22FU-S42T-L%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"FU-S42T-L\" ",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22FU-S42T-L%22%20"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/promotion.php?id=2674",
+          "title": "SHARP 迷你方 Purefit 雙向速淨 mini 空氣美學機 小巧淨化力強！ - Mobile01"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Tainan/M.1775405729.A.224.html",
+          "title": "[交易] SHARP 迷你方 空氣清淨機 - 看板 Tainan - 批踢踢實業坊"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/257753842",
+          "title": "#求助 新家&有小寶寶空氣清淨機(內有選手) - 居家生活板 | Dcard"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMAU6T-A900J2FZE",
+          "title": "迷你方Purefit雙向速淨智慧空氣清淨機Wi-Fi版(FU-S42T-L)"
+        }
+      ]
+    },
+    {
+      "id": "purifier-panasonic-f-p90mh",
+      "category": "purifier",
+      "brand": "Panasonic",
+      "model": "F-P90MH",
+      "name": "nanoe X 18 坪寵物模式空氣清淨機（石墨黑）",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
+      "reviewBatch": "purifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "F-P90MH 的討論多為選購文與開箱。129 則賣場評價中兩則涉及偵測靈敏度，遮罩姓名無法確認獨立身分，沒有跨站六人回報同一問題。",
+      "reviewerNote": "逐頁比對 F-P90MH 的 PTT、Mobile01、Dcard 及同商品賣場。相同討論串的行動版、分頁及回覆不重複計人，未把未顯示的留言當成證據。排除不同風量、說明書錯置及他牌故障。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7325652",
+          "title": "養狗後才知道空氣清淨機有多重要！Panasonic F-P90MH 一個月使用心得 - Mobile01",
+          "locator": "文章 93840322",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "塔克嘉"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "養狗後在客廳沙發旁擺放一個月，分享機身占地及清潔。",
+          "specificReason": "描述擺放順利，未提出感測器反應遲緩或故障的親身案例。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=7325652",
+          "title": "養狗後才知道空氣清淨機有多重要！Panasonic F-P90MH 一個月使用心得 - Mobile01",
+          "locator": "文章 93840322，第一頁參數",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "塔克嘉"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "同篇養狗後的使用心得，提及直立機身及空間。",
+          "specificReason": "網址帶第一頁參數，作者與原文編號相同，排除重複頁面。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7325652",
+          "title": "養狗後才知道空氣清淨機有多重要！Panasonic F-P90MH 一個月使用心得 - Mobile01",
+          "locator": "行動版主文，主題 7325652",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "塔克嘉"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "手機版同一客廳的養狗家庭使用心得。",
+          "specificReason": "與桌面版討論串一致，行動版網址不增加獨立作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7054911",
+          "title": "Panasonic F-P90MH 空氣清淨機，強勁黑科技，極速淨化好空氣 - Mobile01",
+          "locator": "文章 90768242",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "hellohuhuu"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "透過試用招募體驗空氣清淨機，並介紹自家原有冷氣。",
+          "specificReason": "試用描述技術與使用情境，沒有同款偵測器故障的直接回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7157124",
+          "title": "〖使用心得〗三個月濾網灰塵超驚人 感謝Panasonic F-P90MH空氣清淨機改善過敏 - Mobile01",
+          "locator": "文章 92000471",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "candyjr"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "使用三個月後取下濾網，發現堆積不少灰塵。",
+          "specificReason": "作者對使用結果表示滿意，沒有指出濾網或感測器故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7037043",
+          "title": "請推薦 空氣清淨機 (第2頁) - Mobile01",
+          "locator": "第 2 頁文章 90628312",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Miley123"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "提到機器在貓咪旁使用的聲量與清洗經驗。",
+          "specificReason": "對運轉聲與清潔均為肯定，未有異音或其他故障現象。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7053063",
+          "title": "《Panasonic F-P90MH空氣清淨機》使用心得｜空汙的守護者Nanoe™ X - Mobile01",
+          "locator": "文章 90746813 的運作噪音段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "阿良唯"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "使用手錶比較不同風量的聲音，亦分享寵物模式。",
+          "specificReason": "不同檔位聲量比較沒有指出持續異音或同一故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6969834",
+          "title": "Panasonic 空氣清淨機 F-P90MH 體驗｜搭載寵物模式、甲醛 / PM2.5 全面淨化！ - Mobile01",
+          "locator": "文章 89781763，電源線說明",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "吉姆林"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "評測者指出電源線沒有自動回捲設計。",
+          "specificReason": "使用便利性取捨，單篇評測未能支持跨站集中事件。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7053063",
+          "title": "《Panasonic F-P90MH空氣清淨機》使用心得｜空汙的守護者Nanoe™ X - Mobile01",
+          "locator": "行動版主題 7053063",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "阿良唯"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "手機版與桌機版同樣記錄了手錶量測風扇聲音的過程。",
+          "specificReason": "相同帳號在同一文章的行動頁，沒有第二位獨立回報者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7055009",
+          "title": "〖試用〗台灣生產製造Panasonic F-P90MH空氣清淨機，搭載100倍nanoeX健康科技幫助室內空間快速恢復清新的IoT智慧健康家電 - Mobile01",
+          "locator": "文章 90769252",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "hy321250"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "因冬季空氣與客廳異味而申請十八坪機種試用。",
+          "specificReason": "發文動機是試用前的環境異味，不足以主張機器使用中損壞。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=6969834",
+          "title": "Panasonic 空氣清淨機 F-P90MH 體驗｜搭載寵物模式、甲醛 / PM2.5 全面淨化！ - Mobile01",
+          "locator": "行動版主題 6969834",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "吉姆林"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "同篇實測說明電源線需自行收整。",
+          "specificReason": "手機頁與桌面版同篇，電源線意見未新增獨立使用者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=290&t=7165928",
+          "title": "貓奴必備！Panasonic F-P90MH 使用心得分享 - Mobile01",
+          "locator": "文章 92099160",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "橙色小姐"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "養貓家庭分享 F-P90MH 的實際使用心得。",
+          "specificReason": "沒有記載同型號頻繁感測失靈或多名獨立使用者親述的相同問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1752654287.A.68D.html",
+          "title": "[挑選] 請益針對防塵蟎過敏的空氣清淨機 - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance 主文商品一",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Cesko"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "在約 16 坪房間尋找安靜的機型並列入 Panasonic。",
+          "specificReason": "過敏及音量是購買前的挑選條件，沒有使用該款後的異常描述。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1753175166.A.F6A.html",
+          "title": "[問題] 空氣清淨機選擇/短毛貓 - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance 型號 1 及使用環境",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "lstanley7"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "客餐廳有一隻短毛貓，屋主比較國際牌及 LG。",
+          "specificReason": "新裝潢環境的購前比較，沒有提及本型號已實際發生故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1761294883.A.AF2.html",
+          "title": "[挑選] 過敏和寵物空清機推薦 - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance 主文商品 3",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "ckbfl"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "約 17 坪空間欲添購清淨機，列出三個品牌。",
+          "specificReason": "針對新生兒與家貓環境詢問選擇，未指稱同款感測異常。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1750732116.A.101.html",
+          "title": "[挑選] 寵物空氣清淨機(國際牌/伊萊克斯) - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance 主文及 lcxiann 推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "andisay2002"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "換毛期想比較國際牌與伊萊克斯，留言另提自動模式感受。",
+          "specificReason": "主文尚未購買，留言缺乏可獨立綁定型號與重現條件的故障資料。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1742787279.A.E01.html",
+          "title": "[挑選] 國際牌 Honeywell 空氣清淨機挑選 - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance 主文商品一及回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "mentine"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "比較國際牌與 Honeywell 的集毛需求。",
+          "specificReason": "購前詢問，回文故障提到的是其他品牌，不能計入此款。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/cat/M.1774526655.A.D30.html",
+          "title": "[問題] 空氣清淨機選擇 - 看板 cat - 批踢踢實業坊",
+          "locator": "cat 板 04/08 20:08 推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "rax1010"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "回覆者使用 Panasonic 寵物模式並認可風力與除味速度。",
+          "specificReason": "同一帳號的連續兩行均屬正面使用經驗，沒有異味殘留的回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1761017491.A.561.html",
+          "title": "[挑選] 寵物空氣清淨機選擇（LG vs 伊萊克斯） - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance 10/29 14:57 推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "chrisgame"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "提出另外選用 F-P90MH，提到寵物模式與濾網清潔。",
+          "specificReason": "回覆描述風量足夠與濾網好洗，無本人遇到的故障情境。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1728991249.A.448.html",
+          "title": "[挑選] 求推薦18坪空氣清淨機 - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance 客廳 18 坪選購文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Elsa8011"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "要為客廳添購設備，在國際牌與 Honeywell 間挑選。",
+          "specificReason": "換季困擾是選購動機，無法視為這台清淨機造成的不良反應。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/pet/p/255561766",
+          "title": "幫選單貓家庭適用空氣清淨機（內有選手！） - 寵物板 | Dcard",
+          "locator": "寵物板主文候選二",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "亞洲大學（匿名）"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "正在挑選單貓家庭使用的機器，徵詢已購者意見。",
+          "specificReason": "貼文所提除異味功能的疑問對應另一候選，未實際回報此款故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/258122000/b/6",
+          "title": "#求助 除甲醛、菸味空氣清淨機(內有選手) - B6 留言 | Dcard",
+          "locator": "居家生活板留言 B6",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "iewyam"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "主題有列本型號，回覆討論室內通風與購置清淨機的需求。",
+          "specificReason": "未陳述自己使用國際牌這台機器的情況，不計為親身回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/260016403",
+          "title": "#發問 #發問 除甲醛空氣清淨機挑選（Dyson/Electrolux) - 居家生活板 | Dcard",
+          "locator": "居家生活板原文兩款候選",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "國立臺中教育大學（匿名）"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "原文要求比較 Dyson 與 Electrolux 的實際使用感受。",
+          "specificReason": "可見原文沒有列出國際牌本型號，搜尋摘要不足以認定為同款。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/258122000/b/1",
+          "title": "#求助 除甲醛、菸味空氣清淨機(內有選手) - B1 留言 | Dcard",
+          "locator": "居家生活板留言 B1",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "快樂生活者"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "貼文第二候選是國際牌，但留言推薦自用的逸新。",
+          "specificReason": "本人使用的品牌與指定機型並不一致，不能併入故障統計。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/257652539",
+          "title": "除甲醛 空氣清淨機推薦 - 居家生活板 | Dcard",
+          "locator": "居家生活板三款清單",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "KWX"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "只見 Honeywell、Sharp 及 Philips 三個候選。",
+          "specificReason": "可讀原頁未找到對應的國際牌機器使用報告，排除搜尋摘要。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/pet/p/260160937",
+          "title": "#分享 多狗家庭推薦空氣清淨機-國際牌F-P90MH - 寵物板 | Dcard",
+          "locator": "寵物板多狗家庭主文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "嘉南藥理大學（匿名）"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "使用一個多月後肯定面板操作與手機查看用電的便利性。",
+          "specificReason": "描述使用前的換毛困擾與選購後改善，沒有直接報告偵測失效。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/261303764",
+          "title": "#發問 #發問 空氣清淨機選擇 - 居家生活板 | Dcard",
+          "locator": "居家生活板 19 坪選購文",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "亞洲大學（匿名）"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "候選為兩台飛利浦與一台 LG 寵物機。",
+          "specificReason": "本文未出現國際牌同型號的親身使用經驗，搜尋結果未能複核。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/258122000/b/9",
+          "title": "#求助 除甲醛、菸味空氣清淨機(內有選手) - B9 留言 | Dcard",
+          "locator": "居家生活板留言 B9",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "真理大學（匿名）"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "留言提的是飛利浦濾網，主題選項另列國際牌。",
+          "specificReason": "回文談比較品而非國際牌實機使用狀況，不能計為同款負評。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/258122000",
+          "title": "#求助 除甲醛、菸味空氣清淨機(內有選手) - 居家生活板 | Dcard",
+          "locator": "居家生活板主文選手二",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "國立政治大學（匿名）"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "裝潢後因室內氣味而比較三種候選機器。",
+          "specificReason": "還在尋找使用心得，未提供已持有機器及故障的直接經驗。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMAU05-A900H3OAE",
+          "title": "nanoeX 18坪空氣清淨機 黑 F-P90MH",
+          "locator": "43 頁共 129 則，第 2、9、16、43 頁",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "莊**",
+            "趙**",
+            "林**",
+            "陳**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "兩則提到感測靈敏度偏低，另有強風音量及吸毛表現的意見。",
+          "specificReason": "感測相關僅兩則，均為單站遮罩暱稱。不同檔位的風聲、吸附寵物毛及包裝說明書的意見另計，未達跨站六人。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_sku_review_section"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"F-P90MH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22F-P90MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"F-P90MH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22F-P90MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"F-P90MH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22F-P90MH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"F-P90MH\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22F-P90MH%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"F-P90MH\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-P90MH%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"F-P90MH\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-P90MH%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"F-P90MH\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-P90MH%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"F-P90MH\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P90MH%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7325652",
+          "title": "養狗後才知道空氣清淨機有多重要！Panasonic F-P90MH 一個月使用心得 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=7325652",
+          "title": "養狗後才知道空氣清淨機有多重要！Panasonic F-P90MH 一個月使用心得 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7325652",
+          "title": "養狗後才知道空氣清淨機有多重要！Panasonic F-P90MH 一個月使用心得 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7054911",
+          "title": "Panasonic F-P90MH 空氣清淨機，強勁黑科技，極速淨化好空氣 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7157124",
+          "title": "〖使用心得〗三個月濾網灰塵超驚人 感謝Panasonic F-P90MH空氣清淨機改善過敏 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7037043",
+          "title": "請推薦 空氣清淨機 (第2頁) - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7053063",
+          "title": "《Panasonic F-P90MH空氣清淨機》使用心得｜空汙的守護者Nanoe™ X - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6969834",
+          "title": "Panasonic 空氣清淨機 F-P90MH 體驗｜搭載寵物模式、甲醛 / PM2.5 全面淨化！ - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=7053063",
+          "title": "《Panasonic F-P90MH空氣清淨機》使用心得｜空汙的守護者Nanoe™ X - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7055009",
+          "title": "〖試用〗台灣生產製造Panasonic F-P90MH空氣清淨機，搭載100倍nanoeX健康科技幫助室內空間快速恢復清新的IoT智慧健康家電 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=6969834",
+          "title": "Panasonic 空氣清淨機 F-P90MH 體驗｜搭載寵物模式、甲醛 / PM2.5 全面淨化！ - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=290&t=7165928",
+          "title": "貓奴必備！Panasonic F-P90MH 使用心得分享 - Mobile01"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1752654287.A.68D.html",
+          "title": "[挑選] 請益針對防塵蟎過敏的空氣清淨機 - 看板 E-appliance - 批踢踢實業坊"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1753175166.A.F6A.html",
+          "title": "[問題] 空氣清淨機選擇/短毛貓 - 看板 E-appliance - 批踢踢實業坊"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1761294883.A.AF2.html",
+          "title": "[挑選] 過敏和寵物空清機推薦 - 看板 E-appliance - 批踢踢實業坊"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1750732116.A.101.html",
+          "title": "[挑選] 寵物空氣清淨機(國際牌/伊萊克斯) - 看板 E-appliance - 批踢踢實業坊"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1742787279.A.E01.html",
+          "title": "[挑選] 國際牌 Honeywell 空氣清淨機挑選 - 看板 E-appliance - 批踢踢實業坊"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/cat/M.1774526655.A.D30.html",
+          "title": "[問題] 空氣清淨機選擇 - 看板 cat - 批踢踢實業坊"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1761017491.A.561.html",
+          "title": "[挑選] 寵物空氣清淨機選擇（LG vs 伊萊克斯） - 看板 E-appliance - 批踢踢實業坊"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1728991249.A.448.html",
+          "title": "[挑選] 求推薦18坪空氣清淨機 - 看板 E-appliance - 批踢踢實業坊"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/pet/p/255561766",
+          "title": "幫選單貓家庭適用空氣清淨機（內有選手！） - 寵物板 | Dcard"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/258122000/b/6",
+          "title": "#求助 除甲醛、菸味空氣清淨機(內有選手) - B6 留言 | Dcard"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/260016403",
+          "title": "#發問 #發問 除甲醛空氣清淨機挑選（Dyson/Electrolux) - 居家生活板 | Dcard"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/258122000/b/1",
+          "title": "#求助 除甲醛、菸味空氣清淨機(內有選手) - B1 留言 | Dcard"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/257652539",
+          "title": "除甲醛 空氣清淨機推薦 - 居家生活板 | Dcard"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/pet/p/260160937",
+          "title": "#分享 多狗家庭推薦空氣清淨機-國際牌F-P90MH - 寵物板 | Dcard"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/261303764",
+          "title": "#發問 #發問 空氣清淨機選擇 - 居家生活板 | Dcard"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/258122000/b/9",
+          "title": "#求助 除甲醛、菸味空氣清淨機(內有選手) - B9 留言 | Dcard"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/258122000",
+          "title": "#求助 除甲醛、菸味空氣清淨機(內有選手) - 居家生活板 | Dcard"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMAU05-A900H3OAE",
+          "title": "nanoeX 18坪空氣清淨機 黑 F-P90MH"
+        }
+      ]
+    },
+    {
+      "id": "wifi-asus-4g-be58",
+      "category": "wifi",
+      "brand": "ASUS",
+      "model": "4G-BE58",
+      "name": "BE3600 雙頻 Wi-Fi 7 4G LTE 無線路由器（單入）",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
+      "reviewBatch": "wifi",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "4G-BE58 的 11 則賣場評價中有更新頻率及體積意見，四個分站搜尋未找出同型號的集中故障。",
+      "reviewerNote": "限定內建 LTE 的 4G-BE58，未沿用同名尾碼的旅行路由器、RT 或 TUF 系列抱怨，也不把大機身視為故障。",
+      "candidateReviews": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DRAFJ5-A900K4ITI",
+          "title": "4G-BE58 BE3600 4G LTE WiFi 7雙頻 SIM卡無線路由器(分享器)",
+          "locator": "商品評價 4 頁，第 1 頁 2026/10/21、09/30",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "詹**",
+            "賴**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "有買家覺得軟體更新頻繁，另有人反映機器比預期大。",
+          "specificReason": "兩種使用感受互不相同。未見跨站多人回報更新造成的同一連線故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_sku_review_section"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"4G-BE58\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%224G-BE58%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"4G-BE58\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%224G-BE58%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"4G-BE58\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%224G-BE58%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"4G-BE58\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%224G-BE58%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"4G-BE58\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%224G-BE58%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"4G-BE58\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%224G-BE58%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"4G-BE58\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%224G-BE58%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"4G-BE58\" ",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%224G-BE58%22%20"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DRAFJ5-A900K4ITI",
+          "title": "4G-BE58 BE3600 4G LTE WiFi 7雙頻 SIM卡無線路由器(分享器)"
+        }
+      ]
+    },
+    {
+      "id": "wifi-tplink-deco-be65-5g",
+      "category": "wifi",
+      "brand": "TP-Link",
+      "model": "Deco BE65-5G",
+      "name": "BE9300 三頻 Wi-Fi 7 5G 行動網路 Mesh 路由器（單入）",
+      "status": "completed",
+      "reviewedAt": "2026-12-26",
+      "reviewBatch": "wifi",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "Deco BE65-5G 搜得開箱、展場報導和論壇清單。台灣賣場 9 則評價未見同一問題達跨站門檻。",
+      "reviewerNote": "核對 Deco BE65-5G 行動版，排除一般 BE65、BE25 及英式插頭開箱中其他裝置的訊號問題。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7226483",
+          "title": "DECO BE65-5G簡易開箱 - Mobile01",
+          "locator": "首篇文章 92802847，外箱和英國插頭段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "windowme999"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者展示英式插頭，以轉接頭接上遠傳 5G，回文另有手機熱點問題。",
+          "specificReason": "開箱機器的插頭版本不同，回覆中的訊號問題來自手機熱點，不能算台灣通路本機故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=6907971",
+          "title": "〖CES2024〗tp-Link WiFi 7 新品大軍齊出！搭配 Tapo 系列智慧家庭套件更完整 - Mobile01",
+          "locator": "文章 89032444，行動路由器段落",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "陳拔"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "CES 2024 現場介紹插 5G SIM 卡及三個 2.5GbE 埠。",
+          "specificReason": "展覽現場規格報導，未有購買後本人實際遇到的連線異常。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topiclist.php?f=110&p=7",
+          "title": "基地台與分享器 - Mobile01",
+          "locator": "基地台與分享器清單第 7 頁",
+          "exactModel": false,
+          "reviewedAuthors": [],
+          "independentAuthors": 0,
+          "sourceExcerpt": "原頁是討論清單，顯示多個廠牌與主題的回覆時間。",
+          "specificReason": "列表頁會隨時間移動，未能還原獨立同款的原始問題回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DRAN5B-A900JS1SL",
+          "title": "Deco BE65-5G Wi-Fi 7 BE9300 三頻 5G/4G無線路由器 2.5G wifi分享器 網狀路由器 LTE路由器",
+          "locator": "商品評價第 1 至 3 頁，共 9 則",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "鄧**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "有兩筆遮罩同姓評價肯定網速與便利性，其他多為星等。",
+          "specificReason": "無法將僅有評分的項目視為問題描述，相同遮罩亦不足以區別帳號。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-26",
+          "reviewBasis": "manual_original_sku_review_section"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Deco BE65-5G\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Deco%20BE65-5G%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Deco BE65-5G\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Deco%20BE65-5G%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Deco BE65-5G\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Deco%20BE65-5G%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Deco BE65-5G\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Deco%20BE65-5G%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Deco BE65-5G\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Deco%20BE65-5G%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Deco BE65-5G\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Deco%20BE65-5G%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Deco BE65-5G\" 使用 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Deco%20BE65-5G%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Deco BE65-5G\" ",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Deco%20BE65-5G%22%20"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7226483",
+          "title": "DECO BE65-5G簡易開箱 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=6907971",
+          "title": "〖CES2024〗tp-Link WiFi 7 新品大軍齊出！搭配 Tapo 系列智慧家庭套件更完整 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topiclist.php?f=110&p=7",
+          "title": "基地台與分享器 - Mobile01"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DRAN5B-A900JS1SL",
+          "title": "Deco BE65-5G Wi-Fi 7 BE9300 三頻 5G/4G無線路由器 2.5G wifi分享器 網狀路由器 LTE路由器"
         }
       ]
     }

@@ -593,12 +593,12 @@
     "name": "SAKURA DH1628 瓦斯瞬熱式（FE 強制排氣）",
     "price": {
       "currency": "TWD",
-      "amount": 20025,
-      "converted": 20025,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "amount": 18824,
+      "converted": 18824,
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "Yahoo 自營 DH1628 公開單件價 NT$20,025，未計入贈品、個人優惠或信用卡回饋。下單時請依家中氣源選擇天然或桶裝瓦斯版本。"
+      "note": "2026-12-26 Yahoo購物中心同DH1628公開價NT$18,824，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T05:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",

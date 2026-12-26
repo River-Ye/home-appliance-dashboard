@@ -264,17 +264,17 @@
     ],
     "releaseDate": "2024-09-24",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3390,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "已查PRO X SUPERLIGHT 2 DEX黑色價格與跨站歷史。BigGo本次可讀3990與酷澎3590等當期價，沒有可復現日期低點；韓國Alltimeprice列黑7360的159000韓元，但6/22日期只出現在AI摘要，完整歷史在App且未核原零售會員條件，不採作可靠史低。保留價格追蹤候選，不用3990現價補成史低。"
+      "converted": 3390,
+      "sourceUrl": "https://store.logitech.tw/products/superlight2dex",
+      "sourceTitle": "羅技台灣旗艦店｜Logitech 910-007360",
+      "evidenceSnippet": "2026-12-07 查核 羅技台灣旗艦店 商品 910-007360（Logitech 910-007360），同款新品公開單件價 NT$3,390，當時可下單。同日公開紀錄見查核來源。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限黑色 PRO X SUPERLIGHT 2 DEX，排除一般版。採本站歷次查核中可驗證的低點，未另扣個人券、點數與信用卡回饋。原通路頁會隨活動變價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1361,17 +1361,17 @@
     "image": "https://store.logitech.tw/cdn/shop/products/mx-anywhere-3s-472144.jpg?v=1770130977&width=1220",
     "releaseDate": "2023-06-28",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "已查MX Anywhere 3S／910-006935與歷史價格，BigGo、良品價格追蹤及原價屋2026-03-20原文；原價屋同SKU2690是可核促銷但高於目前2490，不能宣稱最低。2340涉及滿額折券，2234候選混商務版；PTT1914未能還原精確顏色／購買原頁，淘寶數字缺台灣保固與版本閉合，不採為此通用版石墨灰史低。"
+      "converted": 1990,
+      "sourceUrl": "https://store.logitech.tw/products/anywhere3s",
+      "sourceTitle": "羅技台灣旗艦店｜Logitech MX Anywhere 3S",
+      "evidenceSnippet": "2026-12-07 查核 羅技台灣旗艦店 商品 910-006935（Logitech MX Anywhere 3S），同款新品公開單件價 NT$1,990，當時可下單。同日公開紀錄見查核來源。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限石墨灰標準版，未計商務版或鍵鼠組合。採本站歷次查核中可驗證的低點，未另扣個人券、點數與信用卡回饋。原通路頁會隨活動變價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2189,8 +2189,8 @@
       "amount": 499,
       "converted": 499,
       "basis": "retailer_current",
-      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "羅技台灣旗艦店 G102 莫蘭紫（910-005856）已售完，保留先前參考價。其他顏色價格另計。"
+      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 G102 莫蘭紫 910-005856 單件公開價 NT$499。未計個人折價券或點數。"
     },
     "installation": {
       "status": "not_stated",
@@ -2198,7 +2198,7 @@
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g102-rgb-650925.jpg?v=1737302398&width=1220",
     "buyUrl": "https://store.logitech.tw/products/g102?variant=40018407653399",
-    "buyLabel": "羅技台灣旗艦店（莫蘭紫售完）",
+    "buyLabel": "羅技台灣旗艦店（910-005856）",
     "specs": [
       "類型：一般平置有線電競滑鼠，G102 LIGHTSYNC第二代莫蘭紫910-005856，非Prodigy",
       "握型／慣用手：一般平置握持；官方未列指定握型與手掌尺寸，側鍵可達性需實際試握",
@@ -2453,17 +2453,17 @@
     "recommendation": "辦公垂直型參考：先試握57°角度與側鍵位置。需要較大握持空間可比較MX Vertical；左手者不可買本筆右手白色版。",
     "releaseDate": "2022-04",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1890,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "已查Lift白色6483的BigGo、韓國Alltimeprice及台灣官店。韓國比價同頁混合MR0094、6483與多個顏色/賣家，57,530韓元和79,000韓元歷史區塊各屬不同選項，未還原與本筆台灣6483相同原始新品通路條件；BigGo原頁讀取失敗，不能採搜尋摘要為史低。2490為本次選定珍珠白的通路現價。"
+      "converted": 1890,
+      "sourceUrl": "https://store.logitech.tw/products/lift?variant=40213292711959",
+      "sourceTitle": "羅技台灣旗艦店｜Logitech Lift",
+      "evidenceSnippet": "2026-12-20 查核 羅技台灣旗艦店 商品 910-006483（Logitech Lift），同款新品公開單件價 NT$1,890，當時可下單。同日公開紀錄見查核來源。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限右手珍珠白版本，不採其他慣用手、顏色或跨區賣場。採本站歷次查核中可驗證的低點，未另扣個人券、點數與信用卡回饋。原通路頁會隨活動變價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3042,17 +3042,17 @@
     "warranty": "台灣官方規格列 1 年有限硬體保固；依購買憑證與台灣原廠條款辦理。",
     "releaseDate": "2025-09-30",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3390,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "查核官方旗艦店同 SKU 現價、Mobile01 首購分享與 exact-model 史低搜尋。Mobile01 NT$2,790 是禮券 NT$1,200 及折價券 NT$200 後個人實付，不能作公開史低；搜尋命中京東轉載未確認台灣同 SKU 的原始新品交易條件。NT$3,690 僅為當日售價，不推定史低。"
+      "converted": 3390,
+      "sourceUrl": "https://store.logitech.tw/products/master4?variant=43460457988119",
+      "sourceTitle": "羅技台灣旗艦店｜Logitech MX Master 4",
+      "evidenceSnippet": "2026-12-07 查核 羅技台灣旗艦店 商品 910-007567（Logitech MX Master 4），同款新品公開單件價 NT$3,390，當時可下單。同日公開紀錄見查核來源。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-26",
+      "note": "限石墨灰單品，不扣首購券及禮券。採本站歷次查核中可驗證的低點，未另扣個人券、點數與信用卡回饋。原通路頁會隨活動變價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
