@@ -298,6 +298,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS40-A900ITUBT",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -314,7 +320,9 @@
       "amount": 28000,
       "converted": 28000,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 28,000，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 28,000，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://i2.momoshop.com.tw/1783611612/goodsimg/0015/024/130/15024130_R_m.webp",
     "buyUrl": "https://www.momoshop.com.tw/product/15024130",
@@ -689,6 +697,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900I7LS6",
+      "value": 5,
+      "count": 13,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -891,6 +905,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900I7PXH",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -989,6 +1009,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IZX3T",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1087,6 +1113,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900I7PXE",
+      "value": 4.7,
+      "count": 6,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1185,6 +1217,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JBQF3",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1281,6 +1319,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K1RGN",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1567,6 +1611,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900I8573",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1862,6 +1912,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JUBVW",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2044,9 +2100,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40616,
+      "converted": 40620,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
       "note": "2026-12-13 Lockin V7 Max 同規格原購買頁公開價 HKD 9,638，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -2604,6 +2660,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IAVXZ",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3004,6 +3066,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900I8ITU",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3151,16 +3219,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 30875,
+      "amount": 29331,
       "currency": "TWD",
-      "converted": 30875,
+      "converted": 29331,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1263351690&cgp=34210",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【FIBRE】琺博FB90築韻 掌靜脈貓眼電子鎖(掌靜脈｜人臉｜指紋｜APP｜遠距解鎖｜密碼｜鑰匙 含基本安裝)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【FIBRE】琺博FB90築韻 掌靜脈貓眼電子鎖(掌靜脈｜人臉｜指紋｜APP｜遠距解鎖｜密碼｜鑰匙 含基本安裝)」最低價為 NT$30,875，最低點日期 2026-03-11。",
+      "sourceTitle": "LBJ 比價撿便宜｜momo FIBRE FB90",
+      "evidenceSnippet": "momo 商品 14526328（FIBRE FB90）對應 LBJ 追蹤編號 1263351690，於 2026-07-23 記錄的公開價為期間最低 NT$29,331。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限 FB90 築韻含基本安裝，特殊門型與額外施工另計。以同一刊登過往日期的公開價格為準，未扣個人券、點數與信用卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3199,6 +3267,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900J43AP",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3995,6 +4069,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQAT0B-A900GKLUM",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4391,6 +4471,12 @@
     "installation": {
       "status": "included_basic",
       "note": "賣場列含基本安裝，須先確認門厚、門向、鎖體、天地栓及特殊施工費用。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IDEPI",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4783,6 +4869,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K2STR",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {

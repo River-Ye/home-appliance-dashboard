@@ -215,7 +215,9 @@
       "amount": 3980,
       "converted": 3980,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DSABRBA900JTLHW/000001_1773730777.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABRB-A900JTLHW",
@@ -400,6 +402,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABON-A900JB1QF",
+      "value": 4.7,
+      "count": 15,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -501,6 +509,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABPD-A900JTLEG",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -703,6 +717,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABOI-A900IC2G2",
+      "value": 5,
+      "count": 25,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1119,6 +1139,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABVO-A900JMD8B",
+      "value": 4.9,
+      "count": 125,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1134,10 +1160,9 @@
       "currency": "TWD",
       "amount": 5968,
       "converted": 5968,
-      "confidence": "2026-12-26 原頁存取受限，未確認當日售價及供貨",
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "保留先前參考價。原頁存取受限，未確認當日售價及供貨，購買前請向通路確認。先前紀錄：2026-12-25 GAME 休閒館 ASUS ProArt PA278QEV 27 吋單台 NT$5,968，未另扣會員券、點數或刷卡回饋。",
-      "retained": true
+      "note": "GAME 休閒館主商品 ASUS PA278QEV，國際條碼 4711387537558 標示現貨。 原頁單件 TWD 5,968，可選購。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABBIA900HKVGI/000001_1718699617.jpg",
     "buyUrl": "https://www.game4fun.com.tw/product/detail/9703?main=05",
@@ -1237,7 +1262,9 @@
       "amount": 7988,
       "converted": 7988,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,988，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,988，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW6A900K6A95/000001_1783555579.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/13254194",
@@ -1940,6 +1967,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABF1-A900I90FS",
+      "value": 4.9,
+      "count": 28,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2041,6 +2074,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABOM-A900GS1DN",
+      "value": 5,
+      "count": 42,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2138,6 +2177,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABOL-A900IIFQG",
+      "value": 4.7,
+      "count": 17,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2730,6 +2775,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABOI-A900K129O",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3118,6 +3169,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABOK-A900HB1B5",
+      "value": 5,
+      "count": 62,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3964,7 +4021,9 @@
       "amount": 22900,
       "converted": 22900,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW5A900K1VVE/000001_1779865665.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900K1VVE",
@@ -4151,6 +4210,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900HZCPE",
+      "value": 4.8,
+      "count": 8,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4167,7 +4232,9 @@
       "amount": 38888,
       "converted": 38888,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 38,888，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 38,888，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW9A900K5BHI/000001_1782298284.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0001232/goodsDetail/TP00012320000398",
@@ -4556,6 +4623,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABOM-A900HIJN3",
+      "value": 4.6,
+      "count": 5,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4887,7 +4960,9 @@
       "amount": 8199,
       "converted": 8199,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hac/h33/274515179241502.jpg",
     "buyUrl": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Monitors/Samsung-ViewFinity-S7-32-inch-UHD-Monitor-S32D706EAC/p/147917",
@@ -4987,7 +5062,9 @@
       "amount": 27900,
       "converted": 27900,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/ls40h850tacxzw/gallery/tw-viewfinity-s8-40s85th-ls40h850tacxzw-552039945?$624_468_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900K0BMC",
@@ -5206,7 +5283,9 @@
       "amount": 69900,
       "converted": 69900,
       "confidence": "ASUS 台灣官方商城 2026-07-26 公開在庫價",
-      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。"
+      "note": "2026-11-04 本輪來源讀取受限或未成功回應，現價及供貨尚未重新確認；金額保留為先前參考價，不能據頁面錯誤推定停產。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://shop.asus.com/media/catalog/product/9/5/9565379b9c805db870350b1f2188d50f_1.png?bg-color=255%2C255%2C255&canvas=439%3A439&fit=bounds&format=auto&height=439&optimize=medium&width=439",
     "buyUrl": "https://shop.asus.com/tw/90lm04n0-b013d1-proart-display-oled-pa27usd.html",
@@ -5406,6 +5485,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABNN-A900JZ32X",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -6104,6 +6189,12 @@
           "targetHost": "mobile01.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900JO7QP",
+      "value": 4.9,
+      "count": 9,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -7737,6 +7828,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22XG32UQDS%22"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KOTZQ",
+    "value": 5,
+    "count": 1,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -7951,6 +8048,12 @@
         ]
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KQGBH",
+    "value": 5,
+    "count": 2,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -8076,6 +8179,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%2245GX950A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DSABRB-A900JMMYW",
+    "value": 5,
+    "count": 6,
+    "checkedAt": "2026-12-27"
   }
 },
   {

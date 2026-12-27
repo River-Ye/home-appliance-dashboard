@@ -3169,16 +3169,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 4274,
+      "amount": 4185,
       "currency": "TWD",
-      "converted": 4274,
+      "converted": 4185,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1220607047&cgp=4274",
-      "sourceTitle": "LBJ 比價撿便宜價格歷史｜momo 購物網 HCG 和成 E7122B 瞬間電能熱水器",
-      "evidenceSnippet": "momo 購物網 HCG 和成 E7122B 瞬間電能熱水器（品號 12829423）。LBJ 價格歷史顯示，2026-10-01 的最低價為 NT$4,274。",
+      "sourceTitle": "LBJ 比價撿便宜｜momo HCG E7122B",
+      "evidenceSnippet": "momo 商品 12829423（HCG E7122B）對應 LBJ 追蹤編號 1220607047，於 2026-12-26 記錄的公開價為期間最低 NT$4,185。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-23",
-      "note": "原商品為不含安裝的主機價。未計配線及安裝費，不套用 E7120W 價格。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。未回溯確認當日庫存。"
+      "checkedAt": "2026-12-27",
+      "note": "限未含安裝的主機，配線與施工另計。以同一刊登過往日期的公開價格為準，未扣個人券、點數與信用卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

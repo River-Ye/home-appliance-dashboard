@@ -619,9 +619,8 @@
         "amount": 1599,
         "converted": 1599,
         "basis": "retailer_current",
-        "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-        "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：3M 官方商城加高支撐型，貨號 ANTI 005，單顆售價。",
-        "retained": true
+        "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+        "note": "3M 加高支撐型 ANTI 005 商品主標及頁內貨號一致。 原頁單件 TWD 1,599，可選購。"
       },
       "buyLabel": "3M 台灣官方商城（ANTI 005）"
     });
@@ -635,9 +634,8 @@
         "amount": 1299,
         "converted": 1299,
         "basis": "retailer_current",
-        "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-        "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：3M 官方商城加高型，貨號 ANTI 004，單顆售價。",
-        "retained": true
+        "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+        "note": "3M 加高型 ANTI 004 商品主標及頁內貨號一致。 原頁單件 TWD 1,299，可選購。"
       },
       "buyLabel": "3M 台灣官方商城（ANTI 004）"
     });
@@ -651,9 +649,8 @@
         "amount": 1199,
         "converted": 1199,
         "basis": "retailer_current",
-        "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-        "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：3M 官方商城標準型，貨號 ANTI 003，單顆售價。",
-        "retained": true
+        "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+        "note": "3M 標準型 ANTI 003 商品主標及頁內貨號一致。 原頁單件 TWD 1,199，可選購。"
       },
       "buyLabel": "3M 台灣官方商城（ANTI 003）"
     });
@@ -1260,9 +1257,8 @@
         "amount": 6880,
         "converted": 6880,
         "basis": "retailer_current",
-        "confidence": "2026-12-26 原頁存取受限，未確認當日售價及供貨",
-        "note": "保留先前參考價。原頁存取受限，未確認當日售價及供貨，購買前請向通路確認。先前紀錄：丹普台灣官方商城，Small 54 × 32 公分，貨號 0001209107。",
-        "retained": true
+        "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+        "note": "丹普台灣官方商城，Small 54 × 32 公分，貨號 0001209107。"
       },
       "buyLabel": "TEMPUR 台灣官方商城（SMALL）",
       "specs": [
@@ -1324,9 +1320,8 @@
         "amount": 11920,
         "converted": 11920,
         "basis": "retailer_current",
-        "confidence": "2026-12-26 原頁存取受限，未確認當日售價及供貨",
-        "note": "保留先前參考價。原頁存取受限，未確認當日售價及供貨，購買前請向通路確認。先前紀錄：丹普台灣官方商城，SmartCool Medium 63 × 43 公分，貨號 0000555473。",
-        "retained": true
+        "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+        "note": "丹普台灣官方商城，SmartCool Medium 63 × 43 公分，貨號 0000555473。"
       },
       "buyLabel": "TEMPUR 台灣官方商城（SmartCool MEDIUM）",
       "specs": [
@@ -1362,6 +1357,40 @@
       },
       "buyLabel": "IKEA 台灣（205.603.64）",
       "description": "這款大尺寸高枕可用 60°C 水洗，適合希望方便清潔的人。"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-3m-mz600");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2990,
+        "converted": 2990,
+        "basis": "retailer_current",
+        "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-25 Yahoo購物中心同MZ600公開價NT$2,990，未另扣個人券、點數與信用卡回饋。"
+      },
+      "buyLabel": "Yahoo購物中心",
+      "historicalLow": {
+        "status": "found",
+        "amount": 2578,
+        "currency": "TWD",
+        "converted": 2578,
+        "sourceUrl": "https://tw.buy.yahoo.com/gdsale/3M-%E9%98%B2%E8%B9%A3%E5%8F%AF%E8%AA%BF%E5%BC%8F%E8%A8%98%E6%86%B6%E6%9E%95-%E5%81%B4%E4%BB%B0%E8%88%92%E7%9C%A0%E5%9E%8B-%E5%85%A7%E9%99%84%E9%98%B2%E8%B9%A3%E6%9E%95%E5%A5%97-8892209.html",
+        "sourceTitle": "Yahoo 購物中心｜3M MZ600",
+        "evidenceSnippet": "2026-12-14 查核 Yahoo 購物中心 商品 8892209（3M MZ600），當時可下單，公開單件價 NT$2,578。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-27",
+        "note": "限側仰舒眠型含枕套，當日單件 2,690 元符合滿 1,212 元折 112 元活動。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
+      },
+      "retailerRating": {
+        "sourceUrl": "https://tw.buy.yahoo.com/gdsale/3M-%E9%98%B2%E8%B9%A3%E5%8F%AF%E8%AA%BF%E5%BC%8F%E8%A8%98%E6%86%B6%E6%9E%95-%E5%81%B4%E4%BB%B0%E8%88%92%E7%9C%A0%E5%9E%8B-%E5%85%A7%E9%99%84%E9%98%B2%E8%B9%A3%E6%9E%95%E5%A5%97-8892209.html",
+        "value": 5,
+        "count": 2,
+        "checkedAt": "2026-12-27"
+      }
     });
   }
 

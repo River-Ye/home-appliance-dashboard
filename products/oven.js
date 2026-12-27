@@ -104,6 +104,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900IXECX",
+      "value": 4.8,
+      "count": 9,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -220,7 +226,9 @@
       "amount": 22406,
       "converted": 22406,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900IXED0/000001_1749708993.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900IXED0",
@@ -421,8 +429,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16514,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "converted": 16516,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Breville Joule Oven Air Fryer Pro 同規格原購買頁公開價 USD 499.95，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -607,6 +615,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900I9LQ2",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1128,6 +1142,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO5DH",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1528,6 +1548,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8",
+      "value": 4.7,
+      "count": 15,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1644,7 +1670,9 @@
       "amount": 14900,
       "converted": 14900,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ0FA900AEX9T/000001_1765349539.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ0F-A900AEX9T",
@@ -1948,9 +1976,9 @@
       "currency": "TWD",
       "amount": 41724,
       "converted": 41724,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同VE8966公開價NT$41,724，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "2026-12-27 PChome 同VE8966公開價NT$41,724，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
@@ -2358,8 +2386,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14864,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
+      "converted": 14865,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 449.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -2657,6 +2685,12 @@
           "queryUrl": "https://www.bing.com/search?q=%22HMR-DA2713%22%20site%3Areddit.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBJ5P-A900HSLQT",
+      "value": 4.4,
+      "count": 17,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2856,6 +2890,101 @@
       "64眼紅外線",
       "台灣公司貨"
     ]
+  },
+{
+  "id": "oven-hitachi-mro-dcs3000",
+  "category": "oven",
+  "brand": "HITACHI",
+  "model": "MRO-DCS3000",
+  "name": "30L 過熱水蒸氣烘烤微波爐（珍珠白）",
+  "rank": 29,
+  "budget": "premium",
+  "score": 87,
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 29900,
+    "converted": 29900,
+    "confidence": "日立台灣官方比較表列建議售價，2026-12-27 核對",
+    "basis": "official_suggested",
+    "note": "原廠建議售價。上市消息已發布，但原廠商品頁仍標示近期上市，部分通路採預購，實際售價及交期請先洽詢。"
+  },
+  "image": "https://www.hitachi-homeappliances.com.tw/upload/products/pgroup21222609015518.jpg",
+  "buyUrl": "https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=C01&prod=MRO-DCS3000",
+  "buyLabel": "日立台灣官方建議售價（交期待確認）",
+  "installation": {
+    "status": "not_stated",
+    "note": "未明列安裝服務。標準散熱空間為上方 30 cm、左右各 20 cm、後方 10 cm。搬運、層架與插座施工另詢。"
+  },
+  "specs": [
+    "容量：30 L，平面爐腔",
+    "微波：最高輸出 950 W，64 眼紅外線感測",
+    "烘烤：熱風最高 250°C，支援雙層料理",
+    "蒸氣：50 至 100°C，另有過熱水蒸氣組合模式",
+    "配件：淺烤盤兩枚、烤架及炸籃",
+    "尺寸：寬 49.3 x 深 48.1 x 高 38.3 cm",
+    "重量：20.5 kg",
+    "電力：110V／60Hz，蒸氣功率 1630 W"
+  ],
+  "description": "一台可做蒸氣料理、微波回溫與雙層烘烤。用兩只淺烤盤分層料理時，可依菜單搭配主菜與配菜。",
+  "pros": [
+    "可用蒸氣加熱，也能用炸籃做無油炸物。",
+    "內建 203 道自動料理，提供中文觸控選單。"
+  ],
+  "cons": [
+    "上方標準散熱距離達 30 cm，矮格櫃不易容納。",
+    "需整理水盒、定期排水與清洗水路，通路交期也待確認。"
+  ],
+  "bestFor": "有寬敞檯面、常蒸煮與烘焙，又需要微波回溫的家庭。",
+  "recommendation": "常做雙層烘烤或蒸氣料理再考慮這款。尺寸採原廠說明書，深度按含把手 48.1 cm 預留，並量好下拉開門及散熱空間。",
+  "voltage": "台灣版 110V／60Hz，依說明書使用專用插座。",
+  "warranty": "日立台灣一般家用商品全機保固 1 年，另有約定依隨附保證書。",
+  "tags": [
+    "蒸氣",
+    "氣炸",
+    "雙層烘烤",
+    "30L"
+  ],
+  "releaseDate": "2026-11-30",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-27",
+    "note": "BigGo 未列同型號比價結果，甫佳標示即將上市。原廠建議售價及未確認供貨的通路報價均不作史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-27",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "\"MRO-DCS3000\" site:mobile01.com",
+        "queryUrl": "https://www.google.com/search?q=%22MRO-DCS3000%22%20site%3Amobile01.com"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "\"MRO-DCS3000\" site:ptt.cc",
+        "queryUrl": "https://www.google.com/search?q=%22MRO-DCS3000%22%20site%3Aptt.cc"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "\"MRO-DCS3000\" site:dcard.tw",
+        "queryUrl": "https://www.google.com/search?q=%22MRO-DCS3000%22%20site%3Adcard.tw"
+      }
+    ]
   }
+}
 ]);
 })();

@@ -423,7 +423,9 @@
       "amount": 2459,
       "converted": 2459,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGRJA900JZFGW/000001_1778056158.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGRJ-A900JZFGW",
@@ -612,6 +614,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAGTU-A900JXNXN",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -913,6 +921,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBB69-A900IHPC0",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -929,7 +943,9 @@
       "amount": 2050,
       "converted": 2050,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 本次無法確認原賣場的同款價格與供貨。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGQ5A900JJ59E/000001_1769669615.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGQ5-A900JJ59E",
@@ -1029,7 +1045,9 @@
       "amount": 3499,
       "converted": 3499,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1TA900HSZYL/000001_1727240766.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBC1T-A900HSZYL",
@@ -1165,17 +1183,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 4412,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Ergotron LX Pro: 蝦皮商城 - GAME休閒館 愛格升 Ergotron LX PRO 桌上型單螢幕支架【GAME休閒館】 型號/規格不相符；LBJ Ergotron LX Pro: 蝦皮商城 - 皮克星電丸 愛格升 Ergotron LX pro 單螢幕支架 愛格升Ergotron 霧面白 水泥灰 消光黑【皮克星】全新現貨 型號/規格不相符；LBJ Ergotron LX Pro: 蝦皮商城 - GAME休閒館 愛格升 Ergotron LX PRO 桌上型單螢幕支架 加高款【GAME休閒館】 型號/規格不相符。"
+      "converted": 4412,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAGUS-A900K7CD8",
+      "sourceTitle": "PChome｜Ergotron LX Pro",
+      "evidenceSnippet": "2026-12-25 查核 PChome 商品 DCAGUS-A900K7CD8（Ergotron LX Pro），當時 API 庫存 20 件，公開折扣價 NT$4,412。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限經典銀 45-682-026 桌上型單螢幕支架，不含雙臂套件。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1214,6 +1232,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAGUS-A900K7CD8",
+      "value": 4.9,
+      "count": 63,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1315,6 +1339,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAX3N-A900HNTHZ",
+      "value": 4.5,
+      "count": 13,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2186,14 +2216,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11913,
+      "converted": 11912,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-26 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-27 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2248,7 +2278,9 @@
       "amount": 3280,
       "converted": 3280,
       "confidence": "Taiwan Access 2026-08-02 exact-model 公開價；頁面標示 InStock，且可見加入購物車與立即購買",
-      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。"
+      "note": "2026-11-04 本輪尚無法由原來源重新核對此完整型號／所選版本與可購價格；金額保留為先前參考價，購前請確認型號、版本及供貨。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://img.shoplineapp.com/media/image_clips/6a55cbb9b20283abcefad1b1/original.jpg?1784007609=&owner_id=5a1cb8de9f9a4f43f800135c",
     "buyUrl": "https://www.taiwanaccess.com.tw/products/backbone-titan-link",
@@ -2457,10 +2489,9 @@
       "currency": "TWD",
       "amount": 5990,
       "converted": 5990,
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：全聯全電商 AAS01R 單支 NT$5,990，廠商宅配，未另計個人優惠。",
-      "retained": true
+      "note": "全聯全電商 AAS01R 主商品，未扣支付回饋。 原頁單件 TWD 5,990，可選購。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/BB9364DD-2E84-41A8-B533-24BEFCE681DC",
     "buyUrl": "https://pxbox.es.pxmart.com.tw/product/750114",

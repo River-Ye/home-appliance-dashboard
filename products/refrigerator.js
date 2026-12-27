@@ -554,6 +554,12 @@
     "installation": {
       "status": "included_basic",
       "note": "含標準安裝與舊機回收。通路約 3–7 個工作天聯絡。偏遠地區、外島不送，無電梯搬運依通路加價。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPACEM-A900KNVHL",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -678,7 +684,9 @@
       "amount": 23100,
       "converted": 23100,
       "confidence": "2026-12-26 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "原刊登未提供 313 L 琉璃白 HRBN5366DF 的購買選項。NT$23,100 為先前參考價，供貨待確認。"
+      "note": "原刊登未提供 313 L 琉璃白 HRBN5366DF 的購買選項。NT$23,100 為先前參考價，供貨待確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -781,13 +789,13 @@
       "currency": "TWD",
       "amount": 33488,
       "converted": 33488,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 Yahoo 購物中心自營 RV41C 單件 NT$33,488，未扣點數或信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。",
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "PChome 星燦灰 BBK 版 RV41C 單台 NT$33,488，單件 92 折至 2026-12-31。搬運及定位條件另詢。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo 購物中心（自營）",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11996796",
+    "buyLabel": "PChome 24h購物",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPACGV-A900BFMAY",
     "specs": [
       "冰箱：HITACHI日立394公升變頻三門冰箱RV41C_BBK星燦灰",
       "容量：394L",
@@ -795,7 +803,7 @@
       "門型：三門",
       "變頻：有標示",
       "節能：一級能效有標示",
-      "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
+      "排除福利品、展示機與配件頁"
     ],
     "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
     "pros": [
@@ -874,10 +882,10 @@
       ]
     },
     "retailerRating": {
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11996796",
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPACGV-A900BFMAY",
       "value": 5,
-      "count": 1,
-      "checkedAt": "2026-12-26"
+      "count": 12,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -893,7 +901,9 @@
       "amount": 20148,
       "converted": 20148,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,148，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,148，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "momo購物（價格與供貨待確認）",
@@ -905,7 +915,7 @@
       "門型：雙門",
       "變頻：有標示",
       "節能：一級能效有標示",
-      "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
+      "排除福利品、展示機與配件頁"
     ],
     "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
     "pros": [
@@ -997,7 +1007,9 @@
       "amount": 11900,
       "converted": 11900,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
@@ -1547,7 +1559,9 @@
       "amount": 9499,
       "converted": 9499,
       "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。"
+      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心（原刊登已停售）",
@@ -1657,7 +1671,9 @@
       "amount": 23490,
       "converted": 23490,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -2309,10 +2325,9 @@
       "上冷凍雙門",
       "尺寸：寬 60 x 深 70.9 x 高 171.5 cm",
       "110V / 60Hz",
-      "一級能效",
-      "Costco 評價 4.7 / 161 則"
+      "一級能效"
     ],
-    "description": "Costco 評價不錯的冰箱候選，依容量、能效、門型與搬運條件補進比較。",
+    "description": "351 公升雙門冰箱，上層冷凍室 82 公升、冷藏室 269 公升，機身寬 60 cm。",
     "pros": [
       "評論數與評分具參考性",
       "容量與電壓資訊清楚"
@@ -2321,14 +2336,12 @@
       "大型家電需先量門寬與動線",
       "舊機回收與樓層費需確認"
     ],
-    "bestFor": "想在好市多買正常新品冰箱並比較容量的人",
-    "recommendation": "好市多補充推薦：351 公升極簡雙門冰箱 評價不錯，補進冰箱分類作為 Costco 候選比較。",
+    "bestFor": "冰箱位置寬度有限、以冷藏食材為主的家庭",
+    "recommendation": "機身深度 70.9 cm，需另留散熱和開門空間。下單前確認搬運路線與基本安裝涵蓋範圍。",
     "score": 88,
     "voltage": "110V / 60Hz；大型家電需確認搬運、門寬與舊機回收",
-    "warranty": "依 Costco 好市多商品頁，全機 1 年、壓縮機 10 年標示",
+    "warranty": "老王電器標示壓縮機保固 10 年，全機保固年限及到府服務範圍請另外確認。",
     "tags": [
-      "Costco",
-      "好市多",
       "351L",
       "雙門",
       "一級能效"
@@ -4138,7 +4151,13 @@
       "2027新1級",
       "IoT",
       "台灣公司貨"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPACHE-A900KH8OJ",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "refrigerator-panasonic-nr-d617xvs-b",
@@ -5387,6 +5406,12 @@
           "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22R-GG670YJ%22"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAC46-A900KKFEA",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
 {

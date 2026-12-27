@@ -113,6 +113,12 @@
     "installation": {
       "status": "included_basic",
       "note": "含標準安裝，貨到後三個工作天內由授權安裝商另行聯繫，週一至週六、限台灣本島；非標準配件、額外施工耗材、馬達／減壓閥及偏遠地區費用另計。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMCI0L-A900KAHPO",
+      "value": 5,
+      "count": 5,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -284,16 +290,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 8160,
+      "amount": 7301,
       "currency": "TWD",
-      "converted": 8160,
+      "converted": 7301,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1263331951&cgp=8590",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【EVERPURE 愛惠浦】櫥下型 PURVIVE-H300NXT生飲淨水器(升級不鏽鋼龍頭)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【EVERPURE 愛惠浦】櫥下型 PURVIVE-H300NXT生飲淨水器(升級不鏽鋼龍頭)」最低價為 NT$8,160，最低點日期 2026-07-03。",
+      "sourceTitle": "LBJ 比價撿便宜｜momo EVERPURE PURVIVE-H300NXT",
+      "evidenceSnippet": "momo 商品 13470639（EVERPURE PURVIVE-H300NXT）對應 LBJ 追蹤編號 1263331951，於 2026-11-13 記錄的公開價為期間最低 NT$7,301。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限 PURVIVE-H300NXT 含不鏽鋼龍頭的組合，排除單售濾芯。以同一刊登過往日期的公開價格為準，未扣個人券、點數與信用卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -656,6 +662,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/QFAX6B-A9009Y2C3",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -862,6 +874,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAC6R-A900IUC3J",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1090,7 +1108,9 @@
       "amount": 20990,
       "converted": 20990,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1130,16 +1150,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 18471,
+      "amount": 16991,
       "currency": "TWD",
-      "converted": 18471,
+      "converted": 16991,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1172935135&cgp=20990",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【EVERPURE 愛惠浦】雙溫櫥下型 HS188熱飲機+4H2生飲淨水器",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【EVERPURE 愛惠浦】雙溫櫥下型 HS188熱飲機+4H2生飲淨水器」最低價為 NT$18,471，最低點日期 2025-06-19。",
+      "sourceTitle": "LBJ 比價撿便宜｜momo EVERPURE HS188 + 4H2",
+      "evidenceSnippet": "momo 商品 8041741（EVERPURE HS188 + 4H2）對應 LBJ 追蹤編號 1172935135，於 2026-11-13 記錄的公開價為期間最低 NT$16,991。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限 HS188 與 4H2 雙溫櫥下完整組合，排除單售濾芯。以同一刊登過往日期的公開價格為準，未扣個人券、點數與信用卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1282,6 +1302,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAWEM-A900GDIXH",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1897,6 +1923,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMCI0O-A900K3T62",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1995,6 +2027,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMCI0O-A900JI1JA",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2011,7 +2049,9 @@
       "amount": 41832,
       "converted": 41832,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 41,832，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 41,832，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMCI19A900IW2PM/000001_1756711258.png",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13743602",
@@ -2211,7 +2251,7 @@
       "currency": "USD",
       "amount": 314.99,
       "converted": 10405,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Circle Reverse Osmosis 同規格原購買頁公開價 USD 314.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2249,14 +2289,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9579,
+      "converted": 9580,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-26 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-27 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3437,6 +3477,12 @@
     "installation": {
       "status": "included_basic",
       "note": "台灣本島可預約原廠免費基本安裝，外島未提供。非標準配件、額外施工和耗材另計。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMCI1N-A900HN4ST",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {

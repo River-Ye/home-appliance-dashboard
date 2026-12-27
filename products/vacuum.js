@@ -532,7 +532,9 @@
       "amount": 18900,
       "converted": 18900,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900I2DSH/000001_1780465775.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX00-1900I2DSH",
@@ -629,7 +631,9 @@
       "amount": 16888,
       "converted": 16888,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 16,888，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 16,888，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX001900JRA9W/000001_1780465600.jpg",
     "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=11954009",
@@ -808,6 +812,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900HC7B6",
+      "value": 4.9,
+      "count": 88,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -906,6 +916,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX00-A900HC5BZ",
+      "value": 4.9,
+      "count": 141,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1418,7 +1434,9 @@
       "amount": 3490,
       "converted": 3490,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900HA30V/000001_1709535798.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAX3T-A900GYQP6",
@@ -1597,6 +1615,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAXB5-A900JP6TZ",
+      "value": 5,
+      "count": 5,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2051,16 +2075,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 6999,
+      "amount": 5299,
       "currency": "TWD",
-      "converted": 6999,
-      "sourceUrl": "https://www.costco.com.tw/p/153289",
-      "sourceTitle": "Costco 商品頁：伊萊克斯 無線吸塵器 WQ71-2BSWF | Costco 好市多",
-      "evidenceSnippet": "Costco 商品頁 於 2026-07-10 回傳同一商品頁「伊萊克斯 無線吸塵器 WQ71-2BSWF | Costco 好市多」查核價 NT$6,999，低於原先記錄史低。",
-      "sourceKind": "retailer_page",
+      "converted": 5299,
+      "sourceUrl": "https://bijia.tw/p/f9246d06-dc8e-4f3b-888f-38bef5034e71",
+      "sourceTitle": "price-compass 比價｜Costco 伊萊克斯 WQ71-2BSWF",
+      "evidenceSnippet": "Costco 商品 153289，price-compass 記錄 2026-11-22 為 NT$5,299，隔日回到 NT$6,999。熱門連鎖比價同一品號在 2026-10-02 至 12-26 的 73 天紀錄最低也為 NT$5,299。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-07-10",
-      "note": "採用可信通路同一商品頁可公開查核現價作為本次觀測到的最低價；同型號/規格並排除會員個人化折扣、信用卡回饋、點數、二手、福利品、展示機、箱損、拆封與整新品。"
+      "checkedAt": "2026-12-27",
+      "note": "限 Costco 線上會員公開單件報價，不採聯名卡、黑鑽回饋或門市限定價。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2308,8 +2332,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26425,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
+      "converted": 26427,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -2351,14 +2375,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22461,
+      "converted": 22463,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-26 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-27 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3188,6 +3212,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX03-A900K8PLW",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3687,19 +3717,19 @@
     "name": "H60 Hub Plus 自動集塵半基座無線吸塵器（台灣110V版）",
     "price": {
       "currency": "TWD",
-      "amount": 11999,
-      "converted": 11999,
+      "amount": 10099,
+      "converted": 10099,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Roborock H9A4A 同規格原購買頁公開價 TWD 11,999，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "好市多商品 #162023，H9A4A 單件含運 NT$10,099，需具好市多會員資格。未計聯名卡及黑鑽會員回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "未列到府安裝；依說明自行組裝伸縮管、吸頭及集塵底座，需在插座旁保留取放與配件收納空間。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hd7/h19/486580192968734.jpg",
-    "buyUrl": "https://taiwan.roborock.com/products/roborock-h60-hub-plus",
-    "buyLabel": "Roborock 石頭台灣官方",
+    "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/Roborock-Cordless-Vacuum-H60-Hub-Plus/p/162023",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "類型：無線直立／手持乾式吸塵器＋自動集塵半基座；H60 Hub Plus主機H9A4A、底座MDS34LRR",
       "清潔：台灣官方標示最大170AW；三檔手動模式，不可吸液體",
@@ -3727,21 +3757,21 @@
     "recommendation": "與保留的H60相比，重點是自集塵與170AW；仍需比較手持負擔、耗材成本和底座位置。官方不同頁面標示最高60／90天，條件與實際更袋頻率依垃圾量，不視為免維護保證。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 10099,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-23",
-      "note": "已人工讀取FindPrice、飛比H60 Hub Plus原始比價頁及台灣官方；索引混代購和其他H60版本，Costco10099與官網11999只證明當日現價，未有可重現的過去日期最低點。未以現價當史低；排除代購、拍賣、會員券、點數、刷卡回饋、福利品及H60/H60 Hub Pro/Ultra不同硬體。"
+      "converted": 10099,
+      "sourceUrl": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/Roborock-Cordless-Vacuum-H60-Hub-Plus/p/162023",
+      "sourceTitle": "Costco 好市多｜Roborock H9A4A",
+      "evidenceSnippet": "2026-11-29 查核 Costco 好市多 商品 162023（Roborock H9A4A），當時可下單，公開單件價 NT$10,099。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限台灣 H9A4A 與 MDS34LRR 110V 充電座組合。線上價含運，購買需會員資格。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
     },
     "score": 84,
     "voltage": "H60 Hub Plus台灣說明書主機H9A4A額定28.8V DC／16.6A、2500mAh；專用MDS34LRR自動集塵充電座輸入110V AC／50–60Hz，充電0.6A、集塵＋充電5A，輸出34.5V DC／1A。",
-    "warranty": "Roborock石頭台灣官方H60 Hub Plus原頁明示原廠一年保固，依台灣原廠條款及購買憑證辦理；耗材及非保固事項另計。",
+    "warranty": "好市多商品頁載明原廠 1 年保固，保留台灣購買憑證，耗材另計。",
     "tags": [
       "台灣公司貨",
       "自動集塵",
@@ -3901,8 +3931,8 @@
   "retailerRating": {
     "sourceUrl": "https://24h.pchome.com.tw/prod/DMAXBD-A900JXCLO",
     "value": 4.9,
-    "count": 111,
-    "checkedAt": "2026-12-26"
+    "count": 114,
+    "checkedAt": "2026-12-27"
   }
 },
 {

@@ -98,6 +98,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAYE8-A900BKOKK",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -413,7 +419,7 @@
       "currency": "USD",
       "amount": 99.99,
       "converted": 3303,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Ninja BN701 同規格原購買頁公開價 USD 99.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -457,7 +463,7 @@
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-26 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-27 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -736,13 +742,13 @@
       "amount": 21736,
       "currency": "TWD",
       "converted": 21736,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1213128054&cgp=22230",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【美國Vitamix】全食物調理機E320 Explorian探索者-白-台灣官方公司貨-陳月卿推薦(送工具組)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【美國Vitamix】全食物調理機E320 Explorian探索者-白-台灣官方公司貨-陳月卿推薦(送工具組)」最低價為 NT$21,736，最低點日期 2026-06-26。",
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAY0G-A900AGMD8",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome Vitamix E320 Explorian 黑色原廠雙杯組",
+      "evidenceSnippet": "PChome DMAY0G-A900AGMD8 黑色 2.0 L＋1.4 L 雙杯組，Lowcast 96 天紀錄於 2026-11-05 至 2026-11-12 達 NT$21,736。11 月 12 日同一商品 API 確認此價、庫存 2 件。",
       "sourceKind": "price_history",
       "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "checkedAt": "2026-12-27",
+      "note": "限黑色 2.0 L 與 1.4 L 原廠雙杯組。排除先前誤用的白色送工具組刊登，不扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -914,7 +920,9 @@
       "amount": 49500,
       "converted": 49500,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY0HA9009QNF5/000001_1782873831.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY0H-A9009QNF5",
@@ -1011,7 +1019,9 @@
       "amount": 28200,
       "converted": 28200,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/QBAO0GA900A6DWK/000001_1782719457.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAO0G-A900A6DWK",
@@ -1403,7 +1413,9 @@
       "amount": 3793,
       "converted": 3793,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900J7NYF/000001_1757141350.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY4Y-A900J7NYF",
@@ -1586,8 +1598,8 @@
     "retailerRating": {
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMAYGB-A900H26GE",
       "value": 5,
-      "count": 1,
-      "checkedAt": "2026-12-26"
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1736,16 +1748,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 11692,
+      "amount": 11111,
       "currency": "TWD",
-      "converted": 11692,
+      "converted": 11111,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1248803523&cgp=12900",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【BOSCH 博世】超高速全營養調理機(MMBH6P6BTW)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【BOSCH 博世】超高速全營養調理機(MMBH6P6BTW)」最低價為 NT$11,692，最低點日期 2025-10-09。",
+      "sourceTitle": "LBJ 比價撿便宜｜momo Bosch MMBH6P6BTW",
+      "evidenceSnippet": "momo 商品 7382850（Bosch MMBH6P6BTW）對應 LBJ 追蹤編號 1248803523，於 2026-11-07 記錄的公開價為期間最低 NT$11,111。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限完整機型 MMBH6P6BTW，不含其他容量或替換杯。以同一刊登過往日期的公開價格為準，未扣個人券、點數與信用卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2007,9 +2019,10 @@
       "currency": "TWD",
       "amount": 1899,
       "converted": 1899,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "PChome 同款單機公開售價，未另扣個人折價券、點數與信用卡回饋。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-27 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "PChome 主商品未明列完整型號 MJPBJ01DEMTW，保留先前參考價。請先向通路確認台灣版本。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYFGA900IXDP8/000001_1749698286.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",

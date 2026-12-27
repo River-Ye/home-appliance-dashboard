@@ -2095,17 +2095,17 @@
     "recommendation": "入門無線電競參考；先確認116.6mm長度是否合手，試用單擊與持續拖曳，出現連點直接找售後，勿把G304 X的改版規格套用本款。",
     "releaseDate": "2018-05",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 799,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "已查BigGo白色、PTT/Yahoo688元及2021/2022年479/599元候選。688文雖寫黑白，原Yahoo頁當前白色售完，未獨立還原當時白色SKU可購條件；479未辨配色、599原優惠頁未還原，不宣稱其中任一為本選定版本最低。澳洲7.24價串接混合AliExpress賣場排除；799僅本次官店選白現價。"
+      "converted": 799,
+      "sourceUrl": "https://store.logitech.tw/products/g304?variant=40018407981079",
+      "sourceTitle": "羅技台灣旗艦店｜Logitech G304",
+      "evidenceSnippet": "2026-11-12 查核 羅技台灣旗艦店 商品 910-005294（Logitech G304），當時可下單，公開單件價 NT$799。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限白色 910-005294 單品。未能驗證 688、599、479 元舊文的同版供貨及優惠條件。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3878,7 +3878,13 @@
     "4K",
     "抓握",
     "高背"
-  ]
+  ],
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900K2FUA",
+    "value": 5,
+    "count": 4,
+    "checkedAt": "2026-12-27"
+  }
 },
 {
   "id": "mouse-zowie-fk1-dw",
@@ -3976,7 +3982,13 @@
     "4K",
     "低背",
     "大型"
-  ]
+  ],
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900K2FU6",
+    "value": 5,
+    "count": 2,
+    "checkedAt": "2026-12-27"
+  }
 },
 {
   "id": "mouse-logitech-mobi-fold",
@@ -4186,7 +4198,7 @@
   "category": "mouse",
   "brand": "ZOWIE",
   "model": "FK2-EW",
-  "name": "FK2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+  "name": "FK2-EW 黑色 8K 無線電競滑鼠",
   "type": "standard",
   "rank": 42,
   "budget": "premium",
@@ -4197,9 +4209,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-23 FK2-EW 黑色原頁仍列 12 月中預計到貨，未確認已交貨或可直接購買。保留先前參考價，請先向通路確認交期。",
-    "retained": true
+    "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+    "note": "硬派精璽 FK2-EW 黑色 8K 版單件 NT$5,490，原頁可直接下單。實際出貨日依賣場通知。"
   },
   "installation": {
     "status": "not_stated",
@@ -4207,9 +4218,9 @@
   },
   "image": "https://image.benq.com/is/image/benqco/04-fk2-ew-front-left45?wid=1000&hei=1000&fmt=png-alpha",
   "buyUrl": "https://www.inpad.com.tw/product.php?act=view&id=14728",
-  "buyLabel": "台灣新品預購（查看原頁交期）",
+  "buyLabel": "硬派精璽線上購物網（黑色）",
   "specs": [
-    "類型：標準型無線電競滑鼠，黑色 FK2-EW（台灣預購）",
+    "類型：標準型無線電競滑鼠，黑色 FK2-EW",
     "握型／慣用手：中型對稱機身、右手側鍵；低鼠背，留較多指尖微調空間；原廠腰寬 58.8 mm",
     "連線：2.4 GHz 無線；USB 2.0／3.0 隨插即用，未列藍牙",
     "感測器／解析度：光學；官方台灣頁未列感測器料號，DPI 400／800／1000／1200／1600／3200，另可調100–42000",
@@ -4221,19 +4232,19 @@
     "重量：本體 50 g",
     "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m傳輸線及替換鼠貼；原廠與通路腳貼Type H／Type E標示不一，依實際到貨確認"
   ],
-  "description": "FK2-EW把ZOWIE熟悉握型更新至8K、約50g與分離式按鍵，與舊DW並行比較。台灣目前為NT$5,490預購，硬派預計2026年12月中，不能當立即可交付現貨。",
+  "description": "FK2-EW 採用中型對稱機身，低鼠背讓指尖有更多微調空間。滑鼠重約 50 g，配備分離式按鍵，隨附可兼作充電座的 8K 無線接收器。",
   "pros": [
     "約50g機身，與同系列另一款有實際握型差異",
     "8K接收器隨附並兼作充電座",
     "免驅動硬體設定，支援Motion Sync與效能模式"
   ],
   "cons": [
-    "目前台灣預購，交期及最終配件需依通路到貨確認",
+    "原廠與硬派標示的替換鼠貼型號不同，若在意配件版本，請先向賣場確認。",
     "8K效能模式官方續航約22小時，明顯短於1K省電設定",
     "新款長期第一人稱回報仍少，不借舊DW耐用性或U2-EW個案推定"
   ],
-  "bestFor": "可等待預購、偏好低背中型握感與微調空間的右手FPS玩家。",
-  "recommendation": "先試握再決定；FK2-EW與現售DW及另一EW握型比較，8K需評估CPU負載和續航。預購交付前不列台灣Top Pick。",
+  "bestFor": "偏好中型低背滑鼠、常用指尖微調準星的右手 FPS 玩家。",
+  "recommendation": "試握時留意掌心支撐和指尖移動空間。想比較兩側內縮的握感，可一起試用 U2-EW。開啟 8K 回報率前，先評估電腦負載和充電頻率。",
   "releaseDate": "找不到",
   "historicalLow": {
     "status": "not_found",
@@ -4245,8 +4256,8 @@
     "evidenceSnippet": "",
     "sourceKind": "not_found",
     "confidence": "not_found",
-    "checkedAt": "2026-11-29",
-    "note": "2026-11-29 核對硬派與PCParty公開預購價5490，BigGo僅同款PCParty蝦皮5490及已下架狀態、FindPrice exact查詢無相符商品；未取得同版、帶日期及原交易條件可重現的過往低價，不把預購現價當史低。"
+    "checkedAt": "2026-12-27",
+    "note": "2026-12-27 硬派精璽 FK2-EW 黑色 8K 版可直接下單，PC PARTY 同型號仍標示預購，兩站均為 NT$5,490。先前的預購報價與本次現價均不足以確認同版本的歷史最低價。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -4270,10 +4281,9 @@
   },
   "score": 85,
   "voltage": "USB 2.0／3.0接收器與USB線供電／充電；本次台灣官方產品頁未列額定V/A，下載搜尋未提供本款EW手冊，不由USB外型、NCC或BSMI推算；未列隨附市電變壓器。",
-  "warranty": "硬派精璽台灣新品預購，同商品頁明列滑鼠原廠保固一年；保固依發票與原廠條款，鼠貼等耗材另依規定。",
+  "warranty": "硬派精璽商品頁標示滑鼠原廠保固一年。請保留購買憑證，鼠貼等耗材依原廠條款辦理。",
   "tags": [
     "電競推薦",
-    "台灣預購",
     "8K",
     "50g",
     "低背"
@@ -4284,7 +4294,7 @@
   "category": "mouse",
   "brand": "ZOWIE",
   "model": "U2-EW",
-  "name": "U2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+  "name": "U2-EW 黑色 8K 無線電競滑鼠",
   "type": "standard",
   "rank": 41,
   "budget": "premium",
@@ -4295,9 +4305,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 U2-EW 黑色款仍為預購，通路預估 2026年12月 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。",
-    "retained": true
+    "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+    "note": "硬派精璽 U2-EW 黑色 8K 版單件 NT$5,490，原頁可直接下單。實際出貨日依賣場通知。"
   },
   "installation": {
     "status": "not_stated",
@@ -4305,9 +4314,9 @@
   },
   "image": "https://image.benq.com/is/image/benqco/04-u2-ew-front-left45?wid=1000&hei=1000&fmt=png-alpha",
   "buyUrl": "https://www.inpad.com.tw/zh-tw/product.php?act=view&id=14731",
-  "buyLabel": "台灣新品預購（查看原頁交期）",
+  "buyLabel": "硬派精璽線上購物網（黑色）",
   "specs": [
-    "類型：標準型無線電競滑鼠，黑色 U2-EW（台灣預購）",
+    "類型：標準型無線電競滑鼠，黑色 U2-EW",
     "握型／慣用手：中型對稱機身、右手側鍵；左右側內縮腰身，偏抓握與多角度移動；原廠腰寬 58.4 mm",
     "連線：2.4 GHz 無線；USB 2.0／3.0 隨插即用，未列藍牙",
     "感測器／解析度：光學；官方台灣頁未列感測器料號，DPI 400／800／1000／1200／1600／3200，另可調100–42000",
@@ -4319,19 +4328,19 @@
     "重量：本體 52 g",
     "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m傳輸線及替換鼠貼；原廠與通路腳貼Type H／Type E標示不一，依實際到貨確認"
   ],
-  "description": "U2-EW把ZOWIE熟悉握型更新至8K、約52g與分離式按鍵，與舊DW並行比較。台灣目前為NT$5,490預購，硬派預計2026年12月，不能當立即可交付現貨。",
+  "description": "U2-EW 的中型對稱機身兩側內縮，方便抓握時調整移動方向。滑鼠重約 52 g，配備分離式按鍵，隨附可兼作充電座的 8K 無線接收器。",
   "pros": [
     "約52g機身，與同系列另一款有實際握型差異",
     "8K接收器隨附並兼作充電座",
     "免驅動硬體設定，支援Motion Sync與效能模式"
   ],
   "cons": [
-    "目前台灣預購，交期及最終配件需依通路到貨確認",
+    "原廠與硬派標示的替換鼠貼型號不同，若在意配件版本，請先向賣場確認。",
     "8K效能模式官方續航約22小時，明顯短於1K省電設定",
     "早期贈樣評測仍提指紋油痕與偏響滾輪，未達集中災情門檻"
   ],
-  "bestFor": "可等待預購、偏好內縮腰身與右手抓握的FPS玩家。",
-  "recommendation": "先試握再決定；U2-EW與現售DW及另一EW握型比較，8K需評估CPU負載和續航。預購交付前不列台灣Top Pick。",
+  "bestFor": "習慣右手抓握、偏好內縮腰身及多方向移動的 FPS 玩家。",
+  "recommendation": "試握時留意拇指和無名指能否自然貼合兩側。偏好低背手感可一起試用 FK2-EW。開啟 8K 回報率前，先評估電腦負載和充電頻率。",
   "releaseDate": "找不到",
   "historicalLow": {
     "status": "not_found",
@@ -4343,8 +4352,8 @@
     "evidenceSnippet": "",
     "sourceKind": "not_found",
     "confidence": "not_found",
-    "checkedAt": "2026-11-29",
-    "note": "2026-11-29 核對硬派與PCParty公開預購價5490，BigGo僅同款PCParty蝦皮5490及已下架狀態、FindPrice exact查詢無相符商品；未取得同版、帶日期及原交易條件可重現的過往低價，不把預購現價當史低。"
+    "checkedAt": "2026-12-27",
+    "note": "2026-12-27 硬派精璽 U2-EW 黑色 8K 版可直接下單，PC PARTY 同型號仍標示預購，兩站均為 NT$5,490。先前的預購報價與本次現價均不足以確認同版本的歷史最低價。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -4368,10 +4377,9 @@
   },
   "score": 86,
   "voltage": "USB 2.0／3.0接收器與USB線供電／充電；本次台灣官方產品頁未列額定V/A，下載搜尋未提供本款EW手冊，不由USB外型、NCC或BSMI推算；未列隨附市電變壓器。",
-  "warranty": "硬派精璽台灣新品預購，同商品頁明列滑鼠原廠保固一年；保固依發票與原廠條款，鼠貼等耗材另依規定。",
+  "warranty": "硬派精璽商品頁標示滑鼠原廠保固一年。請保留購買憑證，鼠貼等耗材依原廠條款辦理。",
   "tags": [
     "電競推薦",
-    "台灣預購",
     "8K",
     "52g",
     "抓握"

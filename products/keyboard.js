@@ -2357,7 +2357,9 @@
       "amount": 3088,
       "converted": 3088,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 原頁復古色矮紅軸 KBKCK3MQ1T 已售罄，未將其他軸體售價移用。 保留先前參考價 TWD 3,088，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 原頁復古色矮紅軸 KBKCK3MQ1T 已售罄，未將其他軸體售價移用。 保留先前參考價 TWD 3,088，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -2535,6 +2537,12 @@
           "queryUrl": "https://www.google.com/search?q=%22TUF%20GAMING%20K3%20Gen%20II%22%20site%3Amobile01.com%20%E5%95%8F%E9%A1%8C"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBE2G-A900HGRK6",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3248,11 +3256,11 @@
     "score": 89,
     "price": {
       "currency": "TWD",
-      "amount": 6699,
-      "converted": 6699,
+      "amount": 6700,
+      "converted": 6700,
       "basis": "retailer_current",
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 Wooting 官網台灣地區 80HE+ 進入完整成品配置，ANSI、Tikken Medium、深色塑膠外殼、無旋鈕，合計 NT$6,699。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-27 Wooting 官網台灣地區 80HE+ 進入完整成品配置，ANSI、Tikken Medium、深色塑膠外殼、無旋鈕，合計 NT$6,700。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",
@@ -3452,7 +3460,9 @@
       "amount": 6990,
       "converted": 6990,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 Keychron 台灣官網已選定 KBKCQ11UM1，本版本售罄，僅能登記到貨通知。 保留先前參考價 TWD 6,990，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 Keychron 台灣官網已選定 KBKCQ11UM1，本版本售罄，僅能登記到貨通知。 保留先前參考價 TWD 6,990，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -3654,9 +3664,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-    "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：良興同雪軸中文單品公開NT$5,490；未扣新會員折50、門市取貨1%、點數、信用卡或贈品價值。原頁正常供貨、部分門市少量庫存，網購交期仍依通路確認。",
-    "retained": true
+    "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+    "note": "良興白色中文雪軸版主標題和單件售價，排除入會優惠。 原頁單件 TWD 5,490，可選購。"
   },
   "installation": {
     "status": "not_stated",

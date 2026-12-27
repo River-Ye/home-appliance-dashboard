@@ -208,6 +208,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900I9XVY",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -308,6 +314,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900HUG3C",
+      "value": 3.7,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -408,6 +420,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900ITV12",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1017,6 +1035,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HZWA5",
+      "value": 3,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2339,10 +2363,9 @@
       "currency": "TWD",
       "amount": 7999,
       "converted": 7999,
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：IKEA 台灣商品編號 796.218.98，線上有庫存。採一般售價 NT$7,999，未扣卡友折扣或個人優惠。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "台灣 IKEA 同商品編號 796.218.98 且可線上購買。採一般售價 NT$7999，未扣卡友價。",
+      "basis": "retailer_current"
     },
     "image": "https://www.ikea.com/us/en/images/products/trotten-spr-79621898__1517363_pe1012267_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/office-workspace/office-desks-and-tables/trotten-spr-79621898",
@@ -2447,10 +2470,9 @@
       "currency": "TWD",
       "amount": 7999,
       "converted": 7999,
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：IKEA 台灣商品編號 796.209.50，線上有庫存。採一般售價 NT$7,999，未扣卡友折扣或個人優惠。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "台灣 IKEA 同商品編號 796.209.50 且可線上購買。採一般售價 NT$7999，未扣卡友價。",
+      "basis": "retailer_current"
     },
     "image": "https://www.ikea.com/us/en/images/products/travsport-spr-79620950__1545052_pe1019554_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/home-workspace/home-desks/travsport-spr-79620950",
@@ -2556,7 +2578,9 @@
       "amount": 9980,
       "converted": 9980,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,980，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,980，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjExNTM0L3Byb2R1Y3RzLzQyMjY0ODcyLzE2OTQ3NjcwMzRfYWI3ODRhMzVhZTY3YTNjZjcxOTQucG5nIl0sWyJwIiwidGh1bWIiLCI2MDB4NjAwIl1d.png?sha=2abcf9cc505bac65",
     "buyUrl": "https://www.momoshop.com.tw/product/12726316",

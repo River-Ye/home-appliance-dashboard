@@ -3059,13 +3059,21 @@ async function main() {
 
   const foundLowProduct = products.find((product) => product.historicalLow?.status === "found");
   const missingLowProduct = products.find((product) => (
-    product.price?.basis === "retailer_current" && product.historicalLow?.status === "not_found"
+    product.price?.basis === "retailer_current" && !product.price.retained && !product.price.preorder
+      && product.historicalLow?.status === "not_found"
   ));
   assert(foundLowProduct, "fixture should contain a found historical low product");
   assert(missingLowProduct, "fixture should contain a missing historical low product");
   assert(templates.historicalLowInfo(foundLowProduct).sourceUrl, "found historical low should expose a source URL");
   assert(templates.historicalLowInfo(missingLowProduct).label === "無法判定", "missing historical low should show unknown label");
   for (const [flag, label] of [["retained", "先前參考價"], ["preorder", "預購報價"]]) {
+    const pendingWithoutLow = {
+      ...missingLowProduct,
+      price: { ...missingLowProduct.price, [flag]: true },
+    };
+    const pendingInfo = templates.historicalLowInfo(pendingWithoutLow);
+    assert(pendingInfo.label === "待確認" && !pendingInfo.sourceUrl,
+      `${label} without a historical low should keep its pending status and omit the source`);
     const reference = {
       ...foundLowProduct,
       price: { ...foundLowProduct.price, basis: "retailer_current", converted: 1, [flag]: true },

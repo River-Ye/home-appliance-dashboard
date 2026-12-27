@@ -54,16 +54,16 @@
     "releaseDate": "2010-04-13",
     "historicalLow": {
       "status": "found",
-      "amount": 3718,
+      "amount": 3584,
       "currency": "TWD",
-      "converted": 3718,
+      "converted": 3584,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1153310350&cgp=3808",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【VORNADO 沃拿多】渦流空氣循環機 660 白/黑(適用坪數8-15坪)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【VORNADO 沃拿多】渦流空氣循環機 660 白/黑(適用坪數8-15坪)」最低價為 NT$3,718，最低點日期 2026-06-18。",
+      "sourceTitle": "LBJ 比價撿便宜｜momo Vornado 660",
+      "evidenceSnippet": "momo 商品 8998897（Vornado 660）對應 LBJ 追蹤編號 1153310350，於 2026-11-10 記錄的公開價為期間最低 NT$3,584。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限標準 660 循環扇的白／黑同刊登，不含其他型號。以同一刊登過往日期的公開價格為準，未扣個人券、點數與信用卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -93,6 +93,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/QBAF31-A9008YQOZ",
+      "value": 5,
+      "count": 7,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -491,6 +497,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAB3X-A900IIGO1",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1338,17 +1350,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3312,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ 日虎 AI語音循環扇: Momo富邦購物 【日虎】9吋語音循環扇-PA鈦赫茲 / AI語音循環扇 型號/規格不相符；LBJ 日虎 AI語音循環扇: 家樂福線上購物網 日虎 9吋語音循環扇-PA鈦赫茲 / AI語音循環扇 / 3檔風速超強大 / 3D立體擺頭 型號/規格不相符；LBJ 日虎 AI語音循環扇: Yahoo購物中心 日虎 9吋語音循環扇-PA鈦赫茲 / AI語音循環扇 型號/規格不相符。"
+      "converted": 3312,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMABLX-A900HI682",
+      "sourceTitle": "PChome｜日虎 AI語音循環扇",
+      "evidenceSnippet": "2026-11-05 查核 PChome 商品 DMABLX-A900HI682（日虎 AI語音循環扇），當時 API 庫存 20 件，公開折扣價 NT$3,312。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "同一日虎 DC 語音循環扇，排除 PA 鈦赫茲版。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1508,14 +1520,13 @@
       "currency": "TWD",
       "amount": 6400,
       "converted": 6400,
-      "confidence": "2026-12-19 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
-      "retained": true
+      "note": "PChome 台達 DC 雙渦輪多向循環扇 110V 單台 NT$6,400，商品編號對應 VCB2000T。未扣個人折價券。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLYA900H2H5C/000001_1782200669.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMABLY-A900H2H5C",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DEDW0A-A900HZZK7",
+    "buyLabel": "PChome 24h購物",
     "specs": [
       "DC",
       "雙渦輪",
@@ -1592,6 +1603,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEDW0A-A900HZZK7",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1943,17 +1960,17 @@
     ],
     "releaseDate": "2026",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-19",
-      "note": "PCF-CDP18TEC 為台灣官方標示的 2026 新品；已查官方商品頁、BigGo、FindPrice 與 LBJ，未找到同型號可公開重現且符合可信新品條件的歷史最低價，官方現價 NT$3,990 不直接視為歷史最低價。"
+      "converted": 2990,
+      "sourceUrl": "https://www.irisplaza.com.tw/products/iris-pcf-cdp18tec",
+      "sourceTitle": "IRIS 台灣官網｜IRIS OHYAMA PCF-CDP18TEC",
+      "evidenceSnippet": "2026-11-12 查核 IRIS 台灣官網 商品 PCF-CDP18TEC（IRIS OHYAMA PCF-CDP18TEC），當時可下單，公開單件價 NT$2,990。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限台灣 PCF-CDP18TEC，未採用同品牌座地型或日本規格。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
     },
     "issueResearch": {
       "status": "no_common_issue",

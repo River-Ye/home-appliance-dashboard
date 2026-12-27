@@ -138,7 +138,7 @@
       "蒸氣/除菌：依商品頁標示",
       "自動投入：依商品頁標示",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
+      "排除福利品、展示機、底座與配件頁"
     ],
     "description": "聚焦洗衣與烘乾整合機，依洗/乾容量、熱泵或冷凝方式、洗程時間、空間節省、價格與售後排序。",
     "pros": [
@@ -433,6 +433,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1P-A900BAABZ",
+      "value": 4.6,
+      "count": 137,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -755,6 +761,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900EP6CY",
+      "value": 5,
+      "count": 9,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -865,6 +877,12 @@
     "installation": {
       "status": "not_stated",
       "note": "含送貨到府、拆箱定位，離島不送。規格列主機未附進水管，賣場另贈配件包，請先確認內容、接管服務與特殊搬運費。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1P-A900F1KY7",
+      "value": 4.6,
+      "count": 5,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1083,6 +1101,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900HWROD",
+      "value": 4.9,
+      "count": 7,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1098,7 +1122,9 @@
       "amount": 24900,
       "converted": 24900,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 24,900，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 24,900，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "momo（價格與供貨待確認）",
@@ -1111,7 +1137,7 @@
       "蒸氣/除菌：依商品頁標示",
       "自動投入：依商品頁標示",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
+      "排除福利品、展示機、底座與配件頁"
     ],
     "description": "聚焦洗衣與烘乾整合機，依洗/乾容量、熱泵或冷凝方式、洗程時間、空間節省、價格與售後排序。",
     "pros": [
@@ -1308,9 +1334,9 @@
       "currency": "TWD",
       "amount": 21912,
       "converted": 21912,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-25 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。"
+      "note": "2026-12-27 PChome 同NA-V120HDH公開價NT$21,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -1516,6 +1542,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1P-A900F1KXB",
+      "value": 4.4,
+      "count": 7,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1743,7 +1775,9 @@
       "amount": 17970,
       "converted": 17970,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,970，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,970，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "momo（價格與供貨待確認）",
@@ -1756,7 +1790,7 @@
       "蒸氣/除菌：依商品頁標示",
       "自動投入：依商品頁標示",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
+      "排除福利品、展示機、底座與配件頁"
     ],
     "description": "聚焦洗衣與烘乾整合機，依洗/乾容量、熱泵或冷凝方式、洗程時間、空間節省、價格與售後排序。",
     "pros": [
@@ -2569,6 +2603,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900IXKBU",
+      "value": 4.7,
+      "count": 6,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2689,8 +2729,8 @@
       "currency": "TWD",
       "amount": 37716,
       "converted": 37716,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 PChome 同NA-SD10TB公開價NT$37,716，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。",
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-27 PChome 同NA-SD10TB公開價NT$37,716，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2782,6 +2822,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900JXCDB",
+      "value": 5,
+      "count": 4,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3191,6 +3237,12 @@
           "targetHost": "mobile01.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1R-A900KCT9U",
+      "value": 4.9,
+      "count": 101,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3693,6 +3745,12 @@
           "queryUrl": "https://www.google.com/search?q=%22TWD-T33B135UWTA(WS)%22%20site%3Areddit.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1G-A900KDERC",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3999,6 +4057,12 @@
           "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22BD-SZ150KJR%22"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLN2",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {

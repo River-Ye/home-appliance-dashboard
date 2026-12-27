@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "sourcePolicy": "本站共 21 類尺寸、13 類重量研究，尺寸涵蓋 電視、Soundbar、冷氣、洗衣機、烘衣機、洗烘衣機(多功能型)、電子衣櫥（衣物護理機）、床包、棉被、枕頭、冰箱、咖啡機、多功能氣炸烤箱／微波爐、洗碗機、熱水器、免治馬桶、網路交換器、螢幕燈、滑鼠、鍵盤、滑鼠墊。優先採 exact-model／相同版本的官方產品頁、官方規格表或官方 PDF，其次為可信新品通路。只採本體／機身／明確組件的尺寸與淨重，排除包裝、外箱尺寸與毛重；來源沒有明示軸序時不自行推定。既有家電與床包、棉被、枕頭維持 cm／kg，滑鼠、鍵盤與滑鼠墊使用 mm／g 並保留來源軸序。滑鼠墊厚度、床包可包覆高度另列；棉被的填充重量與整件淨重分開記錄。冷氣分列室內機與室外機，熱泵複合熱水器分列主機與儲槽。generatedAt 為最新證據批次日期，既有逐筆 checkedAt 與 weightCheckedAt 保留原查核日期，不表示重新查核。",
   "results": [
     {
@@ -11596,7 +11596,7 @@
       "category": "mouse",
       "brand": "ZOWIE",
       "model": "FK2-EW",
-      "name": "FK2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "name": "FK2-EW 黑色 8K 無線電競滑鼠",
       "dimension": "尺寸：長 125.1 x 寬 64.9 x 高 36.4 mm（原廠本體標尺）；前高 29.2 mm",
       "sourceUrl": "https://image.benq.com/is/image/benqco/07-fk2-ew-measurement?wid=1400&fmt=png-alpha",
       "sourceTitle": "ZOWIE台灣 FK2-EW本體標尺圖",
@@ -11617,7 +11617,7 @@
       "category": "mouse",
       "brand": "ZOWIE",
       "model": "U2-EW",
-      "name": "U2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "name": "U2-EW 黑色 8K 無線電競滑鼠",
       "dimension": "尺寸：長 123.3 x 寬 64.3 x 高 38.1 mm（原廠本體標尺）；前高 31.8 mm",
       "sourceUrl": "https://image.benq.com/is/image/benqco/07-u2-ew-measurement?wid=1400&fmt=png-alpha",
       "sourceTitle": "ZOWIE台灣 U2-EW本體標尺圖",
@@ -11856,6 +11856,44 @@
         "https://www.razer.com/tw-zh/gaming-keyboards/razer-huntsman-v3-he-magnetic-8khz",
         "https://www.mren.com.tw/product/show.php?id=040471801108",
         "https://www.gh3c.com.tw/index.php?app=goods&id=50453"
+      ]
+    },
+    {
+      "id": "oven-hitachi-mro-dcs3000",
+      "category": "oven",
+      "brand": "HITACHI",
+      "model": "MRO-DCS3000",
+      "name": "30L 過熱水蒸氣烘烤微波爐（珍珠白）",
+      "dimension": "尺寸：寬 49.3 x 深 48.1 x 高 38.3 cm",
+      "sourceUrl": "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/manual/MRO-DCS3000_UM_261021.pdf",
+      "sourceTitle": "日立 MRO-DCS3000 操作說明書 TW-33",
+      "evidenceSnippet": "TW-33 規格表列機器尺寸（寬 x 深 x 高）49.3 x 48.1 x 38.3 公分。特色頁標明含把手，採此數值。",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "checkedAt": "2026-12-27",
+      "weight": "重量：20.5 kg",
+      "weightSourceUrl": "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/manual/MRO-DCS3000_UM_261021.pdf",
+      "weightSourceTitle": "日立 MRO-DCS3000 操作說明書 TW-33",
+      "weightEvidenceSnippet": "TW-33 規格表明列淨重 20.5 公斤，優先於比較清單概列的重量 21 kg。",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true,
+      "weightCheckedAt": "2026-12-27",
+      "checkedSources": [
+        {
+          "url": "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/manual/MRO-DCS3000_UM_261021.pdf",
+          "title": "日立官方說明書 TW-33",
+          "outcome": "核對型號、機器尺寸軸序、淨重、電力與各模式功率。"
+        },
+        {
+          "url": "https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=MRO-DCS3000",
+          "title": "日立台灣特色頁",
+          "outcome": "同頁列含把手深 481 mm、不含把手 440 mm。"
+        },
+        {
+          "url": "https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=C01&prod=MRO-DCS3000",
+          "title": "日立台灣比較清單",
+          "outcome": "481 mm 標為不含把手，與特色頁不符。採說明書及特色頁給出的整機尺寸。"
+        }
       ]
     }
   ]

@@ -1261,7 +1261,13 @@
       "長桌墊",
       "19區RGB",
       "尺寸待確認"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBF0P-A900FPCZJ",
+      "value": 4.9,
+      "count": 11,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "mousepad-razer-pro-glide-xxl",
@@ -1280,9 +1286,8 @@
       "amount": 899,
       "converted": 899,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-14 PChome 同RZ02-03332300-R3M1公開價NT$899，未另扣個人券、點數與信用卡回饋。",
-      "retained": true
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-27 PChome 同RZ02-03332300-R3M1公開價NT$899，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1359,7 +1364,13 @@
       "長桌墊",
       "灰色",
       "厚度待確認"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBF0P-A900C1ABF",
+      "value": 5,
+      "count": 9,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "mousepad-razer-gigantus-v2-xxl",
@@ -1378,9 +1389,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-14 PChome 同RZ02-03330400-R3M1公開價NT$990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
-      "retained": true
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-27 PChome 同RZ02-03330400-R3M1公開價NT$990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
     },
     "installation": {
       "status": "not_stated",
@@ -1457,7 +1467,13 @@
       "長桌墊",
       "XXL",
       "4mm厚墊"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBF0P-A900HPP42",
+      "value": 4.7,
+      "count": 49,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "mousepad-asus-strix-slice",
@@ -2236,7 +2252,13 @@
       "台灣製造",
       "小桌面",
       "入門布墊"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCANVI-A900G2F36",
+      "value": 5,
+      "count": 98,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "mousepad-hp-205",
@@ -2358,9 +2380,8 @@
       "amount": 399,
       "converted": 399,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：IKEA 台灣商品編號 405.695.23，線上有庫存。採一般售價 NT$399，未扣卡友折扣或個人優惠。",
-      "retained": true
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "台灣 IKEA 同商品編號 405.695.23 且可線上購買。採一般售價 NT$399，未扣卡友價。"
     },
     "installation": {
       "status": "not_stated",
@@ -2734,7 +2755,13 @@
       "平衡取向",
       "無縫邊",
       "工作娛樂混用"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900I4LO5",
+      "value": 5,
+      "count": 5,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "mousepad-steelseries-qck-heavy-xxl",
@@ -2851,9 +2878,8 @@
       "amount": 1290,
       "converted": 1290,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：PC PARTY 凱璇資訊 QcK Performance Speed L 黑色 公開售價 NT$1,290。下單請選 L 號 63430，XL 號 63431 的尺寸不同。",
-      "retained": true
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "PC PARTY 目前選中 Speed L 63430（490 × 420 × 3.5 mm），排除 XL 63431。 原頁單件 TWD 1,290，可選購。"
     },
     "installation": {
       "status": "not_stated",

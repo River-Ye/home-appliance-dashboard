@@ -301,6 +301,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J2MVZ",
+      "value": 4.9,
+      "count": 13,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -708,6 +714,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J9KNK",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -962,16 +974,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 15500,
+      "amount": 15335,
       "currency": "TWD",
-      "converted": 15500,
+      "converted": 15335,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1258269048&cgp=16550",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【Blueair】ComfortPure智能三合一涼暖空氣清淨機T20i(適用15-19坪)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【Blueair】ComfortPure智能三合一涼暖空氣清淨機T20i(適用15-19坪)」最低價為 NT$15,500，最低點日期 2026-06-03。",
+      "sourceTitle": "LBJ 比價撿便宜｜momo Blueair ComfortPure T20i",
+      "evidenceSnippet": "momo 商品 14303921（Blueair ComfortPure T20i）對應 LBJ 追蹤編號 1258269048，於 2026-11-02 記錄的公開價為期間最低 NT$15,335。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限 15 至 19 坪 T20i 三合一清淨機。以同一刊登過往日期的公開價格為準，未扣個人券、點數與信用卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1114,6 +1126,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU1F-A900IJCA6",
+      "value": 5,
+      "count": 6,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1310,6 +1328,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J2MV6",
+      "value": 4.9,
+      "count": 34,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1506,6 +1530,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900GD1ZV",
+      "value": 4.9,
+      "count": 145,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1555,17 +1585,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 12911,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ POIEMA P50: Momo富邦購物 【POIEMA】新氣几 空氣清淨機 (UV抑菌/無耗材/CADR 300水洗濾網/寵物家庭推薦/P50) 型號/規格不相符；LBJ POIEMA P50: Momo富邦購物 【POIEMA】新氣几 空氣清淨機(P50) + Fan智能電扇(SGT-F12W) 超值組 型號/規格不相符；LBJ POIEMA P50: Momo富邦購物 【POIEMA】新氣几 空氣清淨機(P50)＋AirDry 柔衣烘乾機(DRX01)超值組 型號/規格不相符。"
+      "converted": 12911,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU5E-A900JYG1W",
+      "sourceTitle": "PChome｜POIEMA P50",
+      "evidenceSnippet": "2026-11-05 查核 PChome 商品 DMAU5E-A900JYG1W（POIEMA P50），當時 API 庫存 20 件，公開網路價 NT$12,911。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限 P50 紫外線抑菌版，排除 P50B Lite。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1604,6 +1634,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU5E-A900JYG1W",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1620,7 +1656,9 @@
       "amount": 11990,
       "converted": 11990,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU5EA900JYG87/000001_1782872232.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU5E-A900JYG87",
@@ -1897,6 +1935,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900J7SBO",
+      "value": 4.9,
+      "count": 18,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1995,6 +2039,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU0B-A900GBMTY",
+      "value": 5,
+      "count": 239,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4020,6 +4070,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22FU-S42T-L%22%20"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU6T-A900J2FZE",
+    "value": 5,
+    "count": 44,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -4140,6 +4196,258 @@
         "targetHost": "reddit.com",
         "query": "site:reddit.com \"F-P90MH\" 使用 問題",
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P90MH%22%20%E4%BD%BF%E7%94%A8%20%E5%95%8F%E9%A1%8C"
+      }
+    ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU05-A900H3OAE",
+    "value": 4.9,
+    "count": 129,
+    "checkedAt": "2026-12-27"
+  }
+},
+{
+  "id": "purifier-acerpure-ap535-30w",
+  "category": "purifier",
+  "brand": "Acerpure",
+  "model": "AP535-30W",
+  "name": "PRO P5 毛管家智慧寵物空氣清淨機（棉花白）",
+  "rank": 41,
+  "budget": "mid",
+  "score": 81,
+  "specs": [
+    "潔淨空氣輸出率（CADR）226 m³/h，原廠建議 6–12 坪",
+    "APF571 三合一濾網，含寵物前置濾網、HEPA 主濾網與活性碳",
+    "濾網標示壽命 3,000 小時，另有 UVC 與 PINOKI 離子功能",
+    "VOC 氣體感測，支援 Acerpure HOME、AI 及睡眠模式",
+    "三段風速，運轉音量 26–53 dB，額定 40 W",
+    "尺寸：寬 25 × 深 25 × 高 38 cm，淨重 2.6 kg"
+  ],
+  "description": "底座寬深各 25 公分，適合單一房間。寵物前置濾網攔截浮毛，主濾網和活性碳分別處理懸浮微粒及氣味。",
+  "pros": [
+    "機身輕巧，方便換房使用",
+    "前置濾網可先攔住浮毛，減少主濾網積毛"
+  ],
+  "cons": [
+    "官規只列 VOC 感測器，未列懸浮微粒雷射感測器",
+    "同系列 MAX 的 APF581 濾網無法共用"
+  ],
+  "bestFor": "養貓狗、希望在臥室或書房減少浮毛和異味的家庭。",
+  "recommendation": "通路標示 5–9 坪，原廠建議範圍較大。接近坪數上限時，先考慮房間通風、開門頻率與可接受的風量，再決定是否升級 MAX。",
+  "tags": [
+    "寵物前置濾網",
+    "VOC 感測",
+    "Wi-Fi",
+    "CADR 226"
+  ],
+  "voltage": "原廠標示 AC 100–240V／50–60Hz，額定 40 W。",
+  "warranty": "台灣 PChome 標示原廠保固 1 年，保固期內由原廠負責售後服務。濾網等耗材需另計。",
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行擺放並依說明書裝妥濾網，未標示到府安裝或額外施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 7990,
+    "converted": 7990,
+    "basis": "retailer_current",
+    "confidence": "2026-12-27 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "台灣棉花白 AP535-30W 單機價，未扣折價券或另贈濾網的價值。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMAU9GA900JZ33W/000001_1782106965.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAU9G-A900JZ33W",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-27",
+    "note": "AP535-30W 的 Lowcast 通路頁未提供歷史走勢，飛比和微風僅見當期報價，未採用募資優惠、預購或贈品折算。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-27",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AP535-30W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AP535-30W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AP535-30W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AP535-30W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "purifier-acerpure-ap755-30w",
+  "category": "purifier",
+  "brand": "Acerpure",
+  "model": "AP755-30W",
+  "name": "PRO P5 MAX 毛管家智慧寵物空氣清淨機（棉花白）",
+  "rank": 42,
+  "budget": "mid",
+  "score": 84,
+  "specs": [
+    "潔淨空氣輸出率（CADR）370 m³/h，原廠建議 12–18 坪",
+    "APF581 三合一濾網，含寵物前置濾網、HEPA 13 主濾網與活性碳",
+    "濾網標示壽命 4,000 小時，另有 UVC 與 PINOKI 離子功能",
+    "具 VOC 氣體與懸浮微粒雷射感測器，支援 Acerpure HOME",
+    "AI 與睡眠模式、三段風速，運轉音量 29–54 dB，額定 57 W",
+    "尺寸：寬 31 × 深 31 × 高 47 cm，淨重 4.5 kg"
+  ],
+  "description": "MAX 版除氣體感測外，還能偵測懸浮微粒。每小時潔淨空氣輸出量比同系列 P5 多 144 立方公尺，適合毛孩活動的主要空間。",
+  "pros": [
+    "配有 HEPA 13 與寵物前置濾網",
+    "可用 App 控制，並有兒童鎖與定時功能"
+  ],
+  "cons": [
+    "比 P5 多占桌面或地面空間，額定功率也較高",
+    "最高風速標示 54 dB，安靜環境需留意音量"
+  ],
+  "bestFor": "客廳有寵物活動，希望同時感測氣體與懸浮微粒的家庭。",
+  "recommendation": "PChome 標示 10–14 坪，原廠建議 12–18 坪。開放式客餐廳可先按 CADR 比較，再核對 APF581 耗材預算與擺放空間。",
+  "tags": [
+    "寵物前置濾網",
+    "HEPA 13",
+    "雷射感測",
+    "CADR 370"
+  ],
+  "voltage": "原廠標示 AC 100–240V／50–60Hz，額定 57 W。",
+  "warranty": "台灣 PChome 標示原廠保固 1 年，保固期內由原廠負責售後服務。濾網等耗材需另計。",
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行擺放並依說明書裝妥濾網，未標示到府安裝或額外施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 9990,
+    "converted": 9990,
+    "basis": "retailer_current",
+    "confidence": "2026-12-27 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome AP755-30W 單機公開價，贈品及個人折價券未折抵。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMAU9GA900JZPH7/000001_1778208627.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAU9G-A900JZPH7",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 8791,
+    "currency": "TWD",
+    "converted": 8791,
+    "sourceUrl": "https://price.shhwa.cc/product/momo/15233590",
+    "sourceTitle": "Lowcast 比價趨勢｜momo 15233590 Acerpure PRO P5 MAX AP755-30W",
+    "evidenceSnippet": "momo 15233590 對應 AP755-30W。49 天公開價格紀錄中，2026 年 12 月 11 日為 9,190 元，12 月 15 日降至 8,791 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-27",
+    "note": "採同型號 MAX 版的 momo 公開走勢，該筆曲線截至 2026 年 12 月 15 日。已確認目前可下單，無法另證低價日庫存。未扣會員折扣、點數、信用卡回饋或贈品價值。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-27",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AP755-30W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AP755-30W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AP755-30W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AP755-30W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
   }

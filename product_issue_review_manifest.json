@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-27",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -103317,7 +103317,7 @@
       "category": "mouse",
       "brand": "ZOWIE",
       "model": "FK2-EW",
-      "name": "FK2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "name": "FK2-EW 黑色 8K 無線電競滑鼠",
       "reviewedAt": "2026-11-29",
       "reviewBatch": "mouse",
       "decision": "no_common_issue",
@@ -103453,7 +103453,7 @@
       "category": "mouse",
       "brand": "ZOWIE",
       "model": "U2-EW",
-      "name": "U2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "name": "U2-EW 黑色 8K 無線電競滑鼠",
       "reviewedAt": "2026-11-29",
       "reviewBatch": "mouse",
       "decision": "no_common_issue",
@@ -115250,6 +115250,691 @@
           "platform": "Razer Insider",
           "url": "https://insider.razer.com/keyboards-8/huntsman-v3-he-magnetic-tkl-freezes-after-latest-firmware-requires-usb-reconnect-91505",
           "title": "Huntsman V3 HE Magnetic TKL freezes after latest firmware – requires USB reconnect | Razer Insider"
+        }
+      ]
+    },
+    {
+      "id": "purifier-acerpure-ap535-30w",
+      "category": "purifier",
+      "brand": "Acerpure",
+      "model": "AP535-30W",
+      "name": "PRO P5 毛管家智慧寵物空氣清淨機（棉花白）",
+      "status": "completed",
+      "reviewedAt": "2026-12-27",
+      "reviewBatch": "purifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate",
+      "candidateDisposition": "AP535-30W 在 Mobile01、PTT、Dcard、Reddit 的故障與負評查詢未見型號相符的原討論。",
+      "reviewerNote": "AP535-30W 的賣場未顯示可逐人判讀的文字評價。未將 P5 MAX 或其他 Acerpure 機種的連線評論套用到這台。",
+      "candidateReviews": [],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"AP535-30W\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AP535-30W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"AP535-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AP535-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"AP535-30W\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AP535-30W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": []
+    },
+    {
+      "id": "purifier-acerpure-ap755-30w",
+      "category": "purifier",
+      "brand": "Acerpure",
+      "model": "AP755-30W",
+      "name": "PRO P5 MAX 毛管家智慧寵物空氣清淨機（棉花白）",
+      "status": "completed",
+      "reviewedAt": "2026-12-27",
+      "reviewBatch": "purifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate",
+      "candidateDisposition": "AP755-30W 分站搜尋未發現可追溯到原作者的同型號負評。",
+      "reviewerNote": "AP755-30W 是 P5 MAX。核對完整型號與四站查詢結果，排除一般 P5、P5 MINI 及其他系列的 App 評論。PChome 主商品頁未呈現可核實的負評。",
+      "candidateReviews": [],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"AP755-30W\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AP755-30W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"AP755-30W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AP755-30W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"AP755-30W\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AP755-30W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": []
+    },
+    {
+      "id": "wifi-tplink-archer-nx505",
+      "category": "wifi",
+      "brand": "TP-Link",
+      "model": "Archer NX505",
+      "name": "AX3000 雙頻 Wi-Fi 6 行動網路路由器（5G／4G 單機）",
+      "status": "completed",
+      "reviewedAt": "2026-12-27",
+      "reviewBatch": "wifi",
+      "decision": "no_common_issue",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate",
+      "candidateDisposition": "Archer NX505 逐站搜尋未見同型號的第一人稱問題候選。",
+      "reviewerNote": "Archer NX505 支援 5G Nano SIM。核對 PTT、Mobile01、Dcard 與 Reddit，未將 NX200、其他 Archer 或電信網路涵蓋問題算成本機故障。",
+      "candidateReviews": [],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Archer NX505\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Archer%20NX505%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Archer NX505\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20NX505%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": []
+    },
+    {
+      "id": "wifi-tplink-archer-ge400",
+      "category": "wifi",
+      "brand": "TP-Link",
+      "model": "Archer GE400",
+      "name": "BE6500 雙頻 Wi-Fi 7 電競路由器（單機）",
+      "status": "completed",
+      "reviewedAt": "2026-12-27",
+      "reviewBatch": "wifi",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "Archer GE400 的 Reddit 原文可辨識一位回報者。另核對 Mobile01 開箱、列表及 PChome 23 則評價，同一問題未達人數與跨站條件。",
+      "reviewerNote": "Archer GE400 v1.0 的連線及位址分配分別判讀，未合併不同現象、重設建議或 RE235BE 的覆蓋討論。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7200342",
+          "title": "高C/P WIFI 7分享器&訊號延伸裝置-Tp-link Archer GE400 & RE235BE - Mobile01",
+          "locator": "文章 92502217 的網路測試與選購說明",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "阿飛不會飛"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者最初住家手機訊號差，換成光纖後才安裝 GE400 及 RE235BE。",
+          "specificReason": "訊號不穩描述發生於原先 5G 行動網路，沒有回報 GE400 的相同問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topiclist.php?c=16&f=110&p=15",
+          "title": "基地台與分享器 - Mobile01",
+          "locator": "行動版基地台與分享器列表第 15 頁",
+          "exactModel": false,
+          "reviewedAuthors": [],
+          "independentAuthors": 0,
+          "sourceExcerpt": "搜尋時出現 GE400 上市報導，回查已是其他用戶的動態主題清單。",
+          "specificReason": "列表未呈現型號可核對的第一手故障內容，未與相鄰斷線標題合併。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topiclist.php?f=110&p=14",
+          "title": "基地台與分享器 - Mobile01",
+          "locator": "桌面版基地台與分享器列表第 14 頁",
+          "exactModel": false,
+          "reviewedAuthors": [],
+          "independentAuthors": 0,
+          "sourceExcerpt": "回查的分頁是多個型號的主題入口，頁次內容會隨新文移動。",
+          "specificReason": "未能由該頁取得完整 GE400 型號的使用者原文，新聞標題無法計為獨立作者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/TpLink/comments/1tmnmzw",
+          "title": "Issues With Archer GE400 : r/TpLink",
+          "locator": "r/TpLink 文章 1tmnmzw，主文列 V1.0 硬體及兩個狀況",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "ydvadi_"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者用 GE400 v1.0，提到手機會中斷再連線，伺服器的 DHCP 分配亦與預期不符。",
+          "specificReason": "同帳號描述兩種現象，回覆多為重設建議。未找到六位可辨識作者跨站重現同一問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DRAN09-A900J9F6M",
+          "title": "Archer GE400 WiFi 7 雙頻 BE6500 雙2.5G 電競路由器 wifi分享器 路由器EasyMesh 手遊",
+          "locator": "商品評價 1–8 頁共 23 則，特別核對第 2 頁",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "洪**",
+            "蔣**",
+            "許**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "一則比較 2.4 GHz 覆蓋距離，另有買家肯定連線穩定度。",
+          "specificReason": "距離與舊設備相近的心得未回報手機反覆斷線或 DHCP 異常，其餘星等不可當成故障人數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_sku_review_section"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Archer GE400\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Archer%20GE400%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"Archer GE400\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20GE400%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=110&t=7200342",
+          "title": "高C/P WIFI 7分享器&訊號延伸裝置-Tp-link Archer GE400 & RE235BE - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topiclist.php?c=16&f=110&p=15",
+          "title": "基地台與分享器 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topiclist.php?f=110&p=14",
+          "title": "基地台與分享器 - Mobile01"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/TpLink/comments/1tmnmzw",
+          "title": "Issues With Archer GE400 : r/TpLink"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DRAN09-A900J9F6M",
+          "title": "Archer GE400 WiFi 7 雙頻 BE6500 雙2.5G 電競路由器 wifi分享器 路由器EasyMesh 手遊"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-sharp-dw-x6nt-w",
+      "category": "dehumidifier",
+      "brand": "SHARP",
+      "model": "DW-X6NT-W",
+      "name": "乾淨方 mini 6 公升衣物乾燥除濕機（奶油白）",
+      "status": "completed",
+      "reviewedAt": "2026-12-27",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "DW-X6NT-W 的 PTT 討論有兩位提到音量。另查兩頁 Mobile01、兩篇 Dcard、欣亞和 PChome 82 則評價，未達六名可辨識用戶跨站回報同一問題。",
+      "reviewerNote": "DW-X6NT-W 的壓縮機嗡聲、流水聲、水箱感應和擺風操作分開評估。賣場遮罩帳號、推薦整理及其他機型均未作為可辨識的額外回報者。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7212470",
+          "title": "空間五坪左右的除濕機選擇選不出來（sharp、Whirlpool、HITACHI） - Mobile01",
+          "locator": "文章 92633478 主文，三款除濕機的現場比較",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "nattt"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "發文者到店比較時認為 DW-X6NT-W 體積小，擔心日除濕量偏少。",
+          "specificReason": "發文當時尚在選購，舊機噪音大指的是其他品牌，未計為這款的使用問題。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7212470",
+          "title": "空間五坪左右的除濕機選擇選不出來（sharp、Whirlpool、HITACHI） (第2頁) - Mobile01",
+          "locator": "第 2 頁第 14 樓，文章 92653628",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "dwight127"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "第 14 樓推薦租屋者選 DW-X6NT-W，理由是可以節省空間。",
+          "specificReason": "同串後續回覆是選購建議，未見這位作者持有該型號並回報故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1773924010.A.582.html",
+          "title": "[問題] sharp除濕機聲音 - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance M.1773924010.A.582 主文及 3 月 25 日 07:06 推文",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "helicopter99",
+            "Atholl"
+          ],
+          "independentAuthors": 2,
+          "sourceExcerpt": "原作者描述壓縮機的嗡聲，Atholl 回覆剛買同一台且覺得聲音大。",
+          "specificReason": "同一站有兩位提到音量，其他推文多為不同機型或正常運作看法。未將排水聲與嗡聲混作同一現象。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/%40pikakapi/post/262116925",
+          "title": "〖2026除濕機推薦〗7款PTT/Dcard熱議評比！大水箱/靜音無共振/租屋小坪數 - 皮卡卡皮 (@pikakapi) | Dcard",
+          "locator": "貼文 262116925 第 6 款除濕機短評",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "pikakapi"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者整理七款家電並列出 DW-X6NT-W 的水箱容量和小坪數定位。",
+          "specificReason": "屬跨站評比摘要，沒有作者親身重現壓縮機噪音的第一手證據。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/%40danieltuba/post/261423020",
+          "title": "小坪數除濕機推薦怎麼選？梅雨季前必看，6款一級能效神機整理給你 💧 - 每天一杯咖啡-每天愛省錢 (@danieltuba) | Dcard",
+          "locator": "貼文 261423020 六款小坪數除濕機選購整理",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "danieltuba"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者在選購整理中以標稱 30 dB 說明 DW-X6NT-W 的定位。",
+          "specificReason": "原廠音量規格與推薦內容不能視為一名回報運轉聲異常的真實用戶。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ08-A900J29QI",
+          "title": "6公升 乾淨方MINI衣物乾燥美型除濕機 DW-X6NT-W 奶油白",
+          "locator": "商品評價共 82 則，逐頁讀取 1–28 頁，尤其第 2、3、7、8 頁",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "邱**",
+            "簡**",
+            "王**",
+            "趙**",
+            "林**"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "可見個別買家提到運轉音量、流水聲、擺風操作或水箱感應。另有人認為放房間使用安靜。",
+          "specificReason": "第 7 與 8 頁各一則認為音量較大，遮罩帳號不足以跨站去重。即使分別計入，與 PTT 兩位合計仍低於六位，其他問題另列。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_sku_review_section"
+        },
+        {
+          "platform": "欣亞",
+          "url": "https://www.sinya.com.tw/prod/217983",
+          "title": "SHARP 夏普 6 公升除濕機 DW-X6NT-W｜欣亞數位",
+          "locator": "商品評價區，2020-02-01 的樣板留言",
+          "exactModel": false,
+          "reviewedAuthors": [
+            "David"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "商品頁列出的評論規格為 SF114-34-C2QF 筆電，產品種類與除濕機無關。",
+          "specificReason": "這些留言是不同商品的樣板內容，不能用於 DW-X6NT-W 評分或回報計數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome",
+        "欣亞"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DW-X6NT-W\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22DW-X6NT-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"DW-X6NT-W\" (problem OR issue OR defect OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DW-X6NT-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7212470",
+          "title": "空間五坪左右的除濕機選擇選不出來（sharp、Whirlpool、HITACHI） - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7212470",
+          "title": "空間五坪左右的除濕機選擇選不出來（sharp、Whirlpool、HITACHI） (第2頁) - Mobile01"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1773924010.A.582.html",
+          "title": "[問題] sharp除濕機聲音 - 看板 E-appliance - 批踢踢實業坊"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/%40pikakapi/post/262116925",
+          "title": "〖2026除濕機推薦〗7款PTT/Dcard熱議評比！大水箱/靜音無共振/租屋小坪數 - 皮卡卡皮 (@pikakapi) | Dcard"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/%40danieltuba/post/261423020",
+          "title": "小坪數除濕機推薦怎麼選？梅雨季前必看，6款一級能效神機整理給你 💧 - 每天一杯咖啡-每天愛省錢 (@danieltuba) | Dcard"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBQ08-A900J29QI",
+          "title": "6公升 乾淨方MINI衣物乾燥美型除濕機 DW-X6NT-W 奶油白"
+        },
+        {
+          "platform": "欣亞",
+          "url": "https://www.sinya.com.tw/prod/217983",
+          "title": "SHARP 夏普 6 公升除濕機 DW-X6NT-W｜欣亞數位"
+        }
+      ]
+    },
+    {
+      "id": "oven-hitachi-mro-dcs3000",
+      "category": "oven",
+      "brand": "HITACHI",
+      "model": "MRO-DCS3000",
+      "name": "30L 過熱水蒸氣烘烤微波爐（珍珠白）",
+      "status": "completed",
+      "reviewedAt": "2026-12-27",
+      "reviewBatch": "oven",
+      "decision": "no_common_issue",
+      "attestation": "manual_original_pages_reviewed",
+      "candidateDisposition": "Mobile01 找到一篇 MRO-DCS3000 的購前提問，已讀原文並排除。PTT 和 Dcard 的型號搜尋沒有其他同款候選。",
+      "reviewerNote": "核對 MRO-DCS3000 完整型號與回覆。沒有把對蒸氣低溫料理的疑問當成故障，也未合併其他日立水波爐的使用經驗。",
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=602&t=7319944",
+          "title": "現在不用舒肥棒也能做舒肥料理了？",
+          "locator": "2026-11-30 一樓 Thereated 文章 93781162 與後續回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Thereated"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "發文者看到新機的低溫蒸氣功能，詢問用蒸氣加熱與水浴的差異。回文討論料理方式及價差。",
+          "specificReason": "一樓明列 MRO-DCS3000，但僅詢問烹調效果與溫度穩定性，未回報自己操作該機發生故障。回文亦無同一問題的實機回報。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-27"
+        }
+      ],
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "\"MRO-DCS3000\" site:mobile01.com",
+          "queryUrl": "https://www.google.com/search?q=%22MRO-DCS3000%22%20site%3Amobile01.com"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "\"MRO-DCS3000\" site:ptt.cc",
+          "queryUrl": "https://www.google.com/search?q=%22MRO-DCS3000%22%20site%3Aptt.cc"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "\"MRO-DCS3000\" site:dcard.tw",
+          "queryUrl": "https://www.google.com/search?q=%22MRO-DCS3000%22%20site%3Adcard.tw"
+        }
+      ],
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=602&t=7319944",
+          "title": "現在不用舒肥棒也能做舒肥料理了？"
         }
       ]
     }

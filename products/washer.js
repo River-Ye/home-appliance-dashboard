@@ -117,8 +117,8 @@
     "retailerRating": {
       "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900KAQPU",
       "value": 5,
-      "count": 5,
-      "checkedAt": "2026-12-26"
+      "count": 6,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -229,6 +229,12 @@
     "installation": {
       "status": "included_basic",
       "note": "PChome 原頁明示隨附拆箱定位。六都指定區域與下單時間適用快速安裝，其他區域依配送約定，額外工項及特殊搬運先確認。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900JI135",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -575,9 +581,9 @@
       "currency": "TWD",
       "amount": 17512,
       "converted": 17512,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-25 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。"
+      "note": "2026-12-27 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -671,6 +677,12 @@
     "installation": {
       "status": "included_basic",
       "note": "來源明示含基本運送+安裝+回收舊機，特殊施工與偏遠運送依通路附加條件。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900BRSFN",
+      "value": 5,
+      "count": 122,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1034,7 +1046,7 @@
       "變頻：通路頁未標示",
       "溫水洗：依商品頁標示",
       "需確認進排水、插座、門向與安裝空間",
-      "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
+      "排除洗脫烘、福利品、展示機與配件頁"
     ],
     "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
     "pros": [
@@ -1115,8 +1127,8 @@
     "retailerRating": {
       "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1P-A900G9MWZ",
       "value": 4.8,
-      "count": 310,
-      "checkedAt": "2026-12-26"
+      "count": 311,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2012,7 +2024,9 @@
       "amount": 15000,
       "converted": 15000,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 15,000，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 15,000，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "momo購物（價格與供貨待確認）",
@@ -2025,7 +2039,7 @@
       "變頻：有標示",
       "溫水洗：依商品頁標示",
       "需確認進排水、插座、門向與安裝空間",
-      "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
+      "排除洗脫烘、福利品、展示機與配件頁"
     ],
     "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
     "pros": [
@@ -2324,7 +2338,9 @@
       "amount": 15999,
       "converted": 15999,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h82/h09/384281302630430.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Samsung-13-kg-AI-Top-Load-Washer-WA80F13S5LTW/p/155133",
@@ -2436,26 +2452,23 @@
       "滾筒式",
       "尺寸：寬 59.5 x 深 59.5 x 高 85 cm",
       "110V / 60Hz",
-      "金級省水標章",
-      "Costco 評價 4.5 / 31 則"
+      "金級省水標章"
     ],
-    "description": "Costco 評價不錯的洗衣機候選，依容量、形式、保固與安裝條件補進比較。",
+    "description": "12 公斤變頻滾筒洗衣機，提供洗衣與脫水功能。這筆 PChome 報價對應 NA-V120HW-G。",
     "pros": [
-      "容量與品牌售後清楚",
-      "好市多大型家電通路可比較"
+      "12 公斤洗衣容量",
+      "具金級省水標章"
     ],
     "cons": [
       "搬運、門向與進排水需確認",
       "不含烘衣功能"
     ],
     "bestFor": "需要單洗洗衣機並重視安裝保固的人",
-    "recommendation": "好市多補充推薦：12 公斤洗脫變頻滾筒洗衣機 評價不錯，補進洗衣機分類作為 Costco 候選比較。",
+    "recommendation": "適合另有曬衣或烘衣空間的家庭。機身深 59.5 cm，安裝時還要預留進排水管線與前門開啟空間。",
     "score": 86,
     "voltage": "110V / 60Hz",
-    "warranty": "依 Costco 好市多商品頁，全機 1 年、馬達 5 年標示",
+    "warranty": "PChome 標示原廠保固，全機及馬達年限請按 NA-V120HW-G 台灣保固書核對。",
     "tags": [
-      "Costco",
-      "好市多",
       "12kg",
       "滾筒式",
       "省水"
@@ -2515,6 +2528,12 @@
     "installation": {
       "status": "included_basic",
       "note": "原頁明示含基本運送、安裝及舊機回收，特殊搬運及超出標準工項另確認。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/QBAR29-A900A63AZ",
+      "value": 5,
+      "count": 6,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3147,6 +3166,12 @@
           "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22NA-V170TT-LW%22"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1H-A900KGQWD",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-27"
     }
   }
 ]);

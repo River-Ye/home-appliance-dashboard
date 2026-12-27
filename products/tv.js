@@ -528,6 +528,12 @@
     "installation": {
       "status": "included_basic",
       "note": "所選PChome原頁明示含桌放安裝與舊機回收、無偏遠地區費；壁掛、特殊牆面、樓層搬運及非標準施工另向通路確認。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPADFN-A900K8SK0",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1561,6 +1567,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPADBU-A900JMIS1",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1787,7 +1799,9 @@
       "amount": 13999,
       "converted": 13999,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DPADB2A900JGKQB/000001_1764820202.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADB2-A900JGKQB",
@@ -2429,26 +2443,23 @@
       "65 吋 QD-Mini LED",
       "4K / Google TV",
       "Dolby Atmos",
-      "手機投影：通路頁未標示",
-      "Costco 評價 4.8 / 32 則"
+      "手機投影：通路頁未標示"
     ],
-    "description": "Costco 評價不錯的大尺寸顯示器候選，補進既有電視比較池但不取代 Top Pick。",
+    "description": "65 吋 4K QD-Mini LED 顯示器，搭載 Google TV，適合集中使用串流服務的客廳。",
     "pros": [
-      "Costco 評分與評論數具參考性",
-      "好市多正常新品頁"
+      "QD-Mini LED 背光",
+      "支援 144Hz 更新率與 Dolby Atmos"
     ],
     "cons": [
       "大尺寸需確認擺放、壁掛與搬運",
       "手機投影能力若未標示則不猜測"
     ],
-    "bestFor": "想從好市多挑大尺寸電視並和既有高階款比較的人",
-    "recommendation": "好市多補充推薦：65 吋 C8K QD-Mini LED Google TV 顯示器 評價不錯，補進電視分類作為 Costco 候選比較。",
+    "bestFor": "想兼顧串流影音與高更新率遊戲的家庭",
+    "recommendation": "含底座寬 143.4 cm、深 36.8 cm。擺放前先量電視櫃深度，壁掛則需確認牆體和支架可承重。",
     "score": 89,
-    "voltage": "100-240V；台灣好市多通路",
-    "warranty": "依 Costco 好市多商品頁與品牌 3 年保固標示",
+    "voltage": "100–240V",
+    "warranty": "PChome TCL 官方旗艦館標示保固 3 年，搬運與自行安裝的損壞責任請先確認。",
     "tags": [
-      "Costco",
-      "好市多",
       "Mini LED",
       "Google TV",
       "65吋"
@@ -2540,28 +2551,25 @@
       "尺寸：不含底座 寬 167.3 x 深 7.9 x 高 96 cm；含底座 寬 167.3 x 深 37 x 高 104.3 cm",
       "重量：不含底座 28.9 kg；含底座 29.3 kg",
       "75 吋 QLED",
-      "4K 144Hz / VIDDA",
+      "4K 144Hz / VIDAA",
       "Dolby Vision / Dolby Atmos",
-      "手機投影：通路頁未標示",
-      "Costco 評價 5 / 10 則"
+      "手機投影：通路頁未標示"
     ],
-    "description": "Costco 評價不錯的大尺寸顯示器候選，補進既有電視比較池但不取代 Top Pick。",
+    "description": "75 吋 4K QLED 電視，支援 144Hz、Dolby Vision 和 Dolby Atmos。",
     "pros": [
-      "Costco 評分與評論數具參考性",
-      "好市多正常新品頁"
+      "75 吋大畫面",
+      "支援原生 144Hz 更新率"
     ],
     "cons": [
       "大尺寸需確認擺放、壁掛與搬運",
       "手機投影能力若未標示則不猜測"
     ],
-    "bestFor": "想從好市多挑大尺寸電視並和既有高階款比較的人",
-    "recommendation": "好市多補充推薦：75 吋 Q7N 4K 144Hz QLED 智慧顯示器 評價不錯，補進電視分類作為 Costco 候選比較。",
+    "bestFor": "客廳空間充足，常看運動轉播或連接遊戲主機的人",
+    "recommendation": "含底座寬 167.3 cm、重 29.3 kg。先量搬運動線和電視櫃承重，再確認設備輸出能否配合高更新率。",
     "score": 86,
-    "voltage": "110V / 50-60Hz；台灣好市多通路",
-    "warranty": "依 Costco 好市多商品頁與品牌 2 年保固標示",
+    "voltage": "110V / 50–60Hz",
+    "warranty": "PChome 同型號商品頁標示保固 3 年，細項依台灣保固條款。",
     "tags": [
-      "Costco",
-      "好市多",
       "75吋",
       "QLED",
       "大尺寸"
@@ -2741,7 +2749,9 @@
       "amount": 16999,
       "converted": 16999,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-b.ecimg.tw/items/DPADB2A900J8K60/000001_1757578880.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADB2-A900J8K60",
@@ -2845,7 +2855,9 @@
       "amount": 18888,
       "converted": 18888,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-b.ecimg.tw/items/DPADK9A900HY2CU/000001_1761921890.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADK9-A900HY2CU",
@@ -2949,7 +2961,9 @@
       "amount": 25999,
       "converted": 25999,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-b.ecimg.tw/items/DPADIKA900JFCPA/000001_1762407157.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADIK-A900JFCPA",
@@ -3053,7 +3067,9 @@
       "amount": 22999,
       "converted": 22999,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-b.ecimg.tw/items/DPADIKA900K0GIF/000001_1778751319.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPADIK-A900K0GIF",
@@ -4168,6 +4184,12 @@
       "confidence": "medium",
       "checkedAt": "2026-12-20",
       "note": "採 65 吋 144Hz 主機，排除其他尺寸與套組。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAD0O-A900JIZTK",
+      "value": 4.1,
+      "count": 7,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4467,7 +4489,13 @@
     "三年保固",
     "藝術電視",
     "QD-Mini LED"
-  ]
+  ],
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DPADT3-A900K7NI4",
+    "value": 5,
+    "count": 1,
+    "checkedAt": "2026-12-27"
+  }
 },
 {
   "id": "tv-toshiba-65m450rp",

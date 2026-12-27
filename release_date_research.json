@@ -1,19 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-26T00:00:00+08:00",
-    "total": 1360,
-    "researchedThisRun": 5,
-    "found": 397,
-    "missing": 963,
+    "checkedAt": "2026-12-27T00:00:00+08:00",
+    "total": 1366,
+    "researchedThisRun": 6,
+    "found": 400,
+    "missing": 966,
     "byConfidence": {
-      "official": 193,
-      "not_found": 960,
+      "official": 195,
+      "not_found": 963,
       "retailer_explicit": 27,
       "credible_article": 57,
       "high": 92,
-      "medium": 28,
+      "medium": 29,
       "unknown": 3
-    }
+    },
+    "sourcePolicy": "本輪僅新增商品完成獨立上市日研究。既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
+    "scopeNote": "2026-12-27 新增 Acerpure AP535-30W、Acerpure AP755-30W、TP-Link Archer NX505、TP-Link Archer GE400、SHARP DW-X6NT-W、HITACHI MRO-DCS3000 的逐型號研究。既有 1360 筆覆核及日期保留，405 筆逐人證據未變動。"
   },
   "results": [
     {
@@ -39725,7 +39727,7 @@
       "category": "mouse",
       "brand": "ZOWIE",
       "model": "FK2-EW",
-      "name": "FK2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "name": "FK2-EW 黑色 8K 無線電競滑鼠",
       "previousReleaseDate": "找不到",
       "releaseDate": "找不到",
       "sourceUrl": "",
@@ -39764,7 +39766,7 @@
       "category": "mouse",
       "brand": "ZOWIE",
       "model": "U2-EW",
-      "name": "U2-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "name": "U2-EW 黑色 8K 無線電競滑鼠",
       "previousReleaseDate": "找不到",
       "releaseDate": "找不到",
       "sourceUrl": "",
@@ -42386,6 +42388,244 @@
           "outcome": "台灣現貨與安裝選項，未列上市日"
         }
       ]
+    },
+    {
+      "id": "purifier-acerpure-ap535-30w",
+      "category": "purifier",
+      "brand": "Acerpure",
+      "model": "AP535-30W",
+      "name": "PRO P5 毛管家智慧寵物空氣清淨機（棉花白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "台灣原廠商城標示全新上市，未寫明首次開賣日期。另查同型號品牌產品頁及通路，沒有採用募資或上架時間。",
+      "auditQueries": [
+        "\"AP535-30W\" 台灣 上市 發表 首賣 Acerpure"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://store.acerpure.com.tw/products/acerpure-pro-p5-ap535",
+          "title": "Acerpure AP535-30W 商品與上市資料",
+          "outcome": "台灣原廠商城標示全新上市，未寫明首次開賣日期。另查同型號品牌產品頁及通路，沒有採用募資或上架時間。"
+        },
+        {
+          "url": "https://acerpure.com/zh/products/home-appliances/air-treatment/acerpure-pro-p5-ap535",
+          "title": "Acerpure AP535-30W 商品與上市資料",
+          "outcome": "台灣原廠商城標示全新上市，未寫明首次開賣日期。另查同型號品牌產品頁及通路，沒有採用募資或上架時間。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMAU9G-A900JZ33W",
+          "title": "Acerpure AP535-30W 商品與上市資料",
+          "outcome": "台灣原廠商城標示全新上市，未寫明首次開賣日期。另查同型號品牌產品頁及通路，沒有採用募資或上架時間。"
+        }
+      ],
+      "query": "\"AP535-30W\" 台灣 上市 發表 首賣 Acerpure",
+      "checkedAt": "2026-12-27",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-acerpure-ap755-30w",
+      "category": "purifier",
+      "brand": "Acerpure",
+      "model": "AP755-30W",
+      "name": "PRO P5 MAX 毛管家智慧寵物空氣清淨機（棉花白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "官網與台灣商城確認為 MAX 版本，僅見新品標語及募資字樣，沒有標明此型號確切上市年月。",
+      "auditQueries": [
+        "\"AP755-30W\" 台灣 上市 發表 首賣 Acerpure"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://store.acerpure.com.tw/products/acerpure-pro-p5-ap755",
+          "title": "Acerpure AP755-30W 商品與上市資料",
+          "outcome": "官網與台灣商城確認為 MAX 版本，僅見新品標語及募資字樣，沒有標明此型號確切上市年月。"
+        },
+        {
+          "url": "https://acerpure.com/zh/products/home-appliances/air-treatment/acerpure-pro-p5-max-ap755",
+          "title": "Acerpure AP755-30W 商品與上市資料",
+          "outcome": "官網與台灣商城確認為 MAX 版本，僅見新品標語及募資字樣，沒有標明此型號確切上市年月。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMAU9G-A900JZPH7",
+          "title": "Acerpure AP755-30W 商品與上市資料",
+          "outcome": "官網與台灣商城確認為 MAX 版本，僅見新品標語及募資字樣，沒有標明此型號確切上市年月。"
+        }
+      ],
+      "query": "\"AP755-30W\" 台灣 上市 發表 首賣 Acerpure",
+      "checkedAt": "2026-12-27",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "wifi-tplink-archer-nx505",
+      "category": "wifi",
+      "brand": "TP-Link",
+      "model": "Archer NX505",
+      "name": "AX3000 雙頻 Wi-Fi 6 行動網路路由器（5G／4G 單機）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "TP-Link 台灣產品頁與下載頁未列 Archer NX505 正式首賣日，韌體日期及 PChome 開始追價時間均未採用。",
+      "auditQueries": [
+        "\"Archer NX505\" 台灣 上市 發表 首賣 TP-Link"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.tp-link.com/tw/home-networking/5g-4g-router/archer-nx505/",
+          "title": "TP-Link Archer NX505 商品與上市資料",
+          "outcome": "TP-Link 台灣產品頁與下載頁未列 Archer NX505 正式首賣日，韌體日期及 PChome 開始追價時間均未採用。"
+        },
+        {
+          "url": "https://www.tp-link.com/tw/support/download/archer-nx505/",
+          "title": "TP-Link Archer NX505 商品與上市資料",
+          "outcome": "TP-Link 台灣產品頁與下載頁未列 Archer NX505 正式首賣日，韌體日期及 PChome 開始追價時間均未採用。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DRAN09-A900KS5C9",
+          "title": "TP-Link Archer NX505 商品與上市資料",
+          "outcome": "TP-Link 台灣產品頁與下載頁未列 Archer NX505 正式首賣日，韌體日期及 PChome 開始追價時間均未採用。"
+        }
+      ],
+      "query": "\"Archer NX505\" 台灣 上市 發表 首賣 TP-Link",
+      "checkedAt": "2026-12-27",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "wifi-tplink-archer-ge400",
+      "category": "wifi",
+      "brand": "TP-Link",
+      "model": "Archer GE400",
+      "name": "BE6500 雙頻 Wi-Fi 7 電競路由器（單機）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2025-09-24",
+      "sourceUrl": "https://www.tp-link.com/tw/press/news/21958/",
+      "sourceTitle": "TP-Link 台灣宣布 Archer GE400 Wi-Fi 7 電競路由器正式上市",
+      "evidenceSnippet": "台灣原廠 2025 年 9 月 24 日新聞稿列出 Archer GE400 BE6500 當天正式在台開賣，並列建議售價 4,399 元。",
+      "confidence": "official",
+      "sourceKind": "official_brand_announcement",
+      "reason": "TP-Link 台灣新聞稿明示 2025 年 9 月 24 日在台正式開賣。",
+      "auditQueries": [
+        "\"Archer GE400\" 台灣 上市 發表 首賣 TP-Link"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.tp-link.com/tw/home-networking/wifi-router/archer-ge400/",
+          "title": "TP-Link Archer GE400 商品與上市資料",
+          "outcome": "TP-Link 台灣新聞稿明示 2025 年 9 月 24 日在台正式開賣。"
+        },
+        {
+          "url": "https://www.tp-link.com/tw/press/news/21958/",
+          "title": "TP-Link Archer GE400 商品與上市資料",
+          "outcome": "TP-Link 台灣新聞稿明示 2025 年 9 月 24 日在台正式開賣。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DRAN09-A900J9F6M",
+          "title": "TP-Link Archer GE400 商品與上市資料",
+          "outcome": "TP-Link 台灣新聞稿明示 2025 年 9 月 24 日在台正式開賣。"
+        },
+        {
+          "url": "https://www.tp-link.com/tw/press/news/21958/",
+          "title": "TP-Link 台灣宣布 Archer GE400 Wi-Fi 7 電競路由器正式上市",
+          "outcome": "台灣原廠 2025 年 9 月 24 日新聞稿列出 Archer GE400 BE6500 當天正式在台開賣，並列建議售價 4,399 元。"
+        }
+      ],
+      "query": "\"Archer GE400\" 台灣 上市 發表 首賣 TP-Link",
+      "checkedAt": "2026-12-27",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dehumidifier-sharp-dw-x6nt-w",
+      "category": "dehumidifier",
+      "brand": "SHARP",
+      "model": "DW-X6NT-W",
+      "name": "乾淨方 mini 6 公升衣物乾燥除濕機（奶油白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2025",
+      "sourceUrl": "https://www.youtube.com/watch?v=xgiuSghLDbk",
+      "sourceTitle": "台灣夏普 SHARP TW｜2025 夏普新品上市，乾淨方 mini 衣物乾燥美型除濕機",
+      "evidenceSnippet": "官方上市影片標題明示 2025 年新品，說明欄產品資訊將奶油白列為 DW-X6NT-W，連結至同型號台灣產品頁。僅採上市年。",
+      "confidence": "official",
+      "sourceKind": "official_brand_announcement",
+      "reason": "台灣夏普以 2025 新品上市介紹本型號，沒有採用影片的發布日作為上市日期。",
+      "auditQueries": [
+        "\"DW-X6NT-W\" 台灣 上市 發表 首賣 SHARP"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://tw.sharp/products/dw-x6nt-w?v=1830",
+          "title": "SHARP DW-X6NT-W 商品與上市資料",
+          "outcome": "台灣夏普以 2025 新品上市介紹本型號，沒有採用影片的發布日作為上市日期。"
+        },
+        {
+          "url": "https://tw.sharp/event/sharp-exhibition_2025_product01",
+          "title": "SHARP DW-X6NT-W 商品與上市資料",
+          "outcome": "台灣夏普以 2025 新品上市介紹本型號，沒有採用影片的發布日作為上市日期。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBQ08-A900J29QI",
+          "title": "SHARP DW-X6NT-W 商品與上市資料",
+          "outcome": "台灣夏普以 2025 新品上市介紹本型號，沒有採用影片的發布日作為上市日期。"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xgiuSghLDbk",
+          "title": "台灣夏普 SHARP TW｜2025 夏普新品上市，乾淨方 mini 衣物乾燥美型除濕機",
+          "outcome": "官方上市影片標題明示 2025 年新品，說明欄產品資訊將奶油白列為 DW-X6NT-W，連結至同型號台灣產品頁。僅採上市年。"
+        }
+      ],
+      "query": "\"DW-X6NT-W\" 台灣 上市 發表 首賣 SHARP",
+      "checkedAt": "2026-12-27",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "oven-hitachi-mro-dcs3000",
+      "category": "oven",
+      "brand": "HITACHI",
+      "model": "MRO-DCS3000",
+      "name": "30L 過熱水蒸氣烘烤微波爐（珍珠白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-11-30",
+      "sourceUrl": "https://www.ftvnews.com.tw/news/detail/2026C03W0278",
+      "sourceTitle": "民視新聞網｜日立全能料理爐發表與上市消息",
+      "evidenceSnippet": "稿首明列 2026 年 11 月 30 日台北，文末指 MRO-DCS3000 自當日起於全通路上市。",
+      "confidence": "medium",
+      "sourceKind": "media",
+      "reason": "採新聞稿內文日期及明示上市用語，另有同日上市報導。未以報導刊登日或通路交貨日代替。",
+      "auditQueries": [
+        "\"MRO-DCS3000\" 台灣 上市"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.ftvnews.com.tw/news/detail/2026C03W0278",
+          "title": "民視新聞網",
+          "outcome": "稿件註明日期和即日起上市。"
+        },
+        {
+          "url": "https://www.newspie.com.tw/hitachi-mro-dcs3000-20261130/",
+          "title": "News Pie",
+          "outcome": "同款上市及建議售價消息。"
+        },
+        {
+          "url": "https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=MRO-DCS3000",
+          "title": "日立台灣",
+          "outcome": "仍註近期上市，通路到貨另查。"
+        }
+      ],
+      "query": "\"MRO-DCS3000\" 台灣 上市",
+      "checkedAt": "2026-12-27",
+      "auditDisposition": "newly_researched"
     }
   ]
 }

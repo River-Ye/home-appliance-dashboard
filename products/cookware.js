@@ -210,6 +210,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAWN3-A900JOVE3",
+      "value": 1,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -416,6 +422,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAWMW-A900JCBKJ",
+      "value": 5,
+      "count": 4,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -843,13 +855,12 @@
       "currency": "TWD",
       "amount": 1349,
       "converted": 1349,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 重查好市多時轉至維護頁，無法核對最新價格與供貨。保留先前會員參考價，購買前請重新確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "好市多商品 #161691，Astoria 20cm 2.5L 單件含運 NT$1,349，需具好市多會員資格。未計聯名卡及黑鑽會員回饋。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Costco 好市多（需會員）（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/WMF-Astoria-Stainless-Steel-Stock-Pot-with-Glass-Lid-20-cm-25-L/p/161691",
     "specs": [
       "鍋具：WMF ASTORIA 低身湯鍋 20cm 2.5L",
@@ -1061,7 +1072,6 @@
       "鍋具：Tefal法國特福 饗樂系列不沾鍋具4件組",
       "【南紡購物中心】 Tefal法國特福 饗樂系列不沾鍋具4件組",
       "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
     ],
     "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
@@ -1462,6 +1472,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAWGA-A900B4V1I",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1477,7 +1493,9 @@
       "amount": 5125,
       "converted": 5125,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1662,6 +1680,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAWMJ-A900J9BIR",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1980,7 +2004,9 @@
       "amount": 1946,
       "converted": 1946,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMLA900JSTI6/000001_1773108785.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWML-A900JSTI6",
@@ -2275,12 +2301,13 @@
       "currency": "TWD",
       "amount": 3999,
       "converted": 3999,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "好市多商品 #141472，Ingenio 6-Piece Set 單件含運 NT$3,999，需具好市多會員資格。未計聯名卡及黑鑽會員回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h61/h4b/367883333861406.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Tefal-Ingenio-Non-Stick-Cookware-with-Lid-6-Piece-Set-Milk-Tea-Pink/p/141472",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "28cm 平底鍋",
       "26cm 炒鍋",
@@ -2481,7 +2508,9 @@
       "amount": 3680,
       "converted": 3680,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 3,680，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 3,680，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjI5NjAzL3Byb2R1Y3RzLzY3NjAyNjc1LzE3Nzk2OTE2NDdfYzA4M2RlYzExYmIzMDgzNmVkOTMuanBlZyJdLFsicCIsInRodW1iIiwiMTAyNHgxMDI0Il1d.jpeg?sha=cdda42555954fd10",
     "buyUrl": "https://www.zwilling.com.tw/products/1027801",
@@ -2586,10 +2615,9 @@
       "currency": "TWD",
       "amount": 899,
       "converted": 899,
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：IKEA 台灣商品編號 605.801.00，線上有庫存。採一般售價 NT$899，未扣卡友折扣或個人優惠。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "台灣 IKEA 同商品編號 605.801.00 且可線上購買。採一般售價 NT$899，未扣卡友價。",
+      "basis": "retailer_current"
     },
     "image": "https://www.ikea.com/us/en/images/products/hemkomst__1257342_pe925736_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/cookware/pans/hemkomst-art-60580100",
@@ -2938,17 +2966,17 @@
   "category": "cookware",
   "releaseDate": "2025",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 4884,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-04",
-    "note": "實讀FindPrice/Feebee完整51094-28以及Sambonet Pro Green28價格頁。完整SKU查詢混一般Sambonet，具體尺寸/系列查詢才見Pinkoi單柄平底28cm5550，其他24cm4400、雙耳淺鍋8050、湯鍋10080不同配置排除；無同款可靠歷史日期/曲線，不把目前5550或其他站搜尋快取折價當史低。"
+    "converted": 4884,
+    "sourceUrl": "https://www.pinkoi.com/product/SuvhBf3L",
+    "sourceTitle": "Pinkoi 俊欣行｜Sambonet 51094-28",
+    "evidenceSnippet": "2026-12-15 查核 Pinkoi 俊欣行 商品 SuvhBf3L（Sambonet 51094-28），當時可下單，公開單件價 NT$4,884。",
+    "sourceKind": "retailer_page",
+    "confidence": "medium",
+    "checkedAt": "2026-12-27",
+    "note": "限 Pro Green 28 公分單柄平底鍋，品牌公開 88 折，不合併雙耳淺鍋。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
   },
   "issueResearch": {
     "status": "no_common_issue",

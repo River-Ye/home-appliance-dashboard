@@ -122,7 +122,9 @@
       "amount": 2580,
       "converted": 2580,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -1046,6 +1048,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAGRW-A900GMT17",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1060,8 +1068,9 @@
       "currency": "TWD",
       "amount": 2089,
       "converted": 2089,
-      "confidence": "2026-11-04 Chrome人工核對原商品exact型號及公開主價，購買CTA可用。",
-      "note": "2026-11-04 Chrome核全電商189587日本京瓷黑刃16cm／通路料號ZK-160BK，公開滿1件95折後2089元（原2199），加入購物車及立即結帳可用、預計5工作天出貨；未再扣100元券或回饋。"
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "全電商日本京瓷黑刃 16 cm，滿一件 95 折，未再扣回饋，可下單，公開價 NT$2,089。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
     "buyLabel": "全聯全電商",
@@ -1579,7 +1588,9 @@
       "amount": 13440,
       "converted": 13440,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DEBM2CA900J9CYP/000001_1758097012.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEBM2C-A900J9CYP",
@@ -1676,7 +1687,9 @@
       "amount": 599,
       "converted": 599,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 599，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 599，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DEAG16A900IJI66/000001_1744270563.jpg",
     "buyUrl": "https://www.momoshop.com.tw/TP/TP0000709/goodsDetail/TP00007090001024",
@@ -1871,7 +1884,9 @@
       "amount": 697,
       "converted": 697,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWRUA900HDKXQ/000001_1712727942.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWRU-A900HDKXQ",
@@ -2066,12 +2081,13 @@
       "currency": "TWD",
       "amount": 559,
       "converted": 559,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "好市多商品 #144921，Titanium Kitchen Scissors 2-Piece 單件含運 NT$559，需具好市多會員資格。未計聯名卡及黑鑽會員回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/hc6/had/255946337517598.jpg",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/3M-Scotch-Titanium-Wide-Handle-Kitchen-Scissors-2-Piece-Set/p/144921",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "料理剪刀 2 入",
       "鈦金屬刀刃",
@@ -2167,10 +2183,9 @@
       "currency": "TWD",
       "amount": 1499,
       "converted": 1499,
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：IKEA 台灣商品編號 006.314.66，線上有庫存。採一般售價 NT$1,499，未扣卡友折扣或個人優惠。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "台灣 IKEA 同商品編號 006.314.66 且可線上購買。採一般售價 NT$1499，未扣卡友價。",
+      "basis": "retailer_current"
     },
     "image": "https://www.ikea.com/us/en/images/products/fjallroding__1512561_pe1010446_s5.jpg?f=s",
     "buyUrl": "https://www.ikea.com.tw/zh/products/kitchen-tools/knives/fjallroding-art-00631466",

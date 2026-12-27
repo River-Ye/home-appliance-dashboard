@@ -15,11 +15,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR1PA900I386D/000001_1738721735.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 22000,
-      "converted": 22000,
+      "amount": 21500,
+      "converted": 21500,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 老王電器同型號主商品價及庫存",
-      "note": "含標準安裝與舊機回收。另查安庭團購網單機 NT$21,300，基本安裝另收 NT$1,200–1,500，請依地址確認。"
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "note": "老王電器 NP-K1YWHR2TW 單台 NT$21,500，含標準安裝與舊機回收，交期約 3 至 7 天。額外配管及特殊水龍頭另詢。"
     },
     "channel": "tw",
     "buyLabel": "老王電器（含標準安裝）",
@@ -219,6 +219,12 @@
     "installation": {
       "status": "excluded",
       "note": "含一樓門口配送，不含拆箱定位、安裝或管線施工。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR01-A900GS1HB",
+      "value": 4.9,
+      "count": 7,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -234,7 +240,9 @@
       "amount": 10900,
       "converted": 10900,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "PChome（當日價格／供貨待確認）",
@@ -794,16 +802,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 27618,
+      "amount": 23500,
       "currency": "TWD",
-      "converted": 27618,
+      "converted": 23500,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1250839114&cgp=27900",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【Whirlpool 惠而浦】14人份 自動開門獨立式洗碗機(WDFS2R4PWETW)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【Whirlpool 惠而浦】14人份 自動開門獨立式洗碗機(WDFS2R4PWETW)」最低價為 NT$27,618，最低點日期 2026-06-16。",
+      "sourceTitle": "LBJ 比價撿便宜｜momo Whirlpool WDFS2R4PWETW",
+      "evidenceSnippet": "momo 商品 14066759（Whirlpool WDFS2R4PWETW）對應 LBJ 追蹤編號 1250839114，於 2026-08-17 記錄的公開價為期間最低 NT$23,500。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限 14 人份自動開門獨立式機種，不含另購施工。以同一刊登過往日期的公開價格為準，未扣個人券、點數與信用卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1157,6 +1165,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR2H-A900K4KMO",
+      "value": 4,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1371,6 +1385,12 @@
     "installation": {
       "status": "not_stated",
       "note": "PChome 原頁主商品未載基本安裝範圍，購前須確認到府安裝與加價。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR14-A900G0F7J",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1889,6 +1909,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR25-A900J5BGP",
+      "value": 4.5,
+      "count": 11,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1988,6 +2014,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR0P-A900IAMAC",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2087,6 +2119,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR24-A900JFSR7",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2309,7 +2347,9 @@
       "amount": 26999,
       "converted": 26999,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/heb/hf0/379632229416990.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/Electrolux-60cm-UltimateCare-300-AirDry-Freestanding-Dishwasher/p/155128",
@@ -2721,6 +2761,12 @@
     "installation": {
       "status": "included_basic",
       "note": "含基本安裝，須自備門板。門板施工、櫥櫃修改、額外水電及管線費用另詢。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR13-A900K8SOK",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3667,7 +3713,13 @@
       "蒸汽預洗",
       "110V",
       "Home Connect"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR13-A900KEYDI",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "dishwasher-haier-h600",
@@ -3858,6 +3910,12 @@
   "installation": {
     "status": "included_basic",
     "note": "此PChome方案送標準安裝，不含門板與踢腳板；偏遠山區不含，現場管線、櫥櫃修改、面板與耗材另計，須核對專用接地插座/進排水及開門空間。"
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DPAL33-A900GOSS8",
+    "value": 5,
+    "count": 2,
+    "checkedAt": "2026-12-27"
   }
 },
 {

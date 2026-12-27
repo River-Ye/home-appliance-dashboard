@@ -1176,9 +1176,8 @@
         "amount": 8490,
         "converted": 8490,
         "basis": "retailer_current",
-        "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-        "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：3M 官方商城 NZ370-M 標準雙人 180 × 210 公分單件價。",
-        "retained": true
+        "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+        "note": "3M NZ370 標準雙人 180 × 210 cm，與其他尺寸分開。 原頁單件 TWD 8,490，可選購。"
       },
       "buyLabel": "3M 台灣官方旗艦店"
     });
@@ -2606,6 +2605,180 @@
         "confidence": "medium",
         "checkedAt": "2026-12-24",
         "note": "限 180×210 公分雙人版，不採單人版或歐規大尺寸。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-best-tencel-qfav6za9009hy1d");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1112,
+        "converted": 1112,
+        "basis": "retailer_current",
+        "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-21 PChome 同QFAV6Z-A9009HY1D公開價NT$1,112，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      },
+      "buyLabel": "PChome 24h",
+      "historicalLow": {
+        "status": "found",
+        "amount": 1012,
+        "currency": "TWD",
+        "converted": 1012,
+        "sourceUrl": "https://24h.pchome.com.tw/prod/QFAV6Z-A9009HY1D",
+        "sourceTitle": "PChome｜BEST 貝思特 QFAV6Z-A9009HY1D",
+        "evidenceSnippet": "2026-11-24 查核 PChome 商品 QFAV6Z-A9009HY1D（BEST 貝思特 QFAV6Z-A9009HY1D），當時 API 庫存 20 件，公開折扣價 NT$1,012。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-27",
+        "note": "限 180 × 210 公分雙人款，未折算贈送的收納盒。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-hola-real-014408625");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2624,
+        "converted": 2624,
+        "basis": "retailer_current",
+        "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-24 HOLA 014408625 REAL 極親膚科技蠶絲防蟎冬被雙人 單件 NT$2,624。未另扣任選三件折扣或個人折價券。"
+      },
+      "buyLabel": "HOLA 台灣官方商城",
+      "historicalLow": {
+        "status": "found",
+        "amount": 1258,
+        "currency": "TWD",
+        "converted": 1258,
+        "sourceUrl": "https://www.hola.com.tw/p/014408625",
+        "sourceTitle": "HOLA｜HOLA 014408625",
+        "evidenceSnippet": "2026-12-18 查核 HOLA 商品 014408625（HOLA 014408625），當時可下單，公開單件價 NT$1,258。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-27",
+        "note": "同一雙人冬被 183 × 213 公分，當日單件 85 折出清新品，不計加大款。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
+      },
+      "buyUrl": "https://www.hola.com.tw/p/014408625"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-tanaka-silk-deatiwa900ayfmu");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 4428,
+        "converted": 4428,
+        "basis": "retailer_current",
+        "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-24 PChome 同DEATIW-A900AYFMU公開價NT$4,428，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      },
+      "buyLabel": "PChome 24h",
+      "historicalLow": {
+        "status": "found",
+        "amount": 4421,
+        "currency": "TWD",
+        "converted": 4421,
+        "sourceUrl": "https://24h.pchome.com.tw/prod/DEATIW-A900AYFMU",
+        "sourceTitle": "PChome｜田中保暖試驗所 DEATIW-A900AYFMU",
+        "evidenceSnippet": "2026-11-15 查核 PChome 商品 DEATIW-A900AYFMU（田中保暖試驗所 DEATIW-A900AYFMU），當時 API 庫存 1 件，公開折扣價 NT$4,421。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-27",
+        "note": "限 3 台斤、180 × 210 公分長纖蠶絲夏被。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-tonia-graphene-debcb6a900gropd");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 4980,
+        "converted": 4980,
+        "basis": "retailer_current",
+        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-13 PChome 同DEBCB6-A900GROPD公開價NT$4,980，未另扣個人券、點數與信用卡回饋。"
+      },
+      "buyLabel": "PChome",
+      "retailerRating": {
+        "sourceUrl": "https://24h.pchome.com.tw/prod/DEBCB6-A900GROPD",
+        "value": 5,
+        "count": 1,
+        "checkedAt": "2026-12-27"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900c15jx");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1341,
+        "converted": 1341,
+        "basis": "retailer_current",
+        "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-24 PChome 同DEATIB-A900C15JX公開價NT$1,341，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      },
+      "buyLabel": "PChome",
+      "retailerRating": {
+        "sourceUrl": "https://24h.pchome.com.tw/prod/DEATIB-A900C15JX",
+        "value": 5,
+        "count": 6,
+        "checkedAt": "2026-12-27"
+      },
+      "historicalLow": {
+        "status": "found",
+        "amount": 1312,
+        "currency": "TWD",
+        "converted": 1312,
+        "sourceUrl": "https://price.shhwa.cc/product/pchome/DEATIB-A900C15JX",
+        "sourceTitle": "Lowcast 比價趨勢｜PChome BELLE VIE 澳洲純羊毛被單人 135×195 cm",
+        "evidenceSnippet": "PChome DEATIB-A900C15JX 的BELLE VIE 澳洲純羊毛被單人 135×195 cm，Lowcast 共記錄 74 天，2026-10-22 的價格為期間最低 NT$1,312。當日同品號 API 公開價相同，庫存 3 件。",
+        "sourceKind": "price_history",
+        "confidence": "medium",
+        "checkedAt": "2026-12-24",
+        "note": "依單人尺寸與完整貨號核對，不併入雙人被。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-belle-vie-wool-deatiba900aytrq");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 2576,
+        "converted": 2576,
+        "basis": "retailer_current",
+        "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+        "note": "2026-12-24 PChome 同DEATIB-A900AYTRQ公開價NT$2,576，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      },
+      "buyLabel": "PChome",
+      "retailerRating": {
+        "sourceUrl": "https://24h.pchome.com.tw/prod/DEATIB-A900AYTRQ",
+        "value": 5,
+        "count": 1,
+        "checkedAt": "2026-12-27"
+      },
+      "historicalLow": {
+        "status": "found",
+        "amount": 2576,
+        "currency": "TWD",
+        "converted": 2576,
+        "sourceUrl": "https://24h.pchome.com.tw/prod/DEATIB-A900AYTRQ",
+        "sourceTitle": "PChome 24h 購物｜BELLE VIE DEATIB-A900AYTRQ 歐規特大 240 × 210 公分",
+        "evidenceSnippet": "2026-12-13 在 PChome DEATIB-A900AYTRQ 查得 BELLE VIE DEATIB-A900AYTRQ（歐規特大 240 × 210 公分）的「滿1件享95折」單件價為 NT$2,576，當時可加入購物車。同日通路 API 價格相符，可宅配，庫存為 7 件。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-17",
+        "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
       }
     });
   }

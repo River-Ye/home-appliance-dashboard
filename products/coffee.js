@@ -237,7 +237,9 @@
       "amount": 21900,
       "converted": 21900,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 21,900，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 主商品已售完，僅提供到貨通知。 保留先前參考價 TWD 21,900，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://i3.momoshop.com.tw/1787104171/goodsimg/0013/120/356/13120356_R4_m.webp",
     "buyUrl": "https://www.idelonghi.com.tw/id/products/ecam22022",
@@ -1005,7 +1007,9 @@
       "amount": 63800,
       "converted": 63800,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT3GA900JFELW/000001_1762414552.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT3G-A900JFELW",
@@ -1647,7 +1651,9 @@
       "amount": 9999,
       "converted": 9999,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,999，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,999，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_8fcb89a37f563817f34e4329e9054edf32f33cc3?wid=700&hei=700&$pnglarge$",
     "buyUrl": "https://www.momoshop.com.tw/product/12830517",
@@ -1865,7 +1871,9 @@
       "amount": 18900,
       "converted": 18900,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC4WA900H8QLE/000001_1786352320.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC4W-A900H8QLE",
@@ -2191,9 +2199,9 @@
       "currency": "TWD",
       "amount": 25668,
       "converted": 25668,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-25 PChome 同EC9255M公開價NT$25,668，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "note": "2026-12-27 PChome 同EC9255M公開價NT$25,668，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。已計入同頁單件下單折扣。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",

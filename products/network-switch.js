@@ -132,7 +132,13 @@
       "金屬外殼",
       "無風扇（0 dBA）",
       "3 年保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFIP-A900HG70D",
+      "value": 5,
+      "count": 51,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "network-switch-netgear-gs308",
@@ -652,7 +658,13 @@
       "金屬外殼",
       "無風扇",
       "3 年保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAF0I-A900I2J5V",
+      "value": 4.9,
+      "count": 130,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "network-switch-dlink-dgs-108",
@@ -779,7 +791,13 @@
       "金屬外殼",
       "無風扇",
       "3 年保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAJ34-A9006KACN",
+      "value": 5,
+      "count": 251,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "network-switch-tplink-tl-sg108-m2",
@@ -1182,7 +1200,13 @@
       "金屬外殼",
       "無風扇",
       "原廠終身保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAF09-A900B2TML",
+      "value": 5,
+      "count": 22,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "network-switch-qnap-qsw-l2110-2s8t",
@@ -1718,7 +1742,13 @@
       "金屬外殼",
       "無風扇",
       "3 年保固"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJA-A900HY46J",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "network-switch-zyxel-xmg-108",

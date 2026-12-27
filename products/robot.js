@@ -105,8 +105,8 @@
     "retailerRating": {
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900IGHHM",
       "value": 4.8,
-      "count": 26,
-      "checkedAt": "2026-12-26"
+      "count": 27,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -394,6 +394,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JMMCO",
+      "value": 4.9,
+      "count": 91,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -597,6 +603,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
+      "value": 4.9,
+      "count": 213,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -794,6 +806,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JU2MC",
+      "value": 4.9,
+      "count": 65,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -910,7 +928,9 @@
       "amount": 14999,
       "converted": 14999,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900IDIPA/000001_1763087835.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900IDIPA",
@@ -1385,6 +1405,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL4U-A900JA072",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1399,8 +1425,8 @@
     "price": {
       "currency": "EUR",
       "amount": 899,
-      "converted": 31773,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "converted": 31782,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
       "note": "2026-12-25 Narwal 德國官網 Flow 2 黑色標準基站套裝 EUR 899。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1497,9 +1523,11 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18223,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
-      "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "converted": 18225,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
+      "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://img.gkbcdn.com/p/2025-04-11/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438-0._w315_.jpg",
     "buyUrl": "https://www.geekbuying.com/item/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438.html",
@@ -1889,7 +1917,9 @@
       "amount": 12780,
       "converted": 12780,
       "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。"
+      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900J02LR/000001_1782803287.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900J02LR",
@@ -2068,6 +2098,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900JOEN3",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2166,6 +2202,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900IUBA2",
+      "value": 4.9,
+      "count": 55,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2669,8 +2711,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18167,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
+      "converted": 18169,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -2868,9 +2910,11 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13212,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-26 匯率換算",
-      "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "converted": 13213,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
+      "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/aaaa71b7b115f7d0cbeb119d8fc3ad7b/width%281200%29.jpg",
     "buyUrl": "https://www.costco.com/p/-/roborock-qx-revo-robot-vacuum-and-mop-with-multifunctional-dock/4000233271",
@@ -3152,6 +3196,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JWVON",
+      "value": 5,
+      "count": 48,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3167,9 +3217,10 @@
       "currency": "TWD",
       "amount": 23750,
       "converted": 23750,
-      "confidence": "2026-12-26 台灣官網水箱版與 Yahoo 自營水箱款核對",
-      "note": "2026-12-26 Yahoo 自營水箱款單件活動折後 NT$23,750，原價 NT$24,999。未扣個人回饋，不含上下水安裝。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-27 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Yahoo 水箱款目前為預購，預計 2026-12-30 出貨。保留先前參考價，未列為現貨。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JS61Y/000001_1772592930.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12060319",
@@ -3478,6 +3529,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL0P-A900IW7Y7",
+      "value": 4.7,
+      "count": 6,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4011,7 +4068,13 @@
       "遠端鏡頭",
       "4cm越障",
       "85°C熱水洗布"
-    ]
+    ],
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL53-A900KAFL2",
+      "value": 4.9,
+      "count": 18,
+      "checkedAt": "2026-12-27"
+    }
   },
   {
     "id": "robot-hitachi-rv-x20p",
@@ -4549,6 +4612,12 @@
       "confidence": "medium",
       "checkedAt": "2026-12-24",
       "note": "原頁型號 R5765U 黑色全機，不採單品耗材。僅採追蹤期間的公開價，不另扣個人券、點數或刷卡回饋。未回溯確認低價當日庫存。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL5W-A900KBZVM",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4935,6 +5004,12 @@
       "confidence": "not_found",
       "checkedAt": "2026-10-23",
       "note": "T80S PLUS：已查FindPrice T80S/完整PLUS、LBJ exact查詢、官方與PChome現價；FindPrice混有T80S其他版本/海外代購與大量耗材，LBJ完整型號入口無法讀取。未核到台灣T80S PLUS水箱版可重現歷史最低點，不以本輪14999或海外補貼價當史低。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900KL31S",
+      "value": 5,
+      "count": 7,
+      "checkedAt": "2026-12-27"
     }
   },
   {

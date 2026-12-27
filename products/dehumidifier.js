@@ -201,6 +201,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ07-A900JOMT2",
+      "value": 5,
+      "count": 57,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -903,6 +909,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
+      "value": 4.9,
+      "count": 83,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1497,6 +1509,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900KBUJ9",
+      "value": 5,
+      "count": 7,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1595,6 +1613,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900IXL3K",
+      "value": 4.9,
+      "count": 131,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1693,6 +1717,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J9FH9",
+      "value": 4.9,
+      "count": 97,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1791,6 +1821,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900JPCL1",
+      "value": 4.9,
+      "count": 44,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -1944,16 +1980,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 18920,
+      "amount": 18441,
       "currency": "TWD",
-      "converted": 18920,
+      "converted": 18441,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1237887197&cgp=20357",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【HITACHI 日立】一級能效19公升變頻清淨除濕機(RD-380VC)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【HITACHI 日立】一級能效19公升變頻清淨除濕機(RD-380VC)」最低價為 NT$18,920，最低點日期 2026-02-06。",
+      "sourceTitle": "LBJ 比價撿便宜｜momo HITACHI RD-380VC",
+      "evidenceSnippet": "momo 商品 13553689（HITACHI RD-380VC）對應 LBJ 追蹤編號 1237887197，於 2026-12-12 記錄的公開價為期間最低 NT$18,441。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-27",
+      "note": "限 19 公升 RD-380VC。以同一刊登過往日期的公開價格為準，未扣個人券、點數與信用卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2018,29 +2054,26 @@
       "20 公升/日",
       "水箱 6.2 公升",
       "110V / 60Hz",
-      "能源因數 2.67 L/kWh",
-      "Costco 評價 4.6 / 284 則"
+      "能源因數 2.67 L/kWh"
     ],
-    "description": "Costco 評價不錯的除濕機候選，依除濕量、坪數、能效與水箱容量補進比較。",
+    "description": "3M 雙效空氣清淨除濕機，通路標稱每日 20 公升，水箱容量為 6.2 公升。",
     "pros": [
-      "除濕量與電壓資訊清楚",
-      "Costco 評論數具參考性"
+      "兼具空氣清淨與除濕功能",
+      "6.2 公升水箱"
     ],
     "cons": [
       "機身重量與排水要確認",
       "清淨複合款需注意濾材成本"
     ],
     "bestFor": "潮濕住家、衣物乾燥或大坪數除濕需求的人",
-    "recommendation": "好市多補充推薦：20 公升雙效空氣清淨除濕機 評價不錯，補進除濕機分類作為 Costco 候選比較。",
+    "recommendation": "若無法安排連續排水，可先評估水箱滿水後的倒水頻率。長時間開啟清淨功能也要留意濾材費用。",
     "score": 89,
     "voltage": "110V / 60Hz",
-    "warranty": "依 Costco 好市多商品頁與品牌 1 年保固標示",
+    "warranty": "史泰博商品頁未明列保固年限，下單前請確認台灣保固和送修方式。",
     "tags": [
-      "Costco",
-      "好市多",
       "20L",
       "空氣清淨",
-      "高評論數"
+      "6.2L 水箱"
     ],
     "releaseDate": "找不到",
     "historicalLow": {
@@ -2117,28 +2150,25 @@
     "buyLabel": "PChome",
     "specs": [
       "23 公升/日",
-      "約 19-21 坪",
+      "適用空間：通路坪數標示有差異，請按原廠測試條件與室內隔間評估",
       "110V / 60Hz",
-      "一級能效",
-      "Costco 評價 4.5 / 33 則"
+      "一級能效"
     ],
-    "description": "Costco 評價不錯的除濕機候選，依除濕量、坪數、能效與水箱容量補進比較。",
+    "description": "日立變頻清淨除濕機，通路標稱每日 23 公升，具一級能效。",
     "pros": [
-      "除濕量與電壓資訊清楚",
-      "Costco 評論數具參考性"
+      "變頻除濕搭配空氣清淨",
+      "一級能效"
     ],
     "cons": [
       "機身重量與排水要確認",
       "清淨複合款需注意濾材成本"
     ],
     "bestFor": "潮濕住家、衣物乾燥或大坪數除濕需求的人",
-    "recommendation": "好市多補充推薦：23 公升超變頻清淨除濕機 評價不錯，補進除濕機分類作為 Costco 候選比較。",
+    "recommendation": "適合需要長時間除濕的住家。選擇容量時請考量室內隔間與晾衣量，並確認排水路徑及濾材的更換成本。",
     "score": 88,
     "voltage": "110V / 60Hz",
-    "warranty": "依 Costco 好市多商品頁與品牌 3 年保固標示",
+    "warranty": "PChome 同型號商品頁標示保固 3 年，各零件適用範圍依台灣保固條款。",
     "tags": [
-      "Costco",
-      "好市多",
       "23L",
       "變頻",
       "一級能效"
@@ -2194,6 +2224,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I752Z",
+      "value": 5,
+      "count": 13,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2773,16 +2809,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 18900,
+      "amount": 17900,
       "currency": "TWD",
-      "converted": 18900,
-      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ08-A900KFFAP",
-      "sourceTitle": "Lowcast 比價趨勢：PChome SHARP 夏普 19公升 乾淨方PRO+ 雙氣流AIoT變頻美學除濕機-奶茶色(DW-UX19HT-C)",
-      "evidenceSnippet": "Lowcast 同一刊登 DMBQ08-A900KFFAP 於 2026-10-24 收盤價為 NT$18,900。當日 PChome 同 SKU 公開價格同值，API Qty 20。",
-      "sourceKind": "price_history",
+      "converted": 17900,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900KFFAP",
+      "sourceTitle": "PChome｜SHARP DW-UX19HT-C",
+      "evidenceSnippet": "2026-10-29 查核 PChome 商品 DMBQ08-A900KFFAP（SHARP DW-UX19HT-C），當時 API 庫存 20 件，公開折扣價 NT$17,900。",
+      "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-16",
-      "note": "同型號新品、同一 PChome SKU 過往公開價格，未加計個人券、點數、刷卡回饋或贈品折抵。"
+      "checkedAt": "2026-12-27",
+      "note": "限 19 公升奶茶棕版，不合併其他容量或顏色。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
     },
     "score": 87,
     "voltage": "台灣官方110V／60Hz；插電落地除濕機，連續排水需外接管，不使用海外電壓規格。",
@@ -2814,6 +2850,12 @@
           "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DW-UX19HT-C%22%20%28%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97%29"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900KFFAP",
+      "value": 5,
+      "count": 3,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3014,6 +3056,12 @@
           "queryUrl": "https://www.google.com/search?q=%22F-YV20QBH%22%20site%3Areddit.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900KIWQG",
+      "value": 5,
+      "count": 13,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3977,6 +4025,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-260VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KHE6A",
+    "value": 5,
+    "count": 24,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -4101,6 +4155,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-300VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KHE6L",
+    "value": 5,
+    "count": 8,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -4620,6 +4680,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-520VJ%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900I7538",
+    "value": 5,
+    "count": 13,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -5374,6 +5440,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RH-06G0RM%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ09-A900IC6K7",
+    "value": 5,
+    "count": 4,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -5731,6 +5803,135 @@
         }
       ]
     }
+  },
+{
+  "id": "dehumidifier-sharp-dw-x6nt-w",
+  "category": "dehumidifier",
+  "brand": "SHARP",
+  "model": "DW-X6NT-W",
+  "name": "乾淨方 mini 6 公升衣物乾燥除濕機（奶油白）",
+  "rank": 55,
+  "budget": "value",
+  "score": 80,
+  "specs": [
+    "額定除濕量：6 L／日（室溫 27°C、相對濕度 60%）",
+    "額定功率 111 W，能效 1 級，能源因數 2.24 L/kWh",
+    "2.8 L 水箱，可外接排水管連續排水",
+    "可設定 40%、50%、60%、70% 相對濕度，支援衣物乾燥及自動擺風",
+    "原廠標示運轉聲 30 dB，具兒童安全鎖及 24 小時自動關機",
+    "尺寸：寬 26 × 深 24 × 高 46.4 cm，重 9.4 kg"
+  ],
+  "description": "寬度只有 26 公分，適合單一小房間。能以自動擺風協助少量衣物乾燥，搭配萬向輪和提把可在同一樓層移動。",
+  "pros": [
+    "水箱附提把，也支援連續排水",
+    "可分四段設定濕度並預約開關機"
+  ],
+  "cons": [
+    "6 公升額定除濕量不適合大量室內晾衣",
+    "2.8 公升水箱在潮濕時要經常確認水位"
+  ],
+  "bestFor": "小套房或單間臥室需要定期降低濕度、擺放空間有限的人。",
+  "recommendation": "每日除濕量和水箱容量不同。若長時間外出，可先規劃連續排水，並確認自動關機時間。對聲音敏感時，建議試聽壓縮機啟動和排水聲。",
+  "tags": [
+    "6 公升",
+    "定頻",
+    "連續排水",
+    "衣物乾燥"
+  ],
+  "voltage": "台灣版 AC 110V／60Hz，額定功率 111 W。",
+  "warranty": "台灣夏普本體 3 年、壓縮機 5 年。DW-X6NT-W 未列入指定款壓縮機延保名單。",
+  "channel": "tw",
+  "releaseDate": "2025",
+  "installation": {
+    "status": "not_stated",
+    "note": "插電使用，連續排水需自行安排排水位置及管線。通路未列到府施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 6311,
+    "converted": 6311,
+    "basis": "retailer_current",
+    "confidence": "2026-12-27 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 奶油白單機 12 月 14–31 日單件折扣價，未扣節能退稅、滿額贈品或個人折價券。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ08A900J29QI/000001_1753344400.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900J29QI",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 5812,
+    "currency": "TWD",
+    "converted": 5812,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ08-A900J29QI",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome DMBQ08-A900J29QI SHARP DW-X6NT-W",
+    "evidenceSnippet": "DMBQ08-A900J29QI 為奶油白 DW-X6NT-W。96 天記錄中 2026 年 12 月 12 至 13 日為 5,812 元，12 月 14 日恢復 6,311 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-27",
+    "note": "採同一奶油白新品賣場公開的單機價格記錄。已確認目前可下單，無法另證低價日庫存。未扣會員折扣、點數、信用卡回饋或贈品價值。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-27",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"DW-X6NT-W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22DW-X6NT-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"DW-X6NT-W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22DW-X6NT-W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"DW-X6NT-W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22DW-X6NT-W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900J29QI",
+    "checkedAt": "2026-12-27",
+    "value": 5,
+    "count": 82
   }
+}
 ]);
 })();

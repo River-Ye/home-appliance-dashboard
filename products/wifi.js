@@ -200,6 +200,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSBC1T-A900I6ACS",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -216,7 +222,9 @@
       "amount": 7499,
       "converted": 7499,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,499，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,499，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ6A900JL8Q9/000001_1766717579.jpg",
     "buyUrl": "https://www.momoshop.com.tw/product/14883783",
@@ -397,6 +405,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFLT-A900JW0B0",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -496,6 +510,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN08-A900H851Z",
+      "value": 4.9,
+      "count": 84,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -596,6 +616,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN08-A900JHOFL",
+      "value": 4.9,
+      "count": 24,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -695,6 +721,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJA-A900JG5AK",
+      "value": 4.9,
+      "count": 15,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -810,7 +842,7 @@
       "currency": "USD",
       "amount": 208,
       "converted": 6871,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -891,8 +923,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5780,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "converted": 5781,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1010,8 +1042,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3600,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "converted": 3601,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1496,8 +1528,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4690,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "converted": 4691,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1602,8 +1634,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10141,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-26 匯率換算",
+      "converted": 10142,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1982,6 +2014,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAF09-A900IXX1D",
+      "value": 4.9,
+      "count": 55,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2481,6 +2519,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJ9-A900HSRT9",
+      "value": 5,
+      "count": 83,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -2875,6 +2919,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAGCM-A900FQBH5",
+      "value": 5,
+      "count": 41,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3181,6 +3231,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN5B-A900HF2LS",
+      "value": 4.9,
+      "count": 46,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3432,16 +3488,16 @@
     "releaseDate": "2023-02-16",
     "historicalLow": {
       "status": "found",
-      "amount": 3990,
+      "amount": 3799,
       "currency": "TWD",
-      "converted": 3990,
+      "converted": 3799,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFKS-A900HEQVN",
-      "sourceTitle": "MSI RadiX AXE6600 原商品頁",
-      "evidenceSnippet": "2026-12-01 PChome DRAFKS-A900HEQVN 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 15；採公開價 NT$3,990。 低於原有同款紀錄。",
+      "sourceTitle": "PChome｜MSI RadiX AXE6600",
+      "evidenceSnippet": "2026-11-05 查核 PChome 商品 DRAFKS-A900HEQVN（MSI RadiX AXE6600），當時 API 庫存 18 件，公開折扣價 NT$3,799。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-12-01",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+      "checkedAt": "2026-12-27",
+      "note": "限三頻 Wi-Fi 6E 無線路由器單機，排除 AX6600。採本站歷次查核中可驗證的同款新品低點，未另扣個人券、點數或信用卡回饋。原頁售價會隨活動變動。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3585,6 +3641,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJ8-A900JSZV4",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -3670,6 +3732,12 @@
           ]
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DYANAI-A900HNETW",
+      "value": 4.9,
+      "count": 76,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4066,6 +4134,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFLT-A900JMCU4",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4262,6 +4336,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSBC5U-A900J0QSL",
+      "value": 5,
+      "count": 2,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4652,6 +4732,12 @@
     "installation": {
       "status": "not_stated",
       "note": "本單機購買頁未明示含到府網路安裝；需自行設定或另確認施工服務，數據機、網路線配置與Mesh擴充節點另備。"
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN5B-A900H2KB5",
+      "value": 4.9,
+      "count": 152,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -4867,6 +4953,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFKP-A900JM7MV",
+      "value": 5,
+      "count": 43,
+      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -5768,6 +5860,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RT-BE58%20Go%22%20issue%20problem%20failure"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DRAF01-A900JLSIG",
+    "value": 5,
+    "count": 72,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -5894,6 +5992,12 @@
         "queryUrl": "https://www.google.com/search?q=%22TL-WR3602BE%22%20site%3Areddit.com"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN34-A900JISXY",
+    "value": 5,
+    "count": 36,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -6017,6 +6121,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20BE225%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN5X-A900KMK99",
+    "value": 5,
+    "count": 1,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -6141,6 +6251,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20GE230%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN5B-A900J20KK",
+    "value": 4.9,
+    "count": 96,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -6157,7 +6273,7 @@
     "amount": 899,
     "converted": 3789,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-26 匯率換算",
+    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-27 匯率換算",
     "note": "香港單入版原廠行貨，未含國際運費及進口稅。購買前請確認跨境配送、變壓器電壓、插頭與台灣保固。"
   },
   "installation": {
@@ -6361,6 +6477,12 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%224G-BE58%22%20"
       }
     ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900K4ITI",
+    "value": 4.8,
+    "count": 12,
+    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -6489,6 +6611,257 @@
     "value": 5,
     "count": 9,
     "checkedAt": "2026-12-26"
+  }
+},
+{
+  "id": "wifi-tplink-archer-nx505",
+  "category": "wifi",
+  "brand": "TP-Link",
+  "model": "Archer NX505",
+  "name": "AX3000 雙頻 Wi-Fi 6 行動網路路由器（5G／4G 單機）",
+  "rank": 66,
+  "budget": "premium",
+  "score": 82,
+  "specs": [
+    "Wi-Fi 6 AX3000 雙頻，5 GHz 2,402 Mbps、2.4 GHz 574 Mbps",
+    "Nano SIM，支援 5G、4G LTE，附兩個 TS-9 外接天線接口",
+    "支援 EasyMesh，另購相容路由器或延伸器可擴充全屋覆蓋",
+    "兩個 Gigabit LAN 與一個 Gigabit WAN／LAN，可用有線寬頻",
+    "可用 Tether App 設定網路及家長監護",
+    "尺寸：長 99 × 寬 99 × 高 190 mm"
+  ],
+  "description": "可插 Nano SIM 分享行動網路，也能接上固定寬頻，把行動網路留作備援。兩個 TS-9 接口留給收訊較弱的住家另接天線。",
+  "pros": [
+    "有線寬頻和行動網路可搭配使用",
+    "可沿用相容的 EasyMesh 節點"
+  ],
+  "cons": [
+    "有線網路埠上限 1 Gbps",
+    "實際下載速度取決於室內收訊、電信資費與基地台負載"
+  ],
+  "bestFor": "租屋處不便拉線，或家中工作需要行動網路備援的人。",
+  "recommendation": "先在預定位置測試同電信業者的收訊。需要覆蓋兩三個房間時，可再加一至兩台相容 EasyMesh 節點，購買前確認韌體支援。",
+  "tags": [
+    "Wi-Fi 6",
+    "EasyMesh",
+    "5G 行動網路",
+    "備援"
+  ],
+  "voltage": "原廠隨附變壓器，供給路由器主機 12V／2.5A。PChome 標示本商品 BSMI 許可字號 D38330。變壓器的交流輸入電壓與頻率請核對台灣版銘牌。",
+  "warranty": "TP-Link 台灣授權通路一般主機保固 3 年，隨附電源供應器 3 個月，網路線等配件不列入保固。",
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "需自行接線、插入 SIM 卡及設定寬頻，通路未列到府設定費用。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 7999,
+    "converted": 7999,
+    "basis": "retailer_current",
+    "confidence": "2026-12-27 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 單台主機價，未含 SIM 卡、電信資費、外接天線及其他 Mesh 節點。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DRAN09A900KS5C9/000001_1796206539.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DRAN09-A900KS5C9",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 7999,
+    "currency": "TWD",
+    "converted": 7999,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAN09-A900KS5C9",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome DRAN09-A900KS5C9 TP-Link Archer NX505",
+    "evidenceSnippet": "DRAN09-A900KS5C9 為 Archer NX505，2026 年 12 月 8 日至 25 日的 18 天記錄均維持 7,999 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-27",
+    "note": "完整型號單機的短期可查低點，記錄內未曾降價，未涵蓋全部銷售期間。未折抵電信補貼或信用卡優惠。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-27",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Archer NX505\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Archer%20NX505%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Archer NX505\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Archer%20NX505%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Archer NX505\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20NX505%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "wifi-tplink-archer-ge400",
+  "category": "wifi",
+  "brand": "TP-Link",
+  "model": "Archer GE400",
+  "name": "BE6500 雙頻 Wi-Fi 7 電競路由器（單機）",
+  "rank": 67,
+  "budget": "mid",
+  "score": 83,
+  "specs": [
+    "Wi-Fi 7 BE6500 雙頻，5 GHz 5,765 Mbps、2.4 GHz 688 Mbps",
+    "一個 2.5 Gbps WAN、一個 2.5 Gbps LAN 與三個 Gigabit LAN",
+    "EasyMesh 相容，支援多重連接模式 MLO",
+    "四核心處理器，遊戲專用連接埠與遊戲面板可管理優先權",
+    "六支天線及一個 USB 3.0 埠，可分享儲存裝置"
+  ],
+  "description": "適合把寬頻接入 2.5G WAN，再用 2.5G LAN 連接遊戲桌機。面板可查看網路延遲和流量，並調整裝置優先權。",
+  "pros": [
+    "雙頻 Wi-Fi 7 可搭配 EasyMesh 擴充",
+    "有獨立 2.5G 寬頻入口和一個同速內網埠"
+  ],
+  "cons": [
+    "沒有 6 GHz 頻段",
+    "多台裝置同時需要 2.5G 有線連接時，得另配交換器"
+  ],
+  "bestFor": "希望替桌機或遊戲主機優先分配頻寬的雙頻網路使用者。",
+  "recommendation": "若要串接兩三台 EasyMesh 裝置，先查各節點的韌體與回程支援。需要多個高速內網埠時，一併估算交換器成本。",
+  "tags": [
+    "Wi-Fi 7",
+    "EasyMesh",
+    "2.5G 有線",
+    "遊戲優先"
+  ],
+  "voltage": "主機由外接變壓器供電，原廠規格為 DC 12V／2.5A。PChome 標示本商品 BSMI 許可字號 D38330。變壓器的交流輸入電壓與頻率請以台灣版銘牌為準。",
+  "warranty": "TP-Link 台灣授權通路一般主機保固 3 年，隨附電源供應器 3 個月，網路線等配件不列入保固。",
+  "channel": "tw",
+  "releaseDate": "2025-09-24",
+  "installation": {
+    "status": "not_stated",
+    "note": "需自行接上寬頻數據機及設定無線網路。通路未列到府布線或多節點設定費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 4699,
+    "converted": 4699,
+    "basis": "retailer_current",
+    "confidence": "2026-12-27 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome BE6500 單機公開售價，未扣折價券、限期登錄或遊戲贈品。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DRAN09A900J9F6M/000001_1782098928.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DRAN09-A900J9F6M",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 3399,
+    "currency": "TWD",
+    "converted": 3399,
+    "sourceUrl": "https://www.tp-link.com/tw/press/news/22064/",
+    "sourceTitle": "TP-Link 台灣 2025 雙 11 線上優惠公告（Archer GE400）",
+    "evidenceSnippet": "2025 年 11 月 5 日台灣原廠公告列 Archer GE400 雙頻 BE6500 於 11 月 12 日至 19 日線上單機特價 3,399 元，原價 4,399 元。",
+    "sourceKind": "official_sale",
+    "confidence": "high",
+    "checkedAt": "2026-12-27",
+    "note": "採原廠明列的限期網路促銷金額，並非建議售價。已確認目前可下單，無法另證低價日庫存。未扣會員折扣、點數、信用卡回饋或贈品價值。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-27",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Archer GE400\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Archer%20GE400%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Archer GE400\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Archer%20GE400%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Archer GE400\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20GE400%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN09-A900J9F6M",
+    "checkedAt": "2026-12-27",
+    "value": 5,
+    "count": 23
   }
 }
 ]);
