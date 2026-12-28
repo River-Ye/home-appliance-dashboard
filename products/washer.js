@@ -247,11 +247,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/7A7EBA14D6-SP-22052251.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 19772,
-      "converted": 19772,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 20812,
+      "converted": 20812,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-25 Yahoo購物中心同WT-TD18OB公開價NT$19,772，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:00:59+08:00。"
+      "note": "2026-12-28 Yahoo購物中心同WT-TD18OB公開價NT$20,812，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -581,9 +581,9 @@
       "currency": "TWD",
       "amount": 17512,
       "converted": 17512,
-      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-27 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。"
+      "note": "2026-12-28 PChome 同NA-V130LB-L公開價NT$17,512，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-29T08:59:59+08:00。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -1127,8 +1127,8 @@
     "retailerRating": {
       "sourceUrl": "https://24h.pchome.com.tw/prod/DPAI1P-A900G9MWZ",
       "value": 4.8,
-      "count": 311,
-      "checkedAt": "2026-12-27"
+      "count": 313,
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -2548,16 +2548,15 @@
     "name": "16 公斤 Bespoke AI 智慧控制直立洗衣機",
     "price": {
       "currency": "TWD",
-      "amount": 13674,
-      "converted": 13674,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 15900,
+      "converted": 15900,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 13,674，購前請先確認供貨與實際金額。",
-      "retained": true
+      "note": "錦達數位家電 WA80F16B9BTW 深鐵黑 16 公斤公司貨特價 NT$15,900，不含安裝，運費、搬運與舊機回收另確認。"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/wa80f16b9btw/gallery/tw-wa80f25-wa80f16b9btw-547168133?$1164_776_PNG$",
-    "buyUrl": "https://www.momoshop.com.tw/product/14090998",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://www.jinda.com.tw/product/detail/2270632/WA80F16B9BTW",
+    "buyLabel": "錦達數位家電",
     "specs": [
       "16 公斤 / 直立式",
       "尺寸：寬 63.7 x 深 70.1 x 高 109.3 cm",
@@ -2570,12 +2569,12 @@
     "pros": [
       "16 公斤容量與 AI 智慧洗衣適合多人家庭",
       "EcoBubble、蒸氣除菌與 SmartThings 功能完整",
-      "台灣 exact-model 現貨並含大型家電標準安裝"
+      "110V／60Hz，適用台灣一般家用電源"
     ],
     "cons": [
       "63.7 公分機寬與上掀門需先確認動線及櫃體高度",
       "不含烘衣功能，仍需另規劃曬衣或烘衣設備",
-      "大型家電配送、舊機回收與超區費用需另確認"
+      "安裝服務需另購，運費、樓層搬運與舊機回收請先詢價"
     ],
     "bestFor": "需要 16 公斤單洗容量、直立操作與 AI／蒸氣洗程的多人家庭。",
     "recommendation": "大容量直立式補充推薦：比既有 13 公斤款多出容量與蒸氣洗程；若家中空間較小或想降低用水量，仍可比較滾筒機。",
@@ -2641,6 +2640,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "錦達購物說明列明商品不含安裝，需另購安裝服務。運費、樓層搬運及舊機回收費請先確認。"
     }
   },
   {
@@ -2770,11 +2773,11 @@
     "name": "15kg DDM 變頻直立式洗衣機",
     "price": {
       "currency": "TWD",
-      "amount": 19490,
-      "converted": 19490,
-      "confidence": "PChome 2026-12-26 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "amount": 18905,
+      "converted": 18905,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-26 PChome 24h 同款 AW-T26D1600XTA(MG) 公開價 NT$19,490，未扣會員優惠或信用卡回饋。"
+      "note": "2026-12-28 PChome 同AW-T26D1600XTA(MG)公開價NT$18,905，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAI1GA900K9EPD/000001_1785143567.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD",

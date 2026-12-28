@@ -2157,10 +2157,10 @@
     "name": "GET156E 140 x 70 公分電動升降桌",
     "price": {
       "currency": "TWD",
-      "amount": 4499,
-      "converted": 4499,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "好市多會員單件含運價 NT$4,499，已扣商品折扣 NT$1,200。未另扣聯名卡、黑鑽會員回饋或其他優惠。",
+      "amount": 5699,
+      "converted": 5699,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 Costco好市多同GET156E-14070公開單品價NT$5,699（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/h61/386020263100446.jpg",

@@ -223,10 +223,10 @@
     "name": "BRAVIA 7 65 型 Mini LED 4K Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 54055,
-      "converted": 54055,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 Yahoo購物中心同Y-65XR70公開價NT$54,055，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T06:59:59+08:00。",
+      "amount": 56899,
+      "converted": 56899,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 Yahoo購物中心同Y-65XR70公開價NT$56,899，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADFNA900K7VQ8/000001_1784011502.jpg",
@@ -1277,11 +1277,11 @@
     "name": "65 型 4K SQD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 54141,
-      "converted": 54141,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 56990,
+      "converted": 56990,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-25 Yahoo購物中心同65C8L公開價NT$54,141，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
+      "note": "2026-12-28 Yahoo購物中心同65C8L公開價NT$56,990，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K2L4V/000001_1784823240.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12177125",
@@ -1378,10 +1378,10 @@
     "name": "65 型 4K QD-Mini LED Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 29441,
-      "converted": 29441,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 Yahoo購物中心同65A400M公開價NT$29,441，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。",
+      "amount": 30990,
+      "converted": 30990,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 Yahoo購物中心同65A400M公開價NT$30,990，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K39X4/000001_1781238906.jpg",
@@ -1731,16 +1731,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 29900,
+      "amount": 27744,
       "currency": "TWD",
-      "converted": 29900,
+      "converted": 27744,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1265781651&cgp=29900",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：BenQ明基65吋miniLED 4K連網智慧顯示器J65-770 無安裝",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Yahoo購物中心 / BenQ明基65吋miniLED 4K連網智慧顯示器J65-770 無安裝」最低價為 NT$29,900，最低點日期 2026-07-09。",
+      "sourceTitle": "LBJ 比價撿便宜｜Yahoo 購物中心 BenQ J65-770",
+      "evidenceSnippet": "Yahoo 購物中心商品 11901285（BenQ J65-770）對應 LBJ 追蹤編號 1265781651，2026-11-12 的公開價為期間最低 NT$27,744。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-28",
+      "note": "限 65 吋 J65-770 單機，當時該刊登不含安裝，與現在含桌上安裝的組合有差異。未扣個人折價券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4602,11 +4602,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 62605,
-    "converted": 62605,
+    "amount": 65900,
+    "converted": 65900,
     "basis": "retailer_current",
-    "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-25 Yahoo購物中心同75Z770ST公開價NT$62,605，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T06:59:59+08:00。"
+    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-28 Yahoo購物中心同75Z770ST公開價NT$65,900，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4987,11 +4987,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 40841,
-    "converted": 40841,
+    "amount": 42990,
+    "converted": 42990,
     "basis": "retailer_current",
-    "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-25 Yahoo購物中心同65C7L公開價NT$40,841，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T06:59:59+08:00。"
+    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-28 Yahoo購物中心同65C7L公開價NT$42,990，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",

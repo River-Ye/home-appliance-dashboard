@@ -2100,9 +2100,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40620,
+      "converted": 40636,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-13 Lockin V7 Max 同規格原購買頁公開價 HKD 9,638，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -3088,7 +3088,9 @@
       "amount": 16255,
       "converted": 16255,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 原頁為 FB70X 產品講習文章，未提供可直接下單的價格。 保留先前參考價 TWD 16,255，購前請先確認供貨與實際金額。"
+      "note": "2026-12-15 原頁為 FB70X 產品講習文章，未提供可直接下單的價格。 保留先前參考價 TWD 16,255，購前請先確認供貨與實際金額。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://firenews.com.tw/wp-content/uploads/2023/07/%E9%8A%80%E9%9B%A2%E5%AD%90%E6%8A%97%E8%8F%8CFB70X-1.jpg",
     "buyUrl": "https://www.fibrekey.com/tw/BlogDetail/7/FIBREF-B70X",

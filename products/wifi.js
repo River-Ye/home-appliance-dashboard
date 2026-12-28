@@ -841,8 +841,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6871,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "converted": 6874,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -923,8 +923,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5781,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "converted": 5783,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1042,8 +1042,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3601,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "converted": 3602,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1528,8 +1528,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4691,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "converted": 4693,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1634,8 +1634,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10142,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "converted": 10146,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -2938,11 +2938,11 @@
     "name": "BE7200 Wi-Fi 7 AiMesh 雙頻電競路由器",
     "price": {
       "currency": "TWD",
-      "amount": 9999,
-      "converted": 9999,
-      "confidence": "2026-12-05 核對原商品主區公開價與供貨條件",
+      "amount": 8999,
+      "converted": 8999,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-05 PChome 同RT-BE88U公開價NT$9,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-28 PChome 同RT-BE88U公開價NT$8,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ5A900HRBD9/000001_1760580708.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900HRBD9",
@@ -6271,9 +6271,9 @@
   "price": {
     "currency": "HKD",
     "amount": 899,
-    "converted": 3789,
+    "converted": 3790,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-27 匯率換算",
+    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-28 匯率換算",
     "note": "香港單入版原廠行貨，未含國際運費及進口稅。購買前請確認跨境配送、變壓器電壓、插頭與台灣保固。"
   },
   "installation": {
@@ -6862,6 +6862,257 @@
     "checkedAt": "2026-12-27",
     "value": 5,
     "count": 23
+  }
+},
+{
+  "id": "wifi-dlink-g572",
+  "category": "wifi",
+  "brand": "D-Link",
+  "model": "G572",
+  "name": "5G NR BE7200 雙頻 Wi-Fi 7 行動網路路由器（單機）",
+  "rank": 68,
+  "budget": "premium",
+  "score": 82,
+  "specs": [
+    "Wi-Fi 7 雙頻，5 GHz 最高 5,764 Mbps、2.4 GHz 最高 1,376 Mbps",
+    "支援 5G NR SA／NSA 與 4G LTE，兩個 TS-9 外接天線孔",
+    "一個 2.5G WAN、四個 LAN，支援固網及行動網路自動備援",
+    "支援指定機種的 D-Link Wi-Fi Mesh，台灣官網列 C36 相容",
+    "Web 與 D-Link Falcon App 管理，支援訪客網路、家長監護",
+    "全球版型錄列尺寸 137 × 146 × 205 mm，重量 660 g"
+  ],
+  "description": "可插 SIM 卡分享行動網路，也可以接有線寬頻並設定斷線備援。室內收訊不佳時，另有兩個外接天線孔可用。",
+  "pros": [
+    "可在有線與行動網路間自動切換",
+    "四個有線內網埠，支援指定 Mesh 機種"
+  ],
+  "cons": [
+    "室內 5G 速度會受基地台負載及資費影響",
+    "台灣產品頁列四個 2.5G LAN，全球 A1 型錄則列四個 Gigabit LAN，購前需核對出貨版本"
+  ],
+  "bestFor": "有備援需求的居家辦公室，或無法申裝固定寬頻的租屋處。",
+  "recommendation": "先用同一電信業者測試室內訊號。規劃兩三台 Mesh 時，確認各節點型號、韌體及回程方式。需要 2.5G 內網時，請向通路確認台灣版 LAN 實際速率。",
+  "voltage": "原廠 A1 型錄列變壓器 12V／4A，交流輸入範圍未列。請用隨附電源並核對銘牌支援台灣 110V／60Hz。",
+  "warranty": "D-Link 台灣服務產品公告將 G572 列入 5G NR 行動網路路由器，保固 3 年。",
+  "tags": [
+    "Wi-Fi 7",
+    "5G NR",
+    "D-Link Wi-Fi Mesh",
+    "網路備援"
+  ],
+  "channel": "tw",
+  "releaseDate": "2026-07-28",
+  "installation": {
+    "status": "not_stated",
+    "note": "插卡、接線與網路設定需自行安排，通路未列到府安裝或布線費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 16999,
+    "converted": 16999,
+    "basis": "retailer_current",
+    "confidence": "2026-12-28 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 台灣單機公開價，未含電信月租、外接天線與 Mesh 擴充設備。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DRAFIPA900KA5X2/000001_1785382421.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DRAFIP-A900KA5X2",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 13111,
+    "currency": "TWD",
+    "converted": 13111,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAFIP-A900KA5X2",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome DRAFIP-A900KA5X2 G572",
+    "evidenceSnippet": "DRAFIP-A900KA5X2 對應 G572。92 天紀錄中，2026 年 11 月 11 日從 16,999 元降至 13,111 元，翌日回到 16,999 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-28",
+    "note": "取 5G NR BE7200 單機在雙 11 當日的公開報價。低價日庫存未另確認，未扣個人折價券、刷卡回饋、點數或贈品價值。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-28",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"G572\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22G572%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"G572\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22G572%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"G572\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22G572%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"G572\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22G572%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"G572\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22G572%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"G572\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22G572%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"G572\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22G572%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"G572\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22G572%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  }
+},
+{
+  "id": "wifi-tplink-deco-be25-outdoor",
+  "category": "wifi",
+  "brand": "TP-Link",
+  "model": "Deco BE25-Outdoor",
+  "name": "BE5000 雙頻 Wi-Fi 7 戶外 Mesh 路由器（單入）",
+  "rank": 69,
+  "budget": "mid",
+  "score": 83,
+  "specs": [
+    "Wi-Fi 7 雙頻，5 GHz 最高 4,324 Mbps、2.4 GHz 最高 688 Mbps",
+    "Deco Mesh，支援 MLO 與有線、無線組合回程",
+    "兩個 2.5 Gbps 自動偵測 WAN／LAN 埠，支援 PoE 受電",
+    "IP65 防塵防水外殼，可壁掛、柱裝或置於桌面",
+    "支援 Deco App 管理，內含網路線及壁掛、柱裝配件"
+  ],
+  "description": "可將已有的 Deco Mesh 網路延伸至陽台或庭院。若有網路線通往安裝位置，可透過符合規格的 PoE 設備同時傳輸資料與供電。",
+  "pros": [
+    "室內外皆可用，支援兩種供電方式",
+    "兩個 2.5G 網路埠，有線回程選擇較多"
+  ],
+  "cons": [
+    "此報價只有一台，沒有附其他房間的節點",
+    "戶外還要規劃防水接線及固定位置，採 PoE 需另備相容供電設備"
+  ],
+  "bestFor": "已經使用 Deco，想把無線訊號延伸到庭院、陽台或露台的人。",
+  "recommendation": "要串接兩三台時，可將這台配置在戶外，室內採用其他相容的 Deco 節點。若牆體遮蔽嚴重，先評估有線回程與施工費用。",
+  "voltage": "台灣官規列 IEEE 802.3at PoE 或 AC 100–240V／50–60Hz、0.5A。",
+  "warranty": "TP-Link 台灣公司貨主機保固 3 年，隨附電源供應器 3 個月，網路線等配件不提供保固。",
+  "tags": [
+    "Wi-Fi 7",
+    "Deco Mesh",
+    "IP65",
+    "PoE 受電"
+  ],
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "通路未列到府安裝，壁掛、柱裝、戶外布線及防水施工需另行估價。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 3999,
+    "converted": 3999,
+    "basis": "retailer_current",
+    "confidence": "2026-12-28 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 戶外版單入報價，未含 PoE 交換器、追加節點與施工費。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DRAN43A900J0FZ4/000001_1770953146.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DRAN43-A900J0FZ4",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 3799,
+    "currency": "TWD",
+    "converted": 3799,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DRAN43-A900J0FZ4",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome DRAN43-A900J0FZ4 Deco BE25-Outdoor",
+    "evidenceSnippet": "DRAN43-A900J0FZ4 對應 Deco BE25-Outdoor。96 天追價紀錄顯示 2026 年 11 月 4 日單入降至 3,799 元，11 月 5 日回升為 3,999 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-28",
+    "note": "採同編號戶外版單機走勢，不混用室內版或多入組拆算價格。低價日庫存未另確認，未扣個人折價券、刷卡回饋、點數或贈品價值。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-28",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Deco BE25-Outdoor\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22Deco%20BE25-Outdoor%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Deco BE25-Outdoor\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22Deco%20BE25-Outdoor%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Deco BE25-Outdoor\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22Deco%20BE25-Outdoor%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Deco BE25-Outdoor\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22Deco%20BE25-Outdoor%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"Deco BE25-Outdoor\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22Deco%20BE25-Outdoor%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"Deco BE25-Outdoor\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22Deco%20BE25-Outdoor%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"Deco BE25-Outdoor\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22Deco%20BE25-Outdoor%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"Deco BE25-Outdoor\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Deco%20BE25-Outdoor%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN43-A900J0FZ4",
+    "checkedAt": "2026-12-28",
+    "value": 5,
+    "count": 6
   }
 }
 ]);

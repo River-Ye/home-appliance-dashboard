@@ -1777,8 +1777,8 @@
       "currency": "TWD",
       "amount": 4780,
       "converted": 4780,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 LINDY 台灣官方商城 AW-A00022 含 40940 氣壓臂與 40693 夾桌支桿（70 cm）。滿千折百排除特價品，未另折抵。12/21 至 12/25 盤點暫停出貨，預計 12/28 起依序出貨。",
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "已核對原刊登 AW-A00022、原廠型號：40940、原廠型號：40693、4780，主商品價格 NT$4,780，頁面提供購買選項。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABN2A900GINEE/000001_1690179981.jpg",
@@ -2216,14 +2216,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11912,
+      "converted": 11917,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-27 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-28 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

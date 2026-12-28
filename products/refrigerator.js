@@ -900,14 +900,13 @@
       "currency": "TWD",
       "amount": 20148,
       "converted": 20148,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 20,148，購前請先確認供貨與實際金額。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "特力屋 HRBN5303MF-BBKTW 星燦灰右開款 NT$20,148，含基本安裝、舊機回收及運送，偏遠地區另計。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "momo購物（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0006837/goodsDetail/TP00068370000381",
+    "buyLabel": "特力屋",
+    "buyUrl": "https://www.trplus.com.tw/p/016800064",
     "specs": [
       "冰箱：HITACHI日立275公升變頻兩門冰箱HRBN5303MF_BBKTW星燦灰",
       "容量：275L",
@@ -992,6 +991,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "通路列含基本安裝、舊機回收與一般配送，偏遠地區另收費。吊車、拆門和樓梯搬運請先報價。"
     }
   },
   {
@@ -2956,11 +2959,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPACHEA900KIO2T/000001_1790827796.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 43650,
-      "converted": 43650,
+      "amount": 48500,
+      "converted": 48500,
       "basis": "retailer_current",
-      "confidence": "PChome 2026-11-12 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-12 PChome 原 SKU 公開價 NT$43650，API Qty 2；個人券、點數、信用卡回饋及配送安裝費另計。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 PChome 同NR-D507XGS-B公開價NT$48,500，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h購物",
@@ -4071,11 +4074,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPACHEA900KH8OJ/000001_1789983150.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 44550,
-      "converted": 44550,
+      "amount": 49500,
+      "converted": 49500,
       "basis": "retailer_current",
-      "confidence": "PChome 2026-11-12 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-12 PChome 原 SKU 公開價 NT$44550，API Qty 2；個人券、點數、信用卡回饋及配送安裝費另計。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 PChome 同NR-D617XGS-B公開價NT$49,500，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome（廠商約配）",
@@ -4357,11 +4360,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPACHEA900KH8WT/000001_1790239025.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 42750,
-      "converted": 42750,
+      "amount": 47500,
+      "converted": 47500,
       "basis": "retailer_current",
-      "confidence": "PChome 2026-11-12 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
-      "note": "2026-11-12 PChome 原 SKU 公開價 NT$42750，API Qty 2；個人券、點數、信用卡回饋及配送安裝費另計。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 PChome 同NR-C617XGS-B公開價NT$47,500，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome（廠商約配）",
@@ -4451,11 +4454,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPACHEA900KIXNF/000001_1790931200.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 41850,
-      "converted": 41850,
+      "amount": 46500,
+      "converted": 46500,
       "basis": "retailer_current",
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "PChome 原頁主商品與商品編號均明示 NR-C507XGS-W 沐霜白，公開網路價 NT$41,850，建議售價 NT$46,500，加入購物車可用。API Name 與原頁同為白色、Qty 2；Nick 為銀色，不以 Nick 判定此頁版本。含基本運送、拆箱定位及回收舊機，廠商約配，偏遠或特殊搬運可能加價。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 PChome 同NR-C507XGS-W公開價NT$46,500，未另扣個人券、點數與信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h購物（沐霜白／廠商出貨）",
@@ -5217,11 +5220,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 63990,
-      "converted": 63990,
+      "amount": 71100,
+      "converted": 71100,
       "basis": "retailer_current",
-      "confidence": "2026-11-14 核對 PChome 主商品名稱、圖片、公開價及商品 API（同 PID、Qty 2）。",
-      "note": "PChome 原商品公開價 NT$63,990，可下單由廠商約配。官方登錄贈品、個人優惠券與信用卡回饋未折入。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 PChome 同NR-F523HX-H1公開價NT$71,100，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -5426,11 +5429,11 @@
   "name": "430 公升大冷凍雙門除菌變頻冰箱",
   "price": {
     "currency": "TWD",
-    "amount": 23655,
-    "converted": 23655,
+    "amount": 24900,
+    "converted": 24900,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-24 PChome 同SJ-PX43-SS公開價NT$23,655，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+    "note": "2026-12-28 PChome 同SJ-PX43-SS公開價NT$24,900，未另扣個人券、點數與信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",

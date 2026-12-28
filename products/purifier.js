@@ -1332,8 +1332,8 @@
     "retailerRating": {
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J2MV6",
       "value": 4.9,
-      "count": 34,
-      "checkedAt": "2026-12-27"
+      "count": 36,
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -3229,7 +3229,7 @@
   "warranty": "PChome 台灣商品頁列一年保固，範圍依原廠保證書，換濾網費用另計。",
   "installation": {
     "status": "not_stated",
-    "note": "由廠商宅配，頁面未明列到府安裝服務。請預留側面進風與拆換圓筒濾網所需空間。"
+    "note": "商品頁提供宅配，未列到府安裝。請預留側面進風與拆換圓筒濾網所需空間。"
   },
   "specs": [
     "台灣原廠列基準 15 坪，適用範圍 9 至 19 坪",
@@ -3259,14 +3259,14 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 12790,
-    "converted": 12790,
+    "amount": 13111,
+    "converted": 13111,
     "basis": "retailer_current",
-    "confidence": "2026-12-23 核對 PChome 商品原頁、同型號商品編號與庫存",
-    "note": "PChome 台灣新品單機公開價，廠商出貨，不保證 24 小時到貨。未扣除個人優惠、點數或信用卡回饋。"
+    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+    "note": "PChome 原廠公司貨 F-P75MH，單件 NT$13,111 活動至 2026 年 12 月 31 日，未計個人折價券。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DCBE35A900H9M73/000001_1797473646.jpg",
-  "buyUrl": "https://24h.pchome.com.tw/prod/DCBE35-A900H9M73",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAU05-A900H3O9Q",
   "buyLabel": "PChome 24h購物",
   "historicalLow": {
     "status": "found",
@@ -3338,10 +3338,10 @@
     ]
   },
   "retailerRating": {
-    "sourceUrl": "https://24h.pchome.com.tw/prod/DCBE35-A900H9M73",
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU05-A900H3O9Q",
     "value": 5,
-    "count": 5,
-    "checkedAt": "2026-12-26"
+    "count": 48,
+    "checkedAt": "2026-12-28"
   }
 },
 {
@@ -4450,6 +4450,390 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AP755-30W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
+  }
+},
+{
+  "id": "purifier-coway-ap-0425c",
+  "category": "purifier",
+  "brand": "Coway",
+  "model": "AP-0425C",
+  "name": "小坪淨桌上型除臭抗敏空氣清淨機（白色）",
+  "rank": 43,
+  "budget": "value",
+  "score": 80,
+  "specs": [
+    "潔淨空氣提供率 CASR 1.85 m³/min，能源效率第 2 級",
+    "前置、HEPA 13 與除臭三合一濾網，通路建議約 8 個月更換",
+    "360° 進風，支援空氣品質偵測及自動風量",
+    "自動模式及三段手動風速，額定 11.9 W、待機 1 W",
+    "尺寸：寬 17 × 高 32 × 深 17 cm，通路詳細規格列淨重 1.6 kg"
+  ],
+  "description": "底部寬深各 17 公分，可放在書桌或小房間內。空氣品質偵測可自動調節風量，濾網把前置、微粒和除臭濾層整合在一起。",
+  "pros": [
+    "占用桌面空間小",
+    "風量能隨空氣品質自動調整，也可手動選擇"
+  ],
+  "cons": [
+    "潔淨空氣提供率較小，開放式客廳宜優先看更大機型",
+    "賣場摘要寫 3 kg，詳細規格的商品淨重則為 1.6 kg，搬運前可再向代理商確認"
+  ],
+  "bestFor": "桌面空間有限，想改善個人工作區或小房間空氣品質的人。",
+  "recommendation": "通路標示 4–8 坪，選購時請一併比對能源署登錄的 CASR 與房間通風情形。機身周圍要留進風空間，並把濾網更換費用列進預算。",
+  "voltage": "台灣通路列額定 110V／60Hz、11.9 W。",
+  "warranty": "台灣 PChome 規格列保固 1 年，客服 0809-080118，濾網耗材另計。",
+  "tags": [
+    "桌上型",
+    "HEPA 13",
+    "自動風量",
+    "小空間"
+  ],
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行擺放並依說明書裝妥濾網，未標示到府安裝或額外施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 3880,
+    "converted": 3880,
+    "basis": "retailer_current",
+    "confidence": "2026-12-28 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 白色 AP-0425C 單機公開價，未折抵贈品或折價券。"
+  },
+  "image": "https://cs-a.ecimg.tw/items/DMAU3EA900K39EY/000007_1780913409.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900K39EY",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 3280,
+    "currency": "TWD",
+    "converted": 3280,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAU3E-A900K39EY",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome DMAU3E-A900K39EY AP-0425C",
+    "evidenceSnippet": "DMAU3E-A900K39EY 對應 AP-0425C。85 天紀錄顯示 2026 年 11 月 4 至 10 日為 3,280 元，11 月 14 日恢復至 3,880 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-28",
+    "note": "採同型號白色單機的通路紀錄。低價日庫存未另確認，未扣個人折價券、刷卡回饋、點數或贈品價值。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-28",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AP-0425C\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AP-0425C%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AP-0425C\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AP-0425C%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AP-0425C\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AP-0425C%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AP-0425C\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AP-0425C%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AP-0425C\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AP-0425C%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AP-0425C\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AP-0425C%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AP-0425C\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AP-0425C%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AP-0425C\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AP-0425C%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900K39EY",
+    "checkedAt": "2026-12-28",
+    "value": 5,
+    "count": 4
+  }
+},
+{
+  "id": "purifier-lg-as201shu0",
+  "category": "purifier",
+  "brand": "LG",
+  "model": "AS201SHU0",
+  "name": "PuriCare AeroSpeaker 小蘑菇空氣清淨機（極淨白）",
+  "rank": 44,
+  "budget": "premium",
+  "score": 80,
+  "specs": [
+    "原廠建議 4 坪，潔淨空氣提供率 CASR 2.57 m³/min",
+    "Aero Series V 濾網，H13 等級，具濾網更換提醒",
+    "360° 空氣清淨、藍牙音響、氣氛燈及 Qi 無線充電",
+    "LG ThinQ 管理，噪音 21–44 dB，能源效率第 2 級",
+    "尺寸：寬 42.6 × 高 60.3 × 深 42.6 cm，產品重量 9.9 kg"
+  ],
+  "description": "在小臥房將空氣清淨機、藍牙音響和手機充電區放到同一位置。可用實體按鍵操作基本功能，也能透過 ThinQ 調整音響。",
+  "pros": [
+    "單機整合多項床邊功能，減少額外設備",
+    "原廠標示低風量時為 21 dB"
+  ],
+  "cons": [
+    "無線充電限相容裝置，原廠列 Qi 基本充電最高 5 W，智慧手錶不適用",
+    "原廠建議使用空間僅 4 坪，單看清淨量時價格較高"
+  ],
+  "bestFor": "小臥室希望把空氣清淨、充電和播放音樂整合在床邊的人。",
+  "recommendation": "先衡量床邊能否留出足夠的進風空間。若主要需求是降低大房間的懸浮微粒，建議先比較相同預算可買到的潔淨空氣提供率。",
+  "voltage": "LG 台灣標示 110V／60Hz，輸入功率 46 W。",
+  "warranty": "台灣 PChome 通路規格列保固 2 年，請保留台灣購買憑證，濾網等耗材另計。",
+  "tags": [
+    "藍牙音響",
+    "無線充電",
+    "ThinQ",
+    "H13"
+  ],
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行擺放並依說明書裝妥濾網，未標示到府安裝或額外施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 13410,
+    "converted": 13410,
+    "basis": "retailer_current",
+    "confidence": "2026-12-28 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 極淨白 AS201SHU0 單件折扣價，活動至 2026-12-31，未扣個人折價券。"
+  },
+  "image": "https://cs-a.ecimg.tw/items/DMAUBSA900JVHDR/000007_1775147520.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAUBS-A900JVHDR",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 13410,
+    "currency": "TWD",
+    "converted": 13410,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAUBS-A900JVHDR",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome DMAUBS-A900JVHDR AS201SHU0",
+    "evidenceSnippet": "DMAUBS-A900JVHDR 對應 AS201SHU0。97 天價格曲線顯示 2026 年 10 月 20 至 30 日為 13,410 元，12 月 13 日起再度出現同一低點。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-28",
+    "note": "取台灣極淨白單機曾多次出現的歷史價格，未採用募資方案。低價日庫存未另確認，未扣個人折價券、刷卡回饋、點數或贈品價值。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-28",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AS201SHU0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS201SHU0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AS201SHU0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS201SHU0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AS201SHU0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS201SHU0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AS201SHU0\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS201SHU0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AS201SHU0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AS201SHU0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AS201SHU0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AS201SHU0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AS201SHU0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AS201SHU0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AS201SHU0\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AS201SHU0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMAUBS-A900JVHDR",
+    "checkedAt": "2026-12-28",
+    "value": 4.5,
+    "count": 6
+  }
+},
+{
+  "id": "purifier-lg-as251cbz0",
+  "category": "purifier",
+  "brand": "LG",
+  "model": "AS251CBZ0",
+  "name": "AeroCatTower 喵太座寵物空氣清淨機（奶茶棕）",
+  "rank": 45,
+  "budget": "premium",
+  "score": 82,
+  "specs": [
+    "潔淨空氣提供率 CASR 3.22 m³/min，能源效率第 2 級",
+    "可拆式前置濾網與 Aero Series V 寵物版 H13 濾網",
+    "分段跳台及溫控貓窩，可選恆溫或感應加熱",
+    "LG ThinQ 可追蹤體重與休息狀態，噪音 21–52 dB",
+    "尺寸：寬 71 × 高 80 × 深 42.2 cm，產品重量 11.6 kg"
+  ],
+  "description": "把空氣清淨機放進貓咪的活動區，用前置濾網攔截浮毛。上方座墊可恆溫或感應加熱，貓咪休息時可透過 App 看體重紀錄。",
+  "pros": [
+    "前置濾網可拆卸，方便清理毛髮",
+    "跳台與貓窩整合，可觀察貓咪使用時間"
+  ],
+  "cons": [
+    "寬度達 71 公分，需預留跳上跳下的空間",
+    "若貓咪不喜歡上座墊，體重與休息追蹤功能的效益有限"
+  ],
+  "bestFor": "想在同一處安排貓咪休息空間和清淨設備，也願意經常清理毛髮的家庭。",
+  "recommendation": "先量貓咪慣用位置的寬度及進出動線。若只需要減少浮毛，可優先比較寵物前置濾網的清理方式與耗材價格，再評估貓窩和追蹤功能是否值得加價。",
+  "voltage": "LG 台灣標示 110V／60Hz，輸入功率 52 W。",
+  "warranty": "台灣 PChome 通路規格列保固 2 年，請保留台灣購買憑證，濾網等耗材另計。",
+  "tags": [
+    "溫控貓窩",
+    "寵物濾網",
+    "ThinQ",
+    "體重追蹤"
+  ],
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行擺放並依說明書裝妥濾網，未標示到府安裝或額外施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 16826,
+    "converted": 16826,
+    "basis": "retailer_current",
+    "confidence": "2026-12-28 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 奶茶棕 AS251CBZ0 單件折扣價，活動至 2026-12-31，未扣信用卡或會員回饋。"
+  },
+  "image": "https://cs-a.ecimg.tw/items/DMAUBSA900JEPW2/000007_1762018392.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAUBS-A900JEPW2",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 16110,
+    "currency": "TWD",
+    "converted": 16110,
+    "sourceUrl": "https://price.shhwa.cc/product/momo/14626683",
+    "sourceTitle": "Lowcast 比價趨勢｜momo 14626683 LG AeroCatTower AS251CBZ0",
+    "evidenceSnippet": "momo 14626683 對應 AS251CBZ0。77 天紀錄中，2026 年 12 月 12 日為 16,500 元，12 月 13 日降至 16,110 元，翌日回升至 16,647 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-28",
+    "note": "台灣 momo 同型號單機曲線截至 2026 年 12 月 18 日。低價日庫存未另確認，未扣個人折價券、刷卡回饋、點數或贈品價值。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-28",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AS251CBZ0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AS251CBZ0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AS251CBZ0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AS251CBZ0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AS251CBZ0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AS251CBZ0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AS251CBZ0\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AS251CBZ0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AS251CBZ0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AS251CBZ0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AS251CBZ0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AS251CBZ0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AS251CBZ0\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AS251CBZ0%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AS251CBZ0\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AS251CBZ0%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMAUBS-A900JEPW2",
+    "checkedAt": "2026-12-28",
+    "value": 5,
+    "count": 17
   }
 }
 ]);

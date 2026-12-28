@@ -309,7 +309,9 @@
       "amount": 1049,
       "converted": 1049,
       "basis": "retailer_current",
-      "confidence": "2026-08-31 小米台灣官方商城公開現價；頁面加到購物車可用，不扣會員回饋"
+      "confidence": "2026-12-28 核對原刊登供貨條件，金額保留為先前參考價",
+      "retained": true,
+      "note": "原刊登的現貨與價格尚未完整確認，保留先前參考價，請先確認版本、供貨與交期。"
     },
     "installation": {
       "status": "not_stated",
@@ -1188,9 +1190,9 @@
     "price": {
       "currency": "USD",
       "amount": 103.99,
-      "converted": 3435,
+      "converted": 3437,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。同版本供貨待確認，保留先前參考價。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
     },
@@ -1286,9 +1288,9 @@
     "price": {
       "currency": "USD",
       "amount": 79.99,
-      "converted": 2642,
+      "converted": 2643,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-24 Quntis 官網 F51BK 兩次查得 USD 79.99，同款標示有庫存。不同地區頁面另見 USD 69.99。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1383,9 +1385,9 @@
     "price": {
       "currency": "USD",
       "amount": 85.99,
-      "converted": 2841,
+      "converted": 2842,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-13 Quntis FR52GY 同規格原購買頁公開價 USD 85.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1480,9 +1482,9 @@
     "price": {
       "currency": "USD",
       "amount": 84.99,
-      "converted": 2808,
+      "converted": 2809,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-13 Quntis F45BK 同規格原購買頁公開價 USD 84.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1577,9 +1579,9 @@
     "price": {
       "currency": "USD",
       "amount": 66.99,
-      "converted": 2213,
+      "converted": 2214,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-24 Quntis 官網 I51GY 兩次查得 USD 66.99，同款標示有庫存。不同地區頁面另見 USD 69.99。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1674,9 +1676,9 @@
     "price": {
       "currency": "USD",
       "amount": 75.99,
-      "converted": 2510,
+      "converted": 2511,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-24 Quntis 官網 G66BK 兩次查得 USD 75.99，同款標示有庫存。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1771,9 +1773,9 @@
     "price": {
       "currency": "USD",
       "amount": 75.99,
-      "converted": 2510,
+      "converted": 2511,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-24 Quntis 官網 I66BK 兩次查得 USD 75.99，同款標示有庫存。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1868,9 +1870,9 @@
     "price": {
       "currency": "USD",
       "amount": 89.99,
-      "converted": 2973,
+      "converted": 2974,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-24 官方標示缺貨，保留先前參考價 USD 89.99。未含國際運費及進口稅，供電、插頭與台灣保固須另確認。",
       "retained": true
     },

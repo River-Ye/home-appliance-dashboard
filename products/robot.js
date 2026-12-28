@@ -721,11 +721,11 @@
     "name": "無限續航滾筒洗地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 17999,
-      "converted": 17999,
+      "amount": 15999,
+      "converted": 15999,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-26 PChome 同DEEBOT X11 PRO公開價NT$17,999，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 PChome 同DEEBOT X11 PRO公開價NT$15,999，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J5HJ0/000001_1766715791.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JU2MC",
@@ -1425,8 +1425,8 @@
     "price": {
       "currency": "EUR",
       "amount": 899,
-      "converted": 31782,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "converted": 31784,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-25 Narwal 德國官網 Flow 2 黑色標準基站套裝 EUR 899。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1523,8 +1523,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18225,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
+      "converted": 18232,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -2711,8 +2711,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18169,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
+      "converted": 18176,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -2910,8 +2910,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13213,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
+      "converted": 13219,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -3702,17 +3702,17 @@
     "recommendation": "自動集塵 CP 推薦：用低價補上 5300Pa、LiDAR 與 3L 集塵，適合和高階全能基座清楚比較功能取捨。",
     "releaseDate": "2024-11-14",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 5364,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-20",
-      "note": "已查 momo exact-model 台灣新品頁、TP-Link 台灣 2025 公開促銷頁與比價入口；現價 NT$6,888 低於舊促銷價不等同已驗證史低，未找到完整價格時間軸，故不推定。"
+      "converted": 5364,
+      "sourceUrl": "https://price.shhwa.cc/product/momo/13838076",
+      "sourceTitle": "Lowcast 比價趨勢｜momo TP-Link Tapo RV30 Max Plus",
+      "evidenceSnippet": "momo 商品 13838076（TP-Link Tapo RV30 Max Plus），Lowcast 的 46 天價格紀錄於 2026-11-12 出現期間最低 NT$5,364。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-28",
+      "note": "限 Plus 版含自動集塵座，排除單機與耗材。未扣個人折價券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4794,16 +4794,16 @@
     },
     "historicalLow": {
       "status": "found",
-      "amount": 19999,
+      "amount": 18711,
       "currency": "TWD",
-      "converted": 19999,
+      "converted": 18711,
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL0J-A900KKP0O",
-      "sourceTitle": "iRobot Roomba Plus 675 Combo 原商品頁",
-      "evidenceSnippet": "2026-11-27 PChome DMBL0J-A900KKP0O 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 13；採公開價 NT$19,999。 低於原有同款紀錄。",
+      "sourceTitle": "PChome｜iRobot Roomba Plus 675 Combo 極夜黑",
+      "evidenceSnippet": "2026-11-13 查核 PChome DMBL0J-A900KKP0O 極夜黑 Roomba Plus 675 Combo，公開折扣價 NT$18,711，當時庫存 16 件。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
-      "checkedAt": "2026-11-27",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+      "checkedAt": "2026-12-28",
+      "note": "限極夜黑滾筒版，當日一般購買可享公開單件折扣，未折抵贈品。原刊登目前已無可購動作。未扣個人折價券、點數或刷卡回饋。"
     }
   },
   {
@@ -5131,20 +5131,19 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 11111,
-    "converted": 11111,
+    "amount": 12999,
+    "converted": 12999,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 11,111，購前請先確認供貨與實際金額。",
-    "retained": true
+    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+    "note": "光華商店 Tapo RV50 Pro Omni 公司貨含洗烘基座，單套 NT$12,999，查核時庫存 2 件。運費與到府設定請在下單前確認。"
   },
   "installation": {
-    "status": "included_basic",
-    "note": "官方新聞與momo原頁提供免費到府開機/設定安裝服務，需與品牌預約；非水電改造或全住宅施工。"
+    "status": "not_stated",
+    "note": "本賣場未明列含到府設定，請先向品牌確認可預約的服務、範圍與費用。"
   },
   "image": "https://us.store.tapo.com/cdn/shop/files/tapo-rv50-pro-omni-main-image-side.jpg?v=1782945017",
-  "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15505763",
-  "buyLabel": "momo購物網（台灣公司貨）（價格與供貨待確認）",
+  "buyUrl": "https://www.gh3c.com.tw/index.php?app=goods&id=49673",
+  "buyLabel": "光華商店",
   "specs": [
     "清潔：15000Pa；dToF導航、前/側雙雷射避障、2cm越障",
     "拖地：DeepEdge伸縮拖臂、自動拆卸拖布；官方列12mm抬升",
@@ -5158,17 +5157,17 @@
   ],
   "description": "台灣官方2026年8月推出的全能基座高階系列，補充RV30 Max Plus的自動集塵取向；自動拆卸拖布和熱洗熱烘適合硬地板/地毯混合家庭。",
   "pros": [
-    "台灣110V版本與原廠一年保固可核對",
-    "熱洗熱烘、自動拆卸拖布與伸縮拖臂",
-    "momo公開主價且品牌提供到府設定"
+    "台灣版 110V，品牌提供一年保固",
+    "支援拖布拆卸、熱洗熱烘及伸縮拖臂",
+    "基座可自動洗烘，減少手洗次數"
   ],
   "cons": [
     "已見海外舊韌體拖布誤報、實體掉布及感測個案；各問題分開未達本站六人跨兩站門檻",
     "官方說舊誤報已修，TW US1.2.7/1.2.8仍有拖布修正；啟用前核對所在地版本與更新",
     "專用洗劑/除臭耗材需另購；15000Pa不直接等於各地毯實際清潔效果"
   ],
-  "bestFor": "重視拖布拆卸、熱水洗烘與台灣到府設定的混合地材家庭。",
-  "recommendation": "全能基座參考：比較11111主價、耗材支出及到府服務；檢查最新版韌體與退換貨期內完整測試，不列唯一Top Pick。",
+  "bestFor": "需要分開清潔地毯和硬地板，且能為洗烘基座預留空間的家庭",
+  "recommendation": "先確認地毯邊緣、門檻與基座位置，再比較拖布、塵袋和清潔劑的長期費用。首次使用前檢查韌體，並在退換貨期內試跑全屋。",
   "releaseDate": "2026-08-24",
   "historicalLow": {
     "status": "found",
@@ -5209,8 +5208,7 @@
   "tags": [
     "台灣公司貨",
     "熱水洗拖",
-    "自動拆卸拖布",
-    "免費到府設定"
+    "自動拆卸拖布"
   ]
 },
 {
@@ -5329,8 +5327,9 @@
     "amount": 4999,
     "converted": 4999,
     "basis": "retailer_current",
-    "confidence": "2026-11-17 小米台灣商城獨立 S60 列 NT$4,999，貨號 4223732183 為可購。",
-    "note": "台灣小米官店標示公開售價 NT$4,999，免運優惠須依結帳條件，未計新用戶專享 95 折。"
+    "confidence": "2026-12-28 核對原刊登供貨條件，金額保留為先前參考價",
+    "note": "原刊登的現貨與價格尚未完整確認，保留先前參考價，請先確認版本、供貨與交期。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",

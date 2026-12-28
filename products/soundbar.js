@@ -17,10 +17,10 @@
     "name": "11.1.4 聲道旗艦 Soundbar",
     "price": {
       "currency": "TWD",
-      "amount": 42655,
-      "converted": 42655,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-26 Yahoo購物中心同HW-Q990F公開價NT$42,655，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。",
+      "amount": 44900,
+      "converted": 44900,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 Yahoo購物中心同HW-Q990F公開價NT$44,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMDR5/000001_1773978957.jpg",
@@ -213,11 +213,11 @@
     "name": "BRAVIA Theatre Bar 6 3.1.2 聲道",
     "price": {
       "currency": "TWD",
-      "amount": 10472,
-      "converted": 10472,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 11305,
+      "converted": 11305,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-25 Yahoo購物中心同HT-B600公開價NT$10,472，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
+      "note": "2026-12-28 Yahoo購物中心同HT-B600公開價NT$11,305，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T19:58:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMC1Q/000001_1781726516.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613",
@@ -313,11 +313,11 @@
     "name": "BRAVIA Theatre Bar 7 5.0.2 聲道 Soundbar",
     "price": {
       "currency": "TWD",
-      "amount": 18297,
-      "converted": 18297,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 19314,
+      "converted": 19314,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-25 Yahoo購物中心同HT-A7100公開價NT$18,297，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
+      "note": "2026-12-28 Yahoo購物中心同HT-A7100公開價NT$19,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T19:58:59+08:00。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
@@ -513,10 +513,10 @@
     "name": "5.1 聲道 Soundbar",
     "price": {
       "currency": "TWD",
-      "amount": 20226,
-      "converted": 20226,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-26 Yahoo購物中心同BAR 500 MK2公開價NT$20,226，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。",
+      "amount": 23800,
+      "converted": 23800,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 Yahoo購物中心同BAR 500 MK2公開價NT$23,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900JCY9J/000001_1760777146.jpg",
@@ -713,10 +713,10 @@
     "name": "3.1.2 聲道 Q 系列 Soundbar 聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 18905,
-      "converted": 18905,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-26 Yahoo購物中心同HW-QS700F公開價NT$18,905，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。",
+      "amount": 19900,
+      "converted": 19900,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 Yahoo購物中心同HW-QS700F公開價NT$19,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMDR4/000001_1776914225.jpg",
@@ -817,11 +817,11 @@
     "name": "LG Soundbar S80TR 5.1.3 聲道立體環繞聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 22058,
-      "converted": 22058,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "amount": 26900,
+      "converted": 26900,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-26 Yahoo購物中心同S80TR公開價NT$22,058，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
+      "note": "2026-12-28 Yahoo購物中心同S80TR公開價NT$26,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAODA900JCHIM/000007_1769583526.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12197746",
@@ -1125,10 +1125,10 @@
     "name": "5.1 聲道 Soundbar 家庭劇院組",
     "price": {
       "currency": "TWD",
-      "amount": 8492,
-      "converted": 8492,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 Yahoo購物中心同HT-S40R公開價NT$8,492，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。",
+      "amount": 9491,
+      "converted": 9491,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 Yahoo購物中心同HT-S40R公開價NT$9,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T19:58:59+08:00。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
@@ -1331,10 +1331,10 @@
     "name": "BAR 300MK2 5.0 聲道 Soundbar",
     "price": {
       "currency": "TWD",
-      "amount": 13110,
-      "converted": 13110,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-26 Yahoo購物中心同BAR 300 MK2公開價NT$13,110，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。",
+      "amount": 16800,
+      "converted": 16800,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 Yahoo購物中心同BAR 300 MK2公開價NT$16,800，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900JCY2V/000001_1760766812.jpg",
@@ -1437,10 +1437,10 @@
     "name": "7.1 聲道家庭劇院喇叭",
     "price": {
       "currency": "TWD",
-      "amount": 27161,
-      "converted": 27161,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-26 Yahoo購物中心同BAR 800 MK2公開價NT$27,161，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。",
+      "amount": 28590,
+      "converted": 28590,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 Yahoo購物中心同BAR 800 MK2公開價NT$28,590，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900J56OK/000001_1755250707.jpg",
@@ -1641,11 +1641,11 @@
     "name": "BRAVIA Theatre Bar 8 聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 23855,
-      "converted": 23855,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 25180,
+      "converted": 25180,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-25 Yahoo購物中心同HT-A8000公開價NT$23,855，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
+      "note": "2026-12-28 Yahoo購物中心同HT-A8000公開價NT$25,180，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T19:58:59+08:00。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165",
@@ -1952,10 +1952,10 @@
     "name": "Fidelio 7.1.2 Dolby Atmos 旗艦聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 35010,
-      "converted": 35010,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-26 Yahoo購物中心同TAFB1/96公開價NT$35,010，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。",
+      "amount": 38900,
+      "converted": 38900,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 Yahoo購物中心同TAFB1/96公開價NT$38,900，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAF02A900H2G5R/000001_1704612188.jpg",
@@ -2052,11 +2052,11 @@
     "name": "5.1.2 聲道 Dolby Atmos Soundbar",
     "price": {
       "currency": "USD",
-      "amount": 999.99,
-      "converted": 33034,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "amount": 1299.99,
+      "converted": 42961,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-13 Marshall Heston 120 同規格原購買頁公開價 USD 999.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "Marshall 美國 Heston 120，官網兩次顯示 USD 1299.99，可加入購物袋。未含國際運費、進口稅，電壓、插頭、台灣保固及配送地區需另確認。"
     },
     "image": "https://images.ctfassets.net/javen7msabdh/2C2sn9CKoKFdIyd94Gm9z5/f3019d4e721511167ebe5c229bf490dd/heston-120_plp.jpg",
     "buyUrl": "https://www.marshall.com/us/en/product/heston-120",
@@ -2154,11 +2154,11 @@
     "name": "5.1 聲道 Dolby Atmos 緊湊型 Soundbar",
     "price": {
       "currency": "USD",
-      "amount": 499.99,
-      "converted": 16517,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-27 匯率換算",
+      "amount": 699.99,
+      "converted": 23133,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-13 Marshall Heston 60 同規格原購買頁公開價 USD 499.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "Marshall 美國 Heston 60，官網兩次顯示 USD 699.99，可加入購物袋。未含國際運費、進口稅，電壓、插頭、台灣保固及配送地區需另確認。"
     },
     "image": "https://images.ctfassets.net/javen7msabdh/3yitHqjPBTgQk5qRE72PSn/2788206646aa153f71f2c0ebefaff580/Heston-60-black_plp_800x800-v3.jpeg",
     "buyUrl": "https://www.marshall.com/us/en/product/heston-60?pid=1008949",
@@ -2353,41 +2353,38 @@
     "name": "2.1 聲道無線重低音 Dolby Atmos 聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 7599,
-      "converted": 7599,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "amount": 6990,
+      "converted": 6990,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-03 Costco好市多同TAB6309公開單品價NT$7,599（含運），已核對同SKU主商品編號、數量1與可見啟用的type=submit加入購物車；需好市多會員，未扣個人券、黑鑽、聯名卡或滿額輸碼回饋。"
+      "note": "Yahoo 購物中心自營賣場 12156296，TAB6309 台灣公司貨附無線重低音，公開單組價 NT$6,990，未計個人優惠、點數與信用卡回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h84/h32/278946106834974.jpg",
-    "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Soundbars-Home-Theater/Philips-21-CH-Soundbar-TAB6309/p/147918",
-    "buyLabel": "Costco 好市多",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12156296",
+    "buyLabel": "Yahoo 購物中心",
     "specs": [
       "2.1 聲道",
       "無線重低音",
       "Dolby Atmos",
       "主機 30W / 重低音 40W",
-      "Costco 評價 4.6 / 48 則",
       "尺寸：主機 寬 81.1 x 深 4.2 x 高 3.7 cm；重低音 寬 15.5 x 深 16.1 x 高 39.1 cm",
       "重量：主機 0.61 kg；重低音 3.69 kg"
     ],
-    "description": "Costco 評價不錯的聲霸候選，補進聲音升級比較池。",
+    "description": "2.1 聲道聲霸搭配無線重低音，主機高度 3.7 公分，適合電視下緣空間有限的櫃面。",
     "pros": [
-      "評價穩定且通路清楚",
-      "可補強電視內建喇叭"
+      "主機低矮，較易避開電視畫面",
+      "獨立無線重低音可分開擺放"
     ],
     "cons": [
       "聲道與低頻能力仍需依空間比較",
       "不一定能取代完整家庭劇院"
     ],
-    "bestFor": "想在好市多購買聲霸或小型劇院升級的人",
-    "recommendation": "好市多補充推薦：2.1 聲道無線重低音 Dolby Atmos 聲霸 評價不錯，補進Soundbar分類作為 Costco 候選比較。",
+    "bestFor": "希望增加電影低頻表現、又不想布置多支環繞喇叭的家庭",
+    "recommendation": "先量電視櫃可用寬度，主機寬 81.1 公分。另需為無線重低音預留電源與擺放空間。",
     "score": 87,
     "voltage": "100-240V AC 50/60Hz",
-    "warranty": "依 Costco 好市多商品頁與品牌 1 年保固標示",
+    "warranty": "Yahoo 購物中心標示公司貨一年保固，請保留購買憑證並核對原廠條款。",
     "tags": [
-      "Costco",
-      "好市多",
       "Soundbar",
       "Atmos",
       "重低音"
@@ -2395,16 +2392,16 @@
     "releaseDate": "2024-06",
     "historicalLow": {
       "status": "found",
-      "amount": 7591,
+      "amount": 6641,
       "currency": "TWD",
-      "converted": 7591,
+      "converted": 6641,
       "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1283975570&cgp=7591",
-      "sourceTitle": "LBJ 比價撿便宜價格歷史｜Yahoo 購物中心 Philips TAB6309 2.1 聲道無線重低音聲霸",
-      "evidenceSnippet": "Yahoo 購物中心 Philips TAB6309 2.1 聲道無線重低音聲霸（品號 12156296）。LBJ 價格歷史顯示，2026-07-06 的最低價為 NT$7,591。",
+      "sourceTitle": "LBJ 比價撿便宜｜Yahoo 購物中心 Philips TAB6309",
+      "evidenceSnippet": "Yahoo 購物中心商品 12156296（Philips TAB6309）對應 LBJ 追蹤編號 1283975570，2026-12-27 的公開價為期間最低 NT$6,641。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-21",
-      "note": "採含無線重低音的公司貨。排除明列特價 B 品的低價刊登。採通路新品公開價格紀錄，未另扣個人券、點數或信用卡回饋。"
+      "checkedAt": "2026-12-28",
+      "note": "限 2.1 聲道含無線重低音的公司貨。Yahoo 單件 95 折，排除特價 B 品與信用卡限定折扣。未扣個人折價券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2443,6 +2440,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12156296",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -2456,10 +2459,10 @@
     "name": "2.0 聲道二合一分離式聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 602,
-      "converted": 602,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-26 Yahoo購物中心同SS0220-CS2000PBK公開價NT$602，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。",
+      "amount": 633,
+      "converted": 633,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "2026-12-28 Yahoo購物中心同SS0220-CS2000PBK公開價NT$633，未另扣個人券、點數與信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h21/hac/367883491278878.jpg",
@@ -2601,14 +2604,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 35926,
+      "converted": 35940,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-27 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-28 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2768,11 +2771,11 @@
     "name": "AMBEO Soundbar Mini 7.1.4 虛擬聲道 Dolby Atmos 聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 28042,
-      "converted": 28042,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "amount": 32990,
+      "converted": 32990,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-26 Yahoo購物中心同AMBEO Soundbar Mini公開價NT$28,042，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
+      "note": "2026-12-28 Yahoo購物中心同AMBEO Soundbar Mini公開價NT$32,990，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2981,11 +2984,11 @@
     "name": "Flexus Core 100 2.1 聲道虛擬 Dolby Atmos 聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 9025,
-      "converted": 9025,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "amount": 9499,
+      "converted": 9499,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-26 Yahoo購物中心同Flexus Core 100公開價NT$9,025，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
+      "note": "2026-12-28 Yahoo購物中心同Flexus Core 100公開價NT$9,499，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3072,11 +3075,11 @@
     "name": "Flexus Core 300 5.1.2 聲道 Dirac Live Dolby Atmos 聲霸",
     "price": {
       "currency": "TWD",
-      "amount": 37953,
-      "converted": 37953,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "amount": 39950,
+      "converted": 39950,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-26 Yahoo購物中心同Flexus Core 300公開價NT$37,953，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
+      "note": "2026-12-28 Yahoo購物中心同Flexus Core 300公開價NT$39,950，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3701,9 +3704,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23091,
+      "converted": 23100,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
     },

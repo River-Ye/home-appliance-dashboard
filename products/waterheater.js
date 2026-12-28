@@ -593,12 +593,12 @@
     "name": "SAKURA DH1628 瓦斯瞬熱式（FE 強制排氣）",
     "price": {
       "currency": "TWD",
-      "amount": 18824,
-      "converted": 18824,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "amount": 20025,
+      "converted": 20025,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "2026-12-26 Yahoo購物中心同DH1628公開價NT$18,824，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T05:59:59+08:00。"
+      "note": "2026-12-28 Yahoo購物中心同DH1628公開價NT$20,025，未另扣個人券、點數與信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1435,17 +1435,17 @@
     "recommendation": "選購重點：即開即熱，連續供水能力適合日常淋浴；仍要由合格技師完成場勘與施工。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 7999,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已實際查核 BigGo 與 FindPrice exact-model 價格頁；未取得可公開重現的同型號可信新品歷史最低價。排除會員券、點數、信用卡回饋、二手、福利品、展示、拆封、整新品、配件價與僅單一組件價。"
+      "converted": 7999,
+      "sourceUrl": "https://price.shhwa.cc/product/momo/9196072",
+      "sourceTitle": "Lowcast 比價趨勢｜momo Haier JSQ25-13E3 LPG",
+      "evidenceSnippet": "momo 商品 9196072（Haier JSQ25-13E3 LPG），Lowcast 的 72 天價格紀錄於 2026-11-10 出現期間最低 NT$7,999。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-28",
+      "note": "限 13L 桶裝瓦斯版含基本安裝，排除天然氣版。PChome 與 momo 同日追蹤價格一致，額外工程另計。未扣個人折價券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1550,17 +1550,17 @@
     "recommendation": "選購重點：即開即熱，連續供水能力適合日常淋浴；仍要由合格技師完成場勘與施工。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 10350,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已實際查核 BigGo 與 FindPrice exact-model 價格頁；未取得可公開重現的同型號可信新品歷史最低價。排除會員券、點數、信用卡回饋、二手、福利品、展示、拆封、整新品、配件價與僅單一組件價。"
+      "converted": 10350,
+      "sourceUrl": "https://price.shhwa.cc/product/momo/11417694",
+      "sourceTitle": "Lowcast 比價趨勢｜momo Haier JSQ30-16E1 LPG",
+      "evidenceSnippet": "momo 商品 11417694（Haier JSQ30-16E1 LPG），Lowcast 的 41 天價格紀錄於 2026-11-10 出現期間最低 NT$10,350。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-28",
+      "note": "限 16L 桶裝瓦斯版含基本安裝，排除天然氣版。PChome 與 momo 同日追蹤價格一致，額外工程另計。未扣個人折價券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1665,17 +1665,17 @@
     "recommendation": "選購重點：即開即熱，連續供水能力適合日常淋浴；仍要由合格技師完成場勘與施工。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 10000,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已實際查核 BigGo 與 FindPrice exact-model 價格頁；未取得可公開重現的同型號可信新品歷史最低價。排除會員券、點數、信用卡回饋、二手、福利品、展示、拆封、整新品、配件價與僅單一組件價。"
+      "converted": 10000,
+      "sourceUrl": "https://price.shhwa.cc/product/momo/11489298",
+      "sourceTitle": "Lowcast 比價趨勢｜momo Haier JSQ34-16DC3/NG1",
+      "evidenceSnippet": "momo 商品 11489298（Haier JSQ34-16DC3/NG1），Lowcast 的 49 天價格紀錄於 2026-12-10 出現期間最低 NT$10,000。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-28",
+      "note": "限 16L 天然氣 NG1 版含基本安裝，排除桶裝瓦斯版。PChome 與 momo 同日追蹤價格一致，額外工程另計。未扣個人折價券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

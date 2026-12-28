@@ -431,11 +431,11 @@
     "name": "乾濕全能洗地吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 22700,
-      "converted": 22700,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 22900,
+      "converted": 22900,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-25 Yahoo購物中心同V12s Detect Slim Submarine公開價NT$22,700，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T07:59:59+08:00。"
+      "note": "2026-12-28 Yahoo購物中心同V12s Detect Slim Submarine公開價NT$22,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBF05A900GCL8W/000001_1780460543.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12162271",
@@ -2332,8 +2332,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26427,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-27 匯率換算",
+      "converted": 26438,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -2375,14 +2375,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22463,
+      "converted": 22472,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-27 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-28 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3931,8 +3931,8 @@
   "retailerRating": {
     "sourceUrl": "https://24h.pchome.com.tw/prod/DMAXBD-A900JXCLO",
     "value": 4.9,
-    "count": 114,
-    "checkedAt": "2026-12-27"
+    "count": 116,
+    "checkedAt": "2026-12-28"
   }
 },
 {

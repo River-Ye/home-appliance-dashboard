@@ -2170,17 +2170,17 @@
     ],
     "releaseDate": "2026",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2367,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-31",
-      "note": "已查 IRIS 台灣官方商城、myfone、PChome 與公開比價資料；NT$2,930 是本次可信新品現價，但沒有可驗證的同型號價格歷史，因此不以現價推定史低。"
+      "converted": 2367,
+      "sourceUrl": "https://price.shhwa.cc/product/momo/15892632",
+      "sourceTitle": "Lowcast 比價趨勢｜momo IRIS OHYAMA KSF-SDC151TEC",
+      "evidenceSnippet": "momo 商品 15892632（IRIS OHYAMA KSF-SDC151TEC），Lowcast 的 24 天價格紀錄於 2026-12-02 出現期間最低 NT$2,367。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-28",
+      "note": "限直立式 KSF-SDC151TEC，排除同品牌桌上式及其他型號。未扣個人折價券、點數或刷卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

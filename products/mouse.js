@@ -22,11 +22,11 @@
     "score": 84,
     "price": {
       "currency": "TWD",
-      "amount": 3490,
-      "converted": 3490,
+      "amount": 2990,
+      "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同G502 X LIGHTSPEED／SKU 910-006226（白）主商品區公開NT$3,490與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-006226 單件 NT$2,990，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
     },
     "image": "https://store.logitech.tw/cdn/shop/products/g502-x-lightspeed-766213.jpg?v=1770259311",
     "buyUrl": "https://store.logitech.tw/products/g502xlightspeed?variant=40325534384151",
@@ -219,11 +219,11 @@
     "score": 91,
     "price": {
       "currency": "TWD",
-      "amount": 3690,
-      "converted": 3690,
+      "amount": 3990,
+      "converted": 3990,
       "basis": "retailer_current",
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "羅技台灣旗艦店 910-007360 單件 NT$3,690，未扣個人優惠、點數與信用卡回饋。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-007360 單件 NT$3,990，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
     },
     "image": "https://store.logitech.tw/cdn/shop/files/High_Resolution_JPG-PROXSUPERLIGHT2DEXTOPBlack.jpg?v=1770258964",
     "buyUrl": "https://store.logitech.tw/products/superlight2dex",
@@ -908,11 +908,11 @@
     ],
     "price": {
       "currency": "TWD",
-      "amount": 699,
-      "converted": 699,
+      "amount": 799,
+      "converted": 799,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同M350S／SKU 910-006996（玫瑰粉）主商品區公開NT$699與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-006996 單件 NT$799，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
     },
     "image": "https://www.cdn-tkec.tw/image/product/202401/245490_M.jpg?t=20250513174631",
     "releaseDate": "2023-09-06",
@@ -1352,11 +1352,11 @@
     ],
     "price": {
       "currency": "TWD",
-      "amount": 2290,
-      "converted": 2290,
+      "amount": 2390,
+      "converted": 2390,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同MX Anywhere 3S／SKU 910-006935（石墨灰）主商品區公開NT$2,290與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-006935 單件 NT$2,390，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
     },
     "image": "https://store.logitech.tw/cdn/shop/products/mx-anywhere-3s-472144.jpg?v=1770130977&width=1220",
     "releaseDate": "2023-06-28",
@@ -1601,20 +1601,19 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 599,
-      "converted": 599,
+      "amount": 699,
+      "converted": 699,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "羅技台灣旗艦店 910-004917 已售完。保留先前參考價，購買前請確認供貨及實際售價。",
-      "retained": true
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "全國電子商品 2095470，M331 黑色 910-004917 單件 NT$699，頁面列 3 個工作日出貨，未計加購品。"
     },
     "installation": {
       "status": "not_stated",
       "note": "不涉及到府安裝；需要USB接收器連接埠，不是藍牙滑鼠。"
     },
     "image": "https://store.logitech.tw/cdn/shop/files/Low_Resolution_JPG-M330_M331_M280_M275_Black_TOP.jpg?v=1787824341&width=1220",
-    "buyUrl": "https://store.logitech.tw/products/m331?variant=40018414764055",
-    "buyLabel": "羅技台灣旗艦店（910-004917 售完）",
+    "buyUrl": "https://www.elifemall.com.tw/product/2095470",
+    "buyLabel": "全國電子（910-004917）",
     "specs": [
       "類型：一般平置靜音辦公滑鼠，M331黑色910-004917；官店同列MR0112/MR0098，出貨硬體批次未標明",
       "握型／慣用手：右手輪廓、拇指側支撐；現官店主圖為logi標誌無指示燈，側材與旧版可能不同，先試握",
@@ -1630,7 +1629,7 @@
     ],
     "description": "三鍵靜音辦公選擇，USB接收器隨插即用，適合不需要側鍵與多裝置切換的人。此SKU經過硬體刷新，官店未鎖NCC批次；需要舊版橡膠側面、Options+或Unifying能力者不宜只憑M331名稱下單。",
     "pros": [
-      "價格與黑色SKU可在台灣官店直接核對",
+      "全國電子列出黑色款完整料號 910-004917",
       "三鍵與隨附接收器，基本辦公容易上手",
       "AA電池可替換，無需充電線"
     ],
@@ -1699,11 +1698,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 990,
-      "converted": 990,
+      "amount": 1090,
+      "converted": 1090,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同M650／SKU 910-006259（黑）主商品區公開NT$990與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-006259 單件 NT$1,090，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
     },
     "installation": {
       "status": "not_stated",
@@ -1725,7 +1724,7 @@
       "重量：101.4 g",
       "隨附配件：無線滑鼠、Logi Bolt USB接收器、1顆AA電池、使用者文件"
     ],
-    "description": "990元標準尺寸靜音辦公款，包含Bolt接收器、五鍵與SmartWheel。適合主要固定一台電腦、希望側鍵方便且不吵的使用者；雙模不是多台快速切換，若常換工作與私人電腦要考慮M750或M720。",
+    "description": "標準尺寸靜音滑鼠，附 Bolt 接收器，搭配五鍵與 SmartWheel 滾輪。適合主要使用一台電腦、需要側鍵的辦公使用者。常在多台電腦間切換時，可比較 M750 或 M720。",
     "pros": [
       "SmartWheel兼顧逐行與快速捲動，五鍵可在Options+自訂",
       "Bolt接收器與AA電池隨附",
@@ -2284,11 +2283,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 2490,
-      "converted": 2490,
+      "amount": 2990,
+      "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同MX Vertical／SKU 910-005450（既有單一版本）主商品區公開NT$2,490與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-005450 單件 NT$2,990，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
     },
     "installation": {
       "status": "not_stated",
@@ -2414,11 +2413,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 1990,
-      "converted": 1990,
+      "amount": 2490,
+      "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "羅技台灣旗艦店 910-006483 單件 NT$1,990，未扣個人優惠、點數與信用卡回饋。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-006483 單件 NT$2,490，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
     },
     "installation": {
       "status": "not_stated",
@@ -2515,16 +2514,16 @@
       "amount": 629,
       "converted": 629,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同M240／SKU 910-007126（珍珠白）主商品區公開NT$629與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "良興 M240 珍珠白 910-007126 單件 NT$629，頁面列 1 年有限硬體保固，未扣入會優惠。"
     },
     "installation": {
       "status": "not_stated",
       "note": "不涉及到府施工；自行裝入電池並透過藍牙配對。"
     },
     "image": "https://store.logitech.tw/cdn/shop/products/m240-432654.jpg?v=1729181288&width=1220",
-    "buyUrl": "https://store.logitech.tw/products/m240?variant=40584388280343",
-    "buyLabel": "羅技台灣旗艦店（910-007126）",
+    "buyUrl": "https://www.eclife.com.tw/keyboard/moreinfo_195210.htm",
+    "buyLabel": "良興購物網（910-007126）",
     "specs": [
       "類型：標準型靜音藍牙滑鼠，珍珠白910-007126、不附接收器一般版",
       "握型／慣用手：緊湊左右對稱外形，官方明示可供左右手使用；掌握是否舒適需實際試握",
@@ -2542,7 +2541,7 @@
     "pros": [
       "緊湊左右對稱外形，左右手皆可選用",
       "藍牙配對不需接收器，AA電池最長18個月",
-      "台灣旗艦店可核對白色SKU與一年有限硬體保固"
+      "良興明列珍珠白料號 910-007126 與一年有限硬體保固"
     ],
     "cons": [
       "不附Logi Bolt接收器；需接收器連線者另計預算",
@@ -2731,11 +2730,11 @@
     ],
     "price": {
       "currency": "TWD",
-      "amount": 1490,
-      "converted": 1490,
+      "amount": 1390,
+      "converted": 1390,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同M750／SKU 910-007440（黑）主商品區公開NT$1,490與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-007440 單件 NT$1,390，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
     },
     "installation": {
       "status": "not_stated",
@@ -2923,11 +2922,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 1290,
-      "converted": 1290,
+      "amount": 1490,
+      "converted": 1490,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同ERGO M575S／SKU 910-007033（石墨灰）主商品區公開NT$1,290與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-007033 單件 NT$1,490，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
     },
     "installation": {
       "status": "not_stated",
@@ -3020,11 +3019,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 3590,
-      "converted": 3590,
+      "amount": 3690,
+      "converted": 3690,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同MX Master 4／SKU 910-007567（石墨灰）主商品區公開NT$3,590與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-007567 單件 NT$3,690，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
     },
     "installation": {
       "status": "not_stated",
@@ -3118,8 +3117,9 @@
       "amount": 1990,
       "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 Sony 台灣 MSE-G500/B 黑色無線滑鼠 限時優惠價$1,990。未計入贈品與註冊回饋。"
+      "confidence": "2026-12-28 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Sony 台灣 MSE-G500 黑色僅提供貨到通知，保留先前參考價。",
+      "retained": true
     },
     "installation": {
       "status": "not_stated",
@@ -3287,11 +3287,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 6390,
-      "converted": 6390,
+      "amount": 5990,
+      "converted": 5990,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
-      "note": "2026-12-26 羅技台灣旗艦店 910-007881 現貨 NT$6,390，未扣會員折抵、贈品或點數。"
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "note": "羅技台灣旗艦店 910-007881 單件 NT$5,990，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
     },
     "image": "https://cdn.shopify.com/s/files/1/0568/7787/5223/files/High_Resolution_PNG-PRO_X3_Superstrike_Black_3QTR_L_WH_1500x1500px_1.jpg?v=1789980952",
     "buyUrl": "https://store.logitech.tw/products/pro-x3-superstrike?variant=45533947297815",
@@ -3320,7 +3320,7 @@
       "台灣官店公開價及2年有限硬體保固"
     ],
     "cons": [
-      "6390屬高價，手感需先試",
+      "價格較高，建議先試握並確認按鍵回饋",
       "官方130與135小時文案有差異，實際依設定",
       "已見睡眠／耗電和接收器更新候選，跨站六人門檻未成立"
     ],
@@ -4824,11 +4824,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 1290,
-    "converted": 1290,
+    "amount": 1590,
+    "converted": 1590,
     "basis": "retailer_current",
-    "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
-    "note": "2026-12-26 羅技台灣旗艦店 910-007884 現貨 NT$1,290，未扣會員折抵、贈品或點數。"
+    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+    "note": "羅技台灣旗艦店 910-007884 單件 NT$1,590，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
   },
   "installation": {
     "status": "not_stated",

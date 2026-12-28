@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-27T00:00:00+08:00",
-    "total": 1366,
+    "checkedAt": "2026-12-28T07:41:31.341+08:00",
+    "total": 1372,
     "researchedThisRun": 6,
-    "found": 400,
-    "missing": 966,
+    "found": 401,
+    "missing": 971,
     "byConfidence": {
-      "official": 195,
-      "not_found": 963,
+      "official": 196,
+      "not_found": 968,
       "retailer_explicit": 27,
       "credible_article": 57,
       "high": 92,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究。既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-27 新增 Acerpure AP535-30W、Acerpure AP755-30W、TP-Link Archer NX505、TP-Link Archer GE400、SHARP DW-X6NT-W、HITACHI MRO-DCS3000 的逐型號研究。既有 1360 筆覆核及日期保留，405 筆逐人證據未變動。"
+    "scopeNote": "2026-12-28 新增 Acerpure AD555-10W、D-Link G572、Coway AP-0425C、LG AS201SHU0、LG AS251CBZ0、TP-Link Deco BE25-Outdoor 的逐型號研究。既有 1366 筆覆核及日期保留，405 筆逐人證據未變動。"
   },
   "results": [
     {
@@ -42625,6 +42625,234 @@
       ],
       "query": "\"MRO-DCS3000\" 台灣 上市",
       "checkedAt": "2026-12-27",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "dehumidifier-acerpure-ad555-10w",
+      "category": "dehumidifier",
+      "brand": "Acerpure",
+      "model": "AD555-10W",
+      "name": "DRY AD1 小晴天 8 公升智慧靜音除濕機（霧面白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "Acerpure 台灣商城標為全新上市，未明列 AD555-10W 的首賣日期。2026 指能效分級新制，未當成上市年。",
+      "auditQueries": [
+        "\"AD555-10W\" 台灣 上市 發表 首賣 Acerpure"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://store.acerpure.com.tw/products/acerpure-dry-ad1-ad555",
+          "title": "Acerpure AD555-10W 商品與上市資料",
+          "outcome": "Acerpure 台灣商城標為全新上市，未明列 AD555-10W 的首賣日期。2026 指能效分級新制，未當成上市年。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMBQ16-A900JMLJE",
+          "title": "Acerpure AD555-10W 商品與上市資料",
+          "outcome": "Acerpure 台灣商城標為全新上市，未明列 AD555-10W 的首賣日期。2026 指能效分級新制，未當成上市年。"
+        }
+      ],
+      "query": "\"AD555-10W\" 台灣 上市 發表 首賣 Acerpure",
+      "checkedAt": "2026-12-28",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "wifi-dlink-g572",
+      "category": "wifi",
+      "brand": "D-Link",
+      "model": "G572",
+      "name": "5G NR BE7200 雙頻 Wi-Fi 7 行動網路路由器（單機）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-07-28",
+      "sourceUrl": "https://www.dlink.com/tw/zh/press-centre/press-releases/2026/july/28/dtw_g572-launch",
+      "sourceTitle": "D-Link 台灣推出 G572 5G NR BE7200 Wi-Fi 7 路由器",
+      "evidenceSnippet": "D-Link 在 2026 年 7 月 28 日的台北訊宣布正式推出 G572 5G NR BE7200 Wi-Fi 7 路由器。",
+      "confidence": "official",
+      "sourceKind": "official_brand_announcement",
+      "reason": "台灣原廠 2026 年 7 月 28 日台北訊明列正式推出 G572，未採 2025 年體驗會的展示日期。",
+      "auditQueries": [
+        "\"G572\" 台灣 上市 發表 首賣 D-Link"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.dlink.com/tw/zh/products/g572-5g-nr-be7200-wi-fi-7-router",
+          "title": "D-Link G572 商品與上市資料",
+          "outcome": "台灣原廠 2026 年 7 月 28 日台北訊明列正式推出 G572，未採 2025 年體驗會的展示日期。"
+        },
+        {
+          "url": "https://www.dlink.com/tw/zh/press-centre/press-releases/2026/july/28/dtw_g572-launch",
+          "title": "D-Link G572 商品與上市資料",
+          "outcome": "台灣原廠 2026 年 7 月 28 日台北訊明列正式推出 G572，未採 2025 年體驗會的展示日期。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DRAFIP-A900KA5X2",
+          "title": "D-Link G572 商品與上市資料",
+          "outcome": "台灣原廠 2026 年 7 月 28 日台北訊明列正式推出 G572，未採 2025 年體驗會的展示日期。"
+        },
+        {
+          "url": "https://www.dlink.com/tw/zh/press-centre/press-releases/2026/july/28/dtw_g572-launch",
+          "title": "D-Link 台灣推出 G572 5G NR BE7200 Wi-Fi 7 路由器",
+          "outcome": "D-Link 在 2026 年 7 月 28 日的台北訊宣布正式推出 G572 5G NR BE7200 Wi-Fi 7 路由器。"
+        }
+      ],
+      "query": "\"G572\" 台灣 上市 發表 首賣 D-Link",
+      "checkedAt": "2026-12-28",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-coway-ap-0425c",
+      "category": "purifier",
+      "brand": "Coway",
+      "model": "AP-0425C",
+      "name": "小坪淨桌上型除臭抗敏空氣清淨機（白色）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "台灣總代理頁面及 Coway 小坪淨介紹影片未載明正式開賣日期，未以能效核准日、影片發布日或登錄贈品活動起日代替。",
+      "auditQueries": [
+        "\"AP-0425C\" 台灣 上市 發表 首賣 Coway"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://shop.gewei-tw.com/SalePage/Index/11985177",
+          "title": "Coway AP-0425C 商品與上市資料",
+          "outcome": "台灣總代理頁面及 Coway 小坪淨介紹影片未載明正式開賣日期，未以能效核准日、影片發布日或登錄贈品活動起日代替。"
+        },
+        {
+          "url": "https://ea03.moeaea.gov.tw/e0410/03/product/Approval/upt.aspx?HDA=0&HDB=0&RANK=0&SWHA=0&SWHB=0&Type=59&approvedateA=&approvedateB=&comp=1055&con=0&condiA=0&condiB=0&id=57046&key=&key2=AP0&p0=151493&pprovedateA=&pprovedateB=&refreA=0&refreB=0",
+          "title": "Coway AP-0425C 商品與上市資料",
+          "outcome": "台灣總代理頁面及 Coway 小坪淨介紹影片未載明正式開賣日期，未以能效核准日、影片發布日或登錄贈品活動起日代替。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMAU3E-A900K39EY",
+          "title": "Coway AP-0425C 商品與上市資料",
+          "outcome": "台灣總代理頁面及 Coway 小坪淨介紹影片未載明正式開賣日期，未以能效核准日、影片發布日或登錄贈品活動起日代替。"
+        }
+      ],
+      "query": "\"AP-0425C\" 台灣 上市 發表 首賣 Coway",
+      "checkedAt": "2026-12-28",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-lg-as201shu0",
+      "category": "purifier",
+      "brand": "LG",
+      "model": "AS201SHU0",
+      "name": "PuriCare AeroSpeaker 小蘑菇空氣清淨機（極淨白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "台灣官網與說明書確認極淨白型號，未明列零售開賣日期。未把 AeroSpeaker 系列發表會或募資結束日當作正式上市日。",
+      "auditQueries": [
+        "\"AS201SHU0\" 台灣 上市 發表 首賣 LG"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.lg.com/tw/air-care/air-purifiers/as201shu0/",
+          "title": "LG AS201SHU0 商品與上市資料",
+          "outcome": "台灣官網與說明書確認極淨白型號，未明列零售開賣日期。未把 AeroSpeaker 系列發表會或募資結束日當作正式上市日。"
+        },
+        {
+          "url": "https://gscs-b2c.lge.com/open/downloadFile?fileId=Ny5SWEk5hRJt5VNLxKZIg#page=1",
+          "title": "LG AS201SHU0 商品與上市資料",
+          "outcome": "台灣官網與說明書確認極淨白型號，未明列零售開賣日期。未把 AeroSpeaker 系列發表會或募資結束日當作正式上市日。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMAUBS-A900JVHDR",
+          "title": "LG AS201SHU0 商品與上市資料",
+          "outcome": "台灣官網與說明書確認極淨白型號，未明列零售開賣日期。未把 AeroSpeaker 系列發表會或募資結束日當作正式上市日。"
+        }
+      ],
+      "query": "\"AS201SHU0\" 台灣 上市 發表 首賣 LG",
+      "checkedAt": "2026-12-28",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-lg-as251cbz0",
+      "category": "purifier",
+      "brand": "LG",
+      "model": "AS251CBZ0",
+      "name": "AeroCatTower 喵太座寵物空氣清淨機（奶茶棕）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "LG 台灣官網未列零售開賣日。報導載明 2025 年 10 月 29 日為系列發表會，當時已有募資預購，無法單據此確定台灣正式零售日期。",
+      "auditQueries": [
+        "\"AS251CBZ0\" 台灣 上市 發表 首賣 LG"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.lg.com/tw/air-care/air-purifiers/as251cbz0/",
+          "title": "LG AS251CBZ0 商品與上市資料",
+          "outcome": "LG 台灣官網未列零售開賣日。報導載明 2025 年 10 月 29 日為系列發表會，當時已有募資預購，無法單據此確定台灣正式零售日期。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMAUBS-A900JEPW2",
+          "title": "LG AS251CBZ0 商品與上市資料",
+          "outcome": "LG 台灣官網未列零售開賣日。報導載明 2025 年 10 月 29 日為系列發表會，當時已有募資預購，無法單據此確定台灣正式零售日期。"
+        },
+        {
+          "url": "https://ahui3c.com/142510/lg-aerocattower",
+          "title": "LG PuriCare 在台發表與 AS251CBZ0 規格",
+          "outcome": "2025 年 10 月 29 日為台灣發表會日期，當時已開放預購，無零售開賣日期。"
+        }
+      ],
+      "query": "\"AS251CBZ0\" 台灣 上市 發表 首賣 LG",
+      "checkedAt": "2026-12-28",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "wifi-tplink-deco-be25-outdoor",
+      "category": "wifi",
+      "brand": "TP-Link",
+      "model": "Deco BE25-Outdoor",
+      "name": "BE5000 雙頻 Wi-Fi 7 戶外 Mesh 路由器（單入）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "台灣產品頁未列戶外單入版的正式開賣日期。CES 展示與原廠介紹影片的發布日均未用作上市日。",
+      "auditQueries": [
+        "\"Deco BE25-Outdoor\" 台灣 上市 發表 首賣 TP-Link"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.tp-link.com/tw/home-networking/deco/deco-be25-outdoor/",
+          "title": "TP-Link Deco BE25-Outdoor 商品與上市資料",
+          "outcome": "台灣產品頁未列戶外單入版的正式開賣日期。CES 展示與原廠介紹影片的發布日均未用作上市日。"
+        },
+        {
+          "url": "https://www.tp-link.com/tw/support/replacement-warranty/",
+          "title": "TP-Link Deco BE25-Outdoor 商品與上市資料",
+          "outcome": "台灣產品頁未列戶外單入版的正式開賣日期。CES 展示與原廠介紹影片的發布日均未用作上市日。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DRAN43-A900J0FZ4",
+          "title": "TP-Link Deco BE25-Outdoor 商品與上市資料",
+          "outcome": "台灣產品頁未列戶外單入版的正式開賣日期。CES 展示與原廠介紹影片的發布日均未用作上市日。"
+        }
+      ],
+      "query": "\"Deco BE25-Outdoor\" 台灣 上市 發表 首賣 TP-Link",
+      "checkedAt": "2026-12-28",
       "auditDisposition": "newly_researched"
     }
   ]

@@ -913,8 +913,8 @@
     "retailerRating": {
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
       "value": 4.9,
-      "count": 83,
-      "checkedAt": "2026-12-27"
+      "count": 85,
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -1017,8 +1017,8 @@
     "retailerRating": {
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ07-A900HQ3L5",
       "value": 5,
-      "count": 547,
-      "checkedAt": "2026-12-26"
+      "count": 548,
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -5931,6 +5931,135 @@
     "checkedAt": "2026-12-27",
     "value": 5,
     "count": 82
+  }
+},
+{
+  "id": "dehumidifier-acerpure-ad555-10w",
+  "category": "dehumidifier",
+  "brand": "Acerpure",
+  "model": "AD555-10W",
+  "name": "DRY AD1 小晴天 8 公升智慧靜音除濕機（霧面白）",
+  "rank": 56,
+  "budget": "value",
+  "score": 81,
+  "specs": [
+    "額定除濕量：8 L／日（室溫 27°C、相對濕度 60%）",
+    "水箱 2.8 L，有滿水提醒，可另購排水管",
+    "50% 或 60% 自動控濕，另有高速、靜音及乾衣模式",
+    "風向可調廣角、上擺或下擺，支援 2／4／6 小時定時",
+    "R290 冷媒，2026 年新制一級能效，運轉音量 35–45 dB",
+    "尺寸：寬 29 × 深 24 × 高 52 cm，淨重 12.6 kg"
+  ],
+  "description": "小晴天可以切換除濕與乾衣模式。平時用濕度燈號判斷房間狀況，晾衣時可調整出風角度，把風集中到衣物上。",
+  "pros": [
+    "自動控濕有兩個目標值可選",
+    "可水洗前置濾網，附萬向輪與兒童鎖"
+  ],
+  "cons": [
+    "水箱容量 2.8 公升，潮濕時需要多次倒水",
+    "排水管另購，自動控濕無法逐度設定"
+  ],
+  "bestFor": "想在臥房自動控濕，偶爾需要在室內晾乾少量衣物的人。",
+  "recommendation": "先按使用空間和晾衣量評估每日 8 公升是否足夠。賣場容量欄只列小於 6 公升，原廠規格表明確區分了每日除濕量與水箱容量。",
+  "voltage": "台灣版額定 110V／60Hz、120 W。",
+  "warranty": "Acerpure 台灣官方商城列全機 1 年、壓縮機 3 年。",
+  "tags": [
+    "8 公升",
+    "乾衣",
+    "一級能效",
+    "自動控濕"
+  ],
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行擺放，外接排水需另購管線並安排排水位置，通路未列施工費。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 7990,
+    "converted": 7990,
+    "basis": "retailer_current",
+    "confidence": "2026-12-28 核對 PChome 同編號商品頁、單件價與庫存",
+    "note": "PChome 霧面白主機單件報價，未扣優惠券或抽獎贈品。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ16A900JMLJE/000001_1767927085.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ16-A900JMLJE",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 7990,
+    "currency": "TWD",
+    "converted": 7990,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ16-A900JMLJE",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome DMBQ16-A900JMLJE AD555-10W",
+    "evidenceSnippet": "DMBQ16-A900JMLJE 對應 AD555-10W。96 天公開紀錄中，2026 年 12 月 1 至 14 日為 7,990 元，12 月 15 日調高後次日又回到 7,990 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-28",
+    "note": "採同編號小晴天的歷史價格曲線，涵蓋 2026 年 12 月多次調價。低價日庫存未另確認，未扣個人折價券、刷卡回饋、點數或贈品價值。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-28",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AD555-10W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22AD555-10W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AD555-10W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22AD555-10W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AD555-10W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22AD555-10W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AD555-10W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22AD555-10W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"AD555-10W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22AD555-10W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"AD555-10W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22AD555-10W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"AD555-10W\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22AD555-10W%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"AD555-10W\" (problem OR issue OR defect OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22AD555-10W%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+      }
+    ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ16-A900JMLJE",
+    "checkedAt": "2026-12-28",
+    "value": 5,
+    "count": 3
   }
 }
 ]);

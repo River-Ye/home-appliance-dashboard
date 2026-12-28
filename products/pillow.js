@@ -1394,5 +1394,21 @@
     });
   }
 
+  {
+    const product = products.find(({ id }) => id === "pillow-ikea-kvarnven-side-back");
+    Object.assign(product, {
+      "price": {
+        "currency": "TWD",
+        "amount": 1999,
+        "converted": 1999,
+        "basis": "retailer_current",
+        "confidence": "2026-12-28 核對原刊登供貨條件，金額保留為先前參考價",
+        "note": "IKEA 台灣貨號 105.073.48 線上缺貨，保留先前參考價。",
+        "retained": true
+      },
+      "buyLabel": "IKEA 台灣（側仰睡 105.073.48）"
+    });
+  }
+
   dashboard.registerProducts("pillow", products);
 })();

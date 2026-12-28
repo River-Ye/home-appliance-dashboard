@@ -2197,11 +2197,11 @@
     "name": "La Specialista Arte Evo 半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 25668,
-      "converted": 25668,
-      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "amount": 27900,
+      "converted": 27900,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-27 PChome 同EC9255M公開價NT$25,668，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-27T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "note": "2026-12-28 PChome 同EC9255M公開價NT$27,900，未另扣個人券、點數與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",
