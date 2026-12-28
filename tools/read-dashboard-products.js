@@ -41,9 +41,11 @@ function readDashboardProducts(root = path.resolve(__dirname, ".."), { withTempl
 
   if (withTemplates) {
     runFile(context, path.join(root, "assets/js/utils.js"));
+    runFile(context, path.join(root, "assets/js/filters.js"));
     runFile(context, path.join(root, "assets/js/templates.js"));
   }
   return {
+    typeLabel: dashboard.filters?.typeLabel,
     templates: dashboard.templates,
     categories: dashboard.categories,
     products: dashboard.products,

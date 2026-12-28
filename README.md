@@ -80,6 +80,7 @@
 - `tools/category-guides.js` 是 37 類導讀、選購重點與 FAQ 的人工維護來源；商品事實仍以 `assets/js/config.js` 與 `products/*.js` 為準。
 - 首頁可直接跳至分類指南，查看各類的三項選購重點。停用 JavaScript 仍可閱讀全部 1373 款的品牌、型號、名稱、重點規格、參考價、上市日期與摘要。各分類會標出綜合推薦款與適用對象，前五名詳卡若有已查得的歷史低價，會附上來源連結。
 - 站名、首頁 title、description、H1 與 AI 揭露契約集中在 `tools/geo-config.js`，供首頁檢查、JSON-LD、分類產生器與 `llms.txt` 共用。
+- 首頁列出各分類的台灣報價與可比史低款數。指南按型態列出最低和最高報價對應的型號，至少三款才顯示中位數，四捨五入至元。僅計台灣通路的新台幣報價，排除預購、保留價和建議售價。
 - 首頁初始 HTML 提供各類綜合推薦與型號連結。啟用 JavaScript 後可在工作台直接跳至商品。推薦內容與互動卡片共用商品資料及範本。
 - 分類的 Sitemap `lastmod` 和 JSON-LD `dateModified` 以本批資料日為準。產生器會比對 `catalog_maintenance_latest.json` 的固定 `baselineRef`，只變動全站資料日期或快取版本時沿用該分類原日期。請在含基準 commit 的 Git 工作區產生和驗證。
 - 修改商品、分類、分類指南或首頁 CSS 來源後，先執行 `npm run generate:categories`。`assets/css/app.css`、`categories/<id>/index.html`、`sitemap.xml`、`llms.txt`，以及 `index.html` 內 `geo-structured-data`／`geo-category-links` marker 之間的區塊都是產生結果，不可手動修改。
@@ -87,7 +88,9 @@
 - Pages 同時公開 `release_date_research.json`、`historical_price_research.json`、`dimension_research.json`、`product_issue_research.json`、`product_issue_report_evidence.json`、`product_issue_review_manifest.json` 六份證據檔。
 - Pages 部署成功後才通知 IndexNow；此步驟失敗不會阻擋部署，但仍需檢查 workflow log。GEO 功能不新增追蹤碼，並維持既有禁止未授權追蹤的規則。
 - 每次部署後，`npm run check:deployed-search` 會比對正式站首頁、`index.html`、每個分類、樣式表、程式與商品腳本、Google 擁有權驗證檔、`robots.txt` 和 `sitemap.xml` 的 HTTP 狀態、類型、索引限制與檔案內容。快取更新期間只重試失敗網址，持續異常會讓工作流程失敗，已部署的版本仍在線上。
-- 每次 `main` 部署通過正式站檢查後，`tools/submit-google-sitemap.js` 會透過 Search Console API 提交 [Sitemap](https://appliance.riverye.com/sitemap.xml)，再讀回網址、`lastSubmitted` 與錯誤數。提交失敗、只讀到舊紀錄或 Google 回報錯誤，都會讓工作流程失敗，已上線的網站不受影響。`isPending=true` 代表 Google 已收件、仍在處理。請分別查看 [Sitemap 狀態](https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fappliance.riverye.com%2F)與[網頁索引報表](https://search.google.com/search-console/index?resource_id=sc-domain%3Aappliance.riverye.com)，提交成功不保證收錄或排名。
+- 每次 `main` 部署通過正式站檢查後，`tools/submit-google-sitemap.js` 會透過 Search Console API 提交 [Sitemap](https://appliance.riverye.com/sitemap.xml)，再讀回網址、`lastSubmitted` 與錯誤數。提交失敗、只讀到舊紀錄或 Google 回報錯誤，都會讓工作流程失敗，已上線的網站不受影響。`isPending=true` 代表 Google 已收件、仍在處理。請分別查看 [Sitemap 狀態](https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fappliance.riverye.com%2F)與[同一 HTTPS 資源的網頁索引報表](https://search.google.com/search-console/index?resource_id=https%3A%2F%2Fappliance.riverye.com%2F)。[網域資源報表](https://search.google.com/search-console/index?resource_id=sc-domain%3Aappliance.riverye.com)的所有已知網址可能另含舊分享連結。
+- 提交成功後，Inspect Google index coverage 會逐一讀取 Sitemap 標準網址的 [URL Inspection API](https://developers.google.com/webmaster-tools/v1/urlInspection.index/inspect) 快照。GitHub Actions 摘要列出上次檢索日、檢索權限、擷取結果、索引狀態與標準網址差異。遇到技術問題、未收錄或未能查證的網址會發出警示。這項唯讀檢查不阻擋部署，不要求重新索引，也不將原始 API 回應發布到網站。
+- 遇到「已檢索 - 目前尚未建立索引」時，先比對最後檢索日與上線時間，再到 Search Console 做線上網址測試。頁面可檢索或 Sitemap 已收件都不保證收錄。確認有實質修正後再申請驗證，進行中勿重送。
 - `github-pages` 環境的 `GOOGLE_SITEMAP_PROVIDER` 和 `GOOGLE_SITEMAP_ACCOUNT` 分別指定 Workload Identity Provider 與服務帳戶。專用帳戶透過 HTML 檔驗證[本站 HTTPS 資源](https://search.google.com/search-console/users?resource_id=https%3A%2F%2Fappliance.riverye.com%2F)的擁有權。若提交回傳 HTTP 403，請檢查該資源的權限、根目錄驗證檔與 Search Console API 啟用狀態。Google Cloud 只信任本 repo 的 `main` 分支在 `pages.yml` 內以 `github-pages` 環境執行的推送與手動發布。使用 OIDC 交換短期權杖，無須保存私鑰。
 
 ## 維護檢查

@@ -250,9 +250,10 @@
   }
 
   function topPickMarkup(product) {
-    return `<button class="pick-card" type="button" data-focus-product="${utils.escapeHtml(product.id)}">
+    const target = `./categories/${product.category}/#catalog-product-${product.id.replace(/[^a-zA-Z0-9_-]/g, "-")}`;
+    return `<a class="pick-card" href="${utils.escapeHtml(target)}" data-focus-product="${utils.escapeHtml(product.id)}">
       ${topPickContent(product)}
-    </button>`;
+    </a>`;
   }
 
   function cardMarkup(product) {

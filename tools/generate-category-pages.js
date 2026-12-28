@@ -381,6 +381,52 @@ function catalogProductMarkup(product, index) {
               </li>`;
 }
 
+function hasTaiwanQuote({ channel, price }) {
+  return channel === "tw" && price.currency === "TWD" && price.basis === "retailer_current"
+    && !price.retained && !price.preorder && Number.isFinite(price.amount) && price.amount > 0;
+}
+
+function priceSummary(products) {
+  const groups = new Map();
+  for (const product of products.filter(hasTaiwanQuote)) {
+    const label = product.priceGroup || "";
+    if (!groups.has(label)) groups.set(label, []);
+    groups.get(label).push(product);
+  }
+  return [...groups].map(([label, items]) => {
+    items.sort((a, b) => a.price.amount - b.price.amount);
+    const count = items.length;
+    const middle = Math.floor(count / 2);
+    const median = count < 3 ? null
+      : (items[middle].price.amount + items[Math.floor((count - 1) / 2)].price.amount) / 2;
+    return { label, count, low: items[0], high: items.at(-1), median };
+  });
+}
+
+function priceComparison(category, products) {
+  const groups = priceSummary(products);
+  const count = groups.reduce((sum, group) => sum + group.count, 0);
+  const priceLink = (product, caption) => `<a href="#${escapeHtml(catalogProductAnchor(product.id))}">
+              <span>${caption} <strong>${formatTwd(product.price.amount)}</strong></span>
+              <span translate="no">${escapeHtml(product.brand)} ${escapeHtml(product.model)}</span>
+            </a>`;
+  const rows = groups.map(({ label, count, low, high, median }) => `
+          <li>
+            <div><strong>${escapeHtml(label || category.label)} · ${count} 款</strong>
+              <span>${median === null ? "樣本少於 3 款，未列中位數" : `中位數 ${formatTwd(median)}`}</span>
+            </div>
+            ${priceLink(low, count === 1 ? "報價" : "最低報價")}${count > 1 ? `\n            ${priceLink(high, "最高報價")}` : ""}
+          </li>`).join("");
+  return `<section class="editorial-section editorial-quotes" aria-labelledby="priceHeading">
+        <div class="editorial-section-heading">
+          <div><p class="editorial-kicker">${count} 款台灣通路報價</p><h2 id="priceHeading">${escapeHtml(category.label)}預算怎麼抓？</h2></div>
+          <p>只統計本站查得的新台幣通路價，排除海外、預購、先前參考價及建議售價。各款規格、套組與安裝條件可能不同，點選報價可查看對應型號。</p>
+        </div>
+        ${rows ? `<ul class="editorial-quote-list">${rows}
+        </ul>` : "<p>目前沒有符合條件的通路報價。</p>"}
+      </section>`;
+}
+
 function renderCategoryPage(category, categoryProducts, guide, meta, categories) {
   const rankedProducts = [...categoryProducts]
     .sort((left, right) => left.rank - right.rank || left.id.localeCompare(right.id));
@@ -468,9 +514,10 @@ ${jsonLdStringify(structuredData).split("\n").map((line) => `      ${line}`).joi
           <span>編輯：${EDITORIAL_TEAM}</span>
         </div>
         <nav class="editorial-page-nav" aria-label="本頁導覽">
+          <a href="#priceHeading">預算比較</a>
+          <a href="#buyingGuideHeading">選購重點</a>
           <a href="#shortlistHeading">推薦摘要</a>
           <a href="#catalogHeading">完整型號</a>
-          <a href="#buyingGuideHeading">選購重點</a>
           <a href="#faqHeading">常見問題</a>
           <a href="#methodHeading">查核方法</a>
         </nav>
@@ -478,6 +525,14 @@ ${jsonLdStringify(structuredData).split("\n").map((line) => `      ${line}`).joi
       </div>
     </header>
     <main id="categoryContent" class="editorial-shell">
+      ${priceComparison(category, rankedProducts)}
+      <section class="editorial-section editorial-buying-guide" aria-labelledby="buyingGuideHeading">
+        <div class="editorial-section-heading">
+          <div><p class="editorial-kicker">Decision checklist</p><h2 id="buyingGuideHeading">${escapeHtml(category.label)}選購重點</h2></div>
+        </div>
+        <div class="editorial-criteria">${criteria}
+        </div>
+      </section>
       <section class="editorial-section" aria-labelledby="shortlistHeading">
         <div class="editorial-section-heading">
           <div><p class="editorial-kicker">Quick answer</p><h2 id="shortlistHeading">先看結論：前 5 名推薦摘要</h2></div>
@@ -493,13 +548,6 @@ ${jsonLdStringify(structuredData).split("\n").map((line) => `      ${line}`).joi
         </div>
         <ol class="editorial-catalog-list">${rankedProducts.map(catalogProductMarkup).join("")}
         </ol>
-      </section>
-      <section class="editorial-section editorial-buying-guide" aria-labelledby="buyingGuideHeading">
-        <div class="editorial-section-heading">
-          <div><p class="editorial-kicker">Decision checklist</p><h2 id="buyingGuideHeading">${escapeHtml(category.label)}選購重點</h2></div>
-        </div>
-        <div class="editorial-criteria">${criteria}
-        </div>
       </section>
       <section class="editorial-section editorial-faq" aria-labelledby="faqHeading">
         <div class="editorial-section-heading">
@@ -624,9 +672,11 @@ ${[...groups].map(([group, groupCategories]) => `  <section class="category-guid
     <h3>${escapeHtml(group)}</h3>
     <ul>
 ${groupCategories.map((category) => {
-    const count = products.filter((product) => product.category === category.id).length;
+    const items = products.filter((product) => product.category === category.id);
+    const quotes = items.filter(hasTaiwanQuote);
+    const withHistory = quotes.filter(({ historicalLow }) => historicalLow.status === "found" && historicalLow.currency === "TWD");
     const criteria = CATEGORY_GUIDES[category.id].criteria.map(({ title }) => title).join("、");
-    return `      <li><a href="./categories/${escapeHtml(category.id)}/"><span>${escapeHtml(category.label)} 選購指南</span><small>${count} 款</small></a><p>${escapeHtml(criteria)}</p></li>`;
+    return `      <li><a href="./categories/${escapeHtml(category.id)}/"><span>${escapeHtml(category.label)} 選購指南</span><small>${items.length} 款</small></a><p>${escapeHtml(criteria)}</p><p>台灣報價 ${quotes.length} 款，其中 ${withHistory.length} 款可比史低</p></li>`;
   }).join("\n")}
     </ul>
   </section>`).join("\n")}
@@ -705,7 +755,7 @@ function updateHomepageCatalogCopy(source, categoryCount, productCount) {
 }
 
 function prepareOutputs() {
-  const { categories, products, meta, templates } = readDashboardProducts(root, { withTemplates: true });
+  const { categories, products, meta, templates, typeLabel } = readDashboardProducts(root, { withTemplates: true });
   validateGuides(categories);
   const { baselineRef } = JSON.parse(fs.readFileSync(path.join(root, "catalog_maintenance_latest.json"), "utf8"));
   if (!/^[a-f0-9]{40}$/.test(baselineRef)) throw new Error("Expected a full catalog baseline SHA");
@@ -717,6 +767,7 @@ function prepareOutputs() {
     const categoryProducts = products.filter((product) => product.category === category.id)
       .map((product) => ({
         ...product,
+        priceGroup: product.category === "coffee" ? product.specs[0].replace(/^類型：/, "") : typeLabel(product),
         ratingText: templates.retailerRatingText(product),
         pendingPrice: templates.pendingPriceLabel(product.price),
       }));
@@ -741,9 +792,7 @@ function prepareOutputs() {
   index = replaceGeneratedBlock(index, "<!-- geo-structured-data:start -->", "<!-- geo-structured-data:end -->", structuredDataScript);
   index = replaceGeneratedBlock(index, "<!-- geo-home-h1:start -->", "<!-- geo-home-h1:end -->", renderHomepageH1());
   index = replaceGeneratedBlock(index, "<!-- geo-home-ai-disclosure:start -->", "<!-- geo-home-ai-disclosure:end -->", renderHomepageAiDisclosure());
-  const picks = products.filter((product) => product.topPick).map((product) => (
-    `<a class="pick-card" href="./categories/${escapeHtml(product.category)}/#${catalogProductAnchor(product.id)}">\n  ${templates.topPickContent(product)}\n</a>`
-  )).join("\n");
+  const picks = products.filter((product) => product.topPick).map(templates.topPickMarkup).join("\n");
   index = replaceGeneratedBlock(index, "<!-- geo-top-picks:start -->", "<!-- geo-top-picks:end -->", picks);
   index = replaceGeneratedBlock(index, "<!-- geo-category-links:start -->", "<!-- geo-category-links:end -->", renderHomepageCategoryLinks(categories, products));
   generatedFiles.set(indexPath, index);
@@ -830,6 +879,7 @@ module.exports = {
   collectOutputDrift,
   collectUnexpectedCategoryEntries,
   categoryModifiedDate,
+  priceSummary,
   renderCategoryPage,
   renderHomepageCategoryLinks,
   renderHomepageStylesheet,

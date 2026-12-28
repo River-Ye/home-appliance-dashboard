@@ -3693,7 +3693,7 @@ async function main() {
 
   context.location = new URL("https://example.test/#researchMethod");
   context.history.lastUrl = "";
-  dashboard.urlState.preserveCategoryAcrossAnchorNavigation();
+  dashboard.urlState.applyNavigation();
   assert(
     context.history.lastUrl.endsWith("?category=bidet#researchMethod"),
     "in-page anchor navigation should persist a restored category in the query",
@@ -3709,6 +3709,27 @@ async function main() {
   context.location = new URL("https://example.test/?category=monitor#category=bidet");
   dashboard.urlState.applyFromQuery();
   assert(dashboard.state.category === "monitor", "an explicit category query should take precedence over the guide fragment");
+
+  context.location = new URL("https://appliance.riverye.com/index.html?category=monitor");
+  dashboard.urlState.applyFromQuery();
+  assert(context.history.lastUrl === "https://appliance.riverye.com/#category=monitor", "a standalone legacy category URL should normalize to the homepage fragment");
+  context.location = new URL("https://appliance.riverye.com/index.html?q=LG&category=monitor#researchMethod");
+  dashboard.urlState.applyFromQuery();
+  assert(context.history.lastUrl === "https://appliance.riverye.com/?q=LG&category=monitor#researchMethod", "preserve complex shared filters and anchor when dropping index.html");
+  context.location = new URL("https://appliance.riverye.com/index.html?category=unknown&outside=1");
+  context.history.lastUrl = "";
+  dashboard.urlState.applyFromQuery();
+  assert(!context.history.lastUrl, "do not transform unknown legacy parameters");
+  context.location = new URL("file:///tmp/index.html?category=tv");
+  dashboard.urlState.applyFromQuery();
+  assert(!context.history.lastUrl && dashboard.state.category === "tv", "local files should not be rewritten to the directory");
+  context.location = new URL("https://appliance.riverye.com/");
+  assert(dashboard.urlState.applyNavigation() && dashboard.state.category === "all" && !dashboard.state.search,
+    "back to the homepage should clear the restored filters");
+  context.location = new URL("https://appliance.riverye.com/?q=LG&category=tv#category=bidet");
+  assert(dashboard.urlState.applyNavigation() && dashboard.state.category === "tv" && dashboard.state.search === "LG",
+    "forward should restore the query and give it precedence over a conflicting fragment");
+  assert(!dashboard.urlState.applyNavigation(), "popstate and hashchange must not render identical filters twice");
 
   await assertLoaderSchedulesAllCategoriesTogether();
   await assertLoaderRequiresNewItemsForCategory();

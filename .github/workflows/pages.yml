@@ -164,3 +164,8 @@ jobs:
         env:
           GOOGLE_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
         run: node tools/submit-google-sitemap.js
+
+      - name: Inspect Google index coverage
+        env:
+          GOOGLE_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
+        run: timeout 105s node tools/inspect-google-index.js || echo '::warning::Google index inspection unavailable'

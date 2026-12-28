@@ -201,6 +201,12 @@ async function runProductLoadSchedulingJourney(browser) {
     if (topPickCount !== EXPECTED_CATEGORY_COUNT) {
       throw new Error(`${name}: expected ${EXPECTED_CATEGORY_COUNT} top picks, got ${topPickCount}`);
     }
+    const renderedPicks = await page.locator("#topPicks a.pick-card").evaluateAll((links) =>
+      links.map((link) => [link.dataset.focusProduct, link.getAttribute("href")]));
+    if (renderedPicks.length !== EXPECTED_CATEGORY_COUNT || renderedPicks.some(([id, href]) =>
+      !href.startsWith("./categories/") || !href.endsWith(`/#catalog-product-${id}`))) {
+      throw new Error(`${name}: product initialization must preserve the category guide links`);
+    }
     await page.locator('.ai-disclosure a[href="#categoryGuides"]').click();
     await page.waitForFunction(() => {
       const heading = document.querySelector("#categoryGuideHeading").getBoundingClientRect();
@@ -268,6 +274,17 @@ async function runCoffeeFragmentJourney(browser) {
     if (await page.locator('.product-card[data-product-id^="coffee-"]').count() !== 12) {
       throw new Error(`${name}: coffee fragment must start with the 12-card lazy-loading batch`);
     }
+    await page.goto(`${fileUrl}#category=bidet`);
+    await page.waitForFunction(() => document.querySelector("#categoryInput").value === "免治馬桶");
+    await page.fill("#searchInput", "TOTO");
+    await page.goBack();
+    await waitForVisibleCount(page, EXPECTED_COFFEE_COUNT);
+    if (!page.url().endsWith("#category=coffee") || await page.locator("#categoryInput").inputValue() !== "咖啡機") {
+      throw new Error(`${name}: back navigation must restore the category from the new fragment`);
+    }
+    await page.goForward();
+    await page.waitForFunction(() => document.querySelector("#categoryInput").value === "免治馬桶"
+      && document.querySelector("#searchInput").value === "TOTO");
     assertNoRuntimeIssues(page, name);
   } finally {
     await page.close();

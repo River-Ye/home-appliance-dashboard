@@ -35,7 +35,14 @@
       filters.pauseLazyLoading();
       document.getElementById("categoryGuides").scrollIntoView({ behavior: "instant" });
     }
-    window.addEventListener("hashchange", urlState.preserveCategoryAcrossAnchorNavigation);
+    function restoreFilters() {
+      if (urlState.applyNavigation()) {
+        combobox.syncControls(true);
+        ui.render({ resetProducts: true });
+      }
+    }
+    window.addEventListener("hashchange", restoreFilters);
+    window.addEventListener("popstate", restoreFilters);
 
     document.getElementById("searchInput").addEventListener("input", (event) => {
       state.search = event.target.value;
@@ -66,9 +73,19 @@
       ui.updateMobileDock();
     });
 
-    document.getElementById("topPicks").addEventListener("click", (event) => {
+    const topPicks = document.getElementById("topPicks");
+    // Keep the original Space shortcut when the dashboard upgrades the static links.
+    topPicks.addEventListener("keydown", (event) => {
+      if (event.key !== " " || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const pick = event.target.closest("[data-focus-product]");
       if (!pick) return;
+      event.preventDefault();
+      if (!event.repeat) pick.click();
+    });
+    topPicks.addEventListener("click", (event) => {
+      const pick = event.target.closest("[data-focus-product]");
+      if (!pick || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
       ui.focusProductFromTopPick(pick.dataset.focusProduct);
     });
 

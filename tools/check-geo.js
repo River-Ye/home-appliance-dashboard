@@ -12,6 +12,7 @@ const {
   escapeHtml,
   jsonLdStringify,
   renderCategoryPage,
+  priceSummary,
   categoryModifiedDate,
 } = require("./generate-category-pages");
 const { submitIndexNow } = require("./submit-indexnow");
@@ -244,6 +245,8 @@ function assertGuideAndEscapingContracts(categories, products, meta) {
   for (const category of categories) {
     const guide = CATEGORY_GUIDES[category.id];
     assert(guide?.intro?.trim(), `${category.id} guide intro is missing`);
+    assert(!/(?:本次|本批|收錄|共|比較)\s*\d+\s*(?:款|筆)/.test(guide.intro),
+      `${category.id} guide intro must leave changing catalog totals to the generator`);
     assert(guide.criteria?.length === 3, `${category.id} should have exactly three buying criteria`);
     assert(guide.faqs?.length === 3, `${category.id} should have exactly three FAQs`);
     for (const criterion of guide.criteria) {
@@ -274,6 +277,23 @@ function assertGuideAndEscapingContracts(categories, products, meta) {
   const markup = renderCategoryPage(category, withNote, CATEGORY_GUIDES[category.id], meta, categories);
   assert(markup.split(escapeHtml(note)).length - 1 === 2, "both the shortlist and full model index must expose escaped price notes");
   for (const url of unsafe) assert(!markup.includes(url), "an unsafe historical price source must not be published");
+}
+
+function assertPriceSummary() {
+  const item = (amount, extra = {}) => ({
+    channel: "tw", price: { currency: "TWD", basis: "retailer_current", amount, ...extra },
+  });
+  const excluded = [
+    item(1, { retained: true }), item(2, { preorder: true }), item(3, { basis: "official_suggested" }),
+    item(4, { currency: "USD" }), { ...item(5), channel: "global" }, item(6, { basis: undefined }),
+  ];
+  assert(priceSummary(excluded).length === 0, "do not present a range without confirmed Taiwan prices");
+  const samples = [item(1200), item(400), item(800), item(1001), ...excluded,
+    { ...item(700), priceGroup: "另一類型" }];
+  const [many, one] = priceSummary(samples);
+  assert(many.count === 4 && many.low === samples[1] && many.high === samples[0]
+    && many.median === 900.5, "price summary must use sorted, eligible samples only");
+  assert(one.count === 1 && one.low === one.high && one.median === null, "one offer is not a price distribution");
 }
 
 function assertGeoConfigContract(categories, products) {
@@ -361,6 +381,15 @@ function assertCategoryPageContracts(categories, products, meta) {
       .sort((left, right) => left.rank - right.rank || left.id.localeCompare(right.id));
     const topFive = categoryProducts.slice(0, 5);
     const pick = categoryProducts.find((product) => product.topPick);
+    const samples = categoryProducts.filter(({ price, channel }) => channel === "tw" && price.currency === "TWD"
+      && price.basis === "retailer_current" && !price.retained && !price.preorder);
+    const summary = markup.match(/<section [^>]*aria-labelledby="priceHeading"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+    assert(summary && visibleText(summary).includes(`${samples.length} 款台灣通路報價`), `${file} Taiwan price sample count mismatch`);
+    const links = elements(summary, "a").map((tag) => attributeValueOf(tag, "href"));
+    assert(!samples.length || links.length > 0, `${file} must link the sample models`);
+    for (const link of links) {
+      assert(samples.some((p) => link === `#catalog-product-${p.id}`), `${file} price links must target eligible models`);
+    }
     const pickLinks = [...markup.matchAll(/<a class="editorial-pick-link"[^>]*>([\s\S]*?)<\/a>/g)];
     assert(pick && pickLinks.length === 1, `${file} should link one catalog recommendation`);
     const pickAnchor = `catalog-product-${pick.id.replace(/[^a-zA-Z0-9_-]/g, "-")}`;
@@ -394,7 +423,7 @@ function assertCategoryPageContracts(categories, products, meta) {
     assert(/研究方法|查核方法/.test(text), `${file} research method is missing`);
     assert((text.match(/[？?]/g) || []).length >= 2, `${file} should contain at least two non-empty FAQ questions`);
     assert(new RegExp(`${categoryProducts.length}\\s*筆`).test(text), `${file} should show ${categoryProducts.length} products in the category`);
-    for (const anchor of ["#shortlistHeading", "#catalogHeading", "#buyingGuideHeading", "#faqHeading", "#methodHeading"]) {
+    for (const anchor of ["#priceHeading", "#shortlistHeading", "#catalogHeading", "#buyingGuideHeading", "#faqHeading", "#methodHeading"]) {
       assert(hrefs.includes(anchor), `${file} page navigation is missing ${anchor}`);
     }
     assert(hrefs.includes(REPO_URL), `${file} hero/footer should link to the GitHub source`);
@@ -631,6 +660,11 @@ function assertHomepageGeoContract(categories, products) {
     const expected = `${siteUrl}categories/${category.id}/`;
     assert(hrefs.some((href) => new URL(href, siteUrl).href === expected), `index is missing a crawlable link to ${expected}`);
     const entry = markup.split(`href="./categories/${category.id}/"`)[1]?.split("</li>")[0];
+    const quotes = products.filter((p) => p.category === category.id && p.channel === "tw"
+      && p.price.currency === "TWD" && p.price.basis === "retailer_current" && !p.price.preorder && !p.price.retained);
+    const lows = quotes.filter((p) => p.historicalLow.status === "found" && p.historicalLow.currency === "TWD");
+    assert(entry?.includes(`台灣報價 ${quotes.length} 款，其中 ${lows.length} 款可比史低`),
+      `homepage should report Taiwan quote and price history coverage for ${category.id}`);
     assert(CATEGORY_GUIDES[category.id].criteria.every(({ title }) => entry?.includes(escapeHtml(title))),
       `index is missing the selection criteria for ${category.id}`);
   }
@@ -706,18 +740,45 @@ function assertCategoryDates() {
 
 async function assertLiveChecks() {
   const headers = { "Content-Type": "text/html; charset=utf-8" };
-  await assertPublished(siteUrl, new Response("新版", { headers }), "新版");
-  await assertPublished(`${siteUrl}index.html`, new Response("新版", { headers }), "新版");
+  const page = (url) => `<head><link rel="canonical" href="${url}"><meta name="robots" content="index, follow"></head>`;
+  const home = page(siteUrl);
+  const category = `${siteUrl}categories/tv/`;
+  const alias = `${siteUrl}index.html`;
+  await assertPublished(siteUrl, new Response(home, { headers }), home);
+  await assertPublished(alias, new Response(home, { headers }), home);
+  await assertPublished(alias, new Response(null, { status: 301, headers: { Location: "/" } }), home);
+  await rejects(assertPublished(alias, new Response(null, { status: 302, headers: { Location: category } }), home));
+  await rejects(assertPublished(siteUrl, new Response(null, { status: 301, headers: { Location: alias } }), home));
+  await assertPublished(category, new Response(page(category), { headers: {
+    ...headers, Link: '</app.css>; rel=preload; as=style; title="CSS, default", </categories/tv/>; rel="canonical"',
+    "X-Robots-Tag": "index, follow, max-image-preview:none",
+  } }), page(category));
+  await rejects(assertPublished(category, new Response(home, { headers }), home), /HTML canonical/i);
+  for (const link of [
+    '</>; rel=canonical',
+    '</categories/tv/>; rel="canonical", <https://example.org/a,b>; type="text/html"; REL="alternate CANONICAL"',
+  ]) {
+    await rejects(assertPublished(category, new Response(page(category), {
+      headers: { ...headers, Link: link },
+    }), page(category)), /canonical/i);
+  }
+  // Check restrictive metadata even if it was also present in the uploaded artifact.
+  for (const tag of ['<meta name="robots" content="noindex">', "<META content='none' name='Googlebot'>"]) {
+    const blocked = home.replace("</head>", `${tag}</head>`);
+    await rejects(assertPublished(siteUrl, new Response(blocked, { headers }), blocked), /robots|googlebot/i);
+  }
+  await assertPublished(`${siteUrl}${GOOGLE_VERIFICATION_FILE}`, new Response("proof", { headers }), "proof");
   await assertPublished(`${siteUrl}products/vacuum.js?v=test`,
     new Response("新版", { headers: { "Content-Type": "application/javascript" } }), "新版");
   await assertPublished(`${siteUrl}assets/css/app.css?v=test`,
     new Response("新版", { headers: { "Content-Type": "text/css" } }), "新版");
   for (const response of [
-    new Response("新版", { status: 503, headers }),
-    new Response("新版", { headers: { ...headers, "X-Robots-Tag": "googlebot: noindex" } }),
-    new Response("新版", { headers: { "Content-Type": "text/plain" } }),
+    new Response(home, { status: 503, headers }),
+    new Response(home, { headers: { ...headers, "X-Robots-Tag": "googlebot: noindex" } }),
+    new Response(home, { headers: { ...headers, "X-Robots-Tag": "index, Googlebot: NONE" } }),
+    new Response(home, { headers: { "Content-Type": "text/plain" } }),
     new Response("舊版", { headers }),
-  ]) await rejects(assertPublished(siteUrl, response, "新版"));
+  ]) await rejects(assertPublished(siteUrl, response, home));
 }
 
 function assertIndexNowContract(categories) {
@@ -861,6 +922,7 @@ async function main() {
   assert(categories.length === EXPECTED_CATEGORY_COUNT, `GEO contract expects ${EXPECTED_CATEGORY_COUNT} categories, got ${categories.length}`);
   assert(products.length === EXPECTED_PRODUCT_COUNT, `GEO contract expects ${EXPECTED_PRODUCT_COUNT} products, got ${products.length}`);
 
+  check("price summaries exclude non-comparable offers and split types", assertPriceSummary);
   check("central GEO copy and evidence resource contract is complete", () => assertGeoConfigContract(categories, products));
   check("category guides and serializer escaping are complete", () => assertGuideAndEscapingContracts(categories, products, meta));
   check("category generator detects committed-output drift", () => assertGeneratorDriftContract(categories));

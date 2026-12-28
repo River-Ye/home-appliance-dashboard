@@ -79,6 +79,8 @@
 - Pages 必須公開六份證據 JSON：`release_date_research.json`、`historical_price_research.json`、`dimension_research.json`、`product_issue_research.json`、`product_issue_report_evidence.json`、`product_issue_review_manifest.json`。
 - Pages 成功部署後才執行 IndexNow；通知為 non-blocking，失敗不得讓已完成的 Pages 部署失敗，但維護者仍需檢查 workflow log 並釐清原因。
 - 首頁 `geo-top-picks` 由產生器維護，保留無 JavaScript 的綜合推薦與型號連結。產生器須能讀取本批 `baselineRef`，分類內容未變時沿用原 `lastmod` 與 `dateModified`。每次部署後確認 `npm run check:deployed-search` 通過，Google 收錄情況另查 Search Console。
+- 選購指南內不寫死會變動的款數。台灣預算比較只計本地新台幣通路報價，排除先前參考價、預購及官方建議售價，按可區分的型態分組。首頁載入前後皆保留推薦型號的分類指南連結。
+- 發布後另查 Inspect Google index coverage 的涵蓋數、索引狀態及技術警示，區分上次檢索與本次上線時間。未取得檢查結果須揭露，不能把未查證視為收錄。
 - GEO / AI 搜尋優化不得新增 Google Analytics、Google Ads 轉換或其他追蹤，也不得衍生逐商品薄內容頁。
 
 ## 目前資料規模

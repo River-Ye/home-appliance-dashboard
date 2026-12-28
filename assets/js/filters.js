@@ -269,6 +269,7 @@
   }
 
   dashboard.filters = {
+    typeLabel: (product) => typeOptionsByCategory[product.category]?.find((option) => option.value === product.type)?.label,
     defaultSortCompare,
     releaseDateSortValue,
     sortedProducts,

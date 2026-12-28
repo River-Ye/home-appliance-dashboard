@@ -12,16 +12,60 @@ const contentTypes = {
   ".xml": ["application/xml", "text/xml"],
 };
 
+function attributes(text) {
+  const pairs = text.matchAll(/[\s;]([\w:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s;"'<>]+))/g);
+  return Object.fromEntries(Array.from(pairs, ([, key, double, single, token]) => (
+    [key.toLowerCase(), double ?? single ?? token]
+  )));
+}
+
+function restrictsIndexing(value) {
+  return /\b(noindex|none|nofollow|unavailable_after)\b/i.test(value.replace(/max-image-preview\s*:\s*none\b/gi, ""));
+}
+
+function assertPageIndexability(page, canonical, html, linkHeader) {
+  const isCanonical = (rel) => rel?.toLowerCase().split(/\s+/).includes("canonical");
+  const links = [];
+  for (const [tag, name] of html.matchAll(/<(meta|link)\b[^>]*>/gi)) {
+    const attrs = attributes(tag);
+    if (name.toLowerCase() === "link") {
+      if (isCanonical(attrs.rel)) links.push(attrs.href);
+    } else if (/^(robots|googlebot)$/i.test(attrs.name) && restrictsIndexing(attrs.content || "")) {
+      throw new Error("Restrictive " + attrs.name + " meta tag: " + attrs.content);
+    }
+  }
+  if (links.length !== 1 || links[0] !== canonical) throw new Error("Expected a single HTML canonical: " + canonical);
+
+  // A Link header can contain multiple targets and commas inside URLs or quoted values.
+  for (const [, target, params] of linkHeader.matchAll(/<([^>]*)>((?:[^",]|"(?:\\.|[^"\\])*")*)/g)) {
+    if (isCanonical(attributes(params).rel) && new URL(target, page).href !== canonical) {
+      throw new Error("Conflicting HTTP canonical: " + target);
+    }
+  }
+}
+
 async function assertPublished(url, response, expected) {
+  const page = new URL(url);
+  const alias = page.pathname.endsWith("/index.html");
+  const canonical = new URL("./", page).href;
+  // The directory URL is independently checked and must itself serve the full page.
+  if (alias && [301, 302, 303, 307, 308].includes(response.status)) {
+    const location = response.headers.get("location");
+    if (location && new URL(location, page).href === canonical) return;
+  }
   if (response.status !== 200) throw new Error(`HTTP ${response.status}`);
   if (response.redirected) throw new Error("Unexpected redirect");
   const type = response.headers.get("content-type")?.split(";")[0].trim().toLowerCase();
-  const types = contentTypes[url.endsWith("/") ? ".html" : path.extname(new URL(url).pathname)];
+  const types = contentTypes[page.pathname.endsWith("/") ? ".html" : path.extname(page.pathname)];
   if (!types.includes(type)) throw new Error(`Unexpected Content-Type: ${type}`);
   const robots = response.headers.get("x-robots-tag") || "";
-  if (/\b(noindex|none|nofollow|unavailable_after)\b/i.test(robots)) throw new Error(`X-Robots-Tag: ${robots}`);
-  if (!Buffer.from(await response.arrayBuffer()).equals(Buffer.from(expected))) {
+  if (restrictsIndexing(robots)) throw new Error(`X-Robots-Tag: ${robots}`);
+  const body = Buffer.from(await response.arrayBuffer());
+  if (!body.equals(Buffer.from(expected))) {
     throw new Error("Published content differs from checkout");
+  }
+  if (alias || page.pathname.endsWith("/")) {
+    assertPageIndexability(page, canonical, body.toString(), response.headers.get("link") || "");
   }
 }
 

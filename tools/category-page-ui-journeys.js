@@ -137,6 +137,15 @@ async function assertNoJavaScriptCategoryPage(browser, category, name, viewport)
         throw new Error(`${name}: evidence links have undersized touch targets ${JSON.stringify(undersizedEvidenceLinks.slice(0, 5))}`);
       }
     }
+    // Navigate last so no other control competes with the browser’s fragment scroll.
+    const quote = page.locator(".editorial-quote-list a").first();
+    if (await quote.count()) {
+      const id = await quote.getAttribute("href");
+      await quote.click();
+      if (!page.url().endsWith(id) || !await catalog.locator(id + ":target").isVisible()) {
+        throw new Error(`${name}: the price comparison must link to its full model without JavaScript`);
+      }
+    }
     assertNoRuntimeIssues(runtime, name);
   } finally {
     await context.close();

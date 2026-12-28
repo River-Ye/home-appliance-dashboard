@@ -69,7 +69,26 @@
       && (state.type === "all" || state.type !== requestedType);
     if (categorySource === "bootstrap" || invalidType) {
       syncToQuery();
+    } else {
+      normalizeLegacyUrl(params);
     }
+  }
+
+  function isLegacyPath(url) {
+    return url.origin === "https://appliance.riverye.com" && url.pathname === "/index.html";
+  }
+
+  function normalizeLegacyUrl(params) {
+    const url = new URL(globalThis.location.href);
+    if (!isLegacyPath(url)) return;
+    if ([...params.keys()].some((key) => !Object.values(queryKeys).includes(key))) return;
+    url.pathname = "/";
+    const category = params.get(queryKeys.category);
+    if (!url.hash && params.size === 1 && isValidFilterValue("category", category)) {
+      url.search = "";
+      url.hash = new URLSearchParams({ category }).toString();
+    }
+    globalThis.history.replaceState(null, "", url.href);
   }
 
   function appendIfActive(params, name, defaultValue) {
@@ -93,6 +112,7 @@
     appendIfActive(params, "sort", "rank");
 
     const nextUrl = new URL(globalThis.location.href);
+    if (isLegacyPath(nextUrl)) nextUrl.pathname = "/";
     nextUrl.search = params.toString();
     const hashParams = new URLSearchParams(nextUrl.hash.replace(/^#/, ""));
     if (hashParams.has(queryKeys.category)) {
@@ -104,22 +124,30 @@
     }
   }
 
-  function preserveCategoryAcrossAnchorNavigation() {
-    if (!hasBrowserLocation() || state.category === "all") return;
+  function applyNavigation() {
+    if (!hasBrowserLocation()) return false;
 
     const hashParams = new URLSearchParams((globalThis.location.hash || "").replace(/^#/, ""));
-    if (!globalThis.location.hash || hashParams.has(queryKeys.category)) return;
-
     const queryParams = new URLSearchParams(globalThis.location.search || "");
-    if (queryParams.get(queryKeys.category) === state.category) return;
+    if (globalThis.location.hash && !hashParams.has(queryKeys.category) && !queryParams.has(queryKeys.category)
+      && state.category !== "all") {
+      // A jump to a section replaced the category fragment, so keep it in the query.
+      syncToQuery();
+      return false;
+    }
 
-    syncToQuery();
+    // History can restore a URL without a previous search term, type or category.
+    const previous = { ...state };
+    state.search = "";
+    for (const name of constants.filterControlNames) state[name] = filters.defaultFilterValue(name);
+    applyFromQuery();
+    return Object.keys(queryKeys).some((name) => state[name] !== previous[name]);
   }
 
   dashboard.urlState = {
     queryKeys,
     applyFromQuery,
-    preserveCategoryAcrossAnchorNavigation,
+    applyNavigation,
     syncToQuery,
   };
 })();

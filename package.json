@@ -6,7 +6,7 @@
   "scripts": {
     "check": "npm run check:syntax && npm run check:logic && npm run check:data && npm run check:docs && npm run check:geo && npm run check:ui",
     "check:syntax": "node tools/check-syntax.js",
-    "check:logic": "node tools/check-logic.js",
+    "check:logic": "node tools/check-logic.js && node --test tools/test-google-index.js",
     "check:data": "node tools/verify-data.js",
     "check:docs": "node tools/check-docs.js",
     "check:geo": "node tools/check-geo.js",
