@@ -115,10 +115,36 @@ test("stop on denied credentials, quota or budget exhaustion", async () => {
   assert.match(failed.summary, /unverified 38 · inspection unavailable/);
 });
 
+test("probe once before bounded parallel reads, maintain sitemap order and stop scheduling after quota", async () => {
+  const list = publicUrls(readDashboardProducts().categories);
+  let pending = 0, peak = 0, calls = 0;
+  const result = await inspectGoogleIndex(token, { urls: list, wait, request: async (_url, { body }) => {
+    const i = calls++;
+    peak = Math.max(peak, ++pending);
+    await new Promise((resolve) => setImmediate(resolve));
+    if (i === 0) assert.equal(calls, 1);
+    pending--;
+    if (i === 3) return new Response("", { status: 503 }); // Do not retry after the concurrent 429.
+    return i === 2 ? new Response("", { status: 429 }) : answer({ ...pass, googleCanonical: JSON.parse(body).inspectionUrl });
+  } });
+  assert.equal(peak, 5);
+  assert.equal(calls, 6);
+  assert.match(result.summary, /4\/38 .*quota/);
+  assert.ok(result.markdown.indexOf("/categories/tv/") < result.markdown.indexOf("/categories/circulator/"));
+});
+
+test("report safe failure reasons without disclosing exception text", async () => {
+  for (const [error, label] of [[new DOMException(token, "TimeoutError"), "timeout"], [new Error(token), "network"]]) {
+    const result = await inspectGoogleIndex(token, { urls, wait, request: async () => { throw error; } });
+    assert.ok(result.summary.includes(label));
+    assert.doesNotMatch(JSON.stringify(result), /test-token/);
+  }
+});
+
 test("only the inspection after sitemap submission can fail without blocking deployment", () => {
   const workflow = readFileSync(`${__dirname}/../.github/workflows/pages.yml`, "utf8");
   const submit = "run: node tools/submit-google-sitemap.js";
-  const inspect = "run: timeout 105s node tools/inspect-google-index.js || echo";
+  const inspect = "run: timeout 180s node tools/inspect-google-index.js || echo";
   assert.ok(workflow.indexOf(submit) >= 0 && workflow.indexOf(inspect) > workflow.indexOf(submit));
   const between = workflow.slice(workflow.indexOf(submit), workflow.indexOf(inspect));
   assert.equal(between.split("\n")[0].trim(), submit);
