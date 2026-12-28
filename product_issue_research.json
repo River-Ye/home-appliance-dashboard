@@ -1,18 +1,18 @@
 {
   "summary": {
     "checkedAt": "2026-12-28T01:25:35.819Z",
-    "total": 1373,
+    "total": 1372,
     "commonIssueProducts": 56,
-    "noCommonIssueProducts": 1317,
+    "noCommonIssueProducts": 1316,
     "pendingManualReview": 0,
     "commonIssues": 57,
-    "searchUnavailable": 605,
+    "searchUnavailable": 604,
     "threshold": {
       "minimumDistinctUsers": 6,
       "minimumPlatforms": 2,
       "exactModelOnly": true
     },
-    "sourcePolicy": "本次逐型人工負評研究涵蓋本輪新增商品。既有逐筆研究、原始來源與實際查核日期沿用。",
+    "sourcePolicy": "本輪僅同步停產移除名冊。其餘逐型負評研究與人工覆核沿用原始來源及實際日期。",
     "noIssueWording": "截至查核日，查無達門檻的集中負評／災情",
     "searchLimitations": [
       "2026-08-31 增量批次定向覆核7款既有商品（Flexus Core 100/200/300、U7 Pro、U7 Pro Max、AP22、AW3225QF），另研究Mobius 60候選但因台灣電力證據不足未正式納入。其餘逐型人工負評查核沿用既有日期；AP22及AW3225QF原逐人證據保留，該批次只補修正背景，不表示當時943款皆重新閱讀原始評價。",
@@ -82,7 +82,7 @@
       "2026-12-28 新增 Acerpure AD555-10W、D-Link G572、Coway AP-0425C、LG AS201SHU0、LG AS251CBZ0、TP-Link Deco BE25-Outdoor 的逐型號研究。既有 1366 筆覆核及日期保留，405 筆逐人證據未變動。",
       "2026-12-28 新增 Panasonic F-P50LH 的逐型號研究。既有 1372 筆覆核及日期保留，405 筆逐人證據未變動。"
     ],
-    "researchedThisRun": 1
+    "researchedThisRun": 0
   },
   "results": [
     {
@@ -119997,125 +119997,6 @@
           "platform": "Yahoo Search",
           "query": "(\"Acer VG270U P6\" OR \"Acer VG270U\") (problem OR issue OR defect OR failure OR 災情 OR 故障 OR 負評) (site:mobile01.com OR site:dcard.tw OR site:ptt.cc OR site:reddit.com OR site:snbforums.com OR site:52asus.com)",
           "searchUrl": "https://search.yahoo.com/search?p=(%22Acer%20VG270U%20P6%22%20OR%20%22Acer%20VG270U%22)%20(problem%20OR%20issue%20OR%20defect%20OR%20failure%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)%20(site%3Amobile01.com%20OR%20site%3Adcard.tw%20OR%20site%3Aptt.cc%20OR%20site%3Areddit.com%20OR%20site%3Asnbforums.com%20OR%20site%3A52asus.com)",
-          "result": "search_unavailable",
-          "resultCount": 0,
-          "candidateUrls": [],
-          "candidates": [],
-          "inspectedAt": "2026-08-29T00:00:00+08:00",
-          "error": "fetch failed"
-        }
-      ],
-      "evidence": [],
-      "rejectedCandidates": []
-    },
-    {
-      "id": "monitor-lg-27u631a",
-      "category": "monitor",
-      "brand": "LG",
-      "model": "27U631A-B",
-      "name": "27 型 2K 100Hz USB-C IPS 護眼螢幕",
-      "identity": {
-        "canonicalModel": "27U631A-B",
-        "lookupLabel": "LG 27U631A-B",
-        "aliases": [
-          "LG 27U631A-B",
-          "LG U631A-B"
-        ],
-        "evidenceUrl": "https://24h.pchome.com.tw/prod/DSABRB-A900JTLHW"
-      },
-      "workflowStatus": "completed",
-      "manualReview": {
-        "status": "completed",
-        "decision": "no_common_issue",
-        "reviewedAt": "2026-08-29",
-        "checkedPlatforms": [
-          "Reddit",
-          "Mobile01",
-          "PTT",
-          "Dcard",
-          "YouTube"
-        ],
-        "queries": [
-          {
-            "platform": "Reddit",
-            "query": "site:reddit.com \"LG 27U631A-B\" (problem OR issue OR defect OR failure)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22LG%2027U631A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-            "targetHost": "reddit.com"
-          },
-          {
-            "platform": "Mobile01",
-            "query": "site:mobile01.com \"LG 27U631A-B\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22LG%2027U631A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "mobile01.com"
-          },
-          {
-            "platform": "PTT",
-            "query": "site:ptt.cc \"LG 27U631A-B\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22LG%2027U631A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "ptt.cc"
-          },
-          {
-            "platform": "Dcard",
-            "query": "site:dcard.tw \"LG 27U631A-B\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22LG%2027U631A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "dcard.tw"
-          },
-          {
-            "platform": "YouTube",
-            "query": "\"LG 27U631A-B\" problem issue defect failure broken 災情 故障 異常",
-            "queryUrl": "https://www.youtube.com/results?search_query=%22LG%2027U631A-B%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-            "targetHost": "youtube.com"
-          }
-        ],
-        "candidateDisposition": "27U631A-B：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-        "representativeSources": [],
-        "candidateReviews": [],
-        "reviewerNote": "27U631A-B：Yahoo Search 本輪回應失敗，已改以獨立網頁索引重跑 exact-model 查詢；未發現可確認的 exact-model 原頁候選，未達同一問題至少 6 人／2 個原始網站門檻（不代表完全沒有負評）。",
-        "attestation": "manual_cross_site_search_reviewed_no_candidate"
-      },
-      "issueResearch": {
-        "status": "no_common_issue",
-        "checkedAt": "2026-08-29",
-        "summary": "截至查核日，查無達門檻的集中負評／災情",
-        "issues": [],
-        "checkedSources": [
-          {
-            "platform": "Reddit",
-            "query": "site:reddit.com \"LG 27U631A-B\" (problem OR issue OR defect OR failure)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22LG%2027U631A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-            "targetHost": "reddit.com"
-          },
-          {
-            "platform": "Mobile01",
-            "query": "site:mobile01.com \"LG 27U631A-B\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22LG%2027U631A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "mobile01.com"
-          },
-          {
-            "platform": "PTT",
-            "query": "site:ptt.cc \"LG 27U631A-B\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22LG%2027U631A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "ptt.cc"
-          },
-          {
-            "platform": "Dcard",
-            "query": "site:dcard.tw \"LG 27U631A-B\" (災情 OR 問題 OR 故障 OR 負評)",
-            "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22LG%2027U631A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-            "targetHost": "dcard.tw"
-          },
-          {
-            "platform": "YouTube",
-            "query": "\"LG 27U631A-B\" problem issue defect failure broken 災情 故障 異常",
-            "queryUrl": "https://www.youtube.com/results?search_query=%22LG%2027U631A-B%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-            "targetHost": "youtube.com"
-          }
-        ]
-      },
-      "searchChecks": [
-        {
-          "platform": "Yahoo Search",
-          "query": "(\"LG 27U631A-B\" OR \"LG U631A-B\") (problem OR issue OR defect OR failure OR 災情 OR 故障 OR 負評) (site:mobile01.com OR site:dcard.tw OR site:ptt.cc OR site:reddit.com OR site:snbforums.com OR site:52asus.com)",
-          "searchUrl": "https://search.yahoo.com/search?p=(%22LG%2027U631A-B%22%20OR%20%22LG%20U631A-B%22)%20(problem%20OR%20issue%20OR%20defect%20OR%20failure%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)%20(site%3Amobile01.com%20OR%20site%3Adcard.tw%20OR%20site%3Aptt.cc%20OR%20site%3Areddit.com%20OR%20site%3Asnbforums.com%20OR%20site%3A52asus.com)",
           "result": "search_unavailable",
           "resultCount": 0,
           "candidateUrls": [],

@@ -1,12 +1,12 @@
 {
   "summary": {
     "checkedAt": "2026-12-28T01:25:35.819Z",
-    "total": 1373,
-    "researchedThisRun": 1,
-    "found": 401,
+    "total": 1372,
+    "researchedThisRun": 0,
+    "found": 400,
     "missing": 972,
     "byConfidence": {
-      "official": 196,
+      "official": 195,
       "not_found": 969,
       "retailer_explicit": 27,
       "credible_article": 57,
@@ -14,8 +14,8 @@
       "medium": 29,
       "unknown": 3
     },
-    "sourcePolicy": "本輪僅新增商品完成獨立上市日研究。既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-28 新增 Panasonic F-P50LH 的逐型號研究。既有 1372 筆覆核及日期保留，405 筆逐人證據未變動。"
+    "sourcePolicy": "本輪僅同步停產移除名冊。其餘上市日期及原始證據沿用各筆查核日期。",
+    "scopeNote": "移除 LG 27U631A-B，其餘 1372 筆維持原查核結果。"
   },
   "results": [
     {
@@ -26209,28 +26209,6 @@
       "reason": "Re-searched the exact model with two independent launch/date query forms and reviewed plausible official, retailer and media candidates. No admissible exact-model launch or release statement was found; listing, support, manual, firmware, certification, promotion and preorder dates were excluded.",
       "checkedAt": "2026-08-28",
       "auditDisposition": "confirmed_not_found"
-    },
-    {
-      "id": "monitor-lg-27u631a",
-      "category": "monitor",
-      "brand": "LG",
-      "model": "27U631A-B",
-      "name": "27 型 2K 100Hz USB-C IPS 護眼螢幕",
-      "previousReleaseDate": "找不到",
-      "releaseDate": "2025-02",
-      "sourceUrl": "https://www.lg.com/jp/about-lg/press-and-media/20250130-ips-wqhd-monitor-u631a/",
-      "sourceTitle": "LG、WQHD対応モニター U631A シリーズを発売",
-      "evidenceSnippet": "LG Japan's official release says the exact 27U631A series would go on sale in February 2025.",
-      "confidence": "official",
-      "sourceKind": "official_launch_announcement",
-      "query": "\"LG\" \"27U631A-B\" (上市 OR 發售 OR launch OR release OR available)",
-      "auditQueries": [
-        "\"LG\" \"27U631A-B\" (上市 OR 發售 OR launch OR release OR available)",
-        "\"27U631A-B\" (\"上市日\" OR \"發售日\" OR \"発売日\" OR \"available from\" OR \"release date\")"
-      ],
-      "reason": "LG Japan's official release says the exact 27U631A series would go on sale in February 2025.",
-      "checkedAt": "2026-08-28",
-      "auditDisposition": "new_found"
     },
     {
       "id": "monitor-samsung-g5-s27fg532",

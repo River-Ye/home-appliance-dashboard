@@ -2197,11 +2197,11 @@
     "name": "La Specialista Arte Evo 半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 27900,
-      "converted": 27900,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 25668,
+      "converted": 25668,
+      "confidence": "PChome 2026-12-28 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome 同EC9255M公開價NT$27,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome 官方直營單件網路價 NT$27,900，12 月 28 日至 31 日下單享 92 折，折後 NT$25,668。未另扣點數、個人券或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",
@@ -2224,7 +2224,7 @@
     "pros": [
       "8 段磨豆、40 段份量與三段萃取溫度，保留手動調整空間",
       "熱萃、冷萃與 My LatteArt 蒸汽棒整合在同一台機器",
-      "台灣總代理提供一年保固與到府服務資訊"
+      "台灣總代理提供一年保固及維修聯絡管道"
     ],
     "cons": [
       "一體式磨豆機限制後續獨立升級，並需反覆校正研磨與粉量",
@@ -2287,7 +2287,7 @@
     },
     "score": 86,
     "voltage": "110V／60Hz 台灣公司貨；使用前確認獨立接地插座與迴路負載",
-    "warranty": "台灣總代理公司貨；原廠 1 年保固；官方提供台灣本島到府安裝教學與到府維修聯絡",
+    "warranty": "台灣總代理公司貨，原廠保固 1 年。官方直營賣場註明半自動機不提供到府安裝。",
     "tags": [
       "半自動",
       "旗艦",
@@ -2298,7 +2298,7 @@
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",
       "value": 5,
       "count": 1,
-      "checkedAt": "2026-12-26"
+      "checkedAt": "2026-12-28"
     }
   },
   {

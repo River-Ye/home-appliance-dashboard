@@ -1145,15 +1145,15 @@
     "name": "Purifier Hot+Cool De-NOx 甲醛 NOx 偵測涼暖空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 24900,
-      "converted": 24900,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 Dyson HP12 同規格原購買頁公開價 TWD 24,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。",
+      "amount": 26900,
+      "converted": 26900,
+      "confidence": "2026-12-28 核對東森購物白金款 7584647-1139-0 的價格與供貨",
+      "note": "白金款單機，贈品未折抵。請在同頁選擇白金，鎳金款的庫存另計。",
       "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAU3CA900I7ORK/000001_1782810487.jpg",
-    "buyUrl": "https://shop.dyson.tw/fans-and-heaters/air-purifier-heaters/dyson-purifier-hot-cool-de-nox-purifying-fan-heater-white-gold-546388-01",
-    "buyLabel": "Dyson 官方（交期請確認）",
+    "image": "https://cs-a.ecimg.tw/items/DMAU3C1900IADIU/000001_1788252040.jpg",
+    "buyUrl": "https://www.etmall.com.tw/i/7584647",
+    "buyLabel": "東森購物（白金）",
     "specs": [
       "涼暖二合一",
       "甲醛/NOx 偵測",
@@ -1245,13 +1245,14 @@
       "currency": "TWD",
       "amount": 14900,
       "converted": 14900,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同HP11公開價NT$14,900，未另扣個人券、點數與信用卡回饋。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-28 核對 PChome 預購交期",
+      "note": "PChome 預購報價，預計 2027/01/04 出貨，實際交期依賣場通知。",
+      "basis": "retailer_current",
+      "preorder": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900J2MV6/000001_1767758338.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J2MV6",
-    "buyLabel": "PChome 24h 購物",
+    "buyLabel": "PChome 24h（預購）",
     "specs": [
       "涼暖三合一",
       "空氣清淨",

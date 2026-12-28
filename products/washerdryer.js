@@ -4016,17 +4016,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 64210,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-18",
-      "note": "2026-11-18 查得右開款 PChome 歷史曲線低點 NT$65,228，高於當時樂天含基本安裝的 NT$64,210。比價網站的更低報價缺少同日庫存或安裝條件，未列為史低。"
+      "converted": 64210,
+      "sourceUrl": "https://www.rakuten.com.tw/shop/dianqilife/product/fu0uxriv4/",
+      "sourceTitle": "樂天市場家電生活館｜HITACHI BD-SZ150KJR 曜墨灰右開洗脫烘",
+      "evidenceSnippet": "2026-11-18，樂天市場家電生活館 BD-SZ150KJR 右開整機公開價 NT$64,210，含基本安裝與舊機回收。當日原頁可下單，結構化商品資訊亦標示同價且有庫存。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-28",
+      "note": "限日製 15／8 公斤曜墨灰右開版本，最終運費及額外工程依通路條件。未扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -2,12 +2,12 @@
 
 > 本站內容與網站由 AI 協助研究、整理與製作；依公開規則查核，仍可能有錯漏。
 
-由 AI 協作整理 37 類、1373 款可信新品，提供價格、規格、歷史最低價與負評查核，並公開查核方法與原始碼。
+由 AI 協作整理 37 類、1372 款可信新品，提供價格、規格、歷史最低價與負評查核，並公開查核方法與原始碼。
 
 - Brand: 家電推薦比較工作台
 - Canonical site: https://appliance.riverye.com/
 - Data updated: 2026-12-28
-- Catalog: 37 categories, 1373 products
+- Catalog: 37 categories, 1372 products
 - Source code: https://github.com/River-Ye/home-appliance-dashboard
 
 ## 查核方法
@@ -61,7 +61,7 @@
 - [2026 網路交換器 推薦與選購指南](https://appliance.riverye.com/categories/network-switch/): 20 筆候選。網路交換器分類固定比較 8 個主要 RJ45 埠的 1G、2.5G 與 10G 機種，額外 SFP+ 或 combo uplink 另行標示。只收台灣公司貨、公開 TWD 售價、金屬外殼與非 PoE 型號；放入密閉弱電箱時，最大功耗、操作溫度、散熱方式與保固比峰值速率更重要。
 - [2026 升降桌 推薦與選購指南](https://appliance.riverye.com/categories/standingdesk/): 28 筆候選。升降桌應依使用者身高、工作姿勢、桌板尺寸與設備重量選擇，不只比較升降速度。桌板厚度會影響螢幕支架與夾具相容性；穩定度、線材管理、馬達供電、組裝方式、零件供應與保固也應一起確認。
 - [2026 電腦椅 推薦與選購指南](https://appliance.riverye.com/categories/chair/): 32 筆候選。選電腦椅時，帶著家裡桌面的高度和桌下淨空去試坐。先調到雙腳有支撐、背部能靠穩，再試著打字、握滑鼠和把椅子推回桌下。
-- [2026 電腦螢幕 推薦與選購指南](https://appliance.riverye.com/categories/monitor/): 80 筆候選。挑電腦螢幕，先把常用的兩個視窗並排，想想要多看幾欄資料、放大文字，還是讓遊戲畫面更流暢。再核對桌深、顯卡與筆電能否輸出目標解析度和更新率。
+- [2026 電腦螢幕 推薦與選購指南](https://appliance.riverye.com/categories/monitor/): 79 筆候選。挑電腦螢幕，先把常用的兩個視窗並排，想想要多看幾欄資料、放大文字，還是讓遊戲畫面更流暢。再核對桌深、顯卡與筆電能否輸出目標解析度和更新率。
 - [2026 螢幕燈 推薦與選購指南](https://appliance.riverye.com/categories/monitor-light/): 20 筆候選。螢幕燈以安裝在桌機螢幕上緣、照亮桌面工作區的掛燈為主，不與一般檯燈、筆電燈或單純氣氛燈混比。先核對夾具厚度、螢幕背面造型、曲面限制與攝影機位置，再比較配光、亮度控制、色溫、供電及售後；未知相容性不能當成通用支援。
 - [2026 懸臂支架 推薦與選購指南](https://appliance.riverye.com/categories/monitorarm/): 27 筆候選。挑懸臂支架，先查螢幕拆掉底座後的重量，再量桌後緣能夾住多少平面。超寬曲面螢幕還要核對機身深度，避免只憑最大支援吋數下單。
 - [2026 滑鼠 推薦與選購指南](https://appliance.riverye.com/categories/mouse/): 47 筆候選。滑鼠先看手型、慣用手、握法與日常工作／遊戲，再比較一般、直立式或軌跡球。尺寸和含電池重量會影響操作感受；感測器、回報率、連線、按鍵與軟體功能則須依同一型號核對，不以外觀或系列名稱推定。

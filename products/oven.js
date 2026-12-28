@@ -949,15 +949,15 @@
     "name": "20L 多功能蒸氣氣炸烤箱",
     "price": {
       "currency": "TWD",
-      "amount": 9999,
-      "converted": 9999,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營同款單機價。不計點數、贈品、個人券及刷卡回饋。",
-      "basis": "retailer_current"
+      "amount": 15800,
+      "converted": 15800,
+      "confidence": "2026-12-28 核對同型號主商品公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "美膳雅台灣官網 CSO-500TW 盒裝新品，未折抵隨附贈品或個人優惠。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900HF91A/000001_1768545220.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11483823",
-    "buyLabel": "Yahoo 自營｜CSO-500TW",
+    "buyUrl": "https://www.cuisinart.com.tw/index/product/productinfo.html?id=127",
+    "buyLabel": "美膳雅台灣官方商店",
     "specs": [
       "20L",
       "尺寸：查不到",
@@ -979,7 +979,7 @@
     "recommendation": "同類推薦：補入水波爐、氣炸微波與多合一款，方便依容量和烹調功能取捨。",
     "score": 83,
     "voltage": "110V 台灣通路",
-    "warranty": "Yahoo 自營此賣場列 2 年保固，範圍依原廠條款，請保留購買證明。",
+    "warranty": "台灣官方商店販售，保固期限與適用範圍請向美膳雅確認。",
     "tags": [
       "Cuisinart",
       "氣炸",
@@ -1036,12 +1036,6 @@
           "targetHost": "youtube.com"
         }
       ]
-    },
-    "retailerRating": {
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11483823",
-      "value": 4.5,
-      "count": 3,
-      "checkedAt": "2026-12-26"
     }
   },
   {

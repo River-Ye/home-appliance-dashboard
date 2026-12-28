@@ -950,13 +950,14 @@
       "currency": "TWD",
       "amount": 10440,
       "converted": 10440,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-28 核對 PChome 預購交期",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同ROYAL MOSSA 150公開價NT$10,440，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome 預購報價，預計 2027/01/04 至 2027/01/06 出貨，實際交期依賣場通知。標價含 12 月 31 日截止的單件 95 折。",
+      "preorder": true
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900HZWA5/000001_1783085629.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HZWA5",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome 24h（預購）",
     "specs": [
       "電動升降",
       "150cm 級桌面",
@@ -1256,13 +1257,14 @@
       "currency": "TWD",
       "amount": 12816,
       "converted": 12816,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 PChome 同LUMI 白色公開價NT$12,816，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
-      "basis": "retailer_current"
+      "confidence": "2026-12-28 查核原刊登，未確認可購",
+      "note": "PChome 24h的白色款庫存為零，保留先前參考價，待補貨後再確認售價及交期。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DQCBEMA900GJUOI/000001_1691116279.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCBEM-A900GJUOI",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome 24h（待補貨）",
     "specs": [
       "電動升降",
       "鋼化玻璃桌面",
@@ -1761,13 +1763,14 @@
       "currency": "TWD",
       "amount": 10990,
       "converted": 10990,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-28 核對 PChome 預購交期",
       "basis": "retailer_current",
-      "note": "PChome 24h E-STAR 140 單件 NT$10,990。140 cm 電動桌，未計登錄贈品。未扣點數、個人券或刷卡回饋。"
+      "note": "PChome 預購報價，預計 2027/01/04 至 2027/01/06 出貨，實際交期依賣場通知。",
+      "preorder": true
     },
     "image": "https://img.pchome.com.tw/cs/items/DCBB6OA900HSVVV/000001_1797306175.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HSVVV",
-    "buyLabel": "PChome 24h 購物",
+    "buyLabel": "PChome 24h（預購）",
     "specs": [
       "140cm",
       "電競桌",

@@ -1,15 +1,15 @@
 {
   "summary": {
     "checkedAt": "2026-12-28T00:00:00.000+08:00",
-    "sourcePolicy": "2026-12-28 以 1372 筆基準清單全量查核公開價格基準（通路現價或明示官方建議售價）、購買連結與可信新品狀態，並複核最終 1373 筆商品圖片、全部 952 筆 found 史低來源、原廠停產訊號與同批次匯率。官方建議售價不自動寫成通路現價或史低；PChome exact-model 現貨頁有正值 Price.Low 時採公開折扣價，否則採 Price.P；Qty 0、福利品、展示機與配件不寫回。其他頁面的結構化價格差異列入人工覆核候選，阻擋、暫時錯誤與單次頁面失效只列稽核，不臆測停產或史低失效。",
-    "total": 1373,
-    "researchedThisRun": 1373,
-    "found": 952,
-    "missing": 421,
+    "sourcePolicy": "2026-12-28 以 1373 筆基準清單全量查核公開價格基準（通路現價或明示官方建議售價）、購買連結與可信新品狀態，並複核最終 1372 筆商品圖片、全部 954 筆 found 史低來源、原廠停產訊號與同批次匯率。官方建議售價不自動寫成通路現價或史低；PChome exact-model 現貨頁有正值 Price.Low 時採公開折扣價，否則採 Price.P；Qty 0、福利品、展示機與配件不寫回。其他頁面的結構化價格差異列入人工覆核候選，阻擋、暫時錯誤與單次頁面失效只列稽核，不臆測停產或史低失效。",
+    "total": 1372,
+    "researchedThisRun": 1372,
+    "found": 954,
+    "missing": 418,
     "byConfidence": {
-      "medium": 708,
-      "high": 244,
-      "not_found": 421
+      "not_found": 418,
+      "medium": 711,
+      "high": 243
     },
     "exchange": {
       "USD_TWD": 33.04747,
@@ -21,22 +21,26 @@
       "HKD_TWD": 4.216183935122187,
       "KRW_TWD": 0.02477685233160742
     },
-    "lastMaintenanceCheckAt": "2026-12-28T01:31:54.210Z",
-    "currentPriceChanged": 9,
-    "currentBuyLinkChanged": 5,
-    "currentPriceDrops": 0,
-    "currentPriceRises": 9,
+    "lastMaintenanceCheckAt": "2026-12-28T09:12:34.866Z",
+    "currentPriceChanged": 5,
+    "currentBuyLinkChanged": 8,
+    "currentPriceDrops": 2,
+    "currentPriceRises": 3,
     "currentPriceFallbacks": 0,
-    "historicalLowUpdated": 7,
+    "historicalLowUpdated": 4,
     "historicalLowInvalidated": 0,
     "catalogEntriesReplaced": 0,
     "catalogReplacementNotes": [],
     "currentImageChanged": 1,
-    "discontinuedRemoved": 0,
-    "newProductsAdded": 1,
-    "discontinuedRemovalNotes": [],
-    "catalogEntriesRemoved": 0,
-    "catalogRemovalNotes": [],
+    "discontinuedRemoved": 1,
+    "newProductsAdded": 0,
+    "discontinuedRemovalNotes": [
+      "monitor-lg-27u631a"
+    ],
+    "catalogEntriesRemoved": 1,
+    "catalogRemovalNotes": [
+      "monitor-lg-27u631a"
+    ],
     "notFoundRecheck": {
       "checkedAt": "2026-09-02T00:00:00.000+08:00",
       "scope": "pr_5_historical_low_candidates",
@@ -63,8 +67,7 @@
         }
       },
       "policy": "2026-09-02 重新覆核 PR #5 的 95 筆史低候選；只接受可現場重現原始頁、完整 exact model／尺寸／容量／件數／系統版本相符，且不高於目前公開價的可信新品價格歷史。95 個 LBJ 原始 sourceUrl 全數連線逾時，BigGo 亦不可用；FindPrice 95 筆皆可搜尋但沒有符合政策的候選；另有 4 筆舊數值高於目前公開價，因此 95 筆全部維持 not_found，未改寫商品或逐筆證據日期。"
-    },
-    "priceFieldUnits": "currentPrice 為換算後的新台幣金額。currentCurrency 為來源幣別，原幣報價見商品 price.amount。historicalLow.amount 為原幣，historicalLow.converted 為新台幣。"
+    }
   },
   "results": [
     {
@@ -6135,10 +6138,10 @@
       "brand": "Whirlpool",
       "model": "WDEE20TW",
       "name": "20L 第六感智能除濕機",
-      "currentPrice": 9405,
+      "currentPrice": 12490,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11750967",
-      "currentBuyLabel": "Yahoo 購物中心（自營）",
+      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900K13ZR",
+      "currentBuyLabel": "PChome 24h",
       "historicalLow": {
         "status": "found",
         "amount": 8271,
@@ -7349,10 +7352,10 @@
       "brand": "Dyson",
       "model": "HP12",
       "name": "Purifier Hot+Cool De-NOx 甲醛 NOx 偵測涼暖空氣清淨機",
-      "currentPrice": 24900,
+      "currentPrice": 26900,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://shop.dyson.tw/fans-and-heaters/air-purifier-heaters/dyson-purifier-hot-cool-de-nox-purifying-fan-heater-white-gold-546388-01",
-      "currentBuyLabel": "Dyson 官方（交期請確認）",
+      "currentBuyUrl": "https://www.etmall.com.tw/i/7584647",
+      "currentBuyLabel": "東森購物（白金）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -7409,7 +7412,7 @@
       "currentPrice": 14900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J2MV6",
-      "currentBuyLabel": "PChome 24h 購物",
+      "currentBuyLabel": "PChome 24h（預購）",
       "historicalLow": {
         "status": "found",
         "amount": 13688,
@@ -7456,7 +7459,7 @@
         "[2026-07-11] 蝦皮商城：exact-model candidate is an auction, marketplace, or non-trusted seller；適用Dyson戴森HP09 TP09 HP10 HP11 TP10 TP11 TP12 HP12甲醛偵測空氣清淨機濾網芯 https://shopee.tw/product/141295/44157635579"
       ],
       "priceBasis": "retailer_current",
-      "priceLabel": "通路現價"
+      "priceLabel": "預購報價"
     },
     {
       "id": "purifier-extra-14-dmau3c-a900htkrg",
@@ -11950,23 +11953,25 @@
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLX9W",
       "currentBuyLabel": "PChome（預購）",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 15280,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-09",
-        "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ LG CordZero A9X-AUTO: 博客來 【限時優惠】LG 樂金 A9X系列 A9X-AUTO CordZero A9 X系列 All-in-One 快清式無線吸塵器-永夜灰 (自動集塵) 馬達保固10年 型號/規格不相符；LBJ LG CordZero A9X-AUTO: Yahoo購物中心 LG 樂金 CordZero A9 X系列 All-in-One 快清式無線吸塵器 永夜灰 A9X-AUTO 型號/規格不相符；LBJ LG CordZero A9X-AUTO: Momo富邦購物 【LG 樂金】CordZero A9X自動集塵無線吸塵器/吸頭收納x除蟎x輕量化(A9X-AUTO 永夜灰) 型號/規格不相符。"
+        "converted": 15280,
+        "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLX9W",
+        "sourceTitle": "PChome｜LG CordZero A9X-AUTO 自動集塵無線吸塵器（永夜灰）",
+        "evidenceSnippet": "2026-11-04，PChome DMAX8K-A900HLX9W 的 A9X-AUTO 永夜灰公開下單折扣價 NT$15,280。當日原頁商品資訊與同貨號 API 皆列此價，庫存 13 件，非預購。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-28",
+        "note": "同一刊登的 Lowcast 96 天最低金額相符。折扣日期以原賣場及當日 API 紀錄為準，走勢圖的每日標價另計。未扣個人券、點數或刷卡回饋。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=DMAX8K-A900HLX9W",
         "https://www.lbj.tw/BJ/Query.aspx?k=LG%20CordZero%20A9X-AUTO",
         "https://www.findprice.com.tw/g/LG%20CordZero%20A9X-AUTO",
-        "https://24h.pchome.com.tw/prod/DMAX8K-A900HLX9W"
+        "https://24h.pchome.com.tw/prod/DMAX8K-A900HLX9W",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/53bab57f577d9293a2a92f053997b5b244eb326b/products/vacuum.js#L106-L124",
+        "https://price.shhwa.cc/product/pchome/DMAX8K-A900HLX9W"
       ],
       "rejectedCandidates": [
         "LBJ LG CordZero A9X-AUTO: 博客來 【限時優惠】LG 樂金 A9X系列 A9X-AUTO CordZero A9 X系列 All-in-One 快清式無線吸塵器-永夜灰 (自動集塵) 馬達保固10年 型號/規格不相符",
@@ -11974,7 +11979,8 @@
         "LBJ LG CordZero A9X-AUTO: Momo富邦購物 【LG 樂金】CordZero A9X自動集塵無線吸塵器/吸頭收納x除蟎x輕量化(A9X-AUTO 永夜灰) 型號/規格不相符",
         "LBJ LG CordZero A9X-AUTO: 誠品線上 【LG 樂金】CordZero A9X自動集塵無線吸塵器/吸頭收納x除蟎x輕量化-永夜灰(A9X-AUTO) 型號/規格不相符",
         "LBJ LG CordZero A9X-AUTO: 誠品線上 【LG 樂金】CordZero A9 X 無線吸塵器｜永夜灰(A9X-AUTO) 型號/規格不相符",
-        "LBJ LG CordZero A9X-AUTO: Yahoo購物中心 【LG樂金】CordZero A9 X 自動集塵無線吸塵器｜永夜灰｜自動集塵(A9X-AUTO) 型號/規格不相符"
+        "LBJ LG CordZero A9X-AUTO: Yahoo購物中心 【LG樂金】CordZero A9 X 自動集塵無線吸塵器｜永夜灰｜自動集塵(A9X-AUTO) 型號/規格不相符",
+        "11 月 12、13 日雖有相同低價，但庫存為零，不採這兩日。排除 A9X-STEAM。"
       ],
       "priceBasis": "retailer_current",
       "priceLabel": "先前參考價"
@@ -23443,7 +23449,7 @@
       "brand": "DeLonghi",
       "model": "EC9255M",
       "name": "La Specialista Arte Evo 半自動義式咖啡機",
-      "currentPrice": 27900,
+      "currentPrice": 25668,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",
       "currentBuyLabel": "PChome 24h（官方直營）",
@@ -24228,10 +24234,10 @@
       "brand": "Cuisinart",
       "model": "CSO-500TW",
       "name": "20L 多功能蒸氣氣炸烤箱",
-      "currentPrice": 9999,
+      "currentPrice": 15800,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11483823",
-      "currentBuyLabel": "Yahoo 自營｜CSO-500TW",
+      "currentBuyUrl": "https://www.cuisinart.com.tw/index/product/productinfo.html?id=127",
+      "currentBuyLabel": "美膳雅台灣官方商店",
       "historicalLow": {
         "status": "found",
         "amount": 8599,
@@ -34265,17 +34271,17 @@
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DRAFLT-A900JW0B0",
       "currentBuyLabel": "PChome 24h 購物",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 3515,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-09",
-        "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ ASUS RT-BE58U V2: Momo富邦購物 (店+)【ASUS 華碩】RT-BE58U V2 BE3600 雙頻 Wi-Fi 7 可擴充式路由器 型號/規格不相符；LBJ ASUS RT-BE58U V2: 蝦皮商城 - 三井3C購物網 【ASUS 華碩】RT-BE58U V2 BE3600 雙頻 Wi-Fi 7 可擴充式路由器 型號/規格不相符；LBJ ASUS RT-BE58U V2: 百利市購物中心 【百利市購物中心】【ASUS 華碩】RT-BE58U V2 BE3600 雙頻 Wi-Fi 7 可擴充式路由器 型號/規格不相符。"
+        "converted": 3515,
+        "sourceUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE58U-V2-BE3600-%E9%9B%99%E9%A0%BB-Wi-Fi-7-%E5%8F%AF%E6%93%B4%E5%85%85%E5%BC%8F%E8%B7%AF%E7%94%B1%E5%99%A8-12005854.html",
+        "sourceTitle": "Yahoo 購物中心自營｜ASUS RT-BE58U V2 雙頻 Wi-Fi 7 路由器",
+        "evidenceSnippet": "2026-11-04 06:58，Yahoo 賣場 12005854 的 RT-BE58U V2 單台由 NT$3,699 特價至 NT$3,515，滿一件享 95 折，當時可加入購物車，活動至當天 08:00。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-28",
+        "note": "價格取自主商品已顯示的活動折後價，僅適用 V2 單機版。未扣個人券、點數或刷卡回饋。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=DRAFLP-A900JKWXK",
@@ -34288,7 +34294,9 @@
         "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0128264835420",
         "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14428946&Area=search&mdiv=403&oid=1_1&cid=index&kw=ASUS+RT-BE58U+V2&ecTagNos=",
         "https://www.momoshop.com.tw/TP/TP0008419/goodsDetail/TP00084190000043",
-        "https://www.momoshop.com.tw/TP/TP0007158/goodsDetail/TP00071580005157"
+        "https://www.momoshop.com.tw/TP/TP0007158/goodsDetail/TP00071580005157",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/53bab57f577d9293a2a92f053997b5b244eb326b/products/wifi.js#L301-L319",
+        "https://price.shhwa.cc/product/pchome/DRAFLT-A900JW0B0"
       ],
       "rejectedCandidates": [
         "LBJ ASUS RT-BE58U V2: Momo富邦購物 (店+)【ASUS 華碩】RT-BE58U V2 BE3600 雙頻 Wi-Fi 7 可擴充式路由器 型號/規格不相符",
@@ -34296,7 +34304,8 @@
         "LBJ ASUS RT-BE58U V2: 百利市購物中心 【百利市購物中心】【ASUS 華碩】RT-BE58U V2 BE3600 雙頻 Wi-Fi 7 可擴充式路由器 型號/規格不相符",
         "LBJ ASUS RT-BE58U V2: 三井3C購物網 【三井3C購物網】【ASUS 華碩】RT-BE58U V2 BE3600 雙頻 Wi-Fi 7 可擴充式路由器 型號/規格不相符",
         "LBJ ASUS RT-BE58U V2: Yahoo購物中心 ASUS 華碩 RT-BE58U V2 BE3600 雙頻 Wi-Fi 7 可擴充式路由器 型號/規格不相符",
-        "LBJ ASUS RT-BE58U V2: 蝦皮商城 - 綠風潮網路商城 ASUS 華碩 RT-BE58U-V2 BE3600 AiMesh 雙頻WiFi 7分享器 綠風潮 型號/規格不相符"
+        "LBJ ASUS RT-BE58U V2: 蝦皮商城 - 綠風潮網路商城 ASUS 華碩 RT-BE58U-V2 BE3600 AiMesh 雙頻WiFi 7分享器 綠風潮 型號/規格不相符",
+        "同款 PChome 98 天低點 NT$3,699 較高，排除非 V2 與多入組。"
       ],
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價"
@@ -37588,7 +37597,7 @@
       "currentPrice": 10440,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HZWA5",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome 24h（預購）",
       "historicalLow": {
         "status": "found",
         "amount": 10440,
@@ -37619,7 +37628,7 @@
         "BigGo COUGAR ROYAL MOSSA 150: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/COUGAR%20ROYAL%20MOSSA%20150/product?p=1"
       ],
       "priceBasis": "retailer_current",
-      "priceLabel": "通路現價"
+      "priceLabel": "預購報價"
     },
     {
       "id": "standingdesk-cougar-e-ares",
@@ -37739,7 +37748,7 @@
       "currentPrice": 12816,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DQCBEM-A900GJUOI",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome 24h（待補貨）",
       "historicalLow": {
         "status": "found",
         "amount": 12816,
@@ -37764,7 +37773,7 @@
         "11/21同SKU NT$13,491缺原日白色版本證據，仍不採；本次另以11/29具白色主商品、公開價、購買動作及交期的原日存證核實同額。"
       ],
       "priceBasis": "retailer_current",
-      "priceLabel": "通路現價"
+      "priceLabel": "先前參考價"
     },
     {
       "id": "standingdesk-apexgaming-lumi",
@@ -37977,7 +37986,7 @@
       "currentPrice": 10990,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HSVVV",
-      "currentBuyLabel": "PChome 24h 購物",
+      "currentBuyLabel": "PChome 24h（預購）",
       "historicalLow": {
         "status": "found",
         "amount": 10440,
@@ -38014,7 +38023,7 @@
         "LBJ COUGAR E-STAR 140: Momo富邦購物 (店+)【COUGAR 美洲獅】E-star 140 電動升降電競桌(自行組裝/螢幕架/耳機架) 型號/規格不相符"
       ],
       "priceBasis": "retailer_current",
-      "priceLabel": "通路現價",
+      "priceLabel": "預購報價",
       "priceChecks": [
         {
           "query": "E-STAR 140 DCBB6O-A900HSVT2",
@@ -39760,59 +39769,6 @@
       ],
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價"
-    },
-    {
-      "id": "monitor-lg-27u631a",
-      "category": "monitor",
-      "brand": "LG",
-      "model": "27U631A-B",
-      "name": "27 型 2K 100Hz USB-C IPS 護眼螢幕",
-      "currentPrice": 3980,
-      "currentCurrency": "TWD",
-      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DSABRB-A900JTLHW",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
-      "historicalLow": {
-        "status": "found",
-        "amount": 3781,
-        "currency": "TWD",
-        "converted": 3781,
-        "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1271031807&cgp=3980",
-        "sourceTitle": "LBJ 比價撿便宜 歷史價格：【LG 樂金】27U631A-B 27型 2K 護眼螢幕 (IPS/100Hz/USB-C/傾斜可調支架)",
-        "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【LG 樂金】27U631A-B 27型 2K 護眼螢幕 (IPS/100Hz/USB-C/傾斜可調支架)」最低價為 NT$3,781，最低點日期 2026-07-09。",
-        "sourceKind": "price_history",
-        "confidence": "high",
-        "checkedAt": "2026-07-09",
-        "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
-      },
-      "checkedSources": [
-        "https://www.lbj.tw/BJ/Query.aspx?k=DSABRB-A900JTLHW",
-        "https://www.lbj.tw/BJ/Query.aspx?k=LG%2027U631A-B",
-        "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1271031807&cgp=3980",
-        "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1284086058&cgp=4290",
-        "https://www.findprice.com.tw/g/LG%2027U631A-B",
-        "https://24h.pchome.com.tw/prod/DSABRB-A900JTLHW",
-        "https://biggo.com.tw/api/v1/spa/search/LG%2027U631A-B/product?p=1",
-        "https://www.lbj.tw/BJ/rd.ashx?ck=DczJDcAwCATAljBmOZ5goP%2BSkvdIk4dk69UZ%2BI6sGCLzXt98kbQG%2BZ05Pcjb7kxZ0MDWOwbvFs6tVm69rBmPSg7UmsCmiYZDVQU50PIuqmUJBt7%2FbAilVpuJVo16fg%3D%3D"
-      ],
-      "rejectedCandidates": [
-        "LBJ LG 27U631A-B: 蝦皮商城 - 蝦皮直營 - 3C家電館 LG 樂金 27U631A-B 電腦螢幕 27吋 100Hz 2K 5ms IPS 護眼螢幕 螢幕 廠商直送 非採用通路或含排除條件",
-        "LBJ LG 27U631A-B: 樂天市場 - 良興EcLife購物網 良興EcLife購物網 LG 27型 護眼螢幕 27U631A-B 非採用通路或含排除條件",
-        "LBJ LG 27U631A-B: 蝦皮商城 - PCHOT 線上電競 | 3C旗艦店 LG 樂金 27U631A-B 電腦螢幕 27吋 100Hz 2K 5ms IPS 護眼螢幕 電競螢幕 液晶螢幕 螢幕 非採用通路或含排除條件",
-        "LBJ LG 27U631A-B: 誠品線上 LG 樂金 27U631A-B 電腦螢幕 27吋 100Hz 2K 5ms IPS 護眼螢幕 電競螢幕 液晶螢幕 螢幕 非採用通路或含排除條件",
-        "LBJ LG 27U631A-B: 良興購物網 【良興購物網】LG 27型 護眼螢幕 27U631A-B 非採用通路或含排除條件",
-        "LBJ LG 27U631A-B: 蝦皮商城 - Q哥 電玩旗艦商城｜Switch2 PS5 遊戲片 Xbox ptcg寶可夢 LG 27U631A-B 護眼螢幕 100Hz 27吋 平面 IPS 商務螢幕 2K 電腦螢幕 顯示器 LGM65 非採用通路或含排除條件",
-        "BigGo DSABRB-A900JTLHW: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DSABRB-A900JTLHW/product?p=1",
-        "BigGo LG 27U631A-B: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/LG%2027U631A-B/product?p=1",
-        "[2026-07-11] 蝦皮商城 - 蝦皮直營 - 3C家電館：LBJ candidate is not a trusted PChome/Yahoo/momo/Costco/official source；LG 樂金 27U631A-B 電腦螢幕 27吋 100Hz 2K 5ms IPS 護眼螢幕 螢幕 廠商直送 https://www.lbj.tw/BJ/rd.ashx?ck=Dcu5AcAwCAPAlYwFfkpA1v4jJddf2nBVl704ei7ZzePWEmwYsCPIOElF0cE6DYRTfeecbCorlFpy%2FEnYUIHrzXuLeh8%3D",
-        "[2026-07-11] 樂天市場 - 良興EcLife購物網：LBJ candidate is not a trusted PChome/Yahoo/momo/Costco/official source；良興EcLife購物網 LG 27型 護眼螢幕 27U631A-B https://www.lbj.tw/BJ/rd.ashx?ck=DczHAQMxDAOwlWSbKnlSbf%2BRLhgAPILNyjMaO1idZrqayFJ9966lyRtjeCNn3qFbWSVTYQq2Sv%2FugpvQcS8XqQU82s%2BTjo7rFwVrCdbKCFX%2FGcmLDw%3D%3D",
-        "[2026-07-11] 蝦皮商城 - PCHOT 線上電競 | 3C旗艦店：LBJ candidate is not a trusted PChome/Yahoo/momo/Costco/official source；LG 樂金 27U631A-B 電腦螢幕 27吋 100Hz 2K 5ms IPS 護眼螢幕 電競螢幕 液晶螢幕 螢幕 https://www.lbj.tw/BJ/rd.ashx?ck=BcHJAQNBCAOwliCGCTwxR%2F8lrVQqdmzqetzanWaFad9BRYG%2F%2B4xHzTnHMMaYHGmNn0wnnl%2FSng0eAanHiiXotVaN%2FQA%3D",
-        "[2026-07-11] 誠品線上：LBJ candidate is not a trusted PChome/Yahoo/momo/Costco/official source；LG 樂金 27U631A-B 電腦螢幕 27吋 100Hz 2K 5ms IPS 護眼螢幕 電競螢幕 液晶螢幕 螢幕 https://www.lbj.tw/BJ/rd.ashx?ck=DcrJAQMxCASwlpiYy0%2FATP8lbfRWQZQ9jbXkKhmKPnvL4DmxiXBzf%2BG8PhQc33QBxTFy2vgmVdRK%2B2d4D7Oboq%2FCetTAjMP7P50lmx8%3D",
-        "[2026-07-11] 良興購物網：LBJ candidate is not a trusted PChome/Yahoo/momo/Costco/official source；【良興購物網】LG 27型 護眼螢幕 27U631A-B https://www.lbj.tw/BJ/rd.ashx?ck=Dcq5AcAwCASwlY7PQIkN7D9SolpF0L3v0ljs6O4lcWvSw94McoCXA8WwrCMx7UovTLkmDMly6E3%2BM2Pk7Nm2FN636RBXyFh7RSfcDR8%3D",
-        "[2026-07-11] 蝦皮商城 - Q哥 電玩旗艦商城｜Switch2 PS5 遊戲片 Xbox ptcg寶可夢：LBJ candidate is not a trusted PChome/Yahoo/momo/Costco/official source；LG 27U631A-B 護眼螢幕 100Hz 27吋 平面 IPS 商務螢幕 2K 電腦螢幕 顯示器 LGM65 https://www.lbj.tw/BJ/rd.ashx?ck=DcixAQAhCASwlTwBhRKB23%2Bk%2F5RJLOWrhzHnKIlIVxQpWBC5Zt3m2bTXKi2aUoIa7TuIWx59vN7a2CcP6JgxRqH1L%2FsA",
-        "[2026-07-11] Momo富邦購物：authoritative page price or exact variant could not be verified；【LG 樂金】27U631A-B 27型 2K 護眼螢幕 (IPS/100Hz/USB-C/傾斜可調支架) https://www.lbj.tw/BJ/rd.ashx?ck=DczJDcAwCATAljBmOZ5goP%2BSkvdIk4dk69UZ%2BI6sGCLzXt98kbQG%2BZ05Pcjb7kxZ0MDWOwbvFs6tVm69rBmPSg7UmsCmiYZDVQU50PIuqmUJBt7%2FbAilVpuJVo16fg%3D%3D"
-      ],
-      "priceBasis": "retailer_current",
-      "priceLabel": "先前參考價"
     },
     {
       "id": "monitor-samsung-g5-s27fg532",
@@ -42396,24 +42352,24 @@
       "brand": "Samsung",
       "model": "Odyssey G8 G80HF LS27HG806EFXZW",
       "name": "27 吋 5K 180Hz／QHD 360Hz 雙模式電競螢幕",
-      "currentPrice": 17900,
+      "currentPrice": 13900,
       "currentCurrency": "TWD",
       "priceBasis": "retailer_current",
-      "priceLabel": "先前參考價",
+      "priceLabel": "通路現價",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900K2NJE",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome 24h（S27HG806EF）",
       "historicalLow": {
         "status": "found",
-        "amount": 16900,
+        "amount": 13900,
         "currency": "TWD",
-        "converted": 16900,
+        "converted": 13900,
         "sourceUrl": "https://price.shhwa.cc/product/pchome/DSABON-A900K2NJE",
         "sourceTitle": "Lowcast 比價趨勢｜PChome Samsung 三星 S27HG806EF 雙模電競螢幕(27型/5K/180Hz/1ms/HDMI2.1/DP2.1/IPS)",
-        "evidenceSnippet": "2026-12-03 PChome DSABON-A900K2NJE 滿 NT$15,000 折 NT$1,000，單台符合門檻，活動期間原頁折扣價與同貨號 API 均為 NT$16,900，庫存 8 件，可加入購物車。三星台灣明列 S27HG806EF 對應 LS27HG806EFXZW，27 型 5K 180Hz。Lowcast 同日亦記錄此低點。",
+        "evidenceSnippet": "2026-12-28，PChome DSABON-A900K2NJE 的 S27HG806EF 單台 NT$13,900，庫存 8 件。Lowcast 同貨號 103 天最低價由 12 月 3 日的 NT$16,900 降至 NT$13,900。",
         "sourceKind": "price_history",
         "confidence": "medium",
-        "checkedAt": "2026-12-16",
-        "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
+        "checkedAt": "2026-12-28",
+        "note": "三星台灣確認這款 27 吋 5K 180Hz 螢幕的完整型號為 LS27HG806EFXZW，僅計同一新品刊登。未扣個人券、點數或刷卡回饋。"
       },
       "checkedSources": [
         "https://24h.pchome.com.tw/prod/DSABON-A900K2NJE",
@@ -42425,7 +42381,8 @@
       "rejectedCandidates": [
         "Q 哥蝦皮商城 NT$19,400-19,900 為區間價且未能從原頁確認最低選項必為完整新品，不採。",
         "聊聊再折、蝦幣 10% 回饋、登錄贈 Steam 點卡均不折算為史低。",
-        "美國 LS27HG802EFXZA 等區域 SKU 不與台灣 LS27HG806EFXZW 混算。"
+        "美國 LS27HG802EFXZA 等區域 SKU 不與台灣 LS27HG806EFXZW 混算。",
+        "另一同名刊登有獨立價格紀錄，未併入這個貨號的走勢。"
       ]
     },
     {
@@ -63139,17 +63096,17 @@
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLN2",
       "currentBuyLabel": "PChome 24h購物",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 64210,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-11-18",
-        "note": "2026-11-18 查得右開款 PChome 歷史曲線低點 NT$65,228，高於當時樂天含基本安裝的 NT$64,210。比價網站的更低報價缺少同日庫存或安裝條件，未列為史低。"
+        "converted": 64210,
+        "sourceUrl": "https://www.rakuten.com.tw/shop/dianqilife/product/fu0uxriv4/",
+        "sourceTitle": "樂天市場家電生活館｜HITACHI BD-SZ150KJR 曜墨灰右開洗脫烘",
+        "evidenceSnippet": "2026-11-18，樂天市場家電生活館 BD-SZ150KJR 右開整機公開價 NT$64,210，含基本安裝與舊機回收。當日原頁可下單，結構化商品資訊亦標示同價且有庫存。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-28",
+        "note": "限日製 15／8 公斤曜墨灰右開版本，最終運費及額外工程依通路條件。未扣個人券、點數或刷卡回饋。"
       },
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
@@ -63159,11 +63116,13 @@
         "https://feebee.com.tw/s/bdsz150kjr/",
         "https://www.rakuten.com.tw/shop/dianqilife/product/fu0uxriv4/",
         "https://www.buy123.com.tw/site/sku/100010415/",
-        "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLN2"
+        "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLN2",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/3cd47dd4e7c898c1df5956a4e50ac0b10a339550/products/washerdryer.js#L3844-L3862"
       ],
       "rejectedCandidates": [
         "PChome 曲線低點高於 2026-11-18 查得的樂天價格，且當時庫存未獨立證實。",
-        "飛比和比價撿便宜列出較低數字，但缺乏同日可購、配送安裝或可信新品刊登等條件。"
+        "飛比和比價撿便宜列出較低數字，但缺乏同日可購、配送安裝或可信新品刊登等條件。",
+        "同款 PChome 98 天最低 NT$65,228 較高。未採左開款與無法確認庫存或安裝條件的比價資訊。"
       ],
       "priceChecks": [
         {
@@ -63188,7 +63147,7 @@
           "query": "BD-SZ150KJR 樂天現價",
           "url": "https://www.rakuten.com.tw/shop/dianqilife/product/fu0uxriv4/",
           "purpose": "原始通路同門向現價",
-          "outcome": "2026-11-18 公開 NT$64,210、可購且含基本安裝，現價不外推舊日史低。"
+          "outcome": "採用：exact-model 公開新品促銷價 TWD 64,210，於 2026-12-28 覆核。"
         },
         {
           "query": "BD-SZ150KJR 生活市集",
@@ -63202,6 +63161,13 @@
           "url": "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLN2",
           "checkedAt": "2026-12-24",
           "outcome": "2026-12-24 同款右開含基本安裝 NT$65,228，有庫存，僅作通路現價。"
+        },
+        {
+          "kind": "retailer_page",
+          "query": "BD-SZ150KJR",
+          "url": "https://www.rakuten.com.tw/shop/dianqilife/product/fu0uxriv4/",
+          "checkedAt": "2026-12-28",
+          "outcome": "覆核：先前採用來源已由較低的 exact-model 新品價 TWD 64,210 取代。"
         }
       ]
     },

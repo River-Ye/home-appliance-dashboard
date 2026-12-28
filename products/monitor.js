@@ -202,108 +202,6 @@
     }
   },
   {
-    "id": "monitor-lg-27u631a",
-    "category": "monitor",
-    "rank": 3,
-    "budget": "value",
-    "channel": "tw",
-    "brand": "LG",
-    "model": "27U631A-B",
-    "name": "27 型 2K 100Hz USB-C IPS 護眼螢幕",
-    "price": {
-      "currency": "TWD",
-      "amount": 3980,
-      "converted": 3980,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
-    },
-    "image": "https://cs-a.ecimg.tw/items/DSABRBA900JTLHW/000001_1773730777.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABRB-A900JTLHW",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "specs": [
-      "27 吋",
-      "2K/QHD",
-      "100Hz",
-      "IPS",
-      "USB-C",
-      "重量：含底座 4.4 kg，不含底座未標示"
-    ],
-    "description": "LG 27U631A-B 是偏工作與日常的 2K 螢幕，USB-C 與 100Hz 讓筆電使用更順。",
-    "pros": [
-      "價格低",
-      "USB-C 方便筆電",
-      "LG 面板口碑佳"
-    ],
-    "cons": [
-      "遊戲刷新率不如 144/180Hz",
-      "支架功能偏基本"
-    ],
-    "bestFor": "筆電外接、文書、程式與一般娛樂。",
-    "recommendation": "文書 CP 推薦：如果不主打競技遊戲，這台 2K USB-C 很划算。",
-    "score": 88,
-    "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
-    "tags": [
-      "2K",
-      "USB-C",
-      "文書"
-    ],
-    "releaseDate": "2025-02",
-    "historicalLow": {
-      "status": "found",
-      "amount": 3781,
-      "currency": "TWD",
-      "converted": 3781,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1271031807&cgp=3980",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【LG 樂金】27U631A-B 27型 2K 護眼螢幕 (IPS/100Hz/USB-C/傾斜可調支架)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【LG 樂金】27U631A-B 27型 2K 護眼螢幕 (IPS/100Hz/USB-C/傾斜可調支架)」最低價為 NT$3,781，最低點日期 2026-07-09。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
-    },
-    "issueResearch": {
-      "status": "no_common_issue",
-      "checkedAt": "2026-08-29",
-      "summary": "截至查核日，查無達門檻的集中負評／災情",
-      "issues": [],
-      "checkedSources": [
-        {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"LG 27U631A-B\" (problem OR issue OR defect OR failure)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Areddit.com%20%22LG%2027U631A-B%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)",
-          "targetHost": "reddit.com"
-        },
-        {
-          "platform": "Mobile01",
-          "query": "site:mobile01.com \"LG 27U631A-B\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Amobile01.com%20%22LG%2027U631A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "mobile01.com"
-        },
-        {
-          "platform": "PTT",
-          "query": "site:ptt.cc \"LG 27U631A-B\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Aptt.cc%20%22LG%2027U631A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "ptt.cc"
-        },
-        {
-          "platform": "Dcard",
-          "query": "site:dcard.tw \"LG 27U631A-B\" (災情 OR 問題 OR 故障 OR 負評)",
-          "queryUrl": "https://www.bing.com/search?format=rss&q=site%3Adcard.tw%20%22LG%2027U631A-B%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
-          "targetHost": "dcard.tw"
-        },
-        {
-          "platform": "YouTube",
-          "query": "\"LG 27U631A-B\" problem issue defect failure broken 災情 故障 異常",
-          "queryUrl": "https://www.youtube.com/results?search_query=%22LG%2027U631A-B%22%20problem%20issue%20defect%20failure%20broken%20%E7%81%BD%E6%83%85%20%E6%95%85%E9%9A%9C%20%E7%95%B0%E5%B8%B8",
-          "targetHost": "youtube.com"
-        }
-      ]
-    }
-  },
-  {
     "id": "monitor-samsung-g5-s27fg532",
     "category": "monitor",
     "rank": 5,
@@ -6026,16 +5924,15 @@
     "name": "27 吋 5K 180Hz／QHD 360Hz 雙模式電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 17900,
-      "converted": 17900,
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "amount": 13900,
+      "converted": 13900,
+      "confidence": "2026-12-28 核對同型號主商品公開價與供貨條件",
       "basis": "retailer_current",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：PChome 同款單機公開售價，未另扣個人折價券、點數與信用卡回饋。",
-      "retained": true
+      "note": "三星台灣型號 LS27HG806EFXZW，PChome 刊登 S27HG806EF 27 吋 5K 雙模單機。未扣個人券、點數或刷卡回饋。"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/ls27hg806efxzw/gallery/tw-odyssey-g8-g80hf-ls27hg806efxzw-551950593?$1164_776_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900K2NJE",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome 24h（S27HG806EF）",
     "installation": {
       "status": "not_stated",
       "note": "通路售價為螢幕與原廠底座；桌面組裝、VESA 壁掛或懸臂支架施工未列入售價。"
@@ -6074,16 +5971,16 @@
     "releaseDate": "2026-05",
     "historicalLow": {
       "status": "found",
-      "amount": 16900,
+      "amount": 13900,
       "currency": "TWD",
-      "converted": 16900,
+      "converted": 13900,
       "sourceUrl": "https://price.shhwa.cc/product/pchome/DSABON-A900K2NJE",
       "sourceTitle": "Lowcast 比價趨勢｜PChome Samsung 三星 S27HG806EF 雙模電競螢幕(27型/5K/180Hz/1ms/HDMI2.1/DP2.1/IPS)",
-      "evidenceSnippet": "2026-12-03 PChome DSABON-A900K2NJE 滿 NT$15,000 折 NT$1,000，單台符合門檻，活動期間原頁折扣價與同貨號 API 均為 NT$16,900，庫存 8 件，可加入購物車。三星台灣明列 S27HG806EF 對應 LS27HG806EFXZW，27 型 5K 180Hz。Lowcast 同日亦記錄此低點。",
+      "evidenceSnippet": "2026-12-28，PChome DSABON-A900K2NJE 的 S27HG806EF 單台 NT$13,900，庫存 8 件。Lowcast 同貨號 103 天最低價由 12 月 3 日的 NT$16,900 降至 NT$13,900。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-16",
-      "note": "只計同型號、同規格新品的公開單件價，未扣個人券、點數、刷卡回饋或贈品價值。"
+      "checkedAt": "2026-12-28",
+      "note": "三星台灣確認這款 27 吋 5K 180Hz 螢幕的完整型號為 LS27HG806EFXZW，僅計同一新品刊登。未扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

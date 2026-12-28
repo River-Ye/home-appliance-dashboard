@@ -1326,15 +1326,15 @@
     "name": "20L 第六感智能除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 9405,
-      "converted": 9405,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營，WDEE20TW 單件公開價 NT$9,405。滿 1 件享 95 折，活動至 2027-01-01T06:59:59+08:00。未另扣個人券、點數或信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 12490,
+      "converted": 12490,
+      "confidence": "2026-12-28 核對同型號主商品公開價與供貨條件",
+      "basis": "retailer_current",
+      "note": "PChome WDEE20TW 單機公開價，未折算贈品、個人券與信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900K13ZR/000001_1779265654.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11750967",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900K13ZR",
+    "buyLabel": "PChome 24h",
     "specs": [
       "20 公升",
       "第六感智能",
@@ -1354,7 +1354,7 @@
     "recommendation": "同類推薦：補入不同公升數與清淨除濕款，方便依坪數和耗能取捨。",
     "score": 78,
     "voltage": "110V 台灣通路",
-    "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。",
+    "warranty": "台灣通路列正常使用下全機及主機板保固 1 年、壓縮機 5 年，依原廠條款辦理。",
     "tags": [
       "Whirlpool",
       "20L",
@@ -1411,6 +1411,12 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ3S-A900K13ZR",
+      "value": 5,
+      "count": 1,
+      "checkedAt": "2026-12-28"
     }
   },
   {
