@@ -119,9 +119,9 @@
       "currency": "TWD",
       "amount": 17111,
       "converted": 17111,
-      "confidence": "2026-12-26 預購，保留先前參考價",
+      "confidence": "2026-12-28 核對預購交期，金額保留為先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-26 PChome 預購報價 NT$15,886，預計出貨 2027/01/15。保留先前參考價，交期請向賣場確認。",
+      "note": "2026-12-28 PChome A9X-AUTO 永夜灰預購報價 NT$17,111，預計出貨 2027/01/15。保留先前參考價，交期請向賣場確認。",
       "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLX9W/000001_1744871467.jpg",
@@ -3520,9 +3520,8 @@
       "currency": "TWD",
       "amount": 6612,
       "converted": 6612,
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-15 PChome 同F204公開價NT$6,612，未另扣個人券、點數與信用卡回饋。",
-      "retained": true
+      "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
+      "note": "2026-12-28 PChome 米家無線吸塵器 4 Pro（F204）單件折扣價 NT$6,612，未另扣個人券或回饋。"
     },
     "installation": {
       "status": "excluded",

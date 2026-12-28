@@ -4965,14 +4965,13 @@
       "currency": "TWD",
       "amount": 27900,
       "converted": 27900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
+      "note": "2026-12-28 PChome 台灣公司貨 S40H850TAC（LS40H850TACXZW）單件 NT$27,900，未計贈品、個人券或回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/ls40h850tacxzw/gallery/tw-viewfinity-s8-40s85th-ls40h850tacxzw-552039945?$624_468_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900K0BMC",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome",
     "specs": [
       "40 吋 VA / 1000R / 21:9",
       "WUHD 5120 x 2160 / 144Hz / 4ms GtG",

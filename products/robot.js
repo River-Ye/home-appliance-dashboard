@@ -624,8 +624,8 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-26 預購，保留先前參考價",
-      "note": "2026-12-26 Yahoo 購物中心 預購報價 NT$18,050，預計出貨 2026/12/30。保留先前參考價，交期請向賣場確認。",
+      "confidence": "2026-12-28 核對預購交期，金額保留為先前參考價",
+      "note": "2026-12-28 Yahoo 購物中心 X11 PRO 上下水款預購報價 NT$18,999，預計出貨 2026/12/30。保留先前參考價，交期請向賣場確認。",
       "basis": "retailer_current",
       "retained": true
     },
@@ -3887,10 +3887,9 @@
       "currency": "TWD",
       "amount": 14999,
       "converted": 14999,
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
+      "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
       "basis": "retailer_current",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-22 PChome 同PV32GL公開價NT$14,999，未另扣個人券、點數與信用卡回饋。",
-      "retained": true
+      "note": "2026-12-28 PChome Xiaomi 掃拖機器人 6（PV32GL）單件 NT$14,999，未扣個人券或回饋。"
     },
     "installation": {
       "status": "not_stated",

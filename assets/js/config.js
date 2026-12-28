@@ -7,7 +7,7 @@
     costcoDate: "2026-12-28",
     expectedCategoryCount: 37,
     expectedProductCount: 1372,
-    cacheVersion: "20261228-091010-catalog",
+    cacheVersion: "20261228-095145-catalog",
     exchangeSummary: "USD 1 = TWD 33.047",
   };
 

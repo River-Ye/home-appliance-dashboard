@@ -1691,15 +1691,15 @@
     "name": "65 型 4K 144Hz Mini LED 量子點遊戲 Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 32900,
-      "converted": 32900,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "PChome 新商品編號 DPADRU-A900JZZ0E 原頁明示「65吋 量子點 GoogleTV J65-770｜送壁掛架 含基本桌上安裝」，網路價 32900元，可加入購物車，API 庫存 1。原頁主商品標示贈壁掛架、含基本桌上安裝，壁掛施工費需另確認。",
+      "amount": 27965,
+      "converted": 27965,
+      "confidence": "2026-12-28 核對主商品編號 11967006、單件優惠及配送條件",
+      "note": "2026-12-28 Yahoo 購物中心自營 J65-770 單件 85 折，NT$32,900 折後 NT$27,965，活動至 2026/12/29 06:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DPAD0O1900JL0Z8/000001_1766513999.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPADRU-A900JZZ0E",
-    "buyLabel": "PChome 24h 購物",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/0949399BA2-SP-21971770.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11967006",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "尺寸：不含底座 寬 144.53 x 深 6.62 x 高 84.3 cm；含底座 寬 144.53 x 深 29.92 x 高 89.84 cm",
       "重量：不含底座 19.45 kg；含底座 19.75 kg",
@@ -1709,7 +1709,7 @@
       "內建重低音",
       "手機投影：AirPlay / Chromecast / Miracast"
     ],
-    "description": "BenQ J65-770 是電視類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "BenQ J65-770 是 65 吋 Mini LED 顯示器，支援 4K 144Hz，適合比較遊戲刷新率、內建重低音與到府安裝條件。",
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1722,7 +1722,7 @@
     "recommendation": "同類推薦：可用來橫向比較面板技術、刷新率、系統與套組價格。",
     "score": 78,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "原廠保固 3 年，適用範圍依原廠規範。",
     "tags": [
       "Mini LED",
       "遊戲",
@@ -1782,7 +1782,7 @@
     },
     "installation": {
       "status": "included_basic",
-      "note": "原頁主商品標示贈壁掛架、含基本桌上安裝，壁掛施工費需另確認。"
+      "note": "含基本桌上安裝，約 5 個工作天後由廠商聯絡配送。無電梯搬運可能加價，壁掛架及壁掛施工費請另確認。"
     }
   },
   {
@@ -4602,11 +4602,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 65900,
-    "converted": 65900,
+    "amount": 62605,
+    "converted": 62605,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-28 Yahoo購物中心同75Z770ST公開價NT$65,900，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
+    "note": "2026-12-28 Yahoo 購物中心 75Z770ST 單件 NT$62,605，單件享 95 折，活動至 2026/12/29 06:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4987,11 +4987,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 42990,
-    "converted": 42990,
+    "amount": 40841,
+    "converted": 40841,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-28 Yahoo購物中心同65C7L公開價NT$42,990，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
+    "note": "2026-12-28 Yahoo 購物中心 65C7L 單件 NT$40,841，單件享 95 折，活動至 2026/12/29 06:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",

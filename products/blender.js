@@ -2019,10 +2019,9 @@
       "currency": "TWD",
       "amount": 1899,
       "converted": 1899,
-      "confidence": "2026-12-27 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "PChome 主商品未明列完整型號 MJPBJ01DEMTW，保留先前參考價。請先向通路確認台灣版本。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
+      "note": "2026-12-28 PChome 小米官方旗艦館 MJPBJ01DEMTW 單件 NT$1,899，未扣個人券或回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYFGA900IXDP8/000001_1749698286.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8",

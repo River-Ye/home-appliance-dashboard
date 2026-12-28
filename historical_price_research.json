@@ -1,14 +1,14 @@
 {
   "summary": {
     "checkedAt": "2026-12-28T00:00:00.000+08:00",
-    "sourcePolicy": "2026-12-28 以 1373 筆基準清單全量查核公開價格基準（通路現價或明示官方建議售價）、購買連結與可信新品狀態，並複核最終 1372 筆商品圖片、全部 954 筆 found 史低來源、原廠停產訊號與同批次匯率。官方建議售價不自動寫成通路現價或史低；PChome exact-model 現貨頁有正值 Price.Low 時採公開折扣價，否則採 Price.P；Qty 0、福利品、展示機與配件不寫回。其他頁面的結構化價格差異列入人工覆核候選，阻擋、暫時錯誤與單次頁面失效只列稽核，不臆測停產或史低失效。",
+    "sourcePolicy": "2026-12-28 以 1372 筆基準清單全量查核公開價格基準（通路現價或明示官方建議售價）、購買連結與可信新品狀態，並複核最終 1372 筆商品圖片、全部 962 筆 found 史低來源、原廠停產訊號與同批次匯率。官方建議售價不自動寫成通路現價或史低；PChome exact-model 現貨頁有正值 Price.Low 時採公開折扣價，否則採 Price.P；Qty 0、福利品、展示機與配件不寫回。其他頁面的結構化價格差異列入人工覆核候選，阻擋、暫時錯誤與單次頁面失效只列稽核，不臆測停產或史低失效。",
     "total": 1372,
     "researchedThisRun": 1372,
-    "found": 954,
-    "missing": 418,
+    "found": 962,
+    "missing": 410,
     "byConfidence": {
-      "not_found": 418,
-      "medium": 711,
+      "not_found": 410,
+      "medium": 719,
       "high": 243
     },
     "exchange": {
@@ -21,26 +21,22 @@
       "HKD_TWD": 4.216183935122187,
       "KRW_TWD": 0.02477685233160742
     },
-    "lastMaintenanceCheckAt": "2026-12-28T09:12:34.866Z",
+    "lastMaintenanceCheckAt": "2026-12-28T09:55:22.334Z",
     "currentPriceChanged": 5,
-    "currentBuyLinkChanged": 8,
-    "currentPriceDrops": 2,
-    "currentPriceRises": 3,
+    "currentBuyLinkChanged": 4,
+    "currentPriceDrops": 4,
+    "currentPriceRises": 1,
     "currentPriceFallbacks": 0,
-    "historicalLowUpdated": 4,
+    "historicalLowUpdated": 8,
     "historicalLowInvalidated": 0,
     "catalogEntriesReplaced": 0,
     "catalogReplacementNotes": [],
     "currentImageChanged": 1,
-    "discontinuedRemoved": 1,
+    "discontinuedRemoved": 0,
     "newProductsAdded": 0,
-    "discontinuedRemovalNotes": [
-      "monitor-lg-27u631a"
-    ],
-    "catalogEntriesRemoved": 1,
-    "catalogRemovalNotes": [
-      "monitor-lg-27u631a"
-    ],
+    "discontinuedRemovalNotes": [],
+    "catalogEntriesRemoved": 0,
+    "catalogRemovalNotes": [],
     "notFoundRecheck": {
       "checkedAt": "2026-09-02T00:00:00.000+08:00",
       "scope": "pr_5_historical_low_candidates",
@@ -809,10 +805,10 @@
       "brand": "BenQ",
       "model": "J65-770",
       "name": "65 型 4K 144Hz Mini LED 量子點遊戲 Google TV 顯示器",
-      "currentPrice": 32900,
+      "currentPrice": 27965,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPADRU-A900JZZ0E",
-      "currentBuyLabel": "PChome 24h 購物",
+      "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11967006",
+      "currentBuyLabel": "Yahoo 購物中心（自營）",
       "historicalLow": {
         "status": "found",
         "amount": 27744,
@@ -2679,17 +2675,17 @@
       "currentBuyUrl": "https://www.marshall.com/us/en/product/heston-120",
       "currentBuyLabel": "Marshall US",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 999.99,
         "currency": "USD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-09",
-        "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Marshall Heston 120: Yahoo購物中心 Marshall Heston 120 家庭劇院聲霸 型號/規格不相符；LBJ Marshall Heston 120: Yahoo購物中心 【Marshall】Heston 120 家庭劇院聲霸【台灣公司貨】 型號/規格不相符；LBJ Marshall Heston 120: Yahoo購物中心 【百滋原廠公司貨】 Marshall Heston 120 家庭劇院聲霸 型號/規格不相符。"
+        "converted": 33047,
+        "sourceUrl": "https://www.marshall.com/us/en/product/heston-120",
+        "sourceTitle": "Marshall 美國官網｜Heston 120 黑色聲霸（1006887）",
+        "evidenceSnippet": "2026-12-13、12-15、12-21 與 12-27（台灣時間），Marshall 美國官網 Heston 120 黑色單機（1006887）由 USD 1,299.99 特價至 USD 999.99，可加入購物袋，預估 2 個工作天送達美國境內。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-28",
+        "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-28 USD/TWD 匯率換算。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=Marshall%20Heston%20120",
@@ -2699,7 +2695,9 @@
         "https://www.amazon.com/s?k=Marshall%20Heston%20120",
         "https://www.bestbuy.com/site/searchpage.jsp?st=Marshall%20Heston%20120",
         "https://www.walmart.com/search?q=Marshall%20Heston%20120",
-        "https://www.bhphotovideo.com/c/search?Ntt=Marshall%20Heston%20120&N=0&InitialSearch=yes&sts=ma"
+        "https://www.bhphotovideo.com/c/search?Ntt=Marshall%20Heston%20120&N=0&InitialSearch=yes&sts=ma",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/dd3ff74c2de95485aefc7c3e0dae3c555d0da9fe/products/soundbar.js#L2045-L2063",
+        "https://pricehistory.app/p/marshall-heston-120-soundbar-5-1-2-JpRdYHSj"
       ],
       "rejectedCandidates": [
         "LBJ Marshall Heston 120: Yahoo購物中心 Marshall Heston 120 家庭劇院聲霸 型號/規格不相符",
@@ -2707,7 +2705,8 @@
         "LBJ Marshall Heston 120: Yahoo購物中心 【百滋原廠公司貨】 Marshall Heston 120 家庭劇院聲霸 型號/規格不相符",
         "LBJ Marshall Heston 120: Momo富邦購物 (店+)【Marshall】Heston 120 家庭劇院聲霸 經典黑 型號/規格不相符",
         "LBJ Marshall Heston 120: 蝦皮商城 - UNIMY 由你買購物商城 Marshall Heston 120 家庭劇院聲霸 台灣公司貨 型號/規格不相符",
-        "LBJ Marshall Heston 120: 蝦皮商城 - 集盛電器旗艦館 【優惠組合+聊聊再折】Marshall Heston 120 家庭劇院聲霸 全新公司貨 另售重低音組合 型號/規格不相符"
+        "LBJ Marshall Heston 120: 蝦皮商城 - 集盛電器旗艦館 【優惠組合+聊聊再折】Marshall Heston 120 家庭劇院聲霸 全新公司貨 另售重低音組合 型號/規格不相符",
+        "Price History 另列 USD 949.99 的優惠價。條件未明，未納入一般公開低價。"
       ],
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價"
@@ -2723,17 +2722,17 @@
       "currentBuyUrl": "https://www.marshall.com/us/en/product/heston-60?pid=1008949",
       "currentBuyLabel": "Marshall 美國官方",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 499.99,
         "currency": "USD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-09",
-        "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Marshall Heston 60: 蝦皮商城 - 新竹竹北 名展音響 Minjan Audio 【百滋原廠公司貨登錄延長半年保固】Marshall Heston 60 家庭劇院聲霸 型號/規格不相符；LBJ Marshall Heston 60: Momo富邦購物 【Marshall】家庭劇院聲霸 soundbar (Heston 60) 型號/規格不相符；LBJ Marshall Heston 60: Momo富邦購物 (店+)Marshall 馬歇爾音響 Heston 60 家庭劇院聲霸 公司貨 型號/規格不相符。"
+        "converted": 16523,
+        "sourceUrl": "https://www.marshall.com/us/en/product/heston-60?pid=1008949",
+        "sourceTitle": "Marshall 美國官網｜Heston 60 黑色聲霸（1008949）",
+        "evidenceSnippet": "2026-12-13、12-15、12-21 與 12-27（台灣時間），Marshall 美國官網 Heston 60 黑色單機（1008949）由 USD 699.99 特價至 USD 499.99，可加入購物袋，預估 2 個工作天送達美國境內。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-28",
+        "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-28 USD/TWD 匯率換算。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=Marshall%20Heston%2060",
@@ -2744,7 +2743,9 @@
         "https://www.bestbuy.com/site/searchpage.jsp?st=Marshall%20Heston%2060",
         "https://www.walmart.com/search?q=Marshall%20Heston%2060",
         "https://www.bhphotovideo.com/c/search?Ntt=Marshall%20Heston%2060&N=0&InitialSearch=yes&sts=ma",
-        "https://www.marshall.com/us/en/product/heston-60?pid=1008949"
+        "https://www.marshall.com/us/en/product/heston-60?pid=1008949",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/dd3ff74c2de95485aefc7c3e0dae3c555d0da9fe/products/soundbar.js#L2147-L2165",
+        "https://checkeddealsusa.com/deal/marshall-heston-60-soundbar-with-dolby-atmos-immersive-sound-black-b0g5f6vgvd/"
       ],
       "rejectedCandidates": [
         "LBJ Marshall Heston 60: 蝦皮商城 - 新竹竹北 名展音響 Minjan Audio 【百滋原廠公司貨登錄延長半年保固】Marshall Heston 60 家庭劇院聲霸 型號/規格不相符",
@@ -2757,7 +2758,8 @@
         "[2026-07-11] 現價查核例外：current page title did not prove exact model: HESTON 60",
         "[2026-07-11] 現價查核例外：Walmart: HTTP 412",
         "[2026-07-11] 現價查核例外：B&H: HTTP 403",
-        "[2026-07-11] 現價查核例外：No in-stock exact-model authoritative offer was verified; preserved the existing catalog offer."
+        "[2026-07-11] 現價查核例外：No in-stock exact-model authoritative offer was verified; preserved the existing catalog offer.",
+        "未混用奶油色、加購重低音或其他套組價格。"
       ],
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價"
@@ -3719,7 +3721,7 @@
       "brand": "Panasonic",
       "model": "F-S12QT",
       "name": "12 吋五片扇葉 ECO 溫度感知 DC 馬達電風扇",
-      "currentPrice": 2018,
+      "currentPrice": 2069,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12111950",
       "currentBuyLabel": "Yahoo 購物中心（自營）",
@@ -7357,17 +7359,17 @@
       "currentBuyUrl": "https://www.etmall.com.tw/i/7584647",
       "currentBuyLabel": "東森購物（白金）",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 24900,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-07-09",
-        "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Dyson HP12: Momo富邦購物 【dyson 戴森】限量福利品 HP12 Purifier Hot+Cool De-NOx三合一甲醛NOx偵測涼暖空氣清淨機(白金色) 型號/規格不相符；LBJ Dyson HP12: 蝦皮商城 - dyson戴森｜恆隆行官方旗艦館 Dyson Purifier Hot+Cool HP12 De-NOx 甲醛NOx偵測涼暖清淨機【限量福利品】1年保固 型號/規格不相符；LBJ Dyson HP12: 誠品線上 【超值福利品】dyson Purifier Hot+Cool De-NOx​甲醛NOx偵測涼暖空氣清淨機HP12​ 白金色 型號/規格不相符。"
+        "converted": 24900,
+        "sourceUrl": "https://shop.dyson.tw/fans-and-heaters/air-purifier-heaters/dyson-purifier-hot-cool-de-nox-purifying-fan-heater-white-gold-546388-01",
+        "sourceTitle": "Dyson 台灣官方商城｜HP12 白金色涼暖空氣清淨機（546388-01）",
+        "evidenceSnippet": "2026-12-01、12-06、12-13 與 12-15，Dyson 台灣商城 HP12 白金色 546388-01 單機由 NT$29,900 降至 NT$24,900。當日主商品可加入購物車，庫存標示 InStock。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-28",
+        "note": "採白金色單機公開折扣，未計入濾網、風扇或延長保固加購金額，未扣個人券、點數或信用卡回饋。此為過去報價，供貨依當日通路為準。"
       },
       "checkedSources": [
         "https://www.lbj.tw/BJ/Query.aspx?k=DMAU3C-A900I7ORK",
@@ -7379,7 +7381,10 @@
         "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14193181",
         "https://shopee.tw/product/22124958/46912390437",
         "https://tw.buy.yahoo.com/gdsale/Dyson-Purifier-Hot-Cool-De-NOx-甲醛NOx-偵測涼暖空氣清淨機-HP1-12000848.html",
-        "https://24h.pchome.com.tw/prod/DMAU3C-A900I7OQX"
+        "https://24h.pchome.com.tw/prod/DMAU3C-A900I7OQX",
+        "https://shop.dyson.tw/fans-and-heaters/air-purifier-heaters/dyson-purifier-hot-cool-de-nox-purifying-fan-heater-white-gold-546388-01",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/7b1a31e0b7e51bf7a99e7bc05dbe6ed39229eb4a/products/purifier.js#L1084-L1102",
+        "https://price.shhwa.cc/product/pchome/DMAU3C-A900I7ORK"
       ],
       "rejectedCandidates": [
         "LBJ Dyson HP12: Momo富邦購物 【dyson 戴森】限量福利品 HP12 Purifier Hot+Cool De-NOx三合一甲醛NOx偵測涼暖空氣清淨機(白金色) 型號/規格不相符",
@@ -7398,7 +7403,9 @@
         "[2026-07-11] 蝦皮商城：exact-model candidate is an auction, marketplace, or non-trusted seller；適用 Dyson 戴森 HP09 TP09 HP10 TP10 HP12 TP12 HEPA+活性碳濾網 濾芯 濾心 https://shopee.tw/product/32163815/29179421163",
         "[2026-07-11] 蝦皮商城：excluded condition or personalized/contract price in title；Dyson Purifier Hot+Cool HP12 De-NOx 甲醛NOx偵測涼暖清淨機【限量福利品】1年保固 https://shopee.tw/product/31171487/40125412030",
         "[2026-07-11] 蝦皮商城：exact-model candidate is an auction, marketplace, or non-trusted seller；適用Dyson戴森HP09 TP09 HP10 HP11 TP10 TP11 TP12 HP12甲醛偵測空氣清淨機濾網芯 https://shopee.tw/product/141295/44157635579",
-        "[2026-07-11] momo購物網：excluded condition or personalized/contract price in title；【dyson 戴森】限量福利品 HP12 Purifier Hot+Cool De-NOx三合一甲醛NOx偵測涼暖空氣清淨機(白金色) https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15191885"
+        "[2026-07-11] momo購物網：excluded condition or personalized/contract price in title；【dyson 戴森】限量福利品 HP12 Purifier Hot+Cool De-NOx三合一甲醛NOx偵測涼暖空氣清淨機(白金色) https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15191885",
+        "Lowcast 的 PChome DMAU3C-A900I7ORK 亦見 24,900 元，該刊登為鎳金色，未作白金色證據。",
+        "12 月 28 日下午原廠頁已顯示缺貨，未列為當日可購價。"
       ],
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價"
@@ -11611,7 +11618,7 @@
       "currentPrice": 14999,
       "currentCurrency": "TWD",
       "priceBasis": "retailer_current",
-      "priceLabel": "先前參考價",
+      "priceLabel": "通路現價",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBL53-A900KAFM1",
       "currentBuyLabel": "PChome",
       "historicalLow": {
@@ -22171,7 +22178,7 @@
         "[2026-07-11] 整合品質閘門：完整型號邊界不符：小米 Xiaomi 破壁調理機"
       ],
       "priceBasis": "retailer_current",
-      "priceLabel": "先前參考價"
+      "priceLabel": "通路現價"
     },
     {
       "id": "blender-costco-teco-xyfys007w",
@@ -42017,7 +42024,7 @@
       "currentPrice": 27900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900K0BMC",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome",
       "historicalLow": {
         "status": "found",
         "amount": 26784,
@@ -42041,7 +42048,7 @@
         "蝦皮『聊聊再折』NT$27,390 屬私訊議價，非公開可重現售價，排除。"
       ],
       "priceBasis": "retailer_current",
-      "priceLabel": "先前參考價"
+      "priceLabel": "通路現價"
     },
     {
       "id": "monitor-benq-pd2732u",
@@ -44629,28 +44636,29 @@
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 1290,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-08-31",
-        "note": "實查台灣旗艦店、FindPrice 比價原頁與 M575S 史低／價格查詢。比價頁混入旧 M575、M575S 共用賣場及個人拍賣，價格不是帶明確日期的同 SKU 歷史最低點；排除私人拍賣。NT$1,490 只代表已選 910-007033 當日公開價，不推定史低。"
+        "converted": 1290,
+        "sourceUrl": "https://store.logitech.tw/products/m575s?variant=41655872323607",
+        "sourceTitle": "Logitech 羅技台灣旗艦店｜ERGO M575S 石墨灰（910-007033）",
+        "evidenceSnippet": "2026-12-04 至 12-27 共 24 天的羅技台灣旗艦店原頁紀錄均顯示 ERGO M575S 910-007033 單件由 NT$1,490 特價至 NT$1,290，可加入購物車。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-28",
+        "note": "採台灣旗艦店同料號新品的可查公開低價，不計會員優惠、折價券、點數、刷卡回饋或贈品折價。"
       },
       "checkedSources": [
         "https://store.logitech.tw/products/m575s?variant=41655872323607",
-        "https://www.findprice.com.tw/b/logitech%20ergo%20m575s"
+        "https://www.findprice.com.tw/b/logitech%20ergo%20m575s",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/dd3ff74c2de95485aefc7c3e0dae3c555d0da9fe/products/mouse.js#L2894-L2938"
       ],
       "priceChecks": [
         {
           "kind": "retailer_current",
           "url": "https://store.logitech.tw/products/m575s?variant=41655872323607",
           "query": "ERGO M575S 910-007033 石墨灰 現價",
-          "outcome": "1490為當日已選版本公開价，不是史低"
+          "outcome": "採用：exact-model 公開新品促銷價 TWD 1,290，於 2026-12-28 覆核。"
         },
         {
           "kind": "price_comparison",
@@ -44667,7 +44675,8 @@
       ],
       "rejectedCandidates": [
         "私人拍賣、M575/M575S混合頁及無日期比價不當史低",
-        "當日1490不推定史低"
+        "當日1490不推定史低",
+        "排除舊款 M575、珍珠白與私人拍賣。"
       ]
     },
     {
@@ -44916,31 +44925,32 @@
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 2490,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-08-31",
-        "note": "已查 exact 910-005450 價格搜尋、飛比與PTT。飛比同SKU當前2690/2988/3290不是帶日期的歷史最低；PTT 2022-10-24提2490但未附可還原的原始通路頁，另稱低於1700含信用卡／點數回饋，排除。LBJ原頁未返回可核對內容。保留本次Chrome台灣官店2990现價，不推定史低。 飛比2690轉回燦坤205985原頁，當前為2990且明列910-005450，因此不採比價快取低價。"
+        "converted": 2490,
+        "sourceUrl": "https://store.logitech.tw/products/vertical",
+        "sourceTitle": "Logitech 羅技台灣旗艦店｜MX Vertical （910-005450）",
+        "evidenceSnippet": "2026-12-04 至 12-27 共 24 天的羅技台灣旗艦店原頁紀錄均顯示 MX Vertical 910-005450 單件由 NT$2,990 特價至 NT$2,490，可加入購物車。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-28",
+        "note": "採台灣旗艦店同料號新品的可查公開低價，不計會員優惠、折價券、點數、刷卡回饋或贈品折價。"
       },
       "checkedSources": [
         "https://store.logitech.tw/products/vertical",
         "https://feebee.com.tw/all/%E7%BE%85%E6%8A%80%20MX%20Vertical%20%E5%9E%82%E7%9B%B4%E6%BB%91%E9%BC%A0%20910-005450/",
         "https://www.tk3c.com/product/205985",
         "https://www.lbj.tw/BJ/Query.aspx?k=mx+vertical",
-        "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1666555946.A.59F.html"
+        "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1666555946.A.59F.html",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/dd3ff74c2de95485aefc7c3e0dae3c555d0da9fe/products/mouse.js#L2275-L2299"
       ],
       "priceChecks": [
         {
           "kind": "retailer_current",
           "url": "https://store.logitech.tw/products/vertical",
           "query": "\"MX Vertical\" \"910-005450\" 歷史價格",
-          "outcome": "Chrome官店當前2990，不冒充史低"
+          "outcome": "採用：exact-model 公開新品促銷價 TWD 2,490，於 2026-12-28 覆核。"
         },
         {
           "kind": "price_comparison",
@@ -44958,7 +44968,8 @@
       "rejectedCandidates": [
         "PTT2490未還原原始通路同SKU頁；信用卡回饋與點數不採",
         "拍賣競標及交易市場不是可信新品通路共同售價",
-        "飛比2690與燦坤原頁2990有快取差異，不能採作歷史低價"
+        "飛比2690與燦坤原頁2990有快取差異，不能採作歷史低價",
+        "排除信用卡或點數回饋折抵後價格，未採用無法還原賣場的論壇口述。"
       ]
     },
     {
@@ -45246,24 +45257,25 @@
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 990,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-08-31",
-        "note": "已查M650與6259歷史／史低、飛比及BigGo。飞比779／1090等為當期比價、含新客折扣及不同色尺寸；BigGo原页顯示白色1090與M750混合範圍，未還原6259日期低點。PTT約950為未還原優惠券條件與顏色的個人購入；法亞22／22.99歐未確認6259原賣家歷史條件。990只是本日官店已選黑色現價。"
+        "converted": 990,
+        "sourceUrl": "https://store.logitech.tw/products/m650",
+        "sourceTitle": "Logitech 羅技台灣旗艦店｜M650 黑色（910-006259）",
+        "evidenceSnippet": "2026-12-04 至 12-27 共 24 天的羅技台灣旗艦店原頁紀錄均顯示 M650 910-006259 單件由 NT$1,090 特價至 NT$990，可加入購物車。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-28",
+        "note": "採台灣旗艦店同料號新品的可查公開低價，不計會員優惠、折價券、點數、刷卡回饋或贈品折價。"
       },
       "checkedSources": [
         "https://store.logitech.tw/products/m650",
         "https://feebee.com.tw/s/logitech%20m650%20signature/",
         "https://biggo.com.tw/s/%E6%BB%BE%E8%BC%AA%E6%BB%91%E9%BC%A0",
         "https://www.ecentime.com/deal/logitech-youhui-202511291649zUl6",
-        "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1690511161.A.341.html"
+        "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1690511161.A.341.html",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/dd3ff74c2de95485aefc7c3e0dae3c555d0da9fe/products/mouse.js#L1690-L1714"
       ],
       "priceChecks": [
         {
@@ -45294,7 +45306,8 @@
       "rejectedCandidates": [
         "M650 L、企業版、M750、私賣和腳貼",
         "新客折扣及不明優惠券不算無條件價格",
-        "法亞22歐未还原完整原頁SKU與條件"
+        "法亞22歐未还原完整原頁SKU與條件",
+        "排除白色、大尺寸 M650 L、M750、新客折扣與用券條件不明的購入紀錄。"
       ],
       "researcherNote": "已實查比價及歷史候選；990是Chrome現售標準6259，非把现價推成史低。"
     },
@@ -45677,24 +45690,26 @@
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 699,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "實查M350S/6996與歷史價格、BigGo與良品比價；列表599/629為未閉合日期現價，非史低。PTT2025-08-19之584原購圖已Chrome看清是石墨灰、618再使用34折券，與本筆玫瑰粉不同且有折券條件，排除。未找到同玫瑰粉SKU可驗證的歷史低點。"
+        "converted": 699,
+        "sourceUrl": "https://store.logitech.tw/products/m350s?variant=40641445527575",
+        "sourceTitle": "Logitech 羅技台灣旗艦店｜M350S 玫瑰粉（910-006996）",
+        "evidenceSnippet": "2026-12-04 至 12-27 共 24 天的羅技台灣旗艦店原頁紀錄均顯示 M350S 910-006996 單件由 NT$799 特價至 NT$699，可加入購物車。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-28",
+        "note": "採台灣旗艦店同料號新品的可查公開低價，不計會員優惠、折價券、點數、刷卡回饋或贈品折價。"
       },
       "checkedSources": [
         "https://www.tk3c.com/product/245490",
         "https://biggo.com.tw/s/M350s/",
         "https://www.lbj.tw/BJ/Query.aspx?k=logitech+%E7%BE%85%E6%8A%80+m350s+%E7%84%A1%E7%B7%9A%E8%97%8D%E7%89%99%E6%BB%91%E9%BC%A0",
         "https://www.ptt.cc/bbs/Lifeismoney/M.1755591427.A.BDA.html",
-        "https://i.imgur.com/BLUaGPS.jpeg"
+        "https://i.imgur.com/BLUaGPS.jpeg",
+        "https://store.logitech.tw/products/m350s?variant=40641445527575",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/dd3ff74c2de95485aefc7c3e0dae3c555d0da9fe/products/mouse.js#L856-L915"
       ],
       "priceChecks": [
         {
@@ -45713,7 +45728,9 @@
         }
       ],
       "researcherNote": "實查M350S/6996與歷史價格、BigGo與良品比價；列表599/629為未閉合日期現價，非史低。PTT2025-08-19之584原購圖已Chrome看清是石墨灰、618再使用34折券，與本筆玫瑰粉不同且有折券條件，排除。未找到同玫瑰粉SKU可驗證的歷史低點。",
-      "rejectedCandidates": []
+      "rejectedCandidates": [
+        "排除石墨灰及個人折價券購入紀錄，未以缺少日期的即時比價作為史低。"
+      ]
     },
     {
       "id": "mouse-logitech-pop-mouse",
@@ -61307,7 +61324,7 @@
       "brand": "Toshiba",
       "name": "75吋 REGZA 4K 165Hz QD Mini LED顯示器",
       "category": "tv",
-      "currentPrice": 65900,
+      "currentPrice": 62605,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12284663",
       "currentBuyLabel": "Yahoo 購物中心（自營）",
@@ -63483,7 +63500,7 @@
         "note": "同型號同規格新品、同一PChome SKU可驗證記錄最低。來源摘要明示71天；初始30日視窗有27筆日期（2026-11-05至2026-12-03），部分日期可能缺記錄。不保證全網或上市以來最低，不扣個人券、會員個人化折扣、點數、信用卡回饋或贈品價值。"
       },
       "priceBasis": "retailer_current",
-      "priceLabel": "先前參考價",
+      "priceLabel": "通路現價",
       "checkedSources": [
         "https://24h.pchome.com.tw/prod/DMAXAZ-A900KCKGP",
         "https://price.shhwa.cc/product/pchome/DMAXAZ-A900KCKGP",
@@ -63673,12 +63690,12 @@
       "brand": "Logitech",
       "model": "Mobi Fold",
       "name": "Mobi Fold 珍珠白 910-007634 無線折疊滑鼠（不附接收器）",
-      "currentPrice": 2690,
+      "currentPrice": 2490,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DCAN87-A900K9KMM",
-      "currentBuyLabel": "PChome（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome",
       "priceBasis": "retailer_current",
-      "priceLabel": "先前參考價",
+      "priceLabel": "通路現價",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -63902,7 +63919,7 @@
       "brand": "TCL",
       "model": "65C7L",
       "name": "65 吋 C7L SQD-Mini LED 4K Google TV 顯示器",
-      "currentPrice": 42990,
+      "currentPrice": 40841,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12253076",
       "currentBuyLabel": "Yahoo 購物中心",
@@ -64627,7 +64644,7 @@
       "currentPrice": 2899,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMABMH-A900JY5XB",
-      "currentBuyLabel": "PChome｜台灣小米官方旗艦館（當日價格／供貨待確認）",
+      "currentBuyLabel": "PChome｜台灣小米官方旗艦館",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -64642,7 +64659,7 @@
         "note": "已查FindPrice、Feebee、PChome與Yahoo同型；2599酷澎與2899/2999均為當期報價，沒有可核過往日期與原交易條件。Yahoo2699同型已售完，海外韓國/香港額定版及附帶會員/點數條件不套台灣新品史低，不以現價建立史低。"
       },
       "priceBasis": "retailer_current",
-      "priceLabel": "先前參考價",
+      "priceLabel": "通路現價",
       "checkedSources": [
         "https://www.findprice.com.tw/g/BPLDS12DM",
         "https://feebee.com.tw/all/BPLDS12DM/",
@@ -65121,17 +65138,17 @@
       "model": "G304 X LIGHTSPEED",
       "name": "G304 X LIGHTSPEED 黑色 910-007884 輕量充電式電競滑鼠",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 1290,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-12-14",
-        "note": "PChome 黑白共頁 81 天紀錄最低 1,290 元，未能分辨當時黑色 910-007884 的供貨與價格。飛比與台灣旗艦店查得當期報價，暫無可獨立驗證的黑色單款史低。"
+        "converted": 1290,
+        "sourceUrl": "https://store.logitech.tw/products/g304-x-lightspeed?variant=45534987943959",
+        "sourceTitle": "Logitech 羅技台灣旗艦店｜G304 X LIGHTSPEED 黑色（910-007884）",
+        "evidenceSnippet": "2026-12-15 至 12-27 共 13 天的羅技台灣旗艦店原頁紀錄均顯示 G304 X LIGHTSPEED 910-007884 單件由 NT$1,590 特價至 NT$1,290，可加入購物車。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-28",
+        "note": "採台灣旗艦店同料號新品的可查公開低價，不計會員優惠、折價券、點數、刷卡回饋或贈品折價。"
       },
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
@@ -65140,12 +65157,14 @@
         "https://store.logitech.tw/products/g304-x-lightspeed?variant=45534987943959",
         "https://24h.pchome.com.tw/prod/DSARBJ-A900KGCKA",
         "https://feebee.com.tw/s/910-007884/",
-        "https://price.shhwa.cc/product/pchome/DSARBJ-A900KGCKA"
+        "https://price.shhwa.cc/product/pchome/DSARBJ-A900KGCKA",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/dd3ff74c2de95485aefc7c3e0dae3c555d0da9fe/products/mouse.js#L4815-L4839"
       ],
       "rejectedCandidates": [
         "飛比同料號 1,290 與 1,590 元為當期刊登，未核得歷史日期及庫存。",
         "紀錄 81 天內最低為 1,290 元，但商品頁合併黑白規格，無同日黑色料號可購狀態。",
-        "FindPrice 同料號查詢 403，無法取得歷史明細。"
+        "FindPrice 同料號查詢 403，無法取得歷史明細。",
+        "PChome 黑白共用刊登的 95 天走勢最低價亦為 1,290 元，無法分色，未用來認定黑色版本。"
       ],
       "priceChecks": [
         {

@@ -214,9 +214,9 @@
       "currency": "TWD",
       "amount": 4324,
       "converted": 4324,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
       "basis": "retailer_current",
-      "note": "2026-12-19 Yahoo購物中心同F-E10HMD公開價NT$4,324，未另扣個人券、點數與信用卡回饋。公開活動至2027-06-30T23:59:59+08:00。"
+      "note": "2026-12-28 Yahoo 購物中心 F-E10HMD 單件 NT$4,324，單件享 87 折，活動至 2027/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLYA900EV5DV/000001_1649666306.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9844648",

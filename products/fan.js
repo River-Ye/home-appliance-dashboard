@@ -936,8 +936,8 @@
       "currency": "TWD",
       "amount": 2256,
       "converted": 2256,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 Yahoo 購物中心自營 F-S14QT 單件 NT$2,256，未扣點數或信用卡回饋。公開活動至2027-06-30T23:59:59+08:00。",
+      "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
+      "note": "2026-12-28 Yahoo 購物中心 F-S14QT 單件 NT$2,256，單件享 87 折，活動至 2027/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB1FA900JXKNN/000001_1776674767.jpg",
@@ -1032,10 +1032,10 @@
     "name": "12 吋五片扇葉 ECO 溫度感知 DC 馬達電風扇",
     "price": {
       "currency": "TWD",
-      "amount": 2018,
-      "converted": 2018,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 Yahoo 購物中心自營 F-S12QT 單件 NT$2,018，未扣點數或信用卡回饋。公開活動至2027-06-30T23:59:59+08:00。",
+      "amount": 2069,
+      "converted": 2069,
+      "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
+      "note": "2026-12-28 Yahoo 購物中心 F-S12QT 單件 NT$2,069，單件享 87 折，活動至 2027/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB1FA900JX6MJ/000001_1776674604.jpg",
@@ -2158,9 +2158,8 @@
     "amount": 2899,
     "converted": 2899,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
-    "retained": true
+    "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
+    "note": "2026-12-28 PChome 小米官方旗艦館 BPLDS12DM 單件 NT$2,899，未扣個人券或回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -2168,7 +2167,7 @@
   },
   "image": "https://img.pchome.com.tw/cs/items/DMABMHA900JY5XB/000001_1782359515.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMABMH-A900JY5XB",
-  "buyLabel": "PChome｜台灣小米官方旗艦館（當日價格／供貨待確認）",
+  "buyLabel": "PChome｜台灣小米官方旗艦館",
   "specs": [
     "類型：DC直流桌立兩用電風扇；7片翼型扇葉，非主動冷氣",
     "風速／送風：米家App直吹100段、機身4段；8種自然風、左右90°擺頭，官方最大風量25m³/min/最遠14m為指定測試條件",
