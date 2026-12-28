@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-28T07:41:31.341+08:00",
-    "total": 1372,
-    "researchedThisRun": 6,
+    "checkedAt": "2026-12-28T01:25:35.819Z",
+    "total": 1373,
+    "researchedThisRun": 1,
     "found": 401,
-    "missing": 971,
+    "missing": 972,
     "byConfidence": {
       "official": 196,
-      "not_found": 968,
+      "not_found": 969,
       "retailer_explicit": 27,
       "credible_article": 57,
       "high": 92,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "本輪僅新增商品完成獨立上市日研究。既有逐筆證據及實際查核日期保留，不將來源維護範圍當成重新人工研究。",
-    "scopeNote": "2026-12-28 新增 Acerpure AD555-10W、D-Link G572、Coway AP-0425C、LG AS201SHU0、LG AS251CBZ0、TP-Link Deco BE25-Outdoor 的逐型號研究。既有 1366 筆覆核及日期保留，405 筆逐人證據未變動。"
+    "scopeNote": "2026-12-28 新增 Panasonic F-P50LH 的逐型號研究。既有 1372 筆覆核及日期保留，405 筆逐人證據未變動。"
   },
   "results": [
     {
@@ -42852,6 +42852,45 @@
         }
       ],
       "query": "\"Deco BE25-Outdoor\" 台灣 上市 發表 首賣 TP-Link",
+      "checkedAt": "2026-12-28",
+      "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "purifier-panasonic-f-p50lh",
+      "category": "purifier",
+      "brand": "Panasonic",
+      "model": "F-P50LH",
+      "name": "nanoe X 10 坪圓筒濾網空氣清淨機（陶瓷白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "reason": "官方規格及通路頁未列發售日期，秋季新品展示報導亦未指明 F-P50LH 的開賣時間。未以發文或認證日期代替。",
+      "auditQueries": [
+        "\"F-P50LH\" 上市 發售 台灣 2023 2022 Panasonic 生活家電",
+        "\"F-P50LH\" 2022 \"上市\" 日本 台灣 Panasonic 2022 新款 清淨機 新聞稿"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.panasonic.com/tw/consumer/air-conditioner/air-purifier/f-p50lh.html",
+          "title": "Panasonic 台灣 F-P50LH",
+          "outcome": "明列型號與規格，無上市日期。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DMAU05-A900FLVKC",
+          "title": "PChome F-P50LH",
+          "outcome": "促銷日期不作上市日。"
+        },
+        {
+          "url": "https://forum.zhe-feng.com.tw/viewthread.php?extra=page%3D1&tid=4508",
+          "title": "Panasonic 2022 秋季新品發表會參觀紀錄",
+          "outcome": "提到現場示範，沒有明確上市日期。"
+        }
+      ],
+      "query": "\"F-P50LH\" 上市 發售 台灣 2023 2022 Panasonic 生活家電",
       "checkedAt": "2026-12-28",
       "auditDisposition": "newly_researched"
     }

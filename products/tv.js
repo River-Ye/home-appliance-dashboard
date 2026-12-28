@@ -861,10 +861,10 @@
     "name": "BRAVIA 8 65 型 XR OLED 4K HDR Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 84510,
-      "converted": 84510,
-      "confidence": "2026-12-10 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-10 PChome 同Y-65XR80公開價NT$84,510，未另扣個人券、點數與信用卡回饋。",
+      "amount": 93900,
+      "converted": 93900,
+      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
+      "note": "PChome Y-65XR80 單機公開價 NT$93,900，未扣折價券、贈品或登記回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD06A900HLBJO/000001_1776334113.jpg",
@@ -2003,10 +2003,10 @@
     "name": "65型 4K QLED 120Hz Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 15981,
-      "converted": 15981,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 PChome 同CQ-65QX250公開價NT$15,981，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T08:59:59+08:00。",
+      "amount": 15990,
+      "converted": 15990,
+      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
+      "note": "PChome CQ-65QX250 單機公開價 NT$15,990，未扣折價券、贈品或登記回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",

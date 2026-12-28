@@ -1259,16 +1259,15 @@
     "name": "27 型 4K 160Hz IPS USB-C 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 7988,
-      "converted": 7988,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,988，購前請先確認供貨與實際金額。",
+      "amount": 8988,
+      "converted": 8988,
       "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-28 核對相同版本、主商品價格及購買按鈕",
+      "note": "德寶資訊列 ROG Strix XG27UCG 全新單機 NT$8,988，可加入購物車，預計 3 天出貨。出貨前仍須由店家確認庫存，未扣另領優惠券。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW6A900K6A95/000001_1783555579.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/product/13254194",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://mall.iopenmall.tw/042771/index.php?action=product_detail&prod_no=P4277111165702",
+    "buyLabel": "iOPEN Mall 光華商場德寶資訊",
     "specs": [
       "27 吋",
       "4K/UHD",
@@ -1284,14 +1283,14 @@
       "ASUS 售後熟悉"
     ],
     "cons": [
-      "庫存很少",
+      "通路預估 3 天出貨，急用請先確認交期",
       "若不用 4K 可省預算買 2K"
     ],
     "bestFor": "PS5/PC 雙用、想要 4K 高刷新的人。",
     "recommendation": "4K 電競 CP 推薦：規格對價格非常漂亮，有貨時值得優先看。",
     "score": 90,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "德寶資訊標示台灣公司貨、原廠保固 3 年，請保留發票。",
     "tags": [
       "4K",
       "160Hz",
@@ -4479,17 +4478,17 @@
     ],
     "releaseDate": "2023-10",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 63990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-11",
-      "note": "未找到台灣型號 S57CG952NC 可公開驗證的可信新品史低；已排除只確認 G95NC 同系列且未明確聲稱歷史最低的海外促銷。"
+      "converted": 63990,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBM10-A900GQLSE",
+      "sourceTitle": "PChome｜Samsung S57CG952NC 57 吋 Odyssey Neo G9",
+      "evidenceSnippet": "2026-11-26 實查 PChome DMBM10-A900GQLSE 台灣版 S57CG952NC，公開價 NT$63,990，庫存 1 件，原頁可立即購買且未標預購。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-28",
+      "note": "限台灣 57 吋款，當時含基本桌放安裝。原刊登目前已轉預購。未扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

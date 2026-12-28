@@ -4993,17 +4993,17 @@
       ]
     },
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 13199,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-23",
-      "note": "T80S PLUS：已查FindPrice T80S/完整PLUS、LBJ exact查詢、官方與PChome現價；FindPrice混有T80S其他版本/海外代購與大量耗材，LBJ完整型號入口無法讀取。未核到台灣T80S PLUS水箱版可重現歷史最低點，不以本輪14999或海外補貼價當史低。"
+      "converted": 13199,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBL0L-A900KL31S",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome ECOVACS T80S PLUS",
+      "evidenceSnippet": "PChome DMBL0L-A900KL31S 的 T80S PLUS，72 天最低 NT$13,199。11 月 28 日及 12 月 1、5、8 日保存的同刊登曲線均顯示 2026-11-10 日低 NT$13,199，當日收價 NT$14,999。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-28",
+      "note": "以原商品主標、品名與 40,000 Pa、32 路滾筒及 100°C 熱水洗規格確認水箱版。通路簡稱另列 T80 OMNI，未採該款價格。未扣個人券、點數或信用卡回饋。未回溯確認低價當日庫存。"
     },
     "retailerRating": {
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900KL31S",

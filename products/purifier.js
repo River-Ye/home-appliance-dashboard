@@ -4835,6 +4835,110 @@
     "value": 5,
     "count": 17
   }
+},
+{
+  "id": "purifier-panasonic-f-p50lh",
+  "category": "purifier",
+  "brand": "Panasonic",
+  "model": "F-P50LH",
+  "name": "nanoe X 10 坪圓筒濾網空氣清淨機（陶瓷白）",
+  "rank": 46,
+  "budget": "mid",
+  "score": 82,
+  "specs": [
+    "原廠基準 10 坪，適用 6 至 13 坪",
+    "圓筒式 HEPA 與活性碳複合濾網，搭配 nanoe X",
+    "CADR 288 m³/h，三段運轉音為 48、42、23 dBA",
+    "支援手機連線，面板顯示 PM2.5 數值及異味燈號",
+    "尺寸：高 60 × 寬 28 × 深 30.5 cm，約 7.2 kg"
+  ],
+  "description": "陶瓷白機身寬 28 公分，適合留有四周進氣空間的臥室。可直接看面板的微粒讀數，也能用手機操作。",
+  "pros": [
+    "基準 10 坪，機身寬度不到 30 公分",
+    "低速運轉音標示為 23 dBA，適合睡前使用"
+  ],
+  "cons": [
+    "高速時運轉音達 48 dBA，淺眠者應先試聽",
+    "有個別使用者回報 App 註冊失敗或異味燈無故轉紅",
+    "更換圓筒濾網須另計費用"
+  ],
+  "bestFor": "希望用一萬元以內預算替中小型臥室添購可連網清淨機的家庭。",
+  "recommendation": "依原廠 10 坪基準評估房間，別緊貼櫃壁擺放。空間更大時可比較基準 12 坪的 F-P60PH，並先查兩款濾網費用。",
+  "voltage": "台灣版 AC 110V／60Hz，三段消耗功率為 22、13、6 W。",
+  "warranty": "PChome 原廠公司貨商品頁標示保固 1 年，濾網耗材依原廠條款辦理。",
+  "tags": [
+    "10 坪",
+    "手機控制",
+    "圓筒濾網"
+  ],
+  "channel": "tw",
+  "releaseDate": "找不到",
+  "installation": {
+    "status": "not_stated",
+    "note": "自行安置及接電。通路未列到府安裝或施工費用，擺放時需預留進氣空間。"
+  },
+  "price": {
+    "currency": "TWD",
+    "amount": 8310,
+    "converted": 8310,
+    "basis": "retailer_current",
+    "confidence": "2026-12-28 核對 PChome 商品頁、API 同品號、庫存及配送欄",
+    "note": "PChome 原廠公司貨 12 月 3 至 31 日單件折扣價。未另扣會員券、點數或信用卡回饋。"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DMAU05A900FLVKC/000001_1788245100.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMAU05-A900FLVKC",
+  "buyLabel": "PChome 24h",
+  "historicalLow": {
+    "status": "found",
+    "amount": 8310,
+    "currency": "TWD",
+    "converted": 8310,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAU05-A900FLVKC",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome Panasonic F-P50LH（DMAU05-A900FLVKC）",
+    "evidenceSnippet": "同一 PChome 新品賣場 97 天走勢最低為 NT$8,310，2026 年 11 月 20 至 30 日及 12 月 4 日起均有此價格。12 月 1 至 3 日曾回升至 NT$10,990。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-28",
+    "note": "按同一賣場公開價格紀錄，未扣會員折價券、點數或刷卡回饋。查核時有貨，過往低價日的庫存未能逐日確認，紀錄未涵蓋所有通路與上市以來的完整期間。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-28",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+      }
+    ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMAU05-A900FLVKC",
+    "checkedAt": "2026-12-28",
+    "value": 4.8,
+    "count": 76
+  }
 }
 ]);
 })();

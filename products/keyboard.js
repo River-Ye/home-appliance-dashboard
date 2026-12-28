@@ -3256,11 +3256,11 @@
     "score": 89,
     "price": {
       "currency": "TWD",
-      "amount": 6700,
-      "converted": 6700,
+      "amount": 6708,
+      "converted": 6708,
       "basis": "retailer_current",
-      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-27 Wooting 官網台灣地區 80HE+ 進入完整成品配置，ANSI、Tikken Medium、深色塑膠外殼、無旋鈕，合計 NT$6,700。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
+      "note": "Wooting 台灣地區官網 80HE+ 完整成品，ANSI、Tikken Medium、深色塑膠外殼、無旋鈕，合計 NT$6,708。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
       "status": "not_stated",

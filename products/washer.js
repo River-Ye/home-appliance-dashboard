@@ -2773,11 +2773,11 @@
     "name": "15kg DDM 變頻直立式洗衣機",
     "price": {
       "currency": "TWD",
-      "amount": 18905,
-      "converted": 18905,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 19490,
+      "converted": 19490,
+      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome 同AW-T26D1600XTA(MG)公開價NT$18,905，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome AW-T26D1600XTA(MG) 單機公開價 NT$19,490，未扣折價券、贈品或登記回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAI1GA900K9EPD/000001_1785143567.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD",

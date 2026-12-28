@@ -2346,23 +2346,22 @@
       "currency": "TWD",
       "amount": 26999,
       "converted": 26999,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
+      "note": "好市多 #155128 規格欄列 EFF3560VXB，15 人份單機含運 NT$26,999。需會員資格，未扣聯名卡或黑鑽會員回饋，安裝與特殊搬運費另確認。",
+      "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/heb/hf0/379632229416990.webp",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/Electrolux-60cm-UltimateCare-300-AirDry-Freestanding-Dishwasher/p/155128",
-    "buyLabel": "Costco 好市多（當日價格／供貨待確認）",
+    "buyLabel": "Costco 好市多",
     "specs": [
       "60cm 獨立式",
       "尺寸：寬 59.8 x 深 59.8 x 高 85 cm",
       "15 人份",
       "110V / 60Hz",
       "自動開門 AirDry",
-      "Costco 評價 4.3 / 32 則"
+      "Costco 評價 4.3 / 62 則（2026-12-28）"
     ],
-    "description": "Costco 評價不錯的洗碗機候選，依容量、安裝形式、電壓與進排水條件補進比較。",
+    "description": "這款 15 人份獨立式洗碗機有三層碗籃，洗程結束後會自動開門，加快餐具風乾。",
     "pros": [
       "容量與安裝形式清楚",
       "Costco 評價具參考性"
@@ -2372,7 +2371,7 @@
       "安裝與搬運費可能另計"
     ],
     "bestFor": "想買標準容量洗碗機並重視售後的人",
-    "recommendation": "好市多補充推薦：60 公分 15 人份 AirDry 獨立式洗碗機 評價不錯，補進洗碗機分類作為 Costco 候選比較。",
+    "recommendation": "適合經常一起清洗鍋具和餐具的家庭。確認廚房有足夠的開門空間，並先查清楚進排水與配送安裝費用。",
     "score": 87,
     "voltage": "110V / 60Hz；需確認進排水、接地與安裝空間",
     "warranty": "依 Costco 好市多商品頁與品牌 2 年保固標示",

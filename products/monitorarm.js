@@ -318,22 +318,22 @@
     "name": "27KG 57 吋鋁合金氣壓式螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 2749,
-      "converted": 2749,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 2899,
+      "converted": 2899,
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,749，購前請先確認供貨與實際金額。",
-      "retained": true
+      "confidence": "2026-12-28 核對相同版本、主商品價格及購買按鈕",
+      "note": "快樂桔子商城 T101-12U 黑、白兩款均為 NT$2,899，分別選取後都可加入購物車。未扣另領優惠券。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB69A900INQG2/000001_1745485048.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13989541",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "buyUrl": "https://www.ht88.com.tw/SalePage/Index/9523646",
+    "buyLabel": "快樂桔子商城",
     "specs": [
-      "支援 24-57 吋",
-      "承重 2-27kg",
-      "USB3.0 + Type-C",
-      "下臂可鎖定",
-      "鋁合金結構"
+      "支援 24–57 吋，49 或 57 吋曲面款另核對重量及孔距",
+      "承重 2–27 kg，曲面螢幕選架時需在實重上加 3 kg",
+      "VESA 75 × 75 或 100 × 100 mm",
+      "夾桌或穿桌適用桌板厚 1.2–4.5 cm，穿孔尺寸 1–6 cm",
+      "鋁合金結構，底座有 USB 3.0 及 Type-C 接口",
+      "下臂可鎖定"
     ],
     "description": "Happy Tech T101-12U 是 27kg 級大型螢幕支架，適合需要高承重與 USB/Type-C 底座的人。",
     "pros": [
@@ -343,13 +343,13 @@
     ],
     "cons": [
       "價格高於入門高承重支架",
-      "品牌能見度低於 Ergotron/Loctek"
+      "曲面螢幕要額外預留 3 kg 承重，VESA 內凹可能需墊片"
     ],
     "bestFor": "想找非 Raymii 的 57 吋高承重候選者。",
-    "recommendation": "高承重替代推薦：同樣 27kg，適合作為 Raymii 之外的比較選項。",
+    "recommendation": "安裝 49 或 57 吋曲面螢幕時，先將不含腳架的重量加 3 kg，再確認是否在 27 kg 上限內。確認 VESA 孔距和桌板厚度，選好夾桌或穿桌位置，建議兩人安裝。",
     "score": 86,
     "voltage": "無需用電；台灣通路",
-    "warranty": "依 PChome/供應商頁面；安裝前確認桌板厚度與 VESA 規格",
+    "warranty": "快樂桔子商城列明購買日起 7 天內故障可免運退換，後續保固期限請向通路確認。",
     "tags": [
       "懸臂支架",
       "57吋",
@@ -1358,22 +1358,21 @@
     "name": "17-32 吋 8KG/臂 雙螢幕氣壓式懸臂支架",
     "price": {
       "currency": "TWD",
-      "amount": 2840,
-      "converted": 2840,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 2990,
+      "converted": 2990,
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 2,840，購前請先確認供貨與實際金額。",
-      "retained": true
+      "confidence": "2026-12-28 核對相同版本、主商品價格及購買按鈕",
+      "note": "友均選物列 JTSA102 雙臂款 NT$2,990，查核時顯示有庫存且可加入購物車。未扣另領優惠券。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAX3NA900HNTEF/000001_1724123227.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=13335413",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://www.ubstore.com.tw/products/j5create-jtsa102",
+    "buyLabel": "UBStore 友均選物",
     "specs": [
-      "雙螢幕",
-      "每臂承重 8kg",
-      "支援 17-32 吋",
-      "VESA",
-      "夾桌/穿桌"
+      "雙螢幕氣壓式支架",
+      "每臂承重 8 kg",
+      "每台支援 17–32 吋",
+      "VESA 75 × 75 或 100 × 100 mm",
+      "可夾桌或穿桌，購前確認桌板厚度"
     ],
     "description": "j5create JTSA102 是雙螢幕支架，每臂 8kg，適合兩台 24/27/32 吋標準螢幕，不是 49 吋超寬螢幕方案。",
     "pros": [
@@ -1386,10 +1385,10 @@
       "雙 32 吋需確認總桌面寬度"
     ],
     "bestFor": "雙 24/27 吋辦公螢幕、或兩台輕量 32 吋螢幕。",
-    "recommendation": "雙螢幕推薦：如果你不是買超寬螢幕，而是保留雙螢幕配置，這台比單臂更合適。",
+    "recommendation": "適合雙螢幕配置，每台限 17 至 32 吋。先量桌板厚度，選好夾桌或穿桌位置，再逐台確認 VESA 孔距與不含腳架的重量。單臂限重 8 kg，不建議用於 34 吋以上或 49、57 吋超寬螢幕。",
     "score": 78,
     "voltage": "無需用電；台灣通路",
-    "warranty": "依 PChome/供應商頁面；安裝前確認桌板厚度與 VESA 規格",
+    "warranty": "友均選物標示保固 2 年，至原廠登錄可延長 6 個月。",
     "tags": [
       "懸臂支架",
       "雙螢幕",

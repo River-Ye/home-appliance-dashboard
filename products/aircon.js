@@ -1956,17 +1956,17 @@
     "recommendation": "冷專推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 24725,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 24725,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAFG6-A900KOTSW",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome 禾聯 HI-SL36 / HO-SL36",
+      "evidenceSnippet": "PChome DPAFG6-A900KOTSW 的 HI-SL36 / HO-SL36 完整機組於 2026-11-12 與 11-14 均為 NT$24,725，為 43 天追蹤期間最低價。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-28",
+      "note": "限 5 坪冷專室內外機組，原刊登含標準安裝，超出範圍另計。未扣個人券、點數或信用卡回饋。未回溯確認低價當日庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",

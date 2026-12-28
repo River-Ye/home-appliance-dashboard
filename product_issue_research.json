@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-28T07:41:31.341+08:00",
-    "total": 1372,
+    "checkedAt": "2026-12-28T01:25:35.819Z",
+    "total": 1373,
     "commonIssueProducts": 56,
-    "noCommonIssueProducts": 1316,
+    "noCommonIssueProducts": 1317,
     "pendingManualReview": 0,
     "commonIssues": 57,
     "searchUnavailable": 605,
@@ -79,9 +79,10 @@
       "2026-12-26 新增 SHARP DW-UW19HT-W、SHARP FU-S42T-L、Panasonic F-P90MH、ASUS 4G-BE58、TP-Link Deco BE65-5G 的逐型號研究。既有 1350 筆覆核及日期保留，405 筆逐人證據未變動。",
       "2026-12-26 本輪 1,355 款既有商品的批次搜尋未取得有效結果，另行跨站查詢並人工覆核 5 款新增商品及 8 款原有商品。既有候選連結的連通性檢查不取代人工判讀，搜尋失敗也未用來排除負評。",
       "2026-12-27 新增 Acerpure AP535-30W、Acerpure AP755-30W、TP-Link Archer NX505、TP-Link Archer GE400、SHARP DW-X6NT-W、HITACHI MRO-DCS3000 的逐型號研究。既有 1360 筆覆核及日期保留，405 筆逐人證據未變動。",
-      "2026-12-28 新增 Acerpure AD555-10W、D-Link G572、Coway AP-0425C、LG AS201SHU0、LG AS251CBZ0、TP-Link Deco BE25-Outdoor 的逐型號研究。既有 1366 筆覆核及日期保留，405 筆逐人證據未變動。"
+      "2026-12-28 新增 Acerpure AD555-10W、D-Link G572、Coway AP-0425C、LG AS201SHU0、LG AS251CBZ0、TP-Link Deco BE25-Outdoor 的逐型號研究。既有 1366 筆覆核及日期保留，405 筆逐人證據未變動。",
+      "2026-12-28 新增 Panasonic F-P50LH 的逐型號研究。既有 1372 筆覆核及日期保留，405 筆逐人證據未變動。"
     ],
-    "researchedThisRun": 6
+    "researchedThisRun": 1
   },
   "results": [
     {
@@ -275619,6 +275620,561 @@
             "targetHost": "reddit.com",
             "query": "site:reddit.com \"Deco BE25-Outdoor\" (problem OR issue OR defect OR failure)",
             "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Deco%20BE25-Outdoor%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "purifier-panasonic-f-p50lh",
+      "category": "purifier",
+      "brand": "Panasonic",
+      "model": "F-P50LH",
+      "name": "nanoe X 10 坪圓筒濾網空氣清淨機（陶瓷白）",
+      "identity": {
+        "canonicalModel": "F-P50LH",
+        "lookupLabel": "Panasonic F-P50LH",
+        "aliases": [
+          "Panasonic F-P50LH",
+          "nanoe X 10 坪圓筒濾網空氣清淨機（陶瓷白）"
+        ],
+        "evidenceUrl": "https://www.panasonic.com/tw/consumer/air-conditioner/air-purifier/f-p50lh.html"
+      },
+      "workflowStatus": "completed",
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 4,
+          "candidateUrls": [
+            "https://www.mobile01.com/topicdetail.php?f=168&t=6729333",
+            "https://www.mobile01.com/topicdetail.php?f=731&t=6777977",
+            "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=6777977",
+            "https://m.mobile01.com/topicdetail.php?f=731&t=6777977"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=168&t=6729333",
+              "title": "［已解決］Panasonic Smart 家電註冊中⋯ - Mobile01",
+              "snippet": "使用 F-P50LH 與 iPhone 13 Pro，面板走到 C9 之後 App 仍提示家電註冊失敗。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6777977",
+              "title": "#心得分享Panasonic空清機 - Mobile01",
+              "snippet": "留言者說自己買的是較小的 F-P50LH，用了幾天後異味指示燈無故轉紅。"
+            },
+            {
+              "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=6777977",
+              "title": "#心得分享Panasonic空清機 - Mobile01",
+              "snippet": "F-P50LH 的異味燈轉紅，發言者對偵測結果有疑慮。"
+            },
+            {
+              "url": "https://m.mobile01.com/topicdetail.php?f=731&t=6777977",
+              "title": "#心得分享Panasonic空清機 - Mobile01",
+              "snippet": "作者購買 F-P50LH 後質疑異味偵測燈顯示，並提及上網查到的說法。"
+            }
+          ],
+          "inspectedAt": "2026-12-28T01:24:29.834Z",
+          "note": "使用網路搜尋逐站查找候選，附同一查詢的 Google 重查入口。原頁判讀另記於人工覆核。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 4,
+          "candidateUrls": [
+            "https://www.ptt.cc/bbs/E-appliance/M.1674007552.A.044.html",
+            "https://www.ptt.cc/bbs/LivingGoods/M.1778558397.A.A49.html",
+            "https://www.ptt.cc/bbs/E-appliance/M.1680701125.A.301.html",
+            "https://www.ptt.cc/bbs/E-appliance/M.1698146184.A.12A.html"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.ptt.cc/bbs/E-appliance/M.1674007552.A.044.html",
+              "title": "[問題] Panasonic Smart 家電註冊失敗... - 看板 E-appliance - 批踢踢實業坊",
+              "snippet": "F-P50LH 連上家中網路後，面板由 C6 經 C8 至 C9，手機回報家電註冊失敗。"
+            },
+            {
+              "url": "https://www.ptt.cc/bbs/LivingGoods/M.1778558397.A.A49.html",
+              "title": "[問題] 家中有買空氣清淨機了還需要裝防霾紗窗 - 看板 LivingGoods - 批踢踢實業坊",
+              "snippet": "家中的 F-P50LH 在開窗後指示燈轉黃或紅，詢問搭配防霾紗窗是否有用。"
+            },
+            {
+              "url": "https://www.ptt.cc/bbs/E-appliance/M.1680701125.A.301.html",
+              "title": "[挑選] 臥室 空氣清淨機12K內 - 看板 E-appliance - 批踢踢實業坊",
+              "snippet": "四坪臥室選購清單列出 F-P50LH，提問涉及濾網清洗及耗材費。"
+            },
+            {
+              "url": "https://www.ptt.cc/bbs/E-appliance/M.1698146184.A.12A.html",
+              "title": "[挑選] - 看板 E-appliance - 批踢踢實業坊",
+              "snippet": "F-P50LH 是臥室更換清淨機的首項候選，作者原本用的是 Dyson TP02。"
+            }
+          ],
+          "inspectedAt": "2026-12-28T01:24:29.834Z",
+          "note": "使用網路搜尋逐站查找候選，附同一查詢的 Google 重查入口。原頁判讀另記於人工覆核。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "candidates_unverified_by_search_only",
+          "resultCount": 1,
+          "candidateUrls": [
+            "https://www.dcard.tw/f/house/p/257753842"
+          ],
+          "candidates": [
+            {
+              "url": "https://www.dcard.tw/f/house/p/257753842",
+              "title": "#求助 新家&有小寶寶空氣清淨機(內有選手) - 居家生活板 | Dcard",
+              "snippet": "新居有嬰兒，發文者把 F-P50LH 放在第三項，詢問甲醛處理的選購建議。"
+            }
+          ],
+          "inspectedAt": "2026-12-28T01:24:29.834Z",
+          "note": "使用網路搜尋逐站查找候選，附同一查詢的 Google 重查入口。原頁判讀另記於人工覆核。"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+          "searchUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "inspectedAt": "2026-12-28T01:24:29.834Z",
+          "note": "使用網路搜尋逐站查找候選，附同一查詢的 Google 重查入口。原頁判讀另記於人工覆核。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=168&t=6729333",
+          "title": "［已解決］Panasonic Smart 家電註冊中⋯ - Mobile01",
+          "locator": "主文 86694367，2023-01-18 11:52",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "store6927"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "使用 F-P50LH 與 iPhone 13 Pro，面板走到 C9 之後 App 仍提示家電註冊失敗。",
+          "specificReason": "與 PTT 同日 MTBD 文章的硬體、軟體與故障順序相同，描述高度重疊，保守按同一案例處理。其餘回覆未確認相同型號。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-28",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "與 PTT 同日 MTBD 文章的硬體、軟體與故障順序相同，描述高度重疊，保守按同一案例處理。其餘回覆未確認相同型號。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6777977",
+          "title": "#心得分享Panasonic空清機 - Mobile01",
+          "locator": "第 7 樓 87396122，2023-05-05",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "stevenGS"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "留言者說自己買的是較小的 F-P50LH，用了幾天後異味指示燈無故轉紅。",
+          "specificReason": "親身回報限這一位使用者，其所稱其他機種也有問題無從確認型號與原作者，未累計。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-28",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "親身回報限這一位使用者，其所稱其他機種也有問題無從確認型號與原作者，未累計。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=6777977",
+          "title": "#心得分享Panasonic空清機 - Mobile01",
+          "locator": "第一頁參數，第 7 樓 87396122",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "stevenGS"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "F-P50LH 的異味燈轉紅，發言者對偵測結果有疑慮。",
+          "specificReason": "頁碼參數指向同篇第七樓，作者、發文時間及內文相同，排除重複計數。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-28",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "頁碼參數指向同篇第七樓，作者、發文時間及內文相同，排除重複計數。"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://m.mobile01.com/topicdetail.php?f=731&t=6777977",
+          "title": "#心得分享Panasonic空清機 - Mobile01",
+          "locator": "行動版主題 6777977，第 7 樓",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "stevenGS"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者購買 F-P50LH 後質疑異味偵測燈顯示，並提及上網查到的說法。",
+          "specificReason": "這是同則回覆的手機版網址，未提供其他能夠獨立辨識且同型號的使用者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-28",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "這是同則回覆的手機版網址，未提供其他能夠獨立辨識且同型號的使用者。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1674007552.A.044.html",
+          "title": "[問題] Panasonic Smart 家電註冊失敗... - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance 主文，2023-01-18 10:05",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "MTBD"
+          ],
+          "independentAuthors": 1,
+          "sourceExcerpt": "F-P50LH 連上家中網路後，面板由 C6 經 C8 至 C9，手機回報家電註冊失敗。",
+          "specificReason": "這一則與 Mobile01 主文高度重合，同帳號的追問不重計，推文提到其他機型或沒有完整型號，無法成立六位獨立使用者。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-28",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "這一則與 Mobile01 主文高度重合，同帳號的追問不重計，推文提到其他機型或沒有完整型號，無法成立六位獨立使用者。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/LivingGoods/M.1778558397.A.A49.html",
+          "title": "[問題] 家中有買空氣清淨機了還需要裝防霾紗窗 - 看板 LivingGoods - 批踢踢實業坊",
+          "locator": "LivingGoods 主文，防霾紗窗提問段",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "nick761108"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "家中的 F-P50LH 在開窗後指示燈轉黃或紅，詢問搭配防霾紗窗是否有用。",
+          "specificReason": "作者說明了開窗時的環境變化，未主張感測器誤判，沒有併入無故紅燈案例。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-28",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "作者說明了開窗時的環境變化，未主張感測器誤判，沒有併入無故紅燈案例。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1680701125.A.301.html",
+          "title": "[挑選] 臥室 空氣清淨機12K內 - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance 主文，商品 3",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Sabaurila"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "四坪臥室選購清單列出 F-P50LH，提問涉及濾網清洗及耗材費。",
+          "specificReason": "是購買前的需求比較，文中的噪音問題指向其他品牌，未描述這台的故障。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-28",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "是購買前的需求比較，文中的噪音問題指向其他品牌，未描述這台的故障。"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1698146184.A.12A.html",
+          "title": "[挑選] - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance 主文，商品 1",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "kimchi0207"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "F-P50LH 是臥室更換清淨機的首項候選，作者原本用的是 Dyson TP02。",
+          "specificReason": "作者尚在比較預算內的四個選項，沒有實際使用這款 Panasonic 後的故障陳述。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-28",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "作者尚在比較預算內的四個選項，沒有實際使用這款 Panasonic 後的故障陳述。"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/257753842",
+          "title": "#求助 新家&有小寶寶空氣清淨機(內有選手) - 居家生活板 | Dcard",
+          "locator": "居家生活板 257753842 主文，選手 3",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "輔仁大學（未公開帳號）"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "新居有嬰兒，發文者把 F-P50LH 放在第三項，詢問甲醛處理的選購建議。",
+          "specificReason": "主文沒有買後使用經驗，頁內提到使用其他品牌的留言也不能作為這款機器的負評。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-28",
+          "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review",
+          "reason": "主文沒有買後使用經驗，頁內提到使用其他品牌的留言也不能作為這款機器的負評。"
+        }
+      ],
+      "reports": [],
+      "manualReview": {
+        "id": "purifier-panasonic-f-p50lh",
+        "category": "purifier",
+        "brand": "Panasonic",
+        "model": "F-P50LH",
+        "name": "nanoe X 10 坪圓筒濾網空氣清淨機（陶瓷白）",
+        "status": "completed",
+        "reviewedAt": "2026-12-28",
+        "reviewBatch": "purifier",
+        "decision": "no_common_issue",
+        "attestation": "manual_original_pages_reviewed",
+        "candidateDisposition": "F-P50LH 的 App 註冊失敗有跨站高度重疊文章，按一例計算。異味燈異常另有一位回報，同頁不同網址已去重。開窗後變色及選購需求另列。",
+        "reviewerNote": "逐筆讀取 Mobile01、PTT 和 Dcard 的 F-P50LH 原文與可見回覆，Reddit 此次查無相符結果。兩種問題分開計算，未將相近機種、轉述或未指明型號的留言合併。",
+        "candidateReviews": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=168&t=6729333",
+            "title": "［已解決］Panasonic Smart 家電註冊中⋯ - Mobile01",
+            "locator": "主文 86694367，2023-01-18 11:52",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "store6927"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "使用 F-P50LH 與 iPhone 13 Pro，面板走到 C9 之後 App 仍提示家電註冊失敗。",
+            "specificReason": "與 PTT 同日 MTBD 文章的硬體、軟體與故障順序相同，描述高度重疊，保守按同一案例處理。其餘回覆未確認相同型號。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-28",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6777977",
+            "title": "#心得分享Panasonic空清機 - Mobile01",
+            "locator": "第 7 樓 87396122，2023-05-05",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "stevenGS"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "留言者說自己買的是較小的 F-P50LH，用了幾天後異味指示燈無故轉紅。",
+            "specificReason": "親身回報限這一位使用者，其所稱其他機種也有問題無從確認型號與原作者，未累計。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-28",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=6777977",
+            "title": "#心得分享Panasonic空清機 - Mobile01",
+            "locator": "第一頁參數，第 7 樓 87396122",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "stevenGS"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "F-P50LH 的異味燈轉紅，發言者對偵測結果有疑慮。",
+            "specificReason": "頁碼參數指向同篇第七樓，作者、發文時間及內文相同，排除重複計數。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-28",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://m.mobile01.com/topicdetail.php?f=731&t=6777977",
+            "title": "#心得分享Panasonic空清機 - Mobile01",
+            "locator": "行動版主題 6777977，第 7 樓",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "stevenGS"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "作者購買 F-P50LH 後質疑異味偵測燈顯示，並提及上網查到的說法。",
+            "specificReason": "這是同則回覆的手機版網址，未提供其他能夠獨立辨識且同型號的使用者。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-28",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1674007552.A.044.html",
+            "title": "[問題] Panasonic Smart 家電註冊失敗... - 看板 E-appliance - 批踢踢實業坊",
+            "locator": "E-appliance 主文，2023-01-18 10:05",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "MTBD"
+            ],
+            "independentAuthors": 1,
+            "sourceExcerpt": "F-P50LH 連上家中網路後，面板由 C6 經 C8 至 C9，手機回報家電註冊失敗。",
+            "specificReason": "這一則與 Mobile01 主文高度重合，同帳號的追問不重計，推文提到其他機型或沒有完整型號，無法成立六位獨立使用者。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-28",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/LivingGoods/M.1778558397.A.A49.html",
+            "title": "[問題] 家中有買空氣清淨機了還需要裝防霾紗窗 - 看板 LivingGoods - 批踢踢實業坊",
+            "locator": "LivingGoods 主文，防霾紗窗提問段",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "nick761108"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "家中的 F-P50LH 在開窗後指示燈轉黃或紅，詢問搭配防霾紗窗是否有用。",
+            "specificReason": "作者說明了開窗時的環境變化，未主張感測器誤判，沒有併入無故紅燈案例。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-28",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1680701125.A.301.html",
+            "title": "[挑選] 臥室 空氣清淨機12K內 - 看板 E-appliance - 批踢踢實業坊",
+            "locator": "E-appliance 主文，商品 3",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "Sabaurila"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "四坪臥室選購清單列出 F-P50LH，提問涉及濾網清洗及耗材費。",
+            "specificReason": "是購買前的需求比較，文中的噪音問題指向其他品牌，未描述這台的故障。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-28",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1698146184.A.12A.html",
+            "title": "[挑選] - 看板 E-appliance - 批踢踢實業坊",
+            "locator": "E-appliance 主文，商品 1",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "kimchi0207"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "F-P50LH 是臥室更換清淨機的首項候選，作者原本用的是 Dyson TP02。",
+            "specificReason": "作者尚在比較預算內的四個選項，沒有實際使用這款 Panasonic 後的故障陳述。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-28",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          },
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/f/house/p/257753842",
+            "title": "#求助 新家&有小寶寶空氣清淨機(內有選手) - 居家生活板 | Dcard",
+            "locator": "居家生活板 257753842 主文，選手 3",
+            "exactModel": true,
+            "reviewedAuthors": [
+              "輔仁大學（未公開帳號）"
+            ],
+            "independentAuthors": 0,
+            "sourceExcerpt": "新居有嬰兒，發文者把 F-P50LH 放在第三項，詢問甲醛處理的選購建議。",
+            "specificReason": "主文沒有買後使用經驗，頁內提到使用其他品牌的留言也不能作為這款機器的負評。",
+            "outcome": "excluded",
+            "reviewedAt": "2026-12-28",
+            "reviewBasis": "manual_original_web_page_and_named_author_model_boundary_review"
+          }
+        ],
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard",
+          "Reddit"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          }
+        ],
+        "representativeSources": [
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=168&t=6729333",
+            "title": "［已解決］Panasonic Smart 家電註冊中⋯ - Mobile01"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6777977",
+            "title": "#心得分享Panasonic空清機 - Mobile01"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://www.mobile01.com/topicdetail.php?f=731&p=1&t=6777977",
+            "title": "#心得分享Panasonic空清機 - Mobile01"
+          },
+          {
+            "platform": "Mobile01",
+            "url": "https://m.mobile01.com/topicdetail.php?f=731&t=6777977",
+            "title": "#心得分享Panasonic空清機 - Mobile01"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1674007552.A.044.html",
+            "title": "[問題] Panasonic Smart 家電註冊失敗... - 看板 E-appliance - 批踢踢實業坊"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/LivingGoods/M.1778558397.A.A49.html",
+            "title": "[問題] 家中有買空氣清淨機了還需要裝防霾紗窗 - 看板 LivingGoods - 批踢踢實業坊"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1680701125.A.301.html",
+            "title": "[挑選] 臥室 空氣清淨機12K內 - 看板 E-appliance - 批踢踢實業坊"
+          },
+          {
+            "platform": "PTT",
+            "url": "https://www.ptt.cc/bbs/E-appliance/M.1698146184.A.12A.html",
+            "title": "[挑選] - 看板 E-appliance - 批踢踢實業坊"
+          },
+          {
+            "platform": "Dcard",
+            "url": "https://www.dcard.tw/f/house/p/257753842",
+            "title": "#求助 新家&有小寶寶空氣清淨機(內有選手) - 居家生活板 | Dcard"
+          }
+        ]
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-28",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
+          },
+          {
+            "platform": "Reddit",
+            "targetHost": "reddit.com",
+            "query": "site:reddit.com \"F-P50LH\" (災情 OR 問題 OR 故障 OR 負評)",
+            "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22F-P50LH%22%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E8%B2%A0%E8%A9%95)"
           }
         ]
       }

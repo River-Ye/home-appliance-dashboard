@@ -1514,7 +1514,7 @@
       "status": "not_stated",
       "note": "不涉及到府安裝；需USB接收器連接埠，不是Bluetooth滑鼠。"
     },
-    "image": "https://www.cdn-tkec.tw/image/product/201107/117872_M.jpg?t=20251201161001",
+    "image": "https://resource.logitech.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/m185/gallery/m185-gallery-1-grey-emea.png",
     "buyUrl": "https://www.tk3c.com/product/117872",
     "buyLabel": "燦坤3C",
     "specs": [
@@ -3836,17 +3836,17 @@
   "recommendation": "可與小型 ZA13-DW 和大型低背 FK1-DW 比較握型；4K 使用者可按續航需求切回較低回報率。",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 4750,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-19",
-    "note": "Lowcast 同 PChome 刊登的 2026-11-10 日內最低為 NT$4,750、收盤 NT$4,990，未取得該日可購存檔與折扣條件；不把本次 11/17 起的現行優惠回推為前一日證據。BigGo 其他通路價缺同日交易證據，個人賣場也排除。"
+    "converted": 4750,
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900K2FUA",
+    "sourceTitle": "PChome｜ZOWIE ZA12-DW 淺灰 4K 無線電競滑鼠",
+    "evidenceSnippet": "2026-11-26，PChome DCAN33-A900K2FUA（ZOWIE ZA12-DW 淺灰 4K）單件 NT$4,990，滿 NT$2,000 現折 NT$240，公開折扣價 NT$4,750，庫存 20 件。",
+    "sourceKind": "retailer_page",
+    "confidence": "medium",
+    "checkedAt": "2026-12-28",
+    "note": "核對 11 月 24 至 30 日公開活動、同日原頁和庫存，與 Lowcast 同刊登 98 天最低價一致。未扣個人券、點數或信用卡回饋。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -3940,17 +3940,17 @@
   "recommendation": "和高背 ZA12-DW、較小 FK2-DW 試握比較，依手掌長度和掌心支撐選擇；4K 回報率會縮短續航。",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 4750,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-20",
-    "note": "Lowcast 同 PChome SKU 11/10 日內最低 NT$4,750，但未取得當日可購庫存與優惠條件；現行 11/17–11/23 活動只證明本次現價，不回推過去。Yahoo 4,990 為本次備援現價；BigGo 原頁受阻，不採個人賣場、券、點數及信用卡回饋。"
+    "converted": 4750,
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900K2FU6",
+    "sourceTitle": "PChome｜ZOWIE FK1-DW 淺灰 4K 無線電競滑鼠",
+    "evidenceSnippet": "2026-11-26，PChome DCAN33-A900K2FU6（ZOWIE FK1-DW 淺灰 4K）單件 NT$4,990，滿 NT$2,000 現折 NT$240，公開折扣價 NT$4,750，庫存 11 件。",
+    "sourceKind": "retailer_page",
+    "confidence": "medium",
+    "checkedAt": "2026-12-28",
+    "note": "核對 11 月 24 至 30 日公開活動、同日原頁和庫存，與 Lowcast 同刊登 98 天最低價一致。未扣個人券、點數或信用卡回饋。"
   },
   "issueResearch": {
     "status": "no_common_issue",

@@ -1391,17 +1391,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 12816,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-12-15",
-      "note": "2026-12-15 追蹤低點 NT$12,816，但原日主商品名稱與規格均未確認為深色版。"
+      "converted": 12816,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DEDD8C-A900FK2JV",
+      "sourceTitle": "PChome｜Apexgaming LUMI 深色 120 × 60 公分",
+      "evidenceSnippet": "2026-12-27，PChome DEDD8C-A900FK2JV 的 LUMI 黑色玻璃桌原價 NT$14,990，單件 95 折後滿額再享 9 折，公開折扣價 NT$12,816，庫存 5 件。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-28",
+      "note": "同刊登規格圖明列黑色與 120 × 60 公分，折扣價與 Lowcast 12 月 26 日紀錄及 94 天最低價相同。未扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

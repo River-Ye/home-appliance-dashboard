@@ -1737,15 +1737,15 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/C0FA586EC4-SP-18495887.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 7191,
-      "converted": 7191,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 Yahoo購物中心同HDM-0841公開價NT$7,191，未另扣個人券、點數與信用卡回饋。公開活動至2027-09-30T23:00:59+08:00。",
+      "amount": 7990,
+      "converted": 7990,
+      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
+      "note": "PChome 禾聯 HDM-0841 8 公斤熱風式單機 NT$7,990，頁面列贈送拆箱定位。排風施工、疊架與特殊搬運費請另確認。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/HERAN%E7%A6%BE%E8%81%AF-8KG-%E4%B9%BE%E8%A1%A3%E6%A9%9F-HDM-0841-11396347.html",
+    "buyLabel": "PChome 24h 購物",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAIB6-A900IBUZM",
     "specs": [
       "烘衣機：HERAN禾聯 8KG 乾衣機 HDM-0841",
       "容量：8kg",
@@ -1830,10 +1830,10 @@
       ]
     },
     "retailerRating": {
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/HERAN%E7%A6%BE%E8%81%AF-8KG-%E4%B9%BE%E8%A1%A3%E6%A9%9F-HDM-0841-11396347.html",
-      "value": 5,
-      "count": 6,
-      "checkedAt": "2026-12-26"
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DPAIB6-A900IBUZM",
+      "value": 4.8,
+      "count": 25,
+      "checkedAt": "2026-12-28"
     }
   },
   {

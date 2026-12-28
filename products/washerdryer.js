@@ -3258,11 +3258,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 64201,
-      "converted": 64201,
+      "amount": 67860,
+      "converted": 67860,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "myfone 左開款 NA-LX128EL 網路限定價 NT$64,201，含基本安裝及舊機回收，未扣登錄贈品或回饋。"
+      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
+      "note": "myfone 左開款 NA-LX128EL 網路限定價 NT$67,860，含基本安裝及舊機回收，未扣登錄贈品或回饋。"
     },
     "installation": {
       "status": "included_basic",
