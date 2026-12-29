@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-29",
   "sourcePolicy": "本站共 21 類尺寸、13 類重量研究，尺寸涵蓋 電視、Soundbar、冷氣、洗衣機、烘衣機、洗烘衣機(多功能型)、電子衣櫥（衣物護理機）、床包、棉被、枕頭、冰箱、咖啡機、多功能氣炸烤箱／微波爐、洗碗機、熱水器、免治馬桶、網路交換器、螢幕燈、滑鼠、鍵盤、滑鼠墊。優先採 exact-model／相同版本的官方產品頁、官方規格表或官方 PDF，其次為可信新品通路。只採本體／機身／明確組件的尺寸與淨重，排除包裝、外箱尺寸與毛重；來源沒有明示軸序時不自行推定。既有家電與床包、棉被、枕頭維持 cm／kg，滑鼠、鍵盤與滑鼠墊使用 mm／g 並保留來源軸序。滑鼠墊厚度、床包可包覆高度另列；棉被的填充重量與整件淨重分開記錄。冷氣分列室內機與室外機，熱泵複合熱水器分列主機與儲槽。generatedAt 為最新證據批次日期，既有逐筆 checkedAt 與 weightCheckedAt 保留原查核日期，不表示重新查核。",
   "results": [
     {
@@ -11894,6 +11894,80 @@
           "title": "日立台灣比較清單",
           "outcome": "481 mm 標為不含把手，與特色頁不符。採說明書及特色頁給出的整機尺寸。"
         }
+      ]
+    },
+    {
+      "id": "washerdryer-whirlpool-wwhd13801bw",
+      "category": "washerdryer",
+      "brand": "Whirlpool",
+      "model": "WWHD13801BW",
+      "name": "Oxycare Evo 13／8 公斤活氧洗脫烘（極光白）",
+      "dimension": "尺寸：寬 60 x 深 65.3 x 高 85 cm",
+      "sourceUrl": "https://firestore.googleapis.com/v1/projects/whirlpool-master/databases/(default)/documents/tw/products/list/lcpgU9as8zGJTEEeWhr0",
+      "sourceTitle": "台灣惠而浦 WWHD13801BW Oxycare Evo 官方產品規格",
+      "checkedAt": "2026-12-29",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "evidenceSnippet": "WWHD13801BW 原廠尺寸按寬、高、深列 600 × 850 × 653 mm，換算尺寸：寬 60 x 深 65.3 x 高 85 cm。",
+      "weight": "重量：83 kg",
+      "weightSourceUrl": "https://firestore.googleapis.com/v1/projects/whirlpool-master/databases/(default)/documents/tw/products/list/lcpgU9as8zGJTEEeWhr0",
+      "weightSourceTitle": "台灣惠而浦 WWHD13801BW Oxycare Evo 官方產品規格",
+      "weightEvidenceSnippet": "WWHD13801BW 原廠容量、電源及尺寸同表列本體重量：83 kg。",
+      "weightCheckedAt": "2026-12-29",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true,
+      "corroboratingSources": [
+        "https://www.unbox.tw/product/%E3%80%90%E6%83%A0%E8%80%8C%E6%B5%A6%E3%80%91%E7%AC%AC%E5%85%AD%E6%84%9F%E6%99%BA%E8%83%BD%E6%B4%BB%E6%B0%A7%E6%A5%B5%E6%B7%A8%E6%B4%97%E8%84%AB%E7%83%98-%E7%99%BD-wwhd13801bw"
+      ]
+    },
+    {
+      "id": "washerdryer-whirlpool-wwhd13801bg",
+      "category": "washerdryer",
+      "brand": "Whirlpool",
+      "model": "WWHD13801BG",
+      "name": "Oxycare Evo 13／8 公斤活氧洗脫烘（曜石灰）",
+      "dimension": "尺寸：寬 60 x 深 65.3 x 高 85 cm",
+      "sourceUrl": "https://firestore.googleapis.com/v1/projects/whirlpool-master/databases/(default)/documents/tw/products/list/jorAv2NKaqiuYV8F32wl",
+      "sourceTitle": "台灣惠而浦 WWHD13801BG Oxycare Evo 官方產品規格",
+      "checkedAt": "2026-12-29",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "evidenceSnippet": "WWHD13801BG 原廠尺寸按寬、高、深列 600 × 850 × 653 mm，換算尺寸：寬 60 x 深 65.3 x 高 85 cm。",
+      "weight": "重量：83 kg",
+      "weightSourceUrl": "https://firestore.googleapis.com/v1/projects/whirlpool-master/databases/(default)/documents/tw/products/list/jorAv2NKaqiuYV8F32wl",
+      "weightSourceTitle": "台灣惠而浦 WWHD13801BG Oxycare Evo 官方產品規格",
+      "weightEvidenceSnippet": "WWHD13801BG 原廠容量、電源及尺寸同表列本體重量：83 kg。",
+      "weightCheckedAt": "2026-12-29",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true,
+      "corroboratingSources": [
+        "https://www.unbox.tw/product/%E3%80%90%E6%83%A0%E8%80%8C%E6%B5%A6%E3%80%91%E7%AC%AC%E5%85%AD%E6%84%9F%E6%99%BA%E8%83%BD%E6%B4%BB%E6%B0%A7%E6%A5%B5%E6%B7%A8%E6%B4%97%E8%84%AB%E7%83%98-%E6%9B%9C%E7%9F%B3%E7%81%B0-wwhd13801bg"
+      ]
+    },
+    {
+      "id": "waterheater-rinnai-rua-ud1650wf",
+      "category": "waterheater",
+      "brand": "Rinnai",
+      "model": "RUA-UD1650WF",
+      "name": "UFB 16 公升增壓瓦斯熱水器（屋內強制排氣）",
+      "dimension": "尺寸：寬 33 x 深 20 x 高 57.2 cm",
+      "sourceUrl": "https://www.hc888.com.tw/product/rinnai-rua-ud1650wf-16l-water-heater/",
+      "sourceTitle": "林內 UFB 屋內型 16L 強制排氣熱水器 RUA-UD1650WF - 宏騏水電廚具衛浴材料裝修",
+      "checkedAt": "2026-12-29",
+      "confidence": "medium",
+      "isOfficialSource": false,
+      "evidenceSnippet": "宏騏 RUA-UD1650WF 外觀與接管圖明列寬 330、高 572、深 200 mm，換算尺寸：寬 33 x 深 20 x 高 57.2 cm。東隆與世傑同款外觀表一致。發表會報導另列高 47.8、深 17.5 cm，未採該組數值，施工仍須依原廠圖面核對。",
+      "weight": "重量：11.8 kg",
+      "weightSourceUrl": "https://www.hc888.com.tw/product/rinnai-rua-ud1650wf-16l-water-heater/",
+      "weightSourceTitle": "林內 UFB 屋內型 16L 強制排氣熱水器 RUA-UD1650WF - 宏騏水電廚具衛浴材料裝修",
+      "weightEvidenceSnippet": "宏騏 RUA-UD1650WF 機身規格及 Mobile01 同款發表會報導均列本體重量：11.8 kg。",
+      "weightCheckedAt": "2026-12-29",
+      "weightConfidence": "medium",
+      "weightIsOfficialSource": false,
+      "corroboratingSources": [
+        "https://www.panashop.com.tw/prod/RUA-UD1650WF",
+        "https://www.shihjie.com/m/product-info.php?id=11020",
+        "https://www.mobile01.com/topicdetail.php?f=168&t=7275866"
       ]
     }
   ]

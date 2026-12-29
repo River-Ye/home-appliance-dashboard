@@ -1346,7 +1346,20 @@
         "note": "2026-12-24 HOLA 014381508 90/10 可水洗長效防蟎羽絨冬被加大 單件 NT$8,784。未另扣任選三件折扣或個人折價券。"
       },
       "buyLabel": "HOLA 台灣官方商城",
-      "buyUrl": "https://www.hola.com.tw/p/014381508"
+      "buyUrl": "https://www.hola.com.tw/p/014381508",
+      "historicalLow": {
+        "status": "found",
+        "amount": 8784,
+        "currency": "TWD",
+        "converted": 8784,
+        "sourceUrl": "https://www.hola.com.tw/p/014381508",
+        "sourceTitle": "HOLA 90/10 可水洗長效防蟎羽絨冬被加大 014381508",
+        "evidenceSnippet": "2026-12-24 至 2026-12-28 間，HOLA 90/10 可水洗長效防蟎羽絨冬被加大（014381508）有 5 天的主商品頁顯示單件 NT$8,784，可加入購物車。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-29",
+        "note": "主商品編號 014381508，210 × 240 公分加大規格。單件價格未計全館任三件折扣及個人優惠券。"
+      }
     });
   }
 

@@ -1279,9 +1279,9 @@
       "currency": "TWD",
       "amount": 56990,
       "converted": 56990,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同65C8L公開價NT$56,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 65C8L 單件 NT$56,990。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K2L4V/000001_1784823240.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12177125",
@@ -1380,8 +1380,8 @@
       "currency": "TWD",
       "amount": 30990,
       "converted": 30990,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同65A400M公開價NT$30,990，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 65A400M 單件 NT$30,990。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADO2A900K39X4/000001_1781238906.jpg",
@@ -1691,10 +1691,10 @@
     "name": "65 型 4K 144Hz Mini LED 量子點遊戲 Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 27965,
-      "converted": 27965,
-      "confidence": "2026-12-28 核對主商品編號 11967006、單件優惠及配送條件",
-      "note": "2026-12-28 Yahoo 購物中心自營 J65-770 單件 85 折，NT$32,900 折後 NT$27,965，活動至 2026/12/29 06:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
+      "amount": 32900,
+      "converted": 32900,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 J65-770 單件 NT$32,900。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/0949399BA2-SP-21971770.jpg",
@@ -2003,10 +2003,10 @@
     "name": "65型 4K QLED 120Hz Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 15990,
-      "converted": 15990,
-      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
-      "note": "PChome CQ-65QX250 單機公開價 NT$15,990，未扣折價券、贈品或登記回饋。",
+      "amount": 14391,
+      "converted": 14391,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome CQ-65QX250 單件 NT$14,391。所列金額已按 9 折計算，活動至 2026/12/29 08:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
@@ -3213,17 +3213,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 19700,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-26",
-      "note": "已查全聯全電商、momo、Yahoo、BigGo、FindPrice 與 SAMPO exact-model 資料；NT$19,710 為本次現價，momo 與 Yahoo 原 exact-model 頁目前皆無展售，未找到可驗證的可信新品歷史最低價。"
+      "converted": 19700,
+      "sourceUrl": "https://www.yk01.com.tw/products/em-70rf130",
+      "sourceTitle": "雅光電器 SAMPO 聲寶 70 吋 4K Google TV 顯示器 EM-70RF130",
+      "evidenceSnippet": "2026-12-15 至 2026-12-28 間，雅光電器 SAMPO 聲寶 70 吋 4K Google TV 顯示器（EM-70RF130）有 14 天的主商品頁顯示單件 NT$19,700，可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "同品號單台售價，未計個人優惠、刷卡或回饋。配送、安裝及回收費用需另確認。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4547,17 +4547,17 @@
   "recommendation": "新版比較：保留合格舊款，用完整台灣SKU、公開主價、面板/平台取捨及安裝邊界選購，不因新線發布推原款停產。",
   "releaseDate": "2026",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 23999,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-04",
-    "note": "65M450RP已獨立查BigGo exact比價/歷史入口及可信原通路主商品頁；未取得帶日期的同SKU新品歷史最低點。排除Yahoo拍賣混選、回饋、未核店家條件和其他尺寸。現價23999不推史低；Feebee TLS不可讀另列限制。"
+    "converted": 23999,
+    "sourceUrl": "https://cost.twgoodie.com/product/162412",
+    "sourceTitle": "好市多必買推薦｜東芝 65M450RP 65 吋 QLED 顯示器 #162412 網購歷史價格",
+    "evidenceSnippet": "2026-10-25 的好市多 #162412 東芝 65M450RP 65 吋 QLED 顯示器 網購最低紀錄為 NT$23,999。2026-11-25 至 2026-12-28 間另有 30 天的好市多原頁顯示同價、有庫存且可加入購物車。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-29",
+    "note": "以同貨號公開網購價格為準。好市多購買需會員資格，不含聯名卡、黑鑽會員回饋或個人優惠。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -4602,11 +4602,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 62605,
-    "converted": 62605,
+    "amount": 65900,
+    "converted": 65900,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
-    "note": "2026-12-28 Yahoo 購物中心 75Z770ST 單件 NT$62,605，單件享 95 折，活動至 2026/12/29 06:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+    "note": "2026-12-29 Yahoo 購物中心 75Z770ST 單件 NT$65,900。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4735,17 +4735,17 @@
   "recommendation": "新版比較：保留合格舊款，用完整台灣SKU、公開主價、面板/平台取捨及安裝邊界選購，不因新線發布推原款停產。",
   "releaseDate": "2026",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 62999,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-04",
-    "note": "75ZXSP已獨立查BigGo exact比價/歷史入口及可信原通路主商品頁；未取得帶日期的同SKU新品歷史最低點。排除Yahoo拍賣混選、回饋、未核店家條件和其他尺寸。現價62999不推史低；Feebee TLS不可讀另列限制。"
+    "converted": 62999,
+    "sourceUrl": "https://cost.twgoodie.com/product/162404",
+    "sourceTitle": "好市多必買推薦｜東芝 75ZXSP 75 吋 RGB Mini LED 顯示器 #162404 網購歷史價格",
+    "evidenceSnippet": "2026-10-25 的好市多 #162404 東芝 75ZXSP 75 吋 RGB Mini LED 顯示器 網購最低紀錄為 NT$62,999。2026-11-24 至 2026-12-28 間另有 27 天的好市多原頁顯示同價、有庫存且可加入購物車。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-29",
+    "note": "以同貨號公開網購價格為準。好市多購買需會員資格，不含聯名卡、黑鑽會員回饋或個人優惠。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -4828,17 +4828,17 @@
   "recommendation": "新版比較：保留合格舊款，用完整台灣SKU、公開主價、面板/平台取捨及安裝邊界選購，不因新線發布推原款停產。",
   "releaseDate": "2026",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 33999,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-04",
-    "note": "75M450RP已獨立讀BigGo exact價史入口及Costco162408主頁33999。比價有PChome/Yahoo47900、拍賣混選更低價與Costco33999，沒有帶日期可驗的可信新品歷史最低點；不承接65吋史低或以33999現價推史低。"
+    "converted": 33999,
+    "sourceUrl": "https://cost.twgoodie.com/product/162408",
+    "sourceTitle": "好市多必買推薦｜東芝 75M450RP 75 吋 QLED 顯示器 #162408 網購歷史價格",
+    "evidenceSnippet": "2026-10-25 的好市多 #162408 東芝 75M450RP 75 吋 QLED 顯示器 網購最低紀錄為 NT$33,999。2026-11-24 至 2026-12-28 間另有 34 天的好市多原頁顯示同價、有庫存且可加入購物車。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-29",
+    "note": "以同貨號公開網購價格為準。好市多購買需會員資格，不含聯名卡、黑鑽會員回饋或個人優惠。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -4987,11 +4987,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 40841,
-    "converted": 40841,
+    "amount": 42990,
+    "converted": 42990,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
-    "note": "2026-12-28 Yahoo 購物中心 65C7L 單件 NT$40,841，單件享 95 折，活動至 2026/12/29 06:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+    "note": "2026-12-29 Yahoo 購物中心 65C7L 單件 NT$42,990。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",

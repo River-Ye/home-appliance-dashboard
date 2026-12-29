@@ -155,17 +155,17 @@
     "recommendation": "辦公推薦：先確認98鍵緊湊數字區與線性手感；若每天開背光，應預留充電時間。現價2690元可作預算基準，但查到的父商品低點不能證明此台灣石墨黑SKU史低；重度競技玩家另看有明確回報率與有線功能的款式。",
     "releaseDate": "2025-09-09",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2490,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "已查ECPRO羅技官方店追蹤與BigGo/PChome價格歷史；ECPRO僅两筆2690且未分SKU，BigGo2160為三色共用父商品且當時折扣條件不可還原。不能證明台灣石墨黑920-013578的同版本史低，不以現價2690推定；以預算與需求決定，非急用可追蹤公開促銷。"
+      "converted": 2490,
+      "sourceUrl": "https://store.logitech.tw/products/k98m?variant=43052241354775",
+      "sourceTitle": "羅技台灣網路旗艦店｜ALTO KEYS K98M 大理石線性軸石墨黑中文鍵盤（920-013578）",
+      "evidenceSnippet": "2026-11-02 及 11-03 的旗艦店原頁記錄均顯示 ALTO KEYS K98M 大理石線性軸石墨黑中文鍵盤（920-013578）單件由 NT$2,690 降至 NT$2,490，可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "採台灣旗艦店同色同料號新品的歷日折扣，未計個人券、點數、刷卡回饋或贈品折價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -710,9 +710,8 @@
       "amount": 4840,
       "converted": 4840,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-25 PChome 同RZ03-04981500-R3T1公開價NT$4,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。",
-      "retained": true
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome RZ03-04981500-R3T1 單件 NT$4,840。單件已達滿額門檻，所列金額已折 NT$150，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1204,9 +1203,8 @@
       "amount": 16290,
       "converted": 16290,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-01 PChome 同90MP03MA-BKTA01公開價NT$16,290，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
-      "retained": true
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome 90MP03MA-BKTA01 單件 NT$16,290。單件已達滿額門檻，下單折 NT$200，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2708,17 +2706,17 @@
     "warranty": "台灣官方2年有限硬體保固；保留發票向Logitech台灣客服申請，拆機／換軸前先洽原廠。",
     "releaseDate": "2024-09-17",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "9/1canonical948兩站價格搜尋無結果；飛比logitech g915原列表myfone觸感黑3990、良興有線觸感黑3990、原價屋有線3990皆為當時價格，沒有同SKU日期曲線；無線LIGHTSPEED/TKL及線性軸分開。BigGo原頁已核Yahoo觸感3990/myfone觸感3990；PChome3690標最高折300但父組未還原軸且無歷史日期，不採作同SKU史低。"
+      "converted": 3990,
+      "sourceUrl": "https://store.logitech.tw/products/g915x-wired?variant=41731531178007",
+      "sourceTitle": "羅技台灣網路旗艦店｜G915 X 有線黑色中文觸感軸（920-012948）",
+      "evidenceSnippet": "2026-12-04 至 2026-12-28 間，19 個不同日期的旗艦店原頁記錄顯示 G915 X 有線黑色中文觸感軸 920-012948 單件由 NT$5,490 降至 NT$3,990，可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "採台灣旗艦店同料號新品的歷日公開折扣，不含個人券、點數、信用卡回饋或贈品折價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2806,17 +2804,17 @@
     "warranty": "台灣官方2年有限硬體保固；保留發票向Logitech台灣客服申請，拆機／換軸前先洽原廠。",
     "releaseDate": "2024-12-17",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "9/1canonicalSKU於飛比、BigGo實查無結果；原BigGo PRO X TKL RAPID列表momo桃紅4490、三井桃色4490未顯日期曲線；3780黑/3640白不同色SKU，3683英文福利、3880未知賣家、PChome4190未鎖桃版故排除。不能依漲跌額回推出史低。飛比rapid pro原列表另核PChome/良興/環球桃4490无歷史日期，白4355不同色不採。"
+      "converted": 3990,
+      "sourceUrl": "https://store.logitech.tw/products/proxtklrapid?country=TW&currency=TWD&variant=41831729889303",
+      "sourceTitle": "羅技台灣網路旗艦店｜PRO X TKL RAPID 桃紅中文磁軸鍵盤（920-013257）",
+      "evidenceSnippet": "2026-11-02 及 11-03 的旗艦店原頁記錄均顯示 PRO X TKL RAPID 桃紅中文磁軸鍵盤（920-013257）單件由 NT$6,490 降至 NT$3,990，可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "採台灣旗艦店同色同料號新品的歷日折扣，未計個人券、點數、刷卡回饋或贈品折價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2896,17 +2894,17 @@
     "recommendation": "在需要中文鍵帽、低機身與三模連線時具吸引力；先確認習慣短行程與沒有數字區，若偏好磁軸、可換軸或長時間全亮燈使用，應比較其他取向。",
     "releaseDate": "2024-07-25",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2690,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "所選台灣官方店與PChome黑色無線成品均3290元，屬查核現價。exact 920-012578 歷史最低價及飛比查詢無合格來源。Chrome讀BigGo實際logitech g515結果，混有Wired／RAPID／配件與多規格父頁；所選Coupang黑色LIGHTSPEED歷史表有2026-06-03 01:28的4670元及2026-08-11 17:16的4720元，但未核實台灣中文茶軸SKU，不採；PChome DSARAT-A900IODBH 顯示2990且標『最高折300』、黑白共用頁，不直接當本版可驗證史低。"
+      "converted": 2690,
+      "sourceUrl": "https://store.logitech.tw/products/g515-lightspeed-tkl",
+      "sourceTitle": "羅技台灣網路旗艦店｜G515 LIGHTSPEED TKL 黑色中文 GL 茶軸（920-012578）",
+      "evidenceSnippet": "2026-12-04 至 2026-12-28 間，20 個不同日期的旗艦店原頁記錄顯示 G515 LIGHTSPEED TKL 黑色中文 GL 茶軸 920-012578 單件由 NT$4,490 降至 NT$2,690，可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "採台灣旗艦店同料號新品的歷日公開折扣，不含個人券、點數、信用卡回饋或贈品折價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

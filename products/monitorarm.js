@@ -1146,9 +1146,9 @@
       "currency": "TWD",
       "amount": 4750,
       "converted": 4750,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-26 PChome 同LX Pro公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "note": "2026-12-29 PChome LX Pro 單件 NT$4,750。單件已達滿額門檻，所列金額已折 NT$240，活動至 2027/01/04 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCAGUSA900K7CD8/000001_1789035732.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGUS-A900K7CD8",
@@ -1568,8 +1568,8 @@
       "currency": "TWD",
       "amount": 2901,
       "converted": 2901,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同BSH01公開價NT$2,901，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome BSH01 單件 NT$2,901。單件 9 折後再折 NT$240，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGU1A900I6WCY/000001_1754374453.jpg",
@@ -1672,8 +1672,8 @@
       "currency": "TWD",
       "amount": 4791,
       "converted": 4791,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-22 PChome 同BDH01公開價NT$4,791，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome BDH01 單件 NT$4,791。單件 9 折後再折 NT$600，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGU1A900IX2MD/000001_1749518938.jpg",
@@ -1978,8 +1978,8 @@
       "currency": "TWD",
       "amount": 1130,
       "converted": 1130,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "PChome 24h ZENO M10 10-347-02 承重 10 kg，單件滿 600 元下單再折 60 元，折後 NT$1,130，優惠至 2026-12-28。未扣會員券或回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome ZENO M10 單件 NT$1,130。單件已達滿額門檻，所列金額已折 NT$60，活動至 2027/01/04 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBAKFA900HAFJO/000001_1709791102.jpg",
@@ -2488,16 +2488,16 @@
       "currency": "TWD",
       "amount": 5990,
       "converted": 5990,
-      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
       "basis": "retailer_current",
-      "note": "全聯全電商 AAS01R 主商品，未扣支付回饋。 原頁單件 TWD 5,990，可選購。"
+      "note": "2026-12-29 欣亞 AAS01R 網路單件價 NT$5,990，已扣公開折價 NT$1,000，未扣個人或支付優惠。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/BB9364DD-2E84-41A8-B533-24BEFCE681DC",
-    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/750114",
-    "buyLabel": "全聯全電商",
+    "buyUrl": "https://www.sinya.com.tw/prod/226165",
+    "buyLabel": "欣亞數位",
     "installation": {
       "status": "not_stated",
-      "note": "售價為支架本體與原廠夾桌／穿桌配件，不含到府安裝；安裝前需核對 VESA、桌板厚度與螢幕不含腳架重量。"
+      "note": "未列到府安裝。雙軸單螢幕支架支援夾桌與穿孔，安裝前須確認桌板厚度、VESA 與螢幕不含座重量。"
     },
     "specs": [
       "支援平面螢幕 3-13.5 kg；曲面螢幕 3-10.5 kg",
@@ -2521,7 +2521,7 @@
     "recommendation": "品牌 49 吋支架補強：購買前逐一核對 VESA、桌板厚度與螢幕實際不含腳架重量；曲面螢幕要以 10.5kg 上限判斷，重型大螢幕應改選更高承重款並由兩人安裝。",
     "score": 86,
     "voltage": "非電器；市電不適用，台灣通路",
-    "warranty": "全聯賣場的保固年限請先向供應商確認。欣亞同型號標示兩年，未確認全聯適用相同條件。",
+    "warranty": "欣亞同型號商品規格列保固 2 年，請保留購買憑證。",
     "tags": [
       "懸臂支架",
       "49吋",

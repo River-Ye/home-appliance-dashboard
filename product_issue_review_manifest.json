@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28",
+  "checkedAt": "2026-12-29",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -116876,6 +116876,188 @@
           "title": "#求助 新家&有小寶寶空氣清淨機(內有選手) - 居家生活板 | Dcard"
         }
       ]
+    },
+    {
+      "id": "washerdryer-whirlpool-wwhd13801bw",
+      "category": "washerdryer",
+      "brand": "Whirlpool",
+      "model": "WWHD13801BW",
+      "name": "Oxycare Evo 13／8 公斤活氧洗脫烘（極光白）",
+      "reviewedAt": "2026-12-29",
+      "reviewBatch": "washerdryer",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"WWHD13801BW\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22WWHD13801BW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"WWHD13801BW\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22WWHD13801BW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"WWHD13801BW\" 惠而浦 心得 問題 負評",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22WWHD13801BW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20%E5%BF%83%E5%BE%97%20%E5%95%8F%E9%A1%8C%20%E8%B2%A0%E8%A9%95"
+        }
+      ],
+      "candidateDisposition": "依極光白 WWHD13801BW 完整料號搜尋 Mobile01、PTT、Dcard，三站均未找到可回查的同型號使用心得或故障原文。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "逐站檢視 WWHD13801BW 的公開搜尋結果，未見獨立使用者回報。白款除皺防護為 8 小時，不能把曜石灰 BG 的使用情形併入。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "washerdryer-whirlpool-wwhd13801bg",
+      "category": "washerdryer",
+      "brand": "Whirlpool",
+      "model": "WWHD13801BG",
+      "name": "Oxycare Evo 13／8 公斤活氧洗脫烘（曜石灰）",
+      "reviewedAt": "2026-12-29",
+      "reviewBatch": "washerdryer",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"WWHD13801BG\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22WWHD13801BG%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"WWHD13801BG\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22WWHD13801BG%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"WWHD13801BG\" 惠而浦 心得 問題 負評",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22WWHD13801BG%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20%E5%BF%83%E5%BE%97%20%E5%95%8F%E9%A1%8C%20%E8%B2%A0%E8%A9%95"
+        }
+      ],
+      "candidateDisposition": "Mobile01、PTT、Dcard 以 WWHD13801BG 和惠而浦查詢問題及心得，公開結果沒有這台曜石灰機型的候選原文。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "WWHD13801BG 規格表列 12 小時除皺防護，另以 BG 尾碼查三站。未找到同款第一人稱故障報告，沒有把 BW 或其他 13 公斤機種計入。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "waterheater-rinnai-rua-ud1650wf",
+      "category": "waterheater",
+      "brand": "Rinnai",
+      "model": "RUA-UD1650WF",
+      "name": "UFB 16 公升增壓瓦斯熱水器（屋內強制排氣）",
+      "reviewedAt": "2026-12-29",
+      "reviewBatch": "waterheater",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RUA-UD1650WF\" 林內 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RUA-UD1650WF%22%20%E6%9E%97%E5%85%A7%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RUA-UD1650WF\" 林內 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RUA-UD1650WF%22%20%E6%9E%97%E5%85%A7%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RUA-UD1650WF\" 林內 心得 問題 負評",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RUA-UD1650WF%22%20%E6%9E%97%E5%85%A7%20%E5%BF%83%E5%BE%97%20%E5%95%8F%E9%A1%8C%20%E8%B2%A0%E8%A9%95"
+        }
+      ],
+      "candidateDisposition": "RUA-UD1650WF 在 Mobile01 命中一篇林內發表會報導，核對原頁後排除。PTT 和 Dcard 搜尋未見同料號使用者候選。",
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=168&t=7275866",
+          "title": "台灣林內 Rinnai 2026 年新品登場！UFB 奈米氣泡熱水器、倍容電熱水器、全嵌式洗碗機一次看"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=168&t=7275866",
+          "title": "台灣林內 Rinnai 2026 年新品登場！UFB 奈米氣泡熱水器、倍容電熱水器、全嵌式洗碗機一次看",
+          "locator": "Deelin，2026-07-02 首樓「UFB 加壓熱感奈米熱水器」段落及第 2 至 9 樓回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "Deelin"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "Deelin 介紹 RUA-UD1650WF 內藏式加壓馬達及高速運轉 56.7 dB 的量測數據。回覆討論加壓效果和其他廚衛家電。",
+          "specificReason": "首樓記錄新品發表會與產品規格，沒有描述本人使用這台熱水器遇到的異常。可見回覆也沒有同一機型的親身故障經驗，不能把噪音數值列為負評。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-29"
+        }
+      ],
+      "reviewerNote": "RUA-UD1650WF 發表資料提及噪音，不代表消費者遇到異音。原文及可讀回覆無同型號故障回報，也沒有從其他氣種或 UD1620WF 借用人數。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "dehumidifier-whirlpool-wdev250atw",
+      "category": "dehumidifier",
+      "brand": "Whirlpool",
+      "model": "WDEV250ATW",
+      "name": "Coloris 25L 雙變頻清淨除濕機（森林綠）",
+      "reviewedAt": "2026-12-29",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"WDEV250ATW\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22WDEV250ATW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"WDEV250ATW\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22WDEV250ATW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"WDEV250ATW\" 惠而浦 心得 問題 負評",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22WDEV250ATW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20%E5%BF%83%E5%BE%97%20%E5%95%8F%E9%A1%8C%20%E8%B2%A0%E8%A9%95"
+        }
+      ],
+      "candidateDisposition": "使用 WDEV250ATW 與惠而浦逐站查詢 Mobile01、PTT 及 Dcard 的故障和使用心得，三站均無可開啟核查的同型號候選。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "WDEV250ATW 是森林綠 25 公升款。逐站檢視公開搜尋結果，未見可辨識作者的本機問題回報。原廠 28 公升 WDEV280STW 功率及容量均不同，該機討論不計入。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
     }
   ]
 }

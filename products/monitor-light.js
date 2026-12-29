@@ -232,8 +232,8 @@
       "amount": 3490,
       "converted": 3490,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 原頁 E1133 掛燈單品 2,990 元仍為預購，預計 1 月中旬到貨。 保留先前參考價 TWD 3,490，購前請先確認供貨與實際金額。",
+      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
+      "note": "2026-12-29 智選家 E1133 掛燈單品仍為預購，報價 NT$3,490，預計 1 月中旬到貨後依序出貨。保留先前參考價，購前請確認交期。",
       "retained": true
     },
     "installation": {
@@ -424,11 +424,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 1890,
-      "converted": 1890,
+      "amount": 2090,
+      "converted": 2090,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 智選家 E1132 灰色單品公開價 1,890 元，可直接加入購物車。未扣會員、滿額或加購折抵。"
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 智選家 E1132 灰色主品有貨，優惠 2,090 元，排除 990 元行動電源加購及相近型號。"
     },
     "installation": {
       "status": "not_stated",
@@ -854,17 +854,17 @@
       "四段色溫"
     ],
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 999,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "2026-08-31 人工核對 KINYO 台灣官方商城 PCED-855 公開單件 NT$1,180，以及 BigGo exact-model 比價頁。列表含不同通路現價、已下架個人拍賣與保固換新品，未取得可重現的可信新品歷史低價日期與條件；不以 NT$1,180 現價、降價幅度或拍賣價格推定史低。"
+      "converted": 999,
+      "sourceUrl": "https://www.1768.com.tw/index.php?route=product/product&product_id=10982",
+      "sourceTitle": "1768 購物網 KINYO 耐嘉 46 公分螢幕掛燈 PCED-855",
+      "evidenceSnippet": "2026-12-26 至 2026-12-28 間，1768 購物網 KINYO 耐嘉 46 公分螢幕掛燈（PCED-855）有 3 天的主商品頁顯示單件 NT$999，可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "1768 商品編號 10982，原頁列條碼 4715447362968。採單件售價，未扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

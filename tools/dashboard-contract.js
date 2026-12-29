@@ -1,19 +1,19 @@
 const EXPECTED_CATEGORY_COUNT = 37;
-const EXPECTED_PRODUCT_COUNT = 1372;
+const EXPECTED_PRODUCT_COUNT = 1376;
 const MIN_PRODUCTS_PER_CATEGORY = 20;
 const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["tv", 49],
   ["soundbar", 39],
   ["fan", 23],
   ["circulator", 25],
-  ["dehumidifier", 55],
+  ["dehumidifier", 56],
   ["purifier", 45],
   ["aircon", 30],
   ["robot", 58],
   ["vacuum", 41],
   ["washer", 29],
   ["dryer", 29],
-  ["washerdryer", 39],
+  ["washerdryer", 41],
   ["garmentcare", 20],
   ["bedsheet", 30],
   ["comforter", 32],
@@ -26,7 +26,7 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["oven", 29],
   ["waterdispenser", 48],
   ["dishwasher", 40],
-  ["waterheater", 48],
+  ["waterheater", 49],
   ["bidet", 23],
   ["smartlock", 57],
   ["wifi", 67],
@@ -47,7 +47,7 @@ const DIMENSION_CATEGORY_COUNTS = new Map([
   ["soundbar", 39],
   ["washer", 29],
   ["dryer", 29],
-  ["washerdryer", 39],
+  ["washerdryer", 41],
   ["garmentcare", 20],
   ["bedsheet", 30],
   ["comforter", 32],
@@ -58,7 +58,7 @@ const DIMENSION_CATEGORY_COUNTS = new Map([
   ["dishwasher", 40],
   ["bidet", 23],
   ["aircon", 30],
-  ["waterheater", 48],
+  ["waterheater", 49],
   ["network-switch", 20],
   ["monitor-light", 20],
   ["mouse", 47],
@@ -81,7 +81,7 @@ const WEIGHT_CATEGORY_COUNTS = new Map([
   ["coffee", 26],
   ["oven", 29],
   ["aircon", 30],
-  ["waterheater", 48],
+  ["waterheater", 49],
   ["monitor-light", 20],
   ["mouse", 47],
   ["keyboard", 38],
@@ -199,7 +199,7 @@ const AIRCON_CAPACITY_BAND_LIMITS = new Map([
   ["living_dining", { minExclusive: 10, maxInclusive: Number.POSITIVE_INFINITY }],
 ]);
 const WATERHEATER_TYPE_COUNTS = new Map([
-  ["gas", 17],
+  ["gas", 18],
   ["electric", 16],
   ["heat_pump", 15],
 ]);

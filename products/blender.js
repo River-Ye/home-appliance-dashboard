@@ -919,21 +919,20 @@
       "currency": "TWD",
       "amount": 49500,
       "converted": 49500,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
+      "note": "2026-12-29 Yahoo 自營 Professional 800 尊爵黑單件 NT$49,500，未扣個人折價券、點數或信用卡回饋。",
+      "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAY0HA9009QNF5/000001_1782873831.png",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAY0H-A9009QNF5",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/b90592cf6b-Gd-11744999.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/Blendtec-%E7%BE%8E%E5%9C%8B%E9%AB%98%E6%95%88%E8%83%BD%E9%A3%9F%E7%89%A9%E8%AA%BF%E7%90%86%E6%A9%9F-%E5%B0%88%E6%A5%AD800-%E5%B0%8A%E7%88%B5%E9%BB%91-11744999.html",
+    "buyLabel": "Yahoo 購物中心｜尊爵黑",
     "specs": [
       "高效能馬達",
       "隔音罩",
       "專業 800",
       "尊爵黑"
     ],
-    "description": "Blendtec Professional 800 是破壁機類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "Blendtec Professional 800 尊爵黑搭配隔音罩，適合重視運轉噪音與家用保固的使用者。",
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -946,7 +945,7 @@
     "recommendation": "同類推薦：補入 Vitamix、Blendtec 與加熱破壁機，方便比較馬力、容量與保固。",
     "score": 83,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "台灣家用機原廠保固，主機 10 年或使用 12,500 次，容杯 3 年，商用不適用。",
     "tags": [
       "Blendtec",
       "隔音",
@@ -1003,6 +1002,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "本款為獨立插電式，賣場未列到府安裝。使用前請按原廠說明確認擺放空間及供電。"
     }
   },
   {
@@ -2017,10 +2020,10 @@
     "name": "破壁調理機 冷熱調理機",
     "price": {
       "currency": "TWD",
-      "amount": 1899,
-      "converted": 1899,
-      "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
-      "note": "2026-12-28 PChome 小米官方旗艦館 MJPBJ01DEMTW 單件 NT$1,899，未扣個人券或回饋。",
+      "amount": 2249,
+      "converted": 2249,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome MJPBJ01DEMTW 單件 NT$2,249。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYFGA900IXDP8/000001_1749698286.jpg",
@@ -2352,17 +2355,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 15999,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Vitamix E310: 樂天市場 - 貓與鼠百貨店 貓與鼠百貨店 48oz兼容Vitamix750 5300 5200 500 7500 6300 Vm0102 E310攪拌杯 型號/規格不相符；LBJ Vitamix E310: 樂天市場 - 玉山最低比價網 玉山最低比價網 [3美國直購] Vitamix 65421 48oz 食物調理機量杯 Aer Disc Container 適 E320 E310_B07CY3SDC9 型號/規格不相符；LBJ Vitamix E310: 樂天市場 - 及時雨 高壓恢復選品 及時雨 高壓恢復選品 Vitamix 全營養調理機 E310 型號/規格不相符。"
+      "converted": 15999,
+      "sourceUrl": "https://cost.twgoodie.com/product/162761",
+      "sourceTitle": "好市多必買推薦｜Vitamix E310 黑色調理機（1.4 L 容杯） #162761 網購歷史價格",
+      "evidenceSnippet": "2026-10-25 的好市多 #162761 Vitamix E310 黑色調理機（1.4 L 容杯） 網購最低紀錄為 NT$15,999。2026-12-05 至 2026-12-28 間另有 19 天的好市多原頁顯示同價、有庫存且可加入購物車。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "以同貨號公開網購價格為準。好市多購買需會員資格，不含聯名卡、黑鑽會員回饋或個人優惠。"
     },
     "issueResearch": {
       "status": "no_common_issue",

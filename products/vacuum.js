@@ -119,9 +119,9 @@
       "currency": "TWD",
       "amount": 17111,
       "converted": 17111,
-      "confidence": "2026-12-28 核對預購交期，金額保留為先前參考價",
+      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome A9X-AUTO 永夜灰預購報價 NT$17,111，預計出貨 2027/01/15。保留先前參考價，交期請向賣場確認。",
+      "note": "2026-12-29 PChome A9X-AUTO 永夜灰 預購報價 NT$18,900，預計出貨 2027/01/15。保留先前參考價，交期請向賣場確認。",
       "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLX9W/000001_1744871467.jpg",
@@ -3518,10 +3518,10 @@
     "price": {
       "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 6612,
-      "converted": 6612,
-      "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
-      "note": "2026-12-28 PChome 米家無線吸塵器 4 Pro（F204）單件折扣價 NT$6,612，未另扣個人券或回饋。"
+      "amount": 7999,
+      "converted": 7999,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome F204 單件 NT$7,999。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -3661,17 +3661,17 @@
     "recommendation": "先比較乾濕分離、回拉手感與污水箱維護，再決定是否需要ACE Pro泡沫或Ultra蒸氣；熱洗溫度屬底座自清潔，不可當熱水洗地能力。購前確認會員資格及底座空間。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 10999,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-23",
-      "note": "已人工讀取FindPrice、飛比WD5M21A原始比價頁；可信索引現價與Costco均為10999，較高價多為代購，另混濾網配件。未取得具日期與可重現條件的同台灣版本可信新品歷史最低點，未將現價當史低；排除代購、拍賣、會員券、點數、刷卡回饋、二手及不同RT/LT/ACE/Ultra版本。"
+      "converted": 10999,
+      "sourceUrl": "https://cost.twgoodie.com/product/161292",
+      "sourceTitle": "好市多必買推薦｜Roborock F25 GEN2 WD5M21A 台灣版洗地機 #161292 網購歷史價格",
+      "evidenceSnippet": "2026-10-25 的好市多 #161292 Roborock F25 GEN2 WD5M21A 台灣版洗地機 網購最低紀錄為 NT$10,999。2026-11-23 至 2026-12-28 間另有 34 天的好市多原頁顯示同價、有庫存且可加入購物車。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "以同貨號公開網購價格為準。好市多購買需會員資格，不含聯名卡、黑鑽會員回饋或個人優惠。"
     },
     "score": 84,
     "voltage": "台灣WD5M21A主機21.6V DC／4000mAh；Costco連結台灣說明書明示僅用MDS48LRR底座，額定110V AC／50–60Hz，充電0.55A、烘乾5.75A；不可套用海外MDS48HRR 220–240V版本。",

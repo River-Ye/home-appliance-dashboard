@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-28T01:25:35.819Z",
-    "total": 1372,
-    "researchedThisRun": 0,
-    "found": 400,
-    "missing": 972,
+    "checkedAt": "2026-12-29T07:53:44.987+08:00",
+    "total": 1376,
+    "researchedThisRun": 4,
+    "found": 401,
+    "missing": 975,
     "byConfidence": {
       "official": 195,
-      "not_found": 969,
+      "not_found": 972,
       "retailer_explicit": 27,
       "credible_article": 57,
       "high": 92,
-      "medium": 29,
+      "medium": 30,
       "unknown": 3
     },
-    "sourcePolicy": "本輪僅同步停產移除名冊。其餘上市日期及原始證據沿用各筆查核日期。",
-    "scopeNote": "移除 LG 27U631A-B，其餘 1372 筆維持原查核結果。"
+    "sourcePolicy": "只採明示該型號上市或發表時間的來源，日期精度依據原文。既有逐筆日期與來源維持不變。",
+    "scopeNote": "補查Whirlpool 除濕機、兩款同品牌洗脫烘與 Rinnai RUA-UD1650WF。前三款無明確上市日期，後者取得發表年份。"
   },
   "results": [
     {
@@ -42871,6 +42871,146 @@
       "query": "\"F-P50LH\" 上市 發售 台灣 2023 2022 Panasonic 生活家電",
       "checkedAt": "2026-12-28",
       "auditDisposition": "newly_researched"
+    },
+    {
+      "id": "washerdryer-whirlpool-wwhd13801bw",
+      "category": "washerdryer",
+      "brand": "Whirlpool",
+      "model": "WWHD13801BW",
+      "name": "Oxycare Evo 13／8 公斤活氧洗脫烘（極光白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "checkedAt": "2026-12-29",
+      "query": "\"WWHD13801BW\" 惠而浦 (上市 OR 新品發表 OR 開賣 OR 首賣)",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "auditDisposition": "confirmed_not_found",
+      "reason": "原廠標示新上市，沒有明確年份或發售日期。未採網站建檔、更新與賣場上架時間。",
+      "checkedSources": [
+        {
+          "url": "https://firestore.googleapis.com/v1/projects/whirlpool-master/databases/(default)/documents/tw/products/list/lcpgU9as8zGJTEEeWhr0",
+          "title": "台灣惠而浦 WWHD13801BW Oxycare Evo 官方產品規格",
+          "outcome": "台灣品牌資料顯示新上市，無確切發售時點。"
+        },
+        {
+          "url": "https://www.unbox.tw/product/%E3%80%90%E6%83%A0%E8%80%8C%E6%B5%A6%E3%80%91%E7%AC%AC%E5%85%AD%E6%84%9F%E6%99%BA%E8%83%BD%E6%B4%BB%E6%B0%A7%E6%A5%B5%E6%B7%A8%E6%B4%97%E8%84%AB%E7%83%98-%E7%99%BD-wwhd13801bw",
+          "title": "【惠而浦】第六感智能活氧極淨洗脫烘 白 WWHD13801BW – 老王電器",
+          "outcome": "可訂購及約配時間，未列上市日。"
+        },
+        {
+          "url": "https://www.okonline.com.tw/product/detail/2761225",
+          "title": "whirlpool惠而浦 Oxycare Evo 13公斤 第六感智能活氧極淨洗脫烘 WWHD13801BW｜金亞家電",
+          "outcome": "主商品可購，未明示正式發售日。"
+        }
+      ]
+    },
+    {
+      "id": "washerdryer-whirlpool-wwhd13801bg",
+      "category": "washerdryer",
+      "brand": "Whirlpool",
+      "model": "WWHD13801BG",
+      "name": "Oxycare Evo 13／8 公斤活氧洗脫烘（曜石灰）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "checkedAt": "2026-12-29",
+      "query": "\"WWHD13801BG\" 惠而浦 (上市 OR 新品發表 OR 開賣 OR 首賣)",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "auditDisposition": "confirmed_not_found",
+      "reason": "原廠標示新上市，沒有明確年份或發售日期。未採網站建檔、更新與賣場上架時間。",
+      "checkedSources": [
+        {
+          "url": "https://firestore.googleapis.com/v1/projects/whirlpool-master/databases/(default)/documents/tw/products/list/jorAv2NKaqiuYV8F32wl",
+          "title": "台灣惠而浦 WWHD13801BG Oxycare Evo 官方產品規格",
+          "outcome": "台灣品牌資料顯示新上市，無確切發售時點。"
+        },
+        {
+          "url": "https://www.unbox.tw/product/%E3%80%90%E6%83%A0%E8%80%8C%E6%B5%A6%E3%80%91%E7%AC%AC%E5%85%AD%E6%84%9F%E6%99%BA%E8%83%BD%E6%B4%BB%E6%B0%A7%E6%A5%B5%E6%B7%A8%E6%B4%97%E8%84%AB%E7%83%98-%E6%9B%9C%E7%9F%B3%E7%81%B0-wwhd13801bg",
+          "title": "【惠而浦】第六感智能活氧極淨洗脫烘 曜石灰 WWHD13801BG – 老王電器",
+          "outcome": "可訂購及約配時間，未列上市日。"
+        },
+        {
+          "url": "https://www.okonline.com.tw/product/detail/2761224",
+          "title": "whirlpool惠而浦 Oxycare Evo 13公斤 第六感智能活氧極淨洗脫烘 WWHD13801BG｜金亞家電",
+          "outcome": "主商品可購，未明示正式發售日。"
+        }
+      ]
+    },
+    {
+      "id": "waterheater-rinnai-rua-ud1650wf",
+      "category": "waterheater",
+      "brand": "Rinnai",
+      "model": "RUA-UD1650WF",
+      "name": "UFB 16 公升增壓瓦斯熱水器（屋內強制排氣）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026",
+      "checkedAt": "2026-12-29",
+      "query": "\"RUA-UD1650WF\" 林內 (上市 OR 新品發表 OR 開賣 OR 首賣)",
+      "sourceUrl": "https://www.mobile01.com/topicdetail.php?f=168&t=7275866",
+      "sourceTitle": "台灣林內 Rinnai 2026 年新品登場！UFB 奈米氣泡熱水器、倍容電熱水器、全嵌式洗碗機一次看",
+      "evidenceSnippet": "台灣林內新品發表會報導明列 UFB 加壓熱感奈米熱水器為 2026 年登場新品，同段具名 RUA-UD1650WF。僅取推出年份，未採文章刊登月日。",
+      "confidence": "medium",
+      "sourceKind": "trusted_media",
+      "auditDisposition": "newly_researched",
+      "reason": "以發表會原文對新品年份與機種的明確對應為據，未取得確切首賣月日。",
+      "checkedSources": [
+        {
+          "url": "https://www.mobile01.com/topicdetail.php?f=168&t=7275866",
+          "title": "台灣林內 Rinnai 2026 年新品登場！UFB 奈米氣泡熱水器、倍容電熱水器、全嵌式洗碗機一次看",
+          "outcome": "2026 年新品發表段落指明 RUA-UD1650WF。"
+        },
+        {
+          "url": "https://www.hc888.com.tw/product/rinnai-rua-ud1650wf-16l-water-heater/",
+          "title": "林內 UFB 屋內型 16L 強制排氣熱水器 RUA-UD1650WF - 宏騏水電廚具衛浴材料裝修",
+          "outcome": "可確認台灣在售，無正式開賣月日。"
+        }
+      ]
+    },
+    {
+      "id": "dehumidifier-whirlpool-wdev250atw",
+      "category": "dehumidifier",
+      "brand": "Whirlpool",
+      "model": "WDEV250ATW",
+      "name": "Coloris 25L 雙變頻清淨除濕機（森林綠）",
+      "checkedAt": "2026-12-29",
+      "releaseDate": "找不到",
+      "previousReleaseDate": "找不到",
+      "query": "\"WDEV250ATW\" 惠而浦 (上市 OR 新品發表 OR 開賣 OR 首賣)",
+      "sourceTitle": "",
+      "sourceUrl": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "evidenceSnippet": "",
+      "auditDisposition": "confirmed_not_found",
+      "reason": "台灣惠而浦標示新上市，未提供正式上市日期。節能標章 1150958 的生效日及通路交期都不能視為發售日。",
+      "checkedSources": [
+        {
+          "url": "https://firestore.googleapis.com/v1/projects/whirlpool-master/databases/(default)/documents/tw/products/list/WxRfX7sD0htHP0GqbRmO",
+          "title": "台灣惠而浦 WDEV250ATW 產品規格",
+          "outcome": "新上市，缺正式發售時點。"
+        },
+        {
+          "url": "https://ea03.moeaea.gov.tw/e0410/01/purchasing/product/item.aspx?itemp0=77113",
+          "title": "獲證產品資訊",
+          "outcome": "僅有節能標章效期。"
+        },
+        {
+          "url": "https://www.unbox.tw/product/%E3%80%90%E6%83%A0%E8%80%8C%E6%B5%A6%E3%80%91coloris-%E9%9B%99%E8%AE%8A%E9%A0%BB%E6%B8%85%E6%B7%A8%E9%99%A4%E6%BF%95%E6%A9%9F-25l-wdev250atw",
+          "title": "【惠而浦】Coloris 雙變頻清淨除濕機 25L WDEV250ATW – 老王電器",
+          "outcome": "在售，未標示首賣日。"
+        },
+        {
+          "url": "https://www.okonline.com.tw/product/detail/2761226",
+          "title": "whirlpool惠而浦 Coloris 25公升雙變頻清淨除濕機 WDEV250ATW｜金亞家電",
+          "outcome": "可購，未列發售日。"
+        }
+      ]
     }
   ]
 }

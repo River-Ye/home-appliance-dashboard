@@ -3082,18 +3082,18 @@
     "price": {
       "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 12540,
-      "converted": 12540,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 全聯線上 SDH-V160N 公開單件折後價 12,540 元，可加入購物車。未扣個人折價券、支付或點數回饋。"
+      "amount": 12665,
+      "converted": 12665,
+      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
+      "note": "2026-12-29 Yahoo 自營 SDH-V160N 單件 NT$12,665，已按85折計算，活動至 2027-01-01 00:00:59（台灣時間）。宅配免運，未扣個人優惠。"
     },
     "installation": {
-      "status": "excluded",
-      "note": "通路只含運送到府，不含搬運上樓或安裝；偏遠與離島配送有限制。獨立插電式，可依說明書接連續排水，先確認排水路徑。"
+      "status": "not_stated",
+      "note": "Yahoo 列宅配免運，未註明到府安裝。獨立插電使用，連續排水須先安排排水路徑。"
     },
     "image": "https://www.sanyo.com.tw/storage/app/uploads/public/686/5df/373/6865df373370d420892856.png",
-    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/641144",
-    "buyLabel": "全聯線上",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11959282",
+    "buyLabel": "Yahoo 購物中心",
     "specs": [
       "除濕力：16 L／日（27°C／60% RH）；原廠建議 16–20 坪",
       "變頻除濕、能效一級；EF 2.98 L/kWh、額定 224 W",
@@ -5723,19 +5723,19 @@
     "releaseDate": "找不到",
     "price": {
       "currency": "TWD",
-      "amount": 9490,
-      "converted": 9490,
+      "amount": 10000,
+      "converted": 10000,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 核對全聯全電商商品編號 00503392 特價及新品庫存",
-      "note": "單台公開特價。未計下單再折、個人優惠券、支付回饋或節能補助。"
+      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
+      "note": "2026-12-29 Yahoo 自營 WDEE103HTW 單件 NT$10,000，已按9折計算，活動至 2027-01-01 00:00:59（台灣時間）。森林綠款宅配免運，未扣支付回饋或補助。"
     },
     "installation": {
       "status": "not_stated",
-      "note": "全聯列宅配，未註明到府安裝。使用連續排水前須確認管線走向與排水位置，施工費另洽。"
+      "note": "Yahoo 列宅配免運，未註明到府安裝。使用連續排水前請先確認管線走向。"
     },
     "image": "https://b2eimg.pxec.com.tw/T00503392/418aad8d375540beb2b5306ea62ac116.jpg",
-    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/1037534",
-    "buyLabel": "全聯全電商",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12340014",
+    "buyLabel": "Yahoo 購物中心",
     "specs": [
       "額定除濕量：每日 10 L（27°C、相對濕度 60%）",
       "除濕能效 1 級，能源因數 2.78 L/kWh，額定消耗功率 150 W",
@@ -5763,7 +5763,7 @@
       "連續排水"
     ],
     "voltage": "台灣版 110V／60Hz，額定 150 W。",
-    "warranty": "台灣全聯商品特色標示全機與主機板 3 年、壓縮機 5 年，保固資訊欄另列 1 年。Yahoo 台灣自營同型號列原廠 3 年，購買前請向全聯確認保固範圍並保留書面回覆。",
+    "warranty": "Yahoo 自營同型號列產品故障原廠保固 3 年，範圍依台灣惠而浦保證書。",
     "historicalLow": {
       "status": "found",
       "amount": 8990,
@@ -6066,6 +6066,104 @@
     "checkedAt": "2026-12-28",
     "value": 5,
     "count": 3
+  }
+},
+{
+  "id": "dehumidifier-whirlpool-wdev250atw",
+  "category": "dehumidifier",
+  "brand": "Whirlpool",
+  "model": "WDEV250ATW",
+  "name": "Coloris 25L 雙變頻清淨除濕機（森林綠）",
+  "rank": 57,
+  "channel": "tw",
+  "topPick": false,
+  "budget": "premium",
+  "buyUrl": "https://www.unbox.tw/product/%E3%80%90%E6%83%A0%E8%80%8C%E6%B5%A6%E3%80%91coloris-%E9%9B%99%E8%AE%8A%E9%A0%BB%E6%B8%85%E6%B7%A8%E9%99%A4%E6%BF%95%E6%A9%9F-25l-wdev250atw",
+  "buyLabel": "老王電器",
+  "image": "https://www.unbox.tw/wp-content/uploads/WDEV250ATW_main.jpg",
+  "price": {
+    "amount": 21900,
+    "currency": "TWD",
+    "converted": 21900,
+    "basis": "retailer_current",
+    "confidence": "2026-12-29 老王電器 WDEV250ATW 主商品單台公開價",
+    "note": "森林綠款可購，查核時賣場列現貨免運宅配、約 1 至 3 天到府，實際日期依約配。未扣登入後的結帳優惠。"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "賣場列免運宅配，未載明到府安裝或舊機回收。若有特殊搬運需求請先確認費用。"
+  },
+  "specs": [
+    "除濕：額定 25 L／日（室溫 27°C、相對濕度 60%），原廠標示適用 30 坪",
+    "能效：能源效率第 1 級，標示能源因數 2.99 L/kWh，消耗功率 348W",
+    "水箱：6.5 L 易拉式，設定濕度 40% 至 80%，六種除濕模式",
+    "清淨：多重過濾濾網、負離子與 UVC",
+    "操作：三段出風、1 至 24 小時定時、LED 觸控及萬向輪",
+    "尺寸：寬 39 x 深 28 x 高 62 cm",
+    "重量：16 kg",
+    "供電：110V／60Hz"
+  ],
+  "description": "森林綠款在 27°C、相對濕度 60% 的額定條件下，每日除濕 25 公升，集水箱則可裝 6.5 公升。低溫、房間相通或持續晾衣都會影響實際除濕表現。",
+  "pros": [
+    "額定除濕量及能源因數可查節能標章證書",
+    "可依室內濕度設定目標，並選擇六種模式",
+    "附萬向輪及隱藏式手把，方便在同一樓層移動"
+  ],
+  "cons": [
+    "潮濕時長時間使用須留意水箱水位",
+    "機身重 16 公斤，跨樓層搬運需先評估",
+    "清淨功能需定期維護濾網，未提供獨立清淨機的適用面積依據"
+  ],
+  "bestFor": "想在較大生活空間或室內曬衣區使用一台可移動除濕機的家庭。",
+  "recommendation": "先比較同為 27°C、60% 相對濕度的每日除濕量。若放在開放式客餐廳，還要考量隔間和換氣情形，再決定是否需要同系列 28 公升款。",
+  "score": 85,
+  "voltage": "110V／60Hz，消耗功率 348W",
+  "warranty": "老王電器列原廠公司貨，保固期限與範圍依台灣惠而浦保證書。保留發票或訂單可請門市協助安排原廠維修。",
+  "tags": [
+    "25 L／日",
+    "一級能效",
+    "6.5 L 水箱",
+    "雙變頻"
+  ],
+  "releaseDate": "找不到",
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-29",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "query": "site:mobile01.com \"WDEV250ATW\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22WDEV250ATW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)",
+        "targetHost": "mobile01.com"
+      },
+      {
+        "platform": "PTT",
+        "query": "site:ptt.cc \"WDEV250ATW\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22WDEV250ATW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)",
+        "targetHost": "ptt.cc"
+      },
+      {
+        "platform": "Dcard",
+        "query": "site:dcard.tw \"WDEV250ATW\" 惠而浦 心得 問題 負評",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22WDEV250ATW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20%E5%BF%83%E5%BE%97%20%E5%95%8F%E9%A1%8C%20%E8%B2%A0%E8%A9%95",
+        "targetHost": "dcard.tw"
+      }
+    ]
+  },
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-29",
+    "note": "WDEV250ATW 已核對飛比、BigGo、老王與金亞。排除會員結帳優惠、預購及沒有日期的漲跌資訊，未找到同款新品可重現的歷史低價。"
   }
 }
 ]);

@@ -1768,17 +1768,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2399,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ DeWALT DXF1645A: 蝦皮購物 - vk110501 DeWALT得偉 40公分 Drum Fan風扇 DXF1645A渦流扇循環扇 工業電扇可直立掛勾、壁掛#9631000 非採用通路或含排除條件；LBJ DXF1645A: 蝦皮購物 - vk110501 DeWALT得偉 40公分 Drum Fan風扇 DXF1645A渦流扇循環扇 工業電扇可直立掛勾、壁掛#9631000 非採用通路或含排除條件；BigGo DeWALT DXF1645A: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DeWALT%20DXF1645A/product?p=1。"
+      "converted": 2399,
+      "sourceUrl": "https://radar.8890.tw/p/9631000",
+      "sourceTitle": "好市價雷達｜好市多 #9631000 DeWALT DXF1645A 40 公分黑黃鼓風扇 價格走勢",
+      "evidenceSnippet": "好市價雷達記錄好市多台灣 #9631000（DeWALT DXF1645A 40 公分黑黃鼓風扇）的官網最低價為 NT$2,399，日期為 2026-10-05。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "以同貨號、同色單件的歷史網購紀錄為準，當前供貨另查。好市多需會員資格，未計個人優惠、聯名卡及黑鑽會員回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -54,7 +54,7 @@ https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=<PID>&fields=Id,Name,N
 ## Air Conditioner And Water Heater Scope
 
 - `aircon` stays at exactly 30 complete Taiwan residential one-to-one split indoor/outdoor pairs. Exclude window, portable, multi-split, commercial, and single-component listings. Keep at least 12 `cooling_only`, at least 12 `heat_cool`, and at least 6 products in each official-upper-bound band: ≤5, >5–7, >7–10, and >10 ping.
-- `waterheater` currently contains exactly 48: 17 gas, 16 electric, and 15 heat-pump products, reflecting the explicitly requested eligible successor additions. Electric is exactly 9 storage plus 7 instant. Record gas type/installation/exhaust, electric circuit and safety conditions, and complete heat-pump unit/tank pairs and prices.
+- `waterheater` currently contains exactly 49: 18 gas, 16 electric, and 15 heat-pump products, reflecting the explicitly requested eligible successor additions. Electric is exactly 9 storage plus 7 instant. Record gas type/installation/exhaust, electric circuit and safety conditions, and complete heat-pump unit/tank pairs and prices.
 - Both categories require public numeric Taiwan prices, Taiwan warranty, voltage/frequency, installation boundaries, exact model identity, ordered component dimensions, and net weight or an evidence-backed `查不到`. Never use quote-only status, packaging dimensions, gross weight, guessed dimension order, or incomplete-system prices.
 
 ## Network Switch Scope

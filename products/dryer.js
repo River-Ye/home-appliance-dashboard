@@ -2196,17 +2196,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 27999,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Samsung DVG16CG8600WTW: 樂天市場 - 秀翔電器SS3C 秀翔電器SS3C SAMSUNG三星 BESPOKE 設計品味系列 蒸本事瓦斯型乾衣機 冰原白 DVG16CG8600WTW DVG16CG8600W 型號/規格不相符；LBJ Samsung DVG16CG8600WTW: 樂天市場 - 集雅社影音家電旗艦館 集雅社影音家電旗艦館 【滿萬折千+全館領券再折】SAMSUNG三星 DVG16CG8600WTW 16KG 蒸本事瓦斯型乾衣機 原廠公司貨 型號/規格不相符；LBJ Samsung DVG16CG8600WTW: Momo富邦購物 【Samsung 三星】16KG AI智慧控制蒸本事瓦斯型乾衣機(DVG16CG8600WTW) 型號/規格不相符。"
+      "converted": 27999,
+      "sourceUrl": "https://radar.8890.tw/p/144425",
+      "sourceTitle": "好市價雷達｜好市多 #144425 Samsung DVG16CG8600WTW 16 公斤瓦斯乾衣機 價格走勢",
+      "evidenceSnippet": "好市價雷達記錄好市多台灣 #144425（Samsung DVG16CG8600WTW 16 公斤瓦斯乾衣機）的官網最低價為 NT$27,999，日期為 2026-09-04。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "採台灣 16 公斤瓦斯型紀錄，未計追加施工費。好市多購買需會員資格，採公開網路標價，未計個人折價券、聯名卡或黑鑽會員回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

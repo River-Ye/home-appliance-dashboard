@@ -624,8 +624,8 @@
       "currency": "TWD",
       "amount": 24700,
       "converted": 24700,
-      "confidence": "2026-12-28 核對預購交期，金額保留為先前參考價",
-      "note": "2026-12-28 Yahoo 購物中心 X11 PRO 上下水款預購報價 NT$18,999，預計出貨 2026/12/30。保留先前參考價，交期請向賣場確認。",
+      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
+      "note": "2026-12-29 Yahoo 上下水款主頁仍標示新品預購、到貨後依訂單順序發貨，未列明確出貨日。保留先前參考價，請向賣場確認交期。",
       "basis": "retailer_current",
       "retained": true
     },
@@ -2995,10 +2995,10 @@
     "name": "Xiaomi 掃拖機器人 6 Max",
     "price": {
       "currency": "TWD",
-      "amount": 21999,
-      "converted": 21999,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 Yahoo購物中心同6 Max公開價NT$21,999，未另扣個人券、點數與信用卡回饋。",
+      "amount": 23999,
+      "converted": 23999,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 6 Max 單件 NT$23,999。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/5A801ABE6A-SP-22823743.jpg",
@@ -3217,8 +3217,8 @@
       "currency": "TWD",
       "amount": 23750,
       "converted": 23750,
-      "confidence": "2026-12-27 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Yahoo 水箱款目前為預購，預計 2026-12-30 出貨。保留先前參考價，未列為現貨。",
+      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
+      "note": "2026-12-29 Yahoo 水箱款已取消預購標示，但刊登型號僅列 X12 PRO，無法從原頁確認 OMNI 完整版本。保留先前參考價。",
       "basis": "retailer_current",
       "retained": true
     },
@@ -3320,10 +3320,10 @@
     "name": "Xiaomi 掃拖機器人 H50 Pro",
     "price": {
       "currency": "TWD",
-      "amount": 9499,
-      "converted": 9499,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營，H50 Pro 單件公開價 NT$9,499。未另扣個人券、點數或信用卡回饋。",
+      "amount": 10999,
+      "converted": 10999,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 H50 Pro 單件 NT$10,999。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/DBA14833A1-SP-22450109.jpg",
@@ -3885,11 +3885,11 @@
     "name": "Xiaomi 掃拖機器人 6",
     "price": {
       "currency": "TWD",
-      "amount": 14999,
-      "converted": 14999,
-      "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
+      "amount": 15999,
+      "converted": 15999,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome Xiaomi 掃拖機器人 6（PV32GL）單件 NT$14,999，未扣個人券或回饋。"
+      "note": "2026-12-29 PChome PV32GL 單件 NT$15,999。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3989,11 +3989,11 @@
     "name": "Xiaomi 掃拖機器人 6 Pro",
     "price": {
       "currency": "TWD",
-      "amount": 18999,
-      "converted": 18999,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 20999,
+      "converted": 20999,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同PV21GL公開價NT$18,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 PChome PV21GL 單件 NT$20,999。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",

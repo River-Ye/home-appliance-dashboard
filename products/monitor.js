@@ -949,11 +949,11 @@
     "name": "27 型 2K 120Hz 電腦螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 3299,
-      "converted": 3299,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 3699,
+      "converted": 3699,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome 同A27Qi 2026公開價NT$3,299，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 PChome A27Qi 2026 單件 NT$3,699。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABVOA900JMD8B/000001_1768285501.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABVO-A900JMD8B",
@@ -1463,9 +1463,9 @@
       "currency": "TWD",
       "amount": 9900,
       "converted": 9900,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同S27FG502SC Odyssey OLED G5公開價NT$9,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 S27FG502SC Odyssey OLED G5 單件 NT$9,900。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABONA900JTSHY/000001_1773805820.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12190292",
@@ -1671,9 +1671,9 @@
       "currency": "TWD",
       "amount": 16888,
       "converted": 16888,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同MA270U公開價NT$16,888，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 MA270U 單件 NT$16,888。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABF1A900HW6JB/000001_1754623836.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11264826",
@@ -2095,9 +2095,9 @@
       "currency": "TWD",
       "amount": 21212,
       "converted": 21212,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-21 Yahoo購物中心同XG32UCWG公開價NT$21,212，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 XG32UCWG 單件 NT$21,212。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABW5A900JNAEB/000001_1768452551.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12278209",
@@ -2297,8 +2297,8 @@
       "currency": "TWD",
       "amount": 18900,
       "converted": 18900,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同MPG 271QRX公開價NT$18,900，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 MPG 271QRX 單件 NT$18,900。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC1ZA900HE04M/000001_1757303897.jpg",
@@ -2484,8 +2484,8 @@
       "currency": "TWD",
       "amount": 7799,
       "converted": 7799,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同VG2719U-4K公開價NT$7,799，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 VG2719U-4K 單件 NT$7,799。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABEZA900K1N6R/000001_1782816950.jpg",
@@ -3393,8 +3393,8 @@
       "currency": "TWD",
       "amount": 6888,
       "converted": 6888,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同CU34G4公開價NT$6,888，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 CU34G4 單件 NT$6,888。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900JPRWC/000001_1770367990.jpg",
@@ -4656,8 +4656,8 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同27E1N1100D公開價NT$2,999，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 27E1N1100D 單件 NT$2,999。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/tpv_177952?$png$&wid=410&hei=410&fit=constrain",
@@ -6695,8 +6695,8 @@
       "amount": 19888,
       "converted": 19888,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-21 Yahoo購物中心同RD320U公開價NT$19,888，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 RD320U 單件 NT$19,888。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/A547B09451-SP-17883815.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11255959",
@@ -7103,8 +7103,8 @@
     "amount": 22888,
     "converted": 22888,
     "basis": "retailer_current",
-    "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-21 Yahoo購物中心同XG32UQWMS公開價NT$22,888，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+    "note": "2026-12-29 Yahoo 購物中心 XG32UQWMS 單件 NT$22,888。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -7790,8 +7790,8 @@
     "amount": 33888,
     "converted": 33888,
     "basis": "retailer_current",
-    "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-21 Yahoo購物中心同PG32UCWM公開價NT$33,888，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+    "note": "2026-12-29 Yahoo 購物中心 PG32UCWM 單件 NT$33,888。未另扣個人券、點數或信用卡回饋。"
   },
   "image": "https://img.yec.tw/zp/MerchandiseImages/AF3BFD1080-SP-23883084.jpg",
   "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12357999",

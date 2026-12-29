@@ -1539,10 +1539,10 @@
     "name": "啡行家半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 6490,
-      "converted": 6490,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 Yahoo購物中心同EM450.M公開價NT$6,490，未另扣個人券、點數與信用卡回饋。",
+      "amount": 5990,
+      "converted": 5990,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 EM450.M 單件 NT$5,990。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900J5HMT/000007_1755771859.jpg",
@@ -2197,11 +2197,11 @@
     "name": "La Specialista Arte Evo 半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 25668,
-      "converted": 25668,
-      "confidence": "PChome 2026-12-28 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "amount": 26900,
+      "converted": 26900,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome 官方直營單件網路價 NT$27,900，12 月 28 日至 31 日下單享 92 折，折後 NT$25,668。未另扣點數、個人券或刷卡回饋。"
+      "note": "2026-12-29 PChome EC9255M 單件 NT$26,900。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",

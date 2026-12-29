@@ -748,8 +748,8 @@
       "currency": "TWD",
       "amount": 6840,
       "converted": 6840,
-      "confidence": "2026-12-28 核對預購交期，金額保留為先前參考價",
-      "note": "2026-12-28 PChome UP006 1260WH/WH 預購報價 NT$7,300，預計出貨 2027/01/04 至 2027/01/06。保留先前參考價，交期請向賣場確認。單件已達滿 NT$2,000 折 NT$100 門檻，活動至 2026/12/28。",
+      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
+      "note": "2026-12-29 PChome UP006 1260WH/WH 預購報價 NT$7,600，預計出貨 2027/01/05 至 2027/01/07。保留先前參考價，交期請向賣場確認。",
       "basis": "retailer_current",
       "retained": true
     },
@@ -849,8 +849,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-28 核對預購交期，金額保留為先前參考價",
-      "note": "2026-12-28 PChome UP006 1460WH/WH 預購報價 NT$8,100，預計出貨 2027/01/04 至 2027/01/06。保留先前參考價，交期請向賣場確認。單件已達滿 NT$2,000 折 NT$100 門檻，活動至 2026/12/28。",
+      "confidence": "2026-12-29 核對預購交期，金額保留為先前參考價",
+      "note": "2026-12-29 PChome UP006 1460WH/WH 預購報價 NT$8,500，預計出貨 2027/01/05 至 2027/01/07。保留先前參考價，交期請向賣場確認。",
       "basis": "retailer_current",
       "retained": true
     },
@@ -1997,17 +1997,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 7199,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Loctek ET200: 蝦皮商城 - 樂歌 Loctek 官方旗艦店｜全球電動升降桌領導品牌 【樂歌Loctek】ET200電動升降桌｜二節單馬達｜人體工學書桌 電腦桌｜鋼化玻璃桌面｜台灣出貨｜免費安裝 型號/規格不相符；LBJ Loctek ET200: Momo富邦購物 【Loctek 樂歌】ET200 二節式電動升降桌 120*60 原木色桌面抽屜款(免費安裝/書桌/工作桌/辦公桌/電腦桌) 型號/規格不相符；LBJ Loctek ET200: 蝦皮商城 - 易禾Water3F官方旗艦店 【樂歌Loctek】ET200電動升降桌｜二節單馬達｜人體工學桌｜鋼化玻璃桌面｜台灣出貨｜免費安裝【Water3F】 型號/規格不相符。"
+      "converted": 7199,
+      "sourceUrl": "https://radar.8890.tw/p/141578",
+      "sourceTitle": "好市價雷達｜好市多 #141578 Loctek ET200 白色電動升降桌 價格走勢",
+      "evidenceSnippet": "好市價雷達記錄好市多台灣 #141578（Loctek ET200 白色電動升降桌）的官網最低價為 NT$7,199，日期為 2026-09-07。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "限 ET200 白色完整升降桌，未計額外組裝費。好市多購買需會員資格，採公開網路標價，未計個人折價券、聯名卡或黑鑽會員回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2798,9 +2798,8 @@
       "amount": 22790,
       "converted": 22790,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-13 PChome 同CGR-E-ODYSSEY150公開價NT$22,790，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
-      "retained": true
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome CGR-E-ODYSSEY150 單件 NT$22,790。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",

@@ -1732,9 +1732,9 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心 RT-BE82U 單件公開價 NT$4,990，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 RT-BE82U 單件 NT$4,990。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLPA900IV4B6/000001_1783556530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
@@ -2328,11 +2328,11 @@
     "name": "BE3600 雙頻 Gigabit Wi-Fi 7 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 2299,
-      "converted": 2299,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 2099,
+      "converted": 2099,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同Archer BE220公開價NT$2,299，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 PChome Archer BE220 單件 NT$2,099。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLVA900K13CR/000001_1779257487.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN09-A900IK1F1",
@@ -2540,8 +2540,8 @@
       "currency": "TWD",
       "amount": 1990,
       "converted": 1990,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心 BE5 單件公開價 NT$1,990，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 BE5 單件 NT$1,990。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJDA900JJ4D4/000001_1765268990.jpg",
@@ -3753,8 +3753,8 @@
       "currency": "TWD",
       "amount": 990,
       "converted": 990,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心 X30 SE 單件公開價 NT$990，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 X30 SE 單件 NT$990。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ8A900JNW9S/000001_1768979044.jpg",
@@ -3852,8 +3852,8 @@
       "currency": "TWD",
       "amount": 9999,
       "converted": 9999,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心 QHora-301W 單件公開價 NT$9,999，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 QHora-301W 單件 NT$9,999。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAG6JA900AUW3D/000001_1626400932.jpg",
@@ -4753,9 +4753,9 @@
       "currency": "TWD",
       "amount": 27990,
       "converted": 27990,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心 ROG Rapture GT-BE19000AI 單件公開價 NT$27,990，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 ROG Rapture GT-BE19000AI 單件 NT$27,990。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://dlcdnwebimgs.asus.com/gain/FF5DB299-9708-4259-ABF9-167FDC7166BD",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html",
@@ -5523,8 +5523,8 @@
       "amount": 4999,
       "converted": 4999,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心 M95 單件公開價 NT$4,999，已於 12 月 26 日上午限時折扣結束後重查。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 M95 單件 NT$4,999。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",

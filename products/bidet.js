@@ -1057,13 +1057,14 @@
       "currency": "TWD",
       "amount": 6990,
       "converted": 6990,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-17 PChome 同DL-F610RTWS公開價NT$6,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 PChome DL-F610RTWS 主商品兩次僅顯示「有貨通知我」，與庫存資料不一致。保留先前參考價，請向賣場確認實際供貨及安裝交期。",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAL8LA900GH6F4/000001_1724400418.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900GH6F4",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
       "儲熱式",
       "溫水洗淨",

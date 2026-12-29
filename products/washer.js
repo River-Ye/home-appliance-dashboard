@@ -15,11 +15,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/480af7b355-Gd-11679958.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 15900,
-      "converted": 15900,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 16900,
+      "converted": 16900,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同WT-VDN12HM公開價NT$15,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 PChome WT-VDN12HM 單件 NT$16,900。未另扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h",
@@ -131,11 +131,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/2E9A754FA4-SP-22052141.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 18812,
-      "converted": 18812,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 19900,
+      "converted": 19900,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同WT-TD16HW公開價NT$18,812，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 PChome WT-TD16HW 單件 NT$19,900。未另扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h 購物",
@@ -2273,17 +2273,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 12199,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ SHARP ES-ASF10T: Yahoo購物中心 SHARP夏普10公斤變頻無孔槽洗衣機ES-ASF10T 型號/規格不相符；LBJ SHARP ES-ASF10T: 百利市購物中心 【百利市購物中心】SHARP夏普 10公斤變頻無孔槽洗衣機(含標準安裝).【ES-ASF10T】 型號/規格不相符；LBJ SHARP ES-ASF10T: HOTAI購 【HOTAI購】SHARP夏普【ES-ASF10T】10公斤變頻無孔槽洗衣機(含標準安裝). 型號/規格不相符。"
+      "converted": 12199,
+      "sourceUrl": "https://cost.twgoodie.com/product/122954",
+      "sourceTitle": "好市多必買推薦｜SHARP ES-ASF10T 10 公斤無孔槽變頻洗衣機 #122954 網購歷史價格",
+      "evidenceSnippet": "2022-11-29 的好市多 #122954 SHARP ES-ASF10T 10 公斤無孔槽變頻洗衣機 網購最低紀錄為 NT$12,199。2026-11-24 至 2026-12-28 間另有 24 天的好市多原頁顯示同價、有庫存且可加入購物車。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "以同貨號公開網購價格為準。好市多購買需會員資格，不含聯名卡、黑鑽會員回饋或個人優惠。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2775,9 +2775,9 @@
       "currency": "TWD",
       "amount": 19490,
       "converted": 19490,
-      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "PChome AW-T26D1600XTA(MG) 單機公開價 NT$19,490，未扣折價券、贈品或登記回饋。"
+      "note": "2026-12-29 PChome AW-T26D1600XTA(MG) 單件 NT$19,490。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAI1GA900K9EPD/000001_1785143567.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD",
@@ -3064,8 +3064,8 @@
       "amount": 19888,
       "converted": 19888,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 核對 PChome 17 公斤晨霧米單機頁與同編號 API",
-      "note": "12 月 24 日至 27 日公開單件 88 折，網路價 NT$22,600，未另計折價券或登記回饋。"
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome NA-V170TT 單件 NT$19,888。所列金額已按 88 折計算，活動至 2026/12/29 08:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",

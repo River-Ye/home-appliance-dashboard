@@ -894,8 +894,8 @@
       "currency": "TWD",
       "amount": 17800,
       "converted": 17800,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同mypure GR1000公開價NT$17,800，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome mypure GR1000 單件 NT$17,800。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1102,49 +1102,47 @@
     "brand": "EVERPURE",
     "model": "HS188 + 4H2",
     "name": "EVERPURE HS188 + 4H2",
-    "image": "https://cs-a.ecimg.tw/items/DMAW25A900G6DJE/000001_1782445115.jpg",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/03D6EF3268-SP-22324071.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 20990,
-      "converted": 20990,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "amount": 19990,
+      "converted": 19990,
+      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
+      "note": "2026-12-29 Yahoo 自營雙溫櫥下型 HS188 熱飲機搭配 4H2 淨水器，單組 NT$19,990，由出貨廠商聯絡約配。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAW25-A900G6DJE",
+    "buyLabel": "Yahoo 購物中心｜HS188＋4H2",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E6%84%9B%E6%83%A0%E6%B5%A6-HS188-%E7%86%B1%E9%A3%B2%E6%A9%9F-4H2-%E7%94%9F%E9%A3%B2%E6%B7%A8%E6%B0%B4%E5%99%A8-12029795.html",
     "specs": [
       "櫥下飲水機：愛惠浦 HS188+PURVIVE-4H2雙溫系統單道式廚下型淨水器",
       "EVERPURE愛惠浦 雙溫櫥下型 HS188熱飲機+4H2生飲淨水器",
       "櫥下/廚下安裝型",
-      "淨水/RO/冷熱功能依商品頁",
-      "PChome 24h 可信通路低價"
+      "雙溫防燙龍頭，單道 4H2 生飲淨水器",
+      "原廠到府標準安裝"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "HS188 熱飲機搭配 4H2 生飲淨水器，使用雙溫防燙龍頭。購買前須確認檯面開孔、櫥下空間與電源位置。",
     "pros": [
-      "品牌濾材與售後據點較穩定",
-      "涵蓋單純淨水、RO 與加熱/冷熱整合",
-      "特別留意濾心與安裝條件"
+      "整組含淨水器和熱飲機",
+      "雙溫防燙龍頭",
+      "含到府標準安裝"
     ],
     "cons": [
-      "需確認櫥下空間與龍頭孔位",
-      "濾心耗材與安裝費可能另計",
-      "部分 RO/加熱機需插座與排水條件"
+      "需預留濾心更換空間",
+      "濾心耗材另計",
+      "特殊開孔、改管與額外材料須另詢"
     ],
     "bestFor": "想把廚房飲水、淨水與加熱功能收進櫥下，並重視耗材取得與售後服務的人。",
     "recommendation": "櫥下飲水機第 11 推薦：EVERPURE HS188 + 4H2 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
-    "voltage": "多為 110V 或免插電；需依商品頁確認插座、龍頭孔、進排水與櫥下空間",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示；耗材另計",
+    "voltage": "熱飲機須接電，請按原廠銘牌核對插座電壓與供電容量。",
+    "warranty": "原廠 3 年有限保固，範圍依新品保固說明，耗材另計。",
     "score": 84,
     "budget": "mid",
     "tags": [
       "雙溫",
       "櫥下",
       "廚下",
-      "淨水",
-      "RO"
+      "淨水"
     ],
     "category": "waterdispenser",
     "releaseDate": "找不到",
@@ -1198,6 +1196,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "原廠技師免費到府標準安裝，特殊施工與額外材料請先確認報價。"
     }
   },
   {
@@ -1425,8 +1427,8 @@
       "currency": "TWD",
       "amount": 27800,
       "converted": 27800,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同P0563公開價NT$27,800，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome P0563 單件 NT$27,800。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1528,41 +1530,39 @@
     "brand": "Coway",
     "model": "NOBLE CHP-3140N",
     "name": "Coway NOBLE CHP-3140N",
-    "image": "https://cs-a.ecimg.tw/items/DMCI1NA900J5L16/000001_1782878655.jpg",
+    "image": "https://www.3-heart.com.tw/uploads/product/202511/560_560/202512171608075758.jpg",
     "price": {
       "currency": "TWD",
       "amount": 59800,
       "converted": 59800,
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
+      "note": "2026-12-29 三心科技 CHP-3140N 單組 NT$59,800，含基本到府安裝，施工日期與額外費用須先確認。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMCI1N-A900J5L16",
+    "buyLabel": "三心科技｜含基本到府安裝",
+    "buyUrl": "https://www.3-heart.com.tw/product-355.html",
     "specs": [
-      "櫥下飲水機：【Coway】NOBLE 智感櫥下型瞬冰瞬熱飲水機 CHP-3140N (原廠安裝)",
-      "【Coway】NOBLE 智感櫥下型瞬冰瞬熱飲水機 CHP-3140N (極美智感龍頭/原廠安裝)",
-      "櫥下/廚下安裝型",
-      "淨水/RO/冷熱功能依商品頁",
-      "PChome 24h 可信通路低價"
+      "Coway NOBLE CHP-3140N 櫥下瞬冰瞬熱飲水機",
+      "隱藏式感應龍頭，四道奈米過濾",
+      "冰水、常溫及 45、70、90°C 熱水",
+      "含基本到府安裝"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "櫥下主機搭配感應龍頭，可取冰水、常溫水或分段熱水。安裝前須先備妥符合原廠條件的獨立供電與管線。",
     "pros": [
-      "品牌濾材與售後據點較穩定",
-      "涵蓋單純淨水、RO 與加熱/冷熱整合",
-      "特別留意濾心與安裝條件"
+      "冰水、常溫及三段熱水",
+      "龍頭採感應操作",
+      "售價含基本到府安裝"
     ],
     "cons": [
-      "需確認櫥下空間與龍頭孔位",
-      "濾心耗材與安裝費可能另計",
-      "部分 RO/加熱機需插座與排水條件"
+      "須有符合原廠要求的 220V 獨立迴路",
+      "濾心為另購耗材",
+      "特殊施工與材料費另詢"
     ],
     "bestFor": "想把廚房飲水、淨水與加熱功能收進櫥下，並重視耗材取得與售後服務的人。",
     "recommendation": "櫥下飲水機第 15 推薦：Coway NOBLE CHP-3140N 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
     "voltage": "220V／60Hz；原廠要求 15A 獨立迴路與獨用插座，不可接變壓器。安裝前確認進排水與櫥下空間。",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示；耗材另計",
+    "warranty": "三心科技未明列本款保固期限，請購前確認原廠保固、到府服務及耗材費用。",
     "score": 80,
     "budget": "premium",
     "tags": [
@@ -1570,8 +1570,7 @@
       "旗艦",
       "櫥下",
       "廚下",
-      "淨水",
-      "RO"
+      "淨水"
     ],
     "category": "waterdispenser",
     "releaseDate": "找不到",
@@ -1625,6 +1624,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "三心科技含基本到府安裝，額外施工、配電與材料費須先核對。"
     }
   },
   {
@@ -1640,8 +1643,8 @@
       "currency": "TWD",
       "amount": 34000,
       "converted": 34000,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同EVB-298-E公開價NT$34,000，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome EVB-298-E 單件 NT$34,000。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1FA900GSOLN/000001_1698896380.jpg",
@@ -1738,9 +1741,9 @@
       "currency": "TWD",
       "amount": 45800,
       "converted": 45800,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome 同US-201C-TW公開價NT$45,800，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 PChome US-201C-TW 單件 NT$45,800。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMCI2FA900JBNK6/000001_1782095017.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMCI2F-A900JBNK6",
@@ -1944,8 +1947,8 @@
       "currency": "TWD",
       "amount": 36810,
       "converted": 36810,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同P0531公開價NT$36,810，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome P0531 單件 NT$36,810。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMCI0OA900JT66N/000001_1773306819.png",
@@ -2651,8 +2654,8 @@
       "currency": "TWD",
       "amount": 28800,
       "converted": 28800,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同USB10B公開價NT$28,800，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome USB10B 單件 NT$28,800。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAWHTA900JVB6I/000001_1775031754.jpg",
@@ -4039,9 +4042,9 @@
       "currency": "TWD",
       "amount": 37200,
       "converted": 37200,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome 同RWP-H300公開價NT$37,200，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 PChome RWP-H300 單件 NT$37,200。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAW2CA900BV90K/000001_1700085707.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAW2C-A900BV90K",
@@ -4849,8 +4852,8 @@
     "amount": 18810,
     "converted": 18810,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-28 PChome 同P0265公開價NT$18,810，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+    "note": "2026-12-29 PChome P0265 單件 NT$18,810。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4951,8 +4954,8 @@
     "amount": 21510,
     "converted": 21510,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-28 PChome 同P0266公開價NT$21,510，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+    "note": "2026-12-29 PChome P0266 單件 NT$21,510。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "included_basic",

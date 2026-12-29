@@ -819,17 +819,17 @@
     ],
     "releaseDate": "2024-07-25",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2190,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "已查910-007202／G309黑色歷史價格、BigGo與LBJ；BigGo黑Coupang1890導購無法還原完整SKU與會員條件，Yahoo漲價200未見歷史日期。LBJ exact查詢原頁失敗，泛Logitech頁不證史低；韓國追蹤混白色7210與券，排除。官店2190只是現價，不推史低。"
+      "converted": 2190,
+      "sourceUrl": "https://store.logitech.tw/products/g309-lightspeed",
+      "sourceTitle": "羅技台灣網路旗艦店｜G309 LIGHTSPEED 標準黑色（910-007202）",
+      "evidenceSnippet": "2026-12-04 至 2026-12-28 間，22 個不同日期的旗艦店原頁記錄顯示 G309 LIGHTSPEED 標準黑色 910-007202 單件由 NT$2,490 降至 NT$2,190，可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "採台灣旗艦店同料號新品的歷日公開折扣，不含個人券、點數、信用卡回饋或贈品折價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1642,17 +1642,17 @@
     "recommendation": "購買前確認出貨批次；若需要自訂側鍵、無接收器或多裝置切換，改看M650、M750等已明確列規格的款式。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 599,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "已查M331/4917史低、BigGo與飛比價格原頁及PTT2020順發449元原文／附圖。449圖明示舊Logitech標誌與指示燈，與目前官店logi無燈主圖不同，未還原新舊硬體批次，不能套為現售版史低。比價混多色／舊版／配件與新客折扣，BigGo原頁讀取失敗；699僅為查核日黑4917現價。"
+      "converted": 599,
+      "sourceUrl": "https://store.logitech.tw/products/m331?variant=40018414764055",
+      "sourceTitle": "羅技台灣網路旗艦店｜M331 黑色（910-004917）",
+      "evidenceSnippet": "2026-12-04 至 2026-12-20 間，11 個不同日期的旗艦店原頁記錄顯示 M331 黑色 910-004917 單件由 NT$699 降至 NT$599，可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "採台灣旗艦店同料號新品的歷日公開折扣，不含個人券、點數、信用卡回饋或贈品折價。限官店黑色 910-004917，出貨硬體批次仍以商品實物為準。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1960,17 +1960,17 @@
     "recommendation": "多鍵有線參考；試握確認拇指側鍵及重量，退換貨期間測單擊、拖曳與長按。歷史同型號回報不等於現售塑料線批次的故障率。",
     "releaseDate": "2018-10",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1290,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "BigGo／神腦1390009有2026-08-10的1190元記錄且現可購，但原頁未印910-005473及塑料線版本，未獨立閉合與本選定官店版本的對應。2022-11-05 PTT提momo1111元，原促銷頁未還原，另8%點數不算售價。飛比SKU結果1290是現價；不把任一候選或本日1290推定本版本史低。"
+      "converted": 1290,
+      "sourceUrl": "https://store.logitech.tw/products/g502hero?variant=40018409127959",
+      "sourceTitle": "羅技台灣網路旗艦店｜G502 HERO 黑色有線版（910-005473）",
+      "evidenceSnippet": "2026-12-04 至 2026-12-28 間，21 個不同日期的旗艦店原頁記錄顯示 G502 HERO 黑色有線版 910-005473 單件由 NT$1,690 降至 NT$1,290，可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "採台灣旗艦店同料號新品的歷日公開折扣，不含個人券、點數、信用卡回饋或贈品折價。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2610,7 +2610,7 @@
     "pros": [
       "三鍵配置簡單，左右對稱外形",
       "隨附AA電池與專用接收器，最長18個月續航",
-      "台灣旗艦店新品售399，維持一年有限硬體保固"
+      "木炭黑台灣公司貨，原廠提供一年有限硬體保固"
     ],
     "cons": [
       "不支援Unifying，接收器不能當其他鍵鼠的共用接收器",
@@ -2631,16 +2631,16 @@
       "amount": 399,
       "converted": 399,
       "basis": "retailer_current",
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-03 Yahoo購物中心同M190公開價NT$399，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-29 核對 PChome M190 黑色主商品與羅技台灣料號",
+      "note": "2026-12-29 PChome 羅技 M190 黑色單件 NT$399，未扣個人券、登記贈品或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
       "note": "不涉及到府施工；自行裝電池並插入原隨附接收器。"
     },
-    "image": "https://store.logitech.tw/cdn/shop/products/m190-666692.jpg?v=1705570757&width=1220",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9175424",
-    "buyLabel": "Yahoo購物中心｜同型號新品",
+    "image": "https://img.pchome.com.tw/cs/items/DCAN8JA900AW0RT/000001_1600920069.jpg",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DCAN8J-A900AW0RT",
+    "buyLabel": "PChome 24h｜木炭黑",
     "specs": [
       "類型：標準型全尺寸無線滑鼠，木炭黑910-005916",
       "握型／慣用手：左右對稱、中至大型手掌外形；掌握是否舒適需依實際手型試用",
@@ -2689,12 +2689,6 @@
           "targetHost": "mobile01.com"
         }
       ]
-    },
-    "retailerRating": {
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9175424",
-      "value": 4.9,
-      "count": 55,
-      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -2760,17 +2754,17 @@
     "warranty": "台灣官方規格列1年有限硬體保固，依購買憑證及台灣原廠條款辦理。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1290,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "實查台灣旗艦店與FindPrice原始比價頁及M750史低查詢。比價頁含M650/M750/M750L混賣，低價有折價券或未定SKU與日期；搜尋『史低』另命中不同品牌Lexma M750。未找到同台灣910-007440新品公開歷史最低點；1490僅為本次已選購買頁現價。"
+      "converted": 1290,
+      "sourceUrl": "https://store.logitech.tw/products/m750",
+      "sourceTitle": "羅技台灣網路旗艦店｜M750 一般尺寸石墨黑（910-007440）",
+      "evidenceSnippet": "2026-11-02 及 11-03 的旗艦店原頁記錄均顯示 M750 一般尺寸石墨黑（910-007440）單件由 NT$1,490 降至 NT$1,290，可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "採台灣旗艦店同色同料號新品的歷日折扣，未計個人券、點數、刷卡回饋或贈品折價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2856,17 +2850,17 @@
     "warranty": "台灣官方規格列 1 年有限硬體保固；依台灣官方條款及購買憑證辦理。",
     "releaseDate": "2024-09-13",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2490,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "查核台灣官方旗艦店現價、exact-model 史低搜尋與印度價格歷史原頁。印度追蹤的是 910-007261，並非本筆台灣 910-007262；日版 MXTB2 搜尋命中也不跨市場 SKU 套用。NT$3,290 僅為查核現價，未找到可確認同 SKU 交易條件的歷史最低點。"
+      "converted": 2490,
+      "sourceUrl": "https://store.logitech.tw/products/ergos?variant=41655899422743",
+      "sourceTitle": "羅技台灣網路旗艦店｜MX Ergo S 右手軌跡球（910-007262）",
+      "evidenceSnippet": "2026-12-04 至 2026-12-28 間，21 個不同日期的旗艦店原頁記錄顯示 MX Ergo S 右手軌跡球 910-007262 單件由 NT$3,290 降至 NT$2,490，可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "採台灣旗艦店同料號新品的歷日公開折扣，不含個人券、點數、信用卡回饋或贈品折價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3145,17 +3139,17 @@
     "warranty": "Sony 台灣官方購物網站保固 12 個月，完成產品註冊可再延長 12 個月；依台灣官方條款與購買憑證辦理。",
     "releaseDate": "2025-09-17",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "本批查核 Sony 台灣單品、PTT 上市價格討論與価格.com 價格歷史。PTT NT$4,990 為上市定價轉述而非完整歷史最低點；価格.com 命中橘色 Fnatic Edition MSE-G500 DQ，不是收錄的黑色 MSE-G500/B；二手日店與套裝折算排除。NT$3,990 僅為查核現價，不推定為史低。"
+      "converted": 1990,
+      "sourceUrl": "https://store.sony.com.tw/product/MSE-G500/B",
+      "sourceTitle": "Sony 台灣 INZONE Mouse-A 黑色無線電競滑鼠 MSE-G500/B",
+      "evidenceSnippet": "2026-12-02 至 2026-12-24 間，Sony 台灣 INZONE Mouse-A 黑色無線電競滑鼠（MSE-G500/B）有 9 天的主商品頁顯示單件 NT$1,990，可加入購物車。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "取黑色單支限時優惠價，排除鍵鼠套組及僅能登記到貨通知的日期。舊促銷不保證目前供貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3593,9 +3587,8 @@
     "amount": 2230,
     "converted": 2230,
     "basis": "retailer_current",
-    "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-    "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-25 PChome 同RZ01-05230100-R3M1公開價NT$2,230，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。",
-    "retained": true
+    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+    "note": "2026-12-29 PChome RZ01-05230100-R3M1 單件 NT$2,230。單件已達滿額門檻，所列金額已折 NT$60，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -3693,9 +3686,8 @@
     "amount": 4990,
     "converted": 4990,
     "basis": "retailer_current",
-    "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-    "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-25 三井 3C ROG Harpe II Ace 黑色 MAAS051 單件 NT$4,990，可線上選購。未扣會員券、點數或贈品價值。",
-    "retained": true
+    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+    "note": "2026-12-29 三井 3C 商品編號 MAAS051，ROG Harpe II Ace 黑色單件 NT$4,990，可線上選購。未扣須另行選用的折價券或贈品。"
   },
   "installation": {
     "status": "not_stated",
@@ -3732,17 +3724,17 @@
   "recommendation": "在 1000 Hz 與高回報率間自行比較續航及遊戲幀率，並先確認握型、主鍵及滾輪手感。",
   "releaseDate": "2025-08-28",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 3911,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-11-14",
-    "note": "BigGo 完整料號未取得可驗證的黑色歷史曲線；LBJ 原頁顯示網站驗證中。 飛比較低的 NT$3,671 未能綁定可重現的黑色 90MP0490-BMUA00 同條件原頁；PChome NT$3,711 紅色另列。 六月 PTT 轉貼 NT$3,990 未列黑色料號，華碩活動頁未提供該價；PC PARTY 額外九折限會員。 三井與順發標示 NT$3,911 為本輪觀測的現價；原價屋雙 11 的相同促銷未提供獨立歷史低點。"
+    "converted": 3911,
+    "sourceUrl": "https://www.sanjing3c.com.tw/prod-MAAS051.html",
+    "sourceTitle": "三井 3C｜ASUS ROG Harpe II Ace 黑色（MAAS051）",
+    "evidenceSnippet": "三井 3C 黑色 MAAS051（90MP0490-BMUA00）於 2026-11-14 及 11-22 的原頁紀錄均為單件促銷 NT$3,911，網路原價 NT$4,990。",
+    "sourceKind": "retailer_promo",
+    "confidence": "medium",
+    "checkedAt": "2026-12-29",
+    "note": "僅採黑色三模滑鼠的公開單件促銷，不含額外領券、回饋金、刷卡或贈品折價。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -3798,8 +3790,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-22 PChome 同ZA12-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。"
+    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+    "note": "2026-12-29 PChome ZA12-DW 單件 NT$4,750。單件已達滿額門檻，所列金額已折 NT$240，活動至 2027/01/04 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -3902,8 +3894,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-22 PChome 同FK1-DW公開價NT$4,750，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。"
+    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+    "note": "2026-12-29 PChome FK1-DW 單件 NT$4,750。單件已達滿額門檻，所列金額已折 NT$240，活動至 2027/01/04 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",

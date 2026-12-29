@@ -5495,6 +5495,110 @@
     "台灣公司貨"
   ],
   "topPick": false
+},
+{
+  "id": "waterheater-rinnai-rua-ud1650wf",
+  "category": "waterheater",
+  "brand": "Rinnai",
+  "model": "RUA-UD1650WF",
+  "name": "UFB 16 公升增壓瓦斯熱水器（屋內強制排氣）",
+  "channel": "tw",
+  "topPick": false,
+  "budget": "premium",
+  "rank": 49,
+  "type": "gas",
+  "buyUrl": "https://www.hc888.com.tw/product/rinnai-rua-ud1650wf-16l-water-heater/",
+  "buyLabel": "宏騏水電廚具衛浴",
+  "image": "https://www.hc888.com.tw/wp-content/uploads/2026/11/hc-rinnai-ruaud1650wf-main-01-700x700.webp",
+  "price": {
+    "currency": "TWD",
+    "amount": 27200,
+    "converted": 27200,
+    "basis": "retailer_current",
+    "confidence": "2026-12-29 宏騏 RUA-UD1650WF 三種氣別各一台的公開單價",
+    "note": "天然氣 NG1、NG2 或桶裝 LPG 三選一，逐項可訂。運費及到貨日期需與門市確認，未計入施工費。",
+    "scope": "single_unit"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "宏騏未明列主機價含安裝。請合格技師場勘，分別確認排氣管、洗孔、配管、舊機拆除及運費。"
+  },
+  "specs": [
+    "類型：瓦斯瞬熱式（屋內強制排氣）",
+    "能源／氣源：天然氣 NG1、NG2 或液化桶裝瓦斯 LPG，須按住家氣別選購",
+    "熱水能力：16 L/min（溫升 25°C）",
+    "能效：能源效率第 2 級，標示熱效率 83.0%",
+    "安裝位置：屋內半密閉 FE 式，須由合格技師施工並排氣至戶外",
+    "尺寸：寬 33 x 深 20 x 高 57.2 cm",
+    "重量：11.8 kg",
+    "電壓／頻率：110V／60Hz",
+    "排氣／給排水：強制排氣風管 2 吋，冷熱水及瓦斯接頭 PF 1/2 吋",
+    "安全裝置：通路列多重安全保護，個別保護項目待核對原廠手冊",
+    "溫控／操作：35 至 60°C 共 16 段，水量伺服器，不可外接溫控器",
+    "安裝／加價：公開價未明列含施工，排氣管、洗孔、改管及拆舊費另洽"
+  ],
+  "description": "內建增壓泵與 UFB 奈米氣泡產生器。標示的每分鐘 16 公升以溫升 25°C 為條件，多處同時用水前仍要確認進水和供氣條件。",
+  "pros": [
+    "增壓泵整合在機身內",
+    "可用 16 段溫度設定調整出水",
+    "賣場可分別選擇 NG1、NG2 與桶裝 LPG"
+  ],
+  "cons": [
+    "三種氣別分屬不同規格，訂購前須確認供氣種類",
+    "屋內安裝須有合規的戶外排氣路徑",
+    "不支援外接溫控器，主機價也未列明施工範圍"
+  ],
+  "bestFor": "已有合規強制排氣條件，希望在機身內整合增壓泵的住宅。",
+  "recommendation": "先向供氣單位確認氣別，再請合格技師按原廠接管圖核對排氣、安裝淨空及供水。比較報價時把運費、拆舊與管材一起算入。",
+  "score": 84,
+  "voltage": "110V／60Hz，屋內 FE 強制排氣型",
+  "warranty": "宏騏提供在地售後諮詢，符合條件者享台灣林內原廠保固。安裝後須按原廠流程登錄，期限與延長資格以審核結果為準。",
+  "tags": [
+    "屋內 FE",
+    "16 L/min",
+    "內建增壓泵",
+    "UFB"
+  ],
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-29",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "query": "site:mobile01.com \"RUA-UD1650WF\" 林內 (心得 OR 問題 OR 災情 OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RUA-UD1650WF%22%20%E6%9E%97%E5%85%A7%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)",
+        "targetHost": "mobile01.com"
+      },
+      {
+        "platform": "PTT",
+        "query": "site:ptt.cc \"RUA-UD1650WF\" 林內 (心得 OR 問題 OR 災情 OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RUA-UD1650WF%22%20%E6%9E%97%E5%85%A7%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)",
+        "targetHost": "ptt.cc"
+      },
+      {
+        "platform": "Dcard",
+        "query": "site:dcard.tw \"RUA-UD1650WF\" 林內 心得 問題 負評",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RUA-UD1650WF%22%20%E6%9E%97%E5%85%A7%20%E5%BF%83%E5%BE%97%20%E5%95%8F%E9%A1%8C%20%E8%B2%A0%E8%A9%95",
+        "targetHost": "dcard.tw"
+      }
+    ]
+  },
+  "releaseDate": "2026",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-29",
+    "note": "核對 RUA-UD1650WF 的飛比、BigGo 及兩家台灣通路，未確認可回查日期與同條件的新品史低。不採其他熱水器、單一氣別的含裝組合、配件或新客回饋。"
+  }
 }
 ]);
 })();

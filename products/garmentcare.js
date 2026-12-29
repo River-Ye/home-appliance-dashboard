@@ -749,17 +749,17 @@
     "recommendation": "美國 5 件鏡面旗艦並整合 HandySteamer；僅作海外規格參考，不列台灣 Top Pick。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1999,
       "currency": "USD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-23",
-      "note": "已查核 SC5GMR80H 的 LG 官方產品頁與 Best Buy exact-model 新品頁；未找到可重現、符合 exact-model 且排除會員個人化折扣、信用卡回饋、點數、福利品、展示機、拆封品、二手及整新品的歷史最低價，因此不以本輪現價推定史低。"
+      "converted": 66062,
+      "sourceUrl": "https://www.lg.com/us/washers-dryers/lg-sc5gmr80h-styler-steam-closet",
+      "sourceTitle": "LG 美國官網｜SC5GMR80H 鏡面 Styler 電子衣櫥",
+      "evidenceSnippet": "2026-11-22 至 2026-12-03 間，LG 美國官網有 8 天記錄 SC5GMR80H 黑色星期五單機價格 USD 1,999，主商品可加入購物車。",
+      "sourceKind": "retailer_page",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "限美國配送區 90210 的單機公開價，不含跨商品優惠、贈品折價或信用卡回饋。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-28 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",

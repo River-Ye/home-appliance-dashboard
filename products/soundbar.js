@@ -19,8 +19,8 @@
       "currency": "TWD",
       "amount": 44900,
       "converted": 44900,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同HW-Q990F公開價NT$44,900，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 HW-Q990F 單件 NT$44,900。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMDR5/000001_1773978957.jpg",
@@ -215,9 +215,9 @@
       "currency": "TWD",
       "amount": 11305,
       "converted": 11305,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同HT-B600公開價NT$11,305，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T19:58:59+08:00。"
+      "note": "2026-12-29 Yahoo 購物中心 HT-B600 單件 NT$11,305。所列金額已按 95 折計算，活動至 2026/12/29 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMC1Q/000001_1781726516.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613",
@@ -315,9 +315,9 @@
       "currency": "TWD",
       "amount": 19314,
       "converted": 19314,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同HT-A7100公開價NT$19,314，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T19:58:59+08:00。"
+      "note": "2026-12-29 Yahoo 購物中心 HT-A7100 單件 NT$19,314。所列金額已按 95 折計算，活動至 2026/12/29 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
@@ -515,8 +515,8 @@
       "currency": "TWD",
       "amount": 23800,
       "converted": 23800,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同BAR 500 MK2公開價NT$23,800，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 BAR 500 MK2 單件 NT$23,800。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900JCY9J/000001_1760777146.jpg",
@@ -715,8 +715,8 @@
       "currency": "TWD",
       "amount": 19900,
       "converted": 19900,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同HW-QS700F公開價NT$19,900，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 HW-QS700F 單件 NT$19,900。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMDR4/000001_1776914225.jpg",
@@ -819,9 +819,9 @@
       "currency": "TWD",
       "amount": 26900,
       "converted": 26900,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同S80TR公開價NT$26,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 S80TR 單件 NT$26,900。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAODA900JCHIM/000007_1769583526.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12197746",
@@ -1127,8 +1127,8 @@
       "currency": "TWD",
       "amount": 9491,
       "converted": 9491,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同HT-S40R公開價NT$9,491，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T19:58:59+08:00。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 HT-S40R 單件 NT$9,491。所列金額已按 95 折計算，活動至 2026/12/29 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
@@ -1333,8 +1333,8 @@
       "currency": "TWD",
       "amount": 16800,
       "converted": 16800,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同BAR 300 MK2公開價NT$16,800，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 BAR 300 MK2 單件 NT$16,800。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900JCY2V/000001_1760766812.jpg",
@@ -1439,8 +1439,8 @@
       "currency": "TWD",
       "amount": 28590,
       "converted": 28590,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同BAR 800 MK2公開價NT$28,590，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 BAR 800 MK2 單件 NT$28,590。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAHGA900J56OK/000001_1755250707.jpg",
@@ -1643,9 +1643,9 @@
       "currency": "TWD",
       "amount": 25180,
       "converted": 25180,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同HT-A8000公開價NT$25,180，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T19:58:59+08:00。"
+      "note": "2026-12-29 Yahoo 購物中心 HT-A8000 單件 NT$25,180。所列金額已按 95 折計算，活動至 2026/12/29 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165",
@@ -1954,8 +1954,8 @@
       "currency": "TWD",
       "amount": 38900,
       "converted": 38900,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同TAFB1/96公開價NT$38,900，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 TAFB1/96 單件 NT$38,900。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAF02A900H2G5R/000001_1704612188.jpg",
@@ -2355,9 +2355,9 @@
       "currency": "TWD",
       "amount": 6990,
       "converted": 6990,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心自營賣場 12156296，TAB6309 台灣公司貨附無線重低音，公開單組價 NT$6,990，未計個人優惠、點數與信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 TAB6309 單件 NT$6,990。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h84/h32/278946106834974.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12156296",
@@ -2461,8 +2461,8 @@
       "currency": "TWD",
       "amount": 633,
       "converted": 633,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同SS0220-CS2000PBK公開價NT$633，未另扣個人券、點數與信用卡回饋。",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 Yahoo 購物中心 SS0220-CS2000PBK 單件 NT$633。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h21/hac/367883491278878.jpg",
@@ -2773,9 +2773,9 @@
       "currency": "TWD",
       "amount": 32990,
       "converted": 32990,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同AMBEO Soundbar Mini公開價NT$32,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 AMBEO Soundbar Mini 單件 NT$32,990。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2986,9 +2986,9 @@
       "currency": "TWD",
       "amount": 9499,
       "converted": 9499,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同Flexus Core 100公開價NT$9,499，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 Flexus Core 100 單件 NT$9,499。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3077,9 +3077,9 @@
       "currency": "TWD",
       "amount": 39950,
       "converted": 39950,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同Flexus Core 300公開價NT$39,950，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 Flexus Core 300 單件 NT$39,950。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3169,9 +3169,9 @@
       "currency": "TWD",
       "amount": 17300,
       "converted": 17300,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-22 PChome 同ROG Gjallar公開價NT$17,300，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-28T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "note": "2026-12-29 PChome ROG Gjallar 單件 NT$17,300。單件已達滿額門檻，所列金額已折 NT$600，活動至 2027/01/04 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3637,17 +3637,17 @@
     "recommendation": "完整套裝推薦：以約兩萬元取得 7.1.4 聲道及兩支後環繞；先確認主機高度、沙發後方擺位與四個元件的供電。若需要手機 App 或確定的高刷新遊戲直通規格，應另比較具明確官方證據的型號。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 15199,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-07",
-      "note": "已查LBJ、FindPrice、BigGo及Costco歷史價雷達；LBJ exact入口與BigGo無法取回完整歷史，FindPrice只有支架，雷達只讀到7/20最近價18,999而未取得可核對最低點的歷史序列。蝦皮16,149候選未完整確認 /96 型號、一般公開付款價及商品狀態，不採為史低；Costco當日18,999只記現價，不推定史低。"
+      "converted": 15199,
+      "sourceUrl": "https://radar.8890.tw/p/159453",
+      "sourceTitle": "好市價雷達｜好市多 #159453 Philips TAB8750/96 7.1.4 聲霸套裝 價格走勢",
+      "evidenceSnippet": "好市價雷達記錄好市多台灣 #159453（Philips TAB8750/96 7.1.4 聲霸套裝）的官網最低價為 NT$15,199，日期為 2026-06-08。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "限完整聲霸套裝，不採壁掛支架或單獨配件價格。好市多購買需會員資格，採公開網路標價，未計個人折價券、聯名卡或黑鑽會員回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

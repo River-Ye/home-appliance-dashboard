@@ -119,14 +119,13 @@
       "currency": "TWD",
       "amount": 9990,
       "converted": 9990,
-      "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
       "basis": "retailer_current",
-      "note": "2026-12-25 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
-      "retained": true
+      "note": "2026-12-29 全國電子 BlueMax 3450i 單台 NT$9,990，交期依配送地區確認。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I5SSZ/000001_1780654673.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I5SSZ",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://ecimg.elifemall.com.tw/App_Images/753/ERPItem/2026/0421/m_2153950_29310.webp",
+    "buyUrl": "https://www.elifemall.com.tw/product/2153950",
+    "buyLabel": "全國電子｜BlueMax 3450i",
     "specs": [
       "14-29 坪",
       "Wi-Fi",
@@ -146,7 +145,7 @@
     "recommendation": "大坪數中價位推薦，比小型清淨機更能有效換氣。",
     "score": 90,
     "voltage": "110V 台灣通路",
-    "warranty": "依通路",
+    "warranty": "全國電子保固欄標示原廠 2 年，同頁商品規格列全機 1 年。購買前請向通路索取適用年限的書面確認。",
     "tags": [
       "大坪數",
       "低噪",
@@ -203,6 +202,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "本款為獨立插電式，賣場未列到府安裝。使用前請按原廠說明確認擺放空間及供電。"
     }
   },
   {
@@ -2099,17 +2102,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 19999,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Dyson BP02: 蝦皮商城 - 怡悅健康生活館 怡悅 適用 Dyson 戴森 BP02 BP03 BP04 BP06 甲醛 空氣清淨機 抗病毒 HEPA 活性碳 濾網 最低價 NT$1,850 低於現價合理比例，疑似月付/配件/錯類；LBJ Dyson BP02: 蝦皮商城 - 淨博-外銷歐美日專業空氣清淨濾網 適用Dyson戴森Big+Quiet BP03 BP04 BP06 BP02甲醛偵測空氣清淨機HEPA&活性碳濾網濾芯 最低價 NT$2,080 低於現價合理比例，疑似月付/配件/錯類；LBJ Dyson BP02: 蝦皮商城 - Renza Filtration 濾網專家 適用 Dyson 戴森 BP02 BP03 BP04 BP06 強效極靜甲醛偵測空氣清淨機 HEPA+活性碳 濾網 濾芯 最低價 NT$1,980 低於現價合理比例，疑似月付/配件/錯類。"
+      "converted": 19999,
+      "sourceUrl": "https://radar.8890.tw/p/156487",
+      "sourceTitle": "好市價雷達｜好市多 #156487 Dyson BP02 空氣清淨機與 HEPA 濾網 1 入、活性碳濾網 2 入套組 價格走勢",
+      "evidenceSnippet": "好市價雷達記錄好市多台灣 #156487（Dyson BP02 空氣清淨機與 HEPA 濾網 1 入、活性碳濾網 2 入套組）的官網最低價為 NT$19,999，日期為 2026-11-30。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "同日好市多原頁有庫存並可加入購物車。這筆是清淨機與濾網組合的過去報價，無法據此判斷目前供貨。好市多購買需會員資格，採公開網路標價，未計個人折價券、聯名卡或黑鑽會員回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2582,11 +2585,11 @@
     "name": "4–8 坪抗敏系列空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 3111,
-      "converted": 3111,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 3990,
+      "converted": 3990,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同HPA-100APTW公開價NT$3,111，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 PChome HPA-100APTW 單件 NT$3,990。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",

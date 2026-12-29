@@ -1007,10 +1007,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/953C366DCA-SP-17994282.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 46112,
-      "converted": 46112,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 PChome 同WD-S18NDB公開價NT$46,112，未另扣個人券、點數與信用卡回饋。",
+      "amount": 46900,
+      "converted": 46900,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome WD-S18NDB 單件 NT$46,900。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2392,10 +2392,10 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900KAQP8/000007_1794412889.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 79112,
-      "converted": 79112,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 PChome 同WD-S1818PB公開價NT$79,112，未另扣個人券、點數與信用卡回饋。",
+      "amount": 82900,
+      "converted": 82900,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome WD-S1818PB 單件 NT$82,900。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2510,11 +2510,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPAI1LA900IXKBU/000007_1752484626.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 88112,
-      "converted": 88112,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 92900,
+      "converted": 92900,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同WD-S2220B公開價NT$88,112，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 PChome WD-S2220B 單件 NT$92,900。未另扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -2842,11 +2842,11 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900JQKW2/000007_1772511081.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 76855,
-      "converted": 76855,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 78210,
+      "converted": 78210,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同WD-S22FHDB公開價NT$76,855，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 Yahoo 購物中心 WD-S22FHDB 單件 NT$78,210。未另扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（自營）",
@@ -3258,11 +3258,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 67860,
-      "converted": 67860,
+      "amount": 64201,
+      "converted": 64201,
       "basis": "retailer_current",
-      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
-      "note": "myfone 左開款 NA-LX128EL 網路限定價 NT$67,860，含基本安裝及舊機回收，未扣登錄贈品或回饋。"
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 myfone 左開 NA-LX128EL 含基本安裝及舊機回收，網路限定價 64,201 元，可放入購物車，未扣登錄贈品。"
     },
     "installation": {
       "status": "included_basic",
@@ -3865,18 +3865,18 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 53990,
-      "converted": 53990,
+      "amount": 56028,
+      "converted": 56028,
       "basis": "retailer_current",
-      "confidence": "全聯全電商原頁同型右開雪霧白 SKU 1000750，主商品公開 NT$53,990，結構化 NewCondition 與 InStock。",
-      "note": "2026-11-17 全電商約配主商品特價 NT$53,990，原價 NT$59,990。實際配送由專人確認，未扣會員、刷卡與登錄回饋。"
+      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
+      "note": "2026-12-29 信源電器 BD-SV130JJR 雪霧白右開單台 NT$56,028。交期請向門市確認，未扣登錄贈券。"
     },
-    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/1000750",
-    "buyLabel": "全電商",
-    "image": "https://b2eimg.pxec.com.tw/00525195/ddef6f51df244792b783ce3f88029eb4.jpg",
+    "buyUrl": "https://www.3cu.com.tw/products/bdsv130jjr",
+    "buyLabel": "信源電器｜雪霧白右開",
+    "image": "https://img.shoplineapp.com/media/image_clips/6a950805a5af1c9a8bd8d8e3/original.png?1788151812=&owner_id=660818d6bfec170041bd5ec5",
     "installation": {
       "status": "not_stated",
-      "note": "全電商此刊登列約配與廠商確認地址和安裝環境，未逐品明列基本安裝費是否內含。PChome 同型 NT$56,028 刊登列含標準安裝，可對照。"
+      "note": "信源列雙北非偏遠區域需安裝者可免運，未明列安裝費是否含在售價內。外縣市、樓梯搬運與改管費須另詢。"
     },
     "specs": [
       "洗/乾容量：13kg / 8kg",
@@ -3901,7 +3901,7 @@
     "recommendation": "右開型號尾碼是 JJR。依走道和牆面確認開門方向，再對照約配、基本安裝與追加費。",
     "score": 88,
     "voltage": "110 V／60 Hz，原廠手冊要求獨立 15 A 以上插座",
-    "warranty": "PChome 同型標示原廠全機 1 年、機板及運轉組 3 年、主馬達 5 年，依 HITACHI 台灣公告。",
+    "warranty": "日立台灣洗衣機一般保固為全機 1 年、機板和運轉組 3 年、主馬達 5 年。另有約定依原廠保證書，購買時請確認並保留憑證。",
     "tags": [
       "13／8 kg",
       "日製",
@@ -4082,15 +4082,15 @@
       "amount": 39900,
       "converted": 39900,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 CHIMEI WS-H139WD 同規格原購買頁公開價 TWD 39,900，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
+      "note": "2026-12-29 Yahoo 自營 WS-H139WD 單件 NT$39,900，已按9折計算，活動至 2027-03-31 23:59:59（台灣時間）。由出貨廠商聯絡約配。"
     },
-    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/997069",
-    "buyLabel": "全聯全電商",
-    "image": "https://b2eimg.pxec.com.tw/00524086/d61fd19673354831af524615664d3c30.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12314958",
+    "buyLabel": "Yahoo 購物中心",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/13EE5A8312-SP-23652530.jpg",
     "installation": {
       "status": "included_basic",
-      "note": "全聯全電商 997069 刊登含基本安裝及舊機回收。現貨由專人約配確認安裝環境，偏遠地區、樓層搬運或特殊施工依通路確認。"
+      "note": "Yahoo 此款規格列含基本安裝。舊機回收、樓層搬運、偏遠地區與改管加價，請在約配時另行確認。"
     },
     "specs": [
       "洗/乾容量：13kg / 9kg",
@@ -4116,7 +4116,7 @@
     "recommendation": "先量 61.3 x 69.5 x 98.5 cm 外形與門片、管線空間，並以 9 kg 規劃滿載乾衣。",
     "score": 86,
     "voltage": "110V／60Hz 台灣通路同型規格",
-    "warranty": "台灣原廠全機 1 年、電子機板及軸受運轉組 3 年、馬達 10 年",
+    "warranty": "Yahoo 自營規格列全機 1 年、馬達 10 年，依奇美台灣保固條件辦理。",
     "tags": [
       "熱泵",
       "洗劑自動投入",
@@ -4162,6 +4162,202 @@
           "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22WS-H139WD%22"
         }
       ]
+    }
+  },
+  {
+    "id": "washerdryer-whirlpool-wwhd13801bw",
+    "category": "washerdryer",
+    "brand": "Whirlpool",
+    "model": "WWHD13801BW",
+    "name": "Oxycare Evo 13／8 公斤活氧洗脫烘（極光白）",
+    "channel": "tw",
+    "topPick": false,
+    "budget": "mid",
+    "installation": {
+      "status": "included_basic",
+      "note": "老王電器含標準安裝和舊機回收。下單前確認搬運路線、樓層費、管線延長及水電修改費。"
+    },
+    "buyLabel": "老王電器",
+    "voltage": "110V／60Hz，加熱洗 1,100W、乾衣 1,300W",
+    "warranty": "老王電器列原廠公司貨，依台灣惠而浦保證書核定年限及範圍。保留發票或訂單，可請門市協助安排原廠到府維修。",
+    "rank": 41,
+    "buyUrl": "https://www.unbox.tw/product/%E3%80%90%E6%83%A0%E8%80%8C%E6%B5%A6%E3%80%91%E7%AC%AC%E5%85%AD%E6%84%9F%E6%99%BA%E8%83%BD%E6%B4%BB%E6%B0%A7%E6%A5%B5%E6%B7%A8%E6%B4%97%E8%84%AB%E7%83%98-%E7%99%BD-wwhd13801bw",
+    "image": "https://www.unbox.tw/wp-content/uploads/WWHD13801BW_g1.jpg",
+    "price": {
+      "currency": "TWD",
+      "amount": 29900,
+      "converted": 29900,
+      "basis": "retailer_current",
+      "confidence": "2026-12-29 老王電器極光白主商品單件公開價",
+      "note": "WWHD13801BW 可訂購，賣場列約 3 至 7 天，實際交期依約配。未扣登入後的結帳優惠。"
+    },
+    "specs": [
+      "洗/乾容量：13kg / 8kg",
+      "ZEN DD 直驅變頻滾筒，洗完自動開門",
+      "洗衣精槽 800 mL、柔軟劑槽 400 mL",
+      "乾衣可選定時、輕柔或標準",
+      "尺寸：寬 60 x 深 65.3 x 高 85 cm",
+      "重量：83 kg",
+      "電源：110V／60Hz，加熱洗 1,100W、乾衣 1,300W",
+      "極光白，8 小時除皺防護，中文觸控面板及兒童安全鎖"
+    ],
+    "description": "這款 60 公分寬的洗脫烘可洗 13 公斤。要連續洗烘，衣量需控制在 8 公斤內。白款提供 8 小時除皺防護，適合洗完稍晚才收衣的家庭。",
+    "pros": [
+      "一台完成洗衣、脫水與烘乾",
+      "有單獨乾衣和輕柔乾衣選項",
+      "標準安裝與舊機回收已列入公開方案"
+    ],
+    "cons": [
+      "洗滿 13 公斤後必須分批烘乾",
+      "83 公斤機身須先確認搬運動線",
+      "除皺防護比同系列曜石灰款少 4 小時"
+    ],
+    "bestFor": "希望一台洗烘、日常乾衣量在 8 公斤內，通常能在半天內收衣的家庭。",
+    "recommendation": "若常在睡前開洗、隔天一早收衣，可先看白款。規劃櫃位時要另留開門與進排水管空間。",
+    "score": 85,
+    "tags": [
+      "極光白",
+      "13／8 kg",
+      "8 小時除皺",
+      "基本安裝"
+    ],
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-29",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "query": "site:mobile01.com \"WWHD13801BW\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22WWHD13801BW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)",
+          "targetHost": "mobile01.com"
+        },
+        {
+          "platform": "PTT",
+          "query": "site:ptt.cc \"WWHD13801BW\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22WWHD13801BW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)",
+          "targetHost": "ptt.cc"
+        },
+        {
+          "platform": "Dcard",
+          "query": "site:dcard.tw \"WWHD13801BW\" 惠而浦 心得 問題 負評",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22WWHD13801BW%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20%E5%BF%83%E5%BE%97%20%E5%95%8F%E9%A1%8C%20%E8%B2%A0%E8%A9%95",
+          "targetHost": "dcard.tw"
+        }
+      ]
+    },
+    "releaseDate": "找不到",
+    "historicalLow": {
+      "status": "not_found",
+      "amount": null,
+      "currency": "TWD",
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-29",
+      "note": "核對 WWHD13801BW 的飛比、BigGo 及兩家台灣通路，未確認可回查日期與同條件的新品史低。未以會員折扣、灰款或單一當期價格推定白款史低。"
+    }
+  },
+  {
+    "id": "washerdryer-whirlpool-wwhd13801bg",
+    "category": "washerdryer",
+    "brand": "Whirlpool",
+    "model": "WWHD13801BG",
+    "name": "Oxycare Evo 13／8 公斤活氧洗脫烘（曜石灰）",
+    "channel": "tw",
+    "topPick": false,
+    "budget": "mid",
+    "installation": {
+      "status": "included_basic",
+      "note": "老王電器含標準安裝和舊機回收。下單前確認搬運路線、樓層費、管線延長及水電修改費。"
+    },
+    "buyLabel": "老王電器",
+    "voltage": "110V／60Hz，加熱洗 1,100W、乾衣 1,300W",
+    "warranty": "老王電器列原廠公司貨，依台灣惠而浦保證書核定年限及範圍。保留發票或訂單，可請門市協助安排原廠到府維修。",
+    "rank": 42,
+    "buyUrl": "https://www.unbox.tw/product/%E3%80%90%E6%83%A0%E8%80%8C%E6%B5%A6%E3%80%91%E7%AC%AC%E5%85%AD%E6%84%9F%E6%99%BA%E8%83%BD%E6%B4%BB%E6%B0%A7%E6%A5%B5%E6%B7%A8%E6%B4%97%E8%84%AB%E7%83%98-%E6%9B%9C%E7%9F%B3%E7%81%B0-wwhd13801bg",
+    "image": "https://www.unbox.tw/wp-content/uploads/WWHD13801BG_g1.jpg",
+    "price": {
+      "currency": "TWD",
+      "amount": 31900,
+      "converted": 31900,
+      "basis": "retailer_current",
+      "confidence": "2026-12-29 老王電器曜石灰主商品單件公開價",
+      "note": "WWHD13801BG 可訂購，賣場列約 3 至 7 天，實際交期依約配。未扣會員結帳價、分期或回饋。"
+    },
+    "specs": [
+      "洗/乾容量：13kg / 8kg",
+      "ZEN DD 直驅變頻滾筒，洗完自動開門",
+      "洗衣精槽 800 mL、柔軟劑槽 400 mL",
+      "乾衣可選定時、輕柔或標準",
+      "尺寸：寬 60 x 深 65.3 x 高 85 cm",
+      "重量：83 kg",
+      "電源：110V／60Hz，加熱洗 1,100W、乾衣 1,300W",
+      "曜石灰，12 小時除皺防護，桶內照明與 LED 剩餘時間顯示"
+    ],
+    "description": "曜石灰款提供 12 小時除皺防護，比白款多 4 小時。兩款都能洗 13 公斤、烘 8 公斤，並有獨立乾衣行程。",
+    "pros": [
+      "12 小時除皺防護，收衣時間較有彈性",
+      "可分開調整水溫、脫水轉速與洗清次數，選項依行程而異",
+      "桶內照明方便檢查深色小件衣物"
+    ],
+    "cons": [
+      "延長除皺防護並未增加乾衣容量",
+      "機身深 65.3 公分，背面管路還需空間",
+      "樓層搬運及改管費用要另詢"
+    ],
+    "bestFor": "早上洗衣、傍晚才方便取衣，並且希望保留單獨乾衣選項的家庭。",
+    "recommendation": "經常延後取衣可考慮曜石灰款。若要一次洗烘大件寢具，先按 8 公斤乾衣上限及洗標確認是否合適。",
+    "score": 84,
+    "tags": [
+      "曜石灰",
+      "13／8 kg",
+      "12 小時除皺",
+      "基本安裝"
+    ],
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-29",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "query": "site:mobile01.com \"WWHD13801BG\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22WWHD13801BG%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)",
+          "targetHost": "mobile01.com"
+        },
+        {
+          "platform": "PTT",
+          "query": "site:ptt.cc \"WWHD13801BG\" 惠而浦 (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22WWHD13801BG%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)",
+          "targetHost": "ptt.cc"
+        },
+        {
+          "platform": "Dcard",
+          "query": "site:dcard.tw \"WWHD13801BG\" 惠而浦 心得 問題 負評",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22WWHD13801BG%22%20%E6%83%A0%E8%80%8C%E6%B5%A6%20%E5%BF%83%E5%BE%97%20%E5%95%8F%E9%A1%8C%20%E8%B2%A0%E8%A9%95",
+          "targetHost": "dcard.tw"
+        }
+      ]
+    },
+    "releaseDate": "找不到",
+    "historicalLow": {
+      "status": "not_found",
+      "amount": null,
+      "currency": "TWD",
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-29",
+      "note": "核對 WWHD13801BG 的飛比、BigGo 及兩家台灣通路，未確認可回查日期與同條件的新品史低。未採用登入優惠、蝦幣回饋、白款價格或缺少日期的報價。"
     }
   }
 ]);

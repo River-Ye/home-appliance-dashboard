@@ -2033,10 +2033,10 @@
     "name": "桌上型洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 9999,
-      "converted": 9999,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 PChome 同桌上型洗碗機公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
+      "amount": 12999,
+      "converted": 12999,
+      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "note": "2026-12-29 PChome 桌上型洗碗機 單件 NT$12,999。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR24A900JFSR7/000001_1762761618.jpg",
