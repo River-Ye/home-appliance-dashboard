@@ -117,6 +117,9 @@ async function runProductLoadSchedulingJourney(browser) {
   try {
     await page.addInitScript(() => {
       window.__productLoadProbe = [];
+      document.addEventListener("DOMContentLoaded", () => {
+        window.__staticPicks = Array.from(document.querySelectorAll("#topPicks a.pick-card"));
+      }, { once: true });
       window.__executingScheduledTask = false;
       window.__productRenderAfterLoadTask = null;
       const originalSetTimeout = window.setTimeout.bind(window);
@@ -201,6 +204,9 @@ async function runProductLoadSchedulingJourney(browser) {
     if (topPickCount !== EXPECTED_CATEGORY_COUNT) {
       throw new Error(`${name}: expected ${EXPECTED_CATEGORY_COUNT} top picks, got ${topPickCount}`);
     }
+    const preserved = await page.locator("#topPicks a.pick-card").evaluateAll(links =>
+      links.every((link, index) => link === window.__staticPicks[index]));
+    if (!preserved) throw new Error(`${name}: initial render replaced existing top picks`);
     const renderedPicks = await page.locator("#topPicks a.pick-card").evaluateAll((links) =>
       links.map((link) => [link.dataset.focusProduct, link.getAttribute("href")]));
     if (renderedPicks.length !== EXPECTED_CATEGORY_COUNT || renderedPicks.some(([id, href]) =>
