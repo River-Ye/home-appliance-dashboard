@@ -34,7 +34,8 @@
       "多吸頭",
       "版本／套裝：銀灰HEPA版；Fluffy Optic主吸頭、防纏結毛髮螺旋吸頭、軟質除塵毛刷、延長軟管、隙縫吸頭、充電器與壁掛架；實際隨附配件以原廠出貨為準"
     ],
-    "description": "重量、吸力、顯塵與維修支援平衡，是多數家庭乾吸主力機。",
+    "description": "淺色地板上的細灰很難看清，銀灰 HEPA 版附的光學吸頭會照出塵粒。清完地板還能換上防纏結螺旋吸頭，吸走布沙發上的長髮。",
+    "descriptionSources": ["https://www.myfone.com.tw/mbuy/main.php?action=product_notice&key=detail&pid=3544145", "https://online.uni-prosperity.com.tw/zh/dyson%E6%88%B4%E6%A3%AE/4110007400101.html"],
     "pros": [
       "輕巧好拿",
       "顯塵很實用"
@@ -133,7 +134,8 @@
       "LCD 螢幕",
       "除蟎吸頭"
     ],
-    "description": "自動集塵減少倒灰粉塵，對過敏家庭更友善。",
+    "description": "從客廳一路吸到臥室，換上除蟎吸頭就能順手清理床墊。機身螢幕方便查看運作狀態，吸完放回座上會自動集塵，少一次手動倒灰。",
+    "descriptionSources": ["https://www.lg.com/tw/vacuum-cleaners/cordless-vacuums/a9x-auto/"],
     "pros": [
       "自動集塵方便",
       "配件收納完整"
@@ -238,7 +240,8 @@
       "寵物家庭",
       "多配件"
     ],
-    "description": "價格比 A9X 低，仍保有 LG CordZero 基本優勢與濕拖配件。",
+    "description": "貓砂盆四周散落砂粒，走道又常有腳印，可以先用無線吸塵器清掉乾燥碎屑，再換上濕拖吸頭擦地，省去另外拿拖把的工夫。",
+    "descriptionSources": ["https://www.lg.com/tw/vacuum-cleaners/cordless-vacuums/a9k-mop3/"],
     "pros": [
       "價格合理",
       "可吸可拖"
@@ -342,7 +345,8 @@
       "85 度熱水洗",
       "5 分鐘速乾"
     ],
-    "description": "偏洗地機定位，對廚房油污、毛髮與硬地板濕拖更強。",
+    "description": "低腳沙發底下也想用水洗，這款洗地吸塵器能平躺著推進去。收工後放回底座，可用熱水洗滾刷並選擇五分鐘速乾，方便每天使用。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAXB5-A900JFCJP"],
     "pros": [
       "洗地能力強",
       "自清潔便利"
@@ -446,7 +450,8 @@
       "顯塵",
       "雙主吸頭"
     ],
-    "description": "把 Dyson 乾吸優勢與洗地頭整合，適合想一套系統解決的人。",
+    "description": "想把看不見的細灰和廚房裡的黏腳油點分開處理，這組配有兩種主吸頭。光學顯塵吸頭用來乾吸，換上洗地滾筒就能擦洗硬地板。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12162271"],
     "pros": [
       "乾吸能力強",
       "一套配件完整"
@@ -545,7 +550,8 @@
       "Fluffy 吸頭",
       "SV46"
     ],
-    "description": "Dyson V12 Fluffy SV46 是吸塵器類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "書桌周圍散落橡皮擦屑，或走廊累積棉絮時，拿起輕量無線機身就能就地清理。搭配 Fluffy 軟質滾筒吸頭，適合日常硬地板除塵。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11912410"],
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -644,7 +650,8 @@
       "雙主吸頭",
       "SV49"
     ],
-    "description": "Dyson V12s Origin Submarine SV49 是吸塵器類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "這組配有軟質碳纖維滾筒和洗地滾筒，早餐後可先吸掉吐司屑，再換洗地頭擦拭牛奶留下的痕跡。兩種工作各用專屬吸頭。",
+    "descriptionSources": ["https://antingshop.tw/products/dyson-v12s-origin-submarine-sv49", "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=11954009"],
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -742,7 +749,8 @@
       "除螨",
       "SV47"
     ],
-    "description": "Dyson V15 Detect Fluffy SV47 是吸塵器類的補充比較型號，依 2026-07-14 通路頁面整理售價、圖片與核心規格。",
+    "description": "日光照不到的牆邊容易漏吸，顯塵吸頭能照出貼在地板上的細灰。換床單時也可以拿來清理床墊表面的皮屑和灰塵，一機兼顧寢具與地面。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAX00-A900HC7B6"],
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -846,7 +854,8 @@
       "床墊清潔",
       "HH15"
     ],
-    "description": "Dyson V8 Focus Mattress HH15 是手持無線吸塵器，適合清潔床墊與寢具。",
+    "description": "換洗床單時想順便吸除床墊表面的塵蟎和皮屑，這台專用手持除蟎機不受電線長度限制，從床頭到床尾、枕頭和布沙發都方便清理。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAX00-A900HC5BZ"],
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -951,7 +960,8 @@
       "自動集塵",
       "LCD 螢幕"
     ],
-    "description": "LG CordZero A9X-STEAM 是吸塵器類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "廚房地板常有乾掉的油漬，先吸走乾燥碎屑，再換蒸氣濕拖吸頭擦洗適用的硬地板。用完放回集塵座就能清空塵盒，省去手動倒灰。",
+    "descriptionSources": ["https://www.lg.com/tw/vacuum-cleaners/cordless-vacuums/a9x-steam/lgsubscribe-buy/"],
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -1055,7 +1065,8 @@
       "快清式",
       "A7-LITE"
     ],
-    "description": "LG CordZero A9 Air A7-LITE 是吸塵器類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "早上梳完頭、晚上吃完宵夜，都可以隨手拿起輕量無線吸塵器，清掉梳妝台前的落髮和餐椅下的碎屑，換房間時不用重新找插座。",
+    "descriptionSources": ["https://www.lg.com/tw/vacuum-cleaners/cordless-vacuums/a7-lite/"],
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -1166,7 +1177,8 @@
       "特色：非智慧變頻馬達；無ThinQ／Wi-Fi、無集塵壓縮、無伸縮管",
       "相容性：A7-LITEMOP特殊型號，吸頭／配件依原廠相容表確認"
     ],
-    "description": "雲朵白A7-LITEMOP為具智慧雙旋濕拖吸頭的A9 Air台灣版，乾式清掃與濕拖用途分明；以官方exact型號重新建立，與雪霧白A7-LITE分開比較。",
+    "description": "雲朵白這款可以拆成手持機吸沙發縫，再換雙旋濕拖吸頭擦地。若打翻一整杯水，記得先把積水擦掉，吸塵器本身只能乾吸。",
+    "descriptionSources": ["https://www.lg.com/tw/vacuum-cleaners/cordless-vacuums/a7-litemop/"],
     "pros": [
       "含電池主機1.1kg，乾式組合1.97kg，適合頻繁拿取",
       "雙旋濕拖吸頭可選單獨濕拖或吸塵加濕拖",
@@ -1250,7 +1262,8 @@
       "小空間",
       "入門價位"
     ],
-    "description": "Siroca SV-SP3710 是可以拆作手持使用的輕量無線吸塵器，適合小空間的日常乾式清潔。",
+    "description": "套房裡床邊和書桌的距離很近，輕巧的無線機身方便繞過椅腳，隨手吸走拖鞋帶進來的細砂，打掃時也不用把充電線拉過走道。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DSBE1A-A900JJ4LU"],
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -1348,7 +1361,8 @@
       "簡約設計",
       "入門價格"
     ],
-    "description": "Plus Minus Zero XJC-Y011 是吸塵器類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "喜歡把清潔工具放在伸手可及的地方，這台線條簡潔的無線吸塵器可單手操作。兩種充電方式讓書房或玄關都能按插座位置安排收納。",
+    "descriptionSources": ["https://plusminuszero.com.tw/shop-d.php?Key=1&W=Index"],
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -1447,7 +1461,8 @@
       "無線",
       "入門價位"
     ],
-    "description": "HERAN HVC-35SC050 是吸塵器類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "想從樓下拿到樓上吸樓梯踏面，這款手持吸塵器機體約重 1.5 公斤，搭配智慧感應和無線設計，沿途清理轉角的砂塵也不用接延長線。",
+    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/192328"],
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -1545,7 +1560,8 @@
       "5分鐘速烘",
       "洗地機"
     ],
-    "description": "Tineco S7 Stretch Steam 補進本分類比較池，重點是160度蒸氣、80min 續航、5分鐘速烘，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "餐廳磁磚上的醬汁已經乾硬，可以用蒸氣協助軟化，再推動滾刷洗掉痕跡。清完地板還能啟動五分鐘速烘，讓滾刷少一些潮濕時間。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAXB5-A900JP6TZ"],
     "pros": [
       "硬污與地板清潔能力強",
       "自清潔與速烘完整"
@@ -1649,7 +1665,8 @@
       "輕量",
       "無線"
     ],
-    "description": "Dyson SV50 補進本分類比較池，重點是筆型、Fluffycones、輕量，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "筆型無線機身適合在狹窄走道、床邊和餐椅之間來回移動。錐形滾筒吸頭能處理硬地板上的頭髮，長髮家庭每天局部清掃也方便。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAX00-A900JB7FR"],
     "pros": [
       "極輕巧、日常隨手吸很方便",
       "Dyson 售後與耗材成熟"
@@ -1753,7 +1770,8 @@
       "平躺",
       "5分鐘速乾"
     ],
-    "description": "Tineco S9 Artist Pro 補進本分類比較池，重點是22000Pa、AI 助航、平躺，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "餐椅多、轉彎頻繁的空間，全向助力能協助推拉洗地機。遇到低矮家具還能把機身放平伸入底下，清完後可用熱水洗刷並快速烘乾。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAXB5-A900JCN6G"],
     "pros": [
       "規格高、平躺清潔方便",
       "外型與自清潔完整"
@@ -1857,7 +1875,8 @@
       "One Box",
       "Panasonic"
     ],
-    "description": "Panasonic MC-KC1W 補進本分類比較池，重點是自動集塵、無線、One Box，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "吸完一輪灰塵常忘了倒集塵盒，這台無線吸塵器放回 One Box 就能自動收集灰塵。平常把機身和集塵座放在一起，拿取收納都方便。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/house/vacuum-cleaner/mc-kc1w.html"],
     "pros": [
       "自動集塵降低倒塵頻率",
       "日系品牌售後穩"
@@ -1955,7 +1974,8 @@
       "極淨光",
       "Panasonic"
     ],
-    "description": "Panasonic MC-SBR70 補進本分類比較池，重點是無線直立/手持、微塵感知、極淨光，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "家人總覺得地板看起來很乾淨，極淨光搭配微塵感知能幫忙找出漏掉的細灰。附兩顆電池，大掃除時可輪替使用，減少中途等充電。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/house/vacuum-cleaner/mc-sbr70.html"],
     "pros": [
       "偵測灰塵讓清潔更有感",
       "品牌維修較安心"
@@ -2053,7 +2073,8 @@
       "Power Pro 拋光滾刷",
       "冰雪白，110V"
     ],
-    "description": "Well Q7 冰雪白款可切換直立與手持模式，適合日常地板和小範圍清掃。",
+    "description": "冰雪白機身可以直立推著清理走道，拋光滾刷適合硬質地面。看到沙發坐墊間有零食碎屑時，拆下手持機就能接著吸，不必搬整台上去。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/Electrolux-Cordless-Vacuum-Cleaner-WQ71-2BSWF/p/153289"],
     "pros": [
       "可依清潔位置切換手持模式",
       "附 Power Pro 拋光滾刷"
@@ -2158,7 +2179,8 @@
       "集塵筒 0.54L；機身尺寸 1,150 x 250 x 210mm；淨重 2.37kg",
       "包裝含 Fluffy 軟絨毛滾筒吸頭、迷你電動吸頭、隙縫清潔吸頭、壁掛架與充電器。活動贈品依原廠當期公告"
     ],
-    "description": "V8 Cyclone SV55 是新版 V8 乾式無線主力，將吸力提升至 150AW、續航延長至最長 60 分鐘，並改為單鍵啟動與可換電池；台灣官方現售 Fluffy 組適合想壓在萬元內兼顧硬地板、床墊與寵物毛髮的人。",
+    "description": "清掃樓梯時想空出一隻手扶欄杆，單鍵電源可省去一直扣住扳機的動作。這款乾式無線吸塵器能切換三段吸力，也能拆換電池。",
+    "descriptionSources": ["https://shop.dyson.tw/vacuums/cordless-vacuums/dyson-v8-cyclone-vacuum-sv55-630933-01"],
     "pros": [
       "150AW、最長 60 分鐘與三段模式，比舊 V8 更適合完整居家乾吸",
       "2.37kg 機身、單鍵啟動與可換電池兼顧操作負擔和續航彈性",
@@ -2246,7 +2268,8 @@
       "重量：約800公克",
       "Costco 評價 4.4 / 28 則"
     ],
-    "description": "Costco 評價不錯的吸塵器候選，補進手持與輕量清潔比較池。",
+    "description": "書桌、窗台和鍵盤旁常有灰塵，約 800 公克的充電式手持機方便拿起來吸。接上延長管，又能站著清理書桌底下和床邊的地板。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/IRIS-OHYAMA-Handy-Rechargeable-Cleaner-HCD-22MW/p/151572"],
     "pros": [
       "價格親民",
       "小空間與局部清潔方便"
@@ -2350,7 +2373,8 @@
       "尺寸：275 x 265 x 1,180 mm；充電約 4 小時",
       "官方型號 HHR32F；充電座 HCBBT，120V / 60Hz、350W"
     ],
-    "description": "Dreame 北美旗艦濕乾洗地機，結合蒸氣、熱水與 FoamWash；本筆僅作海外參考，換算價未含國際運費與進口稅。",
+    "description": "美規洗地機可用蒸氣處理乾硬污漬、熱水清理油點，也能切到吸水模式收走積水。蒸氣與熱水模式最長約半小時，充電座需使用 120V 電源。",
+    "descriptionSources": ["https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum"],
     "pros": [
       "蒸氣、熱水與泡沫三種深層清潔整合於單機",
       "30,000Pa 吸力、180° 躺平與最長 100 分鐘 Eco 續航"
@@ -2452,7 +2476,8 @@
       "重量 3.50kg；尺寸：25.9 x 25 x 129.8 cm",
       "充電最長 4.5 小時；BSMI R31692／NCC CCAM25LP0960T8"
     ],
-    "description": "Dyson 最新旗艦無線吸塵器，以 315AW、雙錐無纏結吸頭、Fluffy Optic 光學吸頭與壓縮集塵筒，補足現有目錄缺少的最新 V16 寵物／長髮清潔選項。",
+    "description": "養長毛犬又鋪了地毯，雙錐吸頭能減少纏毛，換到硬地板還有光學顯塵吸頭可用。這組附兩款主吸頭，集塵筒也可壓縮吸進來的毛絮。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAX00-A900K78B0"],
     "pros": [
       "315AW 與地板／灰塵偵測，硬地板與地毯可自動調整",
       "雙錐防纏結＋壓縮集塵筒，長髮／寵物家庭維護較省事"
@@ -2563,7 +2588,8 @@
       "集塵桶 0.5L；尺寸：29.3 x 25 x 116.2 cm；淨重 3.0kg",
       "BSMI R38795；附二合一縫隙刷、壁掛架與轉接器"
     ],
-    "description": "入門乾式無線吸塵器，採彎折握桿、綠光顯塵與防纏主刷，電池可拆換。",
+    "description": "不想趴著吸床底，可以把握桿彎折到直角，讓地刷往家具下方伸。綠光能照出暗處灰塵，同一支防纏繞地刷也能用在地毯上。",
+    "descriptionSources": ["https://taiwan.roborock.com/products/roborock-h60"],
     "pros": [
       "115 AW 吸力，搭配彎折握桿與綠光顯塵",
       "台灣官網可購原廠替換電池與濾網，並有手持品項售後維修中心"
@@ -2668,7 +2694,8 @@
       "續航：約 60 分鐘（手持）／低速 45／中速 20／強力 8 分鐘",
       "充電約 3 小時、可拆式電池、自走式 LED 吸頭、毛髮防纏"
     ],
-    "description": "HITACHI PV-XH4P 以 225AW、可拆電池與 1.95kg 機身，補進日系高吸力輕量無線吸塵器。",
+    "description": "每天推著吸塵器走過長廊，自走式吸頭能協助向前，前方照明也方便看清櫃底。整機約 1.95 公斤，拆成手持後還能清理樓梯轉角。",
+    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/products/products_03.php?pid=PVXH4P"],
     "pros": [
       "225AW 與 HEPA H13 規格完整",
       "1.95kg 整機兼顧吸力與操作負擔",
@@ -2778,7 +2805,8 @@
       "18V、2400mAh 可拆電池；充電約 210 分鐘",
       "99.999% 多層過濾、可水洗集塵筒、LCD 顯示與智慧待機"
     ],
-    "description": "Samsung VS70H18GZG/TW 以 1.96kg、180W 與可拆電池，補進韓系輕量無線吸塵器帶。",
+    "description": "想吸窗簾下緣或書櫃層板，可以拆成約 1.18 公斤的手持機。晨霧白這款採可拆式電池，打掃時若切到最強吸力，續航約六分鐘。",
+    "descriptionSources": ["https://www.samsung.com/tw/vacuum-cleaners/stick/vs70h-stick-vc-with-super-lightweight-powerful-jet-fit-180w-satin-greige-vs70h18gzg-tw/"],
     "pros": [
       "1.96kg 整機與 1.18kg 手持重量適合樓梯及高處清潔",
       "180W 吸力、99.999% 多層過濾與可水洗集塵筒規格完整",
@@ -2871,7 +2899,8 @@
       "尺寸：主機寬 26.5 x 深 25 x 高 110cm；含充電座寬 31.6 x 深 35.3 x 高 116.5cm；淨重 5.1kg",
       "Roborock App、語音提示、自動清潔液投放；配件含充電座、滾刷、濾網與泡沫清潔液"
     ],
-    "description": "台灣正式上市的泡沫洗地旗艦款，以 JetFoaming、25,000Pa、三側貼邊與 95°C 洗烘補足既有洗地機缺少的定點泡沫去污方案。",
+    "description": "炒菜後的油點可以先用泡沫覆蓋，再讓加壓滾刷擦洗。雙輪助力方便沿著櫥櫃推拉，晚上洗完地還能改用較安靜的半小時烘乾模式。",
+    "descriptionSources": ["https://taiwan.roborock.com/pages/roborock-f25-ace-pro"],
     "pros": [
       "泡沫可先包覆油污與食物殘渣，和蒸氣／單純清水洗地形成明確差異",
       "25,000Pa、三側貼邊、180° 平躺與雙輪助力兼顧吸洗效率和低處操控",
@@ -2964,7 +2993,8 @@
       "180° 平躺；機身尺寸 292 x 265 x 1,140mm；淨重 6.1kg",
       "主機 F302HW 額定功率 400W；清潔基座 F302HW-JZ 輸入 110–120V、50/60Hz，額定功率 1,000W"
     ],
-    "description": "米家台灣正式款蒸氣洗地機，以 26,000Pa、160°C 鍋爐出口蒸氣、100°C 熱洗與快速烘乾，補進現有目錄缺少的萬元級高規格蒸氣洗地選項。",
+    "description": "打翻飲料先用吸水模式清掉積水，遇到乾硬污漬再切換蒸氣模式。這款台灣版可平躺伸入家具底部，洗完地還能回座用熱水自清潔。",
+    "descriptionSources": ["https://www.mi.com/tw/buy/product/mijia-wireless-wet-dry-vacuum-5-pro", "https://www.momoshop.com.tw/product/15540464"],
     "pros": [
       "具備 26,000 Pa 吸力、蒸氣、100°C 熱水自清潔及快速烘乾",
       "1L 清水箱、最長 40 分鐘、雙側貼邊與防纏設計適合較大硬地板空間",
@@ -3056,7 +3086,8 @@
       "機身尺寸 267 x 198 x 1,155mm；淨重 2.2kg；充電約 3.5 小時",
       "台灣 exact model WR04-A（通路完整標示 WR04-A 970A TW/PH Co）；110V、BSMI R31692"
     ],
-    "description": "Dyson 台灣正式款超輕量硬地板洗地機，以 2.2kg、約 380g 手持負重、38mm 窄握把與 170° 平躺，補進現有洗地機缺少的低操作負擔專用選項。",
+    "description": "想用輕巧洗地機擦拭餐桌下的湯汁和碎屑，細握把方便轉向，機身也能大角度放低。它靠濕滾筒帶走髒污，沒有乾式真空吸塵功能。",
+    "descriptionSources": ["https://shop.dyson.tw/vacuums/wet-and-dry-vacuums/dyson-pencilwash-637244-01"],
     "pros": [
       "2.2kg 機身、約 380g 手持負重，和現有 5–6kg 洗地機形成明確差異",
       "38mm 窄握把與 170° 平躺適合小宅、低矮家具與窄小收納",
@@ -3150,7 +3181,8 @@
       "電力：台灣通路標示 110V；BSMI R31270",
       "配件：AC 變壓器、主吸頭、延長管、立式底座／壁掛件、多角度微塵毛刷、迷你電動毛刷、二合一隙縫刷、手持毛刷、集塵盒撥塵毛刷"
     ],
-    "description": "HITACHI 2026 年新世代無線吸塵器，以 0mm 三向貼壁、防纏絨毛滾刷與 HEPA H13 補強毛髮家庭的貼邊清潔；舊款 PV-XH4P 仍保留比較。",
+    "description": "地板和牆面交界常卡著一排落髮，三向吸塵的貼邊地刷能順著牆走。綠光照出細灰，滾刷上的梳齒則能減少毛髮纏繞，適合長髮家庭。",
+    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/products/products_03.php?pid=PVXH4Q"],
     "pros": [
       "0mm 三向貼壁與防纏絨毛滾刷適合牆邊與毛髮清潔",
       "HEPA H13 四重過濾、綠光 LED 與完整吸頭配件",
@@ -3254,7 +3286,8 @@
       "隨附雙錐吸頭、迷你電動吸頭、隙縫吸頭、壁掛架及充電器；台灣此SKU未附自動集塵座",
       "濾網及雙滾刷可水洗，重裝前至少晾乾24小時；不可僅按舊V10名稱購買濾網"
     ],
-    "description": "V10 Konical是2026年台灣新增的170AW雙錐顯塵機型，與既有V8 Cyclone SV55的150AW／Fluffy組不同；以雙錐防纏吸頭及光學顯塵補足中價位乾吸用途，實際配置以台灣419635-01為準。",
+    "description": "從房間地毯一路吸到客廳硬地板，不用中途換吸頭。雙錐滾刷能減少長髮纏繞，光學顯塵也方便找出木地板上肉眼難察覺的細灰。",
+    "descriptionSources": ["https://shop.dyson.tw/vacuums/cordless-vacuums/dyson-v10-konical-black-copper-419635-01"],
     "pros": [
       "雙錐滾刷與光學顯塵適合長髮、寵物毛及硬地板日常乾吸",
       "170AW、可換電池與三段模式兼顧清潔力及使用彈性",
@@ -3350,7 +3383,8 @@
       "本輪已讀台灣官方文字未列機身尺寸、淨重與充電器額定電壓/頻率，購前核對銘牌及底座空間",
       "官方預購預計 1 月下旬起依訂單陸續出貨；原廠一年保固"
     ],
-    "description": "F25 Ultra Steam Gen2是F25蒸氣線的新一代，重點增加2.5倍蒸氣量、SensEdge速刮臂與6300mAh電池；與既有F25 ACE Pro的泡沫路線不同，台灣目前可預購，不能把兩者視為單純高低階替換。",
+    "description": "廚房磁磚有油漬和乾掉的醬汁，可以依髒污選熱水或蒸氣洗地。往前推時刮臂會抬起，往回拉時再壓下，幫忙收走地面殘留的水痕。",
+    "descriptionSources": ["https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2"],
     "pros": [
       "高壓蒸氣與熱水雙模式，適合可承受高溫的硬地乾固油污",
       "速刮機械臂及三側貼邊改善回拉水痕與邊緣清潔",
@@ -3447,7 +3481,8 @@
       "配件：請向賣場確認變壓器、立架、電池、刷頭與保固卡的隨附範圍。",
       "售後：台灣總代理群光電子，所選通路1年保固；官方維修客服0800-066-006，耗材及備品可向官方客服查詢"
     ],
-    "description": "補充既有XJC-Y011以外的輕量乾式清掃選擇。完整長管／地板吸頭組約1.2kg，適合重視拿取與搬運負擔的日常毛髮、碎屑清理；與大容量、高功率或具洗地功能的機款分開比較。這是2023台灣上市機型的本輪補收，不稱為2026新發表。",
+    "description": "清理茶几下方時，地板吸頭可以水平伸進去再轉向，繞開桌腳吸走棉絮。拆成手持機還能清理坐墊縫，標準模式充飽電約能用 57 分鐘。",
+    "descriptionSources": ["https://plusminuszero.com.tw/shop-d.php?Key=11&W=Shop"],
     "pros": [
       "長管與地板吸頭組約1.2kg，手提組件約0.8kg，重量邊界明確",
       "約2.5小時充電，標準57／強力16／超強力11分鐘可按用途比較",
@@ -3538,7 +3573,8 @@
       "五段過濾、H14 過濾元件，指定配件水洗後須完全乾燥",
       "重量：原廠同型號 FAQ 主機含電池 2.15 kg，裝延長桿與主地刷約 3.2 kg"
     ],
-    "description": "搭配藍光顯塵、彎管與不同刷頭的乾式吸塵器。主地刷可清理硬地及地毯，附件涵蓋沙發、床墊、櫥櫃及寵物浮毛，需手動清空集塵盒。",
+    "description": "家裡有貓狗，這組附寵物浮毛刷和沙發刷，可以分頭處理毛孩身上的浮毛與家具表面。換上藍光地刷，還能從螢幕查看地面塵量。",
+    "descriptionSources": ["https://www.mi.com/tw/product/mijia-vacuum-cleaner-4-pro/specs/"],
     "pros": [
       "藍光顯塵、智慧吸力與右側貼邊清掃",
       "電池可自行拆換，台灣官方商城有電池與濾芯",
@@ -3645,7 +3681,8 @@
       "隨附配件：主機、基座、濾網2個（1個已裝）、清潔毛刷；清潔液未列入此套裝",
       "保養：每次清空並沖洗污水箱、乾濕分離件，濾網依說明晾乾；只用原廠允許清潔液"
     ],
-    "description": "F25 GEN2以乾濕分離污水箱、前驅助力及高溫洗烘補充台灣現售中階洗地選項。它與泡沫清潔的F25 ACE Pro、蒸氣線Ultra有不同取捨，保留現售舊款比較。",
+    "description": "飯粒和湯汁一起落地時，乾濕分離污水箱方便把固體殘渣另外倒掉。前驅助力讓推行省力，回座後可高溫清洗滾刷，接著用熱風快烘。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/Roborock-Floor-Scrubber-F25-GEN2-WD5M21A/p/161292"],
     "pros": [
       "乾濕分離可分開處理固體殘渣與污水",
       "前驅助力、平躺與靈活轉向方便家具下硬地清潔",
@@ -3741,7 +3778,8 @@
       "隨附配件：主機、二合一刷頭、除蟎刷、塵袋、基站、配件支架；寵物刷／軟管等未列附件另購",
       "保養：定期更換集塵袋、清理滾刷與濾網；可水洗件須依說明完全晾乾後安裝"
     ],
-    "description": "H60 Hub Plus以170AW乾吸、2L密封塵袋與自動集塵底座，補充既有H60可彎折115AW款的另一種使用取向；手持除蟎與家具清潔附品齊備，不把Hub Pro／Ultra基座規格混入。",
+    "description": "吸完地毯和木地板後，放回半高基座就能把乾灰塵收進 2 公升集塵袋。防纏刷頭配有綠光，適合常要沿著沙發底下找寵物毛的家庭。",
+    "descriptionSources": ["https://taiwan.roborock.com/products/roborock-h60-hub-plus"],
     "pros": [
       "放回底座後可自動集塵與充電，減少日常倒塵接觸",
       "170AW、綠光顯塵與地板／地毯兩用吸頭",
@@ -3823,7 +3861,8 @@
     "附拋光滾刷、毛髮截斷、UV 床墊與濕拖吸頭",
     "收納尺寸：寬 26 x 深 36 x 高 97.8 cm（含集塵塔）"
   ],
-  "description": "平時用滾刷吸地，想擦拭硬地板時可換上旋轉拖布。放回集塵塔後可自動清空集塵盒，另一顆電池也能同時充電。",
+  "description": "週末想一次清床墊、吸地板再濕拖，這組有床墊吸頭、旋轉濕拖吸頭和兩顆可替換電池。收回集塵塔後，灰塵會自動集中到袋內。",
+  "descriptionSources": ["https://www.electrolux.com.tw/appliances/cordless-vacuums/efp81835s/"],
   "pros": [
     "雙電池可輪替，吸完客廳後能接著清理其他房間",
     "附床墊吸頭與毛髮截斷吸頭，能分開清潔寢具和地面"
@@ -3959,7 +3998,8 @@
     "尺寸：寬 28.5 x 深 21.6 x 高 110 cm",
     "重量：5.19 kg（整機淨重）"
   ],
-  "description": "硬地板上打翻飲料時，雙滾刷可以同時收集液體和碎屑。換上 LED 地板吸頭後可乾吸地毯，也能取下手持主機清潔桌面及窄縫。",
+  "description": "廚房用雙滾刷洗地，臥室換照明地刷乾吸，車內再拆成手持機清理座椅。洗地後可讓底座自動清洗滾刷，再用約 70°C 熱風烘乾。",
+  "descriptionSources": ["https://www.electrolux.com.tw/appliances/wet-dry-vacuum/efw81713/"],
   "pros": [
     "淨水、污水分開收集，髒污感測可調整吸力",
     "滾刷可在充電座上清洗和熱風烘乾"
@@ -4086,7 +4126,8 @@
     "尺寸：含收納充電座 29 × 35.5 × 110 cm，電源線長 150 cm",
     "重量：原廠標示機身 1.6 kg，未另列裝上地刷和延長管後的總重"
   ],
-  "description": "用綠光照出硬地板上的細灰，再由地刷切斷纏繞的毛髮。隨附直立充電座能收納工具，但倒灰仍要自己來。",
+  "description": "家裡有人留長髮，軟絨地刷能主動切斷纏上的髮絲。沿著床邊吸地時，綠光協助找出灰塵，機身會依髒污調整吸力，收納座也能充電。",
+  "descriptionSources": ["https://www.dreametech.com.tw/products/dreame-v50-pro"],
   "pros": [
     "割毛地刷與可換式電池適合長髮或有寵物的家庭",
     "可換用除蟎刷、軟毛刷與萬用吸頭清潔布面及窄縫"

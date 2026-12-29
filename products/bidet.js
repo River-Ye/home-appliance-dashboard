@@ -33,7 +33,8 @@
       "基本安裝需確認",
       "尺寸：寬 46.2 x 深 53.1 x 高 13.1 cm"
     ],
-    "description": "TOTO 口碑與維修能見度高，中階價格已具備日常所需功能。",
+    "description": "便座接縫容易藏污，平時想少刷幾道縫隙，可選這款無縫溫熱便座。除了溫水沖洗，也有噴嘴自潔功能，適合家人共用的浴室。",
+    "descriptionSources": ["https://www.twtoto.com.tw/product-detail.aspx?device=mobile&id=2957&mid=2", "https://24h.pchome.com.tw/prod/DPAL2N-A900HYYVV"],
     "pros": [
       "品牌與維修安心",
       "功能完整不過度昂貴"
@@ -138,7 +139,8 @@
       "標準款",
       "尺寸：寬 47.3 x 深 53.1 x 高 16.8 cm"
     ],
-    "description": "TOTO 入門到中階的實用款，價格比高階 WASHLET 容易下手。",
+    "description": "冬天起床怕坐到冰冷的馬桶圈，C2 標準款提供溫熱便座和溫水沖洗。機身寬 47.3 公分，旁邊緊鄰洗手台時要先量好間距。",
+    "descriptionSources": ["https://www.twtoto.com.tw/product-detail.aspx?device=mobile&id=2680&mid=2", "https://24h.pchome.com.tw/prod/DEDW0R-A900I2TTG"],
     "pros": [
       "價格較低",
       "TOTO 品牌安心"
@@ -243,7 +245,8 @@
       "省電",
       "尺寸：寬 46.5 x 深 51.7 x 高 11.2 cm"
     ],
-    "description": "瞬熱式不用長時間保溫，適合重視節能與基本清潔的人。",
+    "description": "家人早上接連使用浴室，瞬熱式便座會在沖洗時加熱用水，省去等待整桶水回溫的時間。機身高 11.2 公分，換裝前記得核對馬桶孔距。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/health/toilet/hotinstant/dl-pstk09tww-tw.html", "https://24h.pchome.com.tw/prod/DMAL8L-A900H03A0"],
     "pros": [
       "瞬熱省電",
       "Panasonic 售後普及"
@@ -352,7 +355,8 @@
       "不鏽鋼噴嘴",
       "尺寸：查不到"
     ],
-    "description": "衛浴品牌質感好，UV 除菌與不鏽鋼噴嘴是差異化重點。",
+    "description": "共用浴室時每個人喜歡的溫度不同，可從三檔溫控中選擇。這款瞬熱式免治便座使用不鏽鋼噴嘴，另有紫外線除菌功能。",
+    "descriptionSources": ["https://www.kohler.com.tw/binaries/content/assets/related-documents-for-literature/tw-2025-2026%E5%9E%8B%E9%8C%84-0508_small-file.pdf", "https://www.momoshop.com.tw/TP/TP0000328/goodsDetail/TP00003280000007?entpCode=TP0000328", "https://24h.pchome.com.tw/prod/DMALE4-A900FQOYE"],
     "pros": [
       "質感佳",
       "UV 除菌加分"
@@ -451,7 +455,8 @@
       "S7 輕奢款",
       "尺寸：寬 38.3 x 深 53 x 高 10.3 cm"
     ],
-    "description": "TOTO TCF47160GTW S7 是免治馬桶類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "馬桶後方空間有限又想保留簡潔外觀，S7 輕奢款機身高 10.3 公分。溫熱便座搭配溫水洗淨，另有電解除菌水協助日常清潔。",
+    "descriptionSources": ["https://www.twtoto.com.tw/product-detail.aspx?id=2931&mid=2", "https://24h.pchome.com.tw/prod/DMAL6W-A900JNQF2"],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -557,7 +562,8 @@
       "藏線式",
       "尺寸：寬 38.3 x 深 53 x 高 14.7 cm"
     ],
-    "description": "TOTO TCF24460ATW C5 是免治馬桶類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "浴室翻修想把便座線路藏起來，這款 C5 需搭配指定馬桶才能藏線。便座深 53 公分，選購時可先對照原廠搭配表與現場孔位。",
+    "descriptionSources": ["https://www.twtoto.com.tw/upload/TO_ProductUpload/PU_File/20211125_2221_TCF24460ATW.pdf", "https://www.twtoto.com.tw/upload/TO_ProductCatalog/PC_PDF/2025_01%E5%A4%A7%E6%9C%AC%E5%9E%8B%E9%8C%84.pdf#page=53"],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -656,7 +662,8 @@
       "WASHLET",
       "尺寸：寬 38.2 x 深 53.3 x 高 13.9 cm"
     ],
-    "description": "TOTO TCF34461GTW S5 是免治馬桶類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "馬桶緊靠牆面，坐著不容易轉身找按鍵，可用無線遙控器操作 S5。便座有強力除臭及電解除菌水功能，適合家人輪流使用。",
+    "descriptionSources": ["https://www.twtoto.com.tw/product-detail.aspx?device=desktop&id=2969&mid=2", "https://24h.pchome.com.tw/prod/DMAL6W-A900JVX5O"],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -761,7 +768,8 @@
       "標準款",
       "尺寸：寬 46.9 x 深 53.3 x 高 13.9 cm"
     ],
-    "description": "TOTO TCF33161GTW S2 是免治馬桶類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "更換舊馬桶蓋時若想兼顧暖座和噴嘴清潔，這款 S2 標準型有溫熱便座與電解除菌水。機身寬 46.9 公分，須留意兩側可用空間。",
+    "descriptionSources": ["https://www.twtoto.com.tw/product-detail.aspx?id=2978&mid=2", "https://24h.pchome.com.tw/prod/DMAL6W-A900JW0LW"],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -866,7 +874,8 @@
       "旗艦款",
       "尺寸：寬 38.3 x 深 53 x 高 10.3 cm"
     ],
-    "description": "TOTO TCF47360GTW S7 是免治馬桶類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "希望進出浴室少彎腰掀蓋，S7 旗艦款能自動開閉便蓋。沖洗用水採瞬間加熱，洗後可用暖風烘乾，便座和便蓋也能拆下清潔。",
+    "descriptionSources": ["https://www.twtoto.com.tw/product-detail.aspx?id=2930&mid=2", "https://24h.pchome.com.tw/prod/DMAL6I-A900JEKAD"],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -972,7 +981,8 @@
       "WASHLET",
       "尺寸：寬 46.9 x 深 53.3 x 高 13.9 cm"
     ],
-    "description": "TOTO TCF33461GTW S2 是免治馬桶類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "如廁後習慣先溫水沖洗再用暖風乾燥，可選這款帶除臭功能的 S2。想讓浴室看起來更整齊，搭配相容馬桶還可隱藏線路。",
+    "descriptionSources": ["https://www.twtoto.com.tw/product-detail.aspx?device=desktop&id=2977&mid=2"],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -1072,7 +1082,8 @@
       "含原廠基本安裝",
       "尺寸：寬 47.4 x 深 51.5 x 高 15.9 cm"
     ],
-    "description": "Panasonic DL-F610RTWS 採儲熱式溫水洗淨，配備不鏽鋼噴嘴與可拆式便座。先確認固定孔距、水箱間隙與插座位置，再安排安裝。",
+    "description": "打算保留舊馬桶、只換儲熱式免治座，可先量兩個固定孔的中心距離。這款適用孔距為 14 至 21.5 公分，不鏽鋼噴嘴可自動清洗。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/health/toilet/hotstorage/dl-f610rtws-tw.html", "https://online.uni-prosperity.com.tw/zh/panasonic/A142023832501.html"],
     "pros": [
       "便座可拆卸，方便清理底部",
       "不鏽鋼噴嘴可自動清洗",
@@ -1177,7 +1188,8 @@
       "美型",
       "尺寸：寬 40 x 深 51.7 x 高 11.2 cm"
     ],
-    "description": "Panasonic DL-RT30TWWS 是免治馬桶類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "馬桶和淋浴隔間靠得近，可先比對這款寬 40 公分的纖薄便座。瞬熱設計在沖洗時加熱用水，安裝前還要核對便器長度與固定孔位置。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/health/toilet/hotinstant/dl-rt30twws-tw.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11368762"],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -1280,7 +1292,8 @@
       "家用",
       "尺寸：寬 46.5 x 深 51.7 x 高 11.2 cm"
     ],
-    "description": "Panasonic DL-PU30TWWS 提供瞬熱洗淨、一體成形不鏽鋼噴嘴、智慧溫控及雙風道烘乾。",
+    "description": "一家人喜歡的沖洗水溫各有不同，這款瞬熱式溫水便座可調溫。若想沿用現有馬桶，先用機身深度 51.7 公分比對前緣和水箱位置。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/health/toilet/hotinstant/dl-pu30twws.html", "https://24h.pchome.com.tw/prod/DMAL8L-A900JMTH0"],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -1383,7 +1396,8 @@
       "KOHLER",
       "尺寸：查不到"
     ],
-    "description": "KOHLER C3-150 白色款 K-8297TW-0 採瞬熱式加熱，提供五檔溫度設定與不鏽鋼噴管。",
+    "description": "想在保留原馬桶的情況下增加溫水沖洗功能，可選 C3-150 電腦馬桶蓋。此為台灣 K-8297TW-0 版本，安裝需另約，先比對便器尺寸和孔距。",
+    "descriptionSources": ["https://www.kohler.com.tw/binaries/content/assets/related-documents-for-literature/tw-2025-2026%E5%9E%8B%E9%8C%84-0508_small-file.pdf", "https://www.studiokohler.com/products/bathroom/toilet-seats/8297tw", "https://24h.pchome.com.tw/prod/DEDW26-A900KH653"],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -1486,7 +1500,8 @@
       "基本安裝需確認",
       "尺寸：查不到"
     ],
-    "description": "JTAccord JT-261C 補進本分類比較池，重點是儲熱式、標準版型、省電模式，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "白天全家出門、主要在早晚使用浴室，可利用省電模式調整儲熱式便座的耗電。此款為標準版型，換裝前要核對馬桶輪廓與固定孔距。",
+    "descriptionSources": ["https://www.jt-accord.com/buy/main_products.php?pid=1721", "https://24h.pchome.com.tw/prod/DMBM0M-A900G29JM"],
     "pros": [
       "價格比日系高階款低",
       "功能簡單好上手"
@@ -1583,7 +1598,8 @@
       "不含安裝",
       "尺寸：查不到"
     ],
-    "description": "HEGLL HE-0535 補進本分類比較池，重點是遙控型、微電腦控制、溫水洗淨，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "想把操作鍵放在坐下後容易拿到的位置，可用遙控器控制這款瞬熱式便座。緩降設計有助減少闔蓋聲響，購買時需另行安排安裝。",
+    "descriptionSources": ["https://www.hegii.com.tw/motion.asp?cat=14296&lgid=1&menuid=14162&prodid=145532&siteid=100539", "https://24h.pchome.com.tw/prod/DMAL6W-A900IZ8TM"],
     "pros": [
       "遙控操作方便",
       "價格落在萬元內"
@@ -1683,7 +1699,8 @@
       "不含安裝",
       "尺寸：查不到"
     ],
-    "description": "HCG AF830 是儲熱式沖洗馬桶座；通路另標 47cm 但未註明方向／用途，因此不把該數值當成機身尺寸，仍應依安裝現場與官方圖面確認。",
+    "description": "習慣先儲備溫水再沖洗，可考慮和成這款儲熱式免治座。若沿用舊馬桶，先請安裝人員對照原廠尺寸圖確認座型、孔距及進水位置。",
+    "descriptionSources": ["https://www.hcg.com.tw/tw/product/detail/AF830AW"],
     "pros": [
       "台灣衛浴品牌維修相對好找",
       "台灣新品通路與品牌售後可查"
@@ -1780,7 +1797,8 @@
       "不含安裝",
       "尺寸：查不到"
     ],
-    "description": "HEGLL HE-0625 補進本分類比較池，重點是按鍵型、微電腦控制、溫水洗淨，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "不想每次如廁都找遙控器，這款瞬熱式免治座可直接按鍵操作。天冷時能調整暖座溫度，沖洗後還可開暖風烘乾，安裝需另約。",
+    "descriptionSources": ["https://www.hegii.com.tw/motion.asp?cat=14296&lgid=1&menuid=14162&prodid=151222&siteid=100539", "https://24h.pchome.com.tw/prod/DMAL6W-A900IZ94O"],
     "pros": [
       "按鍵直覺",
       "價位可控"
@@ -1877,7 +1895,8 @@
       "不含安裝",
       "尺寸：查不到"
     ],
-    "description": "HEGLL HE-0635 補進本分類比較池，重點是遙控型、微電腦控制、溫水洗淨，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "晚上使用浴室怕闔蓋聲吵醒家人，可選配有緩降座圈的遙控型免治馬桶蓋。這款採瞬熱加熱，使用 110V 電源，售價未含安裝。",
+    "descriptionSources": ["https://www.hegii.com.tw/motion.asp?cat=14296&lgid=1&menuid=14162&prodid=151223&siteid=100539", "https://24h.pchome.com.tw/prod/DMAL6W-A900IZ8YL"],
     "pros": [
       "遙控和基本洗淨功能完整",
       "價格仍低於多數旗艦款"
@@ -1977,7 +1996,8 @@
       "需確認 120V、馬桶尺寸與安裝",
       "尺寸：查不到"
     ],
-    "description": "台灣通路未找到明確新品頁，故補入 Brondell US 官方現售 Swash CL1700 作海外參考。",
+    "description": "家裡是美規長型馬桶，可先比對這款遙控溫水便座的 elongated 座型。從美國選購前須核對 120V 供電、進水接頭和現場安裝條件。",
+    "descriptionSources": ["https://www.brondell.com/swash-cl1700-advanced-bidet-seat/"],
     "pros": [
       "Brondell US 官方 exact-model 頁可直接核對價格與規格",
       "價格相對 TOTO 高階款低"
@@ -2083,7 +2103,8 @@
       "直接連接自來水；需求水壓 0.1MPa（動壓）至 0.75MPa（靜壓）",
       "110V；國際 SIAA 抗菌認證，商檢字號 R36719"
     ],
-    "description": "INAX CW-RL31-TW/BW1 是台灣官方現行的日本製儲熱式洗淨便座，具除臭、溫風乾燥與便座／噴嘴快拆；本筆採 momo 不含安裝的公司貨現價。",
+    "description": "想分開清潔女性專用噴嘴，這款日本製儲熱便座的噴嘴前端可快拆。洗後能開啟溫風乾燥，也有除臭功能，台灣版使用 110V 電源。",
+    "descriptionSources": ["https://tw.inax.com/zh-hant/products/shower-toilet/cw-rl31-tw/"],
     "pros": [
       "補足站內缺少的 INAX／LIXIL 日系衛浴品牌",
       "官方 exact-model 尺寸、供水壓力與台灣通路 110V 資料完整",
@@ -2177,7 +2198,8 @@
       "重量：3.9 kg（不含配件）",
       "110V／60Hz；消耗電功率870W；漏電保護檢測"
     ],
-    "description": "Panasonic 台灣 DL-RU60TWWS 增加 nanoe X 與水溫／座溫智慧控制，搭配自動開蓋、磁吸遙控器及用戶記憶，補充現有入門與一般瞬熱款以上的功能選擇。",
+    "description": "家人偏好的沖洗力道差很多，可用磁吸遙控器在九段水流、五段洗淨幅度間搭配，並保留四組個人設定。夜間還有柔光照明和自動開蓋。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/health/toilet/hotinstant/dl-ru60twws.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12293624"],
     "pros": [
       "智慧雙溫控、45種洗淨組合與4組用戶設定",
       "整合自動開蓋、除臭、烘乾與柔光照明",
@@ -2277,7 +2299,8 @@
       "安裝：先核對馬桶孔距與本體相容性，預留接地110V插座與進水",
       "電壓／頻率：110V／60Hz；870W"
     ],
-    "description": "Panasonic 台灣瞬熱式便座，提供智慧雙溫控、自動開關蓋與雙風道烘乾。可與同系列 DL-RU60TWWS 比較功能及安裝報價。",
+    "description": "半夜進浴室不想摸黑找馬桶蓋，柔光照明搭配自動開關蓋方便使用。水溫和座溫可分別控制，溫水洗淨後還能用雙風道烘乾。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/health/toilet/hotinstant/dl-rv50twws.html", "https://24h.pchome.com.tw/prod/DMAL6W-A900KNISK"],
     "pros": [
       "溫水與便座智慧雙溫控，搭配4組個人設定。",
       "自動開關蓋、雙風道烘乾與柔光照明。",

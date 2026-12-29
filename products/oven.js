@@ -34,7 +34,11 @@
       "平台式",
       "變頻"
     ],
-    "description": "一台整合微波、蒸、烤，對家電櫃空間有限的人最實用。",
+    "description": "早餐想蒸熱肉包或肉粽，可用 300 W 蒸氣微波回熱，減少外皮乾硬。想在家做麵包，可以選 35°C 或 40°C 讓麵團發酵，再切換到烘烤模式。",
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/kitchen/microwave/nn-bs607.html",
+      "https://pstw.panasonic.com.tw/FAQ/Article/2445"
+    ],
     "pros": [
       "功能完整",
       "尺寸比 30L 旗艦友善"
@@ -140,7 +144,8 @@
       "8 合 1",
       "變頻"
     ],
-    "description": "功能名單很完整，特別適合明確想把氣炸鍋也整併掉的人。",
+    "description": "想在寬度有限的流理台兼顧便當復熱和氣炸點心，這台雲霧白八合一機身寬 45 公分，26 公升爐腔還能蒸菜和烘烤。",
+    "descriptionSources": ["https://www.keshop.com.tw/products/whirlpool-mwp269tmt", "https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-Coloris%E7%B3%BB%E5%88%97-26%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E9%9B%B2%E9%9C%A7%E7%99%BD-MWP2-11705976.html"],
     "pros": [
       "氣炸整合",
       "容量與價格均衡"
@@ -241,7 +246,8 @@
       "微波",
       "平台式"
     ],
-    "description": "容量更大、烹調彈性更高，適合常備餐或一次料理較多份量。",
+    "description": "晚餐前要解凍肉片，可以讓紅外線感測器偵測食材溫度。30 公升平面爐腔方便擺長盤，頂部燒烤功能也適合做焗烤飯。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/kitchen/microwave/nn-bs807.html", "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C30%E5%85%AC%E5%8D%87%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E6%B0%B4%E6%B3%A2%E7%88%90%E5%BE%AE%E6%B3%A2%E7%88%90NN-BS807-9823005.html"],
     "pros": [
       "容量與火力更充裕",
       "Panasonic 食譜資源多"
@@ -341,7 +347,8 @@
       "蒸氣烘烤微波",
       "炙燒"
     ],
-    "description": "水波爐在蒸烤與減油料理上有特色，適合重視健康烹調的人。",
+    "description": "在家做炙燒鮭魚時，想讓表面帶些焦香，可利用水波爐的炙燒功能。這台 30 公升機型也能用過熱水蒸氣調理肉類和蔬菜。",
+    "descriptionSources": ["https://tw.sharp/products/ax-xp10t", "https://shop.auroratelecom.com.tw/products/xp10t"],
     "pros": [
       "蒸氣料理強",
       "烤色與水波特色明顯"
@@ -445,7 +452,8 @@
       "大容量",
       "App 輔助"
     ],
-    "description": "海外評價高的智慧烤箱，但不是微波爐，且 120V/保固風險需確認。",
+    "description": "初次烤整雞想跟著食譜操作，可用手機 App 輔助設定烘烤步驟。這款美規 120V 智慧烤箱也能氣炸，共有十三種預設功能。",
+    "descriptionSources": ["https://www.breville.com/en-us/product/bov950"],
     "pros": [
       "烤箱與氣炸能力強",
       "智慧食譜體驗佳"
@@ -545,7 +553,8 @@
       "乾果/舒肥/優格",
       "質感黑"
     ],
-    "description": "only 微波大師在 27 L 腔體內整合微波、烘烤與氣炸功能，也能製作乾果和優格。規劃家電櫃時，除了機身深度，還要預留開門及散熱空間。",
+    "description": "喜歡自己做優格和烘水果乾的人，平日也能拿這台 27 公升黑色微波爐來加熱便當。除了烘烤及氣炸，還提供舒肥模式。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBJ02-A900I9LQ2"],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -649,7 +658,8 @@
       "氣炸",
       "烤箱"
     ],
-    "description": "Cuisinart AMW-90TW 是多功能氣炸烤箱/微波爐類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "宵夜想把披薩烤回酥脆口感，隔天午餐又需要微波熱飯，這台台灣版三合一機型把烤箱、氣炸和微波功能整合在 25.5 公升爐腔裡。",
+    "descriptionSources": ["https://www.cuisinart.com.tw/index/product/productinfo.html?id=120", "https://24h.pchome.com.tw/prod/DMBJ6G-A900J947G"],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -756,7 +766,8 @@
       "微波",
       "高階水波爐"
     ],
-    "description": "Panasonic NN-BS1700 是多功能氣炸烤箱/微波爐類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "蒸蛋想要細滑口感，可以用低溫蒸氣，烤肉則能切換過熱水蒸氣。這台 30 公升蒸烘烤微波爐也能處理每天的飯菜復熱。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/kitchen/microwave/nn-bs1700.specs.html", "https://www.panasonic.com/tw/consumer/kitchen/microwave/nn-bs1700.html"],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -856,7 +867,8 @@
       "變頻",
       "氣炸蒸烤微波"
     ],
-    "description": "Whirlpool MWP329TST 是多功能氣炸烤箱/微波爐類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "全家晚餐常要輪流蒸魚、氣炸雞翅和微波熱飯，這台大地棕八合一機型提供 32 公升空間。機身深 53.3 公分，擺放前可先量檯面。",
+    "descriptionSources": ["https://www.keshop.com.tw/products/whirlpool-mwp329tst", "https://tw.buy.yahoo.com/gdsale/Whirlpool-%E6%83%A0%E8%80%8C%E6%B5%A6Coloris%E7%B3%BB%E5%88%97-32%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E5%A4%A7%E5%9C%B0%E6%A3%95-MWP3-12006007.html"],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -966,7 +978,8 @@
       "氣炸",
       "烘焙"
     ],
-    "description": "Cuisinart CSO-500TW 是多功能氣炸烤箱/微波爐類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "想先蒸再烤，雙烹飪模式能把兩道程序接起來。這台 20 公升氣炸烤箱有直噴蒸氣口和二十道預設菜單，適合嘗試不同蒸烤做法。",
+    "descriptionSources": ["https://www.cuisinart.com.tw/index/product/productinfo.html?id=127"],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -1066,7 +1079,8 @@
       "舒肥",
       "低溫發酵"
     ],
-    "description": "Whirlpool WSO2500B 是多功能氣炸烤箱/微波爐類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "冬天做餐包可以先用低溫發酵功能，麵糰膨起後再切換烘烤。這款 25 公升獨立式蒸烤爐也能舒肥，適合在家準備肉類主菜。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO5DH"],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -1172,7 +1186,8 @@
       "AIoT",
       "蒸氣烘烤微波"
     ],
-    "description": "SHARP AX-XW10T 是多功能氣炸烤箱/微波爐類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "晚餐用水波爐蒸蔬菜或烘烤雞腿，隔天也能用微波模式熱便當。這款 30 公升機型具備無線連網功能，適合已規劃智慧廚房的家庭。",
+    "descriptionSources": ["https://tw.sharp/products/ax-xw10t", "https://tw.buy.yahoo.com/gdsale/SHARP-%E5%A4%8F%E6%99%AE-30L-Healsio-AIoT%E6%99%BA%E6%85%A7%E9%80%A3%E7%B6%B2%E6%B0%B4%E6%B3%A2%E7%88%90-AX-XW10T-11978312.html"],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -1272,7 +1287,8 @@
       "18 項自動菜單",
       "120 度快速蒸"
     ],
-    "description": "Panasonic NU-SC180B 是 20 公升蒸氣烘烤爐，支援 120 度快速蒸與 18 項自動菜單。",
+    "description": "早餐同時蒸饅頭和地瓜，可依食材所需時間安排上下兩層。20 公升蒸氣烘烤爐支援 120°C 快速蒸，另有十八項自動菜單。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/kitchen/oven/steam-oven-cubie/nu-sc180b.html", "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-20L%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E7%88%90-NU-SC180B-12019259.html"],
     "pros": [
       "可蒸煮與烘烤",
       "18 項自動菜單"
@@ -1372,7 +1388,8 @@
       "水波爐",
       "黑/白"
     ],
-    "description": "SHARP AX-XS10T 是多功能氣炸烤箱/微波爐類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "還拿不準一盤蔬菜要蒸多久，選好烹調模式後可讓機器感測食材並調整火候。31 公升水波爐也能手動選擇三段過熱水蒸氣。",
+    "descriptionSources": ["https://tw.sharp/products/ax-xs10t", "https://tw.buy.yahoo.com/gdsale/SHARP-%E5%A4%8F%E6%99%AE-31L-%E6%A5%B5%E6%99%BA%E7%83%98%E7%83%A4%E7%B3%BB%E5%88%97%E6%B0%B4%E6%B3%A2%E7%88%90-AX-XS10T-B-AX-XS10T-W-12030496.html"],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -1472,7 +1489,8 @@
       "烘烤",
       "旋風"
     ],
-    "description": "Whirlpool WSO322EB 為 32 L 蒸烤機，支援旋風烘烤。機身重 25 kg，放進家電櫃前要確認層板承重及散熱空間。",
+    "description": "週末要烤一大盤餅乾，可以用 32 公升獨立式蒸烤爐的旋風模式讓熱風循環。平時想做清蒸魚，也有蒸氣功能可用。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-32%E5%85%AC%E5%8D%87%E7%8D%A8%E7%AB%8B%E5%BC%8F%E8%92%B8%E7%83%A4%E7%88%90-WSO322EB-9918064.html", "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8"],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -1578,7 +1596,8 @@
       "蒸烘烤",
       "大容量"
     ],
-    "description": "LG MJ3965BCP 補進本分類比較池，重點是39L、變頻微波、蒸烘烤，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "家中常用大烤皿做焗烤千層麵，可考慮這款 39 公升雪霧白機型。除了烘烤和蒸煮，還能用變頻微波加熱分裝好的餐盒。",
+    "descriptionSources": ["https://www.lg.com/tw/cooking-appliances/microwave-ovens/mj3965bcp/", "https://tw.buy.yahoo.com/gdsale/LG-%E6%A8%82%E9%87%91-NeoChef-%E6%99%BA%E6%85%A7%E8%AE%8A%E9%A0%BB%E8%92%B8%E7%83%98%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-39%E5%85%AC%E5%8D%87-MJ3965BCP-11971476.html"],
     "pros": [
       "容量大、功能整合高",
       "適合取代微波爐與小烤箱"
@@ -1679,7 +1698,8 @@
       "微波/烘烤",
       "日系"
     ],
-    "description": "HITACHI MRO-VS700T 補進本分類比較池，重點是22L、過熱水蒸氣、微波/烘烤，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "想把微波爐擺在較淺的檯面上，這款 22 公升機身深約 41.6 公分。具備紅外線和溫度感測，除了加熱便當也能烤點心。",
+    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=MRO-VS700T", "https://hitachi-homeappliances.com.tw/image/hsct/service/download/manual/MRO-VS700T_20240923.pdf"],
     "pros": [
       "水蒸氣料理彈性好",
       "體積比 30L 旗艦更好擺"
@@ -1779,7 +1799,8 @@
       "高階日系",
       "多功能"
     ],
-    "description": "HITACHI MROS800AT 補進本分類比較池，重點是過熱水蒸氣、烘烤微波、高階日系，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "加熱分量不同的飯菜時，重量和溫度感測器能協助判斷加熱條件。爵色黑機款採 31 公升平面爐腔，也能用過熱水蒸氣烘烤。",
+    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=C01&prod=MRO-S800AT", "https://tw.buy.yahoo.com/gdsale/HITACHI-%E6%97%A5%E7%AB%8B-%E9%81%8E%E7%86%B1%E6%B0%B4%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E7%88%B5%E8%89%B2%E9%BB%91-MROS800AT-11995105.html"],
     "pros": [
       "功能比入門水波爐完整",
       "適合常做烤蒸料理"
@@ -1879,7 +1900,8 @@
       "烘烤微波",
       "多功能"
     ],
-    "description": "HITACHI MROBK5000AT 補進本分類比較池，重點是旗艦水波爐、過熱水蒸氣、烘烤微波，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "今天熱一小碗飯，明天換成一大盤菜，W Scan 可同時偵測重量與溫度，協助調整加熱。這台微波爐也能用過熱水蒸氣烘烤。",
+    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=C01&prod=MRO-BK5000AT%28NEW%29", "https://tw.buy.yahoo.com/gdsale/HITACHI-%E6%97%A5%E7%AB%8B-%E9%81%8E%E7%86%B1%E6%B0%B4%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-MROBK5000AT-11995474.html"],
     "pros": [
       "規格完整、適合重度料理",
       "可整合多台小家電"
@@ -1985,7 +2007,8 @@
       "嵌入式風格",
       "多功能"
     ],
-    "description": "Svago VE8966 補進本分類比較池，重點是蒸烘烤、變頻微波、嵌入式風格，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "規劃整排廚具，想在同一個位置蒸魚、烤麵包和微波復熱，可以預留空間給這款變頻蒸烘烤微波爐。機身寬 59.5 公分，開孔前需另核對安裝圖。",
+    "descriptionSources": ["https://www.svago-kitchens.com.tw/Product/View/81491", "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI"],
     "pros": [
       "多合一且外型較整合",
       "適合規劃家電櫃"
@@ -2089,7 +2112,8 @@
       "家電櫃友善小型機",
       "Costco 評價 4.7 / 21 則"
     ],
-    "description": "BRUNO BXM301 是 Costco 可買的多功能氣炸烤箱，適合家電櫃空間有限、想取代單一氣炸鍋的人。",
+    "description": "米杏色氣炸烤箱寬約 33.4 公分，適合檯面不大的小廚房。早上用來烤吐司，下午換氣炸模式做一小盤薯條或雞塊。",
+    "descriptionSources": ["https://bruno.kenk.com.tw/article_d.php?id=495&lang=tw&tb=3", "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/BRUNO-Air-Fryer-Oven-BXM301-IV-KE/p/153079"],
     "pros": [
       "價格低、體積較好安排",
       "Costco 評價 4.7"
@@ -2190,7 +2214,8 @@
       "含蒸烤架與酥脆烤盤",
       "Costco 評價 4.7 / 160 則"
     ],
-    "description": "Costco 評價不錯的多功能烹調家電候選，依容量、功能與檯面空間補進比較。",
+    "description": "家庭聚餐要氣炸一整批雞翅，這台數位氣炸鍋有約 7.5 公升容量，附酥脆烤盤和蒸烤架。台灣通路版為 110V、1650W。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/Gourmia-Digital-Air-Fryer-GAF858/p/6232432"],
     "pros": [
       "評價與評論數達標",
       "功能定位清楚"
@@ -2293,7 +2318,8 @@
       "800-1430W",
       "Costco 評價 4.7 / 45 則"
     ],
-    "description": "Costco 評價不錯的多功能烹調家電候選，依容量、功能與檯面空間補進比較。",
+    "description": "想用同一台機器蒸點心和烤魚，白色 26 公升水波爐可在兩種做法間切換。機身高 38.5 公分，上方還要預留散熱空間。",
+    "descriptionSources": ["https://tw.sharp/sites/default/files/uploads_service/CS%E8%AA%AA%E6%98%8E%E6%9B%B8/%E6%B0%B4%E6%B3%A2%E7%88%90/AX-AS10T%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E%E6%9B%B8.pdf", "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/SHARP-26-L-Healsio-Water-Oven-AX-AS10TW/p/143973"],
     "pros": [
       "評價與評論數達標",
       "功能定位清楚"
@@ -2398,7 +2424,8 @@
       "重量：約 18.6 kg",
       "120V 美規；PFAS／PTFE-free 玻璃烹調容器"
     ],
-    "description": "Ninja 首款把 1000W 微波與 1700W 氣炸整合在同一台的 Crispi Microwave；FusionCrisp 可先微波再以最高 450°F 熱風上色，5.5qt 玻璃籃與平板式內腔適合想以一台取代檯面微波爐和氣炸鍋的人。",
+    "description": "冷掉的炸物想熱透又保有酥脆外皮，可用 FusionCrisp 結合微波和氣炸。這台美規 120V 機型採平板式爐腔，配約 5.2 公升玻璃籃。",
+    "descriptionSources": ["https://www.sharkninja.com/ninja-crispi-microwave/MW101.html"],
     "pros": [
       "微波與氣炸真正整合，能快速加熱後再做酥脆表面",
       "5.5qt PFAS／PTFE-free 玻璃籃可直接備料、烹調與上桌",
@@ -2505,7 +2532,8 @@
       "110V / 60Hz / 1580W / BSMI R3H226",
       "陶瓷不沾配件可放洗碗機"
     ],
-    "description": "SFP701TW 把蒸煮、氣炸、烘烤與上下兩層同步料理整合在 12.5L 機身，適合希望以一台設備取代電鍋與小烤箱、但仍需兼顧完整一餐的小家庭。",
+    "description": "一餐想讓米飯和主菜一起上桌，雙層設計能下層蒸飯、上層旋風氣炸。這款台灣版有十四種烹調模式，陶瓷不沾配件可進洗碗機。",
+    "descriptionSources": ["https://sharkninja.tw/products/combi-sfp701tw"],
     "pros": [
       "下蒸上烤可同步完成主食、蔬菜與肉類",
       "14 種模式與 40–240°C 溫域涵蓋日常蒸烤氣炸",
@@ -2618,7 +2646,8 @@
       "無過熱水蒸氣料理；蒸氣清潔為手動清潔功能",
       "火力段數：官方簡介5段與規格表10段互有衝突，購前確認台灣說明書及實機"
     ],
-    "description": "27L台灣110V版整合氣炸、燒烤、烘烤與變頻微波，補入萬元內多合一選項；適合2–4人小家庭的開放檯面，不能安裝在封閉家電櫃。",
+    "description": "這台 27 公升台灣版以變頻微波加熱便當，也能用旋風氣炸做薯條。三十三道自動行程方便選菜，蒸氣清潔功能僅供清潔爐腔。",
+    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=HMR-DA2713", "https://24h.pchome.com.tw/prod/DMBJ5P-A900HSLQT"],
     "pros": [
       "萬元內整合微波、氣炸與烘烤",
       "官方台灣規格、1年原廠保固可核",
@@ -2725,7 +2754,8 @@
       "隨附配件：雙面烤盤1個、方盤2個；依原廠使用說明區分適用模式，金屬烤盤不可任意用於微波模式",
       "售後：台灣公司貨，保留購買憑證與原廠保證書，Panasonic客服0800-098-800可洽維修與部品"
     ],
-    "description": "把蒸氣、烘烤、燒烤與微波整合在30L機身，適合家電櫃空間有限、希望一台處理回溫與蒸烤料理的家庭。台灣110V／60Hz版本具紅外線感測與碗料理行程，採49.4cm寬機身，仍須預留上方散熱及前方開門空間。",
+    "description": "下班只想做一碗晚餐，可直接選碗料理行程。台灣四合一機型有 130 道自動料理，30 公升平面爐腔免轉盤，放長方形餐盒也方便。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/kitchen/microwave/nn-bs8d.html", "https://www.yk01.com.tw/products/nnbs8dk"],
     "pros": [
       "30L蒸烘烤微波四合一，減少多台桌上家電占位",
       "紅外線感測、旋風微波與130道自動料理，方便日常回溫及蒸烤",
@@ -2821,7 +2851,8 @@
       "隨附配件：雙面烤盤1個、方盤2個、烹調食譜1本；依說明書區分適用模式，金屬烤盤不可任意用於微波模式",
       "售後：Yahoo 自營頁列保固 1 年；保留購買憑證與隨機保證書，Panasonic台灣客服0800-098-800可洽維修與部品"
     ],
-    "description": "在30L機身整合微波回溫、蒸氣、氣炸與雙層烘烤，增加64眼紅外線感測、全彩觸控與308道自動料理，適合經常用蒸烤及氣炸、希望減少桌上設備數量的家庭。台灣110V／60Hz公司貨可由本地通路訂購，實際供貨交期仍需確認。",
+    "description": "想用低溫蒸氣做布丁，偶爾又想氣炸雞翅，這款台灣五合一機型兩種都能做。30 公升爐腔另有 64 眼紅外線感測，方便微波復熱。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/kitchen/microwave/nn-bs10ek.html", "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-30L-%E8%92%B8%E7%83%98%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-NN-BS10EK-12352243.html", "https://www.elifemall.com.tw/product/2166309"],
     "pros": [
       "蒸烘烤氣炸微波五合一，兼顧回溫與多種料理",
       "64眼紅外線感測、全彩觸控與308道自動料理，較方便多步驟料理",
@@ -2920,7 +2951,8 @@
     "重量：20.5 kg",
     "電力：110V／60Hz，蒸氣功率 1630 W"
   ],
-  "description": "一台可做蒸氣料理、微波回溫與雙層烘烤。用兩只淺烤盤分層料理時，可依菜單搭配主菜與配菜。",
+  "description": "一次要烤兩盤餅乾，可用隨附的兩枚淺烤盤搭配雙層熱風烘烤。這台珍珠白 30 公升機型也支援 50 至 100°C 蒸氣料理。",
+  "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/manual/MRO-DCS3000_UM_261021.pdf", "https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=C01&prod=MRO-DCS3000"],
   "pros": [
     "可用蒸氣加熱，也能用炸籃做無油炸物。",
     "內建 203 道自動料理，提供中文觸控選單。"

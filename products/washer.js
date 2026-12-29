@@ -34,7 +34,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "PChome同型號新品刊登；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "陽台窄又想一次洗完一家人的換洗衣物，這台曜石黑直立洗衣機寬 54 公分、深 56 公分，採直驅變頻馬達，洗衣容量有 12 公斤。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/LG樂金-WT-VDN12HM-12KG-直驅變頻直立洗衣機-曜石黑-贈基本安裝-獨家贈好禮-11679958.html", "https://24h.pchome.com.tw/prod/DPAI1L-A900KAQPU"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -150,7 +151,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "PChome 台灣同型新品；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "想把床單、枕套集中洗，又希望有蒸氣洗程，這台雲朵白直立式洗衣機提供 16 公斤容量，搭配 AI DD 直驅變頻馬達，機身寬 65.1 公分。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/LG-樂金-16公斤-AI-DD-蒸氣直驅變頻洗衣機-雲朵白-WT-TD16HW-11981704.html", "https://24h.pchome.com.tw/prod/DPAI1L-A900JI135"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -266,7 +268,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "全家衣物多，常常得分好幾批洗，這台瑪瑙黑直立洗衣機可洗 18 公斤。AI DD 會感應衣物重量和柔軟度，再調整洗滌動作。",
+    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/top-loading-washing-machine/wt-td18ob/", "https://tw.buy.yahoo.com/gdsale/LG-%E6%A8%82%E9%87%91-18%E5%85%AC%E6%96%A4-AI-DD-%E7%9B%B4%E9%A9%85%E8%AE%8A%E9%A0%BB%E6%B4%97%E8%A1%A3%E6%A9%9F-%E7%91%AA%E7%91%99%E9%BB%91-WT-TD18OB-11981706.html"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -378,7 +381,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "賈維斯同型號玫瑰金新品頁；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "家裡人口多，週末還要洗床單，這台玫瑰金直立式變頻洗衣機有 19 公斤容量。先將洗劑打成泡沫，再用雙渦輪水流帶動衣物翻洗。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/inverter/na-v190mt-na-v190mts.html", "https://www.jarvis.com.tw/appliances/panasonic/washing-machine/panasonic-na-v190mt-pn/"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -488,7 +492,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "玫瑰金單機，洗劑自動投入，三段溫水洗程。"
     ],
-    "description": "15 kg 直立式溫水洗衣機，提供三段溫水洗程與洗劑自動投入。上掀蓋需要足夠的開蓋空間。",
+    "description": "常洗汗衫、毛巾，又不想每次都量洗衣精，這台 15 公斤直立式變頻洗衣機能自動投入洗劑，還可依衣物洗標選用三段溫水洗程。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/inverter/na-v150nm-nms.html", "https://www.jarvis.com.tw/appliances/panasonic/washing-machine/panasonic-na-v150nm-pn/"],
     "pros": [
       "15 kg 單槽設計，可一次處理較多衣物",
       "支援洗劑自動投入和三段溫水洗程",
@@ -598,7 +603,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "PChome 可信通路公開單件優惠價；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "寬 55.4 公分的 13 公斤直立式變頻洗衣機，適合洗衣陽台較窄、想保留上方投衣空間的家庭。",
+    "description": "想在小陽台擺一台能洗 13 公斤的洗衣機，這款直立變頻機身寬 55.4 公分。泡洗淨搭配雙渦輪水流，適合處理全家的日常衣物。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Panasonic-國際牌-13公斤變頻直立式洗衣機-NA-V130LB-L-炫銀灰-9722518.html", "https://24h.pchome.com.tw/prod/DPAI1H-A900BRSFN"],
     "pros": [
       "窄機身提供 13 公斤洗衣容量",
       "含基本運送、安裝與舊機回收"
@@ -712,7 +718,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "習慣洗完自己晾衣服，想要蒸氣洗和 Wi-Fi 連線，可看這台 13 公斤滾筒洗衣機。機身寬 60 公分，前方得留出開門和拿衣服的位置。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/LG-%E6%A8%82%E9%87%91-WD-S13VBW-13%E5%85%AC%E6%96%A4%E8%92%B8%E6%B4%97%E8%84%ABWiFi%E6%BB%BE%E7%AD%92%E6%B4%97%E8%A1%A3%E6%A9%9F-%E5%86%B0%E7%A3%81%E7%99%BD-%E5%AE%A2%E7%B4%84%E8%B3%A3%E5%A0%B4-%E7%8D%A8%E5%AE%B6%E9%80%81%E9%9B%99%E5%A5%BD%E7%A6%AE--11368468.html"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -824,7 +831,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "兩人住、習慣隔幾天洗一次衣服，這台香檳金單槽直立洗衣機有 10 公斤容量，採變頻馬達。機身深 60.7 公分，還有槽洗淨行程方便保養。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/SAMPO-%E8%81%B2%E5%AF%B610%E5%85%AC%E6%96%A4%E7%AA%84%E8%BA%AB%E8%AE%8A%E9%A0%BB%E5%96%AE%E6%A7%BD%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%A1%A3%E6%A9%9F-%E9%A6%99%E6%AA%B3%E9%87%91-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-%E8%88%8A%E6%A9%9F%E5%9B%9E%E6%94%B6-10764299.html"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -936,7 +944,8 @@
       "洗清：節水瀑布洗清",
       "安裝前需核對進排水、插座與上蓋開啟空間"
     ],
-    "description": "Panasonic NA-90EB-W 是 9 公斤直立式洗衣機，具泡洗淨、立體水流及節水瀑布洗清功能。",
+    "description": "少量衣物每天洗，這台 9 公斤直立式洗衣機採用泡洗淨和立體水流，帶動衣物翻洗。機身寬 55.4 公分，方便在陽台保留晾衣走道。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/fixed-frequency/na-90eb.html", "https://www.3uo.tw/ecommerce/NA-90EB-W/"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -1046,7 +1055,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "想在洗衣槽旁擺一台 10 公斤直立洗衣機，這款寬 54 公分、高 93 公分。除了平常洗衣，還能用槽洗淨行程定期清潔洗衣槽。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPAI1P-A900G9MWZ", "https://tw.buy.yahoo.com/gdsale/Whirlpool惠而浦-10公斤-直立洗衣機-WM10KW-10609233.html"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -1158,7 +1168,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "一個人租屋、幾乎每天洗衣，7 公斤直立式洗衣機就能處理日常換洗衣物。這款寬 50 公分、深 53.5 公分，適合陽台空間有限的套房。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Whirlpool-%E6%83%A0%E8%80%8C%E6%B5%A6-7%E5%85%AC%E6%96%A4-%E7%9B%B4%E7%AB%8B%E6%B4%97%E8%A1%A3%E6%A9%9F-WM07PW-9291102.html"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -1270,7 +1281,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "Yahoo 自營同型號新品，配送、安裝與舊機回收請先確認"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "運動服和日常衣物常分開洗，可以考慮這台 10 公斤直立式變頻洗衣機。機身寬 55 公分、深 58.2 公分，可一鍵啟動智慧洗，還有銀離子抗菌洗程。",
+    "descriptionSources": ["https://www.heran.com.tw/product/hwm-1061v/", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11587728"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -1382,7 +1394,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "浴室外的洗衣區走道窄，適合從上方取衣的直立式洗衣機。這款 10 公斤香檳金變頻機採單槽設計，高 103.5 公分，上方要留開蓋空間。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/SAMPO-%E8%81%B2%E5%AF%B610%E5%85%AC%E6%96%A4%E7%AA%84%E8%BA%AB%E8%AE%8A%E9%A0%BB%E5%96%AE%E6%A7%BD%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%A1%A3%E6%A9%9F-ES-K10DF-%E9%A6%99%E6%AA%B3%E9%87%91-9713719.html"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -1494,7 +1507,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "想找台灣製的直立變頻洗衣機，這台可洗 13 公斤，適合把平日累積的衣物集中洗。機身寬 60.6 公分，換機前記得量好陽台門的淨寬。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-13KG-%E5%8F%B0%E7%81%A3%E8%A3%BD%E8%AE%8A%E9%A0%BB%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%A1%A3%E6%A9%9F-WM-MD13-10764300.html"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -1605,7 +1619,8 @@
       "槽洗淨、兒童安全鎖、防夾手緩降上蓋",
       "安裝前需核對進排水、插座與上蓋開啟空間"
     ],
-    "description": "SAMPO ES-B13F 為 12.5 公斤直立式洗衣機，具槽洗淨與兒童安全鎖，平面上蓋可緩降。",
+    "description": "小孩常跟著大人到陽台收衣服，這台 12.5 公斤直立式洗衣機有兒童安全鎖和防夾手緩降上蓋，也有槽洗淨行程方便定期保養。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/SAMPO聲寶-12-5KG-定頻直立式洗衣機-E-9577871.html", "https://www.yk01.com.tw/products/esb13f"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -1715,7 +1730,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "信源電器標示 10 公斤單洗款，跨區與樓梯搬運可能加價。"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "這台 10 公斤直立式洗衣機配有不鏽鋼洗衣槽，機身寬 57 公分、高 95 公分。適合小家庭分批洗深淺色衣物，取衣時也不用蹲在機門前。",
+    "descriptionSources": ["https://www.elifemall.com.tw/product/2095246", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0214264897808", "https://www.3cu.com.tw/products/wm10gn"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -1821,7 +1837,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "想找內外槽都用不鏽鋼的洗衣機，這台 13 公斤直立變頻款還有超音波洗淨功能。機身寬 55 公分，適合想在洗衣機旁再擺洗衣籃的小陽台。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/SANLUX台灣三洋-13KG-變頻直立式洗衣機--7966505.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12055158"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -1927,7 +1944,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "套房想自己洗衣服，或家裡需要第二台專洗貼身衣物，這台全自動洗衣機容量 6.5 公斤，寬和深各 51 公分，高度為 86 公分。",
+    "descriptionSources": ["https://www.heran.com.tw/product/hwm-0691/", "https://tw.buy.yahoo.com/gdsale/HERAN%E7%A6%BE%E8%81%AF-6-5KG%E5%85%A8%E8%87%AA%E5%8B%95%E6%B4%97%E8%A1%A3%E6%A9%9F-HWM-0691-10425979.html"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -2039,7 +2057,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "想用蒸氣洗床單、浴巾，這款 BESPOKE AI 滾筒洗衣機能洗脫 12 公斤衣物。機身寬 60 公分、深 69.5 公分，適合已有獨立乾衣機的家庭。",
+    "descriptionSources": ["https://www.samsung.com/tw/washers-and-dryers/washing-machines/ww7400b-front-loading-ecobubble-ai-wash-bespoke-design-with-spacemax-12kg-black-ww12bb744dgbtw/"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -2145,7 +2164,8 @@
       "需確認進排水、插座、門向與安裝空間",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
     ],
-    "description": "涵蓋直立式與滾筒式洗衣機，依容量、變頻、省水、省電、品牌售後與安裝門檻排序。",
+    "description": "陽台要兼顧洗衣和晾衣，這台直立式變頻洗衣機寬 59.8 公分，從上方開蓋取衣。15 公斤容量，搭配 AI 智慧感測，適合全家衣物累積幾天再一起洗。",
+    "descriptionSources": ["https://www.sanyo.com.tw/product-detail/921", "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B15%E5%85%AC%E6%96%A4%E8%AE%8A%E9%A0%BBAI%E6%99%BA%E6%85%A7%E6%84%9F%E6%B8%AC%E6%B4%97%E8%A1%A3%E6%A9%9FSW-V15N-12092303.html"],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -2250,7 +2270,8 @@
       "變頻",
       "Costco 評價 4.7 / 223 則"
     ],
-    "description": "10 公斤直立式無孔槽機型，Costco 評論量高，適合小家庭或租屋族升級單洗洗衣機。",
+    "description": "想找無孔槽的直立式洗衣機，這台變頻款容量 10 公斤，機身高 89.5 公分。若在意拿不拿得到桶底的小襪子，試機時可以先伸手比一下。",
+    "descriptionSources": ["https://tw.sharp/products/es-asf10t?v=1384", "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/SHARP-10-kg-Top-Load-Washer-ES-ASF10T/p/122954"],
     "pros": [
       "Costco 223 則評論、4.7 分",
       "直立式安裝門檻較低"
@@ -2351,7 +2372,8 @@
       "馬達 10 年保固",
       "Costco 評價 4.6 / 28 則"
     ],
-    "description": "Costco 評價不錯的洗衣機候選，依容量、形式、保固與安裝條件補進比較。",
+    "description": "夫妻和孩子的衣服常一起洗，這台 13 公斤直立洗衣機有 AI 智慧控制。機身寬 61 公分、高 108.9 公分，若上方有吊櫃要先確認能完整掀蓋。",
+    "descriptionSources": ["https://www.samsung.com/tw/washers-and-dryers/washing-machines/wa80f-24-top-load-washer-ai-wash-ecobubble-ai-energy-mode-13kg-light-gray-wa80f13s5ltw/"],
     "pros": [
       "容量與品牌售後清楚",
       "好市多大型家電通路可比較"
@@ -2452,7 +2474,8 @@
       "110V / 60Hz",
       "金級省水標章"
     ],
-    "description": "12 公斤變頻滾筒洗衣機，提供洗衣與脫水功能。這筆 PChome 報價對應 NA-V120HW-G。",
+    "description": "這台變頻滾筒洗衣機寬、深都是 59.5 公分，有金級省水標章。12 公斤洗脫容量，適合家裡有地方晾衣、又想把洗衣機放進櫃下的家庭。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Panasonic-12-kg-Inverter-Front-Load-Washer-NA-V120HW/p/136412", "https://24h.pchome.com.tw/prod/QBAR29-A900A63AZ"],
     "pros": [
       "12 公斤洗衣容量",
       "具金級省水標章"
@@ -2563,7 +2586,8 @@
       "AI 節能模式 / Wi-Fi SmartThings / VRT+ 減震",
       "110V / 60Hz"
     ],
-    "description": "16 公斤 WA80F16B9BTW 在既有 13 公斤 Samsung 直立機之上增加容量、AI 智慧洗衣、EcoBubble 與蒸氣除菌，適合棉被與多人家庭的單洗需求。",
+    "description": "想用手機管理全家的洗衣進度，這台 16 公斤直立洗衣機可連上 SmartThings。日常有泡泡淨和 AI 智慧洗衣，洗耐熱織物也能選蒸氣行程。",
+    "descriptionSources": ["https://www.samsung.com/tw/washers-and-dryers/washing-machines/wa80f-25-top-load-washer-ai-wash-ecobubble-ai-energy-mode-16kg-black-wa80f16b9btw/", "https://www.jinda.com.tw/product/detail/2270632/WA80F16B9BTW"],
     "pros": [
       "16 公斤容量與 AI 智慧洗衣適合多人家庭",
       "EcoBubble、蒸氣除菌與 SmartThings 功能完整",
@@ -2677,7 +2701,8 @@
       "本體重量 49 kg",
       "110V / 60Hz；泰國製"
     ],
-    "description": "HITACHI SF-170ZHV 是 17kg 大容量單洗直立機，以三段溫水與槽自動清潔補強日系洗衣機選擇。",
+    "description": "下班晚才有空洗衣服，可用這台 17 公斤直立變頻洗衣機的夜間靜音模式。洗毛巾或床單時，也能依洗標選擇 30、40 或 60°C 溫水洗。",
+    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_03.php?pid=SF170ZHV", "https://24h.pchome.com.tw/prod/DMBM1P-A900IE3KH"],
     "pros": [
       "17kg 容量適合大家庭與大量床單",
       "三段溫水、夜間靜音與自動槽洗功能完整",
@@ -2792,7 +2817,8 @@
       "本體重量 47kg；額定消耗功率 600W",
       "110V / 60Hz；上掀式需預留開蓋高度與進排水空間"
     ],
-    "description": "Toshiba AW-T26D1600XTA(MG) 是官方規格表標示 15kg 的 DDM 直立單洗機，以自動投入補強大容量洗衣選擇。",
+    "description": "不想每次洗衣都猜洗衣精該倒多少，這台 15 公斤直立洗衣機有 SenseDose 自動投入功能。機身寬 59.9 公分，搭配 DDM 變頻馬達。",
+    "descriptionSources": ["https://www.toshiba-lifestyle.com/tw/laundries/top-load-washer/aw-t26d1600xta-mg", "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD"],
     "pros": [
       "15kg 容量搭配 DDM 變頻，適合家庭大量衣物",
       "SenseDose 自動投入與 THE GREATWAVES 降低日常操作負擔",
@@ -2885,7 +2911,8 @@
       "電源：110V／60Hz（台灣通路exact-model規格）",
       "安裝：預留開門、給排水及背側管路空間；搬運前核對門框與轉角"
     ],
-    "description": "15公斤前開單洗機，補足大容量溫水洗衣的選擇；適合已有獨立乾衣機或以晾曬為主的家庭。",
+    "description": "家裡有獨立烘衣機、想再配一台大容量洗衣機，這款 15 公斤前開滾筒支援溫水泡洗淨。晚上收衣時，筒槽照明也能幫忙找出漏拿的襪子。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/roller/na-v150sw.html", "https://24h.pchome.com.tw/prod/DPAIGJ-A900JLZ3V"],
     "pros": [
       "溫水衣物與槽清潔功能",
       "15公斤容量與台灣原廠保固",
@@ -2971,7 +2998,8 @@
     "尺寸：寬 60 x 深 68.1 x 高 108.5 cm",
     "機身重量：46 kg（全聯同型號規格）"
   ],
-  "description": "機身寬 60 公分，提供 15 公斤洗衣及脫水容量。上掀式設計能在走道較窄的陽台使用，需預留掀蓋空間。",
+  "description": "這台晨霧米直立洗衣機可洗脫 15 公斤，配有泡洗淨和銀離子功能。常洗毛巾、棉質衣物的家庭，可用雙絲屑過濾和自動槽洗淨減輕清理負擔。",
+  "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/inverter/na-v150tts.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12342048"],
   "pros": [
     "機身正面不需保留滾筒門的迴轉空間",
     "雙絲屑過濾搭配自動槽洗淨，方便日常保養"
@@ -3080,7 +3108,8 @@
       "機身重量：46 kg（全聯同型號規格）",
       "台灣版 110V／60Hz，BSMI R31017"
     ],
-    "description": "與同系列 15 公斤機型相比，機身寬度及深度相同，單次洗衣容量多 2 公斤。適合常集中洗床單或全家衣物、又無法加寬安裝位置的家庭。",
+    "description": "想多洗幾件床單，又怕大容量機身太寬，這台 17 公斤直立洗衣機寬 60 公分。搭配泡洗淨、雙絲屑過濾和自動槽洗淨，從上方開蓋取衣。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/inverter/na-v170tts.html", "https://24h.pchome.com.tw/prod/DPAI1H-A900KGQWD"],
     "pros": [
       "60 公分寬的機身提供 17 公斤洗衣容量",
       "上掀式開門，前方不需預留滾筒門的迴轉空間"

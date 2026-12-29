@@ -45,7 +45,8 @@
       "供電／功能：不需供電；無照明或充電功能",
       "隨附配件：桌墊、使用者文件"
     ],
-    "description": "兼顧公開售價、桌面空間與台灣售後的綜合首選。700 × 300 mm布面長桌墊可統整鍵盤和滑鼠操作區，防潑濺與縫邊適合日常辦公；低 DPI 大幅度甩動仍宜選更深的電競墊。",
+    "description": "辦公桌上常放咖啡，這張玫瑰粉長桌墊有防潑濺塗層和防磨損縫邊。70 × 30 公分的柔軟布面可同時放鍵盤和滑鼠，底部用天然橡膠防滑。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/desk-mat-studio-series", "https://store.logitech.tw/collections/%E6%BB%91%E9%BC%A0%E5%A2%8A%E5%92%8C%E6%A1%8C%E5%A2%8A/products/deskmat"],
     "pros": [
       "499元台灣官方新品，適合一般辦公預算",
       "700 mm 寬長桌墊，布面與縫邊",
@@ -142,7 +143,8 @@
       "供電／功能：不需供電；無照明或充電功能",
       "隨附配件：滑鼠墊、使用者文件"
     ],
-    "description": "5 mm 厚布面搭配橡膠底，適合希望多一些手臂緩衝、以低 DPI 操作的玩家。這筆為台灣 943-000809；美國 SKU 的價格歷史與舊款討論不直接套用。",
+    "description": "滑鼠靈敏度調得低，瞄準時常要大幅甩動手臂，這張 46 × 40 公分的布墊有充足的移動範圍。厚度 5 毫米，搭配橡膠底和適中摩擦力。",
+    "descriptionSources": ["https://www.logitechg.com/zh-tw/shop/p/g740-large-cloth-mouse-pad.943-000809", "https://store.logitech.tw/products/g740"],
     "pros": [
       "5 mm 厚度，桌面緩衝較有餘裕",
       "官方明列高、寬、深尺寸與橡膠底",
@@ -239,7 +241,8 @@
       "供電／功能：不需供電；無照明或充電功能",
       "隨附配件：滑鼠墊、使用者文件"
     ],
-    "description": "900 mm 寬的布面長桌墊，同時承托鍵盤與滑鼠，適合辦公與遊戲共用桌面。此筆固定黑色 943-000781，不以粉色或 K/DA 聯名款價格作同款史低。",
+    "description": "想讓鍵盤和滑鼠放在同一張墊子上，這張黑色 XL 桌墊寬 90 公分、深 40 公分。布面有適中的摩擦力，底層為橡膠，換地方打遊戲也能捲起來帶走。",
+    "descriptionSources": ["https://www.logitechg.com/zh-tw/shop/p/g840-cloth-xl-gaming-mouse-pad.943-000781", "https://store.logitech.tw/products/g840?variant=40438095970327"],
     "pros": [
       "900 mm 寬度，可整合鍵盤與滑鼠區",
       "3 mm 薄型布面，橡膠底防滑",
@@ -336,7 +339,8 @@
       "供電／功能：不需供電；無照明或充電功能",
       "隨附配件：滑鼠墊、使用者文件"
     ],
-    "description": "小面積硬質滑鼠墊，低摩擦表面和橡膠底适合偏好輕快游標操作的人。官方對表面塑料名稱有不一致，本表保留硬質塑料描述，不把不確定成分寫死。",
+    "description": "喜歡滑鼠一推就滑、手腕移動幅度小，這張 34 × 28 公分的硬質滑鼠墊採低摩擦塑膠表面。天然橡膠底能幫忙固定墊子，快速轉身時較不易跟著滑動。",
+    "descriptionSources": ["https://www.logitechg.com/zh-tw/products/gaming-mouse-pads/g440-hard-gaming-mouse-pad.html", "https://store.logitech.tw/collections/%E9%81%8A%E6%88%B2%E6%BB%91%E9%BC%A0%E5%A2%8A/products/g440"],
     "pros": [
       "小於大型布墊，較容易安排桌面",
       "低摩擦硬面，操作手感清楚不同於布墊",
@@ -432,7 +436,8 @@
       "供電／功能：不需供電；無照明或充電功能",
       "隨附配件：滑鼠墊、使用者文件"
     ],
-    "description": "較大布面區域與中等摩擦，適合需要大幅度滑鼠移動的玩家，也可用於長時間文書與繪圖。收錄台灣943-000802，不套用舊藍底版本的上市或磨耗證據。",
+    "description": "低 DPI 玩射擊遊戲，想要大面積又能穩穩停住，這張 46 × 40 公分布面鼠墊有適中摩擦力和橡膠底。外出比賽或換桌時也能捲起來收納。",
+    "descriptionSources": ["https://www.logitechg.com/zh-tw/shop/p/g640-cloth-gaming-mouse-pad", "https://www.eclife.com.tw/keyboard/moreinfo_208256.htm"],
     "pros": [
       "460 mm 寬的單滑鼠操作區",
       "布面與橡膠底，兼顧控制和桌面穩定",
@@ -529,7 +534,8 @@
       "供電／功能：不需供電；無照明或充電功能",
       "隨附配件：滑鼠墊、使用者文件"
     ],
-    "description": "200 × 230 mm小布墊和73 g重量適合小桌面與筆電辦公；價格低、帶縫邊，對不需要大幅度滑鼠行程的人較直接。這筆固定石墨黑956-000031。",
+    "description": "筆電旁只剩一點桌面，這張石墨黑滑鼠墊寬 23 公分、深 20 公分。表層是柔軟的再生聚酯纖維，帶防潑濺塗層，底部用天然橡膠止滑。",
+    "descriptionSources": ["https://www.thebest.com.tw/product_d.php?id=3974&lang=tw&tb=1", "https://store.logitech.tw/collections/%E6%BB%91%E9%BC%A0%E5%A2%8A%E5%92%8C%E6%A1%8C%E5%A2%8A/products/mousepad?variant=40018416697367"],
     "pros": [
       "台灣官方石墨黑版本，當前供貨見價格註記",
       "73 g 小尺寸，便於放入工作包",
@@ -626,7 +632,8 @@
       "供電／功能：不需供電；無照明或充電功能",
       "隨附配件：滑鼠墊；其他配件未標示"
     ],
-    "description": "粉色Aurora大型布面墊，適合希望辦公桌與遊戲周邊色系一致的人。價格主要反映系列風格选择；規格與352 g重量另由台灣可信通路的同SKU欄核對，不借G640數字補資料。",
+    "description": "想搭配粉色鍵盤，又習慣大幅移動滑鼠，這張 Aurora 布面鼠墊有 46 × 40 公分的操作空間。3 毫米厚，表面摩擦力適中，底部為防滑橡膠。",
+    "descriptionSources": ["https://www.gh-3c.com/products/logitech-g-aurora-collection-460x400mm-large-gaming-mouse-pad", "https://store.logitech.tw/products/largemousepad"],
     "pros": [
       "大型布面可保留較大滑鼠行程",
       "粉色正式SKU，台灣官方商城可購",
@@ -722,7 +729,8 @@
       "供電／功能：不需供電；無照明或充電功能",
       "隨附配件：滑鼠墊；其他隨附件未標示"
     ],
-    "description": "6 mm厚SlimFlex布墊偏控制取向，適合戰術FPS需要停點與細部操作的玩家。Sony原頁清楚標示本商品無保固；尺寸雖列480 × 400 mm卻未標軸序，因此不自行填成長寬。",
+    "description": "玩射擊遊戲常常瞄過頭，可以試試控制型的黑色 INZONE Mat-F。6 毫米厚的鼠墊採 SlimFlex 底材，聚酯纖維布面另有防水塗層。",
+    "descriptionSources": ["https://store.sony.com.tw/product/spec/8a818bc398e4cea40198e574007300e4", "https://store.sony.com.tw/product/MPD-F900/B"],
     "pros": [
       "6 mm 厚SlimFlex底材",
       "聚酯布面與低邊縫線",
@@ -818,7 +826,8 @@
       "供電／功能：不需供電；無照明或充電功能",
       "隨附配件：滑鼠墊；其他隨附件未標示"
     ],
-    "description": "Mat-D以較快速滑動為取向，4 mm厚、紫黑/Z版約190 g；不同黑橙Fnatic版的250 g不會套用到這筆。台灣官方頁仍明示無保固，且480 × 400 mm未標軸序。",
+    "description": "追蹤快速移動的目標時偏好滑順手感，這張紫黑色 INZONE Mat-D 是速度型布墊。厚度 4 毫米，採 SCR 底材，聚酯纖維表面有防水塗層。",
+    "descriptionSources": ["https://store.sony.com.tw/product/spec/8a818bc398e4cea40198e5b5c60d054a", "https://store.sony.com.tw/product/MPD-D700/Z"],
     "pros": [
       "4 mm 布墊偏快速移動取向",
       "低邊縫線與表面塗層",
@@ -915,7 +924,8 @@
       "供電／功能：不需供電；無充電或照明功能",
       "隨附配件：滑鼠墊、使用者文件"
     ],
-    "description": "薄型布面與橡膠底的平價選擇，適合桌面不大的日常辦公和入門遊戲。這筆是台灣943-000788；Powerplay附墊、海外SKU與店面試片不等同這款商品。",
+    "description": "不喜歡手腕碰到高高的墊子邊緣，這張薄型布面滑鼠墊厚度只有 1 毫米。34 × 28 公分的表面有適中摩擦力，適合習慣低 DPI 操作的人。",
+    "descriptionSources": ["https://www.thebest.com.tw/product_d.php?cid=255&id=1341&lang=tw&tb=1", "https://store.logitech.tw/collections/%E9%81%8A%E6%88%B2%E6%BB%91%E9%BC%A0%E5%A2%8A/products/g240"],
     "pros": [
       "台灣官方商城公開399元售價",
       "高280×寬340mm，較容易安排小桌面",
@@ -1012,7 +1022,8 @@
       "供電／功能：不需供電；無RGB或無線充電",
       "隨附配件：滑鼠墊一張；其他配件未標示"
     ],
-    "description": "灰色M號布面是簡單的辦公候選，3mm高密度橡膠泡棉搭配防滑底。2026-09-01補查Razer香港官方尺寸對照表，明確M列為長360、深275、厚3mm，按原序記錄；未把XXL列的尺寸套入。",
+    "description": "平常用滑鼠選試算表儲存格、拖拉視窗，這張灰色辦公鼠墊採微編織布面，滑動平順。尺寸為 36 × 27.5 公分，底層有防滑紋理和高密度橡膠泡棉。",
+    "descriptionSources": ["https://www.razer.com/hk-zh/productivity/razer-pro-glide-xxl", "https://www.razer.com/tw-zh/gaming-mouse-mats/razer-pro-glide/RZ02-03331500-R3M1"],
     "pros": [
       "單張公開售價低",
       "3 mm泡棉緩衝與防滑底",
@@ -1109,7 +1120,8 @@
       "供電／功能：不需供電；無Chroma燈光及充電功能",
       "隨附配件：滑鼠墊一張；其餘附件依通路確認"
     ],
-    "description": "黑色 Atlas 是偏快速滑行的強化玻璃選項，保留原廠長450、寬400mm及2000g本體重量。需平整桌面與合適PTFE腳貼，不把玻璃材質視為所有滑鼠的通用保證。",
+    "description": "偏好快速滑動，想從布墊換成玻璃墊，這張黑色 Atlas 採微蝕刻強化玻璃和橡膠防滑底。墊面為 45 × 40 公分，建議搭配 PTFE 鼠腳。",
+    "descriptionSources": ["https://mysupport.razer.com/app/answers/detail/a_id/9755/kw/clean%20mats", "https://www.razer.com/tw-zh/gaming-mouse-mats/razer-atlas/RZ02-04890100-R3M1"],
     "pros": [
       "官方尺寸與本體重量資料完整",
       "硬質表面可用溫暖微濕布清潔",
@@ -1206,7 +1218,8 @@
       "供電／功能：有線供電與19區Chroma RGB、Synapse同步；電壓電流及功率本批未標示，購前向台灣售後確認",
       "隨附配件：滑鼠墊及固定連接線；其他配件所查頁未標示"
     ],
-    "description": "需要長桌墊與多區RGB的人可考慮聚酯纖維表面的 Strider Chroma。官方和同SKU通路的尺寸數字不一致，因此保留查不到並提醒購前量測確認；不把不發光Strider的手感或耐用回報套入。",
+    "description": "桌上的鍵盤和滑鼠已有 RGB 燈效，這張長桌墊能用 Synapse 同步 19 區燈光。偏硬挺的混合織物搭配防滑橡膠底，擺放時要留供電線的位置。",
+    "descriptionSources": ["https://mysupport.razer.com/app/answers/detail/a_id/6191", "https://24h.pchome.com.tw/prod/DCBF0P-A900FPCZJ"],
     "pros": [
       "19個獨立RGB區域",
       "聚酯纖維表面與天然橡膠底",
@@ -1309,7 +1322,8 @@
       "供電／功能：不需供電；無RGB與充電功能",
       "隨附配件：滑鼠墊；其他配件所查頁未標示"
     ],
-    "description": "940 × 410 mm 的灰色辦公長桌墊，可同時承接鍵盤與滑鼠。所選頁面完整標出 RZ02-03332300-R3M1，但厚度與官方上市資料不一致，因此不把3或4mm任一值寫成已確認本體厚度。",
+    "description": "在家工作想把鍵盤和滑鼠一起墊高，這張灰色辦公長桌墊有 94 × 41 公分。細緻織布方便平順移動游標，高密度橡膠泡棉底能減少桌墊滑動。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCBF0P-A900C1ABF"],
     "pros": [
       "寬幅桌面可同放鍵盤與滑鼠",
       "灰色布面適合低調辦公配置",
@@ -1412,7 +1426,8 @@
       "供電／功能：不需供電；無RGB與充電功能",
       "隨附配件：滑鼠墊；其他配件所查頁未標示"
     ],
-    "description": "標準黑綠 XXL 巨甲蟲以940 × 410 mm布面覆蓋鍵盤與滑鼠活動區，4mm高密度橡膠提供較厚托墊。尺寸取官方表格XXL的寬／深標籤，不混用M版或印花特仕版。",
+    "description": "全尺寸鍵盤旁還想留大範圍甩鼠空間，這張黑面綠底 XXL 長桌墊有 94 × 41 公分。微織布面兼顧滑動和急停，整張厚 4 毫米，底部有防滑設計。",
+    "descriptionSources": ["https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2", "https://24h.pchome.com.tw/prod/DCBF0P-A900HPP42"],
     "pros": [
       "官方明示XXL寬深與4mm厚度",
       "可同放鍵盤與低靈敏度滑鼠活動區",
@@ -1516,7 +1531,8 @@
       "供電／功能：不需供電；ROG標誌為吸光後夜光，並非USB RGB燈效",
       "隨附配件：滑鼠墊、2張ROG貼紙"
     ],
-    "description": "0.6mm聚碳酸酯薄片搭配矽膠底，適合想用容易擦拭的硬表面，又不希望墊高腕部的工作或遊戲桌。夜光標誌不需接電，與RGB發光滑鼠墊不同。",
+    "description": "喜歡硬墊的滑順手感，又想讓手腕貼近桌面，這張 0.6 毫米薄的鼠墊採聚碳酸酯表面和矽膠底。墊上的夜光標誌吸光後會發亮，不用接電。",
+    "descriptionSources": ["https://rog.asus.com/tw/mice-mouse-pads/mouse-pads/rog-strix-slice-mousepad-model/spec/"],
     "pros": [
       "官方明示0.6mm厚度與長寬高",
       "表面及矽膠底可擦拭",
@@ -1613,7 +1629,8 @@
       "供電／功能：不需供電；無RGB或主動製冷",
       "隨附配件：ROG Sheath II XXL滑鼠墊、ROG標誌貼紙"
     ],
-    "description": "以柔軟散熱纖維和窄幅平縫為主的工作兼電競長桌墊，3mm厚度提供緩衝。官方標示900×400mm面積但沒有長寬軸標籤，因此規格不自行指定軸序。",
+    "description": "夏天打遊戲，前臂常貼著桌墊，這張黑色 XXL 長桌墊採散熱纖維織布，表面有滑順塗層。厚度 3 毫米，搭配防滑橡膠底，不需要接電。",
+    "descriptionSources": ["https://rog.asus.com/jp/mice-mouse-pads/mouse-pads/rog-sheath-ii-xxl/spec/", "https://www.pcparty.com.tw/products/asus-rog-sheath-ii-xxl-mouse-pad"],
     "pros": [
       "可同放鍵盤與滑鼠的加長設計",
       "官方明示3mm厚度及橡膠防滑底",
@@ -1711,7 +1728,8 @@
       "供電／功能：不需供電；無RGB與充電",
       "隨附配件：滑鼠墊、ROG標誌貼紙"
     ],
-    "description": "灰白XXL新版織布以防潑水、油污與灰塵的表面塗層搭配窄幅平縫，適合把鍵盤與滑鼠放在同一工作區。收錄單一灰白成品，不另外把黑紅、圖案或限定配色湊成多款。",
+    "description": "桌上常放飲料和點心，這張灰白色長桌墊有防潑水、防油和防塵塗層，方便擦拭。90 × 40 公分的布面可放鍵盤和滑鼠，邊緣採耐磨平縫。",
+    "descriptionSources": ["https://rog.asus.com/tw/mice-mouse-pads/mouse-pads/rog-scabbard-ii-arctic-gray-xxl/"],
     "pros": [
       "官方同灰白版明示L/W/H尺寸",
       "表面塗層兼顧辦公飲料潑濺風險",
@@ -1808,7 +1826,8 @@
       "供電／功能：不需供電；無RGB或充電",
       "隨附配件：滑鼠墊；其他配件所查頁未標示"
     ],
-    "description": "與Team Vitality合作的控制向成品布墊，用高摩擦表面、4mm記憶泡棉及無縫圓弧邊緣提供偏穩定停止的手感。官方技術表未能核對軸序，不套用Hone Ace Aim Lab或XXL。",
+    "description": "瞄準時常要急停、再微調一點點，這張黃色聯名鼠墊採高摩擦控制型布面。4 毫米厚，搭配高密度記憶泡棉和防滑底，表面也有防潑水處理。",
+    "descriptionSources": ["https://rog.asus.com/us/mice-mouse-pads/mouse-pads/rog-hone-control-ace-l-vitality-edition/spec/", "https://www.pcparty.com.tw/products/rog-hone-ace-aiml-vitality-edition-lab-edition"],
     "pros": [
       "官方明示4mm控制型布面",
       "無縫線圓弧邊減少縫線接觸",
@@ -1905,7 +1924,8 @@
       "供電／功能：USB供電；2.1m可拆USB-C轉USB-A線、15區Chroma與Razer Synapse；USB-A 2.0埠建議僅插滑鼠接收器；電壓電流未標示",
       "隨附配件：滑鼠墊與2.1m USB-C轉USB-A線；滑鼠及接收器不含"
     ],
-    "description": "原款黑色硬墊提供15區全板RGB，適合把燈效與滑鼠活動範圍一起配置的桌面。USB埠以無線滑鼠接收器為建議用途，不把它當一般充電集線器。",
+    "description": "想讓整張滑鼠墊都亮起來，這款微紋理硬墊有 15 區 RGB 背光，可用 Synapse 調整。透過可拆式 USB 線供電，另有插孔可接無線滑鼠接收器。",
+    "descriptionSources": ["https://mysupport.razer.com/app/answers/detail/a_id/14141/kw/firmware%20updaters%20for%20peripherals", "https://www.razer.com/tw-zh/gaming-mouse-mats/razer-firefly-v2-pro/RZ02-04920100-R3M1"],
     "pros": [
       "官方有清楚長寬、厚度及650g重量",
       "可拆線與接收器連接位置",
@@ -2002,7 +2022,8 @@
       "供電／功能：不需供電；無RGB或充電",
       "隨附配件：滑鼠墊；其他配件所查頁未標示"
     ],
-    "description": "500×400mm黑色鋼化玻璃板搭配矽膠底，適合偏好快速滑行、可接受硬表面手感與日常擦拭的玩家。官方另有鼠腳與清潔劑限制，不宜與一般布墊相同方式使用。",
+    "description": "喜歡玻璃鼠墊滑得快，又在意鼠腳摩擦聲，這張 50 × 40 公分的黑色鋼化玻璃墊有霧面降噪塗層。底部整片覆蓋矽膠，建議搭配 PTFE 鼠腳。",
+    "descriptionSources": ["https://rog.asus.com/tw/mice-mouse-pads/mouse-pads/rog-moonstone-ace-l/spec/", "https://www.pcparty.com.tw/products/rog-moonstone-ace-l-gaming-mice-mouse-pads"],
     "pros": [
       "官方明示長寬高與9H玻璃",
       "全尺寸矽膠底",
@@ -2100,7 +2121,8 @@
       "供電／功能：不需供電；無RGB或充電，不含腕托",
       "隨附配件：滑鼠墊；其他配件所查頁未標示"
     ],
-    "description": "小面積純黑布墊以聚酯面、天然橡膠背及包邊提供文書桌面的基本滑鼠操作區。抗菌與防潑水是表面設計，不等於免清潔或醫療防護。",
+    "description": "小辦公桌想配一張低調的純黑滑鼠墊，這款約 23.5 × 20.5 公分。聚酯纖維布面做了抗菌和防潑水處理，背面用天然橡膠防滑。",
+    "descriptionSources": ["https://www.elecom.co.jp/products/MP-LMWBK.html", "https://24h.pchome.com.tw/prod/DCAN3C-A900JLLIO"],
     "pros": [
       "單張純黑台灣現售價格較低",
       "官方本體尺寸与約65g可核",
@@ -2197,7 +2219,8 @@
       "供電／功能：不需供電；無燈效或充電功能",
       "隨附配件：滑鼠墊；其他配件未標示"
     ],
-    "description": "小尺寸布面搭配3mm天然橡膠底，適合文書桌面或高靈敏度滑鼠操作。官方本體重量為76.3g，沒有採用通路另一張規格圖的83g，也不把外包裝當本體。",
+    "description": "鍵盤旁只剩一小塊位置，這張台灣製布面鼠墊寬 18 公分、深 22 公分。3 毫米厚的墊子採細緻佳績布和天然橡膠織紋底，方便日常文書操作。",
+    "descriptionSources": ["https://www.nakay.com.tw/productdetail_tw.php?id=1787", "https://24h.pchome.com.tw/prod/DCANVI-A900G2F36"],
     "pros": [
       "入門價格，台灣製造",
       "官方本體尺寸與重量明確",
@@ -2300,7 +2323,8 @@
       "供電／功能：不需供電；被動式桌墊，無燈效或充電",
       "隨附配件：滑鼠墊；原廠datasheet另列保固卡"
     ],
-    "description": "700×300mm灰色桌墊以防潑水表面、縫邊和可依指南擦拭的用途為主，適合辦公鍵鼠共用。重量採同8X597AA授權店295g，與官方datasheet約0.65lb相符，不採通路另一筆約320g。",
+    "description": "辦公室共用座位常要擦拭桌面，這張灰面黑底桌墊可依 HP 指引使用相容的消毒濕巾。70 × 30 公分的防潑水再生聚酯纖維布面可放鍵盤和滑鼠。",
+    "descriptionSources": ["https://www.hp-store.com.tw/products/hp-205-sanitizable-desk-mat-%E6%A1%8C%E5%A2%8A%E6%BB%91%E9%BC%A0%E5%A2%8A-8x597aa", "https://24h.pchome.com.tw/prod/DHAG9F-A900HACFH"],
     "pros": [
       "700mm寬可將鍵盤與滑鼠放在同一表面",
       "有相容清洁方式與擦拭測試條件",
@@ -2403,7 +2427,8 @@
       "供電／功能：不需供電；無燈效或充電功能",
       "隨附配件：桌墊一件"
     ],
-    "description": "800×400mm黑灰圖案長桌墊可提供鍵盤與滑鼠一致的操作區，適合工作與遊戲兼用。採台灣一般售價399元，沒有把限定IKEA Family會員價329元當成所有人都能取得的價格。",
+    "description": "書桌白天要寫字、晚上拿來玩遊戲，這張黑灰圖案長桌墊可捲起收納。80 × 40 公分的再生聚酯纖維布面能放鍵盤和滑鼠，髒了可用濕軟布擦拭。",
+    "descriptionSources": ["https://www.ikea.com.tw/en/products/children%27s-small-furniture-eat---study/children%27s-study-furniture---accessories/blaskata-art-40569523"],
     "pros": [
       "官方明示可供滑鼠與鍵盤使用",
       "40×80cm範圍適合工作桌整體配置",
@@ -2500,7 +2525,8 @@
       "供電／功能：不需供電；無燈效或充電功能",
       "隨附配件：玻璃滑鼠墊；其他配件未標示"
     ],
-    "description": "曜石黑DMP300提供小桌面取向的玻璃滑動表面，適合希望日常操作區容易擦拭的人。官方300×250×4mm沒有完整軸序，故尺寸欄保留查不到；獨立標示的4mm厚度與本體重量仍分別保留。 通路另標重量公差±2 g。",
+    "description": "想換成玻璃滑鼠墊，又怕手汗和指紋留在上面，這張曜石黑強化玻璃墊採微蝕刻霧面，表面疏水疏油。整張厚 4 毫米，底部是蜂巢狀防滑矽膠。",
+    "descriptionSources": ["https://www.darkflash.tw/product/dmp300-mouse-pads", "https://24h.pchome.com.tw/prod/DCANOI-A900K4YMZ"],
     "pros": [
       "玻璃表面可用軟布擦拭",
       "矽膠蜂巢底與拋光邊角",
@@ -2603,7 +2629,8 @@
       "供電／功能：不需供電；無燈效或充電功能",
       "隨附配件：滑鼠墊；其他配件未標示"
     ],
-    "description": "以控制和停點為主的L尺寸布墊，適合FPS，也可作需要較大滑鼠操作區的工作桌墊。官方列470×390mm及±10mm公差但未明示軸序，尺寸欄不自行加長寬；此處發售日採可核實的日本開賣日，不代表台灣或全球首發。",
+    "description": "玩射擊遊戲很在意滑鼠能不能停在瞄準點，這張控制型布墊採 ComfortGlide 抗潮織面，偏重急停和微調。墊子厚 3.5 毫米，底材軟硬適中。",
+    "descriptionSources": ["https://zowie.benq.com/zh-tw/mouse-pad/g-sr-iii.html"],
     "pros": [
       "抗潮織面與控制取向",
       "高密度平整底材及縫邊",
@@ -2700,7 +2727,8 @@
       "供電／功能：不需供電；無燈效或充電功能",
       "隨附配件：滑鼠墊；其他配件未標示"
     ],
-    "description": "深紅色L版以滑順與停點兼顧為定位，無縫邊，適合FPS與日常滑鼠操作。官方尺寸470×390mm及±10mm公差沒有軸序，未自行補成長寬；此處發售日為日本市場2025-02-06正式開賣，不代表全球或台灣首發。",
+    "description": "想在追蹤移動目標和定點瞄準之間取得平衡，這張深紅色鼠墊採抗潮的 ComfortGlide 布面。厚 3.5 毫米，高密度橡膠底有助固定墊子。",
+    "descriptionSources": ["https://zowie.benq.com/zh-tw/mouse-pad/g-sr-se-rouge-ii.html", "https://24h.pchome.com.tw/prod/DCAN33-A900I4LO5"],
     "pros": [
       "抗潮印刷布面",
       "高密度防滑底材",
@@ -2803,7 +2831,8 @@
       "供電／功能：不需供電；無背光或充電功能",
       "隨附配件：滑鼠墊；其他配件未標示"
     ],
-    "description": "黑色XXL完整成品，原廠料號67500，可同時承放鍵盤與滑鼠，兼顧辦公與低靈敏度遊戲的大範圍操作。此版是4mm，不套用Large版6mm規格；PB Tech列出的0.943kg為運送重量，未當作淨重。",
+    "description": "喜歡厚實的布面桌墊，這張黑色 QcK Heavy XXL 厚 4 毫米，底層是加厚防滑橡膠。90 × 40 公分的微織布面能同時放鍵盤和滑鼠，可輕柔手洗。",
+    "descriptionSources": ["https://us.maxgaming.com/us/mousepads/qck-xxl", "https://www.pcparty.com.tw/products/steelseries-qck-heavy-xxl-gaming-mousepad"],
     "pros": [
       "900mm寬的鍵鼠共用桌面",
       "可依官方方法手洗",
@@ -2901,7 +2930,8 @@
       "供電／功能：不需供電；無燈效或充電功能",
       "隨附配件：滑鼠墊；其他配件未標示"
     ],
-    "description": "原廠料號63430，選定Large的Speed版本，不是Balance、Control或XL。適合想要較低動態摩擦的FPS玩家與偏好輕快滑動的工作者。官方所選版明示尼龍混紡與3.5mm底材；可核實的本體淨重仍不足，不把運送重量寫成商品重量。",
+    "description": "快速轉身、連續追蹤目標時想減少滑鼠拖曳感，這張速度型布墊採低摩擦表面和氯丁橡膠泡棉底。49 × 42 公分的面積方便用整隻手臂移動滑鼠。",
+    "descriptionSources": ["https://www.maxgaming.com/en/mousepads/steelseries-qck-performance-l-speed", "https://www.pcparty.com.tw/products/steelseries-qck-perf-speed-gaming-mousepad-performance"],
     "pros": [
       "明確區分Speed表面",
       "低輪廓縫邊",
@@ -2998,7 +3028,8 @@
       "供電／功能：被動鼠墊，無USB、RGB或無線充電",
       "隨附配件：鼠墊與使用說明書"
     ],
-    "description": "採用6mm SlimFlex與緊密包邊的針織控制墊，補足既有G240／G640／G740之外的高階控制選擇。台灣官店目前顯示售完，補貨時間請向店方確認。",
+    "description": "習慣低 DPI 大幅甩鼠，又喜歡厚實的手感，這張黑色控制型鼠墊有 6 毫米厚。46 × 40 公分的精密針織布面搭配 SlimFlex 泡棉和高摩擦防滑底。",
+    "descriptionSources": ["https://www.logitechg.com/zh-tw/shop/p/pro-x-control-gaming-mousepad", "https://store.logitech.tw/products/pro-x-control?variant=45539650568215"],
     "pros": [
       "6mm泡棉與低邊緣包邊",
       "官方確認本體307g及來源軸序尺寸",
@@ -3095,7 +3126,8 @@
       "供電／功能：被動玻璃墊，無RGB、USB或充電功能",
       "隨附配件：玻璃鼠墊與產品資訊指南；護臂及替換鼠腳另購"
     ],
-    "description": "原Atlas後的新一代玻璃墊，面積增至500×400mm且總厚1.9mm，620g較方便移動。適合偏高速滑感，但仍可能有鼠腳摩擦聲、皮膚黏附與額外護臂需求。",
+    "description": "想保留玻璃墊的高速滑感，又不想墊高手腕，這張 50 × 40 公分的 Atlas Pro 含底座僅厚 1.9 毫米。強化玻璃表面有微蝕刻紋理，適合搭配 PTFE 鼠腳。",
+    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-mouse-mats/razer-atlas-pro/RZ02-05760100-R3M1"],
     "pros": [
       "1.9mm低邊緣與CNC圓角",
       "官方exact SKU資料確認620g",
@@ -3193,7 +3225,8 @@
       "供電／功能：被動鼠墊，無RGB、無USB與無線充電",
       "隨附配件：鼠墊；所查完整SKU頁未另列工具或收納配件"
     ],
-    "description": "Gigantus V2的明確新世代，加入依速度型設計的GlideCore泡棉與低包邊。選定Balance XXL延伸桌墊，保留舊V2，並將五種速度型分開看待，不把L尺寸的重量或評價套到XXL。",
+    "description": "在速度型和控制型之間拿不定主意，可以看這張中等摩擦力的 Balance 版。94 × 41 公分的編織布面可放鍵盤和滑鼠，下方是 GlideCore 泡棉和防滑底。",
+    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-mouse-mats/razer-gigantus-v2-pro/RZ02-05490700-R3M1"],
     "pros": [
       "Balance中摩擦布面兼顧移動與停頓",
       "940×410mm同時容納鍵盤與較大揮鼠範圍",

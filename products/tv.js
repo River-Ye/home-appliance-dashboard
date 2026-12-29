@@ -35,7 +35,8 @@
       "HDMI 2.1 / VRR",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "OLED 黑位、遊戲規格與串流支援都完整，是客廳主電視的穩健高階選擇。",
+    "description": "關燈看科幻片時，65 吋 OLED evo 能呈現夜空和星光的明暗對比。接上相容的遊戲主機，還能以 4K 120Hz 搭配可變更新率遊玩。",
+    "descriptionSources": ["https://www.lg.com/tw/tv-soundbars/oled-evo/oled65c5pta/", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11585980"],
     "pros": [
       "畫質與遊戲支援完整",
       "台灣通路與保固清楚"
@@ -140,7 +141,8 @@
       "四組 HDMI 2.1",
       "手機投影：AirPlay / SmartThings/Tap View"
     ],
-    "description": "以同級 OLED 來看售價很有攻擊性，遊戲與亮度表現強，但不支援 Dolby Vision。",
+    "description": "客廳裡有遊戲主機、電腦和機上盒，四組 HDMI 2.1 可以少換幾次線。這台 65 吋 4K OLED 搭配相容電腦最高支援 144Hz。",
+    "descriptionSources": ["https://www.samsung.com/tw/tvs/oled-tv/s90f-65-inch-oled-4k-smart-tv-qa65s90faexzw/", "https://24h.pchome.com.tw/prod/DPADEW-A900IUE7F"],
     "pros": [
       "OLED 價格漂亮",
       "遊戲規格強"
@@ -241,7 +243,8 @@
       "Google TV",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "Sony 影像處理與動態補償穩定；原 2.1 聲霸組合頁失效後，改採同型號可購裸機，聲霸可依需求另行選購。",
+    "description": "白天在客廳看球賽，晚上用 Google TV 追劇，這台 65 吋 Mini LED 兼顧兩種用途。接遊戲機也支援 4K 120Hz。",
+    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/televisions-projectors-monitors/y-65xr70/specifications", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11208098"],
     "pros": [
       "影像處理自然",
       "Mini LED 亮度適合明亮空間"
@@ -346,7 +349,8 @@
       "webOS 26",
       "手機投影：Apple AirPlay / Google Cast"
     ],
-    "description": "新一代 C 系列把 α11 處理器與最高 165Hz VRR 帶入主流 OLED，兼顧電影黑位、遊戲與智慧平台。",
+    "description": "想把電競電腦接到客廳大電視，這台 65 吋 OLED evo 原生更新率為 120Hz，開啟 VRR 最高可達 165Hz。平常也能用手機投放影片。",
+    "descriptionSources": ["https://www.lg.com/tw/tv-soundbars/oled-evo/oled65c6pta/", "https://24h.pchome.com.tw/prod/DPADZ5-A900K7T81"],
     "pros": [
       "OLED 黑位與 Dolby Vision 電影表現完整",
       "最高 165Hz VRR，遊戲規格比 C5 再提升"
@@ -453,7 +457,8 @@
       "Google TV",
       "手機投影：Apple AirPlay 2 / Google Cast"
     ],
-    "description": "Sony 2026 旗艦 RGB 背光機種，以獨立控制三原色提升亮度、色彩體積與高亮場景純度。",
+    "description": "常看演唱會錄影，舞台燈和暗場交錯時，65 吋 BRAVIA 9 II 的 RGB 背光能分區控制明暗。也能透過 eARC 接上家庭劇院。",
+    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/televisions-projectors-monitors/y-65xr90m2/specifications", "https://24h.pchome.com.tw/prod/DPADFN-A900K8SK0"],
     "pros": [
       "RGB LED 背光兼顧高亮度與廣色域",
       "Sony 影像處理、動態與電影調校完整"
@@ -565,7 +570,8 @@
       "4.2.2 聲道 70W / Dolby Atmos",
       "手機投影：Smart View / Apple AirPlay / Google Cast"
     ],
-    "description": "Samsung 2026 旗艦 OLED，以 165Hz 遊戲、抗反光面板、AI 影像處理與 70W 音響拉開和 S90F 的定位。",
+    "description": "客廳有大片窗戶，又想用 OLED 看電影，可以留意這台 65 吋抗反光機種。內建 70W、4.2.2 聲道喇叭，支援杜比全景聲。",
+    "descriptionSources": ["https://www.samsung.com/tw/tvs/oled-tv/s95h-65-inch-4k-smart-tv-qa65s95haxxzw/", "https://24h.pchome.com.tw/prod/DPADEW-A900K2WFS"],
     "pros": [
       "OLED 對比搭配抗反光面板，明亮環境適應性較佳",
       "165Hz VRR 與 70W 4.2.2 聲道規格完整"
@@ -671,7 +677,8 @@
       "雙杜比",
       "手機投影：AirPlay"
     ],
-    "description": "Mini LED、144Hz 與 Google TV 以三萬出頭入手，CP 值很突出。",
+    "description": "想在 65 吋電視上玩賽車遊戲，這台 4K Mini LED 有原生 144Hz 更新率。朋友來家裡也能用 AirPlay 2 分享 iPhone 裡的影片。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPAD98-A900JV2CC"],
     "pros": [
       "規格對價格很滿",
       "適合明亮客廳"
@@ -751,7 +758,7 @@
     "channel": "tw",
     "brand": "BenQ",
     "model": "E65-760",
-    "name": "65 型 4K 120Hz 量子點護眼 Google TV",
+    "name": "65 型 4K 量子點護眼 Google TV",
     "price": {
       "currency": "TWD",
       "amount": 26900,
@@ -767,12 +774,13 @@
       "尺寸：不含底座 寬 144.53 x 深 9.08 x 高 83.74 cm；含底座 寬 144.53 x 深 30.09 x 高 89.47 cm",
       "重量：不含底座 15.3 kg；含底座 15.6 kg",
       "65 吋 QLED",
-      "4K 120Hz DLG",
+      "4K 顯示，DLG 遊戲倍頻模式在 1080p 支援 48–120Hz",
       "Google TV",
       "護眼模式",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "台灣品牌、價格好入手，適合非發燒級的家庭客廳或主臥。",
+    "description": "全家平常用 Google TV 看 4K 節目，孩子偶爾接遊戲機，這台 65 吋量子點電視有低藍光模式，切到 1080p 後可用 DLG 跑到 120Hz。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/tv/4k-uhd/e65-760/spec.html", "https://24h.pchome.com.tw/prod/DPAD0O-1900IEK5W"],
     "pros": [
       "價格親民",
       "護眼與本地品牌售後加分"
@@ -879,7 +887,8 @@
       "高階 OLED",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "Sony Y-65XR80 是電視類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "喜歡晚上看懸疑片，這台 65 吋 OLED 能讓暗處保持深黑。內建 Google TV，含底座深約 24.8 公分，方便先量好電視櫃。",
+    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/televisions-projectors-monitors/y-65xr80/specifications", "https://24h.pchome.com.tw/prod/DPAD06-A900HLBJO"],
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -980,7 +989,8 @@
       "日本品牌調校",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "Panasonic TV-65Z90BGT 為 65 吋 4K OLED 聯網顯示器，搭載 Fire TV，支援 AirPlay 鏡像。",
+    "description": "習慣用 Fire TV 找片，又想接電腦玩遊戲，這台 65 吋 4K OLED 提供遊戲模式與 HDMI 2.1，搭配相容設備最高支援 144Hz。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/digital-av/tv/4k-oled-monitor/tv-65z90bgt.html"],
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1085,7 +1095,8 @@
       "Google TV",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "Philips 65OLED809 搭載 65 吋 OLED 面板與 Google TV，支援 4K 144Hz 和 VRR。若需桌上安裝或壁掛，請把施工費一併列入預算。",
+    "description": "在白牆前看演唱會或動畫，這台 65 吋 OLED 背面的 Ambilight 燈光會跟著畫面變色，把舞台或場景的色彩延伸到牆上。",
+    "descriptionSources": ["https://www.philips.com.tw/c-p/65OLED809_96/oled-4k-ambilight-display"],
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1190,7 +1201,8 @@
       "高階 S95F 系列",
       "手機投影：AirPlay / SmartThings/Tap View"
     ],
-    "description": "Samsung QA65S95FAXXZW 是 S95F 系列的 65 吋 4K OLED 智慧顯示器，具抗反光面板，適合在採光充足的客廳觀看。",
+    "description": "想把大螢幕掛在走道旁，這台 65 吋 4K OLED 不含底座厚約 1.1 公分。規劃電視牆時，記得另留掛架和線材轉彎的空間。",
+    "descriptionSources": ["https://www.samsung.com/tw/tvs/oled-tv/s95f-65-inch-oled-4k-smart-tv-qa65s95faxxzw/", "https://www.myfone.com.tw/mfo/buy/prod/P0000203708767"],
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1295,7 +1307,8 @@
       "量子點背光",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "TCL 65C8L 採用 65 吋 4K Mini LED 面板與 Google TV。含底座深度為 36.8 cm，選購前應核對電視櫃的可用深度。",
+    "description": "一家人輪流選片時，可以用語音在 Google TV 找節目。這台 65 吋 SQD-Mini LED 支援 Dolby Vision IQ，也有 144Hz 更新率。",
+    "descriptionSources": ["https://www.tcl-shop.com.tw/item/214/65%E5%90%8B%20C8L%20%E9%A0%82%E7%B4%9A%20SQD-Mini%20LED%20%E9%87%8F%E5%AD%90%E6%99%BA%E8%83%BD%E9%80%A3%E7%B6%B2%E6%B6%B2%E6%99%B6%E9%A1%AF%E7%A4%BA%E5%99%A8/?W=Shop"],
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1396,7 +1409,8 @@
       "中階價格帶",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "TCL 65A400M 是 65 吋 4K Google TV。含底座的機身寬 144.6 cm、深 29.5 cm，規劃擺放時須另留線材空間。",
+    "description": "希望壁掛電視從側面看起來也俐落，這台 65 吋 QD-Mini LED 採平背設計，機身厚約 4 公分，搭配 180 區控光呈現電影明暗層次。",
+    "descriptionSources": ["https://www.tcl-shop.com.tw/item/236/65%E5%90%8BA400M%E9%AB%98%E9%9A%8EQD-Mini%20LED%E9%87%8F%E5%AD%90%E6%99%BA%E8%83%BD%E9%80%A3%E7%B6%B2%E6%B6%B2%E6%99%B6%E9%A1%AF%E7%A4%BA%E5%99%A8/"],
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1497,7 +1511,8 @@
       "智慧聯網",
       "手機投影：AirPlay / Chromecast / Miracast"
     ],
-    "description": "Xiaomi S Pro Mini 65 2026 是電視類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "家人分別用 iPhone 和 Android 手機，這台 65 吋 4K Mini LED 支援 AirPlay、Chromecast 和 Miracast，分享旅遊影片不用輪流接線。",
+    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-smart-display-s-pro-mini-led-65-2026/specs/", "https://24h.pchome.com.tw/prod/DPADBU-A900JMIS1"],
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1604,7 +1619,8 @@
       "AI 智慧顯示器",
       "手機投影：AirPlay / SmartThings/Tap View"
     ],
-    "description": "Samsung QA65QN900FXXZW 是電視類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "常用大螢幕欣賞高解析風景照片，這台 65 吋 8K Neo QLED 採 Mini LED 背光。想看出細節差異，適合搭配高解析原圖或原生 8K 片源。",
+    "descriptionSources": ["https://www.samsung.com/tw/tvs/qled-tv/qn900f-65-inch-neo-qled-8k-mini-led-smart-tv-qa65qn900fxxzw/", "https://24h.pchome.com.tw/prod/DPADEW-A900IUOHY"],
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1709,7 +1725,8 @@
       "內建重低音",
       "手機投影：AirPlay / Chromecast / Miracast"
     ],
-    "description": "BenQ J65-770 是 65 吋 Mini LED 顯示器，支援 4K 144Hz，適合比較遊戲刷新率、內建重低音與到府安裝條件。",
+    "description": "玩賽車遊戲想聽見引擎的低鳴，又不想在地上多擺音箱，這台 65 吋 Mini LED 已內建重低音，接相容電腦最高支援 4K 144Hz。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/tv/miniled/j65-770/spec.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11967006"],
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -1815,7 +1832,8 @@
       "Google TV",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "AOC 65U8040 補進本分類比較池，重點是65 吋、4K、QLED，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "想在客廳直接開串流平台看電影，這台 65 吋 4K 量子點電視內建 Google TV，適合家人各自安裝常看的影音 App，省下外接播放器的空間。",
+    "descriptionSources": ["https://mmd-aoc2.oss-cn-hongkong.aliyuncs.com/Products/TV/50U8040/U8040_manual.pdf#page=1", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0713264741891"],
     "pros": [
       "價格很有競爭力",
       "QLED 與 Google TV 規格完整"
@@ -1916,7 +1934,8 @@
       "Google TV",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "Toshiba 65M450NT 補進本分類比較池，重點是65 吋、4K、QLED，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "想把客廳舊電視換成 65 吋 4K 量子點機種，這款 REGZA 可用 Google TV 追劇。含底座深 31.8 公分，沿用舊櫃前可以先量檯面。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPADO5-A900IE3Y5", "https://tw.buy.yahoo.com/gdsale/%E5%90%AB%E6%A8%99%E6%BA%96%E5%AE%89%E8%A3%9D-TOSHIBA%E6%9D%B1%E8%8A%9D65%E5%90%8B4K-QLED%E9%80%A3%E7%B6%B2%E6%99%BA%E6%85%A7%E9%A1%AF%E7%A4%BA%E5%99%A865M450NT-11586028.html"],
     "pros": [
       "REGZA 品牌調校有口碑",
       "支援壁掛，安裝服務需另洽"
@@ -2021,7 +2040,8 @@
       "120 Hz DLG，未確認原生面板更新率",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "CHiQ CQ-65QX250 是 65 吋 4K QLED Google TV。通路標示的 120 Hz 使用 DLG 技術，原生面板更新率及各解析度下的輸入限制請另確認。",
+    "description": "平常看 4K 串流，偶爾打電動，這台 65 吋 QLED 有 Google TV 和 DLG 遊戲模式。標示的 120Hz 指的是開啟倍頻後的更新率。",
+    "descriptionSources": ["https://www.heran.com.tw/product/cq-65qx250/", "https://24h.pchome.com.tw/prod/DPADTO-A900JNMOP"],
     "pros": [
       "支援 120 Hz DLG 動態顯示",
       "適合預算型客廳"
@@ -2128,7 +2148,8 @@
       "Google TV",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "TECO TL65QU1TRE 補進本分類比較池，重點是65 吋、4K、QLED，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "電視櫃上方有層板的家庭，可以先核對這台 65 吋東元含底座約 89.5 公分的高度。內建 Google TV，打開就能選常看的 4K 串流節目。",
+    "descriptionSources": ["https://www.tecohome.com.tw/tw/Products/Items/925", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11481685"],
     "pros": [
       "台灣品牌、維修點較安心",
       "價格與規格平衡"
@@ -2240,7 +2261,8 @@
       "量子點",
       "手機投影：AirPlay / Chromecast"
     ],
-    "description": "SAMPO QM-65SF620 補進本分類比較池，重點是65 吋、QLED、Google TV，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "看球賽時想讓長傳和快速移動的鏡頭更連貫，這台 65 吋量子點電視可開啟 MEMC 動態補償。家人也能用 Chromecast 投放影片。",
+    "descriptionSources": ["https://www.sampo.com.tw/pdetail.aspx?pd=1735"],
     "pros": [
       "台灣通路與售後友善",
       "價格常有組合優惠"
@@ -2345,7 +2367,8 @@
       "手機投影：通路頁未標示",
       "Costco 評價 4.8 / 50 則"
     ],
-    "description": "Costco 75 吋大尺寸 QLED 高評價候選，適合想用較低預算取得大畫面、144Hz 與全陣列背光的人。",
+    "description": "朋友聚在客廳看比賽，75 吋 4K QLED 搭配全陣列背光，後排也有大畫面可看。機身寬約 167 公分，先核對電視牆兩側的空間。",
+    "descriptionSources": ["https://www.costco.com.tw/medias/sys_master/images/h15/haa/350740867579934.pdf", "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/Toshiba-Regza-75-inch-Full-Array-4K-QLED-144Hz-Smart-Monitor-75Z670NT/p/152535"],
     "pros": [
       "Costco 評價與評論數都漂亮",
       "75 吋大尺寸價格有競爭力"
@@ -2445,7 +2468,8 @@
       "Dolby Atmos",
       "手機投影：通路頁未標示"
     ],
-    "description": "65 吋 4K QD-Mini LED 顯示器，搭載 Google TV，適合集中使用串流服務的客廳。",
+    "description": "想用 Google TV 看支援杜比全景聲的動作片，這台 65 吋 QD-Mini LED 可搭配相容音響，接電腦玩遊戲時也支援 144Hz。",
+    "descriptionSources": ["https://www.tcl-shop.com.tw/item/160/65%E5%90%8B"],
     "pros": [
       "QD-Mini LED 背光",
       "支援 144Hz 更新率與 Dolby Atmos"
@@ -2555,7 +2579,8 @@
       "Dolby Vision / Dolby Atmos",
       "手機投影：通路頁未標示"
     ],
-    "description": "75 吋 4K QLED 電視，支援 144Hz、Dolby Vision 和 Dolby Atmos。",
+    "description": "想在大客廳看杜比視界電影，也會接電腦玩遊戲，這台 75 吋 QLED 支援 4K 144Hz。採用 VIDAA 系統，可先確認常看的串流平台。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/Hisense-75-inch-4K-144Hz-HSR240-Full-Array-QLED-with-Dolby-VisionDolby-Atmos-VIDDA-Smart-Monitor-75Q7N/p/151005", "https://24h.pchome.com.tw/prod/DPAD98-A900JV2AT"],
     "pros": [
       "75 吋大畫面",
       "支援原生 144Hz 更新率"
@@ -2655,7 +2680,8 @@
       "抗反光真星黑面板 / Micro RGB AI Engine Pro",
       "4 組 HDMI / 手機投影：支援 AirPlay、Google Cast 與鏡像分享"
     ],
-    "description": "Samsung 2026 旗艦 Micro RGB，以獨立微型紅綠藍背光、廣色域與 165Hz 補上現有清單沒有的顯示技術。",
+    "description": "白天看自然紀錄片，這台 65 吋 Micro RGB 以三色背光呈現大範圍色彩，抗反光面板能減少窗戶倒影，也能用 Google Cast 分享影片。",
+    "descriptionSources": ["https://www.samsung.com/tw/tvs/micro-rgb/r95h-65-inch-4k-smart-tv-mra65r95haxxzw/", "https://www.myfone.com.tw/mfo/buy/prod/P0000203768555"],
     "pros": [
       "Micro RGB 與 100% BT.2020 提供更精細的色彩控制",
       "抗反光面板、165Hz VRR 與四組 HDMI 兼顧明亮客廳及遊戲",
@@ -2765,7 +2791,8 @@
       "PChome 評價 5.0 / 4 則（2026-07-26 查核）",
       "不含視訊盒"
     ],
-    "description": "AOC 是成熟的顯示器品牌；PChome exact-model 評分 5.0／4，另有 Mobile01 屋主回報長輩喜歡 70 吋畫面與價格，但樣本仍不算多。",
+    "description": "想用手機把影片投到 70 吋 4K 量子點大螢幕，這台 Google TV 已內建 Chromecast。若還要接天線看無線台，需另備視訊盒。",
+    "descriptionSources": ["https://mmd-aoc2.oss-cn-hongkong.aliyuncs.com/Products/TV/50U8040/U8040_manual.pdf#page=1"],
     "pros": [
       "同批 70 吋 QLED 中價格最低",
       "Google TV 與 Chromecast 串流方便",
@@ -2871,7 +2898,8 @@
       "PChome 評價 4.2 / 9 則（2026-07-26 查核）",
       "不含調諧器"
     ],
-    "description": "JVC 品牌在台灣此款由瑞旭製造、經銷與售服並取得商標授權；PChome 4.2／9，AirPlay 2 與 webOS 操作是主要優勢。",
+    "description": "家裡用 iPhone 和 Apple 家庭控制設備，這台 70 吋 4K 電視支援 AirPlay 2 和 HomeKit。webOS 遙控器還能一鍵開啟 Netflix。",
+    "descriptionSources": ["https://jvc.tv/pro/pro_70TG2.html"],
     "pros": [
       "本批評價樣本最多，4.2／9 仍屬正向",
       "AirPlay 2、HomeKit 與常見串流 App 支援完整",
@@ -2977,7 +3005,8 @@
       "手機投影：通路頁未標示",
       "Yahoo 現售 exact-model 評價 5.0 / 1 則（小樣本）"
     ],
-    "description": "Philips 是成熟影音品牌，70PQT8169/96 提供 QLED、Dolby Vision／Atmos 與三年保固；目前 exact-model 5 星評價僅 1 則，參考力有限。",
+    "description": "全家各有慣用的串流服務，這台 70 吋 4K QLED 內建 Google TV 和 32GB 儲存空間，適合安裝多個影音 App，輪流選片。",
+    "descriptionSources": ["https://shop.kmb.com.tw/product/philips-display-device-70pqt8169-96/"],
     "pros": [
       "QLED、Dolby Vision 與 Dolby Atmos 規格完整",
       "32GB 儲存空間較適合安裝串流 App",
@@ -3083,7 +3112,8 @@
       "手機投影：通路頁未標示",
       "Yahoo 已停售 exact-model 頁仍可重現 5.0 / 1 則；現售 PChome 無公開評價"
     ],
-    "description": "70PQT8159 與 8169 的公開規格很接近，同樣是 Philips QLED Google TV；Yahoo 已停售 exact-model 頁仍可重現 5.0／1，現售 PChome 無公開評價，主要作同價位通路備選。",
+    "description": "想在沙發上看 4K 電影，這台 70 吋 QLED 支援杜比視界與全景聲，面板為 60Hz。機身寬約 157 公分，方便核對電視牆尺寸。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Philips-%E9%A3%9B%E5%88%A9%E6%B5%A6-70%E5%9E%8B4K-QLED-Google-TV-%E6%99%BA%E6%85%A7%E9%A1%AF%E7%A4%BA%E5%99%A8-70PQT8159-11489866.html"],
     "pros": [
       "QLED、Google TV 與雙 Dolby 規格齊全",
       "32GB 儲存空間與三年保固",
@@ -3188,7 +3218,8 @@
       "手機投影：Chromecast / iOS 智慧傳屏",
       "Yahoo 原刊登已停售，僅留 1 則同型號評價，樣本有限"
     ],
-    "description": "SAMPO EM-70RF130 搭載 Google TV 5.0，支援 Dolby Vision 與 Dolby Atmos。原 Yahoo 刊登已停售，單一評價的參考性有限。",
+    "description": "週末看運動轉播可開啟 MEMC 動態補償，接相容主機又能自動切換低延遲模式。這台 70 吋 Google TV 也內建 30W 喇叭。",
+    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/667166", "https://www.yk01.com.tw/products/em-70rf130"],
     "pros": [
       "台灣品牌與三年保固",
       "Dolby Vision／Atmos、MEMC 與 ALLM 規格實用",
@@ -3294,7 +3325,8 @@
       "60W / 4.2 聲道",
       "手機投影：Apple AirPlay / Google Cast"
     ],
-    "description": "LG 2026 G6 是零間隙藝廊系列旗艦 OLED，以高亮度、抗反光與 α11 第三代 Dual AI 處理器，同時強化明亮客廳、電影與高更新率遊戲體驗。",
+    "description": "想把 65 吋 OLED 像畫一樣貼牆掛，G6 採零間隙壁掛設計。內建 60W、4.2 聲道喇叭，適合打算把電視櫃留給其他設備的客廳。",
+    "descriptionSources": ["https://www.lg.com/tw/tv-soundbars/oled-evo/oled65g6pta/", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12139356"],
     "pros": [
       "旗艦 OLED 黑位、高亮度與抗反光兼顧",
       "最高 165Hz VRR，適合高階 PC 與主機遊戲",
@@ -3401,7 +3433,8 @@
       "Wallpaper 零間隙壁掛設計 / 真無線 4K 影音盒",
       "手機投影：Apple AirPlay / Google Cast"
     ],
-    "description": "LG W6 將 83 吋 OLED evo、近 1 公分極薄壁畫機身與真無線 4K 影音盒整合，補足清單中面向大型客廳與高階壁掛施工的 2026 Wallpaper TV。",
+    "description": "電視牆不想露出一排 HDMI 線，可以把遊戲機和播放器接到無線影音盒。這台 83 吋 OLED 以貼牆方式安裝，螢幕端仍需供電。",
+    "descriptionSources": ["https://www.lg.com/tw/tv-soundbars/oled-evo/oled83w6pta/", "https://www.myfone.com.tw/mfo/buy/prod/P0000203766879"],
     "pros": [
       "近 1 公分機身搭配零間隙壁掛，視覺整合度高",
       "最高 165Hz VRR 與旗艦 OLED 畫質兼顧電影及遊戲",
@@ -3518,7 +3551,8 @@
       "重量：不含底座 21.3 kg；含底座 26.8 kg",
       "額定消耗功率：315W"
     ],
-    "description": "補上 SHARP 在台灣現售的 65 吋 Mini LED 代表款，兼具 144Hz、高階分區背光與 Google TV，讓同尺寸比較不只集中在韓系與中國品牌。",
+    "description": "看電影的客廳白天和晚上光線差很多，這台 65 吋 Mini LED 支援 Dolby Vision IQ。原生 144Hz 也適合接電腦玩高速遊戲。",
+    "descriptionSources": ["https://tw.sharp/products/4t-c65hu8500x"],
     "pros": [
       "Xtreme Mini LED、量子點廣色域與 144Hz 規格完整",
       "Google Cast 與 Miracast 都有官方明示，手機投影選擇完整",
@@ -3629,7 +3663,8 @@
       "VESA：400 x 300 mm；寬／窄兩種桌架間距可調",
       "電源：AC 100–240V／50–60Hz"
     ],
-    "description": "Samsung 2026 年在台 Neo QLED Mini LED 中階 65 吋款，以四組 4K 144Hz HDMI、Wi-Fi 6E 與雙手機投影協定補上 OLED 與更高價旗艦之外的遊戲／客廳平衡選項。",
+    "description": "電視櫃較窄，又想擺 65 吋 Mini LED，這台有兩種腳座間距可選。四組 HDMI 都支援最高 4K 144Hz，電腦和主機接哪一組都方便。",
+    "descriptionSources": ["https://www.samsung.com/tw/tvs/qled-tv/qn80h-65-inch-neo-qled-4k-mini-led-smart-tv-qa65qn80haxxzw/", "https://24h.pchome.com.tw/prod/DPADEW-A900K2UMH"],
     "pros": [
       "四組 HDMI 全數支援 4K 144Hz，多主機與電競 PC 接線彈性高",
       "Apple AirPlay、Google Cast、Wi-Fi 6E 與 eARC 連線規格完整",
@@ -3721,7 +3756,8 @@
       "重量：不含底座 約 22.9 kg；含底座 約 24.2 kg",
       "電源：AC 110V／60Hz；待機耗電 0.5W"
     ],
-    "description": "Sony BRAVIA 8 II 以 QD-OLED、XR 影像處理、Dolby Vision 與螢幕發聲補上台灣 65 吋高階 OLED 比較；Sony Store 已有 exact-model 官方現貨購買頁與 24 個月保固。",
+    "description": "同時接聲霸和遊戲機時，這台 65 吋 QD-OLED 可把 HDMI 3 留給 eARC 聲霸，主機接 HDMI 4，仍能使用 4K 120Hz 和 VRR。",
+    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/televisions-projectors-monitors/y-65xr80m2/specifications", "https://store.sony.com.tw/product/Y-65XR80M2"],
     "pros": [
       "QD-OLED、XR 原色顯示 Max 與 XR 對比增強 25 兼顧黑位、色彩體積與電影調校",
       "Dolby Vision、Apple AirPlay、Chromecast built-in 與 Wi-Fi 6E 規格完整",
@@ -3822,7 +3858,8 @@
       "重量：不含底座 26.6 kg；含底座 30.7 kg",
       "電源：AC 110V／60Hz；待機耗電 0.5W；VESA 300 x 300 mm"
     ],
-    "description": "Sony 2026 年 BRAVIA 7 II 以 True RGB LED、精密區域控光與 XR 影像處理補上 Mini LED／OLED 之外的高階 65 吋比較；既有 BRAVIA 7 舊款仍保留。",
+    "description": "常遇到背景配樂蓋過台詞，這台 65 吋 BRAVIA 7 II 可用 Voice Zoom 3 調整人聲。看電影時也能用 RGB 分區背光呈現夜景明暗。",
+    "descriptionSources": ["https://store.sony.com.tw/product/spec/8a818bc39ea52e9f019ea5fcfbe803be", "https://store.sony.com.tw/product/Y-65XR70M2"],
     "pros": [
       "True RGB LED、RGB Backlight Master Drive Pro 與 XR 對比增強 20 形成新世代實質差異",
       "Dolby Vision、Apple AirPlay、Chromecast built-in、Wi-Fi 6E 與 4K120 規格完整",
@@ -3926,7 +3963,8 @@
       "One UI Tizen；SmartThings／Matter、多重視窗最多 2 視窗",
       "VESA 300 x 200 mm；電源 AC 100–240V／50–60Hz"
     ],
-    "description": "Samsung 2026 年 S90H 以最高 165Hz OLED、抗反光真星黑面板與第三代 NQ4 AI 處理器接續 S90F；舊款 S90F 仍保留比較。",
+    "description": "客廳同時接兩台電競電腦，這台 65 吋抗反光 OLED 的四組 HDMI 都支援最高 4K 165Hz，也能搭配相容的 AMD 或 NVIDIA 顯示卡同步畫面。",
+    "descriptionSources": ["https://www.samsung.com/tw/tvs/oled-tv/s90h-65-inch-4k-smart-tv-qa65s90haexzw/", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12124522"],
     "pros": [
       "OLED 黑位、最高 165Hz VRR 與四組高頻寬 HDMI 適合電影與遊戲",
       "AirPlay、Google Cast、SmartThings／Matter 與 Wi-Fi 6E 連線完整",
@@ -4028,7 +4066,8 @@
       "此機種不含數位／類比調諧器",
       "電源：AC 100–240V／50–60Hz；最大 240W、待機低於 0.5W"
     ],
-    "description": "Hisense U7Q 以 560 區 MiniLED、原生 165Hz、Dolby Vision 與 2.1.2 聲道接續既有 U7N；舊款 U7N 仍保留比較。",
+    "description": "想用 65 吋 Mini LED 玩遊戲又不想外接重低音，這台有 560 區控光、165Hz 遊戲模式和內建低音單體。收看無線台需另接視訊盒。",
+    "descriptionSources": ["https://www.hisense.com.tw/wp-content/uploads/2025/08/65-75-U7Q-qGuide.pdf", "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/Hisense-65-inch-4K-Mini-LED-QLED-Voice-Control-AI-Smart-Monitor-SolarCell-Remote-65U7Q/p/155012"],
     "pros": [
       "560 區 MiniLED、原生 165Hz 與 FreeSync Premium 兼顧 HDR 與遊戲",
       "Dolby Vision、AirPlay 2 與內建 2.1.2 聲道規格完整",
@@ -4131,7 +4170,8 @@
       "重量：不含底座 21.8 kg；含底座 22.7 kg",
       "腳座佔地：寬128.39 x 深35.2 cm；搬運與安裝建議兩人操作"
     ],
-    "description": "以4K高更新率、Google TV與內建天空聲道整合客廳遊戲及影音需求。四個HDMI中只有1、2支援4K120／144Hz，外接eARC音響會占用其中一個高更新率埠，安排主機與電腦前先規劃。",
+    "description": "把電腦和聲霸接到這台 65 吋 Mini LED，建議電腦用 HDMI 1 跑 4K 144Hz，聲霸用 HDMI 2 的 eARC，其餘兩組可留給 60Hz 設備。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/tv/miniled/s65-960/spec.html", "https://24h.pchome.com.tw/prod/DPAD0O-A900JIZTK"],
     "pros": [
       "4K144Hz、VRR與ALLM，適合PS5與PC遊戲",
       "65W 2.1.2內建音響及Google TV串流整合",
@@ -4235,7 +4275,8 @@
       "重量：不含底座 22.8 kg；含底座 26.6 kg",
       "安裝：底座寬44 x 深28.5 cm；VESA 300 x 200mm；底座高度依選定配置確認"
     ],
-    "description": "LG Mini RGB evo 86 系列採用 Tandem LED、α8 第三代處理器和原生 120Hz 面板，適合明亮客廳與遊戲。支援 AirPlay 和 Google Cast，安裝前請核對兩段底座高度及外接音響空間。",
+    "description": "電視櫃中央的檯面空間有限，這台 65 吋 Mini RGB 的底座寬 44、深 28.5 公分。可用 AirPlay 或 Google Cast 把手機照片放大給全家看。",
+    "descriptionSources": ["https://www.lg.com/tw/tv-soundbars/mini-rgb-evo/65mrgb86bta/", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12191684"],
     "pros": [
       "支援AirPlay和Google Cast，手機投影選擇完整",
       "原生120Hz、VRR144Hz及Dolby Vision，兼顧遊戲與影音",
@@ -4333,7 +4374,8 @@
       "安裝：標準VESA 600 x 400mm；另有官方隨附貼牆掛架1200mm孔距，須依牆體與施工條件核對",
       "隨附：遙控器、電池、電源線、底座、底座螺絲、操作手冊及保修卡"
     ],
-    "description": "TCL X11L以75吋11520區SQD-Mini LED、144Hz與AirPlay 2／Google Cast提供高階明亮客廳及遊戲用途。台灣PChome官方旗艦館提供新品與桌上基本安裝，購前須核對165.8cm機寬、含底座38cm深度、40.5kg整機重量與搬運施工條件。",
+    "description": "喜歡看夜空煙火或太空電影，75 吋 X11L 以 11,520 區背光分別控制明暗。內建 Google TV，還可用語音搜尋想看的影片。",
+    "descriptionSources": ["https://www.tcl-shop.com.tw/item/209/75%E5%90%8B%20X11L%20%E9%A0%82%E7%B4%9A%20SQD-Mini%20LED%20%E9%87%8F%E5%AD%90%E6%99%BA%E8%83%BD%E9%80%A3%E7%B6%B2%E6%B6%B2%E6%99%B6%E9%A1%AF%E7%A4%BA%E5%99%A8/?W=Search", "https://24h.pchome.com.tw/prod/DPADT3-A900K7NOX"],
     "pros": [
       "75吋11520區背光與原生144Hz，提供高階大畫面選項",
       "AirPlay 2、Google Cast與Miracast投影選擇完整",
@@ -4439,7 +4481,8 @@
     "供電：100–240V／50/60Hz、2A、200W",
     "保固：台灣原廠全機3年；未含人為、特殊搬運與耗材"
   ],
-  "description": "A400藝術系列的Pro功能版本，保留既有A400M並列比較；木紋外觀為裝飾表面，並非實木框。",
+  "description": "想在採光好的客廳把電視當畫框，這款 65 吋藝術電視用霧面面板減少反光。接遊戲設備時也可使用 144Hz 和可變更新率。",
+  "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-Premium-QD-Mini-LED-NXTVISION-Smart-Monitor-without-Tuner-Box-65A400-Pro/p/161721", "https://24h.pchome.com.tw/prod/DPADT3-A900K7NI4"],
   "pros": [
     "藝術畫框及霧面螢幕",
     "144Hz、QD-Mini LED與台灣三年保固"
@@ -4537,7 +4580,8 @@
     "供電：AC100–240V／50/60Hz、200W",
     "保固：台灣原廠全機3年；未含人為、特殊搬運與耗材"
   ],
-  "description": "台灣M450R新線的65吋SKU為65M450RP，採QLED與VIDAA，與原M450NT的Google TV有平台取捨，保留舊機型比較。",
+  "description": "主要拿電視追劇、偶爾用手機投影，這台 65 吋 VIDAA 電視支援 AirPlay 2 和 Miracast。4K 畫面為 60Hz，切到 1080p 才能用 HSR 120。",
+  "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TOSHIBA-65-inch-4K-QLED-VIDAA-Smart-Monitor-65M450RP/p/162412"],
   "pros": [
     "台灣新M450R系列完整SKU可核對",
     "100%DCI-P3官方規格及多種HDR",
@@ -4631,7 +4675,8 @@
     "供電：AC100–240V／50/60Hz、300W",
     "保固：台灣原廠全機3年；未含人為、特殊搬運與耗材"
   ],
-  "description": "台灣2026新Z770S系列的75吋Mini LED階級，提供165Hz及抗反光面板；不是官方明示75Z670NT停產的一對一取代。",
+  "description": "在有落地窗的客廳玩賽車，75 吋抗反光 Mini LED 搭配最高 165Hz 可變更新率，可配合電腦幀率變化，減少快速轉彎時畫面撕裂。",
+  "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TOSHIBA-75-inch-4K-165Hz-QD-Mini-LED-VIDAA-Smart-Monitor-75Z770ST/p/162406", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12284663"],
   "pros": [
     "165Hz與Mini LED控光適合大客廳影音/遊戲",
     "60W含內建低音單體",
@@ -4725,7 +4770,8 @@
     "供電：AC100–240V／50/60Hz、300W",
     "保固：台灣原廠全機3年；未含人為、特殊搬運與耗材"
   ],
-  "description": "台灣ZXS新線的75吋正式SKU為75ZXSP，採RGB Mini LED與雙晶片音畫處理；與日規ZX3S和海外無P型號分開。",
+  "description": "想在家看大場面電影，又希望省下外接音響的空間，這台 75 吋 RGB Mini LED 已內建 90W、4.1.2 聲道喇叭，支援杜比全景聲。",
+  "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TOSHIBA-75-inch-4K-180Hz-RGB-Mini-LED-VIDAA-Smart-Monitor-75ZXSP/p/162404"],
   "pros": [
     "RGB Mini LED、180Hz與廣色域旗艦定位",
     "90W多聲道內建音響",
@@ -4818,7 +4864,8 @@
     "供電：AC100–240V／50/60Hz、220W",
     "保固：台灣原廠全機3年；未含人為、特殊搬運與耗材"
   ],
-  "description": "台灣M450R新線的75吋SKU為75M450RP，QLED搭配VIDAA及30W音響，保留原75Z670NT等不同刷新率/面板階級比較。",
+  "description": "一家人從沙發兩側一起看電影，這台 75 吋 4K QLED 有 30W 喇叭，支援杜比視界。也可透過 eARC 把音效送到相容聲霸。",
+  "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TOSHIBA-75-inch-4K-QLED-VIDAA-Smart-Monitor-75M450RP/p/162408"],
   "pros": [
     "台灣75吋完整SKU及額定供電可核",
     "97%DCI-P3官方規格、多規HDR與AirPlay2",
@@ -4909,7 +4956,8 @@
     "尺寸：不含底座 約 寬 144.7 x 深 7.0 x 高 84.1 cm；含底座 約 寬 144.7 x 深 29.0 x 高 90.4 cm",
     "重量：不含底座 約 20.8 kg；含底座 約 21.2 kg"
   ],
-  "description": "BRAVIA 3 II 將原生 120 Hz、XR 影像處理與 4 組 HDMI 2.1 帶到 Sony 65 型直下式 LED，比較以遊戲及串流為主的客廳用途。",
+  "description": "想找能接遊戲機的 65 吋 Google TV，這台 BRAVIA 3 II 有原生 120Hz 和自動低延遲模式。兩腳外寬約 125.5 公分，方便核對櫃面。",
+  "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/televisions-projectors-monitors/y-65xr30m2/specifications", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12159447"],
   "pros": [
     "原生 120 Hz 和 HDMI 2.1 便於連接多部遊戲主機",
     "Google TV、Google Cast 和 Apple AirPlay 2 可搭配不同手機",
@@ -5016,7 +5064,8 @@
     "電力：100–240V／50–60Hz，350W；待機≤0.5W",
     "台灣公司貨／3年保固；不含視訊盒"
   ],
-  "description": "C7L以SQD-Mini LED、1,152區控光與原生144Hz補充台灣現售65吋新世代選項；搭配Google TV與B&O音效，保留現售C8K及C8L供不同預算比較。",
+  "description": "看電影和打電動都用同一台電視，65 吋 C7L 有 1,152 區背光和原生 144Hz 面板。標示的 288Hz 要搭配相容訊源開啟遊戲加速模式。",
+  "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-C7L-Premium-SQD-Mini-LED-Smart-Monitor-without-Tuner-Box-65C7L/p/161712", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12253076"],
   "pros": [
     "具台灣exact型號、官方電力與三年保固，可查到可信新品供貨",
     "1,152區控光、4K 144Hz與遊戲功能適合HDR和主機用途",

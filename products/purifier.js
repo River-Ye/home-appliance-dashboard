@@ -32,7 +32,8 @@
       "雙禦濾網",
       "小中坪數"
     ],
-    "description": "價格、濾網取得與品牌口碑平衡，是小家庭最不容易買錯的清淨機。",
+    "description": "約 5 到 10 坪的臥室或書房，除了灰塵也在意生活中的異味，可以選這款雙禦濾網清淨機。HEPA 負責攔截微粒，活性碳則用來吸附氣味。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAU3E-A900AU9PA"],
     "pros": [
       "耗材好找",
       "價格合理"
@@ -132,7 +133,8 @@
       "HEPASilent",
       "低噪"
     ],
-    "description": "Blueair 強項是大風量與低噪，適合客廳或開放式空間。",
+    "description": "想在客廳放一台能連 Wi-Fi 的清淨機，這款適用約 14 到 29 坪。HEPASilent 技術搭配微粒和活性碳複合濾網，兼顧灰塵與異味。",
+    "descriptionSources": ["https://www.elifemall.com.tw/product/2153950"],
     "pros": [
       "大坪數效率好",
       "運轉安靜"
@@ -234,7 +236,8 @@
       "無葉片",
       "App 控制"
     ],
-    "description": "清淨與風扇二合一，空間有限時比多擺一台風扇更清爽。",
+    "description": "夏天想邊吹風邊過濾空氣，這台無葉片涼風清淨機能偵測空氣品質，也可用手機 App 操作，適合不想在沙發旁分別放塔扇和清淨機的人。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Dyson-%E6%88%B4%E6%A3%AE-Purifier-Cool-%E4%BA%8C%E5%90%88%E4%B8%80%E6%B6%BC%E9%A2%A8%E6%99%BA%E8%83%BD%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9FTP11-%E7%99%BD%E8%89%B2-12000846.html"],
     "pros": [
       "一機兩用",
       "外型與易清潔佳"
@@ -341,7 +344,8 @@
       "原通路能源標籤：AC2936/86，CADR 360 m³/h",
       "原通路能源標籤：AC2936/86，CADR 360 m³/h"
     ],
-    "description": "常見品牌、價位合理、坪數覆蓋實用，適合中型房間。",
+    "description": "客廳中央有空位，這台可從四周 360 度進風，能直接查看空氣品質變化。適用約 17 坪，潔淨空氣輸出率每小時 360 立方公尺。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAC2O-A900GH5RL"],
     "pros": [
       "價格與覆蓋坪數平衡",
       "操作直覺"
@@ -445,7 +449,8 @@
       "美型設計",
       "高階濾網"
     ],
-    "description": "外型與大坪數兼顧，適合放在客廳而不想破壞裝潢。",
+    "description": "開放式客餐廳不方便靠牆放清淨機，這款 Noble 4D 能從四面吸入空氣，適合放在家具之間、四周留有空間的位置，建議使用面積約 15 到 25 坪。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12038391"],
     "pros": [
       "外型高級",
       "大坪數與偵測能力強"
@@ -543,7 +548,8 @@
       "智慧清淨",
       "大坪數"
     ],
-    "description": "Blueair ClassicPro CP9i 是空氣清淨機類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "開放式客廳想找大坪數清淨機，這款標示最大適用 41 坪。能自動調整風量，也能自己選 3 段風速，購買替換濾網可找 6900i 三入組。",
+    "descriptionSources": ["https://www.elifemall.com.tw/product/2154975"],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -647,7 +653,8 @@
       "大坪數",
       "極夜藍"
     ],
-    "description": "Blueair Blue Signature SP4i 是空氣清淨機類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "喜歡深色家電，這款極夜藍清淨機能監測 PM1、PM2.5 和 PM10。白天可用自動模式，晚上切換夜間模式，到了該換濾網的時候也會提醒。",
+    "descriptionSources": ["https://www.elifemall.com.tw/product/2160232"],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -752,7 +759,8 @@
       "輕巧",
       "除異味"
     ],
-    "description": "Blueair BlueMax 3250i 是空氣清淨機類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "在臥室想一眼看出空氣品質，這台用 5 種顏色顯示 PM2.5 感測結果。可選自動或 3 段手動風速，換濾網時可找 Blue 3250 PAC。",
+    "descriptionSources": ["https://www.elifemall.com.tw/product/2153948"],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -856,7 +864,8 @@
       "HEPASilent 技術",
       "微粒與活性碳複合濾網"
     ],
-    "description": "BlueMax 3350i 可連接 Wi-Fi，採微粒與活性碳複合濾網。全國電子列最大適用 18 坪，實際效果還需考慮空間隔間及換氣。",
+    "description": "想替約 18 坪以內的客廳找能連 Wi-Fi 的清淨機，這款搭配 HEPASilent 和微粒活性碳複合濾網，能同時處理空氣中的細小灰塵和異味。",
+    "descriptionSources": ["https://www.elifemall.com.tw/product/2153949"],
     "pros": [
       "可連網操作",
       "複合濾網同時處理微粒與異味"
@@ -955,7 +964,8 @@
       "智慧控制",
       "空氣清淨"
     ],
-    "description": "Blueair ComfortPure T20i 是空氣清淨機類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "換季不想在客廳輪流搬電風扇和暖氣機，可以用這台三合一清淨機。夏天送涼風，冬天吹暖風，平時能過濾空氣，適用約 15 到 19 坪。",
+    "descriptionSources": ["https://www.elifemall.com.tw/product/2157665"],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -1059,7 +1069,8 @@
       "中大坪數",
       "智慧清淨"
     ],
-    "description": "Blueair ClassicPro CP7i 結合粒子過濾與紫藍光抑菌。賣場提供多種適用坪數，選購時要先確認房間大小與所需換氣次數。",
+    "description": "客廳和餐廳打通後想共用一台清淨機，這款標示最大適用 31 坪，風速可手動選 3 段或交給自動模式。更換耗材時可找 6700i 雙入組。",
+    "descriptionSources": ["https://www.elifemall.com.tw/product/2154977"],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -1163,7 +1174,8 @@
       "空氣清淨",
       "Dyson app"
     ],
-    "description": "Dyson HP12 是空氣清淨機類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "剛換家具，想同時留意甲醛和氮氧化物，這台涼暖清淨機有對應的感測功能。夏天吹涼風、冬天開暖風，都能透過 Dyson App 操作。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Dyson-Purifier-Hot-Cool-De-NOx-%E7%94%B2%E9%86%9BNOx-%E5%81%B5%E6%B8%AC%E6%B6%BC%E6%9A%96%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9F-HP1-12000848.html"],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -1262,7 +1274,8 @@
       "智能偵測",
       "白色"
     ],
-    "description": "Dyson HP11 是空氣清淨機類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "書房冬天偏冷、夏天又悶，這款白色清淨機能在涼風和暖風之間切換，同時偵測室內空氣品質，省下另外擺一台暖風機的位置。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Dyson%E6%88%B4%E6%A3%AE-Purifier-Hot-Cool-%E4%B8%89%E5%90%88%E4%B8%80%E6%B6%BC%E6%9A%96%E6%99%BA%E8%83%BD%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9F-HP11-%E7%99%BD%E8%89%B2-%E8%B4%88%E7%BE%8E%E9%AB%AE-11937837.html"],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -1366,7 +1379,8 @@
       "塔扇型",
       "白金色"
     ],
-    "description": "Dyson TP12 可偵測甲醛與二氧化氮，兼具塔扇送風功能。這裡比較白金色單機，購買時請確認選色與隨附濾網。",
+    "description": "想知道室內甲醛和氮氧化物的變化，又希望夏天能吹風，這台白金色塔式清淨機能偵測兩者，送風時還可左右擺動達 350 度。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Dyson-%E6%88%B4%E6%A3%AE-Purifier-Cool-%E7%94%B2%E9%86%9BNOx-%E5%81%B5%E6%B8%AC%E6%B6%BC%E9%A2%A8%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9FTP12-%E4%BA%8C%E8%89%B2%E5%8F%AF%E9%81%B8-11903396.html"],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -1464,7 +1478,8 @@
       "小坪數",
       "入門價位"
     ],
-    "description": "Philips MUJI AC0650 是空氣清淨機類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "小臥室想放外型簡單的清淨機，這款迷你奈適用約 7 坪。睡前切換舒眠模式，原廠標示最低運轉聲約 19 分貝，適合在意夜間噪音的人。",
+    "descriptionSources": ["https://www.philips-da.com.tw/products/ac065080", "https://24h.pchome.com.tw/prod/DMAC2O-A900GD1ZV"],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -1568,7 +1583,8 @@
       "無耗材",
       "水洗濾網"
     ],
-    "description": "POIEMA P50 補進本分類比較池，重點是CADR 300、UV 抑菌、無耗材，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "不想定期買拋棄式濾網，這款新氣几的濾網可以水洗後重複使用。家裡有寵物、在意氣味，也能利用這款搭載的 UV 光觸媒除臭。",
+    "descriptionSources": ["https://www.poiema.com.tw/products/ccg"],
     "pros": [
       "無耗材降低長期成本",
       "寵物毛屑情境訴求明確"
@@ -1673,7 +1689,8 @@
       "無耗材",
       "水洗濾網"
     ],
-    "description": "POIEMA P50B 補進本分類比較池，重點是CADR 300、抑菌除臭、無耗材，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "沙發旁的空間只夠放一張小邊桌，這款新氣几 Lite 能兼當茶几和空氣清淨機。濾網可拆下水洗、反覆使用，適合願意自己定期清理的人。",
+    "descriptionSources": ["https://www.poiema.com.tw/products/liteccg"],
     "pros": [
       "比 UV 版便宜",
       "適合重視低耗材成本的人"
@@ -1771,7 +1788,8 @@
       "小中坪數",
       "SHARP"
     ],
-    "description": "SHARP FU-J41T-W 補進本分類比較池，重點是10 坪、空氣清淨、小中坪數，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "約 10 坪的房間裡，這款圓嘟嘟能偵測灰塵和異味，用 HEPA、活性碳分別過濾。晚上切到舒眠模式，風量仍會隨空氣狀況調整。",
+    "descriptionSources": ["https://tw.sharp/products/fu-j41t-w"],
     "pros": [
       "價格與坪數平衡",
       "品牌售後成熟"
@@ -1869,7 +1887,8 @@
       "中大坪數",
       "Philips"
     ],
-    "description": "Philips AC3360/80 補進本分類比較池，重點是寵物抗敏、空氣品質偵測、中大坪數，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "幫貓狗梳完毛，空中常飄著細毛，這款寵物清淨機用渦旋氣流收集浮毛，還配有寵物專用活性碳濾網，幫忙處理貓砂盆附近的氣味。",
+    "descriptionSources": ["https://www.philips.com.tw/c-p/AC3360_80/3000-series-ac3360-80-pet-air-purifier"],
     "pros": [
       "寵物家庭定位明確",
       "Philips 濾材取得較安心"
@@ -1973,7 +1992,8 @@
       "中坪數",
       "LG"
     ],
-    "description": "LG AS601HWG0 補進本分類比較池，重點是PuriCare、空氣清淨、中坪數，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "客廳約 18 坪，想直接在機身操作，也想偶爾用手機遙控，這台大白的控制面板在頂部，支援 LG ThinQ，並採用 HEPA 濾網過濾灰塵。",
+    "descriptionSources": ["https://www.lg.com/tw/air-care/air-purifiers/as601hwg0/"],
     "pros": [
       "外型簡潔、品牌售後佳",
       "適合客廳或主臥"
@@ -2079,7 +2099,8 @@
       "含 HEPA 與活性碳濾網組",
       "Costco 評價 5 / 11 則"
     ],
-    "description": "Costco 評價不錯的空氣清淨機候選，補進高階大坪數比較池。",
+    "description": "狹長客廳裡，清淨機放在一端也想把風送到另一端，這款可調整出風方向，標示送風距離超過 10 公尺。機內使用 HEPA H13 濾網，適用最大約 30 坪。",
+    "descriptionSources": ["https://www.costco.com.tw/Warehouse-Only/Exhibitions/Appliances/Dyson-Air-Purifier-BP02/p/154675"],
     "pros": [
       "品牌與規格辨識度高",
       "含濾網組可降低初期耗材壓力"
@@ -2180,7 +2201,8 @@
       "睡眠模式 24 dB",
       "360° 靜電式＋甲醛濾網／活性碳濾網"
     ],
-    "description": "HJ10 以小體積、強勁循環與低噪音切入中小坪數，台灣官方有 exact-model 限時現貨與清楚售後資訊。",
+    "description": "約 9 到 12 坪的臥室，晚上怕風聲太明顯，可以開啟睡眠模式，原廠標示約 24 分貝。這款 HushJet 透過星形噴嘴送風，也有活性碳濾網。",
+    "descriptionSources": ["https://shop.dyson.tw/fans-and-heaters/purifiers/dyson-hushjet-purifier-compact-black-teal-293084-01"],
     "pros": [
       "體積精巧，9-12 坪空間容易擺放",
       "官方現貨、濾網與到府服務資訊完整",
@@ -2283,7 +2305,8 @@
       "尺寸：寬 23.8 x 深 24 x 高 36.4 cm；重量：2.5 kg",
       "最大耗電 22W；待機 0.50W；一級能效；FY0900 濾網約 12 個月"
     ],
-    "description": "AC0921/84 是 Philips 2026 年台灣小坪數新品，以 2.5kg 小機身、CADR 250、低噪與過敏原過濾定位臥室及工作空間；台灣可信通路已有 exact-model 現貨。",
+    "description": "床邊想放一台小清淨機，這款高約 36 公分、重 2.5 公斤。睡眠模式最低約 18 分貝，打掃後想加強過濾，可以切到 Turbo 強風模式。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAUFV-A900JZR3M"],
     "pros": [
       "PChome exact-model 現貨、公開價格與台灣售後證據完整",
       "18 dB 睡眠模式與小體積適合床邊或工作桌旁",
@@ -2390,7 +2413,8 @@
       "尺寸：寬 28 x 深 30.5 x 高 60 cm；重量 7.2 kg",
       "360° 進氣、空氣品質顯示與多段運轉"
     ],
-    "description": "Panasonic F-P60PH 以窄身圓筒、nanoe X 48兆與 App 連線，補進台灣現售日系中階清淨機。",
+    "description": "約 12 坪的客廳想隨時查看空氣品質，這台有機身顯示和手機連線功能。圓筒複合濾網從四周進氣，擺放時要留意家具別擋住進風口。",
+    "descriptionSources": ["https://pstw.panasonic.com.tw/Shop/product/detail/7ZZSVQV5CEAEXUG4G0P4/F-P60PH"],
     "pros": [
       "28cm 窄身、360° 進氣，空間配置彈性高",
       "CADR 與適用坪數由台灣官方明列",
@@ -2497,7 +2521,8 @@
       "噪音 19／25／34／48 dB；耗電 7／9／13／44W",
       "App 連線、寵物模式；110V / 60Hz"
     ],
-    "description": "Daikin MC655ASCT 以雙重閃流、靜電 HEPA 與 15 坪級風量，補進日系高階清淨機比較。",
+    "description": "養寵物的家庭可用寵物模式，從機身的 Daikin Eye 燈號查看空氣品質。這款約 15 坪用的清淨機搭配雙重閃流與靜電 HEPA 濾網，也能連手機。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAU04-A900JHTHV"],
     "pros": [
       "CASR 6.72 cmm 與 15 坪定位清楚",
       "低速 19dB、四段耗電與噪音資料完整",
@@ -2606,7 +2631,8 @@
       "淨重：約 3.51 kg；額定消耗功率 49W",
       "相容濾網：HRF-R1；前置濾網 HRF-APP1"
     ],
-    "description": "以 Honeywell 經典抗敏系列補上四千元內、小房間 True HEPA 與耗材型號清楚的國際品牌選項。",
+    "description": "約 4 到 8 坪的小書房，這台用活性碳前置濾網搭配 True HEPA 集塵，風速有 4 段。日後補充耗材可分別找 HRF-APP1 和 HRF-R1。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAU00-A77331975"],
     "pros": [
       "4–8 坪定位清楚，100 cfm CADR 適合小臥室",
       "機身僅約 3.51 kg，房間間移動容易",
@@ -2723,7 +2749,8 @@
       "尺寸：寬 25 x 深 25 x 高 55.5 cm；淨重約 5.2 kg；額定功率 40W；睡眠模式約 32 dB(A)",
       "100–240V／50–60Hz（多語含繁中說明書）；Xiaomi 全球規格頁另列 200–240V，購買後應核對台灣公司貨銘牌"
     ],
-    "description": "AC-M25-SC 用高風量、五感測、UVC 與負離子補進六千元內智慧清淨機；但 Xiaomi 區域文件的輸入電壓不一致，台灣購入後須以實機銘牌為準。",
+    "description": "想同時掌握家裡的粉塵和溫濕度，米家清淨機 6 能感測灰塵、PM1、PM2.5、溫度和濕度。機身有彩色螢幕，也能用手機操作。",
+    "descriptionSources": ["https://www.mi.com/global/product/mijia-smart-air-purifier-6/"],
     "pros": [
       "443 m³/h 測試 CADR 與 29–50 m² 有效涵蓋對中型空間有價格競爭力",
       "PM1／PM2.5／粗顆粒加溫濕度感測，能用彩色螢幕與 App 查看狀態",
@@ -2816,7 +2843,8 @@
       "電力：110V／60Hz、消耗功率 46W；官方待機 1.00W、一級能效",
       "耗材：官方建議 FY3129 約 12 個月更換，視環境而定；內容含主機及濾網一片"
     ],
-    "description": "以自動刮浮毛與集毛倉減少前置濾網清理負擔，適用寵物家庭。CADR 360 m³/h，選購時可和 AC3360/80 Lite 比較機身占地、噪音與濾網成本。",
+    "description": "換毛季最怕天天清前置濾網，這款毛小奈會用自動清潔刷把浮毛集中到集毛倉，方便一次清掉。地上比較重的毛團，仍需要另外用吸塵器處理。",
+    "descriptionSources": ["https://www.philips-da.com.tw/products/ac368180"],
     "pros": [
       "自動浮毛清潔刷與集毛倉可減少前置濾網浮毛清理負擔",
       "台灣 110V／60Hz 電力規格、兩年保固，並有原廠 FY3129 替換濾網",
@@ -2921,7 +2949,8 @@
       "尺寸：28.5 寬 × 28.5 深 × 52.5 高 cm",
       "重量：約 7.2 kg"
     ],
-    "description": "Purefit Middle 增加具雙側三層過濾、寵物模式與 Wi-Fi 的中坪數選擇。可依台灣 CNS16098 標準，以約 10.7 坪估算單一房間的覆蓋範圍。",
+    "description": "貓狗常在客廳活動，這款玄岩棕清淨機可用手機開啟寵物行程，依毛髮和異味調整運轉。機身從左右兩側進氣，擺放時記得留出空間。",
+    "descriptionSources": ["https://www.tw.sharp/products/fp-s72t?v=1922"],
     "pros": [
       "機身占地 28.5 × 28.5 cm，擺放較有彈性",
       "原廠提供雙側集塵、活性碳與替換型號",
@@ -3007,7 +3036,8 @@
     "重量：2.8 kg",
     "供電：100–240V／50–60Hz，輸入功率 25W，能源效率第 1 級"
   ],
-  "description": "機身寬、深各 25 公分，適合床邊或書房。四周進氣，放在家具旁仍要留出空間。機身燈號能快速看出空氣品質，想查懸浮微粒濃度可用手機。",
+  "description": "約 8 坪的臥室想放小型清淨機，這台寬深各 25 公分，配有 H13 濾網。機身用四色燈號顯示空氣品質，想看詳細粉塵濃度可打開 LG ThinQ。",
+  "descriptionSources": ["https://www.lg.com/tw/air-care/air-purifiers/as301gw10/"],
   "pros": [
     "機身重 2.8 公斤，方便在書房與臥室間搬動",
     "低速運轉 26 dB，可用睡眠模式和濾網更換提醒"
@@ -3113,7 +3143,8 @@
     "PM2.5 感測、自動模式、夜燈、兒童安全鎖及 Air+ App 排程",
     "淨重 4.1 kg，原廠建議濾網最長使用三年，實際視空氣品質與使用時間而定"
   ],
-  "description": "這款在 Philips 2200 系列中提供每小時 420 立方公尺的微粒潔淨空氣量，比同系列 AC2210/80 多 20 立方公尺。睡前可以先開大風量，再切換到睡眠模式降低風聲。",
+  "description": "睡覺怕吵又需要一點燈光，這台清淨機有夜燈，睡眠模式下距離 1.5 公尺測得最低約 13 分貝。還能透過 Air+ App 設定每天的運轉時間。",
+  "descriptionSources": ["https://www.philips.com.tw/c-p/AC2220_80/cobra-pureprotect-quiet-2200-series"],
   "pros": [
     "支援手機排程，日常可依 PM2.5 數值自動調整風量",
     "機身重 4.1 公斤，臥室與書房之間移動較方便"
@@ -3242,7 +3273,8 @@
     "尺寸：寬 31.5 x 深 31.5 x 高 70 cm",
     "重量：約 9.2 kg"
   ],
-  "description": "機身寬深各約 31.5 公分，能在客廳用較小的地面空間放置一台具寵物模式的清淨機。機身可顯示空氣狀況，換濾網時需確認對應的圓筒濾網型號。",
+  "description": "約 15 坪的客廳有貓狗一起生活，可以開啟寵物模式。這款圓筒濾網結合 HEPA 和活性碳，能在面板查看甲醛、PM2.5 數值和異味燈號。",
+  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAU05-A900H3O9Q"],
   "pros": [
     "甲醛與 PM2.5 均有偵測顯示",
     "可針對寵物活動時段開啟寵物模式"
@@ -3364,7 +3396,8 @@
     "靜電、甲醛與活性碳三合一濾網，支援 UV 與負離子",
     "LCD 顯示 PM2.5、PM10、甲醛、二氧化碳等感測數據"
   ],
-  "description": "BP10 適合開放式客餐廳。相較 MP01，它提供更大的循環風量，還能顯示二氧化碳濃度，方便判斷何時開窗換氣。",
+  "description": "大客廳想加快過濾微粒，這台星曜紫清淨機在第 10 段水平送風時，微粒潔淨空氣輸出率達每小時 1,200 立方公尺。螢幕還能查看甲醛和二氧化碳數值。",
+  "descriptionSources": ["https://shop.dyson.tw/fans-and-heaters/purifiers/dyson-hushjet-big-quiet-cool-pure-ioniser-uv-steel-violet-deep-bronze-485155-01"],
   "pros": [
     "高速時潔淨空氣輸出量高",
     "能在機身查看二氧化碳讀數"
@@ -3485,7 +3518,8 @@
     "靜電、甲醛與活性碳三合一濾網，支援 UV 與負離子",
     "LCD 顯示 PM2.5、PM10、甲醛、溫度與濕度等資訊"
   ],
-  "description": "MP01 的底座比 BP10 窄 7 公分，在沙發旁較容易安排位置。想兼顧客廳空氣清淨與定向送風，可以先從這款評估。",
+  "description": "想在家裡同時掌握空氣品質和溫濕度，晨曦粉這款的螢幕能顯示 PM2.5、甲醛和溫濕度。底座直徑 30 公分，機內配有三合一濾網。",
+  "descriptionSources": ["https://shop.dyson.tw/fans-and-heaters/purifiers/dyson-hushjet-cool-pure-ioniser-uv-stone-pink-satin-copper-653895-01"],
   "pros": [
     "底座較省空間",
     "機身可直接查看細懸浮微粒和溫濕度"
@@ -3606,7 +3640,8 @@
     "PM1.0 與異味感測，支援 ThinQ、濾網壽命監測及兒童安全鎖",
     "尺寸：寬 56 × 高 54 × 深 18 cm，淨重 9.5 kg"
   ],
-  "description": "機身深度只有 18 公分，適合靠牆擺放。寬度比雙風扇版少 45.1 公分，日後每次換一顆主濾網。",
+  "description": "沙發旁的走道不寬，這款單風扇邊淨機深度只有 18 公分，能上下雙向送風。原廠建議約 16 坪，使用一顆 H13 濾網，可透過手機查看濾網壽命。",
+  "descriptionSources": ["https://www.lg.com/tw/air-care/air-purifiers/as601lsg0/"],
   "pros": [
     "只需要 56 公分機身寬度",
     "能透過手機查看濾網使用狀態"
@@ -3727,7 +3762,8 @@
     "PM1.0 與異味感測，支援 ThinQ、濾網壽命監測及兒童安全鎖",
     "尺寸：寬 101.1 × 高 54 × 深 18 cm，淨重 17.1 kg"
   ],
-  "description": "雙風扇版把兩組濾網並排，適合有長面空牆的客餐廳。機身深度與單風扇版相同，寬度增加到一公尺以上。",
+  "description": "大客廳想靠牆放清淨機，這台雙風扇款深 18 公分，橫向要留出超過一公尺的空間。原廠建議約 37 坪，使用兩顆 H13 濾網，能感應粉塵和異味。",
+  "descriptionSources": ["https://www.lg.com/tw/air-care/air-purifiers/as101lsg0/"],
   "pros": [
     "潔淨空氣輸出量高於單風扇版",
     "機身淺，減少占用走道空間"
@@ -3848,7 +3884,8 @@
     "可定時開關機，附兒童安全鎖及濾網清潔提醒",
     "尺寸：寬 28.5 × 深 28.5 × 高 52.5 cm，重量約 7.2 kg"
   ],
-  "description": "奶油白木紋款採左右雙向進氣，適合希望保留地板空間的家庭。與 FP-S72T 同系列，省去 App 寵物模式。",
+  "description": "臥室想貼牆擺清淨機，這款奶油白機身從兩側進氣，可預約開關機。睡前能開靜音模式，家裡有小孩也能鎖住按鍵，避免誤觸。",
+  "descriptionSources": ["https://www.tw.sharp/products/fp-s70t?v=1923"],
   "pros": [
     "機身底部寬深各 28.5 公分",
     "原廠列明集塵與活性碳濾網型號"
@@ -3970,7 +4007,8 @@
     "Wi-Fi、App 定時，偵測灰塵、異味、PM2.5、溫度與濕度",
     "尺寸：寬 23.5 × 深 23.5 × 高 37.2 cm，約 3.9 kg"
   ],
-  "description": "佔地約一張方形小邊桌的一角，適合書房或臥室。小岩灰版支援遠端排程，可從手機查看室內空氣狀況。",
+  "description": "約 9 坪的套房空間有限，這台小岩灰迷你方寬深各 23.5 公分。能偵測 PM2.5、異味和室內溫濕度，還能用手機安排定時開關機。",
+  "descriptionSources": ["https://tw.sharp/products/fu-s42t"],
   "pros": [
     "小型機身便於跨房移動",
     "可在 App 設定開關機時間並查看環境數據"
@@ -4098,7 +4136,8 @@
     "甲醛與 PM2.5 偵測顯示，支援手機連線控制",
     "尺寸：高 70 × 寬 31.5 × 深 31.5 cm，約 9.9 kg"
   ],
-  "description": "機身高 70 公分，底部寬深各 31.5 公分。寵物換毛時可先拆洗外層濾網，減少較大毛屑堆在主濾網表面。",
+  "description": "家裡的貓狗常掉毛，這台石墨黑清淨機能開寵物模式，外層濾網可以拆洗。原廠以 18 坪為基準，面板能顯示甲醛和 PM2.5 數值。",
+  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAU05-A900H3OAE"],
   "pros": [
     "圓筒濾網搭配可清潔外層",
     "面板顯示偵測資訊，手機也能查看運轉狀態"
@@ -4227,7 +4266,8 @@
     "三段風速，運轉音量 26–53 dB，額定 40 W",
     "尺寸：寬 25 × 深 25 × 高 38 cm，淨重 2.6 kg"
   ],
-  "description": "底座寬深各 25 公分，適合單一房間。寵物前置濾網攔截浮毛，主濾網和活性碳分別處理懸浮微粒及氣味。",
+  "description": "在 6 到 12 坪的房間跟寵物一起住，這款毛管家用寵物前置濾網、HEPA 和活性碳處理浮毛與異味。睡前可以切換睡眠模式，濾網型號是 APF571。",
+  "descriptionSources": ["https://store.acerpure.com.tw/products/acerpure-pro-p5-ap535"],
   "pros": [
     "機身輕巧，方便換房使用",
     "前置濾網可先攔住浮毛，減少主濾網積毛"
@@ -4350,7 +4390,8 @@
     "AI 與睡眠模式、三段風速，運轉音量 29–54 dB，額定 57 W",
     "尺寸：寬 31 × 深 31 × 高 47 cm，淨重 4.5 kg"
   ],
-  "description": "MAX 版除氣體感測外，還能偵測懸浮微粒。每小時潔淨空氣輸出量比同系列 P5 多 144 立方公尺，適合毛孩活動的主要空間。",
+  "description": "貓狗活動範圍涵蓋整個客餐廳，可考慮這款適用約 12 到 18 坪的毛管家 MAX。它能感測懸浮微粒和揮發性有機物，替換濾網要選 APF581。",
+  "descriptionSources": ["https://store.acerpure.com.tw/products/acerpure-pro-p5-ap755"],
   "pros": [
     "配有 HEPA 13 與寵物前置濾網",
     "可用 App 控制，並有兒童鎖與定時功能"
@@ -4472,7 +4513,8 @@
     "自動模式及三段手動風速，額定 11.9 W、待機 1 W",
     "尺寸：寬 17 × 高 32 × 深 17 cm，通路詳細規格列淨重 1.6 kg"
   ],
-  "description": "底部寬深各 17 公分，可放在書桌或小房間內。空氣品質偵測可自動調節風量，濾網把前置、微粒和除臭濾層整合在一起。",
+  "description": "書桌上想放小型空氣清淨機，這款寬深各 17 公分，從四周進風。平時可依空氣品質自動調速，也能自己選 3 段風速，濾網結合 H13 和除臭功能。",
+  "descriptionSources": ["https://shop.gewei-tw.com/SalePage/Index/11985177"],
   "pros": [
     "占用桌面空間小",
     "風量能隨空氣品質自動調整，也可手動選擇"
@@ -4600,7 +4642,8 @@
     "LG ThinQ 管理，噪音 21–44 dB，能源效率第 2 級",
     "尺寸：寬 42.6 × 高 60.3 × 深 42.6 cm，產品重量 9.9 kg"
   ],
-  "description": "在小臥房將空氣清淨機、藍牙音響和手機充電區放到同一位置。可用實體按鍵操作基本功能，也能透過 ThinQ 調整音響。",
+  "description": "約 4 坪的小房間裡，床邊這台小蘑菇除了過濾空氣，還能當藍牙音響和氣氛燈。手機支援 Qi 的話，放在上方就能無線充電。",
+  "descriptionSources": ["https://www.lg.com/tw/air-care/air-purifiers/as201shu0/"],
   "pros": [
     "單機整合多項床邊功能，減少額外設備",
     "原廠標示低風量時為 21 dB"
@@ -4728,7 +4771,8 @@
     "LG ThinQ 可追蹤體重與休息狀態，噪音 21–52 dB",
     "尺寸：寬 71 × 高 80 × 深 42.2 cm，產品重量 11.6 kg"
   ],
-  "description": "把空氣清淨機放進貓咪的活動區，用前置濾網攔截浮毛。上方座墊可恆溫或感應加熱，貓咪休息時可透過 App 看體重紀錄。",
+  "description": "家裡想添貓跳台又需要空氣清淨機，喵太座把分段跳台和溫控貓窩做在一起。前置濾網能拆下清理，還可以透過手機查看貓咪體重和休息狀況。",
+  "descriptionSources": ["https://www.lg.com/tw/air-care/air-purifiers/as251cbz0/"],
   "pros": [
     "前置濾網可拆卸，方便清理毛髮",
     "跳台與貓窩整合，可觀察貓咪使用時間"
@@ -4856,7 +4900,8 @@
     "支援手機連線，面板顯示 PM2.5 數值及異味燈號",
     "尺寸：高 60 × 寬 28 × 深 30.5 cm，約 7.2 kg"
   ],
-  "description": "陶瓷白機身寬 28 公分，適合留有四周進氣空間的臥室。可直接看面板的微粒讀數，也能用手機操作。",
+  "description": "約 10 坪的臥室想知道灰塵和異味何時變多，可直接看面板上的 PM2.5 數值和異味燈號。機內採圓筒式 HEPA 與活性碳複合濾網，也支援手機連線。",
+  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAU05-A900FLVKC"],
   "pros": [
     "基準 10 坪，機身寬度不到 30 公分",
     "低速運轉音標示為 23 dBA，適合睡前使用"

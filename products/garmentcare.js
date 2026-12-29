@@ -42,7 +42,8 @@
       "安裝間距：開門深度約 119 cm；依原廠手冊預留側邊、後方與上方散熱空間",
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。",
+    "description": "下班回家想把西裝外套和長褲一起整理，這台雲霧白電子衣櫥能吊掛 5 件衣物，另有褲線護理。雙蒸氣搭配動態衣架，能幫衣服除味、減少皺褶。",
+    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/styler/r723wg/", "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRUQ"],
     "pros": [
       "台灣 110V 與品牌售後較容易銜接",
       "5 件容量及雙蒸氣兼顧日常衣物護理",
@@ -160,7 +161,8 @@
       "安裝間距：後方 5–10 cm、頂部及側邊 2–3 cm；開門深度約 101 cm",
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。",
+    "description": "臥室只剩一小段空間，這台鏡面電子衣櫥寬 44.5 公分，一次能掛 3 件衣服。可用蒸氣整理穿過的外套，雨天還有熱泵柔護乾燥和空間除濕。",
+    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/styler/e523mw/", "https://www.okonline.com.tw/product/detail/2106490"],
     "pros": [
       "三件吊掛容量適合日常外套護理",
       "44.5 cm 窄機身較適合小空間",
@@ -272,7 +274,8 @@
       "安裝間距：開門深度約 119 cm；依原廠手冊預留側邊、後方與上方散熱空間",
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。",
+    "description": "想在出門前單獨整燙襯衫領口，這款鏡面電子衣櫥內建三段式手持蒸氣掛燙機。櫥內能掛 5 件衣物，另有雙蒸氣除皺和褲線護理。",
+    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/styler/r723mb/", "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRR6"],
     "pros": [
       "櫃內護理與手持蒸氣掛燙整合",
       "5 件容量、雙蒸氣與動態衣架",
@@ -390,7 +393,8 @@
       "安裝間距：開門深度約 119 cm；依原廠手冊預留側邊、後方與上方散熱空間",
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。",
+    "description": "一家人的制服、外套需要一起整理，這台雪霧白蒸氣電子衣櫥一次能掛 5 件。遇到袖口和衣襟的小摺痕，還能取出內建的手持掛燙機局部整燙。",
+    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/styler/r723sb/", "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRRX"],
     "pros": [
       "5 件容量與第二代雙蒸氣",
       "台灣 110V 與品牌售後",
@@ -506,7 +510,8 @@
       "安裝間距：開門深度約 119 cm；依原廠手冊預留側邊、後方與上方散熱空間",
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。",
+    "description": "吃完火鍋想替幾件外套去味，這台鏡面電子衣櫥有雙蒸氣和動態衣架，能吊掛 5 件衣物。另附層架，適合依洗標把不便吊掛的織物平放護理。",
+    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/styler/r723mg/", "https://24h.pchome.com.tw/prod/DPAI1L-A900HWRSW"],
     "pros": [
       "5 件容量與第二代雙蒸氣",
       "台灣 110V 與品牌售後",
@@ -622,7 +627,8 @@
       "安裝間距：後方 5–10 cm、頂部及側邊 2–3 cm；開門深度約 101 cm",
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。",
+    "description": "上班常穿西裝褲、在意褲線整不整齊，這款亞麻紋象牙白電子衣櫥有褲管護理功能。機身寬 44.5 公分，可吊掛 3 件衣物，也能用蒸氣除味。",
+    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/styler/e523ir/", "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/LG-WiFi-Styler-Smart-Enabled-Steam-Closet-E523IR/p/133957"],
     "pros": [
       "44.5 cm 窄機身",
       "台灣 110V 與品牌售後",
@@ -734,7 +740,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "這款美規鏡面電子衣櫥配有 5 個衣架和 1 個褲架。早上趕著出門，可用約 22 分鐘的快速清新行程，或用內建手持蒸氣機整理局部摺痕。",
+    "descriptionSources": ["https://www.lg.com/us/washers-dryers/lg-sc5gmr80h-styler-steam-closet"],
     "pros": [
       "5 件容量與新一代雙蒸氣",
       "免固定給排水",
@@ -847,7 +854,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "想一次整理多件上班服，這台美規米色電子衣櫥有 5 個衣架和 1 個褲架。支援 AI 清新和智慧乾燥，臨時要出門也能選約 22 分鐘的快速護理。",
+    "descriptionSources": ["https://www.lg.com/us/washers-dryers/lg-sc5mar4g-styler-steam-closet"],
     "pros": [
       "5 件容量與新一代雙蒸氣",
       "免固定給排水",
@@ -959,7 +967,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "更衣室空間不大，這台美規鏡面蒸氣電子衣櫥寬 44.5 公分，配 3 個衣架和 1 個褲架。能用蒸氣整理上衣，也能單獨護理西裝褲的褲線。",
+    "descriptionSources": ["https://www.lg.com/us/washers-dryers/lg-s3mfbn-styler-steam-closet"],
     "pros": [
       "44.5 cm 窄機身",
       "TrueSteam、熱泵與褲線護理",
@@ -1071,7 +1080,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "白色衣櫃旁想加一台電子衣櫥，這款美規白色機型能掛 3 件上衣和 1 件長褲。動態衣架搭配蒸氣清新行程，潮濕天氣還可用熱泵柔護乾燥。",
+    "descriptionSources": ["https://www.lg.com/us/washers-dryers/lg-s3wfbn-styler-steam-closet"],
     "pros": [
       "44.5 cm 窄機身",
       "TrueSteam、熱泵與褲線護理",
@@ -1184,7 +1194,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "常穿襯衫和西裝褲，這台美規深咖啡色電子衣櫥可用蒸氣整理衣物，另有專用褲架維持褲線。寬 44.5 公分的櫥內可放 3 個衣架和 1 個褲架。",
+    "descriptionSources": ["https://www.lg.com/us/washers-dryers/lg-s3rfbn-styler-steam-closet"],
     "pros": [
       "44.5 cm 窄機身",
       "TrueSteam、熱泵與褲線護理",
@@ -1297,7 +1308,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "家裡有好幾套西裝要輪流穿，這台韓版水晶鏡面電子衣櫥可掛 5 至 9 件上衣和 3 件下身衣物。配有雙噴射蒸氣、皺褶集中護理區和細塵濾網。",
+    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df90h24r5c-d2c/DF90H24R5C/", "https://prod.danawa.com/info/?pcode=108410873"],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1410,7 +1422,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "長大衣和一般外套想分開整理，這款韓版白色電子衣櫥有長衣物專用行程和 AI 乾燥。能掛 5 至 9 件上衣和 2 件下身衣物，另附層架。",
+    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df90h24r4d-d2c/DF90H24R4D/", "https://prod.danawa.com/info/?pcode=107770493"],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1523,7 +1536,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "出差回來想整理行李箱裡壓皺的衣服，這台韓版鉑金色電子衣櫥有皺褶集中護理區和雙噴射蒸氣。可放 5 至 9 件上衣和 2 件下身衣物。",
+    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df90h24r4p-d2c/DF90H24R4P/", "https://prod.danawa.com/info/?pcode=107770475"],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1636,7 +1650,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "這台韓版炭灰色電子衣櫥配有細塵濾網和層架，可掛 5 至 9 件上衣和 2 件下身衣物。適合一家人整理通勤外套，潮濕天氣也能用空間除濕。",
+    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df90h24r4b-d2c/DF90H24R4B/", "https://prod.danawa.com/info/?pcode=107770397"],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1749,7 +1764,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "主要整理襯衫、外套，偶爾才護理長褲，這款韓版鏡面電子衣櫥可掛 5 至 9 件上衣和 1 件下身衣物。支援急速護理與 AI 乾燥，未附層架。",
+    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df80h24r1c-d2c/DF80H24R1C/", "https://prod.danawa.com/info/?pcode=108411020"],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1862,7 +1878,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "這台韓版白色 Slim 電子衣櫥寬 59.5 公分，能掛 5 至 9 件上衣和 1 件下身衣物。適合以上衣為主的衣櫃，換季時可用長衣物行程整理大衣。",
+    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df80h24r1d-d2c/DF80H24R1D/", "https://prod.danawa.com/info/?pcode=108411242"],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1975,7 +1992,8 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。",
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
-    "description": "封閉式吊掛衣物護理櫃，以蒸氣、氣流與柔護乾燥減少異味、皺褶及部分過敏原；不能取代洗衣、乾洗、熨燙或大量烘衣。 海外版本需把原幣、電力與售後風險一併計入。",
+    "description": "想在衣櫃旁放一台左開門電子衣櫥，這款日規 Smart Closet 寬 45 公分，能吊掛 3 件衣物。外套沾上味道可用 nanoe X 消臭，另有蒸氣除皺和熱泵乾燥。",
+    "descriptionSources": ["https://panasonic.jp/smartcloset/products/HCC-R600AR.html", "https://www.sofmap.com/product_detail.aspx?sku=24993039"],
     "pros": [
       "69 kg 與 173.4 cm 高度相對緊湊",
       "nanoe X、蒸氣皺褶與熱泵乾燥",
@@ -2092,7 +2110,8 @@
       "安裝間距：官方頁未公開最小散熱間距；依說明書與到府定位確認側邊、後方、上方及前方開門空間",
       "材質限制：依洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。"
     ],
-    "description": "Panasonic N-RGB1R-W 是台灣 110V 封閉式吊掛電子衣櫥，以 UV、蒸氣與 Heat Pump 護理 3 件衣物；不能取代洗衣、乾洗、熨燙或大量烘衣。",
+    "description": "更衣間很窄也想放電子衣櫥，這台晶亮白機身寬 34 公分，可掛 3 件衣服。除了蒸氣減皺、低溫烘乾，也能依材質選行程護理絲巾和絨毛玩具。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/e-wardrobe/n-rgb1r.html", "https://www.chlifemall.com/products/n-rgb1r-w"],
     "pros": [
       "34cm 窄機身補進小空間 3 件吊掛護理選擇",
       "UV、高溫蒸氣、除味減皺與 Heat Pump 柔護乾燥功能完整",
@@ -2192,7 +2211,8 @@
       "材質限制：依洗標選擇行程，絲綢、人造絲等不可水洗衣物不得使用蒸氣除皺；不能取代洗衣、乾洗、熨燙或大量烘衣。",
       "配件：小物層架；摺褲架另購"
     ],
-    "description": "台灣110V的鏡面黑封閉式吊掛護理櫃，結合nanoe X、蒸氣除皺與熱泵乾燥，補足Panasonic在台現售鏡面款選擇；與既有34cm窄機身N-RGB1R-W並列比較。",
+    "description": "冬天常穿大衣，這台鏡面黑電子衣櫥有大衣專用的蒸氣與烘乾行程，也能用 nanoe X 消臭。機身寬 45 公分，一次可掛 3 件衣物。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/e-wardrobe/n-r600ar-x1.html", "https://www.myfone.com.tw/mfo/buy/prod/P0000203744460"],
     "pros": [
       "台灣110V／60Hz與在地原廠售後",
       "nanoe X、蒸氣及Heat Pump行程可依衣物選擇",

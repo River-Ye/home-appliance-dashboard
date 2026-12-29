@@ -32,7 +32,8 @@
       "適合中大空間",
       "機械旋鈕"
     ],
-    "description": "經典強力循環扇，搭冷氣能快速打散室內溫差。",
+    "description": "約 8 到 10 坪的客廳常有一角吹不到冷氣，可以讓這台渦流循環扇朝那個方向送風。機身有 4 段風速，剛開冷氣和室溫穩定後可分別調整。",
+    "descriptionSources": ["https://www.winrex.com.tw/products/660-tw"],
     "pros": [
       "循環距離強",
       "耐用口碑好"
@@ -127,7 +128,8 @@
       "上下左右擺頭",
       "小坪數"
     ],
-    "description": "小型空間很好用，遙控與擺頭讓使用便利性高。",
+    "description": "小套房的床和書桌在不同方向，可把這款桌上型循環扇放在兩者之間，開啟上下左右擺頭。風力有 5 段，躺下後仍能用遙控器操作。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=8331428"],
     "pros": [
       "體積小",
       "價格合理且有遙控"
@@ -227,7 +229,8 @@
       "遙控",
       "立體擺頭"
     ],
-    "description": "日系品牌與 DC 靜音優勢，適合臥室與長時間低速循環。",
+    "description": "想讓冷氣吹得均勻，又在意扇網積灰塵，這台 10 吋 DC 循環扇有立體擺頭和 ECO 溫控，前方扇網採快拆設計，清理比較方便。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-e10hmd.html"],
     "pros": [
       "安靜穩定",
       "品牌售後佳"
@@ -329,7 +332,8 @@
       "白色",
       "小坪數"
     ],
-    "description": "Vornado 52-TW 是循環扇類的補充比較型號，依 2026-07-14 台灣總代理頁面整理售價、圖片與核心規格。",
+    "description": "約 3 到 5 坪的書房裡，這台白色小循環扇可放桌上或地面。轉動旋鈕就能選 3 段風量，適合想讓冷氣往書桌下方流動的人。",
+    "descriptionSources": ["https://www.winrex.com.tw/en/products/52-tw"],
     "pros": [
       "體積小、移動容易",
       "搭配冷氣可改善溫度分布"
@@ -427,7 +431,8 @@
       "黑色",
       "強風量"
     ],
-    "description": "Vornado 62-TW 是循環扇類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "在 5 到 8 坪的臥室用冷氣，床尾和門口溫差大時，可讓這台渦流循環扇沿房間長邊送風。風量用旋鈕切換，總共有 3 段。",
+    "descriptionSources": ["https://www.winrex.com.tw/en/products/62-tw"],
     "pros": [
       "體積小、移動容易",
       "搭配冷氣可改善溫度分布"
@@ -531,7 +536,8 @@
       "金屬風格",
       "循環扇"
     ],
-    "description": "Vornado V-FAN 是循環扇類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "書桌或矮櫃上想放一台看得順眼的小風扇，這款 7.5 吋循環扇採復古綠色和金屬風格外框。搭配冷氣時，可把風導向較悶的角落。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/VORNADO-%E6%B2%83%E6%8B%BF%E5%A4%9A-%E5%BE%A9%E5%8F%A4%E6%AC%BE-V-FAN-%E7%B6%A0%E8%89%B2-%E7%99%BD%E8%89%B2-%E7%B4%85%E8%89%B2-9671726.html"],
     "pros": [
       "體積小、移動容易",
       "搭配冷氣可改善溫度分布"
@@ -629,7 +635,8 @@
       "循環機",
       "客廳用"
     ],
-    "description": "Vornado RTRHD-TW 是循環扇類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "在工作間戴著手套也能調整這台渦流循環扇。扇頭仰角可調範圍達 270 度，收工後能把電源線收在機身上，適合常要換位置使用的人。",
+    "descriptionSources": ["https://www.winrex.com.tw/products/rtrhd-tw"],
     "pros": [
       "體積小、移動容易",
       "搭配冷氣可改善溫度分布"
@@ -731,7 +738,8 @@
       "循環扇",
       "美國品牌"
     ],
-    "description": "Vornado FLYMAX-TW 是循環扇類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "在家踩飛輪時，用磁吸式錶帶遙控器就能切換 4 段風速。這台運動用循環扇可在 180 度範圍內調整仰角，方便對準不同高度的器材。",
+    "descriptionSources": ["https://www.winrex.com.tw/en/products/flymax-tw"],
     "pros": [
       "體積小、移動容易",
       "搭配冷氣可改善溫度分布"
@@ -835,7 +843,8 @@
       "黑色",
       "空氣循環機"
     ],
-    "description": "Vornado 735B 是循環扇類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "客餐廳相連，想讓冷氣從客廳一路送到餐桌，可用這台大型渦流循環扇。扇頭能選水平、斜上 45 度或垂直向上，風量也有 5 段。",
+    "descriptionSources": ["https://www.winrex.com.tw/products/735b-tw"],
     "pros": [
       "體積小、移動容易",
       "搭配冷氣可改善溫度分布"
@@ -939,7 +948,8 @@
       "渦流循環",
       "中大坪數"
     ],
-    "description": "Vornado 6303DC 是循環扇類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "對風量很挑剔的人，可以從 99 段裡慢慢調到剛好。這款白色 DC 循環扇適合約 8 到 12 坪的空間，附遙控器，能預約 1 至 12 小時後關機。",
+    "descriptionSources": ["https://www.winrex.com.tw/products/6303dc-tw"],
     "pros": [
       "體積小、移動容易",
       "搭配冷氣可改善溫度分布"
@@ -1029,7 +1039,8 @@
       "循環機",
       "耐用取向"
     ],
-    "description": "Vornado EXO61HD-TW 是循環扇類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "車庫地面已經堆滿工具，這台循環扇也能壁掛。扇頭可在 360 度範圍內調整角度，控制鍵方便戴手套操作，馬達具 IP54 防護等級。",
+    "descriptionSources": ["https://www.winrex.com.tw/en/products/exo61hd-tw"],
     "pros": [
       "體積小、移動容易",
       "搭配冷氣可改善溫度分布"
@@ -1133,7 +1144,8 @@
       "3D 擺頭",
       "聲控"
     ],
-    "description": "TECO XYFXA1101CB 補進本分類比較池，重點是11 吋、DC 馬達、3D 擺頭，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "正在摺衣服或做家事，雙手騰不出來時可用語音控制。這台 11 吋 DC 循環扇有 12 段風速和立體擺頭，晚上也能切換睡眠風。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12051909"],
     "pros": [
       "聲控與 DC 規格完整",
       "台灣品牌維修較安心"
@@ -1231,7 +1243,8 @@
       "360 度",
       "微電腦"
     ],
-    "description": "I-COOL MYDC-8877 補進本分類比較池，重點是18 吋、DC 節能、360 度，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "客廳中央常有人走動，想讓四周都吹得到風，這台台灣製的 18 吋循環扇採用七片扇葉和 DC 直流馬達，可開啟 360 度送風。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/I-COOL-18%E5%90%8B%E5%BE%AE%E9%9B%BB%E8%85%A6360%E5%BA%A6DC%E7%AF%80%E8%83%BD%E5%BE%AA%E7%92%B0%E6%89%87-MYDC-8877-10590383.html"],
     "pros": [
       "大尺寸覆蓋廣",
       "360 度循環彈性高"
@@ -1329,7 +1342,8 @@
       "循環扇",
       "多段風量"
     ],
-    "description": "日虎 AI語音循環扇 補進本分類比較池，重點是DC、AI 語音、循環扇，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "手上抱著一籃衣服時，直接出聲就能控制日虎這台 DC 循環扇。室內晾衣想加強空氣流動、坐下休息想把風轉小，都有多段風量可選。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMABLX-A900HI682"],
     "pros": [
       "語音控制方便",
       "價格比進口高階款低"
@@ -1431,7 +1445,8 @@
       "吸頂",
       "循環"
     ],
-    "description": "聲寶 SK-S24181WL 是 18 吋吸頂循環扇，可遙控調整 9 段風速。適合要保留走道空間的房間，購買前請確認天花板固定條件與安裝費。",
+    "description": "餐桌四周沒有空位擺立扇，可以考慮這款裝在天花板的 18 吋 DC 吸頂循環扇。坐在餐桌旁就能用遙控器切換 9 段風速，地面也不用留底座的位置。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBM3G-A900IUV09"],
     "pros": [
       "不占地面空間",
       "適合固定房間循環"
@@ -1533,7 +1548,8 @@
       "多向循環",
       "節能"
     ],
-    "description": "DELTA 雙渦輪多向循環扇 補進本分類比較池，重點是DC、雙渦輪、多向循環，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "拖過地後想讓地板快點乾，可以把這台雙渦輪循環扇的風往地面送。平常也能調整送風方向，讓冷氣吹到客廳裡較悶的角落。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEDW0A-A900HZZK7"],
     "pros": [
       "台達馬達與節能口碑好",
       "多向循環適合大空間"
@@ -1637,7 +1653,8 @@
       "遙控操作",
       "Costco 評價 4.4 / 118 則"
     ],
-    "description": "FB2393DR 是 Costco 評論數較多的循環扇，適合搭配冷氣讓室內氣流更平均。",
+    "description": "房間裡想加一台能遠端操作的小風扇，這款 9 吋 DC 循環扇附遙控器。放在床尾附近帶動空氣流動，躺下後也能調整風量。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-9-inch-DC-Inverter-Air-Circulator-FB2393DR/p/149328"],
     "pros": [
       "評論數 118 則，評價基礎較厚",
       "DC 馬達適合長時間使用"
@@ -1733,7 +1750,8 @@
       "32 段風速；上下 80°、左右 90° 自動擺頭",
       "1–15 小時預約／定時；重量 6.64kg"
     ],
-    "description": "Airmate 官方仍有庫存的 9 吋 DC 循環扇，32 段風速與上下左右自動擺頭適合搭配冷氣、除濕機或空氣清淨機。",
+    "description": "習慣先開冷氣、晚一點再開風扇，可用 1 至 15 小時預約功能。這台 9 吋循環扇有 32 段風速，能上下 80 度、左右 90 度自動擺頭。",
+    "descriptionSources": ["https://www.airmate.com.tw/products/fb2391dr"],
     "pros": [
       "官方現貨與規格完整",
       "32 段風速與 3D 自動擺頭"
@@ -1834,7 +1852,8 @@
       "重量：約2.1公斤",
       "Costco 評價 4.6 / 281 則"
     ],
-    "description": "Costco 評價不錯的循環扇候選，適合搭配冷氣或提升室內空氣流動。",
+    "description": "白天在書房工作，晚上換到臥室用同一台循環扇，這款 Woozoo 小型機約重 2.1 公斤，搬動方便，額定功率為 38 瓦。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/IRIS-Woozoo-Circulator-Fan-PCF-SC15T-CT/p/2354207"],
     "pros": [
       "評論數與評分具參考性",
       "循環用途明確"
@@ -1937,7 +1956,8 @@
       "重量：2.3kg",
       "BSMI：R31310"
     ],
-    "description": "IRIS OHYAMA 台灣官方標示的 2026 新品，以 360 度擺頭與中大型空間循環為主，適合搭配冷暖氣、除濕機或空氣清淨機。",
+    "description": "開放式客餐廳裡可讓循環扇水平轉一整圈，若只有沙發區需要風，也能縮到 60 度。風量有 8 段可選，附遙控器，最長可定時 8 小時。",
+    "descriptionSources": ["https://www.irisplaza.com.tw/products/iris-pcf-cdp18tec"],
     "pros": [
       "台灣官方現貨與新品身分清楚",
       "360 度擺頭、8 段風量、定時與遙控功能完整"
@@ -2039,7 +2059,8 @@
       "1–9 小時定時；DC 馬達",
       "尺寸：25.3 x 19.7 x 32.9 cm；重量：約 2.6kg"
     ],
-    "description": "SHARP 2026 年森呼吸 NEXT 循環扇，以 Plasmacluster NEXT、10 段風量與上下左右 3D 擺頭兼顧空氣循環、乾衣與低噪使用。",
+    "description": "雨天把循環扇對著曬衣架，開乾衣模式和上下左右擺頭，讓不同高度的衣物都吹到風。晚上可換睡眠模式，另有 10 段風量可調。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12197201"],
     "pros": [
       "台灣可信通路現貨、原廠規格與圖片證據完整",
       "10 段風量、3D 擺頭、乾衣模式與最低約 20dB 功能完整",
@@ -2144,7 +2165,8 @@
       "尺寸：寬 24.5 x 深 24.5 x 高 60.5–70.5 cm；重量：約 2.0kg",
       "DC 24V / 23W（AC 變壓器）；電源線約 1.7m；商品檢驗標識 R3C764"
     ],
-    "description": "KSF-SDC151TEC 是 IRIS 台灣 2026 新款直立式 DC 循環扇，以 3D 擺頭、10 段風量、遙控與多模式補足小型桌上款以外的中大型空間選擇。",
+    "description": "想讓風越過茶几，這台直立式循環扇高度可從 60.5 調到 70.5 公分。白天能開強力對流和立體擺頭，夜裡可換成睡眠模式。",
+    "descriptionSources": ["https://www.myfone.com.tw/abuy/prod/P0000203764031"],
     "pros": [
       "myfone exact-model 24 小時到貨，台灣購買證據完整",
       "3D 擺頭、10 段風量與直立式送風兼顧循環範圍",
@@ -2254,7 +2276,8 @@
       "淨重：約 2.5 kg；消費電力 3–20W",
       "本體額定 DC 12V；隨附台灣版交流電源線／專用變壓器"
     ],
-    "description": "以 15 公尺遠距送風和 3–20W 低耗電補上設計家電品牌 BALMUDA，適合比較小機身、遠距循環與造型質感的差異。",
+    "description": "不喜歡冷氣房裡有風直吹臉，可以手動把這台循環扇轉到垂直朝上，讓氣流往天花板走。雙層共 14 片扇葉，附遙控器可選 4 段風量。",
+    "descriptionSources": ["https://www.balmuda.com.tw/item/13/GreenFan%20Cirq%20%E5%BE%AA%E7%92%B0%E6%89%87/?W=Shop"],
     "pros": [
       "最大 52 m³/min、15m 送風，適合配合冷暖氣循環",
       "34 x 25.6 cm 佔地與 2.5 kg 重量都容易移動",
@@ -2347,7 +2370,8 @@
     "額定 18W，Type-C 供電，線長 1.8 m",
     "2.4 GHz Wi-Fi，NCC CCAO25LP0510T0"
   ],
-  "description": "桌面只有一小塊空間時，可用直徑 20 公分的底座節省位置。後把手方便在房間之間移動，離開插座也可改接相容的行動電源。",
+  "description": "書桌空間有限，這款桌上循環扇的底座直徑只有 20 公分，採 Type-C 供電。米家 App 可調 100 段風速，扇頭還能上下左右自動擺動。",
+  "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-smart-desktop-air-circulation-fan/specs/"],
   "pros": [
     "可搭配支援 QC 或 PD 的行動電源",
     "米家 App 可調整風量及擺頭角度"
@@ -2453,7 +2477,8 @@
     "尺寸：原廠列 32.6 x 31 x 88.6 cm，淨重 2.7 kg",
     "額定 18W，線長 1.5 m，2.4 GHz Wi-Fi，NCC CCAB25LP0250T0"
   ],
-  "description": "裝上支架可在客廳落地送風，拆下支架可放桌上。相較桌上款，送風距離較長，適合把冷氣送往房間另一側。",
+  "description": "拆下支架能放桌上，裝回去就是 88.6 公分高的落地循環扇。機身可直接選 4 段風速，想細調直吹強度或安排每天開機時間，可用米家 App。",
+  "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-smart-standing-air-circulation-fan/specs/"],
   "pros": [
     "能依擺放位置調整送風高度",
     "可透過米家 App 排程及設定直吹風速"

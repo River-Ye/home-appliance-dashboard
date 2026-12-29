@@ -29,7 +29,8 @@
       "適用 IH 電磁爐",
       "單鍋，不含玻璃蓋"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "想用 IH 電磁爐炒一盤青菜，可以看鍋中央的感溫紅心抓下菜時機。這款 28 公分不沾小炒鍋為單鍋版，玻璃蓋需另購。",
+    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/246184"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -134,7 +135,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "家裡交替使用瓦斯爐和電磁爐，這只 26 公分石英陶瓷不沾炒鍋兩邊都能用。鍋緣有雙導角，左右手都方便倒出醬汁。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWN3-A900JOVE3"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -243,7 +245,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "30 公分的厚鑄深煎鍋留有足夠的翻炒空間，整把空心菜下鍋也好拌開。單柄搭配不沾內層，適合常做大份量家常菜的人。",
+    "descriptionSources": ["https://www.shopthermos.jp/shop/g/g500067000000/"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -346,7 +349,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "早餐想煎一張蛋餅，再把起司和火腿包進去，24 公分的平底鍋攤蛋很方便。陶瓷不沾表面也讓餅皮容易翻面。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWMW-A900JCBKJ"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -455,7 +459,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "柔桃色的 28 公分單柄炒鍋附鍋蓋，先用不沾鍋面煎香雞腿，再加醬油和蔥段蓋起來燜煮，從煎到燒用同一鍋就好。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWN3-A900JSN52"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -559,7 +564,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "租屋處只有電磁爐，也能用這只 24 公分不鏽鋼深鍋做番茄肉醬。鍋壁夠深能拌入麵條，不沾內層方便收拾。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWMW-A900J5MY9"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -663,7 +669,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "煎好一整盤蘿蔔糕要移鍋時，除了長柄，對側還有短耳能幫忙分攤重量。28 公分不沾鍋面可將多片糕排開一起煎。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWTG-A900FCFJC"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -765,7 +772,8 @@
       "容量：5.2 公升",
       "法國製，適用 IH 電磁爐"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "聚餐前燉一鍋紅酒牛肉，26 公分圓鍋有 5.2 公升容量，放得下肉塊和根莖蔬菜。石墨灰琺瑯鑄鐵鍋也能用在 IH 爐上。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Staub-%E5%9C%93%E5%BD%A2%E7%90%BA%E7%91%AF%E9%91%84%E9%90%B5%E9%8D%8B-26cm-5-2L-%E7%9F%B3-7909398.html"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -868,7 +876,8 @@
       "可信台灣新品通路公開價",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "煮味噌湯時，從玻璃蓋就能留意湯面動靜。這款 20 公分不鏽鋼低身湯鍋容量為 2.5 公升，鍋身較淺，舀料方便。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/WMF-Astoria-Stainless-Steel-Stock-Pot-with-Glass-Lid-20-cm-25-L/p/161691", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11965999"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -971,7 +980,8 @@
       "原廠貨號 157-121-28-100-0／EAN 4009209389233，台灣同型可購",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "喜歡少油煎魚的人可以把魚片攤在 28 公分的平底鍋上，樂維特不沾塗層方便翻面，也能直接搭配家裡的電磁爐使用。",
+    "descriptionSources": ["https://cheerwants.com/fissler-cooker-fry-pan-28cm-3-0l"],
     "pros": [
       "IH 相容與 CookStar 鍋底可在同款商品參考頁核對",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -1074,7 +1084,8 @@
       "不沾鍋具，爐具相容性與耐熱上限請依原廠標示。",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "一組可同時炒菜和煮湯。四件包含鍋蓋與鍋鏟，實際是兩只鍋。",
+    "description": "剛搬家想同時炒菜和煮湯，四件組裡有 28 公分不沾炒鍋、16 公分湯鍋和鍋鏟。隨附的 16 公分鍋蓋是給湯鍋用的。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Tefal%E6%B3%95%E5%9C%8B%E7%89%B9%E7%A6%8F-%E9%A5%97%E6%A8%82%E7%B3%BB%E5%88%97%E4%B8%8D%E6%B2%BE%E9%8D%8B%E5%85%B74%E4%BB%B6%E7%B5%84-28cm%E7%82%92%E9%8D%8B-16cm%E6%B9%AF%E9%8D%8B-16cm%E9%8D%8B%E8%93%8B-%E9%8D%8B%E9%8F%9F-10238240.html"],
     "pros": [
       "兩種鍋型可分開處理主菜和湯品",
       "附湯鍋蓋與鍋鏟"
@@ -1182,7 +1193,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "露營備料可用提把調理鍋盛放洗好的菜，再拿單柄湯鍋煮麵。兩只都是 18 公分不鏽鋼鍋，回家也能搭配 IH 電磁爐使用。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWMJ-A900I0PS9"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -1291,7 +1303,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "想把西班牙海鮮飯連鍋端上桌，28 公分平底鍋方便把米和蝦子鋪開。附蓋可以燜飯，兩側短耳也不會占去太多桌面。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAW03-A900BSUA7"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -1394,7 +1407,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "燉煮整鍋蔬菜湯時，透過透明鍋身就能看見水位和鍋裡食材翻滾的情形。黑底微晶湯鍋適合想隨時留意湯量的人。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWGA-A900B4V1I"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -1504,7 +1518,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品/配件/旋鈕"
     ],
-    "description": "以台灣家庭常見瓦斯爐、IH 與日常煎炒煮燉需求篩選，優先保留品牌穩定、價格合理、容易補買或維修的鍋具。",
+    "description": "醇酒紅搭金色鍋鈕的 16 公分琺瑯鑄鐵圓鍋，適合慢燉一人份洋蔥湯。白色內壁讓洋蔥從透明炒到焦糖色的過程更容易觀察。",
+    "descriptionSources": ["https://www.lecreuset.com.br/panela-redonda-signature-rhone-16cm/21177169494441.html"],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -1608,7 +1623,8 @@
       "不鏽鋼",
       "湯鍋"
     ],
-    "description": "WMF Belmonte 20cm 補進本分類比較池，重點是20cm、2.5L、不鏽鋼，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "兩人晚餐煮壽喜燒，20 公分的低身湯鍋方便圍著夾肉片和豆腐。這款不鏽鋼鍋有 2.5 公升容量，也可拿來煮一鍋關東煮。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWMJ-A900J9BIR"],
     "pros": [
       "尺寸適合小家庭",
       "WMF 售後與質感穩"
@@ -1713,7 +1729,8 @@
       "Fusiontec",
       "陶晶鍋"
     ],
-    "description": "WMF Fusiontec Mineral 鉑金色壺型鍋容量 1.7 L，口徑 12.5 cm。活動贈品不列入單鍋比價。",
+    "description": "想在爐邊留個位置熱牛奶，這只壺型陶晶鍋直徑 12.5 公分，鍋身向上延伸，容量有 1.7 公升，煮一人份湯麵也合用。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/WMF%E5%BE%B7%E5%9C%8B%E8%A3%BDFusiontecMineral%E5%A3%BA%E5%9E%8B%E9%8D%8B12-5cm1-7L%E9%89%91%E9%87%91%E8%89%B2%E9%99%B6%E6%99%B6%E9%8D%8B-11964316.html"],
     "pros": [
       "材質耐用且好清潔",
       "適合單人小鍋"
@@ -1812,7 +1829,8 @@
       "雙耳",
       "附蓋"
     ],
-    "description": "Le Creuset TNS 雙耳醬汁鍋 28cm 補進本分類比較池，重點是 28cm、不沾鍋、雙耳與附蓋，和單柄煎鍋是不同鍋型。",
+    "description": "做一鍋番茄燉肉丸，先蓋上鍋蓋慢煮，再揭蓋收汁。28 公分雙耳醬汁鍋的鍋面寬，肉丸容易排開，不沾內層也方便拌醬。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWTG-A900FCHLZ"],
     "pros": [
       "不沾塗層與設計感佳",
       "適合煎炒燉混用"
@@ -1910,7 +1928,8 @@
       "玻璃蓋",
       "大尺寸"
     ],
-    "description": "Tefal Espresso 34cm 補進本分類比較池，重點是34cm、不沾炒鍋、玻璃蓋，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "逢年過節要炒一大盤米粉，34 公分不沾炒鍋有空間把配料翻拌均勻。蓋上隨附的玻璃蓋燜煮，還能看見湯汁吸收的情形。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEES01-A900IQ6X3"],
     "pros": [
       "價格實惠",
       "34cm 適合家庭快炒"
@@ -2015,7 +2034,8 @@
       "牛奶鍋",
       "小鍋"
     ],
-    "description": "Fissler Cianmic 補進本分類比較池，重點是不沾塗層、單柄、牛奶鍋，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "清晨只煮一碗牛奶燕麥粥，用瓷安系列的單柄牛奶鍋就足夠。陶瓷不沾內層方便攪拌，起鍋時也好把粥倒進碗裡。",
+    "descriptionSources": ["https://www.etmall.com.tw/i/7912146"],
     "pros": [
       "適合少量加熱與副食品",
       "Fissler 品牌質感佳"
@@ -2113,7 +2133,8 @@
       "非配件/非鍋蓋",
       "Costco 評價 4.3 / 369 則"
     ],
-    "description": "TETSU 窒化鐵炒鍋在 Costco 評論數高，適合想從不沾鍋轉向鐵鍋的人。",
+    "description": "經常做蛋炒飯或炒麵，30 公分的弧形鍋身方便沿著鍋壁把配料拌回中央。這款窒化鐵炒鍋適合習慣用鐵鍋快炒的家庭。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/TETSU-Nitriding-Iron-Wok-30-cm/p/136446"],
     "pros": [
       "369 則評論，評價基礎厚",
       "鐵鍋耐用度與火力適應性佳"
@@ -2212,7 +2233,8 @@
       "適用多種爐具",
       "Costco 評價 5 / 32 則"
     ],
-    "description": "Costco 評價不錯的鍋具候選，排除配件與耗材，只補正常新品鍋具。",
+    "description": "直徑 26 公分的單柄深煎鍋能裝約 4.35 公升，煎過排骨後還能加水和白蘿蔔一起燜。玻璃上蓋方便隨時查看湯量。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Circulon-A1-Non-Stick-Saute-Pan-With-Glass-Lid-26-cm/p/151585"],
     "pros": [
       "用途明確",
       "價格與評價具參考性"
@@ -2313,7 +2335,8 @@
       "可拆式把手",
       "Costco 評價 5 / 6 則"
     ],
-    "description": "Costco 評價不錯的鍋具候選，排除配件與耗材，只補正常新品鍋具。",
+    "description": "櫥櫃深度有限，可把手柄拆下再收鍋。奶茶粉六件組含 28 公分平底鍋、26 公分炒鍋與 18 公分湯鍋，煎蛋、炒菜和煮麵都有合適尺寸。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Tefal-Ingenio-Non-Stick-Cookware-with-Lid-6-Piece-Set-Milk-Tea-Pink/p/141472"],
     "pros": [
       "用途明確",
       "價格與評價具參考性"
@@ -2415,7 +2438,8 @@
       "可堆疊收納；全爐具含電磁爐適用",
       "整組重量 2.683kg；中國製"
     ],
-    "description": "ZWILLING 7 月新品把 16cm、20cm 兩種湯鍋做成可堆疊、共用可拆手柄的 5 件組，適合小宅或露營收納；18/10 不鏽鋼三層鍋身可用於各式爐具。",
+    "description": "想在同一格抽屜收好大小湯鍋，拆下手柄就能堆疊。五件組配有 1.5 和 3 公升不鏽鋼鍋及玻璃蓋，電磁爐也能用。",
+    "descriptionSources": ["https://www.zwilling.com.tw/products/1034435"],
     "pros": [
       "可拆手柄與堆疊設計節省空間",
       "兩種容量兼顧小份與家庭料理",
@@ -2522,7 +2546,8 @@
       "瓦斯爐、電磁爐等爐具適用",
       "重量 1.28kg；義大利製；環保吊卡包裝無外盒"
     ],
-    "description": "BALLARINI 2026 年 7 月 LEDRO 新品以義大利製、再生鋁鍋身、無 PFAS 陶瓷塗層與 Thermopoint 感溫點，補上現有鍋具中偏永續材質的 28cm 電磁爐炒鍋。",
+    "description": "初學炒菜還抓不準下鍋時間，可以看手柄上的紅綠感溫點。這只義大利製 28 公分陶瓷不沾炒鍋採再生鋁鍋身，適用電磁爐。",
+    "descriptionSources": ["https://www.zwilling.com.tw/products/1027801"],
     "pros": [
       "28cm 炒鍋用途廣，瓦斯爐與電磁爐皆可使用",
       "100% 再生鋁鍋身與不含 PFAS、重金屬的陶瓷塗層有明確差異",
@@ -2628,7 +2653,8 @@
       "瓦斯爐、電磁爐、電陶爐、鑄鐵爐與烤箱適用",
       "只能手洗"
     ],
-    "description": "28cm 三層金屬鍋身搭配 Sol-gel 陶瓷不沾塗層，以 NT$899 補入 IKEA 平價官方通路選擇；適用電磁爐及烤箱。",
+    "description": "做西班牙烘蛋時，可先在爐上煎香馬鈴薯，再連鍋送進烤箱讓蛋面上色。這只 28 公分陶瓷不沾平底鍋用後需手洗。",
+    "descriptionSources": ["https://www.ikea.com.tw/zh/products/cookware/pans/hemkomst-art-60580100"],
     "pros": [
       "官方台灣通路價格低且線上有貨",
       "不鏽鋼夾鋁有助快速均勻傳熱",
@@ -2737,7 +2763,8 @@
       "適用瓦斯爐、電陶爐與烤箱；不適用 IH",
       "隨附蒸架與食譜"
     ],
-    "description": "Rinnai RBO-MN22(WH) 是 3.4L 無水調理鍋，可在瓦斯、電陶爐與烤箱間使用，但不支援 IH。",
+    "description": "白色 22 公分鑄鋁無水調理鍋適合用蔬菜本身的水分燜煮，另附蒸架可蒸點心。能用在瓦斯爐和烤箱，家用 IH 爐則不適用。",
+    "descriptionSources": ["https://www.unbox.tw/product/%E3%80%90rinnai-%E6%9E%97%E5%85%A7%E3%80%91leggiero-%E7%84%A1%E6%B0%B4%E8%AA%BF%E7%90%86%E9%8D%8B-22cm-%E7%99%BD%E8%89%B2-rbo-mn22wh"],
     "pros": [
       "1.7kg 比鑄鐵鍋輕，仍可做無水與燉煮料理",
       "官方明列容量、尺寸、材質及適用熱源",
@@ -2846,7 +2873,8 @@
       "適用瓦斯、電爐、電陶爐、IH 與烤箱",
       "法國製、無化學不沾塗層；需開鍋養鍋"
     ],
-    "description": "de Buyer 5214.28 是法製 28cm 藍碳鋼深型鍋，以 4L 容量、IH 相容與可養鍋表面補足無塗層鐵鍋帶。",
+    "description": "想自己開鍋養鍋，可選無不沾塗層的法國藍碳鋼鄉村煎鍋。直徑 28 公分、鍋壁高 7 公分，炒整份馬鈴薯塊時有翻動空間。",
+    "descriptionSources": ["https://media1.debuyer.com/img/cms/Catalogues/2024/CATALOGUE%20DEBUYER%202024-ENGLISH_24-07.pdf#page=24", "https://www.tw.coupang.com/products/de-Buyer-%E7%95%A2%E8%80%B6-%E8%BC%95%E7%A4%A6%E8%97%8D%E9%90%B5%E7%B3%BB%E5%88%97-%E5%96%AE%E6%9F%84%E6%B7%B1%E7%85%8E%E7%82%92%E9%8D%8B-5214.28-1960g%2C-28cm%2C-1%E5%80%8B-466833169661956?itemId=466833169694727&vendorItemId=466833169678337"],
     "pros": [
       "28cm、4L 深型鍋身可煎、炒、燉與烤箱料理",
       "無化學塗層且適用包含 IH 的多種熱源",
@@ -2936,7 +2964,8 @@
     "配件：此選定版本為單柄平底鍋；不把通用材質段的玻璃蓋文字推為附蓋",
     "產地：義大利"
   ],
-  "description": "Titan Pro Green為2025引進的陶瓷不沾鍋新系列，完整SKU51094-28是28cm單柄平底鍋，與舊catalog只有Titan28cm未具體SKU的款式分別保留。台灣俊欣行代理通路仍有可下單單鍋頁，不能用IUSE官網缺貨狀態推原廠停產。",
+  "description": "墨綠色單柄平底鍋採鈦強化層與陶瓷不沾鍋面，28 公分的鍋口適合攤煎薄餅。可用 IH 電磁爐，這款不能放進烤箱。",
+  "descriptionSources": ["https://www.sambonet.com/en-gb/frypan-/51094-28.html", "https://www.pinkoi.com/product/SuvhBf3L"],
   "pros": [
     "原廠完整料號、EAN及引進年份可核",
     "陶瓷塗層與不鏽鋼複合鍋底，適用IH",

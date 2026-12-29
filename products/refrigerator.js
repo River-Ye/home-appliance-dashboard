@@ -33,7 +33,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "兩人平日帶便當，週末才去市場補貨，268 公升雙門冰箱可分開放熟食和冷凍備料。冰溫保鮮區方便收納近期要煮的魚肉，機身高約 150.5 公分。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/double-door/nr-b271tv.html", "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-NR-B271TV-S1-268L-%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-%E6%99%B6%E9%88%A6%E9%8A%80-11252956.html"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -144,7 +145,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "租屋處上方已有吊櫃，這台晶鈦銀雙門冰箱機身高約 127.8 公分，安裝時記得另留散熱空間。167 公升容量可分開存放牛奶和冷凍水餃。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/double-door/nr-b171tv.html", "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-NR-B171TV-S1-167L-%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-%E6%99%B6%E9%88%A6%E9%8A%80-11252958.html"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -255,7 +257,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "早餐常喝鮮奶、晚餐習慣煮冷凍麵，這款星辰銀雙門冰箱分成 161 公升冷藏和 56 公升冷凍。機身寬 55.5 公分，適合窄廚房分區收納。",
+    "descriptionSources": ["https://www.lg.com/tw/refrigerators/top-freezer/gn-l217svn/"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -366,7 +369,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "廚房橫向空間有限，想善用高度收納一週的蔬果與飲料，可以量量這台寬 55.5、高 168 公分的變頻雙門冰箱。總容量為 266 公升。",
+    "descriptionSources": ["https://www.lg.com/tw/refrigerators/top-freezer/gn-l266svn/"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -475,7 +479,11 @@
       "節能：一級能效有標示",
       "PChome 台灣公司貨，含標準安裝及舊機回收"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "準備便當時，可用新鮮急凍結室的冷卻模式散去配菜餘熱。想把魚肉切成薄片，可先放進 −3°C 微凍結室，表面微凍後更好切。95 公升蔬果室能把番茄和葉菜分層收納。",
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/refrigerator/three-door/nr-c505xv.html",
+      "https://pmst.panasonic.com.tw/PSMIOUT/DL/DLFiles/3111/0_H_27249.pdf#page=11"
+    ],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -590,7 +598,8 @@
       "節能：一級能效有標示",
       "配送：可選宅配、金亞物流或門市取貨"
     ],
-    "description": "Panasonic NR-D505XV-W 是 500 公升四門變頻冰箱，一級能效。機身寬 72.5 公分，丈量時還要留出散熱與開門空間。",
+    "description": "冰箱前方有中島，拿牛奶時可以只開上層其中一扇門，需要收整盤菜再把兩側都打開。這款雪霧白四門冰箱容量 500 公升，機身深 69.5 公分。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/four-door/nr-d505xv.html", "https://www.okonline.com.tw/product/detail/2116859"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -700,7 +709,8 @@
       "節能：一級能效有標示",
       "PChome 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "習慣把魚片和肉片分裝冷凍，可以用鋁盤加速冷凍，再收進下層冷凍室。這款琉璃白雙門機寬 59.5 公分，另有可調溫的保鮮室收納近期食材。",
+    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_03.php?pid=HRBN5366DF"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -805,7 +815,8 @@
       "節能：一級能效有標示",
       "排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "想在小廚房分開收納蔬果和冷凍食品，這台寬 60 公分的星燦灰三門冰箱，蔬果室與冷凍室各有 79 公升。夏天常喝冰飲也能用自動製冰。",
+    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=04&prod=RV41C", "https://24h.pchome.com.tw/prod/DPACGV-A900BFMAY"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -916,7 +927,8 @@
       "節能：一級能效有標示",
       "排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "合租公寓常把熟食、水果和醬料放在同一台冰箱，奈米鈦濾網有助減少異味。這款星燦灰雙門冰箱容量 275 公升，寬 56 公分，採右開門。",
+    "descriptionSources": ["https://www.trplus.com.tw/p/016800064", "https://hitachi-homeappliances.com.tw/upload/products/pgroup24192510022329.jpg"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -1026,7 +1038,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "一人住也會自己下廚，237 公升雙門冰箱可分開存放生鮮、便當與冷凍食品。機身寬 55.5 公分，環繞式冷流能把冷空氣送往不同層架。",
+    "descriptionSources": ["https://www.samsung.com/tw/support/home-appliances/-minimalist-series-double-door-refrigerator-rt22m4015s8tw-product-specifications/"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -1137,7 +1150,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "套房想把飲料和冷凍食品分開放，又不常囤貨，這台 117 公升直冷式雙門冰箱寬約 47 公分。上層放常拿的飲料，下層則可冷凍冰品。",
+    "descriptionSources": ["https://www.sampo.com.tw/spec.aspx?pd=1766", "https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-%E6%98%9F%E6%BC%BE%E7%BE%8E%E6%BB%BF%E4%B8%8A%E5%86%B7%E8%97%8F%E4%B8%8B%E5%86%B7%E5%87%8D%E8%AE%8A%E9%A0%BB%E7%8E%BB%E7%92%83%E7%9B%B4%E5%86%B7%E5%BC%8F%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-SR-F12GD-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-%E8%88%8A%E6%A9%9F%E5%9B%9E%E6%94%B6-12028482.html"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -1249,7 +1263,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "每週上菜市場買一大袋青菜，加大的蔬果保鮮室方便把整把葉菜和水果集中收好。這款 430 公升雙門冰箱寬、深各約 70 公分，採一級能效變頻設計。",
+    "descriptionSources": ["https://www.sanyo.com.tw/storage/app/uploads/public/664/17b/c67/66417bc6780f8675205134.pdf#page=10", "https://tw.buy.yahoo.com/gdsale/%E9%A0%90%E8%B3%BC%E5%95%86%E5%93%81-%E9%A0%90%E8%A8%884-1%E5%BE%8C%E4%BE%9D%E5%BA%8F%E7%99%BC%E8%B2%A8-SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-430%E5%85%AC%E5%8D%87%E4%B8%80%E7%B4%9A%E8%83%BD%E6%95%88%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-SR-V430-10961354.html"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -1361,7 +1376,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "廚房走道窄，機身深約 59 公分的雙門冰箱方便靠著櫥櫃安排。250 公升容量內設有大型蔬果室和冰溫室，可以把葉菜和鮮魚分開收納。",
+    "descriptionSources": ["https://www.sanyo.com.tw/product-detail/515"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -1472,7 +1488,8 @@
       "節能：一級能效有標示",
       "東隆電器台灣新品；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "租屋處只剩一小段牆面，寬 48 公分的雙門機身適合先拿來比對櫃位。156 公升容量讓早餐食材和冷凍麵包各有地方放，機頂還需保留散熱間距。",
+    "descriptionSources": ["https://www.sanyo.com.tw/product-detail/714"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -1578,7 +1595,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "想替工作室添一台冰箱放便當、牛奶和冰塊，這台 192 公升雙門機高度約 134.5 公分，冷藏室能分六段調溫，方便按食材需求調整。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-192L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C192BV1-10126857.html"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -1690,7 +1708,8 @@
       "節能：一級能效有標示",
       "PChome 24h 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "每天要替家人準備便當，460 公升雙門冰箱的強化玻璃層架方便分層擺放餐盒。蔬果室設在冷藏室內，拿配菜和雞蛋時開同一扇門即可。",
+    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=RV469"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -1795,7 +1814,8 @@
       "節能：一級能效有標示",
       "老王電器列含標準安裝與舊機回收，配送範圍及特殊搬運費另確認"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "想換大一點的雙門冰箱又不打算重做櫥櫃，這台鈦金銀機身寬 70 公分，利用薄壁設計提供 466 公升容量。上層冷凍方便拿常吃的冰品。",
+    "descriptionSources": ["https://www.samsung.com/tw/refrigerators/top-mount-freezer/rt6300c-top-mount-freezer-optimal-fresh-and-space-max-466l-silver-rt47cg662as9tw/"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -1904,7 +1924,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "早晚都會拿鮮奶、優格和便當，上冷藏下冷凍的配置能減少彎腰次數。這款琉璃白雙門機寬 59.5 公分，有 350 公升容量和觸控面板。",
+    "descriptionSources": ["https://www.sampo.com.tw/spec.aspx?pd=1602", "https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-%E4%B8%80%E7%B4%9A%E8%AE%8A%E9%A0%BB350L%E7%8E%BB%E7%92%83%E5%85%A9%E9%96%80%E8%A7%B8%E6%8E%A7%E9%9D%A2%E6%9D%BF%E4%B8%8A%E5%86%B7%E8%97%8F%E4%B8%8B%E5%86%B7%E5%87%8D%E5%86%B0%E7%AE%B1-SR-C35GD-%E7%90%89%E7%92%83%E7%99%BD%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11166110.html"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -2009,7 +2030,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "家裡常買整袋冷凍水餃，這台鈦金黑雙門冰箱有 96 公升冷凍空間，活動式製冰盒能挪出位置。另有 274 公升冷藏空間收納飲料和備料。",
+    "descriptionSources": ["https://www.sampo.com.tw/pdetail.aspx?pd=1394", "https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-370L-%E4%B8%80%E7%B4%9A%E8%AE%8A%E9%A0%BB-%E6%98%9F%E7%BE%8E%E6%BB%BF%E5%85%A9%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1-SR-C37D-K5-%E9%88%A6%E9%87%91%E9%BB%91-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-%E8%88%8A%E6%A9%9F-10265782.html"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -2120,7 +2142,8 @@
       "節能：一級能效有標示",
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
-    "description": "聚焦台灣可信通路新品，依容量、門型、變頻節能、品牌售後與大型家電安裝便利性排序。",
+    "description": "小廚房擔心冰箱突出走道，星辰灰這款機身深約 59.7 公分，還要另留散熱空間。187 公升冷藏室可放便當和水果，冷凍區另有 63 公升。",
+    "descriptionSources": ["https://www.sampo.com.tw/pdetail.aspx?pd=1392", "https://tw.buy.yahoo.com/gdsale/%E9%A0%90%E8%B3%BC-SAMPO%E8%81%B2%E5%AF%B6-250L-%E4%B8%80%E7%B4%9A%E8%AE%8A%E9%A0%BB-%E6%98%9F%E7%BE%8E%E6%BB%BF%E5%85%A9%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1-SR-C25D-G6-%E6%98%9F%E8%BE%B0%E7%81%B0-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-10265781.html"],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -2231,7 +2254,8 @@
       "節能補助/減稅標示",
       "Costco 評價 4.7 / 411 則"
     ],
-    "description": "Sharp 253L 變頻雙門冰箱在 Costco 評價量非常高，適合小家庭或第二台冰箱。",
+    "description": "習慣一打開上門就拿到冰塊或冷凍早餐，這款白色雙門冰箱採上冷凍設計。寬 54.5 公分、總容量 253 公升，適合寬度受限的小家庭廚房。",
+    "descriptionSources": ["https://tw.sharp/products/sj-h25y-wh"],
     "pros": [
       "411 則評論、4.7 分，評價基礎厚",
       "容量與價格適合小家庭"
@@ -2330,7 +2354,8 @@
       "110V / 60Hz",
       "一級能效"
     ],
-    "description": "351 公升雙門冰箱，上層冷凍室 82 公升、冷藏室 269 公升，機身寬 60 cm。",
+    "description": "平常買生鮮多、冷凍食品少，這款石墨黑雙門冰箱將 269 公升留給冷藏，另有 82 公升上層冷凍室。機身寬 60 公分，方便沿著廚具安排。",
+    "descriptionSources": ["https://www.samsung.com/tw/refrigerators/top-mount-freezer/rt5300c-top-mount-freezer-spacemax-350l-black-rt35cg562cb1tw/"],
     "pros": [
       "評論數與評分具參考性",
       "容量與電壓資訊清楚"
@@ -2435,7 +2460,8 @@
       "重量：90公斤",
       "Costco 評價 4.8 / 334 則"
     ],
-    "description": "Costco 評價不錯的冰箱候選，依容量、能效、門型與搬運條件補進比較。",
+    "description": "週末常煮大鍋湯、備好全家幾天的菜，650 公升雙門冰箱方便集中收納。機身寬約 80.5 公分、深約 78 公分，搬進廚房前要先量玄關和轉角。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/Panasonic-650-L-Double-Door-Inverter-Fridge-NR-B65CV-S/p/138021"],
     "pros": [
       "評論數與評分具參考性",
       "容量與電壓資訊清楚"
@@ -2539,7 +2565,8 @@
       "能源效率 1 級；年耗電 324 度；能源因數值 27",
       "110V / 60Hz；機重 111kg，需先確認門寬、搬運、舊機回收與插座"
     ],
-    "description": "SHARP 2026 年台灣新品以 575L、四門無中柱與 209L 大冷凍室，補上兼顧一級能效、微凍保鮮及大量冷凍收納的十字對開選擇。",
+    "description": "習慣到量販店買家庭號肉品和冷凍調理包，這款十字對開四門冰箱有 209 公升冷凍空間，約占總容量三成六。近期要煮的肉片還可放進微凍保鮮室。",
+    "descriptionSources": ["https://tw.sharp/products/sj-df58g-bk"],
     "pros": [
       "575L 容量中有 209L 冷凍室，適合冷凍食材比例高的家庭",
       "四門無中柱、微凍保鮮、水霧冷藏與 PCI 除菌功能完整",
@@ -2654,7 +2681,8 @@
       "一級能源效率；月耗電 23 度、年耗電 276 度",
       "110V / 60Hz；淨重 106kg，需先確認門寬、搬運動線與舊機回收"
     ],
-    "description": "HITACHI 日本製 614L 六門旗艦，以真空冰溫、低溫冷藏、急速冷凍與三層冷凍收納，兼顧高階保鮮和 68.5cm 窄身寬度。",
+    "description": "常買魚排、牛肉和整袋青菜，約零下 1°C 的真空冰溫室可放近期要煮的魚肉，115 公升蔬果室另外收納葉菜。日製六門機身寬 68.5 公分。",
+    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_03.php?pid=RHW620YJ"],
     "pros": [
       "614L 容量中整合真空冰溫、低溫冷藏與 128L 下層冷凍室",
       "68.5cm 機身寬度相對容易配置，且官方本體尺寸、重量與散熱間距完整",
@@ -2763,7 +2791,8 @@
       "尺寸：寬 65 x 深 69.9 x 高 182.1 cm",
       "一級能源效率、約 15dB 靜音；台灣 110V / 60Hz"
     ],
-    "description": "Mitsubishi Electric MR-WX53C 以 65cm 窄身、六門獨立分區與可拆洗製冰管路，補入日製中大型冰箱。",
+    "description": "一次備好幾餐的絞肉，可以利用約零下 7°C 的瞬冷凍功能，料理時再取出需要的份量。這款日製六門冰箱寬 65 公分，製冰給水管路也能拆洗。",
+    "descriptionSources": ["https://www.mitsubishielectric.com.tw/product1_list/home/refrigerator/PRODUCT_MR_WX53C.html"],
     "pros": [
       "65cm 寬容納 525L，適合較窄冰箱位",
       "六室獨立、超冰保鮮 D 與瞬冷凍兼顧分類保存",
@@ -2877,7 +2906,8 @@
       "安裝：官方型錄最小散熱間隙上方5cm、左右各0.5cm；最小裝設深度含腳架70.9cm，需另留開門與搬運空間",
       "電力：110V／60Hz（台灣可信通路 exact-model 規格）"
     ],
-    "description": "65cm寬的543L六門日製機，加入SMART AI學習各庫室使用習慣與埋入式製冰水箱，讓生鮮分區及層架調整更方便。機身高183.3cm、重117kg，購買前需核對櫃位散熱與搬運路徑。",
+    "description": "喜歡在家做冰咖啡，埋入式製冰水箱能讓出層架空間，高瓶鮮奶也好安排。星光白日製六門機有 543 公升容量，能學習各個隔間的使用習慣。",
+    "descriptionSources": ["https://www.mitsubishielectric.com.tw/home/refrigerator/assets/Mitsubishi_Fridge_202608.pdf", "https://24h.pchome.com.tw/prod/DPAC34-A900KEBDC"],
     "pros": [
       "65cm寬機身提供543L分區容量，適合需要多門收納的家庭",
       "SMART AI配合獨立隔間及保鮮功能，減少日常手動設定",
@@ -2982,7 +3012,8 @@
       "電壓／頻率：110V／60Hz（台灣公司貨）",
       "安裝：含基本運送、拆箱定位與回收舊機；確認門寬、樓層及散熱空間"
     ],
-    "description": "同為500L四門機種，NR-D507XGS新增符合2027年新1級的能效規格及霧面玻璃外觀，可與既有NR-D505XV鋼板款並列比較。官方年耗電276度、AI ECONAVI及nanoe X適合重視保鮮、節能與智慧連線的家庭。",
+    "description": "週末買回整盒肉片，可以分成近期要用的微凍食材和需急凍的備料，葉菜另外放進保濕蔬果室。這款沐霜銀玻璃四門冰箱容量 500 公升。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/four-door/nr-d507xgs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KIO2T"],
     "pros": [
       "官方確認符合2027年新1級能效，年耗電276度",
       "500L四門整合微凍結、新鮮急凍與自動製冰",
@@ -3075,7 +3106,8 @@
       "電壓／頻率：110V／60Hz；電動機額定消耗75W、除霜輸入130W",
       "安裝：官方建議售價未明示含安裝；需預留左右各10mm、上方與後方各50mm散熱空間，實際搬運與施工另向授權經銷確認"
     ],
-    "description": "既有313L HRBN5366DF的330L同系列新分支，保留舊款並列比較容量、耗電與價格。59.5cm窄身提供115L下冷凍空間及可切換保鮮室；27400元是台灣原廠右開建議售價，實際現貨、成交價與交期待授權經銷確認。",
+    "description": "需要下冷凍又常買大包裝食材，這款漸層琉璃黑雙門冰箱有 115 公升冷凍空間，附急速冷凍鋁盤。右開機身寬 59.5 公分、高 190 公分。",
+    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=HRBN5366DF1", "https://hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=HRBN5366DF1"],
     "pros": [
       "59.5cm窄身提供330L容量與115L下冷凍抽屜",
       "原廠台灣型號確認110V／60Hz，提供台灣官方產品與售後入口",
@@ -3173,7 +3205,8 @@
       "電壓／頻率：110V／60Hz（官方說明書第5頁）",
       "安裝：含基本運送／定位或標準安裝；樓層、偏遠地區、拆門與特殊搬運另計"
     ],
-    "description": "官方目前標示為新款的450L 3門冰箱，霧面玻璃外觀與AI ECONAVI智慧節能，符合2027年新1級規格。適合依容量、門向與實際擺放空間比較；不以新品標記推定明確上市日期。",
+    "description": "在家煮火鍋想自己切薄肉片，可先把肉塊放進零下 3°C 微凍結室，等表面稍硬再切。這款 450 公升三門冰箱採沐霜白霧面玻璃，向右開門。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/three-door/nr-c457hgs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KJNVR"],
     "pros": [
       "450L容量與3門分區，可依家庭採買量選擇",
       "官方年耗電264度，符合2027年新1級",
@@ -3265,7 +3298,8 @@
       "電壓／頻率：110V／60Hz（官方說明書第5頁）",
       "安裝：含基本運送／定位或標準安裝；樓層、偏遠地區、拆門與特殊搬運另計"
     ],
-    "description": "官方目前標示為新款的450L 3門冰箱，霧面鋼板外觀與AI ECONAVI智慧節能，符合2027年新1級規格。適合依容量、門向與實際擺放空間比較；不以新品標記推定明確上市日期。",
+    "description": "冰霧銀霧面鋼板適合搭配金屬色廚具。這台 450 公升三門機有微凍結室，方便準備隔天要煎的魚排，冷凍室也有照明，找小包食材更容易。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/three-door/nr-c457hvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KJNRO"],
     "pros": [
       "450L容量與3門分區，可依家庭採買量選擇",
       "官方年耗電264度，符合2027年新1級",
@@ -3357,7 +3391,8 @@
       "電壓／頻率：110V／60Hz（官方說明書第5頁）",
       "安裝：含基本運送／定位或標準安裝；樓層、偏遠地區、拆門與特殊搬運另計"
     ],
-    "description": "官方目前標示為新款的385L 3門冰箱，霧面鋼板外觀與AI ECONAVI智慧節能，符合2027年新1級規格。適合依容量、門向與實際擺放空間比較；不以新品標記推定明確上市日期。",
+    "description": "偏好暖灰米色廚房、冰箱門要往右開，可以量量這台寬 60 公分的三門機。385 公升容量裡另有魚肉保鮮室，晚餐備料能和水果分開擺。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/three-door/nr-c387hvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KJNPY"],
     "pros": [
       "385L容量與3門分區，可依家庭採買量選擇",
       "官方年耗電264度，符合2027年新1級",
@@ -3450,7 +3485,8 @@
       "電壓／頻率：110V／60Hz（官方說明書第5頁）",
       "安裝：含標準安裝，偏遠地區與外島不送，特殊搬運費另詢"
     ],
-    "description": "官方目前標示為新款的385L 3門冰箱，霧面鋼板外觀與AI ECONAVI智慧節能，符合2027年新1級規格。適合依容量、門向與實際擺放空間比較；不以新品標記推定明確上市日期。",
+    "description": "流理台動線需要冰箱門往左開，這款暖灰米三門冰箱提供左開配置。機身寬 60 公分，魚肉另有專用保鮮室，拿蔬菜和備料時不必翻找同一層。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/three-door/nr-c387hvs.html", "https://24h.pchome.com.tw/prod/DPACEM-A900KO5E0"],
     "pros": [
       "385L容量與3門分區，可依家庭採買量選擇",
       "官方年耗電264度，符合2027年新1級",
@@ -3543,7 +3579,8 @@
       "電壓／頻率：110V／60Hz；台灣公司貨，使用接地插座並依原廠要求保留散熱空間",
       "安裝：含基本運送／定位或標準安裝；樓層、偏遠地區、拆門與特殊搬運另計"
     ],
-    "description": "官方目前標示為新款的578L 3門冰箱，霧面鋼板外觀與AI ECONAVI智慧節能，符合2027年新1級規格。適合依容量、門向與實際擺放空間比較；不以新品標記推定明確上市日期。",
+    "description": "冰箱深處的小罐調味料常被大鍋擋住，冷藏室的環繞照明方便看清後排。這款冰霧白三門機有 578 公升容量，也能用微凍解功能準備肉類料理。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/three-door/nr-c587tvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KJPA2"],
     "pros": [
       "578L容量與3門分區，可依家庭採買量選擇",
       "官方年耗電300度，符合2027年新1級",
@@ -3635,7 +3672,8 @@
       "電壓／頻率：110V／60Hz；台灣公司貨，使用接地插座並依原廠要求保留散熱空間",
       "安裝：含基本運送／定位或標準安裝；樓層、偏遠地區、拆門與特殊搬運另計"
     ],
-    "description": "官方目前標示為新款的496L 3門冰箱，霧面鋼板外觀與AI ECONAVI智慧節能，符合2027年新1級規格。適合依容量、門向與實際擺放空間比較；不以新品標記推定明確上市日期。",
+    "description": "想在寬度有限的廚房收進接近五百公升的三門冰箱，這款機身寬 69.5 公分、深 78 公分。496 公升容量配合冷藏室環繞照明，方便找後排食材。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/three-door/nr-c497tvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KJORL"],
     "pros": [
       "496L容量與3門分區，可依家庭採買量選擇",
       "官方年耗電276度，符合2027年新1級",
@@ -3727,7 +3765,8 @@
       "電壓／頻率：110V／60Hz；台灣公司貨，使用接地插座並依原廠要求保留散熱空間",
       "安裝：含基本運送／定位或標準安裝；樓層、偏遠地區、拆門與特殊搬運另計"
     ],
-    "description": "官方目前標示為新款的650L 2門冰箱，霧面鋼板外觀與AI ECONAVI智慧節能，符合2027年新1級規格。適合依容量、門向與實際擺放空間比較；不以新品標記推定明確上市日期。",
+    "description": "大家庭常在年節囤整箱飲料和多盤菜，650 公升雙門配置能集中擺放大份量食材。冷藏室採環繞照明，冰霧銀鋼板門片向右開，需預留轉身空間。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/double-door/nr-b657tvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KJO9B"],
     "pros": [
       "650L容量與2門分區，可依家庭採買量選擇",
       "官方年耗電324度，符合2027年新1級",
@@ -3819,7 +3858,8 @@
       "電壓／頻率：110V／60Hz；台灣公司貨，使用接地插座並依原廠要求保留散熱空間",
       "安裝：含基本運送／定位或標準安裝；樓層、偏遠地區、拆門與特殊搬運另計"
     ],
-    "description": "官方目前標示為新款的580L 2門冰箱，霧面鋼板外觀與AI ECONAVI智慧節能，符合2027年新1級規格。適合依容量、門向與實際擺放空間比較；不以新品標記推定明確上市日期。",
+    "description": "每週一次買齊魚肉、蔬菜和乳品，580 公升雙門冰箱能分層收納。準備晚餐時可用微凍解功能處理肉品，冷藏室環繞燈光也方便清點剩餘食材。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/double-door/nr-b587tvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KJO5L"],
     "pros": [
       "580L容量與2門分區，可依家庭採買量選擇",
       "官方年耗電300度，符合2027年新1級",
@@ -3912,7 +3952,8 @@
       "安裝：含基本運送／定位或標準安裝；樓層、偏遠地區、拆門與特殊搬運另計",
       "尺寸查核：官方寬695mm優先；myfone文字697mm與官方不一致，未採通路寬度"
     ],
-    "description": "官方目前標示為新款的498L 2門冰箱，霧面鋼板外觀與AI ECONAVI智慧節能，符合2027年新1級規格。適合依容量、門向與實際擺放空間比較；不以新品標記推定明確上市日期。",
+    "description": "兩人輪流下廚，想一眼看清還有哪些備料，這台 498 公升雙門冰箱用環繞燈光照亮冷藏室。機身寬 69.5 公分，深度則要留意有 78 公分。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/double-door/nr-b497tvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KJO1D"],
     "pros": [
       "498L容量與2門分區，可依家庭採買量選擇",
       "官方年耗電276度，符合2027年新1級",
@@ -4004,7 +4045,8 @@
       "電壓／頻率：110V／60Hz；台灣公司貨，使用接地插座並依原廠要求保留散熱空間",
       "安裝：含基本運送／定位或標準安裝；樓層、偏遠地區、拆門與特殊搬運另計"
     ],
-    "description": "官方目前標示為新款的422L 2門冰箱，霧面鋼板外觀與AI ECONAVI智慧節能，符合2027年新1級規格。適合依容量、門向與實際擺放空間比較；不以新品標記推定明確上市日期。",
+    "description": "上方有吊櫃或不想踮腳拿食材，這款 422 公升雙門冰箱機身高約 165 公分。冷藏室有環繞照明，安裝時記得把頂部散熱間距一併算進去。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/double-door/nr-b427tvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KJNX7"],
     "pros": [
       "422L容量與2門分區，可依家庭採買量選擇",
       "官方年耗電252度，符合2027年新1級",
@@ -4097,7 +4139,8 @@
       "電壓／頻率：110V／60Hz；需單獨使用15A以上插座並確認接地",
       "安裝：頂部至少10cm、兩側及背部至少2cm；另留開門取出層架與搬運路徑空間"
     ],
-    "description": "610L 四門對開冷藏配置，以無邊框霧面玻璃門板與符合2027年新1級的節能規格提供新選項；搭載nanoe X、環境氣氛燈與 IoT 智慧健康家電。2026-10-20 PChome exact SKU 可下單，交期由廠商聯絡約配，並非24小時到貨保證。",
+    "description": "一次處理全家一週的魚肉，可以分批急凍，隔天要煮的份量則留在微凍結室。這台 610 公升沐霜銀玻璃四門冰箱還支援手機連線，門面配有氣氛燈。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/four-door/nr-d617xgs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KH8OJ"],
     "pros": [
       "610L 分區整合微凍結、新鮮急凍與自動製冰",
       "官方年耗電300度，符合2027年新1級能效",
@@ -4196,7 +4239,8 @@
       "電壓／頻率：110V／60Hz；需單獨使用15A以上插座並確認接地",
       "安裝：頂部至少10cm、兩側及背部至少2cm；另留開門取出層架與搬運路徑空間"
     ],
-    "description": "610L 四門對開冷藏配置，以無邊框霧面鋼板門板與符合2027年新1級的節能規格提供新選項；搭載Ag 銀抑菌與冷凍室 LED 照明。2026-10-20 PChome exact SKU 可下單，交期由廠商聯絡約配，並非24小時到貨保證。",
+    "description": "常在晚餐前翻找冷凍肉片，冷凍室內的照明能幫忙辨認袋上標籤。這款冰霧銀鋼板四門機容量 610 公升，蔬菜則可整袋分放在保濕蔬果室。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/four-door/nr-d617xvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KGZSV"],
     "pros": [
       "610L 分區整合微凍結、新鮮急凍與自動製冰",
       "官方年耗電300度，符合2027年新1級能效",
@@ -4289,7 +4333,8 @@
       "電壓／頻率：110V／60Hz；需單獨使用15A以上插座並確認接地",
       "安裝：頂部至少10cm、兩側及背部至少2cm；另留開門取出層架與搬運路徑空間"
     ],
-    "description": "500L 四門對開冷藏配置，以無邊框霧面鋼板門板與符合2027年新1級的節能規格提供新選項；搭載Ag 銀抑菌與冷凍室 LED 照明。2026-10-20 PChome exact SKU 可下單，交期由廠商聯絡約配，並非24小時到貨保證。",
+    "description": "廚房前方有餐桌，想縮短開門時占用的走道空間，可看這台深 69.5 公分的四門冰箱。冰霧銀鋼板款容量 500 公升，另有微凍結室方便備餐。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/four-door/nr-d507xvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KH8K8"],
     "pros": [
       "500L 分區整合微凍結、新鮮急凍與自動製冰",
       "官方年耗電276度，符合2027年新1級能效",
@@ -4383,7 +4428,8 @@
       "電壓／頻率：110V／60Hz；需單獨使用15A以上插座並確認接地",
       "安裝：頂部至少10cm、兩側及背部至少2cm；另留開門取出層架與搬運路徑空間"
     ],
-    "description": "610L 三門單扇冷藏配置，以無邊框霧面玻璃門板與符合2027年新1級的節能規格提供新選項；搭載nanoe X、環境氣氛燈與 IoT 智慧健康家電。2026-10-20 PChome exact SKU 可下單，交期由廠商聯絡約配，並非24小時到貨保證。",
+    "description": "習慣一次打開整個冷藏區，清點全家一週的食材，這款沐霜銀三門冰箱提供 610 公升容量。蔬果室能調節濕度，也可搭配手機管理冰箱。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/three-door/nr-c617xgs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KH8WT"],
     "pros": [
       "610L 分區整合微凍結、新鮮急凍與自動製冰",
       "官方年耗電300度，符合2027年新1級能效",
@@ -4477,7 +4523,8 @@
       "電壓／頻率：110V／60Hz；需單獨使用15A以上插座並確認接地",
       "安裝：頂部至少10cm、兩側及背部至少2cm；另留開門取出層架與搬運路徑空間"
     ],
-    "description": "500L 三門單扇冷藏配置，以無邊框霧面玻璃門板與符合2027年新1級的節能規格提供新選項；搭載nanoe X、環境氣氛燈與 IoT 智慧健康家電。2026-10-20 PChome exact SKU 可下單，交期由廠商聯絡約配，並非24小時到貨保證。",
+    "description": "想替淺色廚房搭配白色霧面玻璃冰箱，這款三門機深約 69.5 公分，容量 500 公升。常買的生菜可放保濕蔬果室，肉類則能分批急凍備用。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/three-door/nr-c507xgs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KIXNF"],
     "pros": [
       "500L 分區整合微凍結、新鮮急凍與自動製冰",
       "官方年耗電276度，符合2027年新1級能效",
@@ -4570,7 +4617,8 @@
       "電壓／頻率：110V／60Hz；需單獨使用15A以上插座並確認接地",
       "安裝：頂部至少10cm、兩側及背部至少2cm；另留開門取出層架與搬運路徑空間"
     ],
-    "description": "610L 三門單扇冷藏配置，以無邊框霧面鋼板門板與符合2027年新1級的節能規格提供新選項；搭載Ag 銀抑菌與冷凍室 LED 照明。2026-10-20 PChome exact SKU 可下單，交期由廠商聯絡約配，並非24小時到貨保證。",
+    "description": "喜歡一次煮好多份便當，610 公升三門冰箱可以把分裝好的配菜急凍，冷凍室也有燈光方便按標籤找餐盒。暖灰米色門板採無邊框霧面鋼板。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/three-door/nr-c617xvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KH8H2"],
     "pros": [
       "610L 分區整合微凍結、新鮮急凍與自動製冰",
       "官方年耗電300度，符合2027年新1級能效",
@@ -4663,7 +4711,8 @@
       "電壓／頻率：110V／60Hz；需單獨使用15A以上插座並確認接地",
       "安裝：頂部至少10cm、兩側及背部至少2cm；另留開門取出層架與搬運路徑空間"
     ],
-    "description": "500L 三門單扇冷藏配置，以無邊框霧面鋼板門板與符合2027年新1級的節能規格提供新選項；搭載Ag 銀抑菌與冷凍室 LED 照明。2026-10-20 PChome exact SKU 可下單，交期由廠商聯絡約配，並非24小時到貨保證。",
+    "description": "下班常趕著煮飯，可以預先把肉片放進微凍結室，蔬菜則留在保濕抽屜裡。這款冰霧銀三門冰箱寬 72.5 公分，提供 500 公升分區收納空間。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/three-door/nr-c507xvs.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KH8MY"],
     "pros": [
       "500L 分區整合微凍結、新鮮急凍與自動製冰",
       "官方年耗電276度，符合2027年新1級能效",
@@ -4757,7 +4806,8 @@
       "電壓／頻率：110V；頻率未標示，交貨前須向原廠確認",
       "安裝：含標準安裝及舊機回收；需確認散熱、開門及搬運路徑空間"
     ],
-    "description": "日本製650L六門機型，機身寬75cm，整合全幅抑霜鮮凍、nanoe X及IoT。大型家電需另約配送時間，購買前請確認交期與搬運路線。",
+    "description": "常買大包裝海鮮，分裝後可利用全幅抑霜鮮凍空間平放，減少冷凍食材表面結霜。這款 650 公升霧晶白日製六門冰箱，寬度為 75 公分。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/six-door/nr-f653wx.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12307503"],
     "pros": [
       "650L六門分區，含獨立製冰與保鮮空間",
       "官方確認2027年新1級能效與全幅抑霜鮮凍",
@@ -4851,7 +4901,8 @@
       "電壓／頻率：110V；頻率未標示，交貨前須向原廠確認",
       "安裝：含標準安裝及舊機回收；需確認散熱、開門及搬運路徑空間"
     ],
-    "description": "日本製600L六門機型，機身寬68.5cm，整合全幅抑霜鮮凍、nanoe X及IoT。大型家電需另約配送時間，購買前請確認交期與搬運路線。",
+    "description": "想用窄機身收納大量冷凍備餐，鑽石黑日製六門機寬 68.5 公分，總容量 600 公升。煮好的配菜能分批急凍，冷凍區也有抑霜設計。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/six-door/nr-f603wx.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12307512"],
     "pros": [
       "600L六門分區，含獨立製冰與保鮮空間",
       "官方確認2027年新1級能效與全幅抑霜鮮凍",
@@ -4945,7 +4996,8 @@
       "電壓／頻率：110V／60Hz；台灣myfone exact-model規格明示",
       "安裝：含基本安裝與舊機回收；左右各5cm、上方30cm、後方10cm散熱空間依同型PChome規格圖；樓層與偏遠／特殊搬運另計"
     ],
-    "description": "260L 窄身變頻雙門冰箱，機身寬 56 公分，具可切換保鮮室與一級能效。所選為璀璨銀 XTW 版本。",
+    "description": "這週買魚、下週多買蔬菜，可以把保鮮室從約 1°C 的肉魚模式切換為約 5°C 的蔬果模式。璀璨銀右開雙門機容量 260 公升，上層供冷凍使用。",
+    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026_fridge_1203.pdf#page=15", "https://24h.pchome.com.tw/prod/DPACKO-A900KCQNK"],
     "pros": [
       "56cm窄身提供260L，適合小家庭與較窄擺放位",
       "冷藏204L／冷凍56L，保鮮室可切換肉魚與蔬果模式",
@@ -5044,7 +5096,8 @@
       "電壓／頻率：110V／60Hz；官方exact-model手冊第11頁，電動機額定消耗80W",
       "安裝：含基本安裝與舊機回收；官方手冊要求左右各5cm、上方30cm、後方10cm散熱空間，樓層與特殊搬運另計"
     ],
-    "description": "240L 變頻雙門冰箱，寬 56 公分、高 158 公分，適合小家庭或高度受限的廚房。選定璀璨銀 XTW 版本。",
+    "description": "小家庭想讓常用食材好拿，這台右開雙門冰箱高約 158 公分，上層冷凍有 56 公升。下方 184 公升冷藏區還能按魚肉或蔬果需求切換保鮮室溫度。",
+    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026_fridge_1203.pdf#page=15", "https://24h.pchome.com.tw/prod/DPACKO-A900KCQMY"],
     "pros": [
       "56cm窄身與158cm機高，提供240L分區容量",
       "保鮮室可在肉魚與蔬果模式間切換，台灣一級能效",
@@ -5143,7 +5196,8 @@
       "電壓／頻率：110V／60Hz。",
       "安裝：含標準安裝及舊機回收，特殊搬運另詢。"
     ],
-    "description": "台灣 Panasonic 日系上質系列 550L 日本製六門玻璃冰箱，機身寬 68.5 cm，整合抑霜鮮凍、急凍結與自動製冰。",
+    "description": "每週大量採買水果和生菜，115 公升保濕蔬果室方便分開收納，另有 103 公升冷凍室可放備餐。這款霧晶白日製六門冰箱機身深約 69.9 公分。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/six-door/nr-f553wx.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12308821"],
     "pros": [
       "提供 550L 六門分區，保留獨立微凍與蔬果室。",
       "台灣官方標示符合 2027 年新 1 級能效。",
@@ -5243,7 +5297,8 @@
       "電壓／頻率：110V／60Hz。",
       "安裝：含基本運送、拆箱定位及舊機回收，廠商約配。"
     ],
-    "description": "台灣 Panasonic 日系上質系列 520L 日本製六門玻璃冰箱，機身寬 65 cm，整合抑霜鮮凍、急凍結與自動製冰。",
+    "description": "預留位置較窄又想把食材分成多區，霧晶灰日製六門冰箱寬 65 公分，容量 520 公升。蔬果室占 110 公升，適合常備整顆高麗菜和長條蔬菜的家庭。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/six-door/nr-f523hx.html", "https://24h.pchome.com.tw/prod/DPACHE-A900KNVOR"],
     "pros": [
       "提供 520L 六門分區，保留獨立微凍與蔬果室。",
       "台灣官方標示符合 2027 年新 1 級能效。",
@@ -5341,7 +5396,8 @@
       "一級能源效率，原廠列每月耗電 25 kWh",
       "110 V／60 Hz，原廠手冊淨重 144 kg"
     ],
-    "description": "662 L 的日本製六門冰箱，65 cm 機身適合深度受限的櫥櫃配置，雙循環冷卻與獨立冰溫室方便分區保鮮。",
+    "description": "廚房牆面夠寬但走道較淺，這款日製六門冰箱寬 88 公分、深 65 公分，提供 662 公升容量。上下兩層冷凍室可分開收納常拿的冰品和大包肉品。",
+    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/manual/Instruction_Manual_R-GG670YJ_M.pdf", "https://24h.pchome.com.tw/prod/DPAC46-A900KKFEA"],
     "pros": [
       "65 cm 機身深度兼顧 662 L 容量",
       "獨立雙循環冷卻及真空冰溫室",
@@ -5453,7 +5509,8 @@
     "110V／60Hz；電動機額定消耗172W、電熱裝置160W",
     "原廠手冊：上方至少9cm、兩側各6cm；背面與開門空間依手冊及現場確認"
   ],
-  "description": "以70cm寬、430L容量與138L冷凍室，補上中型雙門冰箱中重視冷凍收納與PCI除菌的選擇。官方本體尺寸、64kg與110V/60Hz可由台灣手冊核對，適合預算約2.5萬元且能保留散熱空間的家庭。",
+  "description": "想用雙門冰箱存放大量冷凍食品，柔霧銀右開款有 138 公升冷凍室，約占總容量三分之一。兩個製冰盒都能移動，方便調整空間放進整袋水餃。",
+  "descriptionSources": ["https://www.tw.sharp/products/sj-px43-ss?v=1896"],
   "pros": [
     "138L冷凍室約占總容量32%，方便冷凍食材分區收納",
     "官方明示110V/60Hz、一級能效、PCI除菌與微凍保鮮",
@@ -5544,7 +5601,8 @@
     "110V／60Hz，電動機額定功率 75W，除霜輸入功率 150W",
     "散熱空間需預留上方至少 30 cm、兩側各 5 cm、背後 10 cm"
   ],
-  "description": "這台雙門冰箱把 570 公升容量中的 421 公升留給冷藏室。保鮮室可配合每週採買內容切換溫度，囤菜時能多出一個蔬果區，買魚或肉時可以改成較低溫。",
+  "description": "常備高瓶飲料和大罐醬料，可以調整門邊層架的高度。這台 570 公升右開雙門冰箱有 421 公升冷藏空間，保鮮室還能依魚肉或蔬果切換溫度。",
+  "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=HRTN8601DF1"],
   "pros": [
     "冷凍室有 149 公升，方便分裝一週的肉品與冷凍食材",
     "門邊層架能調整高度，製冰盒也可以移開",
@@ -5690,7 +5748,8 @@
     "電壓／頻率：110V／60Hz。",
     "安裝：配送前確認門寬、電梯、散熱及右開空間，先預約同址舊機回收。"
   ],
-  "description": "寬 60 cm 的五門機將 95L 蔬果室放在中段，常拿蔬果時少彎腰。急速冷凍和製冰各有獨立空間。",
+  "description": "每天都要拿青菜、水果，這款日製五門冰箱把 95 公升蔬果室放在中段，少彎腰就能取用。淺灰米右開機身寬 60 公分，也有獨立製冰空間。",
+  "descriptionSources": ["https://www.panasonic.com/tw/consumer/refrigerator/five-door/nr-e473br.html", "https://www.3uo.tw/ecommerce/NR-E473BR/"],
   "pros": [
     "機身寬 60 cm，在窄廚房也有 468L 容量。",
     "冷凍與急速冷凍分區，備餐和長期冷凍可分開。",

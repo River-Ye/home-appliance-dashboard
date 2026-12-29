@@ -34,7 +34,8 @@
       "尺寸：主機 寬 123.2 x 深 13.8 x 高 7.08 cm；後環繞喇叭 寬 12.95 x 深 14.04 x 高 20.13 cm；重低音 寬 24.9 x 深 24.9 x 高 25.18 cm",
       "重量：主機 7.3 kg；後環繞喇叭 3.4 kg；重低音 8.3 kg"
     ],
-    "description": "一次補齊天空聲道、後環繞與低頻，是最接近家庭劇院的一體式方案。",
+    "description": "電影裡的直升機從身後飛過時，這套 11.1.4 聲道聲霸有實體後環繞和向上發聲單體呈現方向，另配無線重低音補足引擎聲。",
+    "descriptionSources": ["https://www.samsung.com/tw/audio-devices/soundbar/q990f-black-hw-q990f-zw/"],
     "pros": [
       "包圍感最完整",
       "Samsung TV 可用 Q-Symphony"
@@ -130,7 +131,8 @@
       "尺寸：主機 寬 111.07 x 深 12 x 高 6.04 cm；重低音 寬 24.9 x 深 24.9 x 高 25.18 cm",
       "重量：主機 5.1 kg；重低音 7.2 kg"
     ],
-    "description": "改列正常新品頁的 Q 系列 5.1.2 聲道聲霸，適合想升級 Atmos 與重低音的客廳。",
+    "description": "想讓電視喇叭和聲霸一起發聲，這套 5.1.2 聲道組合可搭配相容三星電視啟用 Q-Symphony，還有無線重低音負責低頻。",
+    "descriptionSources": ["https://www.samsung.com/tw/audio-devices/soundbar/q800h-black-hw-q800h-zw/"],
     "pros": [
       "聲道規格比入門聲霸完整",
       "Samsung TV 搭配性好"
@@ -230,7 +232,8 @@
       "尺寸：主機 寬 95 x 深 11 x 高 6.4 cm；重低音 寬 21 x 深 38.8 x 高 38.8 cm",
       "重量：主機 3.1 kg；重低音 7.7 kg"
     ],
-    "description": "預算友善且有獨立重低音，適合把電視內建聲音升級到清楚有力。",
+    "description": "沙發背後沒地方擺喇叭，這組 3.1.2 聲道聲霸加無線重低音就能播放杜比全景聲，適合用兩件式音響在客廳看動作片。",
+    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-b600/specifications", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613"],
     "pros": [
       "價格好入手",
       "對白與低頻改善明顯"
@@ -332,7 +335,8 @@
       "尺寸：主機 寬 95 x 深 12.5 x 高 6.4 cm",
       "重量：主機 4.6 kg"
     ],
-    "description": "以九單體與 360 Spatial Sound Mapping 建立虛擬環繞，並保留 4K120、VRR 等新世代遊戲訊號直通。",
+    "description": "想把遊戲主機先接聲霸再接電視，Bar 7 支援 4K 120Hz 影像直通和 VRR。九個單體搭配空間校正，能依客廳配置調整音場。",
+    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-a7100/specifications", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565"],
     "pros": [
       "單件式即可提供天空聲道與寬廣音場",
       "HDMI 2.1 遊戲直通規格完整"
@@ -439,7 +443,8 @@
       "尺寸：主機 寬 117.8 x 深 11.06 x 高 7.5 cm",
       "重量：主機 5.9 kg"
     ],
-    "description": "音樂串流與多房間體驗強，外型俐落，適合不想擺重低音與後喇叭的人。",
+    "description": "已經用 Sonos 在家聽音樂，客廳可用單件式 Arc Ultra 接手電視音效。看電影支援杜比全景聲，平常也能透過 Wi-Fi 串流聽歌。",
+    "descriptionSources": ["https://assets.sonos.com/media-kits/hardware/sonos-arc-ultra/sonos-arc-ultrafactsheet.pdf", "https://www.kwildglamping.com/products/sonos-arc-ultra"],
     "pros": [
       "App 與串流體驗佳",
       "單件式好擺"
@@ -530,7 +535,8 @@
       "尺寸：主機 寬 94 x 深 10.4 x 高 5.05 cm；重低音 寬 32.5 x 深 32.5 x 高 40 cm",
       "重量：主機 2.9 kg；重低音 8.1 kg"
     ],
-    "description": "JBL 低頻與電影感討喜，適合想要震撼感但不想上旗艦環繞的人。",
+    "description": "喜歡電影爆破聲的低頻震動，又不想在沙發後面拉線，這組 5.1 聲道聲霸配有 10 吋無線重低音，主機寬 94 公分。",
+    "descriptionSources": ["https://www.jbl.com/BAR-500MK2.html"],
     "pros": [
       "低頻量感好",
       "電影與遊戲氣氛強"
@@ -630,7 +636,8 @@
       "尺寸：主機 寬 111.07 x 深 12 x 高 6.04 cm；後環繞喇叭 寬 12.95 x 深 14.04 x 高 20.13 cm；重低音 寬 24.9 x 深 24.9 x 高 25.18 cm",
       "重量：主機 5.3 kg；後環繞喇叭 3.1 kg；重低音 7.2 kg"
     ],
-    "description": "Samsung HW-Q930H/ZW 是Soundbar類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "沙發左右後方都有位置放喇叭，這套 9.1.4 聲道家庭劇院附兩支後環繞和重低音。看賽車電影時，前後駛過的車聲更有方向感。",
+    "descriptionSources": ["https://www.samsung.com/tw/audio-devices/soundbar/q930h-black-hw-q930h-zw/"],
     "pros": [
       "安裝門檻低",
       "可快速補強電視音場"
@@ -730,7 +737,8 @@
       "尺寸：主機 寬 116 x 深 12 x 高 5.1 cm；重低音 寬 24.9 x 深 24.9 x 高 25.2 cm",
       "重量：主機 4.4 kg；重低音 4.8 kg"
     ],
-    "description": "Samsung HW-QS700F 是Soundbar類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "租屋時先把聲霸平放在電視櫃，搬家後也能改成壁掛。這款 3.1.2 聲道聲霸可配合兩種擺法，並附無線重低音。",
+    "descriptionSources": ["https://www.samsung.com/tw/audio-devices/soundbar/qs700f-black-hw-qs700f-zw/"],
     "pros": [
       "安裝門檻低",
       "可快速補強電視音場"
@@ -834,7 +842,8 @@
       "尺寸：主機 寬 100 x 深 13.5 x 高 6.3 cm；後環繞喇叭 寬 10 x 深 12 x 高 17.65 cm；重低音 寬 20.17 x 深 40.3 x 高 40.7 cm",
       "重量：主機 4.3 kg；後環繞喇叭（2 只） 2.34 kg；重低音 10 kg"
     ],
-    "description": "LG S80TR 是5.1.3聲道Soundbar補充比較型號；2026-10-22改採台灣公司貨新品來源，排除原購買頁的拆封福利品。",
+    "description": "看演唱會想聽見舞台歌聲和四周觀眾的歡呼，這套 5.1.3 聲道聲霸配備三組向上發聲單體和無線後環繞，中央也有天空聲道。",
+    "descriptionSources": ["https://www.lg.com/tw/speakers/soundbars/s80tr/"],
     "pros": [
       "安裝門檻低",
       "可快速補強電視音場"
@@ -934,7 +943,8 @@
       "尺寸：主機 寬 123.2 x 深 13.8 x 高 7.08 cm；後環繞喇叭 寬 12.95 x 深 14.04 x 高 20.13 cm；重低音 寬 24.9 x 深 24.9 x 高 25.18 cm",
       "重量：主機 7.3 kg；後環繞喇叭 3.4 kg；重低音 8.3 kg"
     ],
-    "description": "Samsung HW-Q990H/ZW 是Soundbar類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "常遇到電影台詞忽小、廣告忽大的情況，這套 11.1.4 聲道聲霸可自動調整音量，也能把人聲位置提升到螢幕中央附近。",
+    "descriptionSources": ["https://www.samsung.com/tw/audio-devices/soundbar/q990h-black-hw-q990h-zw/"],
     "pros": [
       "安裝門檻低",
       "可快速補強電視音場"
@@ -1038,7 +1048,8 @@
       "尺寸：主機 寬 124.5 x 深 12.5 x 高 6.88 cm",
       "重量：主機 6.7 kg"
     ],
-    "description": "Samsung HW-QS90H/ZW 是Soundbar類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "客廳地面不想多放一顆低音箱，這款 7.1.2 聲道聲霸把四個低音單體收進機身，從桌面改成壁掛時也會自動調整聲道。",
+    "descriptionSources": ["https://www.samsung.com/tw/audio-devices/soundbar/qs90h-black-hw-qs90h-zw/"],
     "pros": [
       "安裝門檻低",
       "可快速補強電視音場"
@@ -1142,7 +1153,8 @@
       "尺寸：主機 寬 90 x 深 7.45 x 高 5.2 cm；後環繞喇叭 寬 8.3 x 深 7.45 x 高 18 cm；無線擴大器 寬 16 x 深 16 x 高 5.2 cm；重低音 寬 19.2 x 深 36.6 x 高 38.7 cm",
       "重量：主機 2 kg；無線擴大器 0.8 kg；重低音 7.8 kg"
     ],
-    "description": "Sony HT-S40R 是含實體後環繞與重低音的 5.1 聲道組合，規劃擺位時要為後方喇叭及擴大器預留空間。",
+    "description": "想從電視內建喇叭升級到實體 5.1 聲道，這套附重低音與後環繞喇叭。週末在客廳打掃時，還能用手機藍牙播放音樂。",
+    "descriptionSources": ["https://www.sony.com.tw/en/electronics/sound-bars/ht-s40r/specifications", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12241542"],
     "pros": [
       "安裝門檻低",
       "可快速補強電視音場"
@@ -1242,7 +1254,8 @@
       "尺寸：主機 寬 90 x 深 8.8 x 高 6.4 cm",
       "重量：主機 2.4 kg"
     ],
-    "description": "Sony HT-S100F 是Soundbar類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "套房電視旁沒有空間再放低音箱，可以用這支單件式 2.0 聲道聲霸聽新聞和追劇。想聽 Podcast 時可直接連手機藍牙。",
+    "descriptionSources": ["https://www.sony.jp/home-theater/products/HT-S100F/spec.html", "https://24h.pchome.com.tw/prod/DMAAMT-A900I5HHO"],
     "pros": [
       "安裝門檻低",
       "可快速補強電視音場"
@@ -1348,7 +1361,8 @@
       "尺寸：主機 寬 94 x 深 10.4 x 高 5.05 cm",
       "重量：主機 2.9 kg"
     ],
-    "description": "JBL BAR 300 MK2 是Soundbar類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "想在臥室看電影又怕對白被配樂蓋過，這款 5.0 聲道一體式聲霸有 PureVoice 2.0 人聲強化功能，支援杜比全景聲。",
+    "descriptionSources": ["https://www.jbl.com/BAR-300MK2.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12157657"],
     "pros": [
       "安裝門檻低",
       "可快速補強電視音場"
@@ -1454,7 +1468,8 @@
       "尺寸：主機 寬 85.4 x 深 12.8 x 高 5.2 cm；後環繞喇叭 寬 16.9 x 深 12.8 x 高 5.2 cm；重低音 寬 32.5 x 深 32.5 x 高 40 cm",
       "重量：主機 5 kg；後環繞喇叭每只 0.7 kg；重低音 8.1 kg"
     ],
-    "description": "JBL BAR 800 MK2 是Soundbar類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "平常不方便把喇叭擺在走道上，週末看電影再將兩側喇叭拆下移到沙發後方，就能用這套 7.1 聲道系統聽實體後環繞。",
+    "descriptionSources": ["https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwaa35757e/pdfs/HA_JBL_Bar%20800MK2_OM_Global_EN_V6.pdf#page=22"],
     "pros": [
       "安裝門檻低",
       "可快速補強電視音場"
@@ -1552,7 +1567,8 @@
       "尺寸：主機 寬 110 x 深 8.8 x 高 6.7 cm",
       "重量：主機 2.3 kg"
     ],
-    "description": "Philips TAB4288 補進本分類比較池，重點是2.0 聲道、藍牙、無線聲霸，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "平日看新聞、假日用手機播音樂，這支 2.0 聲道藍牙聲霸可以依節目切換 EQ 音效模式，也能用相容的電視遙控器調整音量。",
+    "descriptionSources": ["https://www.philips.com.tw/c-p/TAB4288_96/soundbar-20"],
     "pros": [
       "價格低、比電視內建喇叭好",
       "安裝簡單"
@@ -1658,7 +1674,8 @@
       "尺寸：主機 寬 110 x 深 11.3 x 高 6.4 cm",
       "重量：主機 4.7 kg"
     ],
-    "description": "Sony HT-A8000 補進本分類比較池，重點是11 單體、Dolby Atmos、空間音場，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "電視櫃只想擺一支聲霸，Bar 8 把 11 個單體放進同一機身，搭配空間音場技術播放杜比全景聲電影，適合沙發靠牆的客廳。",
+    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-a8000/specifications", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165"],
     "pros": [
       "音場與人聲強化表現好",
       "適合 Sony 電視搭配"
@@ -1769,7 +1786,8 @@
       "尺寸：主機 寬 130 x 深 11.3 x 高 6.4 cm",
       "重量：主機 5.5 kg"
     ],
-    "description": "Sony HT-A9000 補進本分類比較池，重點是13 單體、360 空間音場、Dolby Atmos，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "看藍光電影時，Bar 9 的 13 個單體能配合房間配置調整音場，支援杜比全景聲。聽音樂也能直接用 Spotify Connect。",
+    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-a9000/specifications", "https://store.sony.com.tw/product/HT-A9000"],
     "pros": [
       "Sony 旗艦單件式聲霸",
       "電影沉浸感強"
@@ -1869,7 +1887,8 @@
       "尺寸：主機 寬 85.4 x 深 12.8 x 高 5.2 cm；後環繞喇叭 寬 18.9 x 深 12.8 x 高 5.2 cm；重低音 寬 32.5 x 深 32.5 x 高 40 cm",
       "重量：主機 5.5 kg；後環繞喇叭每只 0.9 kg；重低音 9.1 kg"
     ],
-    "description": "JBL BAR 1000 MK2 補進本分類比較池，重點是7.1.4 聲道、可拆式無線喇叭、10 吋重低音，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "電影夜把可拆式無線喇叭放到沙發後方，平日再收回主機兩端。這組 7.1.4 聲道聲霸還有 10 吋重低音，適合客餐廳共用的空間。",
+    "descriptionSources": ["https://www.jbl.com/BAR-1000MK2.html?dwvar_BAR-1000MK2_color=Black-AM-Current", "https://24h.pchome.com.tw/prod/DMAAHG-A900J5HT3"],
     "pros": [
       "實體後環繞彈性高",
       "低頻與環繞感完整"
@@ -1965,11 +1984,12 @@
       "7.1.2 聲道",
       "Dolby Atmos",
       "IMAX Enhanced",
-      "無線重低音",
+      "內建重低音喇叭",
       "尺寸：主機 寬 120 x 深 12.5 x 高 7.3 cm",
       "重量：主機 7.2 kg"
     ],
-    "description": "Philips TAFB1/96 補進本分類比較池，重點是7.1.2 聲道、Dolby Atmos、IMAX Enhanced，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "想在小客廳看 IMAX Enhanced 電影，Fidelio FB1 將重低音內建在 7.1.2 聲道聲霸裡，還能依房間環境調校音效。",
+    "descriptionSources": ["https://www.philips.com.tw/c-p/TAFB1_96/fidelio-soundbar-7.1.2-with-integrated-subwoofer", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12096276"],
     "pros": [
       "規格完整、價格低於部分旗艦",
       "重低音與聲道數一次到位"
@@ -2070,7 +2090,8 @@
       "尺寸：主機 寬 110 x 深 14.5 x 高 7.6 cm",
       "重量：主機 7.04 kg"
     ],
-    "description": "Marshall 首款旗艦 Soundbar，走單件式高質感設計，適合作為 Sonos、Bose 與高階 Samsung 聲霸的海外參考。",
+    "description": "客廳音響同時拿來打電動和聽歌，Heston 120 支援 4K 120Hz 影像直通，也能用 AirPlay 2 或 Google Cast 播放手機音樂。",
+    "descriptionSources": ["https://www.marshall.com/gb/en/product/heston-120", "https://www.marshall.com/us/en/product/heston-120"],
     "pros": [
       "5.1.2 聲道與雙後置低音單體規格完整",
       "外觀辨識度高，音樂串流支援完整"
@@ -2172,7 +2193,8 @@
       "尺寸：主機 寬 73 x 深 12.4 x 高 6.8 cm",
       "重量：主機 2.76 kg"
     ],
-    "description": "Marshall Heston 60 是較小空間取向的 Atmos 聲霸，適合和 Sonos Beam、Bose Smart Soundbar 等單件式機型比較。",
+    "description": "想把舊播放器和新電視接到同一支聲霸，這款小型 5.1 聲道機種有 3.5mm 類比輸入和 HDMI eARC，還能另接主動式重低音。",
+    "descriptionSources": ["https://www.marshall.com/us/en/product/heston-60?pid=1008949"],
     "pros": [
       "尺寸較短，桌面與壁掛彈性高",
       "支援 DTS:X 與主流 Wi-Fi 串流"
@@ -2274,7 +2296,8 @@
       "尺寸：主機 寬 105 x 深 9.5 x 高 6 cm；重低音 寬 17.2 x 深 29 x 高 37 cm",
       "重量：主機 2.5 kg；重低音 4.3 kg"
     ],
-    "description": "Denon DHT-S517 是 Costco 評價穩定的 Atmos 聲霸，保留獨立重低音又不需要後環繞喇叭。",
+    "description": "晚上看電影想聽清楚台詞，這款 3.1.2 聲道聲霸可單獨加強人聲，不必把爆破聲一起放大。隨附無線重低音，方便調整擺位。",
+    "descriptionSources": ["https://www.denon.com/en/product/sound-bars/dht-s517/DHTS517.html"],
     "pros": [
       "Atmos 與重低音配置完整",
       "Costco 評價 4.6 且評論數足夠"
@@ -2370,7 +2393,8 @@
       "尺寸：主機 寬 81.1 x 深 4.2 x 高 3.7 cm；重低音 寬 15.5 x 深 16.1 x 高 39.1 cm",
       "重量：主機 0.61 kg；重低音 3.69 kg"
     ],
-    "description": "2.1 聲道聲霸搭配無線重低音，主機高度 3.7 公分，適合電視下緣空間有限的櫃面。",
+    "description": "追劇時常要倒帶聽對白，可以開啟這款 2.1 聲道聲霸的對話增強。它有四種 EQ 模式，搭配小型無線重低音，適合空間有限的客廳。",
+    "descriptionSources": ["https://www.philips.com.tw/c-p/TAB6309_96"],
     "pros": [
       "主機低矮，較易避開電視畫面",
       "獨立無線重低音可分開擺放"
@@ -2475,7 +2499,8 @@
       "尺寸：查不到",
       "重量：查不到"
     ],
-    "description": "這款 2.0 聲道喇叭可分開擺在螢幕兩側，也可合併成一支聲霸。機身有獨立音量旋鈕。",
+    "description": "書桌常換擺法，這台雙聲道聲霸可以合成一條放在螢幕下，也能拆開分放左右兩側。伸手轉動旋鈕就能調整音量。",
+    "descriptionSources": ["https://www.costco.com.tw/medias/sys_master/images/h5f/h64/367571373359134.pdf", "https://tw.buy.yahoo.com/gdsale/Soodatek-2-0%E8%81%B2%E9%81%93%E4%BA%8C%E5%90%88%E4%B8%80Soundbar-SS0220-CS2000PBK-11633433.html"],
     "pros": [
       "可依桌面空間分開擺放或合併成聲霸",
       "實體旋鈕方便調整音量"
@@ -2577,7 +2602,8 @@
       "尺寸：主機 寬 103 x 深 13.6 x 高 5.8 cm；後環繞喇叭 寬 20.2 x 深 13.6 x 高 5.8 cm；重低音 寬 31.5 x 深 27.5 x 高 27.7 cm",
       "重量：主機 5.93 kg；後環繞喇叭每只 1.3 kg；重低音 12 kg"
     ],
-    "description": "JBL BAR 1300MK2 以 11.1.4 聲道、可拆式後環繞與雙 8 吋重低音補足 JBL 旗艦級距，適合與 Samsung Q990 系列直接比較。",
+    "description": "想在開放式客廳臨時架設家庭劇院，這組 11.1.4 聲道聲霸的無線後環繞可拆下使用，標示續航最長 10 小時，另有雙 8 吋低音單體。",
+    "descriptionSources": ["https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfd85926a/pdfs/JBL_BAR_1300MK2_Specsheet_EN.pdf", "https://24h.pchome.com.tw/prod/DMAAHG-A900JK94E"],
     "pros": [
       "可拆式後環繞兼顧實體包圍感與彈性擺位",
       "六顆天空聲道與雙 8 吋重低音，電影沉浸規格完整",
@@ -2683,7 +2709,8 @@
       "重量：主機 2.9 kg；重低音 5.33 kg",
       "主機／重低音皆 AC 110V / 60Hz；耗電約 18W／19W"
     ],
-    "description": "Panasonic SC-HTB334GTK 以 3.1.2 聲道、無線重低音與 Atmos／DTS:X，補入日系中階客廳劇院選擇。",
+    "description": "想讓電視、電影和手機音樂共用一套喇叭，這組 3.1.2 聲道家庭劇院能用 HDMI eARC 接電視，也可連藍牙，並附無線重低音。",
+    "descriptionSources": ["https://pstw.panasonic.com.tw/catalog/files/1_consumer/soundbar/202505_Panasonic_%E5%AE%B6%E5%BA%AD%E6%88%B2%E9%99%A2%E9%9F%BF%E7%B3%BB%E7%B5%B1.pdf", "https://www.yk01.com.tw/products/schtb334gtk"],
     "pros": [
       "主機 6cm 高，較不易遮擋電視",
       "Atmos、DTS:X、eARC 與無線重低音規格完整",
@@ -2793,7 +2820,8 @@
       "重量：主機 3.3 kg",
       "可加購最多 4 顆 AMBEO Sub，原價未含重低音或後環繞"
     ],
-    "description": "70 公分短機身把 Sennheiser 的 AMBEO 空間校正與虛擬 7.1.4 帶進小型客廳，補上重視單機音質與小空間擺位的知名音響品牌。",
+    "description": "臥室想聽環繞音效又擺不下多支喇叭，AMBEO Mini 以單機模擬 7.1.4 聲道，內建兩個 4 吋低音單體，還能用 AirPlay 2 聽歌。",
+    "descriptionSources": ["https://tw.sennheiser-hearing.com/zh-tw/products/ambeo-soundbar-mini", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10760816"],
     "pros": [
       "短機身仍支援 Dolby Atmos、DTS:X 與自動空間校正",
       "AirPlay 2、Chromecast built-in 與主流串流協定完整",
@@ -2910,7 +2938,8 @@
       "重量：主機 8.5 kg",
       "可加購 Flexus SUB 100／200 與 SURR 100／200；目前價格不含重低音或後環繞"
     ],
-    "description": "Klipsch 與 Onkyo 合作的模組化 3.1.2 聲道主機，以實體中置、天空聲道和內建雙低音補上品牌缺口，也能日後擴充 Flexus 重低音與後環繞。",
+    "description": "想聽清楚電影人物對話，又想保留雨聲從上方落下的感覺，Core 200 配置號角中置高音和兩組天空聲道，重低音箱可日後加購。",
+    "descriptionSources": ["https://assets.klipsch.com/product-specsheets/Flexus-Core-200-Spec-Sheet-v08.pdf"],
     "pros": [
       "實體中置與號角高音有利於電影對白清晰度",
       "主機內建雙 4 吋低音，未加購重低音也能先使用",
@@ -3005,7 +3034,8 @@
       "重量：主機 4.54 kg",
       "可加購 Flexus SUB 100／200 與 SURR 100／200；目前價格不含重低音或後環繞"
     ],
-    "description": "71.1 公分短機身的 Flexus 入門款，以內建雙 4 吋低音和虛擬 Atmos 提供簡潔起步方案，仍保留同系列重低音與後環繞擴充路線。",
+    "description": "小套房想先用一支聲霸兼顧低音和環繞感，Core 100 內建兩顆 4 吋低音單體，採虛擬杜比全景聲，之後還可另加後環繞。",
+    "descriptionSources": ["https://d2um2qdswy1tb0.cloudfront.net/spec-sheets/Flexus-Core-100-Spec-Sheet-v10b.pdf", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11015729"],
     "pros": [
       "短機身適合空間有限的電視櫃",
       "內建雙 4 吋低音，萬元價位即可先建立完整單機系統",
@@ -3096,7 +3126,8 @@
       "重量：主機 8.5 kg",
       "可加購 Flexus SUB 100／200 與 SURR 100／200；目前價格不含重低音或後環繞"
     ],
-    "description": "Flexus 旗艦主機以 5.1.2 聲道、側向單體、四組內建低音與 Dirac Live 校正提高單機包圍感，並加入 HDMI 輸入與網路串流。",
+    "description": "客廳左右不對稱，這款 5.1.2 聲道聲霸可用 Dirac Live 依房間聲學特性校正。機身內已有四顆低音單體，也能另接重低音箱。",
+    "descriptionSources": ["https://d2um2qdswy1tb0.cloudfront.net/spec-sheets/Flexus-Core-300-Spec-Sheet-v08.pdf", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11629400"],
     "pros": [
       "Dirac Live 可依房間量測修正頻率與時間響應",
       "13 組單體、側向聲道與四組內建低音提供三款中最完整的單機規格",
@@ -3191,7 +3222,8 @@
       "重量：主機 2.4 kg；重低音 5.7 kg；控制中樞 0.191 kg",
       "供電：主機使用隨附變壓器接DC輸入、重低音獨立AC供電；需預留兩個插座，額定AC電壓與頻率未標示"
     ],
-    "description": "以PC桌面為主的60.7公分Soundbar，將實體上射聲道、無線重低音、LCD控制中樞與USB集線器合為一套；適合在PC與遊戲主機間切換，但上市初期有跨站重低音斷線回報。",
+    "description": "電腦桌上要打遊戲也要語音聊天，這款聲霸有上射式單體和獨立無線重低音。內建麥克風需用 USB 或藍牙模式才能使用。",
+    "descriptionSources": ["https://rog.asus.com/tw/headsets-audio/gaming-speakers/rog-gjallar-gaming-soundbar/"],
     "pros": [
       "完整套裝含5GHz無線重低音，不必另購低音箱",
       "短機身仍有HDMI 2.1輸入/eARC及4K120直通，方便PC與遊戲主機共用",
@@ -3323,7 +3355,8 @@
       "尺寸：中置 寬 58.9 x 深 16.5 x 高 6.4 cm；左右前置各 寬 16 x 深 16.5 x 高 33.7 cm",
       "重量：中置 3.2 kg；左右前置各 3.6 kg"
     ],
-    "description": "Sony 2026 年台灣新款三件式前方聲場系統，以獨立中央、左右前置和 360 空間音場擴大大尺寸電視的前方定位；原套裝不含重低音與後環繞。",
+    "description": "想把左右喇叭分開擺，讓對白留在電視中央，這套三件式家庭劇院可分別配置左、中、右前置喇叭，並附麥克風校正音場。",
+    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-a8/specifications"],
     "pros": [
       "三件式前方實體分離，對大尺寸電視的聲場與定位比單條聲霸更有彈性",
       "9 單體、405W、Atmos／DTS:X／IMAX Enhanced 與完整 HDMI 2.1 passthrough",
@@ -3419,7 +3452,8 @@
       "尺寸：聲霸 寬 90.7 x 深 9 x 高 6.4 cm；重低音 寬 27.5 x 深 38.8 x 高 38.8 cm；後環繞各 寬 10.6 x 深 9.8 x 高 21.6 cm；無線擴大機 寬 17.5 x 深 17.5 x 高 5.2 cm",
       "重量：聲霸 2.6 kg；重低音 11.6 kg；後環繞各 0.89 kg；無線擴大機 0.76 kg"
     ],
-    "description": "Sony 台灣現售的多件式實體 5.1 聲道套裝，包含聲霸、重低音、兩顆後環繞與無線擴大機；以一次補齊實體後聲道、Atmos／DTS:X 和 1000W 輸出為主要價值。",
+    "description": "想在客廳裝實體 5.1 聲道又不想讓喇叭線穿過走道，這組後環繞接到沙發附近的無線擴大機即可。看夜場電影還能切換夜間模式。",
+    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-s60/specifications", "https://store.sony.com.tw/product/HT-S60"],
     "pros": [
       "已包含聲霸、重低音及兩顆實體後環繞，套裝完整度高",
       "1000W、Dolby Atmos／DTS:X、eARC 與 BRAVIA Connect 規格完整",
@@ -3516,7 +3550,8 @@
       "重量：主機 6.5 kg",
       "供電：100–240V／50–60Hz，額定輸入96W；隨附電源線及HDMI線"
     ],
-    "description": "承接Smart Ultra的5.1.2聲道新款，加入手機CustomTune校正及可調SpeechClarity，適合先升級電視對白、之後再擴充同代喇叭。單機售價不含獨立重低音及後環繞，舊款環繞喇叭也不能直接沿用。",
+    "description": "家人對台詞音量的偏好不同，可以用 SpeechClarity 調整對白強度。這支黑色 5.1.2 聲道聲霸可用手機校正音場，低音箱需另購。",
+    "descriptionSources": ["https://www.bose.co.jp/p/home-theater/bose-lifestyle-ultra-soundbar/LSULT-SOUNDBAR.html?dwvar_LSULT-SOUNDBAR_color=BLACK", "https://24h.pchome.com.tw/prod/DMAANJ-A900K048L"],
     "pros": [
       "手機即可完成空間校正，對白強度可調",
       "支援AirPlay 2、Google Cast與Spotify Connect，音樂來源選擇多",
@@ -3622,7 +3657,8 @@
       "功耗：主機 45W、重低音 30W；後環繞的 30W 為變壓器額定，非實測耗電",
       "隨附：遙控器與 AAA 電池、HDMI 線、2 條電源線、2 個後環繞變壓器及壁掛套件（依台灣版手冊）"
     ],
-    "description": "TAB8750/96 以獨立重低音與兩支後環繞組成 7.1.4 套裝，適合一次補齊客廳 Dolby Atmos 環繞配置。台灣 Costco 公開含運價 18,999 元，提供一年保固；主機寬 98 cm，需預留後方喇叭位置及電源。",
+    "description": "想一次備齊聲霸、無線重低音和兩支後環繞，這組 7.1.4 聲道套裝還支援 4K 影像直通。沙發兩側要各預留後環繞的電源插座。",
+    "descriptionSources": ["https://www.documents.philips.com/assets/20260403/ad4745b71ad34f339e5db4210030f5e9.pdf", "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Soundbars-Home-Theater/Philips-714-Dolby-Atmos-Soundbar-TAB875096/p/159453"],
     "pros": [
       "套裝包含重低音與兩支後環繞，無須另外配成套",
       "具 eARC 與額外 HDMI 輸入，連接選擇完整",
@@ -3726,7 +3762,8 @@
       "重量：主機 2.88 kg",
       "美國黑色版 SKU：BMULTUS1BLK；未含國際運費、進口稅與台灣保固"
     ],
-    "description": "Beam Ultra 以 75 cm 機身加入獨立向上發聲單體，填補 Beam Gen 2 與 Arc Ultra 之間的中型 Atmos 聲霸選擇；適合接受海外購買風險的小客廳。",
+    "description": "臥室電視櫃不大又想聽天空聲道，這款美規黑色 Beam Ultra 內有兩顆向上發聲單體。睡前追劇能開夜間模式，另有人聲增強功能。",
+    "descriptionSources": ["https://www.sonos.com/en-us/shop/beam-ultra"],
     "pros": [
       "獨立向上發聲單體與對話增強，兼顧緊湊尺寸與 Atmos 高度音效",
       "可加購 Sonos 重低音與相容後環繞，支援 Wi-Fi、藍牙與 AirPlay 2"
@@ -3820,7 +3857,8 @@
       "重量：主機 3.13 kg",
       "隨附：遙控器含電池、HDMI線、光纖線、電源線與快速指南；台灣原廠保固1年"
     ],
-    "description": "2024 年推出的無編號 Smart Soundbar 支援 AI 對話模式和個人環繞，適合較小空間。這筆報價是聲霸單機，與 Smart Soundbar 600、Smart Ultra Soundbar 分開比較。",
+    "description": "老電視只有光纖音訊輸出也能接這款 Bose 智慧聲霸。追劇時可開啟 AI 對話模式，換到支援 eARC 的電視後還能改用 HDMI 連接。",
+    "descriptionSources": ["https://www.bose.com/p/home-theater/bose-smart-soundbar/SSB-SOUNDBAR.html", "https://www.eevo.com.tw/products/bose-smart-soundbar"],
     "pros": [
       "機身約69.4cm寬，五單體含上射，支援Dolby Atmos與TrueSpace",
       "HDMI eARC、光纖與多種無線串流，台灣公司貨一年保固",
@@ -3920,7 +3958,8 @@
       "重量：主機 3 kg；重低音 7.3 kg",
       "發售：日本 2026-04-25。台灣發售日未查得。"
     ],
-    "description": "一條 90 cm 聲霸配無線重低音，專用中置強化對白，適合未預留後聲道的配置。",
+    "description": "想讓說話聲集中在畫面中央，這套 3.1 聲道聲霸有專用中置喇叭和無線重低音。看電影時以虛擬環繞營造聲音高度，沙發後方可留空。",
+    "descriptionSources": ["https://store.sony.com.tw/product/show/8a818bc39e389695019e3f2ab3c405d0"],
     "pros": [
       "專用中置與獨立重低音一起提供",
       "支援 HDMI eARC 與光纖，附壁掛板"

@@ -32,7 +32,8 @@
       "高效除濕",
       "連續排水"
     ],
-    "description": "台灣潮濕環境常見安心牌，除濕效率、耗電與售後都平衡。",
+    "description": "雨天鞋子和衣服都晾不乾，可以搭配專用配件集中送風，定時 1 至 12 小時。這台每天可除濕 16 公升，若要加強空氣過濾，HEPA 濾網需另購。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv32nn.html"],
     "pros": [
       "變頻節能",
       "品牌維修方便"
@@ -131,7 +132,10 @@
       "一級能效",
       "PuriCare"
     ],
-    "description": "大坪數與高濕環境更合適，外型與智慧功能也比傳統除濕機漂亮。",
+    "description": "下雨天想烘鞋，可接上隨附的 Y 型管，把風送進兩隻鞋裡。想讓衣櫃乾燥，也有適合伸入縫隙的導風管。若想長時間除濕又不必反覆倒水，連續排水管需另購。",
+    "descriptionSources": [
+      "https://www.lg.com/tw/air-care/dehumidifiers/de221mwe0/"
+    ],
     "pros": [
       "除濕量大",
       "能效與外型佳"
@@ -233,7 +237,8 @@
       "HEPA 清淨",
       "變頻"
     ],
-    "description": "兼具清淨與除濕，價格高但用料與口碑強。",
+    "description": "客廳常要除濕，又想過濾空氣中的灰塵，這台日本製變頻機配有 HEPA 濾網。額定日除濕量 22.5 公升，也能用 SMART AI 自動切換模式。",
+    "descriptionSources": ["https://www.mitsubishielectric.com.tw/home/dehumidifier/assets/joshitsuki_taiwan_20260303.pdf#page=9", "https://24h.pchome.com.tw/prod/DMBQ3F-A900JUOT6"],
     "pros": [
       "日製質感",
       "清淨除濕二合一"
@@ -331,7 +336,8 @@
       "一級能效",
       "Wi-Fi"
     ],
-    "description": "比 22L 款省一些預算，仍保有 LG 變頻與智慧功能。",
+    "description": "在室內晾完一整桶衣服，可以開啟快速乾衣模式。這台米色雙變頻除濕機每天可除濕 19.6 公升，水箱從側面取出，擺放時記得預留空間。",
+    "descriptionSources": ["https://www.lg.com/tw/air-care/dehumidifiers/dd201mee0/"],
     "pros": [
       "容量足夠多數家庭",
       "外型與操作友善"
@@ -429,7 +435,8 @@
       "小坪數",
       "基本除濕"
     ],
-    "description": "每天除濕量 10 公升，適合房間局部除濕，可設定濕度和定時。",
+    "description": "小房間偶爾返潮，想自己決定除濕到什麼程度，可用這款日除濕量 10 公升的機型。濕度有多段可調，也能設定時間，搭配第六感智慧模式使用。",
+    "descriptionSources": ["https://www.3uo.tw/ecommerce/WDEE10TW/"],
     "pros": [
       "可設定多段濕度",
       "適合小坪數"
@@ -527,7 +534,8 @@
       "一級能效",
       "磁石黑"
     ],
-    "description": "Panasonic F-YV32NXK 是磁石黑變頻除濕機，能源效率為一級。比較時請核對額定除濕能力與使用環境。",
+    "description": "衣服晾在房間、鞋子擺在玄關，可用底部萬向輪推著走，再搭配烘衣或烘鞋配件。這款磁石黑變頻除濕機每天可除濕 16 公升，水箱從側面抽出。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv32nx-k.html"],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -631,7 +639,8 @@
       "清淨除濕",
       "高效型"
     ],
-    "description": "Panasonic F-YV32MH 是除濕機類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "家裡養寵物，回南天除了潮濕也在意毛屑和氣味，這台每日 16 公升的變頻清淨除濕機用 HEPA 濾網集塵，另有活性碳濾網處理異味。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv32mh.html"],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -735,7 +744,8 @@
       "小坪數",
       "省空間"
     ],
-    "description": "Panasonic F-Y16FH 結合除濕與空氣清淨，適合希望用一台機器兼顧兩項需求的小空間。",
+    "description": "小套房放不下兩台機器，可以用這台每天除濕 8 公升的清淨除濕機。面板會顯示 PM2.5 數值，關窗除濕時也能留意室內空氣變化。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-8L-HEPA%E6%B8%85%E6%B7%A8%E9%99%A4%E6%BF%95-7996517.html"],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -839,7 +849,8 @@
       "一級能效",
       "多項安全保護"
     ],
-    "description": "Panasonic F-Y18PN 是除濕機類的補充比較型號，依 2026-07-14 通路頁面整理售價、圖片與核心規格。",
+    "description": "房裡晾衣服不想一直摸看看乾了沒，可用衣乾自動停止功能。這台每日 9 公升的除濕機採提拉式水箱，符合運轉條件時，關機後還會送風乾燥機內。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-y18pn.html"],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -943,7 +954,8 @@
       "變頻",
       "PuriCare"
     ],
-    "description": "LG MD161QPK3 是除濕機類的補充比較型號，依 2026-07-14 通路頁面整理售價、圖片與核心規格。",
+    "description": "除濕機放在採光不好的走道，水箱燈能幫你看清楚還能裝多少水。這款粉紅色變頻機每天可除濕 16 公升，也能連上 Wi-Fi 用手機遙控。",
+    "descriptionSources": ["https://www.lg.com/tw/air-care/dehumidifiers/md161qpk3/"],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -1047,7 +1059,8 @@
       "PuriCare",
       "ThinQ 遠端控制"
     ],
-    "description": "LG DD121QWE0 是除濕機類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "想在下班前先幫臥室除濕，可用 LG ThinQ 在手機上遠端操作。這款每日除濕 12 公升的機型，壓縮機和風扇馬達都採用變頻設計。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-12%E5%85%AC%E5%8D%87-%E6%97%A5UV%E6%AE%BA%E8%8F%8C%E9%9B%99%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9FDD121QWE0-11864251.html"],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -1145,7 +1158,8 @@
       "經典白",
       "PuriCare"
     ],
-    "description": "LG DD141QWE0 是除濕機類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "衣櫥深處容易潮、雨天通勤鞋又常濕透，這台白色雙變頻除濕機有烘鞋和烘衣櫥專用配件。每天可除濕 14 公升，也支援 Wi-Fi 遙控。",
+    "descriptionSources": ["https://www.lg.com/tw/air-care/dehumidifiers/dd141qwe0/"],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -1243,7 +1257,8 @@
       "一級能效",
       "PuriCare"
     ],
-    "description": "LG DD181MWE0 是 18 公升雙變頻除濕機，符合一級能效。高濕環境下全速運轉時，建議先評估臥室對噪音的要求。",
+    "description": "梅雨季想每天用手機調整家裡的濕度，這款 18 公升雙變頻除濕機可連上 ThinQ。除濕結束後，還能用自動乾燥功能減少機內殘留的水氣。",
+    "descriptionSources": ["https://www.lg.com/tw/air-care/dehumidifiers/dd181mwe0/"],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -1341,7 +1356,8 @@
       "30-80% 濕度設定",
       "廣口上吹"
     ],
-    "description": "Whirlpool WDEE20TW 是除濕機類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "室內曬衣架上掛滿毛巾時，可利用廣口向上送風，讓風從下方吹過衣物。這台每天可除濕 20 公升，平常能在 30% 到 80% 之間設定目標濕度。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-WDEE20TW-20L-%E7%AC%AC%E5%85%AD%E6%84%9F%E6%99%BA%E8%83%BD%E9%99%A4%E6%BF%95%E6%A9%9F-12132430.html"],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -1445,7 +1461,8 @@
       "水箱：2.5 公升",
       "濕度設定：30% 至 80%"
     ],
-    "description": "Whirlpool WDEE06TW 的日除濕量為 6 公升，適用小房間。惠而浦官網列二級能效，PChome 依 2026 年標準列四級，購買前請核對機身能源效率標示。",
+    "description": "小臥室想自己設定濕度，這台可調範圍是 30% 到 80%。每天額定除濕量為 6 公升，水箱一次能裝 2.5 公升，潮濕時可能得倒好幾次水。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ3S-A900KBUJ9"],
     "pros": [
       "價格低、適合小房間",
       "品牌通路穩"
@@ -1549,7 +1566,8 @@
       "小坪數",
       "衣物乾燥"
     ],
-    "description": "SHARP DW-WL6NT-W 補進本分類比較池，重點是6L、高效除濕、小坪數，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "套房睡前只想除濕幾小時，可選 2、4 或 6 小時後自動關機。這台日除濕量 6 公升，水箱容量 2 公升，也能接上水管連續排水。",
+    "descriptionSources": ["https://www.tw.sharp/products/dw-wl6nt-w?v=1810"],
     "pros": [
       "體積小、好擺放",
       "SHARP 品牌能見度高"
@@ -1653,7 +1671,8 @@
       "小房間",
       "基本除濕"
     ],
-    "description": "Panasonic F-Y12PS 補進本分類比較池，重點是6L、Panasonic、小房間，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "只要幫一間房間除濕，這款每天可除濕 6 公升，原廠建議約 8 坪。水箱從正面取出，放在家具旁邊時，記得在前方留出抽取水箱的空間。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-y12ps.html"],
     "pros": [
       "品牌售後穩",
       "入門房間用夠用"
@@ -1757,7 +1776,8 @@
       "衣物乾燥",
       "中坪數"
     ],
-    "description": "SHARP DW-PT12HT-W 補進本分類比較池，重點是12L、PCI 除菌離子、衣物乾燥，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "室內晾衣時容易有一股悶味，這台日除濕量 12 公升的機型能搭配 PCI 離子和衣物乾燥功能，平常也可切換智慧清淨模式。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ08-A900JPCL1"],
     "pros": [
       "除濕量比 6L 款實用",
       "附加除菌離子功能"
@@ -1861,7 +1881,8 @@
       "衣物乾燥",
       "節電"
     ],
-    "description": "HITACHI RD-22FC 補進本分類比較池，重點是11L、清淨型、衣物乾燥，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "放晴後房間已經夠乾，仍想過濾空氣，可以單獨開啟清淨功能。這台每天可除濕 11 公升，連續下雨時也能用來幫忙乾衣。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10812852"],
     "pros": [
       "日系品牌與穩定性佳",
       "除濕兼清淨概念"
@@ -1964,7 +1985,8 @@
       "超變頻",
       "清淨除濕"
     ],
-    "description": "19 公升清淨除濕機，適合希望同時管理濕度與空氣品質的家庭。",
+    "description": "覺得水箱裝滿後太重，可以把水位調低一些再倒。這款變頻清淨除濕機的水箱容量最大約 5.3 公升，額定日除濕量為 19 公升。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11437298"],
     "pros": [
       "清淨除濕二合一",
       "可依室內濕度調節運轉"
@@ -2062,7 +2084,8 @@
       "110V / 60Hz",
       "能源因數 2.67 L/kWh"
     ],
-    "description": "3M 雙效空氣清淨除濕機，通路標稱每日 20 公升，水箱容量為 6.2 公升。",
+    "description": "客廳想把除濕和空氣過濾交給同一台，這款雙效機每天可除濕 20 公升。水箱容量為 6.2 公升，擺放時可先想好要走多遠才能倒水。",
+    "descriptionSources": ["https://www.stapro.com.tw/product_detail.php?id=290810"],
     "pros": [
       "兼具空氣清淨與除濕功能",
       "6.2 公升水箱"
@@ -2160,7 +2183,8 @@
       "110V / 60Hz",
       "一級能效"
     ],
-    "description": "日立變頻清淨除濕機，通路標稱每日 23 公升，具一級能效。",
+    "description": "家裡常同時晾著衣服和濕鞋，這台每天可除濕 23 公升，能切換 4D 乾衣和烘鞋暖衣功能。平時還能用 HEPA 和活性碳濾網處理灰塵與異味。",
+    "descriptionSources": ["https://www.books.com.tw/products/N013976839?loc=P_0009_094"],
     "pros": [
       "變頻除濕搭配空氣清淨",
       "一級能效"
@@ -2269,7 +2293,8 @@
       "6L 大容量封閉式水箱；無 HEPA",
       "節能標章證書 1150094"
     ],
-    "description": "Whirlpool 12L 薄型一級能效除濕機，主打 6L 封閉式水箱與淨味功能，補入小至中坪數的節能比較位置。",
+    "description": "走道窄，擔心機身太厚會擋路，可以先量量這台深 21 公分、寬 37 公分的薄型除濕機放不放得下。每天可除濕 12 公升，配有 6 公升水箱。",
+    "descriptionSources": ["https://ea03.moeaea.gov.tw/e0410/01/purchasing/product/item.aspx?itemp0=73579", "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15034893"],
     "pros": [
       "能源署一級能效與 12L 能力資料可查",
       "薄型機身搭配 6L 大水箱",
@@ -2377,7 +2402,8 @@
       "尺寸：寬 52.6 x 深 31 x 高 45.4 cm；重量 15.8kg",
       "110V / 60Hz；冷媒 R134a"
     ],
-    "description": "Daikin JP33ASCT-W 以 16.5L 除濕量與乾衣電眼，自動偵測衣物濕區並調整送風。",
+    "description": "同一排衣服有厚有薄，這台有智慧乾衣電眼，搭配上下左右擺葉把風送到衣物上。日除濕量 16.5 公升，平時可把濕度設在 40% 到 70%。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ0D-A900I5S0N"],
     "pros": [
       "16.5L 與 4L 水箱適合中型空間及乾衣",
       "上下左右擺風與電眼針對衣物乾燥",
@@ -2492,7 +2518,8 @@
       "淨重：16.6 kg；額定消耗功率 152W",
       "支援連續排水，排水管與場地落差需自行確認"
     ],
-    "description": "10L／日除濕結合約 12 坪空氣清淨與 4.8L 水箱，補上 Electrolux 在中小宅清淨除濕二合一的品牌與功能帶。",
+    "description": "臥室想同時兼顧除濕和清淨，可以分開看兩種適用面積。原廠建議除濕約 13 坪、清淨約 12 坪，每天可除濕 10 公升，也能接管連續排水。",
+    "descriptionSources": ["https://www.electrolux.com.tw/appliances/dehumidifier/ed1031wd/"],
     "pros": [
       "一級能效、2.74 L/kWh，規格透明",
       "35–39 dB 與 4.8L 水箱兼顧臥室和日常減少倒水",
@@ -2602,7 +2629,8 @@
       "弱運轉音 38 dB；額定消耗功率 340W",
       "電源：110V／60Hz"
     ],
-    "description": "SHARP 2026 年台灣現售的大坪數乾淨方 Pro，以 25L、雙變頻、5.8L 水箱、PCI 25000 與一級能效，補上 20L 以上客廳／全室除濕的日系旗艦比較。",
+    "description": "大客廳每天都要除濕，不想經常倒水，可以接管連續排水。這台雙變頻機每天可除濕 25 公升，配有 5.8 公升水箱和四個萬向輪。",
+    "descriptionSources": ["https://www.hotaigo.com.tw/productdetail/hotai1785980593-4550556198233.html"],
     "pros": [
       "25L、約 31 坪與 5.8L 大水箱適合大客廳或連續梅雨",
       "雙變頻、一級能效與 38dB 弱運轉兼顧效率和低速噪音",
@@ -2694,7 +2722,8 @@
       "電源：110V／60Hz；適用環境5–35°C；冷媒R290 98g",
       "維護：濾網建議約一年更換，依環境調整；耗材費另計，向惠而浦台灣客服確認相容濾網"
     ],
-    "description": "以19cm薄型機身、12L除濕與獨立HEPA清淨功能，補入小空間二合一比較。官方清淨適用約3坪，不能將15坪除濕範圍當成同等清淨能力。",
+    "description": "想用同一台照顧客廳和小書房，要注意兩種功能適合的空間不同。每天除濕 12 公升，原廠建議除濕約 15 坪，單獨使用 HEPA 空氣清淨時約 3 坪。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Whirlpool-12-L-Air-Purifier-Dehumidifier-WDEE123HTW/p/158446"],
     "pros": [
       "原廠明示110V／60Hz、一級能效及12L日除濕能力",
       "19cm深機身搭配6L水箱，並可獨立使用HEPA清淨功能",
@@ -2799,7 +2828,8 @@
       "重量：本體18.0kg；四輪360度萬向輪，一體式拉把與左右隱藏提把",
       "耗材／配件：離子元件IZ-C90ME，官方最長19000小時，實際依環境；替換濾網、排水管供應與是否隨附購前確認"
     ],
-    "description": "UX家族為官方2026新款PRO+，在既有UW PRO雙氣流基礎補入AI連網控濕與個人化行程。此筆選定19L 奶茶棕完整台灣型號，保留舊UW，不把相同容量或Pro名稱視為全方位效率升級。",
+    "description": "奶茶棕這款每天可除濕 19 公升，衣服掛得高可往正上方吹，鞋子放低處則可切換下烘。想依作息開關機，可用 COCORO HOME 排程。",
+    "descriptionSources": ["https://tw.sharp/products/dw-ux19ht-c"],
     "pros": [
       "AI連網控濕與APP定時，方便外出前調整",
       "5.8L快取水箱、萬向輪與下烘送風",
@@ -2904,7 +2934,8 @@
       "重量：本體18.0kg；四輪360度萬向輪，一體式拉把與左右隱藏提把",
       "耗材／配件：離子元件IZ-C90ME，官方最長19000小時，實際依環境；替換濾網、排水管供應與是否隨附購前確認"
     ],
-    "description": "UX家族為官方2026新款PRO+，在既有UW PRO雙氣流基礎補入AI連網控濕與個人化行程。此筆選定25L 雪霧白完整台灣型號，保留舊UW，不把相同容量或Pro名稱視為全方位效率升級。",
+    "description": "客餐廳相連又常在室內晾衣，這台雪霧白雙變頻機每天可除濕 25 公升。除了衣物乾燥和脫臭模式，還能用手機調整濕度，從側面接管連續排水。",
+    "descriptionSources": ["https://www.tw.sharp/products/dw-ux25ht?v=1918"],
     "pros": [
       "AI連網控濕與APP定時，方便外出前調整",
       "5.8L快取水箱、萬向輪與下烘送風",
@@ -2997,7 +3028,8 @@
       "尺寸：寬 38 x 深 26 x 高 64 cm",
       "重量：14 kg"
     ],
-    "description": "台灣製 10L 變頻除濕機，搭配 4L 側拉式水箱，適合以臥室或單一生活空間為主的除濕需求。",
+    "description": "書房想把濕度維持在自己習慣的範圍，可從 40% 到 70% 設定。這台每天除濕 10 公升，4 公升水箱從側邊取出，HEPA 濾網要另外買。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ00-A900KIWQG"],
     "pros": [
       "10 L 級搭載雙轉子變頻壓縮機，能效一級",
       "4 L 側拉水箱與萬向輪，方便倒水與搬移"
@@ -3103,7 +3135,8 @@
       "尺寸：寬 42 x 深 26.5 x 高 66.2 cm",
       "重量：19 kg"
     ],
-    "description": "台灣三洋 16 L 變頻除濕機，以一級能效、5.2 L 水箱及 Wi‑Fi 控制補充中大空間的選項，也可外接排水。實際除濕表現受溫度、濕度及隔間影響。",
+    "description": "想在手機上調控家裡濕度，也想過濾灰塵，這台 16 公升變頻除濕機有 Wi-Fi 和 HEPA 12 濾網。水箱滿了會停機，也能接水管連續排水。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11959282"],
     "pros": [
       "16 L／日與一級能效，適合濕氣較重的中大空間",
       "水箱 5.2 L，亦能外接連續排水",
@@ -3205,7 +3238,8 @@
       "尺寸：寬 39 x 高 62 x 深 28 cm",
       "重量：15.7 kg"
     ],
-    "description": "Whirlpool Coloris 雲霧白雙變頻除濕機，20 L／日與新制一級能效適合做客廳、開放空間或晾衣區的比較。6.5 L 水滿容量可減少倒水次數，也能接管連續排水。",
+    "description": "每天晾衣量大，可開乾衣模式並調整 3 種出風角度。這台雙變頻機每天可除濕 20 公升，水箱標示 8 公升，實際集水約 6.5 公升就會滿水。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ05-A900KLTQL"],
     "pros": [
       "20 L／日與雙變頻，一級能效標示可用於同級比較",
       "水滿容量 6.5 L，也可外接排水",
@@ -3302,7 +3336,8 @@
       "尺寸：寬 39 x 高 62 x 深 28 cm",
       "重量：15.7 kg"
     ],
-    "description": "Whirlpool Coloris 15 L／日雙變頻清淨除濕機，附 6.5 L 水滿容量並支援連續排水。可按空間大小比較 15 L 與 20 L，兩款佔地相同。",
+    "description": "家裡養貓狗，白天可選寵物模式，晚上換成夜間模式。這台雲霧白雙變頻除濕機每天可除濕 15 公升，衣服改晾室內時也有乾衣模式。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ05-A900KLTP7"],
     "pros": [
       "15 L／日與雙變頻，新制一級能效",
       "水滿容量 6.5 L，也可外接排水",
@@ -3400,7 +3435,8 @@
     "重量：產品淨重17 kg",
     "供電：台灣110V／60Hz，390W"
   ],
-  "description": "Coloris 28L以較大的日除濕量與6.5L水箱補充Whirlpool既有15L、20L選項，適合較大空間或大量曬衣需求。台灣官方本型規格及PChome完整新品、公開價格與供貨已互證。",
+  "description": "大坪數住家要輪流替不同房間除濕，這台大地棕機型有隱藏把手和萬向輪，方便推著走。每天可除濕 28 公升，能設定 1 至 24 小時定時運轉。",
+  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ05-A900KQVOJ"],
   "pros": [
     "28L／日與6.5L水箱提供比15L、20L更大的容量選項",
     "台灣1級能效與110V／60Hz規格明確",
@@ -3504,7 +3540,8 @@
     "重量：約 20.1 kg",
     "供電：110V／60Hz，強力除濕 300W，除濕效率 3.06 L/kWh"
   ],
-  "description": "乾淨方 MAX 把除濕、乾衣和濾網清淨整合在同一台。選購時先看房間大小，原廠的最大 28 坪是除濕範圍，空氣清淨的參考面積只有 28 平方公尺。",
+  "description": "想用一台機器處理濕氣和異味，這款每天可除濕 22 公升，搭配集塵與活性碳濾網。原廠除濕面積最大 28 坪，清淨參考面積則是 28 平方公尺，約 8.5 坪。",
+  "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12364769"],
   "pros": [
     "可用下烘功能吹乾地面附近的鞋子，晾衣時也能調整出風方向",
     "提供水箱與連續排水兩種方式",
@@ -3607,7 +3644,8 @@
     "重量：19.1 kg（原廠手冊本體重量）",
     "供電：110V／60Hz，除濕 275W、清淨 42W，能源因數 3.03 L/kWh"
   ],
-  "description": "Plus 版與舊款同為每日 20 公升，能源因數由 2.67 提高到 3.03 L/kWh。想用同一台機器兼顧除濕和過濾空氣，擺放時要看較小的清淨適用坪數。",
+  "description": "室內曬衣時也想看 PM2.5 數值，這台每天除濕 20 公升，有乾衣模式和空氣品質指示燈。水箱容量 6.2 公升，集水到約 5.1 公升就達滿水位。",
+  "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12358187"],
   "pros": [
     "相同額定除濕量下，能源因數比舊款高",
     "可查看 PM2.5，手冊列有替換濾網型號"
@@ -3692,7 +3730,8 @@
     "重量：19.1 kg",
     "供電：110V／60Hz，除濕 246W、清淨 38W"
   ],
-  "description": "18 公升款與 20 公升 Plus 款的機身尺寸相同，清淨風量也同為 126 CFM。選購時可按除濕需求、單機報價與保固比較。",
+  "description": "白天把除濕機放在客廳乾衣，晚上移到臥室只開空氣清淨也可以。這款每日除濕 18 公升，清淨適用約 4 到 10.5 坪，替換濾網型號是 Y200-F。",
+  "descriptionSources": ["https://shop.3m.com.tw/SalePage/Index/10816948"],
   "pros": [
     "除濕和清淨能分開使用",
     "可連續排水，適合長時間室內晾衣"
@@ -3795,7 +3834,8 @@
     "尺寸：寬 36.5 x 高 62.5 x 深 30.5 cm",
     "重量：17 kg"
   ],
-  "description": "同樣每天除濕 11 公升，RD-220HC 的額定功率為 153 W，低於 RD-22FC 的 180 W。它能同時過濾灰塵，適合只放得下一台機器的房間。",
+  "description": "睡前想讓房間再除濕幾小時，可用手機操作並設定 1 至 12 小時後關機。這台每天可除濕 11 公升，有 HEPA 濾網和 PM2.5、異味感測燈。",
+  "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/715877"],
   "pros": [
     "兼具乾衣與 HEPA 集塵功能，可用手機調整濕度",
     "水箱最大容量約 5.3 公升，機底有萬向滾輪"
@@ -3926,7 +3966,8 @@
     "尺寸：寬 37.8 x 高 65 x 深 25.5 cm",
     "重量：17 kg"
   ],
-  "description": "機身深度 25.5 公分，水箱從側面拉出。平時可設定目標濕度，雨天則能把風導向曬衣架，或接上套件烘乾鞋子。",
+  "description": "不想提著滿滿一桶水，側拉水箱可選約 3.2 或 4.1 公升兩種水位。這台日除濕量 13 公升的變頻機也能連續排水，附烘鞋暖衣套件。",
+  "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/988818"],
   "pros": [
     "水箱設低水位時能少提約 0.9 公升的水",
     "可用手機遙控，滿水時會停機並以聲光提醒"
@@ -4056,7 +4097,8 @@
     "尺寸：寬 37.8 x 高 65 x 深 25.5 cm",
     "重量：17 kg"
   ],
-  "description": "比同系列 RD-260VJ 每日額定除濕量多 2 公升，兩者的外形尺寸、機身重量和水箱容量相同。適合室內晾衣量較大，又想控制機身占地的家庭。",
+  "description": "玄關旁想留一台能烘雨鞋、也能幫忙乾衣的除濕機，這台機身深 25.5 公分，每天可除濕 15 公升，附烘鞋暖衣套件，還能用手機遙控。",
+  "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/1009418"],
   "pros": [
     "與 13 公升款使用相同的擺放空間，額定除濕量較高",
     "搭配烘鞋套件，雨季可處理鞋子與衣物"
@@ -4188,7 +4230,8 @@
     "空氣清淨：HEPA 與活性碳濾網，CASR 3.81 m³/min，原廠建議 6 坪，清淨能效四級",
     "SMART AI 自動切換模式，面板顯示 PM2.5"
   ],
-  "description": "每天額定除濕量比同系列的 22.5 公升款多 5.5 公升，機身尺寸相同。除了乾衣，也能依濕度、粉塵與異味自動切換運轉模式。",
+  "description": "大客廳除濕和臥室清淨都想用同一台，這款每天可除濕 28 公升，配有 HEPA、活性碳濾網和 PM2.5 顯示。單看空氣清淨，原廠建議約 6 坪。",
+  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ02-A900JUBX4"],
   "pros": [
     "適合一次晾曬大量衣物，送風方向可調",
     "有 HEPA 與活性碳濾網，能單獨開啟空氣清淨模式"
@@ -4319,7 +4362,8 @@
     "重量：23.1 kg",
     "空氣清淨：四重防護濾網，CASR 0.54 m³/min，原廠建議 1.1 坪，清淨能效五級"
   ],
-  "description": "與 MJ-EHV280KX-TW 同為每日 28 公升，兩款的除濕功率、運轉音及水箱容量相同。這款採四重防護濾網，重點在大空間除濕與乾衣。",
+  "description": "大空間以除濕和乾衣為主，可用這台每天除濕 28 公升的變頻機，接上水管就能連續排水。雖然有四重防護濾網，清淨建議面積只有 1.1 坪。",
+  "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/MITSUBISHI%E4%B8%89%E8%8F%B1-%E6%97%A5%E8%A3%BD28-0L-%E5%A4%A7%E5%AE%B9%E9%87%8F%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-MJ-EV280KX-TW-12013979.html"],
   "pros": [
     "同樣的額定除濕量，購機預算低於同系列 HEPA 款",
     "有底部滑輪和水箱提把，能接管連續排水"
@@ -4457,7 +4501,8 @@
     "尺寸：寬 38.5 x 深 33 x 高 74.5 cm",
     "重量：20 kg"
   ],
-  "description": "與 RD-380VC 同為每日 19 公升，這款採平織濾網，額定除濕功率 230W，比清淨款少 23W。可設定兩段滿水水位，低水位較方便提水。",
+  "description": "下雨回家想先烘鞋，再處理室內晾的衣服，這台 19 公升變頻機有烘鞋暖衣和 4D 乾衣功能。平常可以用手機遙控，水箱也能選高低兩種水位。",
+  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ4K-A900I752S"],
   "pros": [
     "機身有萬向輪，能在房間與曬衣區之間移動",
     "同容量下，能源因數值高於 RD-380VC 的 3.13 L/kWh"
@@ -4588,7 +4633,8 @@
     "尺寸：寬 38.5 x 深 33 x 高 74.5 cm",
     "重量：21 kg"
   ],
-  "description": "機身和 19 公升款同樣寬 38.5 公分，額定每日除濕量多 7 公升。水箱容量相同，潮濕季節長時間運轉時，可接管連續排水。",
+  "description": "每天有不少衣物要在室內晾乾，這款日除濕量 26 公升的機型支援 4D 乾衣。附近有排水口就能接管連續排水，免得一再提水箱去倒水。",
+  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ4K-A900I7538"],
   "pros": [
     "不必增加機身占地，就能提高每日除濕量",
     "有上吹和前吹兩種出風方向，可依晾衣架位置調整"
@@ -4719,7 +4765,8 @@
     "尺寸：寬 38.5 x 深 33 x 高 74.5 cm",
     "重量：20 kg"
   ],
-  "description": "每日額定除濕量 17 公升，和同系列 19 公升款占地相同。側抽水箱可調整滿水水位，若常要提著水箱走一段路，可改用低水位。",
+  "description": "書房或衣帽間想定期除濕，可用手機操作這台 17 公升變頻機，目標濕度能設在 40% 到 70%。濾網採高密度平織設計，沒有配備 HEPA。",
+  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ4K-A900I5L9D"],
   "pros": [
     "同容量的 RD-340VC 額定除濕功率為 220W，本款為 201W",
     "支援連續排水，也可選擇用水箱接水"
@@ -4850,7 +4897,8 @@
     "尺寸：寬 38.5 x 深 33 x 高 74.5 cm",
     "重量：21 kg"
   ],
-  "description": "額定每日除濕量介於 19 與 26 公升款之間，三款機身尺寸相同。風向可選上吹或前吹，方便配合晾衣架高度。",
+  "description": "客廳需要大除濕量，又擔心倒水太重，這台每天可除濕 23 公升，能把滿水位從約 5.3 公升改成 4.1 公升，也能接管排水。",
+  "descriptionSources": ["https://www.etmall.com.tw/i/7637942"],
   "pros": [
     "比 RD-380VJ 每日多 4 公升額定除濕量，機身同寬同深",
     "底部萬向輪方便在同一樓層移動"
@@ -4975,7 +5023,8 @@
     "尺寸：高 61.2 × 寬 39 × 深 29 cm",
     "重量：17 kg"
   ],
-  "description": "如果不方便在晾衣區接排水管，7.1 公升水箱可以減少倒水次數。需要連續排水時可接隨附的 5 公尺排水管。",
+  "description": "晾衣區離排水口有一段距離，這台附 5 公尺排水管，也可以用 7.1 公升水箱集水。每天可除濕 23 公升，能用手機切換乾衣或睡眠模式。",
+  "descriptionSources": ["https://www.trusting.com.tw/products/dehumidifiers-honeywell-hn16ln"],
   "pros": [
     "和 RD-460VJ 同為每日 23 公升，水箱比日立的高水位多約 1.8 公升",
     "可用手機查看濕度，並切換乾衣或睡眠模式"
@@ -5100,7 +5149,8 @@
     "重量：23.1 kg",
     "空氣清淨：四重防護濾網，CASR 0.54 m³/min，建議清淨面積 1.1 坪，清淨能效五級"
   ],
-  "description": "這款與 MJ-EHV220KX-TW 同為每日 22.5 公升，主要差異在空氣清淨。EV 款用四重防護濾網，原廠建議的清淨面積約 1.1 坪。EHV 款有 HEPA 和活性碳，建議清淨面積約 6 坪。",
+  "description": "白天用強檔幫忙乾衣，晚上切到靜音模式，原廠標示此時運轉聲約 34 分貝。這台變頻機每天可除濕 22.5 公升，可以用 5.5 公升水箱集水或接管排水。",
+  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ02-A900JSZKM"],
   "pros": [
     "能源署 115 年新基準列除濕能效一級",
     "水箱附提把，也能接管連續排水，適合固定位置乾衣"
@@ -5222,7 +5272,8 @@
     "濕度 30% 至 80% 共 11 段，支援 Wi-Fi 排程與機內乾燥",
     "機身寬 39.5 × 高 55.5 × 深 29 cm，重 15 kg"
   ],
-  "description": "這款奇美除濕機可用手機排程，也能接管排水。比較同級機型時，請用原廠標準測試下每日 17.5 公升的數字。",
+  "description": "想固定在下班前除濕，可用 Wi-Fi 設定排程，濕度從 30% 到 80% 共 11 段可選。這款屬於 18 公升系列，額定日除濕量為 17.5 公升。",
+  "descriptionSources": ["https://electronics.chimei.com.tw/dehumidifier/dehumidifier/rh-18f5wm"],
   "pros": [
     "濕度設定分 11 段",
     "可接管排水，適合長時間乾衣"
@@ -5343,7 +5394,8 @@
     "40%、50%、60% 或連續運轉，手動調整導風板",
     "尺寸：寬 29 × 高 48 × 深 24 cm，機重 11.6 kg"
   ],
-  "description": "適合小房間定時除濕。機身寬 29 公分，水箱僅 2 公升，雨季長時間開機前要先確認排水。",
+  "description": "小套房裡想找寬度不到 30 公分的除濕機，這台寬 29 公分，每天可除濕 6 公升。可選 40%、50%、60% 或連續運轉，水箱滿了會自動停機。",
+  "descriptionSources": ["https://www.chimei.com.tw/dehumidifier/dehumidifier/rh-06g0rm"],
   "pros": [
     "機身窄，適合床邊以外的有限空間",
     "可設 2、4 或 6 小時關機"
@@ -5470,7 +5522,8 @@
     "40% 至 70% 每 5% 可選，另有連續模式與自動風擺",
     "尺寸：寬 36 × 高 59.5 × 深 26 cm，機重 14 kg"
   ],
-  "description": "比小乾靜多了自動風擺、萬向輪與更細的濕度設定。每天需要在客廳和臥室間移動時，轉向比較方便。",
+  "description": "想把房間濕度設在 55%，這台從 40% 到 70% 每隔 5% 都能選。每天可除濕 12 公升，支援自動擺風，水箱裝滿會停機，也能接管排水。",
+  "descriptionSources": ["https://www.chimei.com.tw/dehumidifier/dehumidifier/rh-12g5um"],
   "pros": [
     "可設 1 至 8 小時定時",
     "配備兒童安全鎖與萬向輪"
@@ -5598,7 +5651,8 @@
     "雙層導風板，支援上吹、廣角及下烘，具 12 小時自動關機功能",
     "尺寸：寬 37.4 × 高 69.3 × 深 31.5 cm，重 18 kg"
   ],
-  "description": "與同系列 25 公升機型的機身尺寸相同，額定日除濕量少 6 公升。導風板可朝上吹乾衣物，也可朝下處理潮濕地面。",
+  "description": "同一間房有高掛的外套和放在地上的鞋子，可用雙層導風板切換上吹、廣角或下烘。這款白色變頻機日除濕量 19 公升，弱風運轉聲約 35 分貝。",
+  "descriptionSources": ["https://tw.sharp/products/dw-uw19ht-w"],
   "pros": [
     "水箱附提把，另有側面排水口",
     "萬向輪方便在不同房間移動"
@@ -5745,7 +5799,8 @@
       "尺寸：寬 40 × 深 19 × 高 59 cm，淨重 13.5 kg",
       "供電：110V／60Hz，適用環境溫度 5 至 35°C"
     ],
-    "description": "這台 10 公升機種與同系列 12 公升版的機身尺寸相同。兩款水箱標稱容量均為 6 公升，防溢容量則是 5.4 公升。",
+    "description": "房間裡想放一台薄型清淨除濕機，這款森林綠機身深度只有 19 公分。每天可除濕 10 公升，能單獨開空氣清淨，晚上也有夜間模式。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12340014"],
     "pros": [
       "機身深度僅 19 公分，適合走道旁或牆邊的狹長空間",
       "濕度合適時仍可單獨啟用空氣清淨"
@@ -5827,7 +5882,8 @@
     "原廠標示運轉聲 30 dB，具兒童安全鎖及 24 小時自動關機",
     "尺寸：寬 26 × 深 24 × 高 46.4 cm，重 9.4 kg"
   ],
-  "description": "寬度只有 26 公分，適合單一小房間。能以自動擺風協助少量衣物乾燥，搭配萬向輪和提把可在同一樓層移動。",
+  "description": "只剩一小塊空地能放除濕機，這款奶油白機身寬 26、深 24 公分。每天可除濕 6 公升，有衣物乾燥和自動擺風功能，還能開啟兒童鎖。",
+  "descriptionSources": ["https://tw.sharp/products/dw-x6nt-w?v=1830"],
   "pros": [
     "水箱附提把，也支援連續排水",
     "可分四段設定濕度並預約開關機"
@@ -5956,7 +6012,8 @@
     "R290 冷媒，2026 年新制一級能效，運轉音量 35–45 dB",
     "尺寸：寬 29 × 深 24 × 高 52 cm，淨重 12.6 kg"
   ],
-  "description": "小晴天可以切換除濕與乾衣模式。平時用濕度燈號判斷房間狀況，晾衣時可調整出風角度，把風集中到衣物上。",
+  "description": "晾衣架高低不同，可選上擺、下擺或廣角送風，再設定 2、4 或 6 小時定時。這台每天除濕 8 公升，平時能選 50% 或 60% 自動控濕。",
+  "descriptionSources": ["https://store.acerpure.com.tw/products/acerpure-dry-ad1-ad555"],
   "pros": [
     "自動控濕有兩個目標值可選",
     "可水洗前置濾網，附萬向輪與兒童鎖"
@@ -6103,7 +6160,8 @@
     "重量：16 kg",
     "供電：110V／60Hz"
   ],
-  "description": "森林綠款在 27°C、相對濕度 60% 的額定條件下，每日除濕 25 公升，集水箱則可裝 6.5 公升。低溫、房間相通或持續晾衣都會影響實際除濕表現。",
+  "description": "大客廳想加強除濕又要考慮機身占位，這款森林綠雙變頻機寬 39、深 28 公分，每天可除濕 25 公升。水箱採抽拉式，底部有萬向輪方便移動。",
+  "descriptionSources": ["https://www.unbox.tw/product/%E3%80%90%E6%83%A0%E8%80%8C%E6%B5%A6%E3%80%91coloris-%E9%9B%99%E8%AE%8A%E9%A0%BB%E6%B8%85%E6%B7%A8%E9%99%A4%E6%BF%95%E6%A9%9F-25l-wdev250atw"],
   "pros": [
     "額定除濕量及能源因數可查節能標章證書",
     "可依室內濕度設定目標，並選擇六種模式",

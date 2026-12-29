@@ -34,7 +34,8 @@
       "USB-C",
       "重量：3.93 kg（不含底座）"
     ],
-    "description": "XG27ACS 以五千多元給到 27 吋 2K、180Hz、IPS 與 USB-C，是遊戲與工作兼用甜蜜點。",
+    "description": "白天用筆電工作，晚上換桌機玩遊戲，這台 27 吋 QHD 螢幕可用支援影像輸出的 USB-C 接筆電，遊戲畫面最高可達 180Hz。",
+    "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-xg27acs/spec/?config=90LM09Q0-B011D0"],
     "pros": [
       "規格完整且價格漂亮",
       "ASUS/ROG 通路與售後穩",
@@ -122,7 +123,8 @@
       "1ms",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Acer VG270U P6 把 27 吋 2K IPS 價格壓到很低，是升級 FHD 的高 CP 選項。",
+    "description": "想讓家裡的 27 吋螢幕兼顧線上課程與遊戲，這台 IPS 有 144Hz 更新率，接相容顯示卡可用 FreeSync 減少畫面撕裂。",
+    "descriptionSources": ["https://store.acer.com/zh-tw/vg270u-p6"],
     "pros": [
       "2K 價格很低",
       "IPS 視角好",
@@ -229,7 +231,8 @@
       "1ms",
       "重量：不含底座 3.5 kg，含底座 3.9 kg"
     ],
-    "description": "Odyssey G5 這筆以不到五千元給到 27 吋 2K 200Hz，是電競性價比很強的三星選項。",
+    "description": "打射擊遊戲時想看清楚遠處的目標，也要跟得上快速轉身，這台 27 吋 Odyssey G5 用 QHD 解析度搭配 200Hz 更新率。",
+    "descriptionSources": ["https://www.samsung.com/tw/monitors/gaming/odyssey-g5-g53f-27-inch-200hz-qhd-ls27fg532ecxzw/"],
     "pros": [
       "刷新率高",
       "2K 價格漂亮",
@@ -336,7 +339,8 @@
       "HDR",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "MSI G275L E14 是 27 吋低價電競入門款，適合預算先決的遊戲或副螢幕。",
+    "description": "電腦玩遊戲以 Full HD 為主，想換大一點的畫面，這台 27 吋 IPS 用 HDMI 或 DisplayPort 都能跑到 144Hz。",
+    "descriptionSources": ["https://tw.msi.com/Monitor/G275L-E14/Specification"],
     "pros": [
       "價格低",
       "27 吋大畫面",
@@ -443,7 +447,8 @@
       "反應時間：0.5ms GTG",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "技嘉 G27Q20T 是 27 吋 QHD IPS 螢幕，原生 200Hz、超頻最高 210Hz，適合重視高更新率的玩家。",
+    "description": "喜歡微調遊戲畫面的玩家，可用這台 27 吋 QHD 螢幕自訂準星。面板原生 200Hz，開啟超頻後最高可達 210Hz。",
+    "descriptionSources": ["https://www.gigabyte.com/tw/Monitor/G27Q20T"],
     "pros": [
       "2K 高刷新很便宜",
       "品牌售後較熟悉",
@@ -544,7 +549,8 @@
       "1ms",
       "重量：不含底座 2.8 kg，淨重 3.2 kg"
     ],
-    "description": "24 吋 FHD 240Hz 是競技遊戲常見尺寸，ViewSonic 這台價格也很親民。",
+    "description": "書桌不深又習慣近距離打射擊遊戲，24 吋畫面方便同時看準星和角落的小地圖。這台 IPS 螢幕支援 Full HD 240Hz。",
+    "descriptionSources": ["https://www.viewsonic.com/tw/education/products/lcd/VX2479A-HD-PRO"],
     "pros": [
       "240Hz 低價",
       "24 吋適合 FPS",
@@ -651,7 +657,8 @@
       "0.3ms",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "AOC Q27G42ZE 用很低價格給到 2K 260Hz，規格紙面 CP 值很強。",
+    "description": "配備能跑高幀率的電腦，又想保留 2K 畫質，這台 27 吋 Fast IPS 可達 260Hz，搭配 Adaptive Sync 讓更新率跟著遊戲幀率變化。",
+    "descriptionSources": ["https://www.aoc.com/tw/gaming/monitors/q27g42ze_96"],
     "pros": [
       "刷新率很高",
       "2K 價格低",
@@ -758,7 +765,8 @@
       "HDMI",
       "重量：3.04 kg（不含底座）"
     ],
-    "description": "Philips 27M2N2500NF 是低價 2K 144Hz 選項，適合一般遊戲與文書混用。",
+    "description": "筆電只有 HDMI、桌機用 DisplayPort，這台 27 吋 Fast IPS 可讓兩台電腦各接一條線，兩種輸入都支援 QHD 144Hz。",
+    "descriptionSources": ["https://www.philips.com.tw/c-p/27M2N2500NF_96/fast-ips-gaming-monitor-quad-hd-gaming-monitor"],
     "pros": [
       "價格低",
       "2K 144Hz 基本盤完整",
@@ -859,7 +867,8 @@
       "Auto EcoView",
       "重量：8.6 kg（含底座）；5.8 kg（不含底座）"
     ],
-    "description": "EV2740S 是 27 吋 4K 商務型 EIZO，USB-C 可供電 70W，適合筆電單線連接與長時間文字、表格工作。",
+    "description": "每天帶筆電進出辦公室，回到座位只要一條 USB-C 線就能把畫面送到 27 吋 4K 螢幕，並為相容筆電提供最高 70W 電力。",
+    "descriptionSources": ["https://www.eizo.com.tw/products/flexscan/ev2740s/index_spec.html"],
     "pros": [
       "4K 文字與表格顯示細緻",
       "USB-C 單線影像與 70W 供電",
@@ -966,7 +975,8 @@
       "平價",
       "重量：含底座 3.9 kg，不含底座未標示"
     ],
-    "description": "小米 A27Qi 2026 價格低、解析度高，適合預算有限的文書與一般娛樂。",
+    "description": "想在同一個畫面對照網頁和筆記，這台 27 吋 2K 螢幕方便並排兩個視窗。最高 120Hz，快速捲動長文件時也能保持連貫。",
+    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-2k-monitor-a27qi-2026/"],
     "pros": [
       "價格低",
       "2K 120Hz",
@@ -1073,7 +1083,8 @@
       "專業螢幕",
       "重量：不含底座約 4.2 kg，淨重約 6.9 kg"
     ],
-    "description": "ProArt PA278QEV 適合想要色彩取向但預算有限的人，比電競螢幕更偏創作與文書。",
+    "description": "編排海報時，27 吋 QHD 畫面能替工具列和畫布都留出空間。這款 ProArt 提供多種色彩預設，方便依設計工作切換顯示模式。",
+    "descriptionSources": ["https://www.asus.com/tw/displays-desktops/monitors/proart/proart-display-pa278qev/"],
     "pros": [
       "ProArt 系列",
       "價格親民",
@@ -1174,7 +1185,8 @@
       "USB-C",
       "重量：不含底座 3.8 kg，含底座 6.6 kg"
     ],
-    "description": "XG27UCG 是 4K 高刷新與 USB-C 的高 CP 組合，適合遊戲主機與 PC 共用。",
+    "description": "角色扮演遊戲想看細緻風景，射擊對戰更在意速度，這台 27 吋 IPS 能在 4K 160Hz 和 Full HD 320Hz 兩種模式間切換。",
+    "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-xg27ucg/spec/"],
     "pros": [
       "4K 160Hz 價格很強",
       "USB-C 加分",
@@ -1276,7 +1288,8 @@
       "0.03ms",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Predator X27U X2 把 OLED 240Hz 價格壓到中階帶，是想入門 OLED 電競的好選項。",
+    "description": "想在桌上玩暗場多的冒險遊戲，這台 27 吋 QD-OLED 能呈現深黑背景。用 DisplayPort 可在 2560 × 1440 解析度下跑到 240Hz。",
+    "descriptionSources": ["https://www.acer.com/tw-zh/predator/monitors/x27u-qd-oled/pdp/MM.V8XTT.001"],
     "pros": [
       "OLED 價格漂亮",
       "240Hz 適合競技",
@@ -1377,7 +1390,8 @@
       "1ms",
       "重量：不含底座 5.27 kg，整機淨重 7.05 kg"
     ],
-    "description": "AOC Q27G4ZMN 用 Mini LED 補足 HDR 與亮度，相比 OLED 少了烙印顧慮。",
+    "description": "喜歡玩夜間街頭賽車，這台 27 吋 QHD 螢幕採 Fast VA 面板和 Mini LED 背光，兼顧霓虹燈的明暗對比與 240Hz 高更新率。",
+    "descriptionSources": ["https://www.aoc.com/tw/gaming/monitors/q27g4zmn"],
     "pros": [
       "Mini LED 規格稀有",
       "2K 240Hz",
@@ -1478,7 +1492,8 @@
       "0.03ms",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Odyssey OLED G5 是三星 OLED 電競入門款，重點在 OLED 對比與反應速度。",
+    "description": "從一般 2K 螢幕換到 OLED，又想保留熟悉的桌面大小，這台 27 吋 Odyssey G5 採 QD-OLED 面板，遊戲更新率最高 180Hz。",
+    "descriptionSources": ["https://www.samsung.com/tw/monitors/gaming/odyssey-oled-g5-g50sf-27-inch-180hz-oled-qhd-ls27fg502scxzw/"],
     "pros": [
       "QD-OLED 畫質",
       "三星品牌",
@@ -1579,7 +1594,8 @@
       "KVM",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "M27UP 主打雙模，日常用 4K、競技可切 FHD 320Hz，還有 KVM 對多設備友善。",
+    "description": "上班筆電和遊戲桌機共用鍵盤滑鼠，可透過內建 KVM 切換。這台 27 吋螢幕工作時能用 4K 160Hz，打競技遊戲可改用 FHD 320Hz。",
+    "descriptionSources": ["https://www.gigabyte.com/tw/Monitor/M27UP/sp"],
     "pros": [
       "雙模很實用",
       "KVM 對筆電/桌機友善",
@@ -1686,7 +1702,8 @@
       "Mac 外接",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "BenQ MA270U 專為 Mac 外接與護眼場景設計，色彩與亮度一致性比低價 4K 更有保障。",
+    "description": "MacBook 接上這台 27 吋 4K 螢幕，可切換到 M-book 色彩模式，方便對照兩邊的照片。寫程式和讀長文也各有專用顯示模式。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/monitor/home/ma270u/spec.html"],
     "pros": [
       "Mac 外接友善",
       "4K 細緻",
@@ -1793,7 +1810,8 @@
       "影音護眼",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "EW3290U 適合需要大畫面 4K、追劇與文書兼用的人，32 吋比 27 吋更舒展。",
+    "description": "書桌同時是下班後看電影的地方，這台 32 吋 4K 螢幕內建 2.1 聲道喇叭與重低音，不必再挪出桌面空間放一對音箱。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/monitor/home/ew3290u/buy.html"],
     "pros": [
       "32 吋 4K 好用",
       "BenQ 護眼",
@@ -1900,7 +1918,8 @@
       "四年保",
       "重量：4.49 kg（僅面板/VESA 掛載）"
     ],
-    "description": "Dell U2724D 重點是商務/創作可靠度、端口與保固，不靠高刷新取勝。",
+    "description": "常讀長篇文件或寫程式，可以把這台 27 吋 IPS Black 轉成直向，配合坐姿調整高度。QHD 解析度下支援 120Hz，方便快速捲頁。",
+    "descriptionSources": ["https://www.dell.com/zh-tw/shop/dell-ultrasharp-27--u2724d/apd/210-bkmk/"],
     "pros": [
       "UltraSharp 系列",
       "四年保固",
@@ -2007,7 +2026,8 @@
       "USB-C",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "U2725QE 是高階生產力螢幕，Thunderbolt/USB-C 擴充與保固適合筆電工作站。",
+    "description": "常把工作筆電帶回家，這台 27 吋 4K 螢幕整合 Thunderbolt 集線器，方便連接桌上周邊。120Hz 更新率也適合剪片時拖曳時間軸。",
+    "descriptionSources": ["https://www.dell.com/en-us/shop/monitors/apd/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe/u2725qe_monitor/-"],
     "pros": [
       "端口擴充完整",
       "4K 細緻",
@@ -2110,7 +2130,8 @@
       "大尺寸",
       "重量：不含底座 4.5 kg，含底座 6.6 kg"
     ],
-    "description": "XG32UCWG 適合想要 32 吋 OLED 大畫面，但預算低於頂級 Alienware/ROG 旗艦的人。",
+    "description": "想把單機遊戲裡的遠景看得更清楚，這台 32 吋級平面 OLED 可以用 4K 解析度遊玩，相容電腦最高能輸出 165Hz 畫面。",
+    "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-oled-xg32ucwg/spec/"],
     "pros": [
       "32 吋 OLED",
       "ASUS 售後熟悉",
@@ -2211,7 +2232,8 @@
       "0.03ms",
       "重量：4.9 kg（不含底座）"
     ],
-    "description": "27 吋 2560 × 1440 的 QD-OLED 螢幕，支援 240Hz，適合桌深有限又偏好高更新率的玩家。",
+    "description": "打遊戲時想把螢幕壓低，工作時再升高，這台 27 吋 QD-OLED 支架有 11 公分升降範圍。用 HDMI 也能達到 QHD 240Hz。",
+    "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqdmes/spec/"],
     "pros": [
       "27 吋 QD-OLED 面板",
       "支援 240Hz 更新率",
@@ -2312,7 +2334,8 @@
       "MSI MPG",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "MSI MPG 271QRX 是 360Hz OLED 競技款，適合追求畫質與高刷新都要的人。",
+    "description": "想用這台 27 吋 QD-OLED 玩高幀率射擊遊戲，透過 DisplayPort 或 USB-C 輸出 2K 360Hz 時，記得開啟 DSC 顯示串流壓縮。",
+    "descriptionSources": ["https://tw.msi.com/Monitor/MPG-271QRX-QD-OLED/Specification", "https://tw.msi.com/faq/10836"],
     "pros": [
       "360Hz OLED",
       "MPG 高階系列",
@@ -2398,7 +2421,8 @@
       "HDR400",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "技嘉 MO27Q2A 介於萬元 OLED 與高階 360Hz 之間，價格與規格很平衡。",
+    "description": "想用桌機玩 2K 280Hz 遊戲，偶爾也接筆電，這台 QD-OLED 的 USB-C 可傳影像，但供電上限 18W，筆電充電器建議留著。",
+    "descriptionSources": ["https://www.gigabyte.com/tw/Monitor/MO27Q2A/sp"],
     "pros": [
       "280Hz OLED",
       "內建喇叭",
@@ -2499,7 +2523,8 @@
       "人體工學支架",
       "重量：不含底座 4.2 kg，淨重 6.2 kg"
     ],
-    "description": "VG2719U-4K 用低價給到 4K、USB-C 與人體工學支架，工作用途 CP 值突出。",
+    "description": "在家工作想少接幾條線，這台 27 吋 4K IPS 可透過 USB-C 傳輸影像並提供最高 96W 電力，還有可調整的支架與內建雙喇叭。",
+    "descriptionSources": ["https://www.viewsonic.com/tw/products/sheet/VG2719U-4K"],
     "pros": [
       "4K 價格低",
       "USB-C",
@@ -2600,7 +2625,8 @@
       "雙模",
       "重量：不含底座 4.5 kg，淨重 5 kg"
     ],
-    "description": "VX2740D-4K 提供 4K 160Hz，適合遊戲主機與 PC 玩家。",
+    "description": "玩開放世界遊戲可以選 4K 160Hz，切到多人對戰則能用 Full HD 320Hz。這台 27 吋雙模螢幕也支援 G-SYNC 相容模式。",
+    "descriptionSources": ["https://www.viewsonic.com/tw/products/sheet/VX2740D-4K"],
     "pros": [
       "4K 160Hz 價格低",
       "ViewSonic 通路常見",
@@ -2707,7 +2733,8 @@
       "0.3ms",
       "重量：3.69 kg（不含底座）"
     ],
-    "description": "Philips 27M2N3500PF 是五千元級 2K 260Hz，適合看重刷新率又想買知名品牌的人。",
+    "description": "想讓這台 27 吋 QHD 螢幕跑到 260Hz，需用 DisplayPort、選擇 8 位元色彩並開啟超頻。若電腦只接 HDMI，最高為 144Hz。",
+    "descriptionSources": ["https://www.philips.com.tw/c-p/27M2N3500PF_96/fast-ips-gaming-monitor-quad-hd-gaming-monitor"],
     "pros": [
       "260Hz 價格好",
       "2K 規格完整",
@@ -2814,7 +2841,8 @@
       "1ms",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Q27G40XMN 是較便宜的 2K Mini LED 選項，適合想要亮度與分區控光的人。",
+    "description": "喜歡暗處有火光或陽光穿透樹林的遊戲場景，這台 27 吋 Mini LED 有 1,152 區背光和 180Hz 更新率，通過 DisplayHDR 1000 認證。",
+    "descriptionSources": ["https://www.aoc.com/tw/gaming/monitors/q27g40xmn_96"],
     "pros": [
       "Mini LED 價格低",
       "2K 180Hz",
@@ -2907,7 +2935,8 @@
       "HDMI 2.1",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Odyssey OLED G6 500Hz 是競技旗艦取向，刷新率比多數 OLED 競品更激進。",
+    "description": "主要玩競技射擊，電腦也能穩定輸出數百幀，這台 27 吋 OLED G6 可在 QHD 解析度下使用最高 500Hz，方便追蹤快速移動的對手。",
+    "descriptionSources": ["https://www.samsung.com/tw/monitors/gaming/odyssey-oled-g6-g60sf-27-inch-500hz-oled-qhd-ls27fg602scxzw/"],
     "pros": [
       "500Hz 極高刷新",
       "OLED 反應速度",
@@ -3008,7 +3037,8 @@
       "HDMI 2.1",
       "重量：6 kg（僅面板，VESA 掛載）"
     ],
-    "description": "Alienware AW3225QF 是 32 吋 4K OLED 旗艦代表，畫質、刷新率與保固都屬高階。",
+    "description": "想在桌上用曲面螢幕看杜比視界電影，也要玩高畫質遊戲，這台 32 吋 QD-OLED 支援 4K 240Hz，使用最高更新率需相容的 DSC 設備。",
+    "descriptionSources": ["https://www.dell.com/zh-tw/shop/alienware-32-4k-qd-oled--aw3225qf/apd/210-blnz/"],
     "pros": [
       "4K OLED 畫質頂級",
       "240Hz",
@@ -3102,7 +3132,8 @@
       "曲面",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Acer ED343CUR J0 是低預算切入 34 吋 UWQHD 寬螢幕的選項，適合想要左右並排視窗又不想花太多的人。",
+    "description": "做試算表常要來回拖動橫向捲軸，這台 34 吋曲面螢幕有 3440 × 1440 的寬畫面，可同時看到更多欄位，更新率最高 120Hz。",
+    "descriptionSources": ["https://www.acer.com/ae-en/monitors/gaming/nitro-ed3/pdp/UM.CE3EE.003", "https://store.acer.com/zh-tw/ref-ed343cur-j0"],
     "pros": [
       "34 吋 UWQHD 價格低",
       "120Hz 比一般辦公螢幕順",
@@ -3204,7 +3235,8 @@
       "120% sRGB",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "GIGABYTE GS34WQCA 以 34 吋 21:9、120Hz 和 1500R 曲率切進低價寬螢幕帶，工作和輕遊戲都能用。",
+    "description": "剪輯旅遊影片時，這台 34 吋超寬螢幕能把時間軸拉得更長。1500R 曲面讓畫面兩側向座位靠攏，最高支援 120Hz。",
+    "descriptionSources": ["https://www.gigabyte.com/tw/Monitor/GS34WQCA/sp"],
     "pros": [
       "34 吋寬螢幕入門價位",
       "1500R 曲率適合近距離寬螢幕",
@@ -3306,7 +3338,8 @@
       "內建喇叭",
       "重量：整機淨重 7.1 kg，不含底座重量未標示"
     ],
-    "description": "MSI PRO MP341CQW E12 偏工作和娛樂兼用，34 吋 21:9 加上內建喇叭，桌面可以少一點線材。",
+    "description": "想一邊開視訊會議、一邊對照簡報，這台 34 吋曲面螢幕能並排兩個寬視窗。內建喇叭可播放會議聲音，桌上不必多放音箱。",
+    "descriptionSources": ["https://tw.msi.com/Business-Productivity-Monitor/PRO-MP341CQW-E12/Specification"],
     "pros": [
       "34 吋 UWQHD 價格合理",
       "內建喇叭方便臨時使用",
@@ -3408,7 +3441,8 @@
       "1500R",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "AOC CU34G4 把 34 吋 21:9 與 180Hz 放在相對親民價格，是寬螢幕遊戲 CP 值很強的候選。",
+    "description": "玩支援超寬畫面的飛行模擬遊戲，34 吋 1500R 曲面能把座艙往兩側延伸。透過 DisplayPort 可用 3440 × 1440、180Hz 遊玩。",
+    "descriptionSources": ["https://www.aoc.com/tw/gaming/monitors/cu34g4_96"],
     "pros": [
       "180Hz 比多數平價 34 吋更順",
       "價格仍不到萬元",
@@ -3510,7 +3544,8 @@
       "曲面 VA",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Acer ED340CUR X0 在低價寬螢幕裡給到 200Hz，適合比一般 120Hz 更在意滑順度的玩家。",
+    "description": "想在 34 吋曲面螢幕上玩高速賽車，這台 VA 面板採 1500R 曲率。用 DisplayPort 接相容顯示卡，最高可跑 3440 × 1440、200Hz。",
+    "descriptionSources": ["https://www.acer.com/tw-zh/monitors/gaming/nitro-ed0/pdp/MM.VA7TT.002"],
     "pros": [
       "200Hz 規格亮眼",
       "價格仍低",
@@ -3619,7 +3654,8 @@
       "USB-C",
       "重量：不含底座 5.2 kg，含底座 7.4 kg"
     ],
-    "description": "ROG Strix XG34WCDMS 是高階 34 吋 QD-OLED 寬螢幕，主打極快反應、280Hz 與 USB-C。",
+    "description": "幫實況影片剪精華，34 吋超寬畫面方便並排預覽和素材庫。回到遊戲時，這台 QD-OLED 能在 3440 × 1440 下提供最高 280Hz 更新率。",
+    "descriptionSources": ["https://rog.asus.com/tw/monitors/32-to-34-inches/rog-strix-oled-xg34wcdms/spec/?config=90LM0D20-B019D1"],
     "pros": [
       "QD-OLED 對比與反應速度優秀",
       "280Hz 高刷新率",
@@ -3727,7 +3763,8 @@
       "智慧聯網",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Samsung OLED G8 34 吋結合 21:9、OLED 與智慧聯網功能，適合同時看重遊戲與影音串流的人。",
+    "description": "臥室想用同一台螢幕打電動和追劇，這款 34 吋 OLED G8 內建智慧聯網功能，接電腦則能在超寬曲面畫面上玩 175Hz 遊戲。",
+    "descriptionSources": ["https://www.samsung.com/tw/monitors/gaming/odyssey-oled-g8-34-inch-oled-ultra-wqhd-ls34dg852scxzw/"],
     "pros": [
       "OLED 畫質與反應速度強",
       "智慧聯網功能可獨立看影音",
@@ -3829,7 +3866,8 @@
       "1800R",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "AOC PD34 是 Porsche Design 外觀的 34 吋 QD-OLED，規格和設計感都走高階路線。",
+    "description": "喜歡保時捷設計風格，也常用方向盤玩賽車，PD34 將 34 吋 QD-OLED 做成 1800R 曲面，最高 240Hz，適合支援超寬視野的遊戲。",
+    "descriptionSources": ["https://aoc.com/vn/products/770/leaflet?language=en-US#page=2"],
     "pros": [
       "QD-OLED 240Hz",
       "設計感強",
@@ -3932,7 +3970,8 @@
       "HDR600",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Samsung Odyssey G9 49 吋相當於兩台 27 吋 QHD 並排，適合大量視窗、剪輯時間軸與沉浸遊戲。",
+    "description": "想用單一螢幕取代兩台並排的 2K 螢幕，這台 49 吋曲面螢幕有 5120 × 1440 解析度，中間沒有邊框，還能同時顯示兩台電腦的畫面。",
+    "descriptionSources": ["https://www.fest.com.tw/products/samsung-s49fg916ec"],
     "pros": [
       "32:9 大視野非常適合多工",
       "Dual QHD 比 3840x1080 細緻",
@@ -4034,7 +4073,8 @@
       "0.03ms",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Odyssey OLED G9 把 49 吋 32:9、OLED 與 240Hz 結合，是追求沉浸感和畫質的高階選擇。",
+    "description": "想在模擬駕駛時把左右後照鏡都放進視野，這台 49 吋 OLED 有雙 QHD 的畫面寬度與 240Hz 更新率，選遊戲時可先確認超寬比例支援。",
+    "descriptionSources": ["https://www.samsung.com/tw/monitors/gaming/odyssey-oled-g9-49-inch-oled-dual-qhd-ls49dg932scxzw/"],
     "pros": [
       "49 吋 OLED 沉浸感極強",
       "240Hz 與 0.03ms 反應快速",
@@ -4143,7 +4183,8 @@
       "800R",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "AOC AG456UCZD 是 45 吋 21:9 OLED 大曲面螢幕，視野比 34 吋更開闊，但桌面占用也明顯增加。",
+    "description": "想讓賽車遊戲的畫面延伸到視野兩側，這台 45 吋 OLED 採彎度較大的 800R 曲面，搭配最高 240Hz 更新率，適合寬敞的遊戲桌。",
+    "descriptionSources": ["https://www.aoc.com/tw/gaming/monitors/ag456uczd"],
     "pros": [
       "45 吋 21:9 沉浸感強",
       "OLED 240Hz",
@@ -4245,7 +4286,8 @@
       "webOS",
       "重量：含底座 13.5 kg，不含底座未標示"
     ],
-    "description": "LG 45GX90SA-B 是 45 吋 OLED 21:9 智慧電競螢幕，內建 webOS，兼顧 PC、主機與影音用途。",
+    "description": "想關掉電腦後繼續看串流影片，這台 45 吋曲面 OLED 內建 webOS，附智慧滑鼠遙控器。接回電腦則能用 240Hz 玩遊戲。",
+    "descriptionSources": ["https://www.lg.com/tw/partners/monitors/ultragear-gaming/45gx90sa-b/"],
     "pros": [
       "45 吋 OLED 畫面震撼",
       "webOS 可獨立使用串流",
@@ -4353,7 +4395,8 @@
       "1000R",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Odyssey Neo G9 57 吋是 Dual UHD 超寬旗艦，解析度與尺寸都非常吃桌面、顯卡與支架承重。",
+    "description": "工作時要並排兩個 4K 桌面，下班又想玩模擬飛行，這台 57 吋 Mini LED 有 7680 × 2160 解析度和 1000R 曲面，適合大桌面。",
+    "descriptionSources": ["https://www.samsung.com/tw/business/monitors/gaming/odyssey-neo-g9-g95nc-57-inch-240hz-curved-dual-uhd-ls57cg952ncxzw/"],
     "pros": [
       "57 吋 Dual UHD 工作區巨大",
       "Mini LED 與 HDR 規格高",
@@ -4455,7 +4498,8 @@
       "Type-C",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "Dell U3425WE 是偏商務生產力的 34 吋寬螢幕，重點在 USB-C、保固與辦公穩定性。",
+    "description": "公司筆電和家用桌機輪流用，這台 34 吋曲面螢幕整合 Thunderbolt 集線器和 KVM，能共用一套鍵盤滑鼠，也有足夠寬度並排兩份報表。",
+    "descriptionSources": ["https://www.dell.com/en-us/shop/p/APD/210-BMDS/"],
     "pros": [
       "Dell UltraSharp 商務口碑佳",
       "USB-C 與辦公連接性完整",
@@ -4563,7 +4607,8 @@
       "Type-C 90W",
       "重量：未標示（通路頁未明確列出）"
     ],
-    "description": "MSI MPG 491CQP 是 49 吋 QD-OLED 超寬螢幕，帶 Type-C 供電與 KVM，工作與遊戲都能整合。",
+    "description": "用筆電剪長影片，這台 49 吋 QD-OLED 能攤開 5120 像素寬的時間軸。USB-C 可傳影像並為相容筆電提供最高 90W 電力。",
+    "descriptionSources": ["https://tw.msi.com/Monitor/MPG-491CQP-QD-OLED/Specification"],
     "pros": [
       "49 吋 QD-OLED 價格具競爭力",
       "Type-C 90W 與 KVM 對筆電族方便",
@@ -4670,7 +4715,8 @@
       "VESA 100 x 100 mm",
       "重量：3.57 kg（不含底座）、3.99 kg（含底座）"
     ],
-    "description": "Philips 27E1N1100D 保留 DVI 與 VGA，可接舊桌機。換成 HDMI 連線可在 Full HD 解析度下使用 100 Hz。",
+    "description": "老桌機還在用 VGA 或 DVI，這台 27 吋 IPS 仍能接上，兩種介面最高為 60Hz。換新電腦改用 HDMI，就能開到 100Hz。",
+    "descriptionSources": ["https://www.philips.com.tw/c-p/27E1N1100D_96/monitor-full-hd-lcd-monitor"],
     "pros": [
       "同時保留新舊主機常用的三種影像輸入",
       "不含底座重 3.57 公斤，可搭配符合承重範圍的 VESA 支架"
@@ -4776,7 +4822,8 @@
       "3 年保固",
       "Costco 評價 4.8 / 74 則"
     ],
-    "description": "Costco 評價不錯的螢幕候選，依尺寸、解析度、重量與支架承重補進比較。",
+    "description": "想在一般書桌體驗曲面螢幕，這台 27 吋 VA 採 Full HD 解析度，透過 HDMI 和 DisplayPort 都能以 144Hz 玩遊戲。",
+    "descriptionSources": ["https://store.acer.com/zh-tw/ed270-p0"],
     "pros": [
       "價格與評價具參考性",
       "重量資訊清楚"
@@ -4878,7 +4925,8 @@
       "AC 100-240V",
       "Costco 評價 4.5 / 31 則"
     ],
-    "description": "Costco 評價不錯的螢幕候選，依尺寸、解析度、重量與支架承重補進比較。",
+    "description": "不想用曲面螢幕看工程圖或校對版面，這台 32 吋平面 VA 提供 4K 解析度，適合並排原稿和修改版，也能播放 HDR10 內容。",
+    "descriptionSources": ["https://www.samsung.com/tw/monitors/high-resolution/viewfinity-s7-32-inch-uhd-hdr10-easysetupstand-ls32d706eacxzw/"],
     "pros": [
       "價格與評價具參考性",
       "重量資訊清楚"
@@ -4981,7 +5029,8 @@
       "重量：9.0kg（不含底座；含底座 14.0kg）",
       "VESA 100 x 100 mm"
     ],
-    "description": "40 吋 5K2K 生產力超寬螢幕，補足現有清單沒有的 40 吋 5K2K 與 Thunderbolt 5 工作站定位。",
+    "description": "需要同時盯著兩台電腦的畫面，這款 40 吋 5K2K 曲面螢幕支援左右分割和 KVM 鍵鼠切換。Thunderbolt 5 還能提供最高 140W 電力。",
+    "descriptionSources": ["https://www.samsung.com/tw/monitors/high-resolution/viewfinity-s8-s85th-40-inch-5k2k-curved-wuhd-ls40h850tacxzw/"],
     "pros": [
       "5K2K 與 21:9 適合剪輯時間軸、程式開發與多視窗",
       "Thunderbolt 5 140W、KVM、LAN 與菊鏈整合完整",
@@ -5087,7 +5136,8 @@
       "重量：5.89kg（不含底座；含底座 8.56kg）",
       "VESA 100 x 100 mm"
     ],
-    "description": "PD2732U 是 2026 年新上市的 27 吋專業廣色域螢幕，補足清單中 Adobe RGB、P3 與 Thunderbolt 4 一線工作流兼具的中高階創作選項。",
+    "description": "同一份設計要送印又要上網，這台 27 吋 4K IPS 涵蓋 99% Adobe RGB 和完整 sRGB 色域，適合分別檢查印刷稿與網頁用圖。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/monitor/creative-pro/pd2732u.html"],
     "pros": [
       "99% Adobe RGB 與 99% P3 適合攝影、印刷與影音工作流",
       "Thunderbolt 4 90W、KVM 與菊鏈可整合 Mac／PC 桌面",
@@ -5201,7 +5251,8 @@
       "重量：4.96kg（不含底座；含標準底座 7.50kg；含迷你底座 5.36kg）",
       "VESA 100 x 100 mm"
     ],
-    "description": "PA27USD 是面向影像後期與專業調色的 26.5 吋 4K QD-OLED 螢幕，補足清單中 12G-SDI、內建色度計、硬體校準與 240Hz 同時具備的專業工作流選項。",
+    "description": "攝影棚要直接接專業影像設備，這台 4K QD-OLED 提供 12G-SDI 輸入。內建色度計和隨附的遮光罩，也方便在現場檢查顏色。",
+    "descriptionSources": ["https://www.asus.com/tw/displays-desktops/monitors/proart/proart-display-oled-pa27usd/techspec/"],
     "pros": [
       "12G-SDI、硬體校準與內建色度計適合專業影像工作流",
       "4K 240Hz QD-OLED 兼顧色彩、HDR 與流暢預覽",
@@ -5309,7 +5360,8 @@
       "重量：6.1kg（不含底座；含底座淨重 8.8kg）",
       "VESA 100 x 100 mm"
     ],
-    "description": "PD2770U 是面向攝影、印刷與小型工作室的 27 吋 4K 專業螢幕，內建校色器並支援排程、光自適應校色與 DMS Local 多工作站管理，補足既有清單沒有的自動化色彩維護工作流。",
+    "description": "修圖工作室想固定追蹤螢幕色彩，這台 27 吋 4K 螢幕內建校色器，能排程執行硬體校色，並支援 Adobe RGB 和 P3 廣色域。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/monitor/creative-pro/pd2770u/spec.html"],
     "pros": [
       "內建校色器與排程校色可降低長期色彩漂移與逐台維護成本",
       "99% Adobe RGB、99% P3 與三階段均勻度補償適合攝影及印刷工作",
@@ -5426,7 +5478,8 @@
       "重量：不含底座 4.9 kg；含底座 7.4 kg",
       "VESA 100 x 100 mm / 高度、傾斜、旋轉與垂直旋轉底座"
     ],
-    "description": "Odyssey G8 G80HS 以 32 吋 6K 165Hz 與 3K 330Hz 雙模式，補足現有清單中兼顧超高像素密度、創作工作區與競技刷新率的特殊定位。",
+    "description": "編修高解析照片時可用 32 吋 6K 畫面檢查細節，更新率最高 165Hz。晚上換成射擊遊戲，切到 3K 模式就能開到 330Hz。",
+    "descriptionSources": ["https://www.samsung.com/tw/monitors/gaming/odyssey-g8-g80hs-32-inch-dual-mode-6k-165hz-3k-330hz-ls32hg806esxzw/"],
     "pros": [
       "6K 165Hz 與 3K 330Hz 雙模式可在畫質及速度間切換",
       "DP 2.1、雙 HDMI 2.1、G-Sync 相容與 FreeSync Premium 完整",
@@ -5536,7 +5589,8 @@
       "HDMI 2.1 x2、DisplayPort 2.1 UHBR10 x1、USB Hub",
       "重量：不含底座約 4.4 kg，含底座約 6.4 kg，VESA 100 × 100 mm"
     ],
-    "description": "Sony INZONE M9 II 以 4K 160Hz、全陣列背光與 PS5 專屬協同功能，補進高階主機／PC 雙用螢幕選擇。",
+    "description": "PS5 和電腦共用螢幕，這台 27 吋 4K IPS 支援 PS5 自動 HDR 色調對應。電腦透過 DisplayPort 最高 160Hz，HDMI 最高 144Hz。",
+    "descriptionSources": ["https://www.sony.com.tw/en/gaming-gear/products/inzone-m9-ii?sku=sdm-27u9m2-tw6"],
     "pros": [
       "4K 160Hz、DisplayHDR 600 與全陣列控光兼顧遊戲及 HDR",
       "雙 HDMI 2.1、DP 2.1 與 VRR 適合 PC、PS5 共用",
@@ -5632,7 +5686,8 @@
       "尺寸：寬 61 x 深 21.5 x 高 53.5 cm（含底座）",
       "重量：5 kg（官方產品頁淨重）"
     ],
-    "description": "Panasonic 首波台灣電競螢幕，以 4K 160Hz 與 FHD 320Hz 雙模式，在單機上兼顧畫質工作區與競技速度。",
+    "description": "一張書桌兼做影像編輯與電競用途，這款 27 吋 Fast IPS 能切換 4K 160Hz 和 Full HD 320Hz，底座也能依坐姿調整高度與角度。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/digital-av/monitor/ts-27gf40ctk.html"],
     "pros": [
       "4K 160Hz／FHD 320Hz 雙模式用途彈性高",
       "官方明列尺寸與 5kg 淨重，方便桌面及支架規劃",
@@ -5742,7 +5797,8 @@
       "尺寸：不含底座寬 61.3 x 深 4.6 x 高 36.73 cm；含底座寬 61.3 x 深 21.6 x 高 45.16 cm",
       "重量：不含底座 4.1 kg；含底座 4.5 kg"
     ],
-    "description": "Lenovo LOQ 27Q-10 以四千元級官方價提供 QHD 180Hz Fast IPS、雙 HDMI 與三年保固，補進主流品牌的入門 2K 高刷新帶。",
+    "description": "同時接兩台遊戲主機和一台桌機，這款 27 吋 QHD 螢幕有兩組 HDMI 和一組 DisplayPort。最高支援 180Hz，並可搭配 FreeSync Premium。",
+    "descriptionSources": ["https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Monitors/LOQ_27Q_10_Monitor/LOQ_27Q_10_Monitor_Spec.PDF?v=b5176f38-73bc-4e23-999f-5ac5c586f192#page=2"],
     "pros": [
       "QHD 180Hz、FreeSync Premium 與 1ms GtG 規格完整",
       "99% sRGB、雙 HDMI 及 DisplayPort 適合 PC 與主機共用",
@@ -5852,7 +5908,8 @@
       "尺寸：寬 62.3 x 深 21.4 x 高 47.8-58.3 cm（可調整斜度與高度支架）",
       "重量：8.5 kg"
     ],
-    "description": "2026 Studio Display XDR 把 5K、120Hz 與 2,304 分區 Mini LED 整合在 27 吋 Mac 桌面顯示器中，是現有清單少見的高亮度 5K HDR 參考選項。",
+    "description": "用 Mac 剪輯 HDR 影片，這台 27 吋 5K 顯示器有 2,304 區 Mini LED 背光，HDR 峰值亮度達 2,000 尼特。此款配標準玻璃和可調高度支架。",
+    "descriptionSources": ["https://support.apple.com/zh-tw/126323", "https://support.apple.com/zh-tw/126265"],
     "pros": [
       "27 吋 5K、120Hz 與 Mini LED 分區背光兼顧細緻度和 HDR",
       "Thunderbolt 5、相機、麥克風與六揚聲器對 Mac 使用者整合度高",
@@ -5943,7 +6000,8 @@
       "尺寸：不含底座寬 61.41 x 深 5.96 x 高 36.51 cm；含底座寬 61.41 x 深 26.39 x 高 56.66 cm",
       "重量：不含底座 3.7 kg；含底座 6.2 kg"
     ],
-    "description": "Odyssey G80HF 讓使用者在原生 5K 180Hz 的細緻度與 QHD 360Hz 的競技更新率間切換，補上現有 32 吋 6K G80HS 之外更偏電競的 27 吋選項。",
+    "description": "想在 27 吋桌面上看清 5K 圖像細節，這台 Odyssey G8 可用 180Hz 顯示。重視競技反應時，切到 QHD 可把更新率提高到 360Hz。",
+    "descriptionSources": ["https://www.samsung.com/tw/monitors/gaming/odyssey-g8-g80hf-27-inch-dual-mode-5k-180hz-qhd-360hz-ls27hg806efxzw/"],
     "pros": [
       "5K 180Hz 與 QHD 360Hz 雙模式涵蓋高畫質和競技需求",
       "HDR10+ Gaming、FreeSync Premium 與完整人體工學底座",
@@ -6034,7 +6092,8 @@
       "尺寸：不含底座寬 61.4 x 深 9.0 x 高 36.7 cm；含底座寬 61.4 x 深 21.9 x 高 51.0 cm",
       "重量：不含底座 4.8 kg；含底座 6.9 kg"
     ],
-    "description": "XG27JCG 是 ASUS 首批 27 吋 5K 雙模式電競螢幕，以 5K 180Hz、QHD 330Hz、HDR600 和 USB-C 對打同級 Samsung G80HF。",
+    "description": "筆電想用 USB-C 接螢幕做設計，桌機又要拿來比賽，這台 27 吋 Fast IPS 有 5K 180Hz 和 QHD 330Hz 兩種顯示模式。",
+    "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-5k-xg27jcg/spec/?config=90LM0CE0-B01371"],
     "pros": [
       "5K 180Hz／QHD 330Hz 雙模式兼顧工作與競技遊戲",
       "DisplayHDR 600、ELMB 2 與 USB-C 規格完整",
@@ -6136,7 +6195,8 @@
       "供電：AC 100–240V／50–60Hz，1.5A；隨附電源線，功耗 <19W",
       "隨附配件：DisplayPort 線、電源線、ROG 收納袋、ROG 貼紙、快速指南、保固卡"
     ],
-    "description": "XG27ACS 的官方 Gen2 後繼款，以 QHD Fast IPS、220Hz 超頻和 HDMI 2.1 FRL 加強遊戲連接；USB-C 可輸出畫面，但 15W 供電不適合替代一般筆電充電器。",
+    "description": "直向看程式碼、橫向打遊戲，這台 27 吋 QHD 螢幕可旋轉 90 度，超頻最高 220Hz。USB-C 能傳影像，供電上限為 15W。",
+    "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-xg27acs-gen2-xg27acsr/spec/"],
     "pros": [
       "220Hz 高刷新搭配完整可調底座",
       "HDMI、DP 和 USB-C 影像輸入齊全",
@@ -6231,7 +6291,8 @@
       "供電：AC 100–240V／50–60Hz；功耗 <30W、節能模式 <0.5W、關機 <0.3W",
       "隨附配件：DisplayPort 線、電源線、快速指南、ROG 收納袋、ROG 貼紙、保固卡"
     ],
-    "description": "XG27UCG 的官方 Gen2 後繼款，把雙模提升至 4K 162Hz 與 FHD 485Hz，適合一台螢幕兼顧精細畫面與競技高刷新；USB-C 支援影像但僅 15W 供電。",
+    "description": "想兼顧 4K 遊戲畫質和競技速度，這台 27 吋螢幕在 4K 下最高 162Hz，降到 Full HD 可達 485Hz。音效需用耳機或外接喇叭。",
+    "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-xg27ucg-gen2-xg27ucgr/spec/"],
     "pros": [
       "4K 工作與 FHD 485Hz 遊戲可切換",
       "完整可調底座，DP、HDMI 與 USB-C 影像输入齊全",
@@ -6333,7 +6394,8 @@
       "供電：AC 100–240V／50–60Hz；隨附C13電源線，適用台灣110V／60Hz",
       "隨附配件：HDMI 2.1線、DP 2.1a線、USB Type-B轉A線、電源線、VESA螺絲、拭鏡布、色彩報告與快速指南"
     ],
-    "description": "MPG 271QR QD-OLED X50 將27型WQHD OLED提升到500Hz，結合DP2.1a UHBR20與98W USB-C，適合高幀率競技與筆電共用；它是現有271QRX 360Hz之外的進階選項。",
+    "description": "想在同一張桌子工作和練習高幀率射擊，這台 2K 500Hz QD-OLED 內建 KVM，能讓筆電和桌機共用鍵鼠，USB-C 還提供最高 98W 供電。",
+    "descriptionSources": ["https://tw.msi.com/Monitor/MPG-271QR-QD-OLED-X50/Specification"],
     "pros": [
       "500Hz QD-OLED兼顧高刷新與黑位表現",
       "DP2.1a UHBR20、98W USB-C與KVM可連接多台設備",
@@ -6430,7 +6492,8 @@
       "OLED Care 2.0；台灣原廠3年OLED防烙印保固",
       "上市：2024-12-19（MSI日本官方發售公告；台灣上市日未確認）"
     ],
-    "description": "49吋32:9工作區結合QD-OLED與240Hz，USB-C 98W與KVM方便桌機、筆電共用。相較491CQP的144Hz有明確更新，仍需評估桌深、顯卡與固定畫面使用時間。",
+    "description": "做直播時想把遊戲和聊天室並排，這台 49 吋曲面 QD-OLED 支援雙訊源分割。切回單一遊戲畫面，最高可用雙 QHD 解析度跑 240Hz。",
+    "descriptionSources": ["https://tw.msi.com/Monitor/MPG-491CQPX-QD-OLED/Specification"],
     "pros": [
       "49吋DQHD與240Hz兼顧超寬遊戲和多視窗",
       "USB-C 98W、KVM與兩個HDMI 2.1便於多設備整合",
@@ -6530,7 +6593,8 @@
       "重量：不含底座 5.7 kg；含底座 8.64 kg",
       "電源：內建供電100–240V；典型29W／最大280W含USB供電；官方網頁未列頻率"
     ],
-    "description": "MA系列升級至27吋5K與Thunderbolt 4，保留Mac色彩與控制整合；鏡面更通透，也更需要控制窗戶與燈光反射。",
+    "description": "習慣 MacBook 鏡面螢幕的文字細緻度，這台 27 吋 5K 外接螢幕有 218 PPI。透過 Thunderbolt 4 可同時傳輸影像並提供最高 96W 電力。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/monitor/home/ma270s/spec.html"],
     "pros": [
       "5K像素密度適合Mac文字與細節",
       "TB4 96W與KVM整合多裝置",
@@ -6623,7 +6687,8 @@
       "重量：不含底座 6.71 kg；含底座 9.64 kg",
       "電源：內建供電100–240V；典型29W／最大280W含USB供電；官方網頁未列頻率"
     ],
-    "description": "MA系列新增4K 120Hz分支，適合兼顧Mac大畫面與流暢捲動；與27吋5K定位不同，應依桌深及字體縮放挑選。",
+    "description": "想讓 Mac 外接大螢幕捲動網頁更流暢，這台 31.5 吋鏡面 IPS 支援 4K 120Hz。搭配相容的 Mac 和軟體，還能同步調整亮度與音量。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/monitor/home/ma320ug/spec.html"],
     "pros": [
       "4K 120Hz改善日常捲動與動態流暢度",
       "TB4 96W與KVM整合多裝置",
@@ -6716,7 +6781,8 @@
       "重量：不含底座7.3 kg；含底座10.8 kg",
       "電源：內建100–240V，典型30W／最大220W；官方台灣網頁未列市電頻率"
     ],
-    "description": "適合長時間閱讀程式碼與文件的31.5吋4K工作螢幕，重點是低反光、明暗Coding模式與KVM；60Hz和16:9要與高刷新或3:2機種分開比較。",
+    "description": "晚上寫程式時，這台 31.5 吋 4K 螢幕有深色和淺色編碼模式，背後的 MoonHalo 能照亮牆面，減少螢幕和周圍環境的明暗落差。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/monitor/programming/rd320u/spec.html"],
     "pros": [
       "低反光面板、2000:1對比與多種閱讀模式，適合明亮辦公環境",
       "USB-C 90W、KVM與PIP/PBP整合多電腦桌面",
@@ -6826,7 +6892,8 @@
       "VESA 100×100mm；隨附遮光罩、底座與Thunderbolt 4/HDMI/DP/USB線",
       "100–240V AC／50–60Hz；典型開機33.7W、最高460W"
     ],
-    "description": "Dell 2026 年 UltraSharp 專業色彩新機，以4K 120Hz QD-OLED、內建色度計與Thunderbolt 4整合創作工作站；與IPS辦公螢幕定位不同，並非所有舊UltraSharp的直接替代。",
+    "description": "調整杜比視界影片色彩時，這台 31.5 吋 4K QD-OLED 能用內建色度計做硬體校正。隨附遮光罩，方便減少工作室側光干擾。",
+    "descriptionSources": ["https://www.dell.com/zh-tw/shop/cty/apd/210-BWKP"],
     "pros": [
       "內建色度計可將校正結果儲存於顯示器",
       "QD-OLED黑位與120Hz兼顧影像檢視、流暢操作",
@@ -6931,7 +6998,8 @@
     "隨附：電源線1.5m、HDMI線、DP線；實際依台灣出貨清單",
     "供貨：官方預購，2027/01/15起陸續出貨，非上市日期證明"
   ],
-  "description": "S70H是官方2026年ViewFinity S7陣容中的32吋4K60Hz型號，以VA對比、雙輸入與PIP／PBP供文書多工比較。與既有S70D並列，台灣官方本次接受8990元預購；保留舊款，沒有官方停產證據。",
+  "description": "辦公室要同時看筆電和桌機的資料，這台 32 吋 4K 平面螢幕支援子母畫面和左右分割。可用 HDMI 與 DisplayPort 各接一台電腦。",
+  "descriptionSources": ["https://www.samsung.com/tw/monitors/high-resolution/viewfinity-s7-s70h-32-inch-4k-uhd-hdr10-ls32h704eacxzw/"],
   "pros": [
     "32吋4K搭配VA3000:1對比，適合文書與多視窗",
     "HDMI／DP雙輸入並支援PIP／PBP",
@@ -7029,7 +7097,8 @@
     "重量：不含底座6.33kg，含底座淨重7.4kg；不採10.7kg包裝毛重",
     "供電：AC100–240V／1.5A／50–60Hz，典型耗電39W"
   ],
-  "description": "CU34G4H是台灣官方目前列名的34吋200Hz曲面Fast VA款，可與既有180Hz CU34G4並列比較。它提供升降底座及雙訊源多工，適合遊戲與寬桌面用途；新款存在不代表舊款已停產。",
+  "description": "白天並排工作視窗，晚上玩超寬畫面遊戲，這台 34 吋曲面 Fast VA 支援分割畫面和最高 200Hz，底座還有 13 公分升降空間。",
+  "descriptionSources": ["https://www.aoc.com/tw/gaming/monitors/cu34g4h_96"],
   "pros": [
     "34吋WQHD搭200Hz，提供1500R曲面與升降底座",
     "4000:1原生對比，支援PIP／PBP與FreeSync Premium",
@@ -7124,7 +7193,8 @@
     "電力：100–240V、50/60Hz；典型開機<30W、待機<0.5W",
     "配件：DP線、電源線、快拆底座、快速指南、ROG收納袋／貼紙及VESA套件"
   ],
-  "description": "ROG Strix新一代Tandem WOLED雙模選擇，把4K刷新率提高至240Hz、FHD至480Hz，與舊XG32UCWG的165／330Hz定位有別。舊款未見官方停產明文，保留比較；本款有已達跨站門檻的暗部壓黑紀錄與韌體改善進度，評估時必須納入。",
+  "description": "喜歡鏡面 OLED 的黑色表現，也會玩節奏很快的射擊遊戲，這台 31.5 吋螢幕能在 4K 240Hz 和 Full HD 480Hz 之間切換。",
+  "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-oled-xg32uqwms/spec/"],
   "pros": [
     "4K240Hz／FHD480Hz雙模、Tandem WOLED與HDMI2.1，適合高階遊戲PC",
     "不含底座4.4kg及VESA100，易核對支架負載",
@@ -7231,7 +7301,8 @@
     "重量：不含底座約 4.2 kg，含底座約 6.2 kg",
     "供電：AC 100–240V／50–60Hz，典型 105W；隨附 DP 2.1 DP54 線與電源轉接器"
   ],
-  "description": "Sony 第二代 INZONE 旗艦為高幀率 FPS 設計，可在 QHD 540Hz 和 HD 720Hz 切換，並提供抗眩光、抗 VRR 閃爍設定與賽事尺寸模式。",
+  "description": "想照比賽習慣練槍，這台 27 吋級 OLED 可切到 24.5 吋賽事模式。使用 DisplayPort 時，QHD 最高 540Hz，降到 HD 則可達 720Hz。",
+  "descriptionSources": ["https://www.sony.com.tw/en/gaming-gear/products/inzone-m10s-ii"],
   "pros": [
     "QHD 540Hz 兼顧競技速度與 QHD 清晰度，追求更高更新率時可切 HD 720Hz",
     "OLED、抗眩光鍍膜與可調抗 VRR 閃爍功能，搭配 24.5 吋模式",
@@ -7333,7 +7404,8 @@
     "供電：AC 100–240V／50–60Hz，典型 40W",
     "配件：DisplayPort 線、電源線、USB Type-B 轉 Type-A 線、快速手冊、ROG 收納袋、貼紙、保固卡"
   ],
-  "description": "同一片 27 吋 Fast IPS 面板可在 4K 高刷新桌面、QHD 高刷新與 FHD 競技三種模式切換，也可用 KVM 共用兩台主機的周邊。",
+  "description": "同時玩單機大作與競技遊戲，這款 27 吋 Fast IPS 支援 4K 240Hz，開啟超頻還能選擇 QHD 400Hz 或 Full HD 488Hz。",
+  "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-xg27ucmg/spec/"],
   "pros": [
     "4K 240Hz、QHD 400Hz 與 FHD 488Hz 可依遊戲切換",
     "原廠底座可升降與轉直，亦支援 100 × 100mm VESA",
@@ -7441,7 +7513,8 @@
     "配件：DP2.1 DP80線、HDMI超高速線、色彩預校正報告、USB-B轉A線、電源線、VESA壁掛套件、ROG收納袋與擦拭布",
     "上市資訊：2026-10-28為ASUS官方全球供應公告日期，台灣各通路首次交貨日未確認"
   ],
-  "description": "以24.5吋FHD、720Hz Tandem WOLED和DP2.1 UHBR20鎖定高幀率FPS競技，另有位置感測器便於調整螢幕高度與角度。這是速度取向的新選項；一般辦公、4K細節與大畫面需求應與其他螢幕比較。",
+  "description": "坐得近又想把整張地圖收進視野，這台 24.5 吋鏡面 OLED 在 Full HD 下最高 720Hz，適合能穩定輸出高幀率的電競電腦。",
+  "descriptionSources": ["https://rog.asus.com/tw/monitors/23-to-24-5-inches/rog-swift-oled-pg259qws-ace/spec/"],
   "pros": [
     "720Hz與0.02ms GTG適合能穩定輸出高幀率的競技系統",
     "台灣官方明示100–240V50/60Hz與3年含烙印保固",
@@ -7541,7 +7614,8 @@
     "配件：DisplayPort線、USB-B轉A線、電源線、VESA壁掛套件、ROG收納袋與擦拭布",
     "上市資訊：2026-10-28為ASUS官方全球供應公告日期，台灣各通路首次交貨日未確認"
   ],
-  "description": "以24.5吋FHD、540Hz Tandem WOLED提供較低預算的OLED競技選項；相較PG259QWS Ace少了720Hz與DP2.1 UHBR20，仍具HDMI2.1、OLED Care Pro及可升降旋轉底座。",
+  "description": "在不同桌高的環境練習射擊遊戲，這台 24.5 吋 OLED 支架可升降 15.5 公分，也能左右轉動。Full HD 畫面最高支援 540Hz。",
+  "descriptionSources": ["https://rog.asus.com/tw/monitors/23-to-24-5-inches/rog-strix-oled-xg259qwpg-ace/"],
   "pros": [
     "540Hz與0.02ms GTG適合能穩定輸出高幀率的競技系統",
     "台灣官方明示100–240V50/60Hz與3年含烙印保固",
@@ -7625,7 +7699,8 @@
     "重量：不含底座 4.6 kg，含底座 6.7 kg",
     "配件：DisplayPort 線、電源線、VESA 壁掛套件、保固卡"
   ],
-  "description": "兩萬元內可同時接一台桌機和兩部遊戲主機。面板支援 4K 180 Hz，還能用子母畫面或並排模式查看兩個訊號來源。",
+  "description": "房間裡有燈光容易映在螢幕上，這台 31.5 吋 QD-OLED 採防眩光表面。兩組 HDMI 2.1 方便接主機，電腦遊戲最高支援 4K 180Hz。",
+  "descriptionSources": ["https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-oled-xg32uqds/spec/?config=90LM0DY0-B01971"],
   "pros": [
     "兩個 HDMI 2.1 和一個 DisplayPort，能減少換線次數",
     "支援高度與角度調整，台灣原廠保固涵蓋面板烙印"
@@ -7758,7 +7833,8 @@
     "重量：不含底座 6.0 kg，含底座 9.0 kg",
     "配件：DP80 線、超高速 HDMI 線、USB-C 線、USB 3.2 線、電源線、VESA 壁掛套件、擦拭布及保固卡"
   ],
-  "description": "想用同一台螢幕玩劇情遊戲與競技射擊時，可在 4K 細節與 Full HD 高更新率之間切換。USB-C 可同時連接相容筆電並供電，KVM 讓兩台電腦共用鍵鼠。",
+  "description": "工作筆電和電競桌機共用鍵盤滑鼠，這台 31.5 吋鏡面 OLED 內建 KVM 和 90W USB-C 供電。遊戲可選 4K 240Hz 或 FHD 480Hz。",
+  "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucwm/"],
   "pros": [
     "4K 240 Hz 適合高解析度遊戲，競技模式可選 Full HD 480 Hz",
     "USB-C 最高供電 90W，另有兩組 HDMI 2.1 供主機使用"
@@ -7871,7 +7947,8 @@
     "含底座尺寸：寬 71.8 × 高 53.1 × 深 27.6 cm，VESA 100 × 100 mm",
     "重量：不含底座 6.0 kg，含底座 8.7 kg"
   ],
-  "description": "第三代 PG32UCDM 採用 4K 240Hz 平面面板。USB-C 可同時接收筆電影像與供電，內建 KVM 可讓桌機和筆電共用鍵盤滑鼠。",
+  "description": "看杜比視界電影和玩 4K 240Hz 遊戲都用同一台螢幕，這款 31.5 吋 QD-OLED 可用 DisplayPort 2.1 接桌機，另有兩組 HDMI 2.1。",
+  "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm-gen3-pg32ucdm3/spec/"],
   "pros": [
     "支援 DisplayPort 2.1，隨附 DP80 連接線",
     "可調高低、俯仰與左右角度，另附 VESA 壁掛套件"
@@ -7981,7 +8058,8 @@
     "不含底座尺寸：寬 99.16 × 高 46.07 × 深 22.55 cm，VESA 100 × 100 mm",
     "重量：不含底座 9.4 kg，含底座 14 kg"
   ],
-  "description": "同樣是 45 吋曲面寬螢幕，這款可用 5120 × 2160 同時排開剪輯時間軸和預覽畫面。玩競技遊戲時，可切到較低解析度換取 330Hz。上市月份依 LG 日本公告，台灣首賣日未確認。",
+  "description": "平常剪輯超寬影片，休息時也想玩賽車，這台 45 吋 800R 曲面 OLED 在 5K2K 下支援 165Hz，降到 WFHD 後最高 330Hz。",
+  "descriptionSources": ["https://www.lg.com/tw/monitors/ultragear-gaming/45gx950a-b/"],
   "pros": [
     "可依遊戲類型切換解析度與更新率，不用另備一台高刷新螢幕",
     "USB-C 支援影像和 90W 供電，接相容筆電時能減少桌面線材"
@@ -8122,7 +8200,8 @@
       "不含底座寬 60.95 × 高 35.11 × 深 4.77 cm，VESA 100 × 100 mm",
       "重量：不含底座約 4.05 kg，含底座約 6.2 kg"
     ],
-    "description": "同一張桌上切換工作筆電與桌機時，可用內建 KVM 共用鍵鼠。4K 面板提供 120Hz 更新率，剪輯影片和拖曳時間軸都方便。",
+    "description": "外接高功率筆電做調色，這台 27 吋級 4K QD-OLED 透過 Thunderbolt 4 最高供電 140W。原廠校色 ΔE 小於 1，涵蓋 99% DCI-P3 色域。",
+    "descriptionSources": ["https://www.asus.com/tw/displays-desktops/monitors/proart/proart-display-oled-pa27ucdv/"],
     "pros": [
       "可透過 Thunderbolt 4 同時傳輸影像與供電",
       "提供出廠校色報告，高度可調 13 cm"

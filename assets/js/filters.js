@@ -57,9 +57,9 @@
     ],
   };
 
+  const categoryOrder = new Map(categories.map((category, index) => [category.id, index]));
   function defaultSortCompare(a, b) {
-    const catDiff = categories.findIndex((category) => category.id === a.category)
-      - categories.findIndex((category) => category.id === b.category);
+    const catDiff = (categoryOrder.get(a.category) ?? -1) - (categoryOrder.get(b.category) ?? -1);
     return catDiff || a.rank - b.rank;
   }
 
@@ -155,12 +155,15 @@
     dashboard.ui.render({ focusTarget: "#productListHeading" });
   }
 
+  const allBrands = { value: "all", label: "全部品牌", keywords: "all" };
+  let brandCollator;
   function brandOptionsForCurrentCategory() {
+    brandCollator ||= new Intl.Collator("zh-Hant");
     const sourceProducts = state.category === "all"
       ? products
       : products.filter((product) => product.category === state.category);
     return [...new Set(sourceProducts.map((product) => product.brand))]
-      .sort((a, b) => a.localeCompare(b, "zh-Hant"));
+      .sort(brandCollator.compare);
   }
 
   function ensureSelectedBrandIsAvailable() {
@@ -193,7 +196,7 @@
 
     if (name === "brand") {
       return [
-        { value: "all", label: "全部品牌", keywords: "all" },
+        allBrands,
         ...brandOptionsForCurrentCategory().map((brand) => ({
           value: brand,
           label: brand,
@@ -238,11 +241,13 @@
   }
 
   function selectedFilterOption(name) {
-    const selected = filterOptions(name).find((option) => option.value === state[name]);
-    return selected || filterOptions(name)[0];
+    if (name === "brand" && state.brand === "all") return allBrands;
+    const options = filterOptions(name);
+    return options.find((option) => option.value === state[name]) || options[0];
   }
 
   function defaultFilterValue(name) {
+    if (name === "brand") return allBrands.value;
     return filterOptions(name)[0].value;
   }
 

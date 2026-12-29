@@ -54,7 +54,8 @@
       "智慧功能：內建雲端智慧模組，可遠端控制",
       "安裝／配管：液管 2 分／氣管 3 分。信源電器雙北提供標準安裝，含 5 公尺銅管。樓梯搬運及外縣市配送另收費，超長配管、支架及其他施工先詢價。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 3 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "3 坪內的小書房想兼顧夏天冷氣和冬天暖氣，這組變頻冷暖機的冷房能力為 2.2 kW。內建雲端模組，回家前就能遠端開機。",
+    "descriptionSources": ["https://www.hitachiaircon.com/tw/ranges/home-use-ac/honor-series-nt", "https://www.3cu.com.tw/products/ras22ntbrac22np"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 9.11、能源效率第 1 級",
@@ -180,7 +181,8 @@
       "智慧功能：內建雲端智慧模組，可遠端控制",
       "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 7 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "主臥在 7 坪以內，想在睡前先把房間吹涼，可以用內建的雲端功能遠端開冷氣。這組冷暖機提供 4.1 kW 冷房和 4.5 kW 暖房能力。",
+    "descriptionSources": ["https://www.hitachiaircon.com/tw/ranges/home-use-ac/honor-series-nt", "https://www.3uo.tw/ecommerce/RAS-40NTB/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 7.78、能源效率第 1 級",
@@ -306,7 +308,8 @@
       "智慧功能：內建雲端智慧模組，可遠端控制",
       "安裝／配管：液管 2 分／氣管 4 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 12 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "客廳約 12 坪，冬天也想開暖氣，可參考這組冷房 7.2 kW、暖房 8 kW 的變頻冷暖機。室內機寬 111 公分，規劃電視牆時記得留位。",
+    "descriptionSources": ["https://www.hitachiaircon.com/tw/ranges/home-use-ac/honor-series-nt", "https://www.3uo.tw/ecommerce/RAS-71NTB/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.81、能源效率第 1 級",
@@ -432,7 +435,8 @@
       "智慧功能：IoT 智慧健康家電、智能聲控與 ECONAVI",
       "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 7 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "在家工作時想直接用說的調整冷氣，這組支援語音控制，也有 ECONAVI 節能功能。冷房能力 4.1 kW，適合 7 坪內需要冷暖氣的房間。",
+    "descriptionSources": ["https://panasonic.scene7.com/is/image/Panasonic/ast-3216937?fmt=jpeg&wid=1600&hei=1600", "https://www.3uo.tw/ecommerce/CS-VX40FA2/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 8.00、能源效率第 1 級",
@@ -558,7 +562,8 @@
       "智慧功能：IoT 智慧健康家電、智能聲控與 ECONAVI",
       "安裝／配管：液管 2 分／氣管 4 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 8 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "8 坪內的套房想用一台冷氣過四季，這組提供 5 kW 冷房和 5.6 kW 暖房。支援智慧聯網和聲控，躺在床上也能調整溫度。",
+    "descriptionSources": ["https://panasonic.scene7.com/is/image/Panasonic/ast-3216938?fmt=jpeg&wid=1600&hei=1600", "https://www.3uo.tw/ecommerce/CS-VX50FA2/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 7.97、能源效率第 1 級",
@@ -684,7 +689,8 @@
       "智慧功能：IoT 智慧健康家電、智能聲控與 ECONAVI",
       "安裝／配管：液管 2 分／氣管 5 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 13 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "這組變頻冷暖氣適合 13 坪內的大客廳，冷房能力 8 kW，冬天有 9.1 kW 暖房。室內機寬 128 公分，安裝前先量好樑柱之間的距離。",
+    "descriptionSources": ["https://panasonic.scene7.com/is/image/Panasonic/ast-3216939?fmt=jpeg&wid=1600&hei=1600", "https://www.3uo.tw/ecommerce/CS-VX80FA2/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.88、能源效率第 1 級",
@@ -810,7 +816,8 @@
       "智慧功能：智慧眼；遠端控制需另購原廠模組",
       "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 5 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "5 坪內的臥室若有整排衣櫃，可先比對這台寬 83.8 公分的室內機。3.5 kW 變頻冷暖氣配有智慧眼，想在外面用手機開機則需另購模組。",
+    "descriptionSources": ["https://www.hotaidev.com.tw/catalog/PCW2025-2.pdf", "https://www.3uo.tw/ecommerce/RXM36ZVLT/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.84、能源效率第 1 級",
@@ -936,7 +943,8 @@
       "智慧功能：智慧眼；遠端控制需另購原廠模組",
       "安裝／配管：液管 2 分／氣管 4 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 7 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "想替 7 坪內的主臥裝冷暖氣，這組配有智慧眼，冷房能力 4.1 kW，暖房達 4.7 kW。若習慣回家前遠端開冷氣，記得把選配模組一起列入考量。",
+    "descriptionSources": ["https://www.hotaidev.com.tw/catalog/PCW2025-2.pdf", "https://www.3uo.tw/ecommerce/RXM41ZVLT/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.52、能源效率第 1 級",
@@ -1062,7 +1070,8 @@
       "智慧功能：智慧眼；遠端控制需另購原廠模組",
       "安裝／配管：液管 2 分／氣管 4 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 10 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "冬天常在客廳活動，這組 6 kW 冷房、7 kW 暖房的變頻空調可供 10 坪內空間參考。室內機高 29.9 公分，樑下安裝還要預留進風空間。",
+    "descriptionSources": ["https://www.hotaidev.com.tw/catalog/PCW2025-2.pdf", "https://www.3uo.tw/ecommerce/RXM60ZVLT/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.20、能源效率第 1 級",
@@ -1188,7 +1197,8 @@
       "智慧功能：無內建 Wi-Fi；週間定時與內部乾燥",
       "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 7 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "作息固定、只想吹冷氣的家庭，可用週間定時安排開關機。這台 4.1 kW 單冷變頻機適合 7 坪內房間，室內機寬度不到 80 公分。",
+    "descriptionSources": ["https://www.mitsubishielectric.com.tw/hvac/assets/2024%E5%AE%B6%E7%94%A8%E7%A9%BA%E8%AA%BF%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84.pdf", "https://www.3uo.tw/ecommerce/MUY-GA42NJ/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 5.67、能源效率第 1 級",
@@ -1314,7 +1324,8 @@
       "智慧功能：無內建 Wi-Fi；週間定時與內部乾燥",
       "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 8 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "8 坪內的工作室若平日固定開冷氣，可用週間定時配合上下班。這組 5 kW 單冷變頻機有內部乾燥功能，沒有內建 Wi-Fi。",
+    "descriptionSources": ["https://www.mitsubishielectric.com.tw/hvac/assets/2024%E5%AE%B6%E7%94%A8%E7%A9%BA%E8%AA%BF%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84.pdf", "https://www.3uo.tw/ecommerce/MUY-GA50NJ/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.06、能源效率第 1 級",
@@ -1440,7 +1451,8 @@
       "智慧功能：無內建 Wi-Fi；週間定時與內部乾燥",
       "安裝／配管：液管 2 分／氣管 4 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 12 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "大客廳冬天已有其他暖房設備，可考慮 7.2 kW 的單冷變頻冷氣。建議空間在 12 坪內，室內機深 23.8 公分，另有週間定時和內部乾燥功能。",
+    "descriptionSources": ["https://www.mitsubishielectric.com.tw/hvac/assets/2024%E5%AE%B6%E7%94%A8%E7%A9%BA%E8%AA%BF%E7%B6%9C%E5%90%88%E5%9E%8B%E9%8C%84.pdf", "https://www.3uo.tw/ecommerce/MUY-GA71NJ/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 5.39、能源效率第 1 級",
@@ -1566,7 +1578,8 @@
       "智慧功能：Wi-Fi 遠端控制需另購；液晶無線遙控",
       "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 4 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "4 坪內的小臥室只有一小段牆面，這台室內機寬 79.5 公分，冷房和暖房都是 2.8 kW。平常可用液晶遙控器，手機遠端控制需另購配件。",
+    "descriptionSources": ["https://www.sanyo.com.tw/product-detail/890", "https://www.3uo.tw/ecommerce/SAC-V28HJ3/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.23、能源效率第 1 級",
@@ -1691,7 +1704,8 @@
       "智慧功能：Wi-Fi 遠端控制需另購；液晶無線遙控",
       "安裝／配管：液管 2 分／氣管 4 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 10 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "這組變頻冷暖機的冷房和暖房能力都是 6.3 kW，適合 10 坪內的家庭起居室。若冷氣要裝在窗簾盒上方，先確認能容納高 37 公分的室內機。",
+    "descriptionSources": ["https://www.sanyo.com.tw/product-detail/894", "https://www.3uo.tw/ecommerce/SAC-V63HJ3/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 5.60、能源效率第 1 級",
@@ -1816,7 +1830,8 @@
       "智慧功能：Wi-Fi 遠端控制需另購；液晶無線遙控",
       "安裝／配管：液管 2 分／氣管 5 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 12 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "12 坪內的客廳若冬夏都要用空調，這組冷暖能力均為 7.2 kW。附液晶無線遙控器，想在回家路上就開好冷氣，可另選 Wi-Fi 遠端控制。",
+    "descriptionSources": ["https://www.sanyo.com.tw/product-detail/895", "https://www.3uo.tw/ecommerce/SAC-V72HJ3/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 5.37、能源效率第 1 級",
@@ -1941,7 +1956,8 @@
       "智慧功能：Wi-Fi、智能溫濕控制與智能聲控皆為選配",
       "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 5 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "5 坪內的臥室只需夏天降溫，可選這組 3.6 kW 一級能效單冷變頻冷氣。想用手機或語音控制，購買時要另外選配相應功能。",
+    "descriptionSources": ["https://www.heran.com.tw/product/hi-sl36_ho-sl36/", "https://www.3uo.tw/ecommerce/HO-SL36/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.75、能源效率第 1 級",
@@ -2066,7 +2082,8 @@
       "智慧功能：Wi-Fi、智能溫濕控制與智能聲控皆為選配",
       "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 7 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "房間約 7 坪、冬天用不到暖氣，這台單冷變頻冷氣有 4.3 kW 冷房能力。室內機寬 97.8 公分，智慧溫濕控制與聲控可按需求選配。",
+    "descriptionSources": ["https://www.heran.com.tw/product/hi-sl41r_ho-sl41r/", "https://www.3uo.tw/ecommerce/HO-SL41R/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.01、能源效率第 1 級",
@@ -2191,7 +2208,8 @@
       "智慧功能：Wi-Fi 遠端控制為選配",
       "安裝／配管：液管 2 分／氣管 5 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 13 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "這組 8 kW 變頻單冷機適合 13 坪內、以夏天降溫為主的大空間。若客廳外的工作陽台偏窄，要把室外機 40.2 公分的深度和散熱空間一起算進去。",
+    "descriptionSources": ["https://www.heran.com.tw/product/hi-sl80_ho-sl80/", "https://www.3uo.tw/ecommerce/HO-SL80/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 5.37、能源效率第 1 級",
@@ -2315,7 +2333,8 @@
       "智慧功能：隨身感溫；未標示 Wi-Fi 遠端控制",
       "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 3 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "想在 3 坪內的小房間裝冷氣，又怕機身太突出，這台室內機深 19.6 公分。2.4 kW 單冷變頻設計，另有隨身感溫功能。",
+    "descriptionSources": ["https://www.gree.com.tw/upload/images/20250407GKS_CI.jpg", "https://www.3uo.tw/ecommerce/GKS-23CO/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.24、能源效率第 1 級",
@@ -2439,7 +2458,8 @@
       "智慧功能：隨身感溫；未標示 Wi-Fi 遠端控制",
       "安裝／配管：液管 2 分／氣管 4 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 7 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "這台 4.3 kW 單冷變頻冷氣有隨身感溫功能，適合 7 坪內的臥室或書房。室內機寬 82.5 公分，想裝在書櫃旁可先量兩側間距。",
+    "descriptionSources": ["https://www.gree.com.tw/upload/images/20250407GKS_CI.jpg", "https://www.3uo.tw/ecommerce/GKS-41CO/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 5.60、能源效率第 1 級",
@@ -2563,7 +2583,8 @@
       "智慧功能：隨身感溫；未標示 Wi-Fi 遠端控制",
       "安裝／配管：液管 2 分／氣管 5 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 10 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "客廳在 10 坪內，若主要需求是夏天吹冷氣，這組有 6.3 kW 冷房能力和隨身感溫功能。室外機高 55.5 公分，方便比對既有冷氣平台。",
+    "descriptionSources": ["https://www.gree.com.tw/upload/images/20250407GKS_CI.jpg", "https://www.3uo.tw/ecommerce/GKS-63CO/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 5.61、能源效率第 1 級",
@@ -2689,7 +2710,8 @@
       "智慧功能：AIoT 智慧聯網、人體感知與 Plasmacluster 25000 自動除菌離子",
       "安裝／配管：液管 2 分／氣管 3 分；標準配管 7.5m、最大 15m、高低差最大 7m；PChome 公開價含 5m 基本安裝，超出與特殊施工另計"
     ],
-    "description": "SHARP 台灣住宅一對一冷暖完整機組，5 坪內提供 CSPF 7.00、AIoT、人體感知與 Plasmacluster，替換同配額但分數較低的 LG 小坪數冷暖組。",
+    "description": "臥室想找能感應人體的冷暖氣，這款有智慧聯網和 Plasmacluster 25000 離子功能。冷房能力 2.8 kW、暖房 3.4 kW，適用上限為 5 坪。",
+    "descriptionSources": ["https://www.tw.sharp/products/ae-28zamh", "https://24h.pchome.com.tw/prod/DPAF0W-A900JIYV8"],
     "pros": [
       "室內 AY-28ZAMH-W／室外 AE-28ZAMH exact pair 由官方說明書與可信新品通路交叉確認",
       "CSPF 7.00、能源效率第 1 級",
@@ -2815,7 +2837,8 @@
       "智慧功能：內建 Wi-Fi，可用 LG ThinQ 遠端控制、AI 氣流與管理用電",
       "安裝／配管：液管 2 分／氣管 4 分，含五米銅管基本安裝及舊機回收，偏遠配送另計。超長配管、鑽孔、室外機架、排水器與特殊搬運施工須另詢價。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 8 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "想用手機看冷氣用電量，可透過 LG ThinQ 管理這組 5 kW 變頻冷暖機。內建 Wi-Fi 和 AI 氣流功能，適合 8 坪內常開空調的房間。",
+    "descriptionSources": ["https://www.3uo.tw/ecommerce/LSN50DDHST/", "https://24h.pchome.com.tw/prod/DPAFDY-A900JSGL2"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.00、能源效率第 1 級",
@@ -2939,7 +2962,8 @@
       "智慧功能：內建 Wi-Fi，可用 LG ThinQ 遠端控制、AI 氣流與管理用電",
       "安裝／配管：液管 2 分／氣管 4 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 12 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "一家人回家時間不固定，可用手機遠端替客廳先開冷氣。這組內建 Wi-Fi，冷房 7.2 kW、暖房 7 kW，適合 12 坪內的起居空間。",
+    "descriptionSources": ["https://www.3uo.tw/ecommerce/LSN72DDHST/"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 5.61、能源效率第 1 級",
@@ -3064,7 +3088,8 @@
       "智慧功能：家用 App 控制器為選購品",
       "安裝／配管：液管 φ6.35 mm／氣管 φ9.52 mm；最大配管 20 m；雅光電器商品主頁未明列是否含基本安裝。配管、鑽孔、架台、配電、回收及危險施工可能另計，下單前請確認配送範圍與施工報價。"
     ],
-    "description": "一對一變頻冷暖分離式室內外機組，原廠適用上限 4 坪，雅光電器標示 2 至 3 坪。安裝範圍和追加費用需另確認。",
+    "description": "小臥室若連室外機位置也有限，可先看這組寬 66.3 公分的室外機。冷房能力 2.2 kW，冬天還有 2.7 kW 暖房可用。",
+    "descriptionSources": ["https://www.fujitsu-general.com/tw/products/split/wall/ascg022kmtc.html", "https://www.yk01.com.tw/products/ascg022kmtc-aocg022kmtc"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.23、能源效率第 1 級",
@@ -3190,7 +3215,8 @@
       "智慧功能：家用 App 控制器為選購品",
       "安裝／配管：液管 φ6.35 mm／氣管 φ12.7 mm；最大配管 30 m；PChome 標準安裝與舊機回收已包含。延長銅管、鑽孔、室外機架、配電、樓層搬運與特殊施工可能加價，偏遠地區及外島不送。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 8 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "想替 8 坪內的套房裝冷暖氣，牆面又被衣櫃占去大半，這台 5 kW 冷房機種的室內機寬 83.4 公分、高 27 公分，也能選購手機控制器。",
+    "descriptionSources": ["https://www.fujitsu-general.com/tw/products/split/wall/ascg050kmtc.html", "https://24h.pchome.com.tw/prod/DPAFDI-A900KQ1B7"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 5.66、能源效率第 1 級",
@@ -3316,7 +3342,8 @@
       "智慧功能：家用 App 控制器為選購品",
       "安裝／配管：液管 φ6.35 mm／氣管 φ12.7 mm；最大配管 30 m；完整室內外機組含標準安裝，超出基本範圍的銅管、鑽孔、室外機架、配電及危險施工須另行估價。"
     ],
-    "description": "一對一分離式變頻冷暖完整室內外機組，適用上限 11 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "這組冷暖氣提供 6 kW 冷房和 7.2 kW 暖房，室內機寬度只有 83.4 公分。適合想在落地窗和櫃子之間找位置裝冷氣的客廳。",
+    "descriptionSources": ["https://www.fujitsu-general.com/tw/products/split/wall/ascg063kmtc.html", "https://24h.pchome.com.tw/prod/DPAFDI-A900KQ1BV"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 5.60、能源效率第 1 級",
@@ -3442,7 +3469,8 @@
       "智慧功能：內建 Wi-Fi、微風感與 3D 氣流",
       "安裝／配管：液管 2 分／氣管 3 分；東元官方頁為完整室內外機建議售價，未明列基本安裝範圍；配管、鑽孔、室外機架、樓層與配電須另行確認。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 4 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "小臥室怕冷氣直吹床頭，可以試試微風感模式。這台 2.4 kW 單冷變頻機適合 4 坪內空間，室內機寬 76.8 公分，也內建 Wi-Fi。",
+    "descriptionSources": ["https://www.tecohome.com.tw/upload/2025%E5%9E%8B%E9%8C%84N/2025%E5%B9%B4%20%E6%9D%B1%E5%85%83%E5%AE%B6%E9%9B%BB-%E5%86%B7%E6%B0%A3%E5%9E%8B%E9%8C%84.pdf", "https://www.tecohome.com.tw/tw/Products/Items/907"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.69、能源效率第 1 級",
@@ -3567,7 +3595,8 @@
       "智慧功能：內建 Wi-Fi、微風感與 3D 氣流",
       "安裝／配管：液管 2 分／氣管 5 分；PChome 公開完整組價標示含運、基本安裝與舊機回收；超額配管、鑽孔、室外機架、樓層、配電與危險施工另計。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 11 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "客餐廳若沙發和餐桌分在兩側，可以用 3D 氣流調整送風。這組 6.3 kW 單冷變頻冷氣有微風感模式，並支援 Wi-Fi 連線。",
+    "descriptionSources": ["https://www.tecohome.com.tw/upload/2025%E5%9E%8B%E9%8C%84N/2025%E5%B9%B4%20%E6%9D%B1%E5%85%83%E5%AE%B6%E9%9B%BB-%E5%86%B7%E6%B0%A3%E5%9E%8B%E9%8C%84.pdf", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12339265"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.02、能源效率第 1 級",
@@ -3692,7 +3721,8 @@
       "智慧功能：內建 Wi-Fi、微風感與 3D 氣流",
       "安裝／配管：液管 2 分／氣管 5 分；PChome 公開完整組價標示含運、基本安裝與舊機回收；超額配管、鑽孔、室外機架、樓層、配電與危險施工另計。"
     ],
-    "description": "一對一分離式變頻冷專完整室內外機組，適用上限 14 坪；公開價格、安裝範圍與追加施工分開標示，方便比較實際落地總價。",
+    "description": "大客廳要找一級能效的單冷變頻冷氣，這組有 8 kW 冷房能力和 3D 氣流。若連通開放式廚房，還要把煮飯的熱氣算進去。",
+    "descriptionSources": ["https://www.tecohome.com.tw/upload/2025%E5%9E%8B%E9%8C%84N/2025%E5%B9%B4%20%E6%9D%B1%E5%85%83%E5%AE%B6%E9%9B%BB-%E5%86%B7%E6%B0%A3%E5%9E%8B%E9%8C%84.pdf", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12339269"],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 5.80、能源效率第 1 級",

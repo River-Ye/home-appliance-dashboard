@@ -74,7 +74,8 @@
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 2.5G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇（0 dBA）、最大功耗 8.586 W、操作上限 40°C 與機身尺寸。採即插即用，沒有 VLAN 或遠端管理能力。",
+    "description": "書房的電腦和 NAS 都升級到 2.5G 時，八個多速率網路埠可讓新舊設備混接。無風扇金屬機身可以壁掛，也支援 MOD 多播流量管理。",
+    "descriptionSources": ["https://www.dlink.com/tw/zh/products/dms-108", "https://24h.pchome.com.tw/prod/DRAFIP-A900HG70D"],
     "pros": [
       "八個主要 RJ45 全部支援 2.5G",
       "金屬外殼、無風扇（0 dBA），官方最大功耗 8.586 W",
@@ -208,7 +209,8 @@
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 1G 非 PoE 網路交換器；官方資料明示金屬外殼、被動式無風扇、最大功耗 3.04 W（v3）、操作上限 40°C 與機身尺寸。採即插即用，沒有 VLAN 或遠端管理能力。",
+    "description": "客廳電視櫃只有一條網路線，可用八埠 Gigabit 交換器分接電視、遊戲機和播放器。免設定且沒有風扇運轉聲。",
+    "descriptionSources": ["https://www.netgear.com/business/wired/switches/unmanaged/gs308/", "https://24h.pchome.com.tw/prod/DRAFBY-A900KAR24"],
     "pros": [
       "八個主要 RJ45 全部支援 1G",
       "金屬外殼、被動式無風扇，官方最大功耗 3.04 W（v3）",
@@ -341,7 +343,8 @@
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 1G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇、最大功耗 3.75 W（官方目前產品頁規格）（官方 V4；不同硬體版可能不同）、操作上限 40°C 與機身尺寸。採即插即用，沒有 VLAN 或遠端管理能力。",
+    "description": "小辦公室想把桌機、印表機與檔案伺服器接在同一個有線網路，這款八埠 Gigabit 交換器插線即可使用，也能掛牆省下桌面。",
+    "descriptionSources": ["https://www.tp-link.com/tw/business-networking/soho-switch-unmanaged/tl-sg108/v4/?app=t", "https://24h.pchome.com.tw/prod/DRAF2J-A75089227"],
     "pros": [
       "八個主要 RJ45 全部支援 1G",
       "金屬外殼、無風扇，官方最大功耗 3.75 W（官方目前產品頁規格）（官方 V4；不同硬體版可能不同）",
@@ -474,7 +477,8 @@
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 1G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇、最大功耗 3.7 W、操作上限 40°C 與機身尺寸。採即插即用，沒有 VLAN 或遠端管理能力。",
+    "description": "要替臥室裡的電視盒和電腦增加有線連接，可用這款無風扇桌上型交換器。八個網路埠都能搭配百兆或 Gigabit 設備。",
+    "descriptionSources": ["https://www.tp-link.com/tw/home-networking/soho-switch/ls108g/", "https://24h.pchome.com.tw/prod/DRAFLU-A900K5Q8T"],
     "pros": [
       "八個主要 RJ45 全部支援 1G",
       "金屬外殼、無風扇，官方最大功耗 3.7 W",
@@ -601,7 +605,8 @@
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 1G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇、最大功耗 4.82 W、操作上限 40°C 與機身尺寸。採即插即用，沒有 VLAN 或遠端管理能力。",
+    "description": "書架剩餘深度不多，這款 v5 版八埠 Gigabit 交換器機身深約 5.2 公分，方便靠牆收納，量位置時記得留出插頭與走線空間。",
+    "descriptionSources": ["https://www.zyxel.com/us/en-us/products/switch/5-port-8-port-unmanaged-switch-gs-100-series/specifications", "https://24h.pchome.com.tw/prod/DRAF0I-A900I2J5V"],
     "pros": [
       "八個主要 RJ45 全部支援 1G",
       "金屬外殼、無風扇，官方最大功耗 4.82 W",
@@ -734,7 +739,8 @@
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 1G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇、最大功耗 5.12 W（Rev.E）、操作上限 40°C 與機身尺寸。採即插即用，沒有 VLAN 或遠端管理能力。",
+    "description": "家中有些房間偶爾才接電腦，這款支援 EEE 節能的八埠 Gigabit 交換器可配合相容裝置降低閒置耗電，金屬外殼採無風扇散熱。",
+    "descriptionSources": ["https://support.dlink.com/resource/products/DGS-105/REVE/DGS-105-DGS-108_REVE_DATASHEET_1.00_EN.PDF", "https://24h.pchome.com.tw/prod/DRAJ34-A9006KACN"],
     "pros": [
       "八個主要 RJ45 全部支援 1G",
       "金屬外殼、無風扇，官方最大功耗 5.12 W（Rev.E）",
@@ -867,7 +873,8 @@
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 2.5G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇、最大功耗 8.45 W、操作上限 40°C 與機身尺寸。採即插即用，沒有 VLAN 或遠端管理能力。",
+    "description": "剪輯電腦和檔案伺服器要互傳大批影片，八個 RJ45 埠均支援 2.5G。無須另設管理介面，原有的千兆設備也能一起接上。",
+    "descriptionSources": ["https://www.tp-link.com/tw/home-networking/soho-switch/tl-sg108-m2/", "https://24h.pchome.com.tw/prod/DSBC0Z-A900FK2PR"],
     "pros": [
       "八個主要 RJ45 全部支援 2.5G",
       "金屬外殼、無風扇，官方最大功耗 8.45 W",
@@ -1009,7 +1016,8 @@
       "安裝方式：桌面／壁掛；需預留 SFP+ 模組與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣公司貨 8 埠 1G 非 PoE 網路交換器；另有 1 個 10G SFP+ uplink。官方資料明示金屬外殼、無風扇、最大功耗 5.7 W、操作上限 40°C 與機身尺寸。",
+    "description": "各房間沿用 Gigabit 網路，想提高整層樓連回主交換器的頻寬，可利用獨立的 10G SFP+ 上行埠，保留八個網路孔給終端設備。",
+    "descriptionSources": ["https://www.netgear.com/business/wired/switches/unmanaged/gs108x/", "https://24h.pchome.com.tw/prod/DRAFBY-A900HAYMQ"],
     "pros": [
       "八個主要 RJ45 全部支援 1G，並有獨立 10G SFP+ uplink",
       "金屬外殼、無風扇，官方最大功耗僅 5.7 W",
@@ -1143,7 +1151,8 @@
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 1G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇、最大功耗 4.94 W、操作上限 40°C 與機身尺寸。具網路管理功能，設定前應先規劃 VLAN、迴路保護與管理密碼。",
+    "description": "工作室想把訪客和辦公設備分組管理，可用這款八埠千兆網管交換器設定 VLAN，還能偵測網路線誤接造成的迴圈。",
+    "descriptionSources": ["https://www.dlink.com/tw/zh/products/dgs-1100-08v2-8-port-gigabit-smart-managed-switch", "https://24h.pchome.com.tw/prod/DRAF09-A900B2TML"],
     "pros": [
       "八個主要 RJ45 全部支援 1G",
       "金屬外殼、無風扇，官方最大功耗 4.94 W",
@@ -1284,7 +1293,8 @@
       "安裝方式：桌面；需預留 SFP+ 模組、接頭與線材彎折空間",
       "弱電箱提醒：無風扇不等於可在完全密閉箱體中長期運作；使用 10G SFP+ 時應改善箱體進排風。"
     ],
-    "description": "台灣設計製造的 8 埠 2.5G 非 PoE Lite 管理型交換器；官方資料明示全金屬機殼、無風扇、最高 12 W、操作上限 40°C 與兩個 10G SFP+ uplink。設定前應先規劃 VLAN、迴路保護與管理密碼。",
+    "description": "桌邊八台設備可各接一個 2.5G 網路埠，再用兩個獨立的 10G SFP+ 連接儲存設備與骨幹網路，並透過 QSS Lite 管理流量。",
+    "descriptionSources": ["https://www.qnap.com/zh-tw/product/qsw-l2110-2s8t/specs/hardware", "https://24h.pchome.com.tw/prod/DRAF9S-A900K8WTX"],
     "pros": [
       "八個主要 RJ45 全部支援 2.5G，另有雙 10G SFP+ uplink",
       "全金屬無風扇機身，官方最高功耗 12 W",
@@ -1424,7 +1434,8 @@
       "安裝方式：桌面／半機架；雙機 1U 機架套件需另購，並預留風扇、模組與線材空間",
       "弱電箱提醒：36 W 且有主動風扇，不建議放入無進排風的密閉弱電箱；使用前應改善箱體對流。"
     ],
-    "description": "台灣製造的 8 埠 2.5G 非 PoE L2 Web 管理型交換器；官方產品頁與硬體規格明示金屬外殼、PWM 風扇、最高 36 W、操作上限 40°C 與兩個 10G SFP+/RJ45 複合埠。適合工作室或機櫃，不建議塞入無通風弱電箱。",
+    "description": "半寬機架要兼顧新舊線材，八埠 2.5G 之外還有兩個 10G 複合埠，每埠可選網路線或 SFP+，支援網頁設定鏈路聚合。",
+    "descriptionSources": ["https://www.qnap.com/en/product/qsw-m2108r-2c/specs/hardware/QSW-M2108R-2C.pdf", "https://store.qnap.com.tw/products/qsw-m2108r-2c?variant=43377091018889"],
     "pros": [
       "八個主要 RJ45 全部支援 2.5G，另有雙 10G SFP+/RJ45 複合埠",
       "QSS 提供 L2 Web 管理、ACL、RSTP、VLAN 與 LACP",
@@ -1553,7 +1564,8 @@
       "安裝方式：桌面／壁掛；需預留接頭、線材彎折與對流空間",
       "弱電箱提醒：低功耗且無風扇，但雲端／控制器管理仍需定期更新韌體；完全密閉箱體仍應改善對流。"
     ],
-    "description": "台灣原廠 5 年保固新品 8 埠 1G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇、最大功耗 2.7 W、45°C 操作上限與機身尺寸。可單機用網頁管理，也可透過 Omada App／Controller 集中管理。",
+    "description": "小店想從手機管理收銀區和辦公區的有線網路，可透過 Omada App 操作這款八埠千兆交換器，也能設定流量優先順序。",
+    "descriptionSources": ["https://static.tp-link.com/upload/product-overview/2024/202412/20241231/Datasheet_ES208G%28UN%291.0.pdf", "https://24h.pchome.com.tw/prod/DRAN3C-A900JMZD8"],
     "pros": [
       "八個主要 RJ45 全部支援 1G，另有 VLAN、QoS 與自動迴圈預防",
       "金屬外殼、無風扇，官方最大功耗僅 2.7 W",
@@ -1686,7 +1698,8 @@
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 2.5G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇、最大功耗 7.98 W、操作上限 40°C 與機身尺寸。採即插即用，沒有 VLAN 或遠端管理能力。",
+    "description": "想逐步將家裡的有線網路升級到 2.5G，八個埠都能和舊款千兆設備搭配。無網管設計省去設定步驟，適合直接放在書桌旁。",
+    "descriptionSources": ["https://www.netgear.com/business/wired/switches/unmanaged/ms308/", "https://24h.pchome.com.tw/prod/DRAFJA-A900HY46J"],
     "pros": [
       "八個主要 RJ45 全部支援 2.5G",
       "金屬外殼、無風扇，官方最大功耗 7.98 W",
@@ -1827,7 +1840,8 @@
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 2.5G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇、最大功耗 9.12 W、操作上限 40°C 與機身尺寸。採即插即用，沒有 VLAN 或遠端管理能力。",
+    "description": "八個 2.5G 網路孔全用來接工作站，還可透過獨立的 10G SFP+ 連回機房。無風扇設計適合重視安靜的開放式辦公區。",
+    "descriptionSources": ["https://static.us.zyxel.com/pdf/2024/switch/ds_XMG-108.pdf", "https://24h.pchome.com.tw/prod/DRAF0I-A900H07T7"],
     "pros": [
       "八個主要 RJ45 全部支援 2.5G",
       "金屬外殼、無風扇，官方最大功耗 9.12 W",
@@ -1960,7 +1974,8 @@
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 2.5G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇、最大功耗 8.1 W、操作上限 40°C 與機身尺寸。具網路管理功能，設定前應先規劃 VLAN、迴路保護與管理密碼。",
+    "description": "多人共用 2.5G 網路又常開視訊會議，能用 QoS 設定流量優先順序。這款八埠簡易網管交換器也支援 VLAN 分組。",
+    "descriptionSources": ["https://www.netgear.com/business/wired/switches/easy-smart/ms308e/", "https://24h.pchome.com.tw/prod/DRAFJA-A900HYYPE"],
     "pros": [
       "八個主要 RJ45 全部支援 2.5G",
       "金屬外殼、無風扇，官方最大功耗 8.1 W",
@@ -2102,7 +2117,8 @@
       "安裝方式：桌面／機架；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
-    "description": "台灣原廠保固新品 8 埠 2.5G 非 PoE 網路交換器；官方資料明示金屬外殼、無風扇、最大功耗 15.3 W（220V；110V 為 15.0 W）、操作上限 50°C 與機身尺寸。具網路管理功能，設定前應先規劃 VLAN、迴路保護與管理密碼。",
+    "description": "辦公室已有 Omada 管理環境，可用八個 2.5G 埠連接各區設備，再用兩個 10G SFP+ 串接機房，並依部門設定存取規則。",
+    "descriptionSources": ["https://static.tp-link.com/upload/product-overview/2025/202512/20251224/SG3210X-M2%28UN%29%201.20_datasheet.pdf", "https://24h.pchome.com.tw/prod/DRAN4X-A900JA0J0"],
     "pros": [
       "八個主要 RJ45 全部支援 2.5G",
       "金屬外殼、無風扇，官方最大功耗 15.3 W（220V；110V 為 15.0 W）",
@@ -2230,7 +2246,8 @@
       "安裝方式：桌面；需預留接頭與線材彎折空間",
       "弱電箱提醒：10G 機種為高熱源，必須改善進排風並監看箱內溫度，不可放入完全密閉、無主動散熱的箱體。"
     ],
-    "description": "台灣原廠保固新品 8 埠 10G 非 PoE 網路交換器；官方資料明示金屬外殼、4 × 4 cm 主動風扇、最大功耗 36 W、操作上限 40°C 與機身尺寸。具網路管理功能，設定前應先規劃 VLAN、迴路保護與管理密碼。",
+    "description": "小型剪輯室要讓多台工作站共用 10G 儲存設備，這款桌上型交換器共八埠，其中兩個為複合埠，各自可選 RJ45 或 SFP+。",
+    "descriptionSources": ["https://www.qnap.com/zh-tw/product/qsw-l3208-2c6t", "https://store.qnap.com.tw/products/qsw-l3208-2c6t?variant=43967567069321"],
     "pros": [
       "八個主要 RJ45 全部支援 10G",
       "金屬外殼、4 × 4 cm 主動風扇，官方最大功耗 36 W",
@@ -2367,7 +2384,8 @@
       "安裝方式：桌面／機架；需預留接頭與線材彎折空間",
       "弱電箱提醒：10G 機種為高熱源，必須改善進排風並監看箱內溫度，不可放入完全密閉、無主動散熱的箱體。"
     ],
-    "description": "台灣原廠保固新品 8 埠 10G 非 PoE 網路交換器；官方資料明示金屬外殼、2 個溫度／負載調速智慧風扇、最大功耗 32.7 W、操作上限 50°C 與機身尺寸。具網路管理功能，設定前應先規劃 VLAN、迴路保護與管理密碼。",
+    "description": "從 1G 到 10G 的工作站可共用八個多速率 RJ45 埠，另有兩個獨立 SFP+ 供上行連線，適合分階段升級的企業機房。",
+    "descriptionSources": ["https://www.netgear.com/in/business/wired/switches/smart-cloud/xs508tm/", "https://store.netbridgetech.com.tw/products/xs508tm"],
     "pros": [
       "八個主要 RJ45 全部支援 10G",
       "金屬外殼、2 個溫度／負載調速智慧風扇，官方最大功耗 32.7 W",
@@ -2505,7 +2523,8 @@
       "安裝方式：桌面／半機架；需預留前後線材與風道空間",
       "弱電箱提醒：10G 機種為高熱源，必須改善進排風並監看箱內溫度，不可放入完全密閉、無主動散熱的箱體。"
     ],
-    "description": "台灣原廠保固新品 8 埠 10G 非 PoE 網路交換器；另有 8 個 10G SFP+。官方資料明示金屬外殼、2 個 PWM VAPO 智慧風扇、最大功耗 48.632 W、操作上限 40°C 與機身尺寸。",
+    "description": "既有伺服器使用 SFP+，新工作站採 RJ45，這款半機架寬的無網管交換器兩種介面各有八埠，可同時建立 16 條 10G 連線。",
+    "descriptionSources": ["https://www.qnap.com/zh-tw/product/qsw-3216r-8s8t/specs/hardware/QSW-3216R-8S8T.pdf", "https://24h.pchome.com.tw/prod/DQBS4V-A900J952I"],
     "pros": [
       "八個主要 RJ45 全部支援 100M／1G／2.5G／5G／10G",
       "另有八個 1G／10G SFP+，銅纜與光纖可彈性混接",
@@ -2644,7 +2663,8 @@
       "安裝方式：桌面／機架；需預留接頭與線材彎折空間",
       "弱電箱提醒：10G 機種為高熱源，必須改善進排風並監看箱內溫度，不可放入完全密閉、無主動散熱的箱體。"
     ],
-    "description": "台灣原廠保固新品 8 埠 10G 非 PoE 網路交換器；官方資料明示金屬外殼、2 個 PWM VAPO 智慧風扇、最大功耗 48.632 W、操作上限 40°C 與機身尺寸。具網路管理功能，設定前應先規劃 VLAN、迴路保護與管理密碼。",
+    "description": "影音團隊想讓素材庫和辦公網路分流，可透過 QSS 網頁介面規劃 VLAN 與鏈路聚合。16 個 10G 埠由 RJ45 和 SFP+ 各占一半。",
+    "descriptionSources": ["https://www.qnap.com/zh-tw/product/qsw-m3216r-8s8t", "https://store.qnap.com.tw/products/qsw-m3216r-8s8t?variant=43377099931785"],
     "pros": [
       "八個主要 RJ45 全部支援 10G",
       "金屬外殼、2 個 PWM VAPO 智慧風扇，官方最大功耗 48.632 W",

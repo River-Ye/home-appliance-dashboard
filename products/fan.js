@@ -32,7 +32,8 @@
       "負離子",
       "ECO 溫控"
     ],
-    "description": "功能、靜音、耗電與品牌售後都均衡，是不容易踩雷的主力立扇。",
+    "description": "睡到半夜容易覺得冷，可以用遙控器設定 1 至 7 小時後關機。這台 16 吋 DC 立扇也能預約開機，白天可切換自然風。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-h16gnd.html"],
     "pros": [
       "穩定耐用",
       "風量與靜音平衡"
@@ -129,7 +130,10 @@
       "Plasmacluster",
       "遙控"
     ],
-    "description": "主打除菌離子與節能 DC，適合想兼顧風扇與空氣感受的人。",
+    "description": "睡覺怕亮，可以關閉指示燈，切換睡眠風，再設定 1 至 12 小時後定時關機。白天可用 ECO 模式隨室溫自動調整風速，也能在標準模式下手動選擇 12 段風速。",
+    "descriptionSources": [
+      "https://www.tw.sharp/products/pj-pv16at-w"
+    ],
     "pros": [
       "附加空氣淨化概念",
       "價格合理"
@@ -233,7 +237,8 @@
       "擺頭",
       "易清潔"
     ],
-    "description": "外型與安全性佳，適合有小孩、寵物或重視空間美感的家庭。",
+    "description": "不想拆洗扇網和扇葉，可以選這台無葉片涼風扇。環形出風口方便擦拭，兩個人坐在沙發上時，也能開啟擺頭輪流吹風。",
+    "descriptionSources": ["https://www.elifemall.com.tw/product/2158381"],
     "pros": [
       "安全好清潔",
       "外型俐落"
@@ -331,7 +336,8 @@
       "多段風量",
       "基本遙控"
     ],
-    "description": "價格壓得很低，適合把風扇當消耗型家電的人。",
+    "description": "睡前用遙控器從 7 段風速裡挑一段，再把 LED 指示燈關掉。這台 16 吋七葉 DC 立扇還能設定開機和關機時間。",
+    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/670044"],
     "pros": [
       "便宜",
       "基本功能齊"
@@ -435,7 +441,8 @@
       "立扇",
       "節能"
     ],
-    "description": "Panasonic F-S16LMD 是電風扇類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "換季時家裡沒有地方收整支立扇，這款 16 吋五葉風扇可以拆開收納。平常坐在客廳用遙控器就能操作，也有忽強忽弱的自然風。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-s16lmd.html"],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -533,7 +540,8 @@
       "負離子",
       "ECO 溫控"
     ],
-    "description": "Panasonic F-H14GND-K 是電風扇類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "想讓臥室在起床前就有風吹，可先設定這台 14 吋 DC 立扇在 1 至 7 小時後開機。除了自然風，還能搭配負離子功能。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-h14gnd-k.html"],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -637,7 +645,8 @@
       "定時",
       "遙控"
     ],
-    "description": "Panasonic F-H14LXD-K 是電風扇類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "喜歡風量有變化，坐在書桌前可以開自然風。這台晶鑽棕的 14 吋七葉立扇搭載 nanoe X，附無線遙控器，換季能拆開收納。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-h14lxd-k.html"],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -741,7 +750,8 @@
       "微電腦",
       "台灣製造"
     ],
-    "description": "Panasonic F-S14KM 是電風扇類的補充比較型號，依 2026-07-13 通路頁面整理售價、圖片與核心規格。",
+    "description": "午睡只想吹一小時，直接在機身面板設定就好。這台 14 吋 DC 風扇可定時 1 至 7 小時關機，也能開啟自然風，讓風量自動變換。",
+    "descriptionSources": ["https://pmst.panasonic.com.tw/PSMIOUT/DL/DLFiles/2667/0_H_26550.pdf#page=7"],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -845,7 +855,8 @@
       "溫感",
       "遙控"
     ],
-    "description": "Panasonic F-L16GMD 是電風扇類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "客廳開冷氣後慢慢降溫，這台 16 吋七葉立扇能用 ECO 溫度感知調整風量。想自己控制，也能拿遙控器切換自然風或定時關機。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-l16gmd.html"],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -949,7 +960,8 @@
       "ECO 溫度感知",
       "附遙控器"
     ],
-    "description": "Panasonic F-S14QT 是電風扇類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "白天當立扇吹向沙發，晚上換成座扇配合低床架。這台 14 吋五葉 DC 扇有 ECO 溫控，磁吸式遙控器用完就能吸回機身。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-s14qt.html"],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -1047,7 +1059,8 @@
       "ECO 溫控",
       "附遙控器"
     ],
-    "description": "Panasonic F-S12QT 是電風扇類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "床邊空間有限，可先量量能否放下寬、深各 35.3 公分的機身。這款 12 吋小風扇能當座扇或立扇，附磁吸遙控器，也支援溫控。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-s12qt.html"],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -1145,7 +1158,8 @@
       "節能",
       "立扇"
     ],
-    "description": "SHARP PJ-DC16VT-W 是電風扇類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "一家人坐在客廳看電視，可以用遙控器開啟擺頭。這款 16 吋七葉 DC 立扇在標準模式下有 8 段風速，最長能定時 8 小時關機。",
+    "descriptionSources": ["https://tw.sharp/products/pj-dc16vt-w"],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -1241,7 +1255,8 @@
       "伸縮立扇",
       "入門價位"
     ],
-    "description": "SHARP PJ-V14A-W 是電風扇類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "坐沙發或躺床時，這台 14 吋伸縮立扇能配合家具高度，在 78 到 100 公分之間調整。夜裡可以調暗指示燈，讓 ECO 模式隨室溫調速。",
+    "descriptionSources": ["https://www.tw.sharp/products/pj-v14a-w"],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -1339,7 +1354,8 @@
       "遙控",
       "立扇"
     ],
-    "description": "SHARP PJ-E14GE 採用 5 片扇葉與 DC 直流馬達，提供 4 種風類模式及遙控擺頭功能。",
+    "description": "常找不到遙控器，可以把它吸在前後風罩上。這台 14 吋立扇有 6 段正常風，另有隨室溫變化的節能風，適合睡前搭配定時關機。",
+    "descriptionSources": ["https://www.tw.sharp/products/pj-e14ge?v=1800"],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -1443,7 +1459,8 @@
       "家用風扇",
       "110V"
     ],
-    "description": "Philips ACR2142SF 補進本分類比較池，重點是時尚外型、窄邊框、家用風扇，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "書房有時想把風扇放桌上，有時又想移到地面，這款窄邊框風扇的支架能拆下來。坐在桌前看書或站著整理東西時，都可以從 3 段風速中挑選。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10476581"],
     "pros": [
       "Philips 品牌與外型加分",
       "價格親民"
@@ -1547,7 +1564,8 @@
       "全方位",
       "遙控"
     ],
-    "description": "Philips ACR3342CFD 補進本分類比較池，重點是DC、渦輪循環、全方位，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "開冷氣時想讓風送到房間另一頭，這台渦輪循環扇可選 4 段風量。室溫逐漸下降時，也能交給溫度感應器自動調速。",
+    "descriptionSources": ["https://www.hamimall.com.tw/product.php?id=504784"],
     "pros": [
       "風道集中、循環效率好",
       "適合搭配冷氣"
@@ -1645,7 +1663,8 @@
       "直立窄身",
       "Costco 評價 4.6 / 93 則"
     ],
-    "description": "窄身塔扇不佔地，Costco 評價與評論數都比一般新品頁可靠，適合補進風扇類比較池。",
+    "description": "沙發和櫃子之間只有一小段空位，直立窄身的大廈扇比較好安排。這台塔扇採用 DC 馬達，坐著看電視就能用遙控器操作。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-DC-Remote-Control-Tower-Fan-FT89R/p/150625"],
     "pros": [
       "塔扇形式省空間",
       "Costco 93 則評論、4.6 分"
@@ -1745,7 +1764,8 @@
       "適合車庫、工作間或大空間循環",
       "Costco 評價 4.8 / 71 則"
     ],
-    "description": "Costco 評價不錯的電風扇候選，依風量、噪音、收納與空間需求補進比較。",
+    "description": "車庫地面放滿工具，這台 40 公分鼓風扇也能掛起來或固定在牆上。扇頭可在 360 度範圍內調整角度，配合 3 段風速把風送向工作區。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/DeWALT-40-cm-Drum-Fan/p/9631000"],
     "pros": [
       "好市多正常新品頁",
       "價格與評價具參考性"
@@ -1846,7 +1866,8 @@
       "重量：約5.32公斤",
       "Costco 評價 4.6 / 43 則"
     ],
-    "description": "Costco 評價不錯的電風扇候選，依風量、噪音、收納與空間需求補進比較。",
+    "description": "臥室想找有遙控器的傳統立扇，這款是 14 吋 DC 直流馬達，額定功率 32 瓦。機身約 5.3 公斤，偶爾搬到客廳也能共用。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-14-inch-DC-Inverter-Stand-Fan-FS35150R/p/149335"],
     "pros": [
       "好市多正常新品頁",
       "價格與評價具參考性"
@@ -1951,7 +1972,8 @@
       "強力運轉約 30dB；立扇／循環扇兩用",
       "尺寸：寬 37 x 深 37 x 高 58–102 cm；重量 5.8kg"
     ],
-    "description": "Mitsubishi Electric R12A-DA 將立扇與 3D 循環扇整合，強調靜音、遠距送風與四季空氣循環。",
+    "description": "白天當立扇，晚上把高度降到 58 公分，搭配冷氣當循環扇。這款 12 吋七葉扇有 5 段風速，能上下左右擺頭，最高可拉到 102 公分。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0713236680756"],
     "pros": [
       "3D 擺頭與可變高度可兼作循環扇",
       "官方強力運轉約 30dB，適合怕噪音空間",
@@ -2061,7 +2083,8 @@
       "淨重：3.5 kg；額定消耗功率 30W",
       "BSMI：R63999"
     ],
-    "description": "以台灣老牌大同補足兩千元級 DC 立扇，24 段風速、遙控與 7 葉片規格兼顧臥室細調和日常售後。",
+    "description": "覺得一檔太弱、二檔又太強，可以試試這台有 24 段風速的 14 吋七葉立扇。左右能自動擺頭，仰角用手調，開關機最長可預約 15 小時。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMABHZ-A900IH4WH"],
     "pros": [
       "24 段風速比同價位常見三至十二段更細",
       "30W DC 馬達適合長時間使用",
@@ -2180,7 +2203,8 @@
     "重量：淨重3.3kg",
     "隨附配件：風扇頭、上/下支柱、基座與接頭、電源供應器、六角扳手、M8螺栓、磁吸遙控器（電池另購）、收納盒與手冊"
   ],
-  "description": "以8.7cm薄型扇頭、可拆支柱與收納盒減少換季收納負擔，台灣官方確認12V/15W本體及100–240V/50–60Hz供應器。Type-C外接供電可搭相容行動電源，但本機沒有內建電池；適合小空間近距離送風與在意收納的使用者。",
+  "description": "租屋處收納空間少，拆下支柱就能把立扇改成桌扇，換季還有收納盒可裝。米家 App 可細調 100 段直吹風速，外接行動電源時要留意供電規格。",
+  "descriptionSources": ["https://www.mi.com/tw/product/mijia-smart-standing-fan-pro-slim/specs/"],
   "pros": [
     "台灣官方明列本型供電、1年保固與本地維修",
     "薄型扇頭、可拆支柱與EPP盒便於季節收納",
@@ -2261,7 +2285,8 @@
     "尺寸：原廠列 58.5 x 20.4 x 15.2 cm，底座直徑 20.4 cm",
     "重量：2.59 kg，電源線長 1.8 m"
   ],
-  "description": "這款風扇可在夏天送風、冬天輔助暖房。相較上一代 AM09，AM15 加入 MyDyson 排程控制，睡眠模式會調暗顯示。",
+  "description": "書房夏天用涼風，冬天可開陶瓷暖風，恆溫能設在 12 到 32°C。這款無葉片涼暖扇能用手機排程，沒有空氣過濾功能。",
+  "descriptionSources": ["https://shop.dyson.tw/fans-and-heaters/fan-heaters/dyson-am15-hf1-hot-cool-fan-white-silver-586352-01"],
   "pros": [
     "一台兼顧涼風和恆溫暖房",
     "附遙控器，調整風向與定時不必拿手機"

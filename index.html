@@ -459,11 +459,11 @@
         globalThis.location.hash.replace(/^#/, ""),
       ).get("category") || "";
     </script>
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=20261229-053225-catalog">
-    <link rel="stylesheet" href="./assets/css/app.css?v=20261229-053225-catalog">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=20261229-2046-advisor">
+    <link rel="stylesheet" href="./assets/css/app.css?v=20261229-2046-advisor">
     <noscript>
       <style>
-        #dashboardStatus, #filters, #categoryTabs, .result-toolbar, #comparePanel, .ad-placement, .page-jump { display: none; }
+        #advisor, #dashboardStatus, #filters, #categoryTabs, .result-toolbar, #comparePanel, .ad-placement, .page-jump { display: none; }
       </style>
     </noscript>
   </head>
@@ -499,6 +499,54 @@
     <main id="mainContent" tabindex="-1">
       <noscript><p>未啟用 JavaScript，仍可直接閱讀<a href="#categoryGuides">各分類的完整型號、價格與選購指南</a>。</p></noscript>
       <p id="dashboardStatus" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true">正在載入 37 類商品資料。</p>
+      <section id="advisor" class="advisor" aria-labelledby="advisorTitle">
+        <div class="advisor-head">
+          <div class="advisor-intro">
+            <svg class="advisor-sketch" aria-hidden="true" viewBox="0 0 130 94" width="130" height="94" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="65" cy="83" rx="61" ry="5" fill="#bce4dd" stroke="none"/>
+              <rect x="12" y="20" width="37" height="62" rx="5" fill="#fff"/>
+              <path d="M13 45h35M20 34v5m0 12v9"/>
+              <path d="M90 77V55m-8 25h20m-9-26v23" stroke-width="3"/>
+              <circle cx="91" cy="32" r="24" fill="#fff"/>
+              <circle cx="91" cy="32" r="19" stroke="#86c8c1" stroke-width="1"/>
+              <path d="M91 31c-9-20 15-21 8-9zm1 2c21 1 9 22 3 10zm-2 0c-12 18-23-3-10-2z" fill="#5bb6a9" stroke-width="1.3"/>
+              <circle cx="91" cy="32" r="3" fill="#ffc775"/>
+              <rect x="37" y="36" width="45" height="48" rx="4" fill="#fff"/>
+              <path d="M38 46h43m-36-5h10m15 0h1m4 0h1"/>
+              <circle cx="59.5" cy="64.5" r="13" fill="#ddf6f0"/>
+              <path d="M50 65q5-4 10 0t9-1" stroke="#2a9083"/>
+              <path d="M53 9v10m-5-5h10m58 42v8m-4-4h8" stroke="#a66311" stroke-width="2.4"/>
+            </svg>
+            <div><h2 id="advisorTitle">家電選購顧問</h2><p>說說你的需求，找出合適的機型。</p></div>
+          </div>
+          <div class="advisor-controls">
+            <form id="advisorForm" autocomplete="off">
+              <label class="visually-hidden" for="advisorInput">選購需求或追加條件</label>
+              <input id="advisorInput" type="text" maxlength="320" enterkeyhint="send" required disabled placeholder="例：兩萬內的洗脫烘，洗 12 公斤、烘 8 公斤…">
+              <button class="adv-primary" type="submit" id="advisorSend" disabled>幫我挑 <span aria-hidden="true">→</span></button>
+            </form>
+            <div class="advisor-extras">
+              <div id="advisorIdeas" class="advisor-group">
+                <span>試試看</span>
+                <button type="button" data-example="0">小空間洗脫烘</button>
+                <button type="button" data-example="1">拿鐵咖啡機</button>
+                <button type="button" data-example="2">窄版冰箱</button>
+              </div>
+              <div id="advisorHistory" class="advisor-group" hidden>
+                <button type="button" id="advisorUndo">上一步</button>
+                <button type="button" id="advisorReset">重新選購</button>
+              </div>
+              <button type="button" id="advisorAI" aria-pressed="false" aria-describedby="advisorAIHint" disabled>
+                <span class="advisor-switch" aria-hidden="true"></span><span id="advisorAILabel">AI 語意搜尋</span>
+                <small id="advisorAIHint">首次約 41 MB・本機運算</small>
+              </button>
+            </div>
+            <p id="advisorAIStatus" role="status" hidden></p>
+          </div>
+        </div>
+        <p id="advisorStatus" class="visually-hidden" role="status" aria-atomic="true"></p>
+        <div id="advisorResponse" hidden></div>
+      </section>
       <section id="filters" class="toolbar" aria-label="篩選器">
         <label class="search-field">
           <span>搜尋</span>
@@ -1215,15 +1263,20 @@
       <a id="mobileCompareLink" href="#comparePanel">比較 <strong id="mobileCompareCount">0</strong></a>
     </nav>
 
-    <script src="./assets/js/config.js?v=20261229-053225-catalog" defer></script>
-    <script src="./assets/js/utils.js?v=20261229-053225-catalog" defer></script>
-    <script src="./assets/js/filters.js?v=20261229-053225-catalog" defer></script>
-    <script src="./assets/js/combobox.js?v=20261229-053225-catalog" defer></script>
-    <script src="./assets/js/templates.js?v=20261229-053225-catalog" defer></script>
-    <script src="./assets/js/url-state.js?v=20261229-053225-catalog" defer></script>
-    <script src="./assets/js/ui.js?v=20261229-053225-catalog" defer></script>
-    <script src="./assets/js/product-loader.js?v=20261229-053225-catalog" defer></script>
-    <script src="./assets/js/main.js?v=20261229-053225-catalog" defer></script>
-    <script src="./assets/js/ads.js?v=20261229-053225-catalog" defer></script>
+    <script src="./assets/js/config.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/utils.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/filters.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/combobox.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/templates.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/url-state.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/ui.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/product-loader.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/advisor/availability.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/advisor/intent.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/advisor/engine.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/advisor/semantic.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/advisor/controller.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/main.js?v=20261229-2046-advisor" defer></script>
+    <script src="./assets/js/ads.js?v=20261229-2046-advisor" defer></script>
   </body>
 </html>

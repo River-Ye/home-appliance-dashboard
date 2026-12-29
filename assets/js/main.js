@@ -25,12 +25,12 @@
   }
 
   function initializeApp() {
+    const atPageTop = window.scrollY === 0;
     combobox.initializeFilterCombos();
     urlState.applyFromQuery();
     ui.initializeLazyLoading();
     combobox.syncControls(true);
-    ui.render();
-    ui.updateMobileDock();
+    ui.render({ atPageTop });
     if (location.hash === "#categoryGuides") {
       filters.pauseLazyLoading();
       document.getElementById("categoryGuides").scrollIntoView({ behavior: "instant" });
@@ -125,6 +125,8 @@
     });
 
     window.addEventListener("scroll", ui.updateMobileDock, { passive: true });
+    // Isolate the optional advisor from the working catalog and its error UI.
+    window.dispatchEvent(new Event("appliance:ready"));
   }
 
   function loadDashboard() {

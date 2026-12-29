@@ -34,10 +34,12 @@
 
   function renderTabs() {
     const tabs = document.getElementById("categoryTabs");
+    const counts = new Map();
+    for (const { category } of products) counts.set(category, (counts.get(category) || 0) + 1);
     const allButton = `<button class="tab-button ${state.category === "all" ? "active" : ""}" type="button" data-category="all" aria-pressed="${state.category === "all"}">全部</button>`;
     let lastGroup = "";
     const groupedButtons = categories.map((category) => {
-      const count = products.filter((product) => product.category === category.id).length;
+      const count = counts.get(category.id) || 0;
       const groupLabel = category.group !== lastGroup
         ? `<span class="tab-group-label">${utils.escapeHtml(category.group)}</span>`
         : "";
@@ -144,6 +146,9 @@
   function renderTopPicks(visible) {
     const picks = visible.filter((product) => product.topPick);
     const container = document.getElementById("topPicks");
+    // The generated page already contains the default cards in catalog order.
+    const cards = container.children;
+    if (cards.length === picks.length && picks.every((p, i) => cards[i].dataset.focusProduct === p.id)) return;
     container.innerHTML = picks.map(templates.topPickMarkup).join("");
   }
 
@@ -264,7 +269,7 @@
     renderProducts(cards);
     renderCompare();
     updateFilterDisclosure();
-    updateMobileDock();
+    updateMobileDock(options);
     dashboard.combobox.syncComboClears();
     document.getElementById("mainContent").setAttribute("aria-busy", "false");
     announce(visible.length
@@ -330,14 +335,14 @@
     updateMobileDock();
   }
 
-  function updateMobileDock() {
+  function updateMobileDock({ atPageTop = false } = {}) {
     const resultToolbar = document.querySelector(".result-toolbar");
     const mobileDock = document.querySelector(".mobile-dock");
     const pageJump = document.querySelector(".page-jump");
     const compareTray = document.getElementById("compareTray");
     const isCompactViewport = window.matchMedia("(max-width: 620px)").matches;
-    const toolbarReachedSafeTop = resultToolbar?.getBoundingClientRect().top <= 96;
-    const mobileControlsVisible = Boolean(isCompactViewport && toolbarReachedSafeTop);
+    // Avoid forcing layout immediately after inserting the first product grid.
+    const mobileControlsVisible = isCompactViewport && !atPageTop && resultToolbar?.getBoundingClientRect().top <= 96;
     document.body.classList.toggle("show-mobile-dock", mobileControlsVisible);
 
     mobileDock.hidden = !mobileControlsVisible;

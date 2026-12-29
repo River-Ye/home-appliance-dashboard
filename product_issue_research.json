@@ -912,7 +912,7 @@
       "category": "tv",
       "brand": "BenQ",
       "model": "E65-760",
-      "name": "65 型 4K 120Hz 量子點護眼 Google TV",
+      "name": "65 型 4K 量子點護眼 Google TV",
       "identity": {
         "canonicalModel": "E65-760",
         "lookupLabel": "BenQ E65-760",
@@ -181240,7 +181240,7 @@
       "category": "bedsheet",
       "brand": "IKEA",
       "model": "304.824.60",
-      "name": "DVALA 單人床包 白色 90×200 cm",
+      "name": "DVALA 單人床包 灰色 90×200 cm",
       "identity": {
         "canonicalModel": "304.824.60",
         "lookupLabel": "IKEA 304.824.60",
@@ -181416,7 +181416,7 @@
       "category": "bedsheet",
       "brand": "IKEA",
       "model": "604.824.49",
-      "name": "DVALA 雙人床包 白色 150×200 cm",
+      "name": "DVALA 雙人床包 灰色 150×200 cm",
       "identity": {
         "canonicalModel": "604.824.49",
         "lookupLabel": "IKEA 604.824.49",
@@ -181504,7 +181504,7 @@
       "category": "bedsheet",
       "brand": "IKEA",
       "model": "604.824.54",
-      "name": "DVALA 雙人加大床包 白色 180×200 cm",
+      "name": "DVALA 雙人加大床包 灰色 180×200 cm",
       "identity": {
         "canonicalModel": "604.824.54",
         "lookupLabel": "IKEA 604.824.54",

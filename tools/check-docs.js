@@ -62,6 +62,23 @@ function main() {
   }
   assert(repoSkill.includes("BEDDING_SPEC_PREFIXES"), "repo skill bedding specification contract missing");
   const packageJson = JSON.parse(read("package.json"));
+  const skillPath = ".agents/skills/appliance-semantic-index/SKILL.md";
+  assertFileExists(skillPath);
+  assert(agents.includes(skillPath) && repoSkill.includes("appliance-semantic-index"),
+    "Catalog maintenance must reference the semantic index skill");
+  // Keep this check outside the advisor suite so removing that suite is visible in CI.
+  for (const [script, command] of [
+    ["check", "npm run check:logic"],
+    ["check:logic", "npm run check:advisor"],
+    ["check:advisor", "npm run check:advisor:incremental"],
+    ["check:advisor:incremental", "node --test tools/test-advisor-incremental.js"],
+  ]) {
+    assert(packageJson.scripts[script]?.split("&&").some(step => step.trim() === command),
+      `npm run ${script} must run ${command} for daily semantic index verification`);
+  }
+  const maintenance = read(".github/workflows/catalog-maintenance-runner.yml");
+  assert(/^[ \t]*npm run sync:maintenance-metadata[ \t]*\r?\n[ \t]+npm run generate:categories[ \t]*$/m.test(maintenance),
+    "Finalized catalog maintenance must refresh advisor vectors after syncing metadata");
   assertFileExists("CNAME");
   assertFileExists("robots.txt");
   assertFileExists("sitemap.xml");

@@ -6,19 +6,22 @@
   "scripts": {
     "check": "npm run check:syntax && npm run check:logic && npm run check:data && npm run check:docs && npm run check:geo && npm run check:ui",
     "check:syntax": "node tools/check-syntax.js",
-    "check:logic": "node tools/check-logic.js && node --test tools/test-google-index.js",
+    "check:logic": "node tools/check-logic.js && node --test tools/test-google-index.js && npm run check:advisor",
     "check:data": "node tools/verify-data.js",
     "check:docs": "node tools/check-docs.js",
     "check:geo": "node tools/check-geo.js",
     "check:deployed-search": "node tools/check-deployed-search.js",
-    "check:ui": "node tools/verify-dashboard.js",
+    "check:ui": "node tools/verify-dashboard.js && node tools/test-advisor-ui.js",
     "check:ui:full": "node tools/verify-dashboard.js --full",
     "check:quality": "node tools/check-quality.js",
     "audit:pchome-prices": "node tools/sync-pchome-prices.js",
     "maintain:catalog": "node tools/run-daily-catalog-maintenance.js",
     "review:japanese-brands": "node tools/apply-japanese-brand-review.js",
     "sync:maintenance-metadata": "node tools/update-maintenance-metadata.js",
-    "generate:categories": "node tools/generate-category-pages.js"
+    "generate:categories": "node tools/generate-category-pages.js && npm run generate:advisor",
+    "generate:advisor": "node tools/build-advisor-profiles.js && node tools/build-advisor-vectors.js",
+    "check:advisor": "node tools/build-advisor-profiles.js --check && node tools/build-advisor-vectors.js --check && node --test tools/test-advisor-intent.js tools/test-advisor-engine.js tools/test-advisor-evals.js tools/test-advisor-semantic.js && npm run check:advisor:incremental",
+    "check:advisor:incremental": "node --test tools/test-advisor-incremental.js"
   },
   "devDependencies": {
     "lighthouse": "13.4.0",

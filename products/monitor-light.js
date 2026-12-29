@@ -15,7 +15,8 @@
     "score": 93,
     "budget": "premium",
     "topPick": true,
-    "description": "以桌面照明為核心的台灣綜合首選：有明確距離的照度資料、較寬夾厚範圍與入席偵測。省下 Halo 2 的後補光及桌面旋鈕成本，但燈上觸控與常亮指示圖示需能接受。",
+    "description": "桌上常攤著筆記和參考資料，非對稱光型能照亮鍵盤周圍。超音波感應會在入座時開燈，離開約五分鐘後自動熄燈。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/lighting/monitor-light/screenbar-pro/spec.html", "https://www.benq.com/zh-tw/lighting/monitor-light/screenbar-pro/buy.html"],
     "pros": [
       "500 lux 覆蓋 85 x 50cm，量測距離明列50cm",
       "0.43–6.5cm 夾具，官方有曲面安裝指引",
@@ -111,7 +112,8 @@
     "rank": 2,
     "score": 92,
     "budget": "premium",
-    "description": "前後光可各自調整，適合想降低桌面與背景亮度落差的使用情境。數位無線旋鈕與可充電控制器較便利，但比 Pro 多出預算與更高USB供電需求。",
+    "description": "晚上工作不喜歡螢幕背後一片漆黑，可用無線旋鈕分別調整桌面前光與牆面補光，三區後燈讓背景亮度更均勻。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/lighting/monitor-light/screenbar-halo2/spec.html", "https://www.benq.com/zh-tw/lighting/monitor-light/screenbar-halo2/buy.html"],
     "pros": [
       "前後光獨立調整與數位顯示旋鈕",
       "廣域500 lux桌面光與入席偵測",
@@ -207,7 +209,8 @@
     "rank": 3,
     "score": 89,
     "budget": "mid",
-    "description": "結合前後補光、無線旋鈕與亮度／色溫自適應，在台灣雙光源選項中有價格優勢。前後燈可切換但亮度並非獨立控制，不能與Halo 2視為完全相同功能。",
+    "description": "窗邊工作區的日照變化大，可讓掛燈自動調整亮度和色溫。無線旋鈕能切換前光、後光或雙光，前後燈共用亮度設定。",
+    "descriptionSources": ["https://www.witsper.com/products/elesense-gemini-light-ultra-e1133"],
     "pros": [
       "自動亮度、色溫及全自適應三模式",
       "無線旋鈕搭配前後補光",
@@ -335,7 +338,8 @@
       "重量：查不到",
       "隨附配件：燈體、底座、2.4GHz 遙控器、Type-C 電源線、說明書；清單未列電源供應器與兩顆 AAA 電池"
     ],
-    "description": "米家 MJGJD01YL 以 2.4GHz 無線旋鈕、磁吸燈體及可調亮度色溫，提供不用伸手碰燈體的桌機照明控制。台灣官方明列平面和曲面螢幕安裝限制；顯色指數在同一官方頁出現 Ra90／Ra95 不一致，不應把較高值當成無疑義規格。",
+    "description": "想讓鍵盤亮一點又不想伸手摸螢幕，可用無線旋鈕調節亮度與色溫。磁吸式燈條可轉動 25 度，方便把光線移到筆記本上。",
+    "descriptionSources": ["https://www.mi.com/tw/product/mi-computer-monitor-light-bar/specs/", "https://www.mi.com/tw/product/mi-computer-monitor-light-bar/buy/"],
     "pros": [
       "無線旋鈕方便調亮度與色溫",
       "台灣官方明列薄螢幕與筆電安裝限制",
@@ -402,7 +406,8 @@
     "rank": 5,
     "score": 85,
     "budget": "mid",
-    "description": "一體式旋鈕與前後雙光源的簡單方案，不需另外放控制器或更換控制器電池。省下自動感光功能，適合願意手動調光且希望保留後補光的人。",
+    "description": "桌面不想再擺遙控器，可直接轉動燈身上的觸控旋鈕。看影片時單開後燈，寫字時再切回前光或雙光，亮度與色溫皆手動調整。",
+    "descriptionSources": ["https://www.witsper.com/products/elesense-gemini-light-e1132"],
     "pros": [
       "前／後／雙光三模式",
       "DC調光與2700–6500K色溫",
@@ -528,7 +533,8 @@
       "重量：0.66 kg",
       "隨附配件：本體、夾具；USB線與完整盒裝清單本次未確認"
     ],
-    "description": "ASUS ALB01 ROG Aura 非對稱 RGB 螢幕掛燈。RGB 生態系候選：照度與夾具證據較完整，但沒有自動調光確認與精確保固年限，不能取代台灣綜合首選。",
+    "description": "白天以非對稱前燈照亮工作文件，晚上開啟 RGB 背燈搭配遊戲畫面。可用實體滾輪調整，也能與相容的 Aura Sync 裝置同步。",
+    "descriptionSources": ["https://rog.asus.com/tw/monitors/accessories/rog-aura-monitor-light-bar-alb01/spec/", "https://24h.pchome.com.tw/prod/DSBC1T-A900I27TY"],
     "pros": [
       "平面與曲面夾厚邊界明確",
       "照度標示測量高度與色溫",
@@ -600,7 +606,8 @@
     "rank": 7,
     "score": 84,
     "budget": "mid",
-    "description": "45cm經典前光掛燈，功能集中在燈上觸控、自動補光與節省桌面。夾厚及曲率範圍比新款窄，適合確認安裝條件後的基本需求。",
+    "description": "桌邊沒有空間放檯燈，可把 45 公分燈條夾在螢幕上緣。輕觸燈身即可依環境亮度補光，也可從八段色溫中選擇閱讀用光。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/lighting/monitor-light/screenbar/spec.html", "https://www.benq.com/zh-tw/lighting/monitor-light/screenbar/buy.html"],
     "pros": [
       "有明確45cm測量高度的照度資料",
       "5V／1A供電要求清楚",
@@ -732,7 +739,8 @@
       "重量：燈體不含夾具 0.125 kg；夾具不含調節蓋 0.131 kg",
       "隨附配件：Type-C USB 線 150cm、螢幕夾、大小調節蓋各一、六角板手；清單未列電源供應器"
     ],
-    "description": "PCED-805 燈體長 40 cm，使用不對稱配光並提供三段色溫。日本橋商品頁列中間色溫 4000K，與品牌另一份規格不一致，建議下單前確認。",
+    "description": "窄書桌只需要照亮鍵盤和手帳，40 公分燈條採非對稱投光，提供三段色溫與無段亮度調整，可透過 USB-C 供電。",
+    "descriptionSources": ["https://www.nakay.com.tw/productdetail_tw.php?id=1687", "https://www.jpb.com.tw/zh-TW/products/kinyo-pced-805-40cm-%E8%9E%A2%E5%B9%95%E6%8E%9B%E7%87%88"],
     "pros": [
       "燈體長 40 cm，可調整螢幕夾厚度",
       "USB 5V／1A 供電，附 150 cm 線材",
@@ -829,7 +837,8 @@
       "重量：燈體不含夾具 0.135 kg；夾具不含調節蓋 0.225 kg",
       "隨附配件：Type-C USB 線 150cm、螢幕夾、大小調節蓋各一、六角板手；清單未列電源供應器"
     ],
-    "description": "KINYO PCED-855 提供 46cm 燈體、四段色溫與環境光自動補光，官方亦明示可用於曲面螢幕。實際安裝仍需看外殼厚度與背部形狀，不能只憑曲面相容字樣判斷所有螢幕都適用。",
+    "description": "傍晚室內光線漸暗，46 公分螢幕掛燈能感應環境自動補光。四段色溫可配合閱讀或打字，斷電後還能記住先前的亮度設定。",
+    "descriptionSources": ["https://www.nakay.com.tw/productdetail_tw.php?id=1686", "https://www.1768.com.tw/index.php?route=product/product&product_id=10982"],
     "pros": [
       "四段色溫與自動補光，並有斷電記憶",
       "官方分別列出燈體及夾具重量",
@@ -896,7 +905,8 @@
     "rank": 10,
     "score": 82,
     "budget": "mid",
-    "description": "單燈即附2.4GHz無線旋鈕，可另購第二盞由同一控制器操作。這筆採單燈價格，雙燈套裝並非額外型號；照明距離及完整組件尺寸仍有資料缺口。",
+    "description": "雙螢幕桌面想少放一個控制器，這款 45 公分掛燈的無線旋鈕最多可配對兩盞燈。本組為單燈，擴充時需另購第二盞。",
+    "descriptionSources": ["https://www.witsper.com/products/elesense-uni-light-e1129"],
     "pros": [
       "單燈即有無線旋鈕",
       "可自動補光，支援同控制器配兩燈",
@@ -1024,7 +1034,8 @@
       "重量：查不到",
       "隨附配件：本體；完整盒裝清單及USB變壓器是否隨附未確認"
     ],
-    "description": "Philips PD052 66219 品笛二代 iD Pro 手勢感應螢幕掛燈。可用手勢開關，減少直接觸碰燈體。",
+    "description": "手上拿著圖稿也能揮手開關螢幕燈，紅外線感應省去摸索按鍵的動作。導光角度可調 15 度，並有三段色溫與亮度記憶。",
+    "descriptionSources": ["https://www.gh-3c.com/products/philips-66219-pindi-pro-pd052-auto-sensing-asymmetrical-led-eye-care-monitor-light-bar"],
     "pros": [
       "台灣實體通路原廠一年保固",
       "手勢開關減少觸碰掛燈",
@@ -1090,7 +1101,8 @@
     "rank": 12,
     "score": 85,
     "budget": "premium",
-    "description": "為24吋iMac設計的磁吸掛燈，整合macOS控制與視訊人像模式。它不是通用螢幕燈，只有符合官方列出的iMac世代才納入適配評估。",
+    "description": "用 24 吋 iMac 開視訊會議，可切換人像補光模式。專用磁吸燈支援 M1、M3 與 M4 機型，以 USB-C 連接電腦後可用 macOS 軟體控制。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/lighting/monitor-light/iscreenbar/spec.html", "https://www.benq.com/zh-tw/lighting/monitor-light/iscreenbar/buy.html"],
     "pros": [
       "磁吸結構配合指定24吋iMac",
       "macOS控制及視訊人像照明模式",
@@ -1218,7 +1230,8 @@
       "重量：查不到",
       "隨附配件：本體、無線旋鈕；美國版完整盒裝與變壓器隨附內容購前確認"
     ],
-    "description": "Yeelight YLTD003 Monitor Light Bar Pro 智慧 RGB 螢幕掛燈（美國版）。智慧連線補充款：先確認所用App地區、後燈控制能力與實際螢幕夾具；海外來源及相容性未確認，不列台灣綜合首選。 海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。",
+    "description": "想讓遊戲桌同時有白光和 RGB 背景燈，可用無線旋鈕操作磁吸燈條。若要透過 Wi-Fi 搭配智慧家庭服務，需先確認販售地區支援。",
+    "descriptionSources": ["https://en.yeelight.com/product/led-screen-light-bar-pro/"],
     "pros": [
       "前後燈分工，可搭配智慧服務",
       "提供實體無線旋鈕",
@@ -1315,7 +1328,8 @@
       "重量：查不到",
       "隨附配件：燈體、夾具、無線旋鈕（2顆AAA）、1.8mUSB線、說明書；變壓器未確認"
     ],
-    "description": "Quntis F51BK Focus 51 PRO+ 無線旋鈕螢幕掛燈。前照功能較完整的海外候選；官方夾厚資料不同，購前須把螢幕實測厚度給客服確認。 海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。",
+    "description": "睡前習慣在電腦旁讀書，可用無線旋鈕調整 51 公分直線燈條的亮度，並設定兩小時後關燈。前燈也能隨環境光自動調整。",
+    "descriptionSources": ["https://www.quntis.com/bn/blogs/support-manuals/user-manual-quntis-monitor-light-bar-focus-51-cm-20-1-inch-black", "https://www.quntis.com/products/monitor-light-bar-pro-with-remote-control-eye-care-technology-computer-monitor-lamp-with-auto-dimming-no-screen-glare"],
     "pros": [
       "5W前照工作燈，無RGB干擾",
       "自動調光與2小時定時",
@@ -1412,7 +1426,8 @@
       "重量：查不到",
       "隨附配件：燈體、夾具、遙控器及L形USB線；電池／變壓器隨附規格需確認"
     ],
-    "description": "Quntis FR52GY Focus Radar 52 人體感應螢幕掛燈。自動開關燈補充款：人體感應不等於對所有螢幕或姿勢通用；先核對厚度及曲率衝突。 海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。",
+    "description": "常離開座位接電話，52 公分感應掛燈會在靠近時亮起，離席約五分鐘後熄滅。無線遙控可分段調光，也能長按微調。",
+    "descriptionSources": ["https://www.quntis.com/de/blogs/support-manuals/user-manual-quntis-monitor-light-bar-focus-radar-52-cm-20-5-inch-grey", "https://www.quntis.com/products/quntis-screenlinear-deluxe-pro-monitor-light-bar-20-1-asymmetric-led-screen-light-with-touch-radar-sensor-high-cri-eye-care-illumination-stepless-dimming-remote-control-built-in-battery-grey"],
     "pros": [
       "人體感應與環境光雙感測",
       "5W額定供電資訊明確",
@@ -1509,7 +1524,8 @@
       "重量：查不到",
       "隨附配件：燈體、可調背夾、USB線、說明書；商品含遙控，電池／變壓器規格未確認"
     ],
-    "description": "Quntis F45BK Focus 45 曲線前照螢幕掛燈。曲線前照候選：比直線款多一種燈體形狀，仍須核對凸背與薄邊框，不因曲線外觀推定任何大螢幕相容。 海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。",
+    "description": "曲面螢幕上方想搭配弧形燈條，這款 45 公分前照燈可直接觸控，也能從座位用無線遙控器調整亮度，另支援自動感光。",
+    "descriptionSources": ["https://www.quntis.com/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-focus-45-cm-17-7-inch-black", "https://www.quntis.com/products/screenlinear-glow-for-curved-17-72inch"],
     "pros": [
       "曲線前照與自動調光",
       "燈體及遙控雙控制",
@@ -1606,7 +1622,8 @@
       "重量：查不到",
       "隨附配件：燈體、夾具、遙控器與1.8m L形USB線；變壓器／電池規格未確認"
     ],
-    "description": "Quntis I51GY IM 51 RGB Pro+ 螢幕掛燈。RGB入門補充款：額定1.5A應直接核對供電端能力，不把只有USB孔當成足額供電證明。 海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。",
+    "description": "工作時單開前燈，玩遊戲再切換成彩色背光或雙燈模式。51 公分直線燈條提供四段色溫，遙控器可選擇多種 RGB 燈效。",
+    "descriptionSources": ["https://www.quntis.com/blogs/support-manuals/user-manual-quntis-monitor-light-bar-im-51-cm-20-1-inch-grey", "https://www.quntis.com/products/quntis-rgb-pro-monitor-light-bar-with-remote-15-modes-gaming-backlight-4-colors-brightness-dimmable-fronlight-20-ra95-eye-care-monitor-lamp-no-screen-glare-upgraded-clip-for-all-monitor"],
     "pros": [
       "RGB背光及前照分工",
       "1.8m線材與相容夾厚有明示",
@@ -1703,7 +1720,8 @@
       "重量：查不到",
       "隨附配件：雙頭燈體、夾具、遙控器；USB線與美規電源配件完整清單需確認"
     ],
-    "description": "Quntis G66BK Glow 66 雙頭折疊白光背照螢幕掛燈。雙頭白光補充款：不同於RGB IM66；官方泛稱32–49吋不是特定49吋螢幕適配保證。 海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。",
+    "description": "寬螢幕兩旁也要放文件，66 公分雙燈頭能分別調整照射方向。背面提供暖白氣氛光，適合偏好柔和素色背景的工作桌。",
+    "descriptionSources": ["https://www.quntis.com/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-glow-66-cm-26-inch-black", "https://www.quntis.com/products/quntis-led-monitor-light-bar-for-curved-screens-eye-caring-screen-lamp-with-backlight-remote-control-adjustable-brightness"],
     "pros": [
       "雙頭可調涵蓋較寬工作區",
       "暖白背光適合不喜RGB者",
@@ -1800,7 +1818,8 @@
       "重量：查不到",
       "隨附配件：雙頭燈體、夾具、遙控器、L形USB-C線；美規變壓器完整額定／電池隨附狀態需確認"
     ],
-    "description": "Quntis I66BK IM 66 雙頭折疊 RGB 螢幕掛燈。雙頭RGB補充款：勿因長燈體就推定57吋適配；先核對凸背、曲率與夾具固定方式。 海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。",
+    "description": "電競桌左右兩邊都需要補光，可調整 66 公分雙燈頭的展開角度。前燈可自動感光，背面另有 15 種 RGB 模式可供切換。",
+    "descriptionSources": ["https://www.quntis.com/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-im-66-cm-26-inch-black", "https://www.quntis.com/products/quntis-foldable-dual-head-led-monitor-light-bar-wide-angle-screen-lamp-for-curved-monitors-with-rgb-backlight-remote-control-eye-care-design"],
     "pros": [
       "雙頭可分向照明與RGB背光",
       "有自動調光",
@@ -1898,7 +1917,8 @@
       "重量：查不到",
       "隨附配件：燈體、夾具、遙控器；電池／USB線／變壓器完整清單需確認"
     ],
-    "description": "Quntis IMS45BK IM Music Sync 45 音樂同步 RGB 螢幕掛燈。音樂RGB功能候選，並非Focus45換色版；官網描述不一致項目如實保留未知，不以此款作台灣綜合首選。 海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。",
+    "description": "播放音樂時想讓牆面燈光跟著節拍變化，這款 45 公分弧形掛燈支援聲音同步 RGB，前方工作燈則可觸控或用遙控器調光。",
+    "descriptionSources": ["https://www.quntis.com/de/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-im-music-sync-45-cm-17-7-inch-black", "https://www.quntis.com/products/quntis-monitor-light-bar-with-dual-control-adjustable-brightness-color-temperature-11-rgb-modes"],
     "pros": [
       "聲音同步RGB是不同於Focus45的獨立功能",
       "燈體與桌面雙控制",
