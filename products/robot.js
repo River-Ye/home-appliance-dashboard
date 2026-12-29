@@ -1425,8 +1425,8 @@
     "price": {
       "currency": "EUR",
       "amount": 899,
-      "converted": 31784,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 31788,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-25 Narwal 德國官網 Flow 2 黑色標準基站套裝 EUR 899。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1523,8 +1523,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18232,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 18268,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -2711,8 +2711,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18176,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 18211,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -2910,8 +2910,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13219,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 13245,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true

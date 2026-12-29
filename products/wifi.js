@@ -841,8 +841,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6874,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 6887,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -923,8 +923,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5783,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 5795,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1042,8 +1042,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3602,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 3609,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1528,8 +1528,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4693,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 4702,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1634,8 +1634,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10146,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 10165,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -6271,9 +6271,9 @@
   "price": {
     "currency": "HKD",
     "amount": 899,
-    "converted": 3790,
+    "converted": 3798,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-28 匯率換算",
+    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-29 匯率換算",
     "note": "香港單入版原廠行貨，未含國際運費及進口稅。購買前請確認跨境配送、變壓器電壓、插頭與台灣保固。"
   },
   "installation": {

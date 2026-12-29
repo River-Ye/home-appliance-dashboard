@@ -425,10 +425,10 @@
 ## 價格與匯率
 
 <!-- catalog-maintenance-summary:start -->
-- 2026-12-29 08:05（台灣時間）完成 1376 筆商品、37 類價格與來源全量查核；572 筆 PChome SKU API 已完成（354 筆 exact model、138 筆人工 SKU 綁定可寫入，2 筆型號未自動確認），更新 36 筆公開價格（5 筆下修、31 筆上修），31 筆缺貨／預購保留狀態提醒。
-- 本次增量新增 dehumidifier-whirlpool-wdev250atw、washerdryer-whirlpool-wwhd13801bg、washerdryer-whirlpool-wwhd13801bw、waterheater-rinnai-rua-ud1650wf；本次增量沒有移除停產產品。逐類人工新品覆核已完成，所有分類至少 20 筆；停產只採品牌官方明確證據，缺貨、反爬或單次連線錯誤不作為刪除依據。
-- 圖片查核覆蓋 1376 筆；1152 筆來源可由 exact model 或人工 SKU 綁定確認，224 筆來源例外與 0 筆圖片例外保留原資料。史低為 994 筆 `found`、382 筆 `not_found`，本輪首次查得 32 筆；435 筆來源可重現，其餘保留原逐筆證據且未臆測失效。
-- ExchangeRate-API 最新批次為 2026-12-28 00:02 UTC，USD/TWD 33.04747；40 筆外幣商品已重算。完整摘要與例外保存在 `catalog_maintenance_latest.json`。
+- 2026-12-29 08:46（台灣時間）完成 1376 筆商品、37 類價格與來源全量查核；572 筆 PChome SKU API 已完成（354 筆 exact model、138 筆人工 SKU 綁定可寫入，2 筆型號未自動確認），更新 1 筆公開價格（0 筆下修、1 筆上修），31 筆缺貨／預購保留狀態提醒。
+- 本次增量沒有納入新產品；本次增量沒有移除停產產品。沿用本資料日已完成的逐類人工新品覆核（原覆核時間保留），所有分類至少 20 筆；停產只採品牌官方明確證據，缺貨、反爬或單次連線錯誤不作為刪除依據。
+- 圖片查核覆蓋 1376 筆；1152 筆來源可由 exact model 或人工 SKU 綁定確認，224 筆來源例外與 0 筆圖片例外保留原資料。史低為 994 筆 `found`、382 筆 `not_found`，本輪其他更新 9 筆；443 筆來源可重現，其餘保留原逐筆證據且未臆測失效。
+- ExchangeRate-API 最新批次為 2026-12-29 00:02 UTC，USD/TWD 33.112244；40 筆外幣商品已重算。完整摘要與例外保存在 `catalog_maintenance_latest.json`。
 <!-- catalog-maintenance-summary:end -->
 
 ## 驗證清單

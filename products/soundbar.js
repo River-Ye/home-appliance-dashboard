@@ -2053,8 +2053,8 @@
     "price": {
       "currency": "USD",
       "amount": 1299.99,
-      "converted": 42961,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 43046,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
       "basis": "retailer_current",
       "note": "Marshall 美國 Heston 120，官網兩次顯示 USD 1299.99，可加入購物袋。未含國際運費、進口稅，電壓、插頭、台灣保固及配送地區需另確認。"
     },
@@ -2095,14 +2095,14 @@
       "status": "found",
       "amount": 999.99,
       "currency": "USD",
-      "converted": 33047,
+      "converted": 33112,
       "sourceUrl": "https://www.marshall.com/us/en/product/heston-120",
       "sourceTitle": "Marshall 美國官網｜Heston 120 黑色聲霸（1006887）",
       "evidenceSnippet": "2026-12-13、12-15、12-21 與 12-27（台灣時間），Marshall 美國官網 Heston 120 黑色單機（1006887）由 USD 1,299.99 特價至 USD 999.99，可加入購物袋，預估 2 個工作天送達美國境內。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
       "checkedAt": "2026-12-28",
-      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-28 USD/TWD 匯率換算。"
+      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-29 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2155,8 +2155,8 @@
     "price": {
       "currency": "USD",
       "amount": 699.99,
-      "converted": 23133,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 23178,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
       "basis": "retailer_current",
       "note": "Marshall 美國 Heston 60，官網兩次顯示 USD 699.99，可加入購物袋。未含國際運費、進口稅，電壓、插頭、台灣保固及配送地區需另確認。"
     },
@@ -2198,14 +2198,14 @@
       "status": "found",
       "amount": 499.99,
       "currency": "USD",
-      "converted": 16523,
+      "converted": 16556,
       "sourceUrl": "https://www.marshall.com/us/en/product/heston-60?pid=1008949",
       "sourceTitle": "Marshall 美國官網｜Heston 60 黑色聲霸（1008949）",
       "evidenceSnippet": "2026-12-13、12-15、12-21 與 12-27（台灣時間），Marshall 美國官網 Heston 60 黑色單機（1008949）由 USD 699.99 特價至 USD 499.99，可加入購物袋，預估 2 個工作天送達美國境內。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
       "checkedAt": "2026-12-28",
-      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-28 USD/TWD 匯率換算。"
+      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-29 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2604,14 +2604,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 35940,
+      "converted": 35865,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-28 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-29 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3704,9 +3704,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23100,
+      "converted": 23145,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
     },

@@ -708,8 +708,8 @@
     "price": {
       "currency": "USD",
       "amount": 2199,
-      "converted": 72671,
-      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 72814,
+      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-29 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-26 LG 美國官網未能確認可購庫存。保留先前參考價，未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -752,14 +752,14 @@
       "status": "found",
       "amount": 1999,
       "currency": "USD",
-      "converted": 66062,
+      "converted": 66191,
       "sourceUrl": "https://www.lg.com/us/washers-dryers/lg-sc5gmr80h-styler-steam-closet",
       "sourceTitle": "LG 美國官網｜SC5GMR80H 鏡面 Styler 電子衣櫥",
       "evidenceSnippet": "2026-11-22 至 2026-12-03 間，LG 美國官網有 8 天記錄 SC5GMR80H 黑色星期五單機價格 USD 1,999，主商品可加入購物車。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
       "checkedAt": "2026-12-29",
-      "note": "限美國配送區 90210 的單機公開價，不含跨商品優惠、贈品折價或信用卡回饋。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-28 USD/TWD 匯率換算。"
+      "note": "限美國配送區 90210 的單機公開價，不含跨商品優惠、贈品折價或信用卡回饋。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-29 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -821,8 +821,8 @@
     "price": {
       "currency": "USD",
       "amount": 1999,
-      "converted": 66062,
-      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 66191,
+      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-29 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-26 LG 美國官網未能確認可購庫存。保留先前參考價，未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -934,8 +934,8 @@
     "price": {
       "currency": "USD",
       "amount": 1699,
-      "converted": 56148,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 56258,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 LG S3MFBN 同規格原購買頁公開價 USD 1,699，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1046,8 +1046,8 @@
     "price": {
       "currency": "USD",
       "amount": 1499,
-      "converted": 49538,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 49635,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 LG S3WFBN 同規格原購買頁公開價 USD 1,499，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1158,8 +1158,8 @@
     "price": {
       "currency": "USD",
       "amount": 1499,
-      "converted": 49538,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 49635,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-15 LG 美國僅列其他機種及零售商查詢，頁面上的 S3CW 並非 S3RFBN。 保留先前參考價 USD 1,499，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1271,8 +1271,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2327320,
-      "converted": 57664,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 57570,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,327,320，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1384,8 +1384,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2061500,
-      "converted": 51077,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 50994,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,061,500，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1497,8 +1497,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2061500,
-      "converted": 51077,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 50994,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,061,500，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1610,8 +1610,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1970600,
-      "converted": 48825,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 48746,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,970,600，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1723,8 +1723,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1919030,
-      "converted": 47548,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 47470,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,919,030，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1836,8 +1836,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1694250,
-      "converted": 41978,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 41910,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,694,250，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1949,8 +1949,8 @@
     "price": {
       "currency": "JPY",
       "amount": 328680,
-      "converted": 67083,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-28 匯率換算",
+      "converted": 66944,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
       "note": "2026-12-15 Sofmap 列 328,680 日圓，須調貨，預計約一個半月出貨。 保留先前參考價 JPY 328,680，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
