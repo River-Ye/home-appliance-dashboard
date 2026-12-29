@@ -16,7 +16,8 @@
     "rank": 1,
     "score": 88,
     "budget": "premium",
-    "description": "Sony與Fnatic合作調校的75%霍爾磁軸有線鍵盤，適合重視快速觸發、8000Hz回報與鋁合金結構的玩家。台灣官方有售後，但英文鍵帽、沒有數字區，也沒有無線連線。官方尺寸為約值。",
+    "description": "玩射擊遊戲時想留出甩鼠空間，這把 75% 英文有線鍵盤省去數字區。霍爾磁軸可在 0.1 至 3.4 公釐間設定觸發深度，支援快速觸發與 8K 回報率。",
+    "descriptionSources": ["https://store.sony.com.tw/product/spec/8a818bc398bb03830198e004b17e1d90", "https://store.sony.com.tw/product/KBD-G900/B"],
     "pros": [
       "0.1–3.4mm可調觸發與快速觸發，最高8000Hz回報",
       "CNC鋁合金外殼、Gasket結構及雙色PBT鍵帽",
@@ -140,7 +141,8 @@
       "重量：1100 g",
       "隨附配件：Logi Bolt USB接收器、USB-C線及文件"
     ],
-    "description": "原生注音、98鍵數字區與三裝置切換兼顧中文輸入和辦公表格；Marble線性軸、Gasket與可換軸結構適合想由薄膜鍵盤入門機械手感的使用者。白色背光與充電續航需一併取捨，不把充電接口當成有線資料模式。",
+    "description": "辦公桌不寬又常輸入數字，石墨黑 98 鍵配置保留數字區與注音鍵帽。大理石線性軸搭配墊片緩衝，能在三台裝置間無線切換。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/alto-keys-k98m", "https://store.logitech.tw/products/k98m?variant=43052241354775"],
     "pros": [
       "原生注音PBT鍵帽與98鍵數字區",
       "Bluetooth／Logi Bolt與3裝置切換，提供3個自訂Action Keys",
@@ -242,7 +244,8 @@
       "重量：550 g",
       "隨附配件：含固定USB線鍵盤；其他文件／配件未標示"
     ],
-    "description": "台灣現售中文注音全尺寸薄膜鍵盤，以低成本、有線連接與數字輸入為主要價值。沒有無線、多媒體專鍵或可換機械軸的完整功能；適合文書與備用，不當作多鍵競技操作的首選。",
+    "description": "固定座位每天要打中文、填報表，這把全尺寸注音薄膜鍵盤有獨立數字區和深凹鍵面。1.5 公尺 USB 線插上就能用，省去配對與更換電池的步驟。",
+    "descriptionSources": ["https://store.logitech.tw/products/k120"],
     "pros": [
       "公開售價低、原生中文注音與完整數字鍵區",
       "USB即插即用，無需更換電池或配對接收器",
@@ -340,7 +343,8 @@
       "重量：含電池 380 g",
       "隨附配件：鍵盤、預裝2顆AAA電池、使用者文件；包裝印有快速入門指南"
     ],
-    "description": "2025年藍牙版K250保留數字鍵區，又比傳統全尺寸鍵盤收窄。原生中文注音、2顆AAA電池與簡單配對適合基本辦公；需注意它沒有USB接收器，也不是早年的同名USB無線款。",
+    "description": "小書桌需要數字鍵區又想空出 USB 孔，這把精簡注音薄膜鍵盤能直接用藍牙連線，盒內沒有接收器。撐起腳架後，鍵面可傾斜 7 度。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/k250.920-013497", "https://store.logitech.tw/products/k250"],
     "pros": [
       "台灣原生中文注音，精簡機身仍有數字區",
       "純藍牙不占USB埠，電池與使用者文件隨附",
@@ -438,7 +442,8 @@
       "重量：含電池 415 g",
       "隨附配件：鍵盤、預裝2顆AAA鹼性電池、使用者文件、IID；不含Bolt接收器"
     ],
-    "description": "窄幅剪刀腳與三裝置切換適合在筆電、平板和桌機間工作，台灣石墨灰版有原生中文注音。功能键可在Windows/macOS透過Options+自訂；行動系統仍須留意輸入法與快捷鍵差異。",
+    "description": "通勤帶著平板寫筆記，這把石墨灰注音鍵盤省去獨立數字區，圓形鍵帽下採剪刀腳結構。最多可配對三台藍牙裝置，換到筆電也能接著打字。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/pebble-keys-2.920-011745", "https://store.logitech.tw/products/k380s"],
     "pros": [
       "279mm窄幅適合小桌面與攜帶，原生中文注音",
       "三裝置Easy-Switch，電池隨附且官方標示最長36個月",
@@ -537,7 +542,8 @@
       "重量：含電池 558 g",
       "隨附配件：鍵盤、預裝2顆AAA電池、Unifying USB接收器"
     ],
-    "description": "保留數字區而縮小橫向占用，搭配手機槽與兩裝置切換，適合桌機及手機的文書輸入。台灣212是兩裝置、24個月版本，不混入海外ChromeOS Edition的三裝置與36個月規格。",
+    "description": "在電腦寫文件時，可把手機放在鍵盤上方的凹槽，切換過去回訊息。石墨灰中文剪刀腳鍵盤保留數字區，支援藍牙和 Unifying 接收器。",
+    "descriptionSources": ["https://store.logitech.tw/products/k580"],
     "pros": [
       "有獨立數字區，373.5mm寬比傳統全尺寸配置更緊湊",
       "Unifying接收器隨附，也能藍牙連手機或平板",
@@ -635,7 +641,8 @@
       "重量：含電池 530 g",
       "隨附配件：鍵盤、預裝2顆AAA電池、使用者文件、貼紙；不含Bolt接收器"
     ],
-    "description": "中文注音與低平剪刀腳適合日常文書，右側四顆彩色動作鍵可在Windows/macOS透過Options+設定。它是2024年推出的POP ICON KEYS，不是較早的圓帽機械POP KEYS。",
+    "description": "常在三台裝置間切換打字，潮玩黑注音鍵盤可透過藍牙換機。剪刀腳配列省去數字區，保留完整方向鍵，右側還有四顆可設定的快捷鍵。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/pop-icon-keys", "https://store.logitech.tw/products/popiconkeys?variant=41804618334231"],
     "pros": [
       "原生中文注音，三裝置切換與完整方向鍵",
       "四顆Action Keys可為常用工作流程配置快捷操作",
@@ -734,7 +741,8 @@
       "重量：不含護腕墊 719.5 g；含護腕墊 933 g",
       "隨附配件：磁吸式硬質人造皮革護腕墊、USB-A對USB-C線"
     ],
-    "description": "提供中文配列、可調觸發及Rapid Trigger的TKL類比光軸成品。1000Hz版在台灣現售價已明顯低於原建議價格；保留常用功能鍵與護腕墊，但沒有數字區和無線連線，不以光軸規格保證所有遊戲都更快。",
+    "description": "遊戲裡想用輕按與深按執行不同動作，可設定第二代類比光軸的雙階觸發。黑色中文 TKL 有線款配備旋鈕與媒體鍵，回報率為 1000 Hz。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCBF02-A900GQNOQ", "https://mysupport.razer.com/app/answers/detail/a_id/13672"],
     "pros": [
       "第二代類比光軸可調0.1–4.0mm觸發並支援快速觸發",
       "中文TKL搭配PBT鍵帽、旋鈕及磁吸護腕墊",
@@ -833,7 +841,8 @@
       "重量：完全組裝版 1110 ± 10 g",
       "隨附配件：USB-A與USB-C接收器、Type-C線及A對C轉接器、Mac／Windows替換鍵帽"
     ],
-    "description": "兼顧數字輸入與1000Hz無線遊戲的全尺寸機械成品，選定台灣原生注音木星紅軸。ABS機身、PC定位板與Gasket結構利於手感客製；重量約1.11公斤，並非便攜矮軸。官網只提供不含鍵帽的機殼前後高度。",
+    "description": "整理試算表時可用獨立數字區輸入金額，再用旋鈕調音量。這把復古注音全尺寸鍵盤採木星紅軸，支援三模連線和熱插拔，可用 QMK／VIA 改鍵。",
+    "descriptionSources": ["https://www.keychron.com.tw/products/keychron-v6-max-qmk-via-wireless-custom-mechanical-keyboard?variant=46398770544899"],
     "pros": [
       "原生注音全尺寸含數字鍵區，工作與遊戲均有實用性",
       "2.4GHz／有線1000Hz，另有三裝置藍牙",
@@ -932,7 +941,8 @@
       "重量：含線 943 g",
       "隨附配件：1.8m USB-C對USB-A編織線、拔鍵／拔軸器、快速入門指南"
     ],
-    "description": "以8000Hz有線回報率、PBT鍵帽與可熱插拔結構切入中階電競。選定可由台灣通路網址還原的英文紅軸版本，並保留原廠明示含線943g的重量邊界；不將同系列中文或無線版資料混用。",
+    "description": "偏好線性手感又想日後換軸，這把美式英文 75% 有線鍵盤預裝 HyperX 紅軸，支援熱插拔。保留功能列與音量旋鈕，回報率最高 8000 Hz。",
+    "descriptionSources": ["https://hyperx.com/products/hyperx-alloy-rise-75-mechanical-gaming-keyboard", "https://www.qek888.com/products/hpx018"],
     "pros": [
       "8000Hz有線、Gasket與预潤紅軸，保留方向鍵及旋鈕",
       "機械軸熱插拔，PBT鍵帽，10組內建設定檔",
@@ -1031,7 +1041,8 @@
       "重量：查不到",
       "隨附配件：已確認鍵盤成品含銀軸與中文鍵帽；此SKU隨附線材與拔鍵器清單未明示"
     ],
-    "description": "台灣品牌的75%熱插拔機械成品，選定可直達的Cherry銀軸中文SKU，提供QMK/VIA與Gasket結構。此通路的保固與部分規格揭露不足，原廠手冊和其他通路尺寸重量也有差異，保留未知值而不跨版本猜測。",
+    "description": "桌面想留給滑鼠更多空間，又常用方向鍵和功能列，經典黑中文 75% 鍵盤預裝 Cherry 銀軸。以可拆式 USB-C 線連接，支援機械軸熱插拔。",
+    "descriptionSources": ["https://www.tw.coupang.com/products/Ducky-ProjectD-Tinker-75%25-%E7%B6%93%E5%85%B8%E9%BB%91-%E5%AE%A2%E8%A3%BD%E5%8C%96%E6%A9%9F%E6%A2%B0%E5%BC%8F%E9%8D%B5%E7%9B%A4-RGB-%E7%86%B1%E6%8F%92%E6%8B%94-Cherry-%E9%8A%80%E8%BB%B8-%E4%B8%AD%E6%96%87-502360094769153", "https://cdn.shopify.com/s/files/1/0728/4382/1295/files/ProjectD_Tinker_75_usermanual_20231031.pdf?v=1761534964"],
     "pros": [
       "台灣品牌、75%配列兼顧桌面空間與功能列",
       "Cherry銀軸、RGB與機械軸熱插拔",
@@ -1129,7 +1140,8 @@
       "重量：974 g",
       "隨附配件：可拆USB-C對USB-A編織線、拔鍵器、延長轉接器、磁吸腕托、產品指南"
     ],
-    "description": "以可調磁軸觸發和TKL桌面空間為核心的有線高階款，加入OLED及可自動切換的QuickSet設定。收錄台灣通路可還原的黑色英文64740，不混白色、全尺寸或無線版。",
+    "description": "切換遊戲時想快速查看設定，可用這把黑色美式英文 TKL 鍵盤上的 OLED 螢幕。OmniPoint 3.0 磁軸可調觸發深度，採可拆式 USB 有線連接。",
+    "descriptionSources": ["https://steelseries.com/gaming-keyboards/apex-pro-gen-3?color=black&connectivityType=wired&keyboardLanguage=english&keyboardSize=tkl", "https://www.pcparty.com.tw/products/steelseries-apex-pro-tkl-gen-3-gaming-keyboard"],
     "pros": [
       "可調0.1–4.0mm磁軸與Rapid Trigger，適合重視急停的玩家",
       "PBT鍵帽、內部減震及三段腳架，附磁吸腕托",
@@ -1227,7 +1239,8 @@
       "重量：含腕托 2200 g",
       "隨附配件：腕托、2組磁吸腳、Polling Rate Booster、Omni接收器及延長器、2mUSB線、拔鍵／拔軸器、替換Ctrl鍵帽與2顆NX軸、清潔布／固定墊與文件"
     ],
-    "description": "把客製化手感、金屬機身和彩色觸控螢幕集中在一把75%成品，兼有三模與隨附8K轉接器。收录台灣中文NX雪軸；官方尺寸只列無軸序三數，保留查不到，重量則明示含腕托。",
+    "description": "想在鍵盤上直接操作彩色觸控螢幕和三向旋鈕，可選這把 75% 三模鍵盤。中文 PBT 鍵帽下配預潤 NX 雪軸，保留方向鍵與功能列。",
+    "descriptionSources": ["https://rog.asus.com/keyboards/keyboards/pbt-keycaps/rog-azoth-extreme/spec/", "https://24h.pchome.com.tw/prod/DCAHH2-A900HOOKK"],
     "pros": [
       "鋁合金、碳纖維板、三層減震及可調Gasket，適合重視打字手感",
       "三模連線、附8K回報轉接器與大型矽膠腕托",
@@ -1335,7 +1348,8 @@
       "重量：425 g",
       "隨附配件：本批已核來源未完整列明包裝清單，下單前確認線材及接收器"
     ],
-    "description": "低預算的中文薄型三模成品，提供77鍵緊湊配置與無線長續航。官方只列未註明方向的296×130mm，故不猜長寬；另明示前高5.2／後高14.5mm。B1 Pro家族已存在快速複鍵漏字與改鍵異常回報，官方又分多種硬體韌體目標，不能把現售SKU視為已保證修復。",
+    "description": "在家插線、出門用藍牙，這把深空灰 75% 薄型鍵盤也能接 2.4 GHz 接收器。77 鍵剪刀腳配列有中文注音，鍵帽沒有背光。",
+    "descriptionSources": ["https://www.keychron.com.tw/products/keychron-b1-pro-ultra-slim-wireless-keyboard?variant=45786093617411"],
     "pros": [
       "原生注音與75%布局，適合不需要數字區的文書桌面",
       "有線／2.4GHz1000Hz，亦可使用藍牙",
@@ -1433,7 +1447,8 @@
       "重量：查不到",
       "隨附配件：可拆式塑料護腕；固定PVC USB連接線"
     ],
-    "description": "1215元提供中文全尺寸、單區RGB與可拆护腕，但V3 X是靜音薄膜，不能與Ornata V3混合軸混稱。跨兩個原始網站已確認7位同款使用者的特定複鍵衝突，與官方不支援key rollover的規格一致，對高強度遊戲的限制比1000Hz數字更重要。",
+    "description": "晚上玩遊戲也想壓低敲鍵聲，這把黑色注音鍵盤以薄型鍵帽搭配靜音薄膜按鍵。全尺寸保留右側數字區，固定 USB 線接上電腦就能用。",
+    "descriptionSources": ["https://mysupport.razer.com/app/answers/detail/a_id/6071/~/razer-ornata-v3-x-%7C-rz03-0447x-support-%26-faqs", "https://www.3ctown.com.tw/product_show.php?product_code=0000000090637"],
     "pros": [
       "完整中文數字區與可拆護腕，固定桌面使用不需充電",
       "1000Hz USB有線與單區Chroma RGB",
@@ -1571,7 +1586,8 @@
       "重量：含兩顆電池 700.23 g（不含接收器）",
       "隨附配件：Logi Bolt USB接收器；整合手托非另加購，電池包裝內容下單確認"
     ],
-    "description": "重視長時間文書與獨立數字區的全尺寸薄膜款，原生注音、整合手托、Bolt接收器及長電池續航是主要價值。只記憶單一連線，不適合頻繁在多台電腦間切換；防潑濺也不等於可浸水清洗。",
+    "description": "長時間輸入資料時可把手掌放在一體式掌托上，搭配有緩衝感的薄膜按鍵。石墨灰全尺寸注音款含獨立數字區，可用藍牙或 Bolt 接收器連線。",
+    "descriptionSources": ["https://store.logitech.tw/products/k650"],
     "pros": [
       "原生注音、數字區及整合柔軟手托，便於固定桌面文書",
       "隨附Bolt接收器，亦可直接藍牙連線",
@@ -1670,7 +1686,8 @@
       "重量：810 g",
       "隨附配件：Logi Bolt USB接收器、USB充電線；手托非此單品隨附"
     ],
-    "description": "以原生注音、全尺寸數字區、剪刀腳手感與感應背光為重點的辦公型鍵盤，可在三台設備間切換。USB-C主要用於充電，不把線材當作有線鍵盤輸入保證；使用Mac或Windows的Options+才有完整自訂工作流。",
+    "description": "晚上整理帳目時，智慧背光方便找注音符號和數字鍵。石墨灰全尺寸鍵盤採剪刀腳結構，能用藍牙或隨附的 Bolt 接收器連線。",
+    "descriptionSources": ["https://store.logitech.tw/products/keys-s"],
     "pros": [
       "完整數字區、原生注音及智能背光，適合固定桌面文書",
       "隨附Bolt接收器與三機Easy-Switch，避免另購接收器成本",
@@ -1770,7 +1787,8 @@
       "重量：1058 g",
       "隨附配件：拔鍵器、額外鍵帽組；三段脚架角度 0°／3°／7°"
     ],
-    "description": "保留數字區的中文紅軸成品，以每鍵 RGB、側燈條和三組設定服務遊戲與日常輸入。官方尺寸寫442×138×43 mm且未標軸序，通路有422數字，不能猜哪一個正確；淨重採官方產品1058 g，不採包裝1840 g。",
+    "description": "工作要頻繁輸入數字，遊戲時又偏好直上直下的手感，可選 Kailh 線性紅軸。黑灰紅配色的中文 104 鍵全尺寸鍵盤保留數字區，使用 USB 有線連接。",
+    "descriptionSources": ["https://tw.msi.com/Gaming-Gear/VIGOR-GK41-DUSK/Specification", "https://24h.pchome.com.tw/prod/DSBC1T-A900GRO89"],
     "pros": [
       "中文 104 鍵與數字區便於文書和遊戲共用",
       "Kailh 線性紅軸，附額外鍵帽可調配色",
@@ -1875,7 +1893,8 @@
       "重量：934 g",
       "隨附配件：鍵盤、安全說明及保固卡；所選 CH-910971E-TW 明示不含掌托"
     ],
-    "description": "全尺寸中文 MLX Red 成品，採鋁合金上蓋與雙層 EVA 泡棉，適合兼顧數字輸入與遊戲。官方台灣 SKU 的技術欄與包裝欄確認不含掌托，不套用頁面通用配圖的附掌托敘述。官方另有重複輸入排查／韌體更新指南，不能把查無達門檻集中負評解讀成完全沒有連擊案例。",
+    "description": "聽音樂打字時，手指轉動多功能旋鈕就能調音量。黑色繁中 104 鍵有線款使用出廠預潤的 MLX 線性紅軸，配雙層消音海綿緩和敲擊聲。",
+    "descriptionSources": ["https://www.corsair.com/tw/tw/p/gaming-keyboards/ch-910971e-tw/k70-core-rgb-mechanical-gaming-keyboard-black-tw-ch-910971e-tw", "https://24h.pchome.com.tw/prod/DCAHIR-A900GQBDJ"],
     "pros": [
       "完整中文 104 鍵含數字區，旋鈕可調音量／縮放／捲動",
       "預潤 MLX Red 與雙層消音泡棉，兼顧輸入與遊戲",
@@ -1976,7 +1995,8 @@
       "重量：724 g",
       "隨附配件：USB-C 對 C 線、2.4 GHz 接收器、高／低旋鈕模組、螺絲起子、拔鍵／拔軸器、8 顆額外鍵帽；NuFolio 另購"
     ],
-    "description": "以英文84鍵、矮茶軸和可換旋鈕兼顧多裝置辦公與適量遊戲。台灣單品頁固定白色茶軸，不與紅軸或靜音黛粉軸共用價格。官方尺寸318.9×128.9×13.2 mm未標完整軸序，通路360×180×40 mm亦未分清本體／包裝，因此不填猜測尺寸。",
+    "description": "喜歡薄鍵盤又想感受按下時的段落感，白色英文 75% 款採 Brown Nano 矮茶軸。84 鍵保留方向鍵和功能列，能用藍牙、2.4 GHz 或 USB-C 連線。",
+    "descriptionSources": ["https://nuphy.com.tw/products/nuphy-air75-v3-wireless-low-profile-mechanical-keyboard"],
     "pros": [
       "英文 ANSI 75% 保留功能列，節省滑鼠側空間",
       "有線與 2.4 GHz 1000 Hz，可連多種系統",
@@ -2076,7 +2096,8 @@
       "重量：790 g",
       "隨附配件：已裝鍵帽／軸體鍵盤、2m USB-C線、USB-A轉接頭、拔鍵／拔軸器、L60 v2／L45 v2備用軸與矽膠腳墊；PCR版不含鋅殼版攜行包"
     ],
-    "description": "以低延遲與可調觸發為主的80%完整磁軸鍵盤，選定黑色PCR ABS殼、ANSI US英文PBT與Lekker L60 v2預裝成品，不是裸模組。價格是官方向台灣地區直接顯示的新台幣海外報價，未含國際運費、進口稅，且不代表台灣代理保固。官方只列346×142mm及前緣高度，未給完整有軸序機身三軸，因此不推定尺寸。",
+    "description": "遊戲裡頻繁急停變向，可用 Wootility 微調觸發點並開啟快速觸發。美式英文 80% 有線款預裝 Lekker L60 v2 磁軸與黑色 PBT 鍵帽。",
+    "descriptionSources": ["https://wooting.io/wooting-80he", "https://wooting.io/configurator/wooting-80he?keycaps=none"],
     "pros": [
       "8000 Hz回報／掃描、可調觸發與Rapid Trigger，設定範圍偏競技用途",
       "保留F列與方向鍵，英文PBT與軸體均已預裝",
@@ -2182,7 +2203,8 @@
       "重量：含電池 750 g",
       "隨附配件：Logi Bolt USB接收器、使用者文件；電池依台灣新品包裝確認"
     ],
-    "description": "原生注音與數字區結合較緊湊的波浪配列，適合想嘗試人體工學、又希望保留熟悉鍵位的辦公桌面。三機切換及隨附Bolt接收器有利筆電與桌機共用，但腕托、曲面及鍵距的舒適度仍需親手試用。",
+    "description": "輸入長篇中文又要核對報表，這把石墨灰注音鍵盤以波浪鍵面搭配掌托，仍保留數字區。可在三台裝置之間切換，支援 Windows 和 Mac。",
+    "descriptionSources": ["https://support.logi.com/hc/en-001/articles/17176652037783-Specification-Wave-Keys", "https://store.logitech.tw/collections/%E7%84%A1%E7%B7%9A%E9%8D%B5%E7%9B%A4/products/wavekeys"],
     "pros": [
       "原生注音、數字區與三台Easy-Switch兼顧文書需求",
       "隨附Bolt接收器，也能直接連藍牙裝置",
@@ -2281,7 +2303,8 @@
       "重量：506.4 g",
       "隨附配件：USB-A轉USB-C充電線、使用者文件；不含Logi Bolt接收器"
     ],
-    "description": "中文剪刀腳與近接、環境光智慧背光，適合喜歡筆電式手感又希望縮短滑鼠伸手距離的人。可切換三台裝置，但沒有數字區，USB-C只充電，桌機首次使用前要確認藍牙或另備Bolt。",
+    "description": "小桌面想把滑鼠拉近鍵盤，可用這把省去數字區的石墨灰注音鍵盤。六排 79 鍵採剪刀腳，藍牙能切換三台裝置，Bolt 接收器需另購。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/mx-keys-mini.920-010508", "https://store.logitech.tw/products/keysmini"],
     "pros": [
       "原生注音、低筒剪刀腳與感應式背光",
       "精簡79鍵可增加滑鼠活動空間",
@@ -2380,7 +2403,8 @@
       "重量：525 g",
       "隨附配件：官方明示Mac／Windows替換鍵帽及額外Esc、Enter；其餘配件以此SKU出貨清單確認"
     ],
-    "description": "75%矮紅軸保留功能列，以注音鍵帽、三模與可自定義配置兼顧文書和遊戲。所選復古白光版官方選單明示熱插拔，但舊正文及部分通路描述不一致，應按SKU與實際盒標確認。",
+    "description": "偏愛低鍵身的線性手感，復古注音 75% 款配 Gateron 矮紅軸，可熱插拔相容矮軸。三模連線方便換機，白色背光從鍵帽間透出，鍵帽本身不透光。",
+    "descriptionSources": ["https://www.keychron.com.tw/products/keychron-k3-max-qmk-via-wireless-custom-mechanical-keyboard?variant=46960807969027"],
     "pros": [
       "原生注音PBT與低矮線性機械手感",
       "有線及2.4GHz均1000Hz，另可藍牙三機切換",
@@ -2479,7 +2503,8 @@
       "重量：含線 1008 g",
       "隨附配件：鍵盤、快速使用指南、保固手冊"
     ],
-    "description": "以96%布局保留數字區的有線光學青軸款，1000Hz與NKRO適合日常遊戲，也可兼做需要數字輸入的桌面工作。青軸聲音與縮短的0鍵是主要取捨；本次只收中文黑色完整成品，不混紅軸或初音聯名版。",
+    "description": "想聽到明顯的按鍵聲又需要數字區，黑色注音版採有聲段落光學青軸。96% 有線鍵盤把 97 鍵排得更緊密，常按數字 0 的人需適應較短的鍵帽。",
+    "descriptionSources": ["https://www.asus.com/tw/accessories/keyboards/tuf-gaming/tuf-gaming-k3-gen-ii/techspec/", "https://24h.pchome.com.tw/prod/DCBE2G-A900HGRK6"],
     "pros": [
       "1000Hz、NKRO與逐鍵RGB，功能定位清楚",
       "96%仍有數字區，較全尺寸節省橫向空間",
@@ -2584,7 +2609,8 @@
       "重量：828 g",
       "隨附配件：Logi Bolt接收器、USB-A轉USB-C充電線、使用者文件；掌托未列隨附"
     ],
-    "description": "用低筒靜音觸感軸保留段落感，再加上全尺寸數字區、近接感應與環境光背光控制，偏向大量文書與多裝置工作。它不是MX Mechanical Mini，USB-C充電也不等於USB有線資料連接。",
+    "description": "在共用辦公室想保留機械軸段落感又減少敲鍵聲，可選低筒靜音觸感茶軸。石墨灰全尺寸注音鍵盤有獨立數字區，能透過藍牙或 Bolt 連線。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/mx-mechanical.920-010763", "https://store.logitech.tw/products/mechanical"],
     "pros": [
       "全尺寸數字區與原生注音",
       "三裝置切換、隨附Logi Bolt",
@@ -2682,7 +2708,8 @@
       "重量：1040 g",
       "隨附配件：USB-A轉USB-C 1.8 m線、使用者文件；不含掌托"
     ],
-    "description": "把低筒觸感軸與全尺寸數字區留在桌面，採有線連接而不增加充電需求。中文PBT鍵帽、金屬上蓋及獨立快捷鍵適合遊戲和大量快捷操作，但左側G列需要適應。",
+    "description": "遊戲時用左側 G 鍵執行常用指令，右手轉動獨立滾輪調整音量。黑色全尺寸有線款採低筒觸感軸和繁中注音 PBT 鍵帽，保留數字區。",
+    "descriptionSources": ["https://support.logi.com/hc/en-ph/articles/25605873768343-Specification-G915-X", "https://store.logitech.tw/products/g915x-wired?variant=41731531178007"],
     "pros": [
       "原生注音與PBT二色鍵帽",
       "低筒觸感、1ms有線回報",
@@ -2780,7 +2807,8 @@
       "重量：1010 g",
       "隨附配件：USB-A轉USB-C線（約1.8 m）、文件；促銷贈腕托限送完，非固定標準配件"
     ],
-    "description": "以可調磁軸觸發和Rapid Trigger為核心，保留中文鍵帽與容易操作的媒體滾輪。TKL騰出滑鼠空間，適合想以官方軟體調整遊戲輸入的人；它是有線完整成品，不是PRO X60或無線PRO X TKL。",
+    "description": "想在同一顆按鍵上安排不同深度的遊戲動作，可調整磁性類比軸並啟用快速觸發。桃紅色繁中注音 TKL 鍵盤採 USB 有線連接，另有媒體滾輪。",
+    "descriptionSources": ["https://support.logi.com/hc/en-ca/articles/23628794895383-Specification-PRO-X-TKL-RAPID", "https://store.logitech.tw/products/proxtklrapid?country=TW&currency=TWD&variant=41831729889303"],
     "pros": [
       "原生注音的磁性類比軸完整成品",
       "可調觸發與Rapid Trigger、1ms回報",
@@ -2878,7 +2906,8 @@
       "重量：880 g",
       "隨附配件：1.8 m USB-A to USB-C 充電／資料線、USB 無線接收器、USB 延長線、文件"
     ],
-    "description": "將薄型茶軸與三模連線整合在 TKL 成品中，適合需要中文鍵帽並在遊戲與辦公之間共用的桌面。22 mm 高度與短觸發點是外形／鍵感特色，不代表磁軸或 Rapid Trigger；本筆只收黑色繁中 920-012578，不混用有線 G515 與 G515 RAPID。上市日期指台灣指定通路首賣。",
+    "description": "偏好輕薄鍵身和清楚段落感，這把黑色注音 TKL 鍵盤採 GL 薄型茶軸。保留功能列與方向鍵，可在 LIGHTSPEED 無線、藍牙及 USB 有線間選擇。",
+    "descriptionSources": ["https://www.logitechg.com/zh-tw/shop/p/g515-tkl-wireless-keyboard.920-012578", "https://store.logitech.tw/products/g515-lightspeed-tkl"],
     "pros": [
       "中文注音與雙色 PBT 鍵帽，薄型 TKL 留出滑鼠空間",
       "LIGHTSPEED、藍牙及 USB 有線可依設備切換",
@@ -2978,7 +3007,8 @@
       "重量：965 g（約）",
       "隨附配件：已核USB-A轉USB-C線與額外Mac／Windows鍵帽；其餘包裝清單圖片未逐件確認，購前洽台灣官方"
     ],
-    "description": "鋁合金與木飾邊的75%完整磁軸鍵盤，提供三模連接、可調觸發與Rapid Trigger。此筆是KBKCK2HF1黑木特仕英文Nebula，不是標準版、ISO版或全木TMR；原鍵帽不透光且沒有注音。",
+    "description": "日常打字和遊戲想用不同觸發深度，黑木特仕版可在 0.2 至 3.8 公釐間調整星雲磁軸。75% 英文鍵盤支援三模連線，鍵帽沒有注音印字。",
+    "descriptionSources": ["https://www.keychron.com.tw/products/keychron-k2-he-wireless-magnetic-switch-keyboard?variant=46813890674947"],
     "pros": [
       "三模連線、USB與2.4GHz均1000Hz",
       "可調觸發與Rapid Trigger／DKS",
@@ -3077,7 +3107,8 @@
       "重量：查不到",
       "隨附配件：矽膠掌托、USB-A轉USB-C資料線、4顆備用鍵帽、軸體／鍵帽拔除器及文件"
     ],
-    "description": "PRO X TKL RAPID後的新一代PRO磁軸TKL，增加OLED、8K掃描／輪詢與KS-20 POM軸。台灣販售黑色SKU為美國英文鍵帽，與既有中文舊款分列。",
+    "description": "想在鍵盤上查看設定並用滾輪操作，黑色美式英文 TKL 款配有 OLED 螢幕。預潤 KS-20 線性磁軸可更換，USB 有線回報率最高 8000 Hz。",
+    "descriptionSources": ["https://www.logitechg.com/zh-tw/shop/p/pro-x2-rapid", "https://store.logitech.tw/products/pro-x2-rapid?variant=45519401353239"],
     "pros": [
       "KS-20細部觸發與快速重置調整",
       "OLED可直接調整主要設定",
@@ -3176,7 +3207,8 @@
       "重量：約 981 g",
       "隨附配件：磁吸硬質人造皮革腕墊、USB-A轉USB-C線、產品資訊指南；官方約981g未拆分腕托／線材範圍，不推定含或不含"
     ],
-    "description": "既有Huntsman V3 Pro TKL的8K後繼支線，加入潤滑及吸音改良、提高輪詢率並保留可調類比光軸。台灣官店為美式英文版；保留舊中文1000Hz款供語言與價格比較。",
+    "description": "想把滑鼠靠近右手又保留媒體控制，黑色美式英文 TKL 鍵盤有數位旋鈕和兩顆專用控制鍵。第二代類比光軸搭配 USB 有線 8000 Hz 回報率。",
+    "descriptionSources": ["https://mysupport.razer.com/app/answers/detail/a_id/19797", "https://www.razer.com/tw-zh/gaming-keyboards/razer-huntsman-v3-pro-tenkeyless-8khz/RZ03-05520100-R3M1"],
     "pros": [
       "真8K有線與0.1–4mm可調類比觸發",
       "雙射PBT、鋁上蓋及磁吸腕墊",
@@ -3282,7 +3314,8 @@
       "隨附配件：防塵蓋、鍵帽／軸體拔除器、3顆備用Tikken Medium、2m C-C線與C-A轉接、6度／10度矽膠腳、備用螺絲及額外鍵帽；原裝2.8度腳，腕墊另購",
       "機身數據補充：官方列346.34×142.8×35mm但未標明軸序，不自行分配長寬高；另明示前緣不含鍵帽高28.6mm；ABS Dark半透明深色上殼／不透明黑下殼、FR4板及Gasket結構"
     ],
-    "description": "80HE的明確更新版，改用Tikken Medium、FR4板及內部走線與吸音調整，8K與主要軟體功能延續。選定可直接使用的ANSI ABS Dark完整成品，保留老80HE，原廠也說既有使用者不一定需要換機。",
+    "description": "喜歡傳統長空白鍵的玩家，可選無旋鈕的深色美式英文 80% 成品。預裝 Lekker Tikken Medium 線性磁軸及透光 PBT 鍵帽，有線支援 8K 回報率。",
+    "descriptionSources": ["https://wooting.io/wooting-80he-plus", "https://wooting.io/configurator/wooting-80he-plus?path=prebuilt&model=53821627760923&knob=none"],
     "pros": [
       "新Tikken Medium、FR4與內部吸音調整",
       "網頁設定、4組板載與同步8K掃描",
@@ -3381,7 +3414,8 @@
       "重量：完全組裝成品 1130 ± 10 g",
       "隨附配件：Type-C線、Type-A對Type-C轉接器、接收器延長座、USB-A 2.4GHz接收器、拔鍵／拔軸器、螺絲起子、六角扳手及Mac／Windows鍵帽；未列USB市電變壓器"
     ],
-    "description": "V6 Max同全尺寸家族的新一代選擇，保留數字區、旋鈕與注音鍵帽，改採ZMK並支援有線/2.4GHz最高8K回報與較長官方續航。KBKCV6UD1是黑色SilkPOM紅軸完整成品；不是V6UltraHybrid磁機混合預購款，原有V6Max仍保留供比較。",
+    "description": "平日用數字區輸入報表，遊戲時可把有線或 2.4 GHz 回報率調到 8000 Hz。黑色全尺寸注音鍵盤配旋鈕和 Silk POM 紅軸，也能連藍牙。",
+    "descriptionSources": ["https://www.keychron.com.tw/products/keychron-v6-ultra-8k-wireless-custom-mechanical-keyboard?variant=47941623480579"],
     "pros": [
       "原生注音、全尺寸數字區與旋鈕，兼顧文書與遊戲",
       "有線/2.4GHz最高8K、另支援三裝置藍牙與4000mAh電池",
@@ -3483,7 +3517,8 @@
       "重量：1724 ± 10 g",
       "隨附配件：USB-C線、USB-A對USB-C轉接器、接收器延長座、USB-A2.4GHz接收器、拔鍵／拔軸器、螺絲起子與Mac／Windows鍵帽；未列USB市電變壓器"
     ],
-    "description": "保留傳統列位與75%功能鍵區，將左右兩半改以無線同步，適合想自由拉開雙手及在中間放繪圖板的桌面。相較舊Q11的有線QMK／1K，Q11Ultra改採ZMK三模／最高8K；收錄台灣英文SilkPOM紅軸完整成品，並保留既有鍵盤供比較。",
+    "description": "打字時想自行安排雙手間距，可把黑色英文 75% 鍵盤左右分開擺放。兩邊都有旋鈕，另有五顆巨集鍵，採 Silk POM 紅軸並支援三模連線。",
+    "descriptionSources": ["https://www.keychron.com.tw/products/keychron-q11-ultra-8k-wireless-custom-mechanical-keyboard?variant=49296165470467"],
     "pros": [
       "左右兩半無橋接線，能依肩寬調整並讓出桌面中央空間",
       "全金屬、KSA雙色PBT、MX熱插拔與雙旋鈕，含完整接收配件",
@@ -3585,7 +3620,8 @@
       "重量：566 ± 10 g",
       "隨附配件：USB-C線、USB-A對USB-C轉接器、接收器延長座、USB-A2.4GHz接收器、拔鍵／拔軸器、Mac／Windows替換鍵帽、手冊與快速指南；未列市電變壓器"
     ],
-    "description": "K3 Ultra 採 ZMK 韌體，支援最高 8K 回報率，關燈續航最長 550 小時。台灣黑色注音版適合想在 75% 矮軸鍵盤上兼顧辦公與遊戲的人。",
+    "description": "共用空間偏好輕聲打字，黑色注音 75% 三模鍵盤採 Milk POM 靜音矮紅軸。84 鍵保留功能列，有線或 2.4 GHz 連線可設定至 8000 Hz。",
+    "descriptionSources": ["https://www.keychron.com.tw/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard?variant=48471088234755"],
     "pros": [
       "台灣官方注音靜音紅完整成品與一年有限保固",
       "有線及2.4GHz最高8K，藍牙可切三裝置",
@@ -3686,7 +3722,8 @@
     "重量：本體 1125 g（不含線材）",
     "隨附配件：可拆卸軟墊手托、Omni接收器、二合一拔鍵／拔軸器、USB延長器、星形扳手、USB線、貼紙及手冊；活動加贈品與基本盒裝分開確認"
   ],
-  "description": "96%含數字鍵區的三模機械鍵盤，X版加入PBT熱昇華鍵帽及可拆卸軟墊手托，適合兼顧數字輸入與遊戲。此筆只收台灣中文ROG NX雪軸V2完整SKU；不將顏色、語言或贈品另計一款。 原廠圖片為系列示意，鍵帽語言以台灣中文料號90MP055F-BKTA30實品為準。",
+  "description": "桌面不寬又要用數字區和旋鈕，白色中文 96% 三模鍵盤採 NX 雪軸 V2。線性軸搭配多層矽膠緩和敲擊聲，PBT 主題鍵帽採不透光設計。",
+  "descriptionSources": ["https://rog.asus.com/tw/keyboards/keyboards/aura-rgb/rog-strix-morph-96-x-wireless/spec/", "https://www.eclife.com.tw/keyboard/moreinfo_214830.htm"],
   "pros": [
     "96%保留數字鍵，三模與macOS快捷鍵兼顧工作及遊戲",
     "PBT熱昇華鍵帽、附手托，提供與非X版不同的實際配備",
@@ -3787,7 +3824,8 @@
       "重量：查不到",
       "隨附配件：官網列可拆式 Type-C 線，繁中版其餘盒內配件未標示"
     ],
-    "description": "Huntsman V3 系列增加霍爾磁軸版本，可把日常打字和競技遊戲的觸發深度分開設定。繁中 TKL 配列能保留方向鍵，右側也能留空間給滑鼠。",
+    "description": "遊戲急停和一般打字可分開設定霍爾磁軸的觸發深度。繁中 TKL 有線鍵盤保留方向鍵，支援快速觸發與最高 8000 Hz 回報率，軸體不支援熱插拔。",
+    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-keyboards/razer-huntsman-v3-he-magnetic-8khz/RZ03-05920800-R3T1"],
     "pros": [
       "輸入深度能依需求調整，可在鍵盤上切換設定檔",
       "繁中雙射 PBT 鍵帽，台灣官方商店直售"

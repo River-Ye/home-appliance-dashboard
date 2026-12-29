@@ -31,7 +31,8 @@
       "110 V／60 Hz，1,180 W",
       "須接進排水，含標準安裝"
     ],
-    "description": "這款六人份桌上型洗碗機適合小家庭。關門時深度 34.4 cm，開門後需要 57.9 cm，量檯面時也要留出前方走道和水管空間。",
+    "description": "不想拆掉流理台下的收納櫃，可把六人份洗碗機放在水槽旁。機身深 34.4 公分，打開門需要 57.9 公分，還要接好進排水管。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/kitchen/dishwasher/np-k1ywhr2tw.html", "https://www.unbox.tw/product/%E3%80%90panasonic-%E5%9C%8B%E9%9A%9B%E3%80%91%E8%87%AA%E5%8B%95%E6%B4%97%E7%A2%97%E6%A9%9F-np-k1ywhr2tw"],
     "pros": [
       "桌上型可保留櫥櫃空間",
       "深度 34.4 cm，適合較淺的流理台",
@@ -139,7 +140,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "料理區旁只剩一小段檯面，這款洗烘一體機寬 42.8 公分，深 42.5 公分。餐後碗盤洗完接著烘乾，省下另外擺烘碗機的位置。",
+    "descriptionSources": ["https://www.costco.com.tw/medias/sys_master/images/h96/hdb/296813845119006.pdf", "https://24h.pchome.com.tw/prod/DMBR01-A900GS1HB"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -254,7 +256,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "吃完早餐趕著出門，可以用手機 App 預約清洗、查看進度。這台四人份桌上型洗碗機也能獨立烘乾，手洗過的餐具同樣用得上。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBR24-1900I024G"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -359,7 +362,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "租屋處不方便改水龍頭，可用隨附的摺疊水箱供水，再將排水管引至水槽。六人份雙層碗籃方便分放碗盤，開門後總深約 71 公分。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBR0P-A900HORFG"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -463,7 +467,11 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "想洗大餐盤，可把上層碗籃調高，讓下層多出空間。常洗可放進洗碗機的塑膠保鮮盒，可在支援的洗程選擇加強烘乾，讓最後沖洗的水溫更高、烘乾時間更長，用電也會略增。",
+    "descriptionSources": [
+      "https://www.bosch-home.com.tw/zh/mkt-product/dishwashers/freestanding-dishwashers/freestanding-dishwashers-with-60cm-width/SMS2ITI06X",
+      "https://media3.bsh-group.com/Documents/9001974500_C.pdf#page=14"
+    ],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -568,7 +576,8 @@
       "自動開門乾燥，須預留開門空間並確認進排水位置",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "晚餐後想把一家人的杯盤一次洗完，這台十三人份獨立式洗碗機會自動開門通風乾燥。若對面是中島，記得留出門片展開的空間。",
+    "descriptionSources": ["https://www.electrolux.com.tw/appliances/dishwashers/eff3360vwb/", "https://24h.pchome.com.tw/prod/DMBR35-A900JVAOT"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -676,7 +685,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "一桌家常菜收拾下來，深碗和淺碟常要交錯擺放。這款雲朵白洗碗機有十四人份容量，搭配四方洗和蒸氣洗淨，碗盤之間記得留好水流通道。",
+    "descriptionSources": ["https://www.lg.com/tw/dishwashers/all-dishwashers/dfb533fw/", "https://24h.pchome.com.tw/prod/DMBR0O-A900IFXRC"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -778,7 +788,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "常把午餐和晚餐的餐具留到晚上一起洗，可選十四人份白色獨立機。洗後會自動開門，擺在廚房轉角時要避開相鄰的抽屜和櫃門。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBR24-A900JQ4N2", "https://24h.pchome.com.tw/prod/DMBR0N-A900IIOZ6"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -883,7 +894,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "親友聚餐常用上大盤和湯碗，十六人份的 H500 可獨立放置，也可配合櫥櫃安裝。此款採 230V 電源，安裝費需另外估算。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBR25-A900IUNDB", "https://pxbox.es.pxmart.com.tw/product/547495"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -988,7 +1000,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "廚房翻新想讓洗碗機配合原本的木紋，半嵌式設計可搭配同色門片，仍看得到操作區。這個方案含標準安裝，門板與踢腳板要另外準備。",
+    "descriptionSources": ["https://buy.sakura.com.tw/files/7903/E7682%E8%AA%AA%E6%98%8E%E6%9B%B8.pdf#page=16", "https://24h.pchome.com.tw/prod/DMBR0Y-A900FMAWF"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -1093,7 +1106,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "想在較低的流理台下安裝大容量洗碗機，可先用 77.5 公分機高核對櫃位。這款十五人份嵌櫃機會自動開門，前方要留走道。",
+    "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/dishwashers/built-in-dishwashers/budishwashers60width/SJU4EKW00W", "https://24h.pchome.com.tw/prod/DMBR2H-A900K4KMO"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -1204,7 +1218,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "七人份單層洗碗機像抽屜一樣拉開，餐後可從上方放入碗盤。機身高 41 公分，規劃櫥櫃時可把抽屜設在順手的高度。",
+    "descriptionSources": ["https://www.fisherpaykel.com/asia/dishwashing/integrated-dishwashers-basedd60shi9-baseDD60SHI9.html?dwvar_baseDD60SHI9_finish=panelReady", "https://24h.pchome.com.tw/prod/DPAL7P-A900G5M47"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -1309,7 +1324,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "喜歡消光銀廚具又希望正面簡潔，可從門片上緣觸控選擇洗程。十四人份容量搭配四方洗與蒸氣清洗，洗後自動開門幫助散去水氣。",
+    "descriptionSources": ["https://www.lg.com/tw/dishwashers/all-dishwashers/dfb335hs/", "https://24h.pchome.com.tw/prod/DMBR14-A900G0F7J"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -1423,7 +1439,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "白色廚房換裝十四人份洗碗機，台灣這款用 110V 電源。機身寬 59.6 公分、深 55.4 公分，量舊櫃位時還要算進管線空間。",
+    "descriptionSources": ["https://static18.asko.com/productSheet.ashx?c=744511&s=65", "https://24h.pchome.com.tw/prod/DMBR16-A900HZZEG"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -1528,7 +1545,8 @@
       "PChome 24h 可信通路低價",
       "排除福利品與配件"
     ],
-    "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
+    "description": "想讓洗碗機和櫥櫃門片同色，又能直接看見不鏽鋼操作面板，可選這款半嵌機。自動開門協助冷凝烘乾，廚房需有合適的 220V 電源。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBR1W-A900K4MYS"],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -1633,7 +1651,8 @@
       "烘乾",
       "免大型裝修"
     ],
-    "description": "KE KDW-156W 補進本分類比較池，重點是桌上型、小家庭、烘乾，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "小廚房想把洗碗和烘碗集中在同一處，這款六人份桌上機寬 44.5 公分，支援自動開關門。放在吊櫃下方時要確認門片能自由活動。",
+    "descriptionSources": ["https://kedw.kenk.com.tw/product", "https://24h.pchome.com.tw/prod/DMBR0P-A900JBV02"],
     "pros": [
       "價格比歐系嵌入式低",
       "適合租屋或小家庭"
@@ -1738,7 +1757,8 @@
       "110V",
       "桌上型"
     ],
-    "description": "Celinda DGF-601 補進本分類比較池，重點是6 人份、免安裝、110V，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "流理台夠寬卻不深，這台六人份桌上型洗碗機機身深度只有 36 公分。採用 110V 電源，免安裝機型仍要規劃排水管的去向。",
+    "descriptionSources": ["https://www.celinda.com.tw/dgf-601.html", "https://24h.pchome.com.tw/prod/DMBR17-A900IHTZ3"],
     "pros": [
       "免安裝門檻低",
       "6 人份比迷你款實用"
@@ -1843,7 +1863,8 @@
       "Acerpure",
       "小家庭"
     ],
-    "description": "Acerpure KW534-60W 補進本分類比較池，重點是桌上型、全自動、Acerpure，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "想把水槽旁的空檯面改作洗碗區，這台全自動桌上機寬 55 公分、深 36 公分。若上方有碗櫥，先扣掉機身高度 50 公分再量剩餘空間。",
+    "descriptionSources": ["https://acerpure.com/tw/products/detail/acerpure-vortex-kw1", "https://24h.pchome.com.tw/prod/DMBR25-A900J5BGP"],
     "pros": [
       "Acerpure 通路能見度高",
       "適合不想改櫃體的人"
@@ -1948,7 +1969,8 @@
       "智慧洗程",
       "可獨立/嵌入"
     ],
-    "description": "only OKD06-M22 補進本分類比較池，重點是6-8 人份、桌上型、智慧洗程，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "家裡平時兩三個人吃飯，假日偶爾招待朋友，可選六到八人份的白色智慧洗碗機。能先放在檯面使用，日後裝修再依安裝條件規劃嵌櫃。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBR0P-A900IAMAC"],
     "pros": [
       "容量比 4 人份更彈性",
       "價格控制不錯"
@@ -2053,7 +2075,8 @@
       "小家庭",
       "省空間"
     ],
-    "description": "Xiaomi 桌上型洗碗機 補進本分類比較池，重點是桌上型、小米、小家庭，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "水槽邊想留點空間切菜，這台桌上型洗碗機深 35 公分，寬 55 公分。機身接近 60 公分高，有吊櫃的廚房要先量上下淨空。",
+    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-tabletop-dishwasher/specs/", "https://24h.pchome.com.tw/prod/DMBR24-A900JFSR7"],
     "pros": [
       "價格相對親民",
       "外型簡潔"
@@ -2157,7 +2180,8 @@
       "窄版洗碗機",
       "需進排水與插座"
     ],
-    "description": "45cm窄版白色獨立式洗碗機，110V、9人份；購買前需核對進排水、插座接地、門片開啟與標準安裝範圍。",
+    "description": "冰箱和流理台之間放不下常見的六十公分機種，可考慮這台寬 45 公分的白色窄版獨立機。機身仍有 60 公分深，背後需留管線位置。",
+    "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/dishwashers/freestanding-dishwashers/freestanding-dishwashers-with-45cm-width/SPS2IKW00X", "https://www.unbox.tw/product/%E3%80%90bosch%E3%80%91%E7%8D%A8%E7%AB%8B%E5%BC%8F%E6%B4%97%E7%A2%97%E6%A9%9F-45cm-%E7%99%BD%E8%89%B2-sps2ikw00x"],
     "pros": [
       "45cm窄版機身，適合空間有限的配置",
       "同型號台灣新品通路明示標準安裝與舊機回收"
@@ -2263,7 +2287,8 @@
       "2 年保固",
       "Costco 評價 4.6 / 123 則"
     ],
-    "description": "Costco 評價不錯的洗碗機候選，依容量、安裝形式、電壓與進排水條件補進比較。",
+    "description": "廚房有獨立空位又不想訂製門板，可放這台寬深各 60 公分的白色洗碗機。機高 84.5 公分，搬入前先確認走道轉角和 110V 插座位置。",
+    "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/dishwashers/freestanding-dishwashers/freestanding-dishwashers-with-60cm-width/SMS4ITW00X", "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/BOSCH-60-cm-Series-4-Freestanding-Dishwasher-SMS4ITW00X/p/143549"],
     "pros": [
       "容量與安裝形式清楚",
       "Costco 評價具參考性"
@@ -2365,7 +2390,8 @@
       "自動開門 AirDry",
       "Costco 評價 4.3 / 62 則（2026-12-28）"
     ],
-    "description": "這款 15 人份獨立式洗碗機有三層碗籃，洗程結束後會自動開門，加快餐具風乾。",
+    "description": "晚餐後想讓碗盤留在機內慢慢風乾，十五人份獨立機的 AirDry 會自動開門引入空氣。採 110V 電源，適合廚房已留給排水的家庭。",
+    "descriptionSources": ["https://www.electrolux.com.tw/appliances/dishwashers/eff3560vxb/?productid=5112000168", "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/Electrolux-60cm-UltimateCare-300-AirDry-Freestanding-Dishwasher/p/155128"],
     "pros": [
       "容量與安裝形式清楚",
       "Costco 評價具參考性"
@@ -2466,7 +2492,8 @@
       "重量：32kg",
       "220V / 60Hz / 1870W；水壓 0.05-1MPa；門板與安裝另計"
     ],
-    "description": "NP-2KTBGR1TW 是台灣公司貨 60 公分全嵌式洗碗機，提供 15 人份容量、獨立熱循環烘乾與長效淨存，補足分類中的 Panasonic 大容量系統廚具選項。",
+    "description": "平日晚餐和週末宴客能從九種洗程切換，十五人份全嵌機也可單獨用熱循環烘乾餐具。這款需要 220V 電源，門板製作和安裝另計。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBR1P-A900IIA3B"],
     "pros": [
       "15 人份與 109 件餐具容量適合多人家庭及大量鍋具",
       "獨立熱循環烘乾，不需開門散熱",
@@ -2573,7 +2600,8 @@
       "110V / 60Hz / 1100W / 10A",
       "全嵌式需自備門板，含基本安裝，櫥櫃及進排水追加施工另估"
     ],
-    "description": "SMV8ZCX00X 是 Bosch 台灣 8 系列 14 人份全嵌式旗艦，主打沸石烘乾、Home Connect、低噪與繁體中文操作介面。",
+    "description": "開放式廚房靠近臥室，可預約夜間洗程，原廠標示此模式為 39 分貝。十四人份全嵌機採沸石烘乾，彩色螢幕可顯示繁體中文。",
+    "descriptionSources": ["https://media3.bosch-home.com/Documents/23599776_BOSCH_brochure_Feb2024.pdf", "https://24h.pchome.com.tw/prod/DMBR13-A900K8SQ5"],
     "pros": [
       "沸石烘乾、低噪與 14 人份容量適合重度家庭使用",
       "110V 台灣規格，免另設 220V 專用電源",
@@ -2684,7 +2712,8 @@
       "安裝空間：寬 60-60.8 x 深 55 x 高 81.5-87.5 cm；門片 4.5-11 kg",
       "PChome 含基本安裝，需自備門板，門板製作與額外施工另計"
     ],
-    "description": "SMV6ZAX00X 是 Bosch 台灣 6 系列 13 人份全嵌式機型，以 110V、沸石烘乾、Home Connect 與滑動鉸鍊，補足現有清單在入門全嵌式與 8 系列旗艦之間的中高階選項。",
+    "description": "盛過濃醬的碗可放進強效潔淨區，洗後用沸石烘乾。這台十三人份全嵌機採滑動鉸鍊，訂製門板前要核對門片重量和踢腳板高度。",
+    "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/dishwashers/built-in-dishwashers/built-in-dishwashers-60cm-width/SMV6ZAX00X", "https://24h.pchome.com.tw/prod/DMBR13-A900K8SOK"],
     "pros": [
       "13 人份、110V 台灣電力規格，免另設 220V 專用電源",
       "沸石烘乾、Home Connect、Extra Clean Zone 與 AquaStop 功能完整",
@@ -2804,7 +2833,8 @@
       "建議安裝開口：寬 60 x 深 60 x 高 45.5 cm",
       "110V / 60Hz、1080W；需進水與排水"
     ],
-    "description": "Rinnai RKW-601C-SV-TR 是 8 人份 110V 抽屜式洗碗機，保留獨立乾燥並適合腰部高度操作。",
+    "description": "用完早餐不想為幾個杯子再跑完整洗程，可把手洗好的餐具放進抽屜單獨乾燥。這款八人份洗碗機有六種洗程，櫥櫃開口建議寬 60 公分。",
+    "descriptionSources": ["https://www.rinnai.com.tw/Product/V3/60", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9674563"],
     "pros": [
       "8 人份與抽屜式操作比小型桌上機有更大裝載彈性",
       "110V 台灣規格，不必直接假設需 220V",
@@ -2912,7 +2942,8 @@
       "尺寸：寬 59.8 x 深 57.3 x 高 81.5 cm",
       "110V / 60Hz、1100W / 10A；需接地、進水與排水"
     ],
-    "description": "SMI4ECS00X 以外露操作面板的半嵌式設計，提供 14 人份、AirDry+ 自動開門與 Home Connect，補足 Bosch 4 系列中比全嵌式更直覺操作的台灣現售選項。",
+    "description": "一家人的刀叉與小湯匙可平放在專用抽屜，讓碗籃多留位置給杯盤。這款十四人份半嵌機會自動開門乾燥，也能連接 Home Connect。",
+    "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/dishwashers/built-in-dishwashers/bisemidishwashers60width/SMI4ECS00X", "https://kitchenworld.com.tw/product/2606081629271/BOSCHSMI4ECS00X4%E7%B3%BB%E5%88%97AirDry%2B%E8%87%AA%E5%8B%95"],
     "pros": [
       "半嵌式面板不必開門即可操作與查看狀態",
       "14 人份、9.5L 經濟程序、AirDry+ 與 46dB 規格完整",
@@ -3021,7 +3052,8 @@
       "尺寸：寬 59.8 x 深 55 x 高 81.5 cm",
       "110V / 60Hz、1100W / 10A；需接地、進水與排水"
     ],
-    "description": "SMV4ECX00X 是 14 人份 4 系列全嵌式款，以家具門板保持廚房立面完整，並用 InfoLight、AirDry+ 與 Home Connect 補足關門後的狀態辨識與遠端操作。",
+    "description": "想讓洗碗機藏在整片櫥櫃門後，又怕洗到一半誤開門，地面投影燈能提示運轉狀態。十四人份全嵌機另有刀叉抽屜與自動開門乾燥。",
+    "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/dishwashers/built-in-dishwashers/bifulldishwashers60width/SMV4ECX00X", "https://kitchenworld.com.tw/product/260610125117/BOSCHSMV4ECX00X4%E7%B3%BB%E5%88%97%E5%85%A8%E5%B5%8C%E5%BC%8F%E6%B4%97%E7%A2%97%E6%A9%9F60"],
     "pros": [
       "全嵌式外觀完整，InfoLight 可在門板關閉時提示洗程運行",
       "14 人份、9.5L 經濟程序、AirDry+ 與 46dB 規格完整",
@@ -3133,7 +3165,8 @@
       "120V / 60Hz、1200W；需接地插座及進水／排水",
       "官方標示耗電量 1.01kWh、用水量 9.9L，實際依洗程及環境而異"
     ],
-    "description": "HITACHI HDFF168CVGB 是台灣正式販售的 16 人份獨立式洗碗機，提供自動開門烘乾與可調整餐具籃；琉璃黑款為單一代表型號，不另以銀色變體重複湊數。",
+    "description": "大家族聚餐後，可調整餐具籃來安排深碗和大盤的位置，再由迴旋洗臂沖洗。琉璃黑獨立機可裝十六人份，門片全開建議預留 120 公分深度。",
+    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=HDFF168CV", "https://www.jinda.com.tw/product/detail/2546763/HDFF168CVGB"],
     "pros": [
       "16 人份與可調整餐具籃能容納家庭鍋碗及中式餐具",
       "提供深鍋奶瓶清洗區、8 種洗程及自動開門烘乾",
@@ -3227,7 +3260,8 @@
       "220V / 60Hz、1720W；進水壓力 0.03–1MPa",
       "離子軟水系統、不鏽鋼內腔、三層過濾網；定期清洗濾網與噴淋臂，使用洗碗機專用清潔劑、亮光劑與軟化鹽"
     ],
-    "description": "W32 是海爾台灣現售 16 人份獨嵌兩用洗碗機。去除檯面後機高可降至 76.5cm，增加較低中式廚櫃的安裝選擇，並提供少量餐具分層洗及自動開門乾燥。",
+    "description": "中式廚具檯面偏低，這台十六人份洗碗機拆下頂板後，最低安裝開口高度為 76.8 公分。只洗早餐碗盤時還能選單層洗，需接 220V 電源。",
+    "descriptionSources": ["https://www.haierpro.com.tw/wp-content/uploads/HDWE16-58GY3TW-W32洗碗機-說明書-20250616_-fix-1_compressed.pdf"],
     "pros": [
       "去檯面後 76.5–77.5cm 可調高度，適合評估較低廚櫃空間",
       "16 人份容量、可調碗籃與單層洗兼顧聚餐與少量餐具",
@@ -3338,7 +3372,8 @@
       "安裝空間：門開90度總深115.5cm；上蓋可移除30mm，進排水、插頭與施工空間另確認",
       "電壓／頻率：110V／60Hz；1100W／10A，須確認接地與供電迴路"
     ],
-    "description": "以沸石乾燥、蒸汽預洗及中式碗籃增加高階獨立式選擇。官方商城仍殘留9月預購與10月到貨文案，本卡供貨以已核對的PChome同型號新品頁為準；廠商配送交期與安裝費另行確認。",
+    "description": "不希望洗完後門片自動伸進走道，可選這款採沸石烘乾的十四人份獨立機。內部白光照明方便晚上收碗，上籃也能分三段調整高度。",
+    "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/dishwashers/freestanding-dishwashers/freestanding-dishwashers-with-60cm-width/SMS8ZCI02X", "https://24h.pchome.com.tw/prod/DMBR13-A900KIVV7"],
     "pros": [
       "沸石乾燥、蒸汽預洗與強效潔淨區，適合鍋具與較難清理的餐具",
       "14人份、可調碗籃及繁中TFT介面",
@@ -3446,7 +3481,8 @@
       "給排水：冷水或最高60°C熱水進水；排水管1.8m",
       "安裝：含上蓋寬60×深60.3×高85–86.5cm；不含上蓋高82–83.5cm，須依官方安裝指南場勘"
     ],
-    "description": "既有300系列之外補入台灣現售的500系列15人份選項，強化中式碗籃、餐具配置與玻璃杯固定；官方仍同列EFF3360VWB／EFF3560VXB，因此保留舊款，不宣稱它們停產或被直接替代。",
+    "description": "常用飯碗、湯碗和筷子一起上桌，中式碗籃搭配第三層餐具抽屜可分開擺放。十五人份獨立機還有玻璃杯固定配件，減少杯子晃動。",
+    "descriptionSources": ["https://www.electrolux.com.tw/appliances/dishwashers/eff5581sxa/", "https://24h.pchome.com.tw/prod/DMBH1Q-A900I2KMQ"],
     "pros": [
       "具台灣110V供電、官方尺寸與淨重證據",
       "中式碗籃及餐具抽屜有利放置家用深碗與筷匙",
@@ -3546,7 +3582,8 @@
       "給排水：冷水或最高60°C熱水進水；排水管1.8m",
       "安裝：台灣產品頁要求嵌櫃預留61cm寬；含上蓋高85–86.5cm，不含上蓋高82–83.5cm，須依官方安裝指南場勘"
     ],
-    "description": "既有300系列之外補入台灣現售的700系列15人份選項，強化中式碗籃、餐具配置與玻璃杯固定；官方仍同列EFF3360VWB／EFF3560VXB，因此保留舊款，不宣稱它們停產或被直接替代。",
+    "description": "宴客後有高腳杯和多種深淺餐盤，可用杯架固定杯腳、調整碗籃分層清洗。這台十五人份洗碗機用衛星噴水臂沖洗，洗後自動開門風乾。",
+    "descriptionSources": ["https://www.electrolux.com.tw/appliances/dishwashers/eff7591sxa/", "https://24h.pchome.com.tw/prod/DMBH1Q-A900I20R4"],
     "pros": [
       "具台灣110V供電、官方尺寸與淨重證據",
       "中式碗籃及餐具抽屜有利放置家用深碗與筷匙",
@@ -3645,7 +3682,8 @@
       "安裝：高81.5–87.5cm、寬至少60cm；官方安裝深55cm，機身深57.3cm且開門90度總深115cm，門板2.5–8.5kg，管線與插頭空間須依圖現場確認",
       "電壓／頻率：110V／60Hz；1100W／10A；需接地與進排水"
     ],
-    "description": "Bosch 6 系列 14 人份半嵌式洗碗機，外露操作面板便於查看狀態，提供自動開門、蒸汽預洗與強效潔淨區。",
+    "description": "想把沾了乾醬汁的餐具集中加強清洗，可搭配蒸汽預洗與強效潔淨區。十四人份半嵌機的上籃有三段高度，可視下層鍋盤大小調整。",
+    "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/dishwashers/built-in-dishwashers/bisemidishwashers60width/SMI6ECS00X", "https://24h.pchome.com.tw/prod/DMBR13-A900KEYDI"],
     "pros": [
       "14人份、AirDry+自動開門與蒸汽預洗，功能比4系列半嵌款完整",
       "官方110V／60Hz、機身尺寸與36kg淨重可獨立核對",
@@ -3760,7 +3798,8 @@
       "給排水：進水壓力0.03–1MPa；排水管一段需抬至距機底40–85cm，勿夾折管線",
       "安裝：完整機身高85cm；可移除上蓋作櫥下安裝，櫃位依原廠圖場勘，側面至少1mm、後方至少10mm，電源插頭須可及；不含基本安裝"
     ],
-    "description": "以16人份、觸控面板及自動開門補入海爾獨嵌兩用比較款。官方仍同列H500、W32與22套BK5／BK6，沒有把新款並列當作舊款已停產或直接替代。",
+    "description": "外食日和開伙日的餐具髒污程度不同，H600 能感應髒污調整清洗。十六人份機身可獨立擺放或拆上蓋嵌櫃，需確認 230V 電源並另約安裝。",
+    "descriptionSources": ["https://www.haierpro.com.tw/wp-content/uploads/HDWE16-46SC6SA-%E6%B2%99%E7%89%B9%E6%B4%97%E7%A2%97%E6%A9%9F-%E8%AA%AA%E6%98%8E%E6%9B%B8_compressed.pdf", "https://24h.pchome.com.tw/prod/DMBR25-A900IUN3O"],
     "pros": [
       "16人份與可調式碗籃適合家庭鍋碗集中清洗",
       "官方同型號說明書可核對60Hz、機身尺寸與50kg淨重",
@@ -3848,7 +3887,8 @@
     "給排水：進水壓力0.04–1.0MPa；需接進水、排水及接地電源",
     "安裝：半嵌固定機體、門片依原廠孔位與重量配製，預留自動開門空間"
   ],
-  "description": "E7683是櫻花當代14人份三層半嵌機，較既有E7682增加自動開門乾燥與大容量配置。官網同時列E7682，不以新版存在推定舊款停產。",
+  "description": "中式合菜常同時用到飯碗、湯匙和大菜盤，三層中式籃架可分層收納。十四人份半嵌機能偵測髒污、洗後自動開門，門板及踢腳板需另備。",
+  "descriptionSources": ["https://buy.sakura.com.tw/files/9445/E7683-半嵌洗碗機說明書_compressed.pdf", "https://24h.pchome.com.tw/prod/DPAL33-A900GOSS8"],
   "pros": [
     "三層14人份，筷匙與鍋具配置較彈性",
     "自動開門乾燥、45dB，台灣原廠售後",
@@ -3952,7 +3992,8 @@
     "給排水／耗材：需接進排水與接地電源；專用洗劑/軟化鹽，不能用一般洗碗精",
     "配件：電源線1.6m、進水管1.6m、排水管1m、三通接頭及墊片/夾具；指定水龍頭另購"
   ],
-  "description": "Panasonic台灣當代目錄明列新款NP-TMB1K5-1H，保留六人份薄型桌上配置，新增全平面觸控、小置物籃與最長30天淨存；舊NP-K1YWHR2TW同時在官方目錄，不推定停產。",
+  "description": "手洗幾只杯碗後想直接烘乾，這台六人份桌上機能單獨啟動熱循環烘乾。四組洗臂配合九項洗程，適合水槽旁能接進排水的小廚房。",
+  "descriptionSources": ["https://www.panasonic.com/tw/consumer/kitchen/dishwasher/np-tmb1k5-1h.specs.html", "https://24h.pchome.com.tw/prod/DMBR24-A900KN2DX"],
   "pros": [
     "34.4cm機身深度，六人份桌上配置適合不改廚櫃的家庭",
     "110V60Hz、1180W與20kg均有台灣官方exact規格",
@@ -4048,7 +4089,8 @@
     "安全／耗材：需接地與進排水；專用洗劑、軟化鹽及光潔劑，濾網須清潔",
     "選購：黑色NP-FKAKGJKTW／白色NP-FKABGJBTW玻璃門板另售；此價格不含門板"
   ],
-  "description": "Panasonic台灣當代全嵌NP-BXW1M6-1H，具15人份、三層籃架、12洗程、30天淨存與110V60Hz配置；相較既有7天淨存/9洗程NP-2KTBGR1TW為功能升級並列款，舊款仍在官方目錄。",
+  "description": "想把十五人份洗碗機全嵌進 110V 廚房，這款有三層碗籃，中層可調三段高度來容納大盤。十二項洗程可預約啟動，玻璃門板另購。",
+  "descriptionSources": ["https://www.panasonic.com/tw/consumer/kitchen/dishwasher/np-bxw1m6-1h.specs.html"],
   "pros": [
     "110V60Hz台灣電力，15人份三層與可調中籃",
     "12洗程、去殘水與獨立熱循環烘乾，長效淨存有明示條件",
@@ -4148,7 +4190,8 @@
     "安裝空間：門開90度總深115.5cm；上蓋可移除30mm，預留進排水與插頭空間",
     "電壓／頻率：110V／60Hz；1100W／10A，須確認接地與供電迴路"
   ],
-  "description": "Bosch 台灣 6 系列獨立式新機，將蒸汽預洗、強效潔淨區與 AirDry+ 自動開門結合在 60 cm 白色機身。PChome 將此型標為 SMS6HAW00X 後繼機種。",
+  "description": "晚餐收桌後可用觸控面板預約洗碗，隔天再收拾。這台十四人份獨立機有刀叉抽屜與蒸汽預洗，洗後會自動開門，門前別擺垃圾桶。",
+  "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/dishwashers/freestanding-dishwashers/freestanding-dishwashers-with-60cm-width/SMS6ECW01X", "https://24h.pchome.com.tw/prod/DMBR13-A900KEYFN"],
   "pros": [
     "蒸汽預洗與指定區域強力水柱，適合清潔重油污餐具。",
     "14人份，三層含刀叉抽屜，上籃可調高度。",

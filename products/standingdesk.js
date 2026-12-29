@@ -33,7 +33,8 @@
       "高度：PChome 標示 73–123 cm，Water3F 同料號標示 73–121 cm，請向出貨商確認",
       "桌板厚度：未標示"
     ],
-    "description": "F2 以 120 x 60 cm 圓角桌面搭配四組高度記憶，適合小書房。兩家通路標示的升降上限相差 2 cm，站姿需要超過 121 cm 時請先確認。",
+    "description": "兩人輪用書桌，可將各自的站姿與坐姿高度存進四組記憶。120 × 60 公分原木色桌板搭配白色桌架，電動升降遇阻會回退。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DSBC1T-A900HSZZ8"],
     "pros": [
       "價格落在甜蜜點",
       "品牌辨識度高",
@@ -137,7 +138,8 @@
       "不含組裝",
       "桌板厚度：2.5cm"
     ],
-    "description": "iRocks D01-SL-DX 強項是台灣品牌與較深的 80cm 桌面，適合螢幕、鍵盤與筆電一起擺。",
+    "description": "牆面只留出 120 公分寬，仍想把螢幕往後放，可選深 80 公分的菸草橡木紋電動升降桌，鍵盤前也有空間攤開筆記本。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ4C-A900I9XVY"],
     "pros": [
       "台灣品牌售後較好溝通",
       "80cm 深度好用",
@@ -243,7 +245,8 @@
       "不含組裝",
       "桌板厚度：2.5cm"
     ],
-    "description": "150cm 桌寬明顯比 120cm 舒展，對雙螢幕、麥克風或手寫區更友善。",
+    "description": "左邊放筆電、右邊擺大螢幕，150 × 80 公分的菸草橡木紋桌面還能留出滑鼠活動區。這款台製電動升降桌需自行組裝。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ4C-A900HUG3C"],
     "pros": [
       "桌面寬裕",
       "保留 iRocks 售後優勢",
@@ -349,7 +352,8 @@
       "不含組裝",
       "桌板厚度：2.5cm"
     ],
-    "description": "160cm 是大型單人工作桌的甜蜜尺寸，能同時放雙螢幕、筆電架與喇叭。",
+    "description": "淺色書房想安排雙螢幕工作區，北歐雲杉款提供 160 公分桌寬與 80 公分縱深，電動升降時可讓螢幕跟鍵盤一起移動。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ4C-A900ITV12"],
     "pros": [
       "桌寬非常夠用",
       "桌深 80cm 對姿勢友善",
@@ -455,7 +459,8 @@
       "不含組裝",
       "桌板厚度：2.5cm"
     ],
-    "description": "180cm 適合把完整桌機、雙螢幕、音響與文件區全放上桌，是真正的大工作台。",
+    "description": "常在電腦旁攤開大張圖稿，180 × 80 公分的菸草橡木紋桌板方便分出繪圖區與鍵鼠區。切換站姿時整張桌面可電動升高。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ4C-A900HUGSO"],
     "pros": [
       "桌面最大",
       "多人/多設備也夠用",
@@ -561,7 +566,8 @@
       "入門價位",
       "桌板厚度：未標示"
     ],
-    "description": "LOGIS KG11-1165 價格低於多數知名品牌電動桌，是預算優先的入門選項。",
+    "description": "電腦桌上有好幾條螢幕線和充電線，可從碳纖桌面的出線孔集中往下整理，坐著打字或站著開會時再用電動控制調整桌高。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/%E9%82%8F%E7%88%B5LOGIS-i%E6%99%BA%E6%85%A7%E7%A2%B3%E7%BA%96%E9%9B%BB%E5%8B%95%E5%8D%87%E9%99%8D%E6%A1%8C-%E7%AB%99%E7%AB%8B%E6%A1%8C-%E9%9B%BB%E8%85%A6%E6%A1%8C%E9%BB%9E%E8%85%A6%E6%A1%8C-KG11-1165-10257781.html"],
     "pros": [
       "價格親民",
       "通路庫存明確",
@@ -662,7 +668,8 @@
       "小空間",
       "桌板厚度：未標示"
     ],
-    "description": "NITORI UP002 適合想在家居通路買到簡潔外型與基本電動升降的人。",
+    "description": "臥室想增設一張能站著工作的白色書桌，小型桌面方便沿牆擺放。使用筆電時可電動調高桌面，省去另放升降台的空間。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQCI0A-A900IW7RS"],
     "pros": [
       "價格好入手",
       "外型簡潔",
@@ -763,7 +770,8 @@
       "家居風格",
       "桌板厚度：未標示"
     ],
-    "description": "UP006 1260 白色電動升降桌，桌面約 120 × 60 公分。購買前請量好椅子後方的活動空間。",
+    "description": "小套房要在床邊留出走道，這款白色電動升降桌深約 60 公分。120 公分寬的桌面可並排放置筆電與平常翻閱的參考書。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQCI0A-A900K15SP"],
     "pros": [
       "適合較窄的工作區",
       "可切換站姿與坐姿",
@@ -864,7 +872,8 @@
       "家居風格",
       "桌板厚度：未標示"
     ],
-    "description": "UP006 1460 白色電動升降桌，桌面約 140 × 60 公分。購買前請量好椅子後方的活動空間。",
+    "description": "靠牆擺放兩個螢幕又希望桌子不要太深，可挑 140 × 60 公分的白色款。電動升降讓閱讀文件和站著簡報能共用一張桌子。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQCI0A-A900K15T1"],
     "pros": [
       "桌寬更實用",
       "價格仍在一萬元內",
@@ -965,7 +974,8 @@
       "電競品牌",
       "桌板厚度：1.8cm"
     ],
-    "description": "COUGAR ROYAL MOSSA 150 用電競品牌外觀切入，價格比高階桌親民。",
+    "description": "白色系工作區想同時擺放喇叭和寬螢幕，150 公分寬的電動升降桌有較多橫向空間，開線上會議時也能站著講解。",
+    "descriptionSources": ["https://cougargaming.com/products/work-ergonomics/royal-mossa-150/", "https://24h.pchome.com.tw/prod/DCBB6O-A900HZWA5"],
     "pros": [
       "150cm 大桌面",
       "外型較有設計感",
@@ -1071,7 +1081,8 @@
       "電競桌",
       "桌板厚度：1.8cm"
     ],
-    "description": "E-Ares 120 RGB 偏電競桌定位，對外觀、燈效與桌機氛圍有加分。",
+    "description": "小房間也想布置 RGB 電競桌，120 × 60 公分桌面配有可旋轉杯架和 USB-C 充電孔，電動調整高度後可站著整理裝備。",
+    "descriptionSources": ["https://cougargaming.com/tw/products/desks/e-ares-120/", "https://24h.pchome.com.tw/prod/DCBB6O-A900KKHI5"],
     "pros": [
       "電競風格完整",
       "120cm 較好擺放",
@@ -1171,7 +1182,8 @@
       "電動升降",
       "桌板厚度：1.5cm"
     ],
-    "description": "E-GRAV 160 把桌寬拉到 160cm 並標示雙馬達，適合桌面設備較多的玩家。",
+    "description": "習慣低靈敏度、大幅度移動滑鼠，160 × 75 公分桌面配有整面滑鼠墊。雙馬達升降可記住兩組高度，方便在遊戲與辦公間切換。",
+    "descriptionSources": ["https://cougargaming.com/tw/products/desks/e-grav-160-180/", "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYFV"],
     "pros": [
       "雙馬達規格",
       "160cm 大桌面",
@@ -1272,7 +1284,8 @@
       "落地型",
       "桌板厚度：未標示"
     ],
-    "description": "Apexgaming LUMI 用鋼化玻璃桌面與白色外觀做差異化，視覺效果比一般木紋桌突出。",
+    "description": "喜歡明亮簡潔的電腦桌，可選白色鋼化玻璃桌面，搭配淺色鍵鼠與螢幕。落地式電動桌架能讓整個工作區一起升降。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQCBEM-A900GJUOI"],
     "pros": [
       "外型精緻",
       "玻璃桌面好清潔",
@@ -1371,7 +1384,8 @@
       "淨重 40 kg，承重上限 59 kg",
       "桌板厚度：未標示"
     ],
-    "description": "Apexgaming LUMI 深色款採鋼化玻璃桌面，色系偏沉穩，適合黑灰桌機與電競週邊。",
+    "description": "黑色鋼化玻璃桌面適合搭配深色主機與周邊。120 × 60 公分的桌面可在 76 至 121 公分間無段升降，方便微調打字高度。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEDD8C-A900FK2JV"],
     "pros": [
       "視覺辨識度高",
       "適合桌機展示",
@@ -1475,7 +1489,8 @@
       "電動升降",
       "桌板厚度：1.5cm"
     ],
-    "description": "E-GRAV 180 是更大的 COUGAR 雙馬達升降桌，適合需要完整大桌面的玩家或創作者。",
+    "description": "直播時要並排遊戲畫面和聊天室，180 × 80 公分桌面能分開配置多個螢幕。雙馬達帶動桌面升降，耳機用完可掛在桌邊。",
+    "descriptionSources": ["https://cougargaming.com/tw/products/desks/e-grav-160-180/", "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYGC"],
     "pros": [
       "180cm 大桌面",
       "雙馬達規格",
@@ -1579,7 +1594,8 @@
       "電動升降",
       "桌板厚度：未標示"
     ],
-    "description": "Water3F 快裝安全版 F1 補進本分類比較池，重點是120x60cm、記憶高度、快裝，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "租屋處第一次自己組裝電動桌，可留意這款快裝版。白色桌架配 120 × 60 公分原木色桌板，能記下常用的工作高度。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DSBC8R-A900HUOTA"],
     "pros": [
       "價格低於多數品牌桌",
       "附桌板即可直接比較"
@@ -1678,7 +1694,8 @@
       "人體工學",
       "桌板厚度：未標示"
     ],
-    "description": "Kraftdale 人體工學電動升降桌 補進本分類比較池，重點是電動升降、柚木色、辦公桌，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "客廳角落兼作辦公區，柚木色桌面容易和木質櫃子搭配。平時坐著處理郵件，接到長時間的會議電話就能電動升桌改站姿。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEBHCT-A900BW2X6"],
     "pros": [
       "價格親民",
       "桌面風格適合居家"
@@ -1778,7 +1795,8 @@
       "寬桌面",
       "桌板厚度：1.5cm"
     ],
-    "description": "COUGAR E-STAR 140 補進本分類比較池，重點是140cm、電競桌、電動升降，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "想把螢幕墊高又保留鍵盤空間，這款 140 公分電動電競桌附可拆卸螢幕架，桌下理線器能收整線材，並可記憶兩組高度。",
+    "descriptionSources": ["https://cougargaming.com/products/desks/e-star120-140/", "https://24h.pchome.com.tw/prod/DCBB6O-A900HSVVV"],
     "pros": [
       "桌寬適合多螢幕",
       "品牌電競定位明確"
@@ -1877,7 +1895,8 @@
       "一片式桌面",
       "桌板厚度：未標示"
     ],
-    "description": "E-home 一片式鴨嘴斜沿雙節USB電動記憶升降桌 補進本分類比較池，重點是120cm、USB、記憶升降，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "手寫或畫圖時常把前臂靠在桌緣，這款 120 公分一片式桌板採鴨嘴斜沿。雙節電動桌腳可記憶高度，另設 USB 連接埠。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/E-home-%E4%B8%80%E7%89%87%E5%BC%8F%E9%B4%A8%E5%98%B4%E6%96%9C%E6%B2%BF%E9%9B%99%E7%AF%80USB%E9%9B%BB%E5%8B%95%E8%A8%98%E6%86%B6%E5%8D%87%E9%99%8D%E6%A1%8C-%E5%AF%AC120cm-%E5%85%A9%E8%89%B2%E5%8F%AF%E9%81%B8-10247534.html"],
     "pros": [
       "桌面與升降一起到位",
       "USB 與記憶高度方便"
@@ -1976,7 +1995,8 @@
       "桌板厚度：6mm 加厚鋼化玻璃",
       "Costco 評價 4.8 / 58 則"
     ],
-    "description": "Loctek ET200 是 Costco 評價高的玻璃桌面電動升降桌，帶 USB/Type-C 與抽屜設計。",
+    "description": "喜歡玻璃桌面的平滑觸感，可選這款 120 × 60 公分白色電動桌。桌板採 6 毫米鋼化玻璃，升降範圍為 71 至 121 公分。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Loctek-Adjustable-Desk-ET200-White/p/141578"],
     "pros": [
       "Costco 58 則評論、4.8 分",
       "桌板厚度與承重資訊清楚"
@@ -2075,7 +2095,8 @@
       "重量：約16.8公斤",
       "Costco 評價 5 / 14 則"
     ],
-    "description": "Costco 評價不錯的升降桌候選，補進桌面尺寸、承重與桌板厚度比較。",
+    "description": "書櫃和窗邊只剩一公尺寬的工作區，可放進這款 100 × 60 公分電動小桌。桌高可在 72 至 118 公分之間電動調整。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Backbone-Dyback-Lite-Adjustable-Desk-100-cm-X-60-cm/p/149174"],
     "pros": [
       "完整桌面方案",
       "好市多正常新品頁"
@@ -2176,7 +2197,8 @@
       "桌板厚度：未標示",
       "Costco 評價 4.9 / 16 則"
     ],
-    "description": "Costco 評價不錯的升降桌候選，補進桌面尺寸、承重與桌板厚度比較。",
+    "description": "將外接螢幕放在桌後、前方留給鍵盤與手寫板，140 × 70 公分桌面可兼顧兩種工作。電動升降範圍為 73.5 至 117 公分。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015"],
     "pros": [
       "完整桌面方案",
       "好市多正常新品頁"
@@ -2278,7 +2300,8 @@
       "噪音：<55 dBA",
       "電源：110～240VAC、50/60Hz"
     ],
-    "description": "台灣職人手工赤楊木桌板搭配雙馬達桌架，提供兩種桌面尺寸、120kg 動態承重與到府組裝，定位為重視實木觸感的高階升降桌。",
+    "description": "想保留實木觸感又常切換工作姿勢，北美赤楊木桌板搭配雙馬達與三節升降柱，可記憶四組高度，有兩種桌面尺寸可選。",
+    "descriptionSources": ["https://www.backbone.tw/products/dyback-craft"],
     "pros": [
       "實木桌板、120kg 承重與雙馬達",
       "官方到府組裝，桌架與電機五年保固"
@@ -2382,7 +2405,8 @@
       "待機功耗 0.35W；運轉音約 50dB",
       "符合 EN 527-2 辦公用途安全、耐用與穩定要求"
     ],
-    "description": "IKEA 2026 年新增的 160x80cm TROTTEN 電動升降桌，NT$7,999 提供 50kg 承重、71–118cm 升降範圍、2cm 桌板與 10 年品質保證。",
+    "description": "辦公室要讓不同同事輪用座位，這款白色電動桌可從 71 升到 118 公分。160 × 80 公分桌面能攤開報表和大型資料夾。",
+    "descriptionSources": ["https://www.ikea.com.tw/zh/products/office-workspace/office-desks-and-tables/trotten-spr-79621898"],
     "pros": [
       "160x80cm 桌面與 NT$7,999 定價具高 CP 值",
       "AC 100–240V、約 50dB 與 0.35W 待機規格可核對",
@@ -2489,7 +2513,8 @@
       "AC 100–240V / 50–60Hz；變壓器輸出 DC 29V / 1.8A；待機 0.35W",
       "符合 ANSI/BIFMA X6.5 與 EN 527 安全、耐用及穩定要求"
     ],
-    "description": "TRAVSPORT 796.209.50 是 IKEA 新款 120x70cm 電動升降桌，具單馬達、50kg 承重、碰撞偵測、兒童鎖、理線與置物架。",
+    "description": "家中書桌也供孩子使用，可用兒童鎖避免誤觸升降控制。120 × 70 公分橡木紋桌面搭配上層置物架，後方留有理線空間。",
+    "descriptionSources": ["https://www.ikea.com.tw/zh/products/home-workspace/home-desks/travsport-spr-79620950"],
     "pros": [
       "NT$7,999、120x70cm 與官方現貨，適合萬元內完整工作站",
       "碰撞偵測與兒童鎖比純升降入門款更完整",
@@ -2597,7 +2622,8 @@
       "升降運轉音：<50 dB；遇阻回彈約 3 cm、10 段靈敏度",
       "雙拼低甲醛美耐皿系統板；CARB 認證、CNS F1 等級；MIT 鐵件"
     ],
-    "description": "Allround Desk 941.0 是夜霧檀棕 exact variant，以 130x70cm 雙拼桌板、圓弧桌角、側邊走線孔、四組高度記憶與萬元內售價，補足現有升降桌清單的設計取向中尺寸選擇。",
+    "description": "夜霧檀棕色桌面寬 130 公分、深 70 公分。常在手寫、打字與站立簡報間切換，可用四組記憶叫出各自慣用的桌高。",
+    "descriptionSources": ["https://www.backbone.tw/products/allrounddesk"],
     "pros": [
       "130x70cm 桌面比既有 Dyback Lite 100x60 更適合單螢幕加筆電配置",
       "1.8cm 桌板、四組記憶、遇阻回彈與 <50dB 規格都有可核對來源",
@@ -2707,7 +2733,8 @@
       "四段高度記憶、上下限設定、按鍵鎖定與安全防夾",
       "附藏線掛布；200 x 90 cm 屬訂製尺寸，官方標示約 35 天"
     ],
-    "description": "FUNTE Force 以四柱四馬達、200 x 90 cm 大桌面與高承重，補進多螢幕、重型工作站、會議桌或中島桌需要的台灣品牌大型升降桌選項。",
+    "description": "剪輯台需要同時放下多台螢幕、混音器與監聽喇叭，200 × 90 公分桌面方便分區配置。四柱四馬達帶動升降，能記憶四種高度。",
+    "descriptionSources": ["https://www.momoshop.com.tw/product/13206513", "https://www.funtetw.com/pages/1111"],
     "pros": [
       "四柱四馬達與高承重較適合大型桌面及重型設備",
       "60.5-125.5 cm 桌架高度兼顧較低坐姿與站姿",
@@ -2821,7 +2848,8 @@
       "供電：100–240V AC；頻率未標示，台灣通路公司貨",
       "保固：電動桌腳5年、電子零件2年；保留購買憑證"
     ],
-    "description": "COUGAR現行旗艦電動電競桌，150×70cm木紋桌面加上洞洞板、兩側平台與收納抽屜，雙馬達與兩組高度記憶適合固定工作站。這是不同配備定位的新候選，不自行認定為E-GRAV或E-STAR直接後繼。",
+    "description": "想把控制器和耳機從鍵盤旁移開，可掛到桌後洞洞板，兩側平台另放喇叭。150 × 70 公分主桌面採雙馬達升降，扶手還能當抽屜。",
+    "descriptionSources": ["https://cougargaming.com/tw/products/desks/e-odyssey/", "https://24h.pchome.com.tw/prod/DCBB6O-A900I85QU"],
     "pros": [
       "桌厚2.5cm、雙馬達與100kg桌面承重",
       "附洞洞板及多種收納配件，不需另購基本配件",

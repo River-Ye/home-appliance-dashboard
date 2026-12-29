@@ -125,6 +125,8 @@
     });
 
     window.addEventListener("scroll", ui.updateMobileDock, { passive: true });
+    // Isolate the optional advisor from the working catalog and its error UI.
+    window.dispatchEvent(new Event("appliance:ready"));
   }
 
   function loadDashboard() {

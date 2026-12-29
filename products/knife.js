@@ -30,7 +30,8 @@
       "全長 341 mm，重量 195 g",
       "有口金，單把販售"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "從修掉肉片邊緣的筋膜到把洋蔥切絲，210 毫米牛刀能兼顧細部修切和長距離拉切。這把採 VG10 雙刃與西式積層握柄。",
+    "descriptionSources": ["https://www.chopchop.tw/zh-hant/products/tojiro-dp-vg10-gyuto-210-f-808"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -135,7 +136,8 @@
       "PChome 24h 可信通路低價",
       "排除刮鬍刀/刀架/配件"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "切香草碎時，18 公分劍型刀身的弧刃可順著砧板前後搖切。寬刀面也適合切高麗菜絲，刀身採用不鏽鋼製成。",
+    "descriptionSources": ["https://www.globalknives.co.uk/products/global-g-g-4-oriental-cooks-knife-18cm-blade-p54"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -239,7 +241,8 @@
       "PChome 24h 可信通路低價",
       "排除刮鬍刀/刀架/配件"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "想找一把能切肉、切菜也能處理魚片的家用刀，這款黑柄三德刀採 17 公分不鏽鋼直刃，寬刀身方便接起切好的蔬菜丁。",
+    "descriptionSources": ["https://www.victorinox.com/en-GB/Products/Cutlery/Chef%E2%80%99s-Knives/Swiss-Classic-Santoku-Knife/p/6.8503.17B"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -344,7 +347,8 @@
       "PChome 24h 可信通路低價",
       "排除刮鬍刀/刀架/配件"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "若竹系列的日製不鏽鋼三德刀刃長 16.5 公分，在小砧板上也容易轉向。做便當時切紅蘿蔔片、分切去骨雞肉都順手。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAGRW-A900JUUQL"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -454,7 +458,8 @@
       "PChome 列預購，僅保留先前參考價",
       "排除刮鬍刀/刀架/配件"
     ],
-    "description": "這組京瓷陶瓷刀具適合處理蔬果與去骨食材。預購前請核對三件組的內容與各刀刃長。",
+    "description": "準備綜合水果盒，可以先用陶瓷削皮器削去蘋果皮，再用 11 公分小刀去芯、14 公分陶瓷刀切塊，三件工具各有用途。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAGY1-A900JBVOD"],
     "pros": [
       "三件組可一次添購備餐刀具",
       "陶瓷刀適合日常蔬果切片"
@@ -562,7 +567,8 @@
       "PChome 24h 可信通路低價",
       "排除刮鬍刀/刀架/配件"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "一次要切半顆高麗菜做涼拌菜，18 公分的三德刀能沿著菜葉連續切絲。卓越系列這把刀也適合將去骨肉切成薄片。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWRU-A900HDL2T"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -664,7 +670,8 @@
       "總長 29.5 cm，三鉚釘刀柄",
       "德國索林根製，內容物為三德刀一把"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "想學著用三德刀切蔬菜丁，這把德國製刀具採輕量刀身和三鉚釘握柄。刃長 17 公分，全長 29.5 公分，方便先量好刀架位置。",
+    "descriptionSources": ["https://www.hichef.com.tw/products/1025046017"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -767,7 +774,8 @@
       "PChome 24h 可信通路低價",
       "排除刮鬍刀/刀架/配件"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "只有一小塊流理台可備料，15 公分的冰鑄不鏽鋼主廚刀容易在小砧板上移動，從蒜頭切末到青椒切條都用得上。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEES09-A900HK440"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -869,7 +877,8 @@
       "PChome 24h 可信通路低價",
       "排除刮鬍刀/刀架/配件"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "自製沙拉常要把長條小黃瓜剖半，或把大顆洋蔥切成薄片。這把 210 毫米蔬果刀有較長的切削行程，方便一次拉切。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DSBE0M-A900JDNTT"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -972,7 +981,8 @@
       "PChome 24h 可信通路低價",
       "排除刮鬍刀/刀架/配件"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "想把烤好的牛排逆紋切片，18 公分牛刀有足夠的刃長可拉切。這把日本製關孫六匠創採不鏽鋼刀身，表面帶有槌目紋。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAGRW-A900GMT17"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -1082,7 +1092,8 @@
       "陶瓷刀刃日本製；整體產地依通路頁標示為中國",
       "原廠台灣代理商商品"
     ],
-    "description": "ZK-160BK 是 16cm 黑刃精密陶瓷刀，刀身輕、不生鏽且不易把金屬味帶入食材，適合蔬果與去骨肉類的日常切片。",
+    "description": "切水梨或蘋果時若在意金屬味，可以用這把 16 公分黑刃陶瓷刀。刀刃以二氧化鋯製成，刀身輕薄，適合處理新鮮蔬果。",
+    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/189587"],
     "pros": [
       "16cm 尺寸可作為日常蔬果與去骨肉類主力刀",
       "精密陶瓷不生鏽、不易殘留金屬味",
@@ -1185,7 +1196,8 @@
       "PChome 24h 可信通路低價",
       "排除刮鬍刀/刀架/配件"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "喜歡木質握感的人，切去骨雞腿或修整里肌肉時可用這把楓木柄切肉刀。刀尖能細修邊緣，刀腹則適合把整塊肉分條。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAGRU-A900K5DX6"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -1288,7 +1300,8 @@
       "PChome 24h 可信通路低價",
       "排除刮鬍刀/刀架/配件"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "這套冰鑄不鏽鋼刀具能依食材大小換刀。用 11 公分萬用刀修水果、18 公分日式主廚刀切菜，再用 20 公分主廚刀分切大塊肉。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEES09-A900IWZUQ"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -1398,7 +1411,8 @@
       "PChome 24h 可信通路低價",
       "排除刮鬍刀/刀架/配件"
     ],
-    "description": "以主廚刀、三德刀、牛刀與陶瓷刀為主，兼顧鋼材口碑、好磨好養、握持舒適與台灣通路可得性。",
+    "description": "做早餐三明治時，鋸齒刀可以切開番茄表皮，17 公分三德刀負責切生菜和火腿。三件組還有一把水果刀，方便準備餐後水果。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAGY2-A900G9EBC"],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -1502,7 +1516,8 @@
       "全長 365 mm，重量 258 g",
       "有口金，單把販售"
     ],
-    "description": "TOJIRO F-809 補進本分類比較池，重點是240mm、VG10、主廚刀，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "常要分切整塊烤牛肉，240 毫米的 VG10 雙刃牛刀可用較長的行程拉出整片。全長 365 毫米，適合搭配大砧板使用。",
+    "descriptionSources": ["https://www.chopchop.tw/zh-hant/products/tojiro-dp-vg10-gyuto-240-f-809"],
     "pros": [
       "刀長適合大量備料",
       "藤次郎 DP 口碑穩"
@@ -1601,7 +1616,8 @@
       "不鏽鋼",
       "德系"
     ],
-    "description": "WMF Ultimate 12cm 補進本分類比較池，重點是12cm、萬用刀、不鏽鋼，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "切草莓、挖掉蘋果芯或修去蔬菜蒂頭，12 公分萬用刀的短刃容易控制落刀位置。這把不鏽鋼小刀也適合搭配大型主廚刀使用。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAGY5-A900IWYMP"],
     "pros": [
       "尺寸靈活",
       "適合水果與小型備料"
@@ -1700,7 +1716,8 @@
       "附刀套",
       "日本製"
     ],
-    "description": "Kai 關孫六 12cm 補進本分類比較池，重點是12cm、水果刀、附刀套，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "野餐想現切水果，這把日本製關孫六水果刀的刀刃長 12 公分。用完洗淨擦乾後可套上隨附的刀殼，再放回野餐袋。",
+    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/327398"],
     "pros": [
       "好收納",
       "日常水果與小物備料方便"
@@ -1798,7 +1815,8 @@
       "瑞士品牌",
       "黑柄"
     ],
-    "description": "Victorinox 6.8003.19B 補進本分類比較池，重點是19cm、切肉刀、瑞士品牌，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "分切整條豬里肌做炸豬排時，19 公分直刃能順著切面拉過肉塊。這款黑柄切肉刀也能當作日常備料的主廚刀。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11937637"],
     "pros": [
       "商用餐廚常見品牌",
       "切肉用途明確"
@@ -1897,7 +1915,8 @@
       "料理/水果",
       "不鏽鋼"
     ],
-    "description": "WMF 輕巧萬用小刀 補進本分類比較池，重點是萬用小刀、含刀套、料理/水果，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "早上只想切幾片番茄夾吐司，順便把奇異果切小塊，這把輕巧的不鏽鋼萬用小刀方便在小砧板上處理少量蔬果。",
+    "descriptionSources": ["https://www.momoshop.com.tw/product/14353806"],
     "pros": [
       "便宜好入手",
       "有刀套適合收納"
@@ -1996,7 +2015,8 @@
       "非刀架/非磨刀配件",
       "Costco 評價 5.0 / 9 則"
     ],
-    "description": "Tefal 鈦金系列刀具是 Costco 上明確屬於廚房刀具的低價三件組，避免把砧板或剪刀誤列為刀具。",
+    "description": "做馬鈴薯沙拉常遇到食材黏在刀面上，這組三件式廚刀採鈦金不沾塗層，方便切片時讓食材脫離刀面，也能分刀處理不同配料。",
+    "descriptionSources": ["https://www.costco.com.tw/p/665347"],
     "pros": [
       "價格低、入門友善",
       "Costco 目前評價 5.0"
@@ -2095,7 +2115,8 @@
       "單把約 292 公克",
       "Costco 評價 4.9 / 39 則"
     ],
-    "description": "Costco 評價不錯的廚房刀剪候選，排除辦公刀具與配件。",
+    "description": "兩把寬柄料理剪刀可以分開剪肉和剪蔥。鈦金屬刀刃採可拆式設計，剪完帶油的食材後能把接合處拆開，洗掉夾在裡面的殘渣。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/3M-Scotch-Titanium-Wide-Handle-Kitchen-Scissors-2-Piece-Set/p/144921"],
     "pros": [
       "評論數達標",
       "廚房用途明確"
@@ -2198,7 +2219,8 @@
       "只能手洗",
       "15 年品質保證"
     ],
-    "description": "日本刀型靈感的 22cm 主廚刀，以 67 層大馬士革鋼與 10Cr15MoVCo 芯材提供切片、切丁與大量備料用途，台灣官方售價 NT$1,499。",
+    "description": "常把大片高麗菜切成細絲，22 公分長刃方便連續推切。這把主廚刀以 67 層大馬士革鋼搭配黑色木質握柄，使用後需手洗。",
+    "descriptionSources": ["https://www.ikea.com.tw/zh/products/kitchen-tools/knives/fjallroding-art-00631466"],
     "pros": [
       "67 層大馬士革鋼與可核對的芯材規格",
       "22cm 刃長適合肉類、根莖與大量蔬菜備料",
@@ -2306,7 +2328,8 @@
       "德國特殊配方鋼、冷鍛製程與弧形刀枕",
       "德國製；三鉚釘人體工學刀柄"
     ],
-    "description": "ZWILLING PRO 38401-201 是德製 20cm 西式主廚刀，以弧形刀枕和三鉚釘握柄補足高階經典廚刀帶。",
+    "description": "握刀時習慣用手指捏住刀身，弧形刀枕能讓手指貼近刀刃後端。這把德國製西式主廚刀有 20 公分刀刃，搭配三鉚釘握柄。",
+    "descriptionSources": ["https://www.zwilling.com.tw/products/38401-201"],
     "pros": [
       "20cm 刃長兼顧多數家庭砧板與備料用途",
       "弧形刀枕利於捏握，三鉚釘刀柄穩定",

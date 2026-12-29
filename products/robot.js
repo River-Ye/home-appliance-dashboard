@@ -31,7 +31,10 @@
       "7.98cm 超薄",
       "80 度熱洗"
     ],
-    "description": "Roborock Saros Z70 是旗艦級掃拖機器人，這筆以 2026-07-11 台灣通路可查售價與規格整理。",
+    "description": "想讓掃地機器人幫忙撿襪子、移開拖鞋，可在 App 啟用機械手臂。它會把辨識到的物品移到指定位置，再回頭補掃原本被擋住的地板。手臂預設關閉，抓取上限為 300 公克。",
+    "descriptionSources": [
+      "https://taiwan.roborock.com/pages/roborock-saros-z70"
+    ],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -136,7 +139,8 @@
       "雙門檻越障",
       "旗艦水立方基站"
     ],
-    "description": "Roborock Saros 20 水立方 是旗艦級掃拖機器人，這筆以 2026-07-11 台灣通路可查售價與規格整理。",
+    "description": "家裡已留好進排水管線，水立方版基站就能自動換水，省去來回提水箱的工夫。房間入口若有兩道門檻，機身也能分段抬高跨越。",
+    "descriptionSources": ["https://www.luxystargroup.com/products/saros-20%E6%B0%B4%E7%AB%8B%E6%96%B9"],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -241,7 +245,8 @@
       "機器人尺寸：寬 35 x 深 35.3 x 高 7.98 cm",
       "基站尺寸：寬 44 x 深 40.9 x 高 47 cm"
     ],
-    "description": "Roborock Saros 20 Sonic 是台灣現售的聲波拖地旗艦，與採旋轉拖布／水立方基站的 Saros 20 變體不同；主打 36000Pa、VibraRise 5.0 與高溫洗烘基站。",
+    "description": "餐椅下常有風乾的湯汁，聲波拖布能以每分鐘最高四千次的頻率加壓擦拭。拖完回到基站，再用熱水洗掉拖布上的髒污。",
+    "descriptionSources": ["https://www.roborocktw.com/products/saros-20-sonic", "https://www.momoshop.com.tw/product/15103194"],
     "pros": [
       "聲波拖布可升降與伸縮，較適合需要反覆刷洗的硬質地板",
       "最小通過高度 7.95 cm 與 8.8 cm 雙門檻越障兼顧低矮家具與複雜動線",
@@ -324,7 +329,8 @@
       "300+ 障礙物識別",
       "雙重防纏繞"
     ],
-    "description": "Roborock Saros 20 是旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "房間入口有兩道門檻時，機身可分段抬升，在測試條件下能依序跨過 4.5 和 4.3 公分。家有長髮成員，也能利用雙重防纏繞設計減少清理刷頭的次數。",
+    "descriptionSources": ["https://taiwan.roborock.com/pages/roborock-saros-20"],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -428,7 +434,8 @@
       "100 度熱水洗",
       "雙門檻越障"
     ],
-    "description": "Roborock Qrevo Edge 2 Pro 是次旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "想清掃低腳沙發下方，又不想每天搬動家具，可以先量量底部淨高。這款機身高約 7.98 公分，拖完地還能回座用熱水洗拖布。",
+    "descriptionSources": ["https://www.roborocktw.com/products/qrevo-edge-2-pro"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -533,7 +540,8 @@
       "自動洗烘",
       "全能基站"
     ],
-    "description": "Roborock Qrevo Curv 2 Flow 採滾筒拖地，搭配可自動清洗及烘乾的基站。請預留基站與水箱取放空間。",
+    "description": "每天都要拖餐桌下和孩子的遊戲區，滾筒會一邊轉動一邊清洗，減少把上一區的髒污帶到下一區。收工後由基站接手洗淨和烘乾。",
+    "descriptionSources": ["https://taiwan.roborock.com/pages/roborock-qrevo-curv-2-flow"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -637,7 +645,8 @@
       "氮化鎵瞬時快充",
       "全能基站，施工與接管配件需另確認"
     ],
-    "description": "Ecovacs DEEBOT X11 PRO 上下水款搭配自動上下水基站、滾筒洗地和氮化鎵快充，適合有固定進排水位置的家庭。",
+    "description": "洗衣陽台或家事間已有給排水的位置，可以考慮這款自動上下水基站。滾筒加壓擦洗地板，回站省去手動換水，施工及接管配件需另確認。",
+    "descriptionSources": ["https://www.sanjing3c.com.tw/prod-TX11PRO2.html", "https://tw.buy.yahoo.com/gdsale/ECOVACS-%E7%A7%91%E6%B2%83%E6%96%AF-DEEBOT-X11-PRO%E7%84%A1%E9%99%90%E7%BA%8C%E8%88%AA%E6%BB%BE%E7%AD%92%E6%B4%97%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-%E6%8E%83%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-11797803.html"],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -733,7 +742,8 @@
       "GPT 級語音",
       "全能基站"
     ],
-    "description": "DEEBOT X11 PRO 採滾筒洗地、氮化鎵瞬時閃充與全能基站，這筆為標準款。",
+    "description": "飯後雙手忙著收餐具，可以用語音叫機器人來洗地。滾筒負責擦掉腳印和湯汁痕跡，回到基站時還能快速補充電力，方便接著清下一區。",
+    "descriptionSources": ["https://www.ecovacs.com/tw/deebot-robotic-vacuum-cleaner/deebot-x11pro"],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -838,7 +848,8 @@
       "無縫貼邊",
       "全能基站"
     ],
-    "description": "Ecovacs DEEBOT T80 OMNI 是次旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "貓狗從陽台回來常在磁磚上留下一串腳印，活水滾筒會邊擦邊刮去髒水。沿著牆腳走時也能貼邊洗地，減少事後蹲下補擦的地方。",
+    "descriptionSources": ["https://www.ecovacs.com/tw/deebot-robotic-vacuum-cleaner/deebot-t80-omni-white"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -938,7 +949,8 @@
       "萬物沿邊",
       "OMNI 基站"
     ],
-    "description": "Ecovacs DEEBOT T50 PRO OMNI 是次旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "床底積灰又不方便挪床，這台掃拖機器人高約 8.1 公分，還能沿著牆邊清掃。先量過床架最低處，再看能否深入靠牆那一側。",
+    "descriptionSources": ["https://www.sinya.com.tw/prod/210083"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -1036,7 +1048,8 @@
       "全能基站",
       "強清潔定位"
     ],
-    "description": "ECOVACS DEEBOT N50 提供 20,000 Pa 吸力、雙恆貼邊清掃與全能基站，適合重視牆邊清潔的家庭。",
+    "description": "牆腳和櫃邊常有寵物掉毛與飼料碎屑，邊刷和拖布都能貼近邊緣清潔。吸完碎屑再濕拖，回站還能用熱水洗掉拖布上的髒污。",
+    "descriptionSources": ["https://www.myfone.com.tw/mfo/buy/prod/P0000203733101"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -1135,7 +1148,8 @@
       "AI 藍光辨識",
       "低矮版旗艦"
     ],
-    "description": "Dreame X60 Master 是旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "想把掃拖基站藏進矮櫃，可以先看這款低矮版。主機的雷射頭降下後高約 7.95 公分，方便深入床底，也有藍光輔助辨識髒污。",
+    "descriptionSources": ["https://www.dreametech.com.tw/categories/dreame-x60-master", "https://www.dreametech.com.tw/blog/posts/robot-vacuum-obstacle-climbing-avoidance"],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -1234,7 +1248,8 @@
       "自動清潔",
       "入門旗艦功能"
     ],
-    "description": "Dreame D30 Ultra CE 是次旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "客廳地毯和磁磚交錯，拖布可自動抬升，減少把水帶上地毯的機會。清掃結束後基站會清潔洗布盤並以熱風烘乾拖布。",
+    "descriptionSources": ["https://www.dreametech.com.tw/zh-hant/products/d30-ultra-ce"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -1332,7 +1347,8 @@
       "零纏繞 2.0",
       "自動集塵"
     ],
-    "description": "Narwal Freo Z Ultra 是旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "散落地面的玩具和長頭髮讓掃地變得費工，雙鏡頭能協助辨識沿途障礙，防纏繞滾刷也能減少卡髮。回站可自動集塵並洗烘拖布。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBL4U-A900JA072"],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -1436,7 +1452,8 @@
       "4cm 越障",
       "滾筒刷洗地"
     ],
-    "description": "Narwal Flow 2 是旗艦級海外參考機型，換算 TWD 僅供比較，未含國際運費、進口稅與台灣保固。",
+    "description": "德國版可用熱水搭配循環拖布擦洗地面，適合廚房常有油漬、客廳又容易積毛的家庭。從海外購入前要先確認基站電壓和耗材供應。",
+    "descriptionSources": ["https://de.narwal.com/products/narwal-flow-2-saugroboter-mit-selbstreinigung?variant=52366680523028"],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -1535,7 +1552,8 @@
       "45-75 度熱水洗",
       "All-in-One Dock"
     ],
-    "description": "Narwal Freo Z10 Ultra 是次旗艦級海外參考機型，換算 TWD 僅供比較，未含國際運費、進口稅與台灣保固。",
+    "description": "毛孩的玩具常散落在走道上，視覺避障能協助繞開障礙。這款海外版掃拖機器人回座後可用熱水洗布，跨區使用前要核對供電與保固。",
+    "descriptionSources": ["https://www.geekbuying.com/item/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438.html"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -1633,7 +1651,8 @@
       "自動基站",
       "Combo 系列"
     ],
-    "description": "iRobot Roomba Max 705 Combo 是旗艦級掃拖機器人，這筆以 2026-07-11 台灣通路可查售價與規格整理。",
+    "description": "開放式廚房的油點容易一路踩到餐廳，熱水滾筒能在拖地時持續刷洗。回座後由基站洗淨並以熱風烘乾，省去拆洗濕拖布的步驟。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11897921"],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -1733,7 +1752,8 @@
       "全能掃拖",
       "自動基站"
     ],
-    "description": "iRobot Roomba Plus 505 Combo 是次旗艦級掃拖機器人，這筆以 2026-07-11 台灣通路可查售價與規格整理。",
+    "description": "桌腳周圍容易堆積餅乾屑，沿邊清潔設計能讓拖布伸向家具邊緣，遇到雜物也能協助避開。每天掃拖完，基座會自動收走塵盒裡的灰塵。",
+    "descriptionSources": ["https://irobot.tw/products/roomba-plus/roomba-plus-505/"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -1822,7 +1842,8 @@
       "自動基站",
       "Combo 系列"
     ],
-    "description": "iRobot Roomba Plus 405 Combo 是次旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "客廳鋪了小地毯，平時想連同周圍地板一起清潔，可用雙旋轉拖布加壓刷洗硬地。偵測到地毯時拖布會抬起，減少沾濕毯面。",
+    "descriptionSources": ["https://irobot.tw/products/roomba-plus/roomba-plus-405/"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -1927,7 +1948,8 @@
       "Combo 系列",
       "極夜黑"
     ],
-    "description": "iRobot Roomba 205 Combo 是次旗艦級掃拖機器人，這筆以 2026-07-11 台灣通路可查售價與規格整理。",
+    "description": "套房走道放不下大型集塵座，這台直接在機身內壓縮灰塵和碎屑，只需留出充電座的位置。採無袋式設計，也省去定期添購集塵袋。",
+    "descriptionSources": ["https://irobot.tw/products/roomba/roomba-205-combo/"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -2025,7 +2047,8 @@
       "自清潔",
       "全能機器人"
     ],
-    "description": "eufy Omni S2 搭配 12 合 1 自清潔基站，適合想減少日常清洗工作、家裡也有空間擺放大型基站的人。",
+    "description": "從硬地板掃到客廳地毯，機器人能調整吸力並抬起拖把。回到硬地時由自清潔滾筒加壓擦洗，適合家裡混用多種地面材質的人。",
+    "descriptionSources": ["https://eufy.com.tw/tw/products/t2081w11"],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -2129,7 +2152,8 @@
       "零纏繞伸縮滾刷",
       "自清潔基站"
     ],
-    "description": "eufy Omni E25 搭配活水洗地、伸縮滾刷與自清潔基站，適合需要經常拖洗硬地板的家庭。",
+    "description": "梳頭後的浴室門口常同時有落髮和腳印，伸縮滾刷能減少髮絲纏繞，再用活水洗地。回到自清潔基站後，少一道手洗拖布的工夫。",
+    "descriptionSources": ["https://eufy.com.tw/tw/products/t2353w11"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -2233,7 +2257,8 @@
       "白色機身",
       "全能入門定位"
     ],
-    "description": "eufy Omni C28 是次旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "每天遛狗回來都得擦玄關，活水洗地能帶走鞋印和爪印，伸縮滾刷也有助於處理散落的毛髮。清掃後可交給基站自動清潔。",
+    "descriptionSources": ["https://eufy.com.tw/products/t211aw10"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -2331,7 +2356,8 @@
       "旗艦版",
       "全能基站"
     ],
-    "description": "MOVA S70 Ultra Roller 是旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "想清掉電視櫃底下的灰塵，也要處理沙發前的飲料漬，這款旗艦版用薄型機身搭配滾筒洗地。挑選時可先量櫃底橫桿離地的高度。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBL5W-A900JXBY3"],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -2429,7 +2455,8 @@
       "全能基站",
       "貼邊清潔"
     ],
-    "description": "MOVA S70 Roller 是次旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "餐邊櫃底的餅乾碎屑和牆邊的醬汁痕跡，能用薄型機身搭配貼邊滾筒一次處理。櫃腳附近空間夠寬，機器人就能沿著櫃身掃拖。",
+    "descriptionSources": ["https://tw.mova.tech/collections/mova-robot-vacuums/products/mova-s70-roller"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -2526,7 +2553,8 @@
       "自動集塵座",
       "LG ThinQ 遠端操作與禁區設定"
     ],
-    "description": "LG R5-ULTIMATE1 可乾吸與濕拖，搭配自動集塵，支援 ThinQ App 遠端操作與禁區設定。",
+    "description": "出門後才想到客廳還沒打掃，可以用手機上的 LG ThinQ 啟動乾吸和濕拖，並將寵物水碗周圍設為禁區。回座後還會自動集塵。",
+    "descriptionSources": ["https://www.lg.com/tw/support/product-support/cs-R5ULTIMATE1/"],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -2624,7 +2652,8 @@
       "防撞、雷射壓力與懸崖感測器",
       "支援 LG ThinQ 遠端設定禁區"
     ],
-    "description": "LG R5-PROPLUS1 可同步吸塵與濕拖，以 360° LiDAR 繪製地圖，也能透過 LG ThinQ 設定清掃禁區。",
+    "description": "租屋處的電腦桌下有不少線材，先用雷射導航畫出房間地圖，再從手機設定禁區。其餘空間可以一邊吸灰塵一邊濕拖，減少來回清掃。",
+    "descriptionSources": ["https://www.lg.com/tw/vacuum-cleaners/robot-vacuums/r5-proplus1/"],
     "pros": [
       "吸塵與濕拖可同步進行",
       "可透過手機避開指定區域"
@@ -2723,7 +2752,8 @@
       "自動洗烘拖布",
       "官網標示 In Stock"
     ],
-    "description": "Shark PowerDetect NeverTouch Pro RV2820ZE 是旗艦級海外參考機型，換算 TWD 僅供比較，未含國際運費、進口稅與台灣保固。",
+    "description": "想把每天拖地前後的補水、洗布和晾乾都交給機器處理，這款美規掃拖機器人的基站可自動完成。帶回台灣前需確認基站電壓及插頭。",
+    "descriptionSources": ["https://www.sharkninja.com/shark-powerdetect-2-in-1-robot-vacuum-and-mop-with-nevertouch-pro-base/RV2820ZE.html"],
     "pros": [
       "官方頁目前有明確折扣價與庫存",
       "基站維護自動化程度高"
@@ -2822,7 +2852,8 @@
       "自清潔滾筒",
       "Cyclonic dock"
     ],
-    "description": "Dyson Spot+Scrub Ai 已由台灣官網正式販售，主打 AI 汙漬偵測、濕乾掃拖、自清潔滾筒與無集塵袋基站。",
+    "description": "地板上的咖啡漬有時要擦好幾遍，鏡頭能辨識污漬，讓機器人針對髒污加強清潔。滾筒會自行洗淨，回座後再透過氣旋系統收集灰塵。",
+    "descriptionSources": ["https://shop.dyson.tw/robot-vacuums/robot/dyson-spot-scrub-ai-black-217994-01"],
     "pros": [
       "台灣官方現貨與售後管道較明確",
       "濕拖、汙漬偵測與無集塵袋基站有特色"
@@ -2922,7 +2953,8 @@
       "Costco US exact-model 頁目前顯示 Unavailable",
       "海外購買需確認電壓、耗材與保固"
     ],
-    "description": "Roborock QX Revo 具掃拖與多功能基站；Costco US exact-model 頁目前無法購買，僅保留作海外規格與最後可驗證價格參考。",
+    "description": "這款美規掃拖機器人搭配多功能基站，方便每天清理餐桌下的碎屑和腳印。美國 Costco 頁面僅供規格參考，跨區使用前需確認電壓和保固。",
+    "descriptionSources": ["https://support.roborock.com/hc/en-us/articles/42020930374553-Roborock-QX-Revo-FCC-User-Manual", "https://www.costco.com/p/-/roborock-qx-revo-robot-vacuum-and-mop-with-multifunctional-dock/4000233271"],
     "pros": [
       "5500Pa、雙旋轉拖布與多功能基站規格完整",
       "掃拖與基站自動化完整"
@@ -3009,7 +3041,8 @@
       "85°C 洗拖布、50°C 烘乾與自動集塵",
       "6400mAh 電池；全方位工作站"
     ],
-    "description": "Xiaomi 2026 年新款台灣旗艦掃拖機器人，主打三重外擴清掃、滾刷活水洗地、35,000Pa 吸力、三攝 AI 避障與 6cm 越障。",
+    "description": "廚房門口有較高的單層門檻，這款在測試條件下最高可跨約 6 公分。進到廚房後，邊刷、滾筒與小圓拖布還能向外延伸，清理櫥櫃邊緣。",
+    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-robot-vacuum-6-max/specs/", "https://tw.buy.yahoo.com/gdsale/%E5%B0%8F%E7%B1%B3-Xiaomi-%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-6-Max-%E5%AE%98%E6%96%B9%E6%97%97%E8%89%A6%E9%A4%A8-12134974.html"],
     "pros": [
       "台灣官方規格與可信通路新品頁完整",
       "吸力、貼邊覆蓋、越障與低矮空間清潔規格突出",
@@ -3113,7 +3146,8 @@
       "單階 2.4cm／連續門檻 4cm",
       "75°C 熱水洗滾筒；PowerBoost 快充"
     ],
-    "description": "ECOVACS 2026 年高階滾筒掃拖款，補入 T80 OMNI 之上的 30,000Pa、AIVI 3D 4.0 與 75°C 洗滾筒比較位置。",
+    "description": "客餐廳連成一大片，寬 27 公分的活水滾筒可邊拖邊洗，每次經過都能擦到較寬的範圍。遇到牆邊還能向外伸出，貼著踢腳板清潔。",
+    "descriptionSources": ["https://www.ecovacs.com/tw/deebot-robotic-vacuum-cleaner/deebot-t90-pro"],
     "pros": [
       "台灣官方規格與可信通路新品頁完整",
       "滾筒、貼邊、防纏繞與避障規格全面",
@@ -3230,7 +3264,8 @@
       "ZeroTangle 4.0；AIVI 3D 4.0 避障",
       "單階 2.4cm／連續門檻 4cm；PowerBoost"
     ],
-    "description": "ECOVACS 2026 年台灣旗艦滾筒掃拖機，主打 FocusJet 定點增壓、滾筒遮罩與抬升、AIVI 3D 4.0 與高風量。",
+    "description": "炒菜時不小心滴了醬油，可以在手機上圈出髒污區域，讓水箱版機器人先定點噴水軟化污漬，再用滾筒交叉刷洗，省得整間廚房重拖。",
+    "descriptionSources": ["https://www.ecovacs.com/tw/deebot-robotic-vacuum-cleaner/x12-pro-omni-silver"],
     "pros": [
       "台灣官方旗艦規格與可信新品通路齊全",
       "滾筒遮罩、抬升與定點增壓適合混合地面",
@@ -3334,7 +3369,8 @@
       "5200mAh 電池",
       "全能基站：洗烘、集塵與底盤清潔"
     ],
-    "description": "Xiaomi 2026 年台灣中階全能基站款，以約萬元價格提供 15,000Pa、結構光避障、雙機械臂與自動洗烘集塵。",
+    "description": "櫃腳邊常有頭髮和棉絮，掃地和拖地各有一支機械臂能往外伸。主刷與邊刷都採防纏繞設計，適合常得用剪刀清理刷毛的家庭。",
+    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-robot-vacuum-h50-pro/"],
     "pros": [
       "台灣官方型號與可信自營通路可買",
       "萬元級具全能基站、結構光與雙機械臂",
@@ -3451,7 +3487,8 @@
       "LuLu 洗布座 40°C 熱風烘乾；清水 3.2L／污水 2.8L；含導板尺寸 41 x 48.6 x 39 cm",
       "主機變壓器與洗布座皆支援 100–240V、50/60Hz 輸入"
     ],
-    "description": "台灣 HOBOT 旗艦掃拖組合，以高頻往復擦地、7,000Pa 吸力、伸縮邊拖和水箱式 LuLu 洗布座，提供免集塵袋的完整洗烘補水體驗。",
+    "description": "瓷磚上留下乾掉的茶漬時，雷姬能噴水並每分鐘往復擦拭約一千三百次。搭配的洗布座會補水、洗布和熱風烘乾，機身也能壓縮集塵。",
+    "descriptionSources": ["https://hobot.kenk.com.tw/product_d.php?id=123&lang=tw&tb=1"],
     "pros": [
       "每分鐘 1,300 次往復拖地與 600g 下壓力，硬地板擦拭特色明確",
       "洗布座整合清洗、補水、40°C 烘乾與充電，不需安裝進排水",
@@ -3567,7 +3604,8 @@
       "63°C 熱風烘乾；最長 65 天自動集塵",
       "主機 35.2 x 35.3 x 8.98 cm；基座 40.2 x 47 x 45.1 cm"
     ],
-    "description": "Roborock Qrevo Edge 2 Flow 以 8.98cm 超薄機身、35,000Pa 吸力與持續清洗的活水滾筒，補強低矮家具與濕黏髒污的清潔能力。",
+    "description": "床下有浮塵、床邊又常有長髮，升降雷達收起後機身高約 8.98 公分，雙懸臂主刷能減少纏髮。活水滾筒則能接著擦掉地板上的腳印。",
+    "descriptionSources": ["https://taiwan.roborock.com/blogs/roborock-taiwan/%E5%85%A8%E6%96%B0%E8%B6%85%E8%96%84%E6%BB%BE%E7%AD%92%E6%B4%BB%E6%B0%B4%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%99%BB%E5%A0%B4-qrevo-edge-2-flow%E6%90%96%E6%BB%BE%E5%A4%A9%E7%8E%8B-%E6%B4%BB%E6%B0%B4%E5%8D%B3%E6%B7%A8%E6%93%BA%E8%84%AB%E5%A4%8F%E5%AD%A3%E9%BB%8F%E8%86%A9-%E5%BA%8A%E5%BA%95%E6%B2%99%E7%99%BC%E5%BA%95%E4%B8%80%E6%AC%A1%E6%8E%83%E6%B7%A8", "https://24h.pchome.com.tw/prod/DMBL1C-A900K7R6R"],
     "pros": [
       "35,000Pa 與活水滾筒兼顧吸塵、濕拖",
       "升降 LDS 讓 8.98cm 機身可深入低矮家具",
@@ -3684,7 +3722,8 @@
       "機器人最大功率 45W；集塵座最大功率 650W",
       "支援 Tapo App、多樓層地圖、禁區、房間與排程清掃"
     ],
-    "description": "5300Pa、LiDAR 與 3L 自動集塵補上 TP-Link／Tapo 智慧家庭生態系與入門自集塵路線；目前購買頁只提供到貨通知，需待恢復可購後確認價格。",
+    "description": "透天住家可以在手機上分樓層存地圖，平日排程清掃客廳，週末再把機器搬上樓清臥室。這款附自動集塵座，可將灰塵收進 3 公升集塵袋。",
+    "descriptionSources": ["https://www.tp-link.com/tw/smart-home/robot-vacuum/tapo-rv30-max-plus/v1%20%28black%29/"],
     "pros": [
       "5300Pa、LiDAR 與自動集塵在價格帶內規格突出",
       "3L 集塵袋減少日常倒塵頻率",
@@ -3794,7 +3833,8 @@
       "機器人尺寸：寬 35 x 深 35.2 x 高 11 cm；基座：寬 31 x 深 46.8 x 高 60.1 cm",
       "機器人集塵盒 0.3L、水箱 0.1L；110V / 60Hz、CNS 690 接地插頭"
     ],
-    "description": "EFR81223 是 Electrolux 台灣 2026 年推出的全能基座代表款，以 65°C 熱水洗布、60°C 烘乾、AI 避障與延伸拖布，補上不同於既有中國掃拖品牌的台灣官方售後比較。",
+    "description": "想在晚餐後一口氣清完廚房和餐廳，雙旋轉拖布能伸向櫥櫃底邊。基座可自動添加清潔劑、補水和回收污水，再用熱水洗布與熱風烘乾。",
+    "descriptionSources": ["https://www.electrolux.com.tw/appliances/robot-vacuums/efr81223/"],
     "pros": [
       "官方現貨、110V / 60Hz 與掃地機器人 2 年保固均有明確台灣證據",
       "自動集塵、補水、加清潔劑、洗布與烘乾整合完整",
@@ -3904,7 +3944,8 @@
       "電池額定 4,800mAh、標稱 5,200mAh；最長約 75 天免倒垃圾",
       "基座輸入 100–120V／50–60Hz；集塵 600W、熱水洗布 1,250W、烘乾充電 145W"
     ],
-    "description": "Xiaomi 2026 年台灣現售的次旗艦滾筒掃拖款，以 30,000Pa、活水滾筒、9cm 薄型機身與 4cm 越障補進較低於 Pro 的完整基座價位帶。",
+    "description": "家中有孩子常在地上玩，鏡頭能協助辨識散落的小物，活水滾筒則持續擦洗地面。機身高約 9 公分，挑選時也能一起量沙發底下的淨空。",
+    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-robot-vacuum-6/specs/"],
     "pros": [
       "活水滾筒持續刮洗，比傳統旋轉拖布更強調污水即時分離",
       "9cm 薄型機身與 4cm 雙段越障兼顧低矮家具和門檻",
@@ -4008,7 +4049,8 @@
       "基座尺寸：寬 36 x 深 28.9 x 高 58.2 cm；含延伸板深 47 cm",
       "基座輸入 100–120V／50–60Hz；集塵 650W、熱水洗布 1,200W、烘乾充電 120W"
     ],
-    "description": "Xiaomi 2026 年台灣現售高階滾筒掃拖款，以污漬辨識、主動複拖、遠端鏡頭和升降雷達，形成介於標準版 6 與既有 6 Max 間的功能比較。",
+    "description": "沿著餐桌找出滴落的飲料漬後，機器人能針對髒污再拖一次。升降式雷達收起後機身約高 9 公分，方便接著清潔低矮家具下方。",
+    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-robot-vacuum-6-pro/specs/"],
     "pros": [
       "可辨識污漬並決定複拖，讓滾筒洗地不只依固定路徑運作",
       "升降雷達維持 9cm 薄型機身，並保留 4cm 雙段越障",
@@ -4107,7 +4149,8 @@
       "原廠配件包含充電底座、電源供應器、拖地工具、拖布、邊刷、濾網與清潔刷",
       "電源供應器 ZD024D240100US：輸入100–240V／50–60Hz，輸出24V DC／1A；台灣說明書指定獨立110V插座"
     ],
-    "description": "HITACHI RV-X20P 是台灣官方仍列示的基礎雷射掃拖款，附小型充電底座但沒有自動集塵、洗布或烘布。以日立台灣公司貨與六千元級公開價補足入門品牌比較，不把它描述為2026新發表或技術旗艦。",
+    "description": "走道只想放小型充電座，可以選這款香檳金掃拖機器人。手機能儲存多張地圖並調整出水量，清掃後需自己倒集塵盒和清洗拖布。",
+    "descriptionSources": ["https://hitachi-homeappliances.com.tw/image/hsct/service/download/manual/RV-X20P%20%28EN-TW%29_240828.pdf#page=1", "https://www.trplus.com.tw/p/026018668?cateCode=EC_20120077"],
     "pros": [
       "LDS 地圖導航與 App 分區、水量、吸力調整可供基本日常掃拖",
       "小型充電底座不需大型洗烘基座或固定給排水",
@@ -4206,7 +4249,8 @@
       "附自動集塵與充電站、拖地工具、拖布x2、邊刷x2、濾網x2、清潔刷與集塵袋x3",
       "集塵座輸入100–120V／50–60Hz，充電狀態0.6A、集塵狀態9A，輸出24V DC／1.5A；台灣說明書指定獨立110V插座"
     ],
-    "description": "HITACHI RV-X20DPA 配備 4L 自動集塵站，與需要手動倒塵的 RV-X20P 不同。拖布仍須手洗晾乾。",
+    "description": "在家養貓、每天都得清理落毛，這款附 4 公升自動集塵站，能減少手動倒灰次數。濕拖時可從手機調整水量，拖完仍要自行洗布。",
+    "descriptionSources": ["https://hitachi-homeappliances.com.tw/image/hsct/service/download/manual/RV-X20DPA_%28EN_TW%29_240828.pdf#page=1", "https://www.3uo.tw/ecommerce/RV-X20DPA/"],
     "pros": [
       "自動回收集塵盒灰塵，可減少手動倒塵頻率",
       "LDS 地圖、分區及App吸力／水量調整適合基本日常掃拖",
@@ -4303,7 +4347,8 @@
       "主機 14.4V／75W；基站輸入 110V~50–60Hz，輸出 20V DC／2A／40W；集塵 650W、熱水清洗 400W、充電＋烘乾 89W",
       "尺寸：查不到；重量：查不到；台灣官方未明載可採用的本體／基站完整三軸尺寸與淨重"
     ],
-    "description": "Aqua 10 Pro Track 主機 RLR81CE 搭配 RCZE0308 基站，具履帶拖布、25,000Pa 吸力與高門檻越障。原購買頁已轉回品牌首頁，台灣售價與現貨待確認。",
+    "description": "晚餐後地板同時有飯粒和油印，可以選先掃後拖。履帶式拖布以約 45°C 的熱水擦洗，主機分開存放清水和污水，拖地途中也能清洗拖布。",
+    "descriptionSources": ["https://www.dreametech.com.tw/products/dreame-aqua-10-pro-track"],
     "pros": [
       "履帶拖布持續以清水側供水並回收污水，較能避免髒拖布反覆擦地",
       "4.2cm 單層／6cm 連續越障與升降 LDS，適合門檻或低矮家具較多的空間",
@@ -4409,7 +4454,8 @@
       "重量：查不到；未取得台灣 exact model 的主機與基站分件淨重，不以通路 5.1kg以上級距代替",
       "隨附配件：基站與延伸板、清潔刷、污水箱除臭模組、銀離子除菌模組、防纏邊刷、鰻魚滾刷 2.0、集塵袋等；清潔液／除臭液與活動贈品依訂單內容確認"
     ],
-    "description": "X60 Track 是追覓台灣在售的履帶式活熱水掃拖機器人，主機 RLR82DE 搭配 RCZE0204 基站。相較既有 Aqua 10 Pro Track，官方規格提高至 36,000Pa 並加入 AI 藍光髒污檢測，仍保留履帶邊拖邊洗與 6cm 連續越障。適合將熱水拖地、髒污辨識與基站維護負擔一起評估的高階使用者。",
+    "description": "家中幼犬偶爾在地板留下水漬，藍光偵測搭配雙鏡頭可協助辨識液體髒污。履帶拖布以熱水擦洗，使用後記得清理污水箱。",
+    "descriptionSources": ["https://www.dreametech.com.tw/products/x60-track"],
     "pros": [
       "履帶拖布邊拖邊洗，45°C 活熱水與雙水箱設計適合重視硬地拖洗的家庭",
       "AI 藍光髒污檢測、雙鏡頭與升降 LDS，兼顧髒污辨識與低矮區清潔",
@@ -4541,7 +4587,8 @@
       "尺寸：主機35 x 35 x 11.95／9.6 cm（LDS升／降）；基站42 x 43.2 x 50 cm（通路未標軸序）",
       "配件：Complete包含邊刷、滾筒拖布、塵袋、HEPA濾網、地面清潔液及寵物除臭液；依台灣配件清單"
     ],
-    "description": "以大水箱、活水滾筒及可升降導航補足大面積硬地板與寵物家庭的旗艦需求；機械越障與基站維護功能完整，但機身及基站占地需先量測。",
+    "description": "從磁磚走上地毯時，遮罩會隔開濕滾筒。台灣配件組另含寵物除臭液和備用塵袋，適合客廳有大面地毯、又常要清理寵物腳印的家庭。",
+    "descriptionSources": ["https://tw.mova.tech/collections/mova-robot-vacuums/products/mova-z70-ultra-roller-complete"],
     "pros": [
       "活水滾筒搭配雙伸出貼邊",
       "大水箱及熱水洗拖布降低手動換水頻率",
@@ -4653,7 +4700,8 @@
       "主機尺寸：長 35.6 x 寬 35.6 x 高 9.98 cm；主機重量 5.54 kg",
       "基座尺寸：寬 35 x 深 49.9 x 高 47.5 cm；基座重量 8.2 kg（全聯台灣同款規格）"
     ],
-    "description": "2026 新世代 Max 旗艦在既有 705 滾筒清潔之上增加熱霧預處理、較大 PowerSpin Max 滾筒及 SealForce 地毯清潔。台灣原代理及可信通路已可購，實際配送依地址與通路庫存。",
+    "description": "餐桌下乾掉的果汁漬，可以先用約 60°C 的熱霧軟化，再交給加壓滾筒刷洗。遇到地毯會抬起滾筒並放下遮罩，減少濕氣沾上毯面。",
+    "descriptionSources": ["https://irobot.tw/products/roomba-max/roomba-max-875/"],
     "pros": [
       "熱霧預處理加熱水滾筒，針對乾固污漬提供不同於 705 的清潔方式",
       "滾筒遮罩與抬升設計兼顧硬地和地毯切換",
@@ -4745,7 +4793,8 @@
       "主機長35.4 × 寬35.5 × 高9.98cm、4.95kg；基座深48.4 × 寬35 × 高47.5cm、8.15kg（PChome文字規格）",
       "5200mAh電池；Wi-Fi僅2.4GHz；通路標示隨附110V變壓器；頻率未標示"
     ],
-    "description": "Plus 675把既有405/505的雙旋轉拖布路線改為噴淋預處理與熱水滾筒，並增加30,000Pa吸力與主動割毛設計；比較用型號為極夜黑，供貨以 Yahoo 極夜黑單機賣場為準。",
+    "description": "廚房流理台前常有乾硬的醬汁點，這款極夜黑掃拖機器人會先高壓噴淋再用熱水滾筒擦洗。滾筒還能伸向櫥櫃邊，清理靠牆的細縫。",
+    "descriptionSources": ["https://irobot.tw/roomba-plus-675-combo-2026/"],
     "pros": [
       "高壓噴淋加滾筒刷洗，適合廚房餐區乾硬污漬",
       "割毛主刷、滾筒延伸及完整基座維護，補足既有505的清潔選項",
@@ -4839,7 +4888,8 @@
       "Wi-Fi僅2.4GHz；不適用黑色深色地板及未密封硬木地板",
       "隨附主機、AutoEmpty基座、集塵袋、電池、側刷、主刷、濾網、電線及纖維拖布"
     ],
-    "description": "2026入門115系列以7.89cm纖薄機身、15,000Pa、延伸側刷與震動拖地補充既有205壓縮集塵路線；這筆選定含AutoEmpty基座版本，適合願意自行洗布但想減少倒塵的小家庭。",
+    "description": "沙發底下容易積毛絮，約 7.89 公分高的機身可搭配延伸側刷深入清掃。這款附自動集塵座，震動拖布仍要手洗晾乾，也不適用深色地板。",
+    "descriptionSources": ["https://irobot.tw/products/roomba/roomba-115-combo/", "https://24h.pchome.com.tw/prod/DMBL0J-A900KG6A1"],
     "pros": [
       "纖薄主機與小型集塵座較容易安排在小空間",
       "15,000Pa、延伸側刷及LiDAR建圖提供清楚的入門功能組合",
@@ -4937,7 +4987,8 @@
       "重量：本輪台灣原頁未列可核實主機／基站淨重；PChome的5.1kg以上是篩選級距，不當精確淨重",
       "電力：已讀台灣官方／通路未列基站額定輸入電壓／頻率，購前核對台灣銘牌，不借用海外近名機種"
     ],
-    "description": "T80S PLUS把32路增壓活水滾筒、40,000Pa及100°C基站洗布加入T80價位帶，官方比較表明確與舊T80 OMNI區分。台灣PChome本輪可購14999元，保留原T80讓清潔方式、價差與現有口碑可一同比較。",
+    "description": "租屋處不方便接水管，這款水箱版以多路出水沖洗滾筒，邊拖邊帶走髒污。回到基站後可用最高 100°C 熱水洗滾筒，再以熱風烘乾。",
+    "descriptionSources": ["https://storetw.ecovacs.com/zh-tw/products/t80s-plus"],
     "pros": [
       "台灣完整新品通路可購，公開價14999元且有1年保固",
       "滾筒活洗、外擴貼邊和100°C基站洗布集中在較低預算帶",
@@ -5044,7 +5095,8 @@
       "重量：本輪台灣原頁未列可核實主機／基站淨重；PChome的5.1kg以上為篩選級距",
       "電力：已讀台灣官方／通路未列基站額定輸入電壓／頻率，購前核對台灣銘牌，不借用海外近名機種"
     ],
-    "description": "X12S PRO是台灣官方明列的X12跨代升級款，增加風機/氣流、熱水滾筒與全鏈自淨設計，並保留噴清潔液預處理。此筆只收台灣水箱版完整機組，沒有用海外OmniCyclone或台灣上下水款替代規格與價格。",
+    "description": "家裡常開伙，水箱版可先噴灑清潔液軟化油漬，再讓滾筒加壓刷洗。基站能同時烘乾塵盒和滾筒，也會加熱污水箱來減少異味。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBL0L-A900KDK7Y"],
     "pros": [
       "台灣官方明列相對X12的跨代升級，53AW與27L/s提供Pa以外的比較指標",
       "噴溶、熱水滾筒與風水路自淨，涵蓋油膜、乾固污與回洗維護需求",
@@ -5151,7 +5203,8 @@
     "功率：機身75W、基座600W、低壓支系熱洗1200W；避免與其他高功率器具共用延長線",
     "耗材：專用拖布、袋、濾網、清潔劑與除臭模組需定期更換；實際庫存另確認"
   ],
-  "description": "台灣官方2026年8月推出的全能基座高階系列，補充RV30 Max Plus的自動集塵取向；自動拆卸拖布和熱洗熱烘適合硬地板/地毯混合家庭。",
+  "description": "臥室鋪地毯、客廳鋪磁磚，可以讓機器人在基座卸下拖布再去吸地毯。回到硬地清潔時，伸縮拖臂能往外探，擦到牆邊和桌腳周圍。",
+  "descriptionSources": ["https://www.tp-link.com/tw/smart-home/robot-vacuum/tapo-rv50-pro-omni/"],
   "pros": [
     "台灣版 110V，品牌提供一年保固",
     "支援拖布拆卸、熱洗熱烘及伸縮拖臂",
@@ -5239,7 +5292,8 @@
     "機身直徑 28.6 cm、高 9.5 cm；基站占地約 0.13 m²（台灣原廠估值）",
     "基站輸入 110V／50–60Hz，主機額定輸入 20V／1A"
   ],
-  "description": "mini 2 保留迷你圓形機身，台灣版加入 10,000Pa、防纏主邊刷與含自動集塵、洗拖布、烘乾的基站，適合桌椅與家具間距緊密的空間。",
+  "description": "小套房擺了不少桌椅，直徑約 28.6 公分的白色機身較容易穿過椅腳間隙。水箱式基站只占約 0.13 平方公尺，還能集塵、洗布及烘乾。",
+  "descriptionSources": ["https://www.ecovacs.com/tw/deebot-robotic-vacuum-cleaner/deebot-mini-2-white"],
   "pros": [
     "28.6 cm 直徑適合通過較窄的桌椅間距",
     "基站同時提供集塵及洗烘拖布",
@@ -5342,7 +5396,8 @@
     "主機標示 340 × 342 × 98 mm，充電座 130 × 121 × 95 mm（依原廠順序），淨重含配件約 4 kg",
     "台規供電器 AC 100–240V／50–60Hz，使用 2.4GHz Wi-Fi"
   ],
-  "description": "小米 S60 將聲波震動平板拖布與基本充電座帶到入門價位，體積較小，但須自行清理集塵盒和拖布。",
+  "description": "孩子吃完點心，打開米家就能指定餐桌附近清掃，吸走餅乾屑再用聲波震動拖布擦去黏腳的糖漬。台灣版隨機搭配小型充電座。",
+  "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-robot-vacuum-s60/specs/"],
   "pros": [
     "單一小型充電座容易安排空間",
     "支援預約、分區及選擇三段給水",
@@ -5447,7 +5502,8 @@
     "電池：4800mAh額定／5200mAh標稱；續航以實際模式與地面為準",
     "維護：自行清洗污水箱、濾網與基座；集塵袋、拖布與刷具為耗材，勿自行加入未核准清潔液"
   ],
-  "description": "台灣標準H50以萬元內價帶提供自動集塵、洗布及乾燥基站，與既有H50 Pro分開比較。台灣官方規格確認主機OV43GL與100–120V／50–60Hz基座；仍須整理地面線材並持續保養水箱。",
+  "description": "家有短毛地毯，可以先在米家設定地毯區，讓雙旋轉拖布經過時自動抬高。長毛或帶流蘇的地毯則建議劃為禁區，避免纏住刷頭。",
+  "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-robot-vacuum-h50/specs/"],
   "pros": [
     "較低預算也能取得自動集塵與洗布基站",
     "官方明示台灣電力、3.7kg機身與93mm機高",
@@ -5546,7 +5602,8 @@
     "供電：基座110V~50–60Hz，輸出20V⎓2A；主機14.4V電池",
     "維護／耗材：定期清主刷/邊刷/感測器、清污水箱/濾芯，集塵袋及清潔液另購；2.4GHz Wi-Fi與MOVA App"
   ],
-  "description": "台灣現售E50 Pro Ultra R6710T以雙旋轉拖布、100°C熱水洗拖布與機械臂貼邊補上中階全能基站選擇；與在冊S70/Z70滾筒款的清潔型態不同，保留現售舊款一併比較。",
+  "description": "餐廳角落既有飯粒又有湯漬，伸縮邊刷能先掃出碎屑，外擴雙旋轉拖布再貼邊擦洗。這款白色台灣版回座可熱水洗布，污水仍需定期倒掉。",
+  "descriptionSources": ["https://tw.mova.tech/products/mova-e50-pro-ultra"],
   "pros": [
     "台灣110V/50–60Hz完整機組，公開價與現貨購買動作可交叉核對",
     "熱水洗拖布、熱風烘乾與伸縮貼邊具備，價格低於多數旗艦滾筒款",
@@ -5640,7 +5697,8 @@
     "主機高 9.5 cm，原廠回站圖標示基座寬 33.8 cm、深 45.9 cm、整組高 50 cm，須另留活動空間",
     "台灣通路整組標示 110V，未另列基站型號與頻率。未核實台灣版主機額定輸入。"
   ],
-  "description": "T90S PRO 採用增壓熱水滾筒，適合需要經常拖洗的硬地板。回站時可蒸洗滾筒並烘乾塵盒，100°C 是基站蒸洗規格，地面實際接觸溫度未標示。",
+  "description": "玄關灰塵多，廚房又常有油印，增壓熱水滾筒能邊洗邊拖。打掃結束回站後，可用熱水蒸洗滾筒，再以約 63°C 熱風同步烘乾滾筒和塵盒。",
+  "descriptionSources": ["https://storetw.ecovacs.com/zh-tw/products/t90s-pro"],
   "pros": [
     "32 路供水配合滾筒拖地",
     "回站可同步烘乾滾筒與塵盒",
@@ -5760,7 +5818,8 @@
     "基座 RCXE0907 寬 39 × 深 45.3 × 高 49.9 cm，清水箱 4.2 L、污水箱 3 L、集塵袋 3.2 L，重量未標示",
     "6,400 mAh 電池，充電約 3 小時，回座可集塵、熱水洗布和烘乾"
   ],
-  "description": "與 X60 Track 的履帶式拖布不同，這款以可伸出的雙關節圓形拖布清理櫃腳和窄縫。雷達能縮回機身，讓機器進到較低的家具下方。",
+  "description": "沙發前緣和櫃子底下常有一條灰線，雙關節拖布能向外伸入，邊刷也能伸出去掃。這款光澤黑水箱版可回座集塵、洗布和烘乾。",
+  "descriptionSources": ["https://www.dreametech.com.tw/products/x60-ultra-extreme"],
   "pros": [
     "邊刷與拖布可分別伸出，方便清理牆邊及櫃底",
     "基座能自動清空集塵盒、補水及清洗拖布"
@@ -5882,7 +5941,8 @@
     "動態雷射導航、雙線雷射感測、可外擴邊刷，基座可自動集塵及洗烘滾筒",
     "5,200 mAh 電池，充電約 3.5 小時"
   ],
-  "description": "拖地時，機身持續向滾筒供應清水並分開收集污水，適合經常清理餐桌附近硬地板的家庭。購買前請核對一般水箱版的主機和基座型號。",
+  "description": "小孩吃飯滴落的湯汁容易被踩到別處，這款水箱版用 27 公分寬的滾筒擦地，同時刮走髒水，分開收進污水箱。回站後會自動洗烘滾筒。",
+  "descriptionSources": ["https://www.dreametech.com.tw/products/aqua-10-roller"],
   "pros": [
     "清水和污水分開儲存，拖地時同步清潔滾筒",
     "回座自動集塵與烘乾，可減少手洗拖布次數"

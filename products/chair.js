@@ -32,7 +32,8 @@
       "透氣椅面",
       "可調支撐"
     ],
-    "description": "iRocks T07 Plus 是台灣通路中售後、價格與人體工學口碑都很均衡的長坐型電腦椅。",
+    "description": "伏案畫圖時想把椅子拉近桌邊，可收起 5D 扶手並讓椅背微微前傾。星空藍款採高彈力網布，座深能前後滑動調整。",
+    "descriptionSources": ["https://www.i-rocks.com.tw/web/product/product_in.jsp?lang=tw&pd_no=PD1658815288091", "https://24h.pchome.com.tw/prod/DQBJ4C-A900JM0HG"],
     "pros": [
       "台灣品牌售後好溝通",
       "規格與價格均衡",
@@ -131,7 +132,8 @@
       "美製黑網",
       "辦公椅"
     ],
-    "description": "Ergohuman 在人體工學椅市場口碑成熟，特仕版 2.0 價格比高階款更容易入手。",
+    "description": "習慣把前臂靠在扶手上打字，可用 3D 扶手調整手肘位置。特仕版 2.0 採美製黑色網布，適合偏好通風坐感的辦公空間。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCAKHP-A900HEQ4H"],
     "pros": [
       "人體工學口碑佳",
       "網椅透氣",
@@ -237,7 +239,8 @@
       "入門價位",
       "台灣品牌"
     ],
-    "description": "T08 Plus 比工學網椅便宜，仍保留 iRocks 品牌與較完整的電腦椅支撐。",
+    "description": "喜歡厚實泡棉坐墊和皮革觸感，這款電腦椅採鋼製骨架與高密度成型泡棉。4D 扶手能配合鍵鼠位置調整，另附腰枕與頸枕。",
+    "descriptionSources": ["https://www.i-rocks.com.tw/web/product/product_in.jsp?lang=en&pd_no=PD1607478190577"],
     "pros": [
       "價格相對低",
       "品牌售後加分",
@@ -336,7 +339,8 @@
       "辦公椅",
       "白色"
     ],
-    "description": "T03 NEO 偏輕量辦公網椅，適合不想要厚重電競椅的人。",
+    "description": "灰網白框的椅背可調四段高度，座面採防潑水成型泡棉。習慣在書桌前寫字的人，能利用微前傾椅背與可調腰靠找到支撐點。",
+    "descriptionSources": ["https://www.i-rocks.com.tw/web/product/product_in.jsp?lang=tw&pd_no=PD1725949463667", "https://24h.pchome.com.tw/prod/DQBJ4C-A900HS19G"],
     "pros": [
       "網椅透氣",
       "外型清爽",
@@ -441,7 +445,8 @@
       "五年保固",
       "辦公椅"
     ],
-    "description": "T05 Plus 走更高階的長時間辦公椅定位，適合把椅子視為工作設備的人。",
+    "description": "夏天容易覺得背部和大腿悶熱，可考慮這款台製全網椅。座面能前後移動，頭枕和椅背後傾阻力也能配合坐姿調整。",
+    "descriptionSources": ["https://www.i-rocks.com.tw/web/product/product_in.jsp?lang=tw&pd_no=PD1594955890237", "https://24h.pchome.com.tw/prod/DEBH2S-A900AWIZ2"],
     "pros": [
       "台灣製造與保固明確",
       "長坐支撐更完整",
@@ -546,7 +551,8 @@
       "台灣製造",
       "透氣"
     ],
-    "description": "T27 用網布與人體工學支撐切入，定位比入門椅更適合長坐。",
+    "description": "喜歡有彈性的網面，又在意腰靠凸出程度，可選雲岩網椅。椅背能上下調整，腰靠可改變深淺，適合常在桌前閱讀與打字的人。",
+    "descriptionSources": ["https://www.i-rocks.com.tw/web/product/product_in.jsp?pd_no=PD1705454198752", "https://24h.pchome.com.tw/prod/DCBE2L-A900HA2WP"],
     "pros": [
       "透氣支撐較完整",
       "台灣品牌",
@@ -651,7 +657,8 @@
       "電競椅",
       "自行組裝"
     ],
-    "description": "Razer Fujin 比傳統賽車椅更像辦公網椅，兼顧遊戲品牌與透氣性。",
+    "description": "打完一局往後靠著看回放，椅背與座墊會同步調整。這款網布電競椅搭配 3D 扶手，適合遊戲時希望背部通風的玩家。",
+    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-chairs/razer-fujin", "https://24h.pchome.com.tw/prod/DCBT0K-A900GSDTK"],
     "pros": [
       "網椅透氣",
       "Razer 品牌辨識高",
@@ -756,7 +763,8 @@
       "高背",
       "黑綠配色"
     ],
-    "description": "Iskur V2 是 Razer 代表電競椅，適合重視包覆與遊戲房一致風格的人。",
+    "description": "玩遊戲時常左右側身或向前靠，黑綠配色的高背電競椅搭載 6D 自適應腰部支撐，能依身形調整腰靠位置與凸出程度。",
+    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-chairs/razer-iskur-v2", "https://24h.pchome.com.tw/prod/DCBE2L-A900HBXCK"],
     "pros": [
       "品牌與外觀強",
       "腰部支撐取向",
@@ -852,7 +860,8 @@
       "黑色",
       "Razer"
     ],
-    "description": "Razer Enki 價格比 Iskur V2 低，適合想要 Razer 電競椅但控制預算的人。",
+    "description": "偏好寬坐墊、肩膀兩側想保留活動空間，這款黑色電競椅提供 54 公分寬的椅墊與外展肩部曲線，椅背另有內建腰部支撐。",
+    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-chairs/razer-enki", "https://24h.pchome.com.tw/prod/DSBC07-A900FB87J"],
     "pros": [
       "椅背與座面適合長時間桌前使用",
       "黑色外型低調",
@@ -946,7 +955,8 @@
       "全功能",
       "原廠授權代理"
     ],
-    "description": "Aeron 是高階人體工學椅標竿，這筆選授權代理通路，售後可信度優先於最低價。",
+    "description": "身形較高大、一般辦公椅坐起來偏窄，可優先試坐石墨黑全功能 C 尺寸。網布座面和椅背透氣，試坐時可比較椅緣與膝窩的距離。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCBV09-A900IUC3Q"],
     "pros": [
       "經典高階椅",
       "授權代理較安心",
@@ -1052,7 +1062,8 @@
       "高階辦公椅",
       "Steelcase"
     ],
-    "description": "Steelcase Karman 是高階辦公椅選項，價格高但品牌與長期辦公口碑很強。",
+    "description": "常從鍵盤轉身看副螢幕，這款辦公椅的彈性框架與 Intermix 織面會跟著身體移動，方便在不同坐姿之間切換。",
+    "descriptionSources": ["https://www.steelcase.com/asia-en/products/office-chairs/steelcase-karman/", "https://www.funatwork.com.tw/product/karman"],
     "pros": [
       "國際高階品牌",
       "長時間辦公定位",
@@ -1152,7 +1163,8 @@
       "升級款",
       "辦公椅"
     ],
-    "description": "Backbone Kangaroo Pro 以萬元內人體工學椅切入，是 iRocks 以外的中價位選項。",
+    "description": "希望網布椅背透氣，又喜歡柔軟坐感，這款袋鼠椅採泡棉座墊與子母雙框設計。椅背可分三段鎖定，方便在辦公和休息間切換。",
+    "descriptionSources": ["https://www.backbone.tw/products/kangaroo", "https://24h.pchome.com.tw/prod/DQBJ0A-A900IGLW6"],
     "pros": [
       "價格不到萬元",
       "網椅取向",
@@ -1252,7 +1264,8 @@
       "入門價位",
       "辦公椅"
     ],
-    "description": "AOTTO 這款是低預算入門椅，適合臨時工作位或不想先投入太多的人。",
+    "description": "居家辦公想分別照顧頭部和腰部的支撐，可用 3D 頭枕搭配可調式腰靠。網布椅背讓靠著開會時仍有空氣流通。",
+    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/301959"],
     "pros": [
       "價格非常低",
       "網布透氣",
@@ -1352,7 +1365,8 @@
       "電競椅",
       "入門價位"
     ],
-    "description": "IONRAX OC2 偏入門電競椅，價格低，適合預算有限但想要躺椅結構的人。",
+    "description": "白天當電腦椅、午休想直接往後躺，這款坐躺兩用椅的椅背可後仰至 150 度，靠牆擺放時記得預留向後伸展的空間。",
+    "descriptionSources": ["https://www.momoshop.com.tw/product/8998552"],
     "pros": [
       "價格低",
       "坐躺兩用",
@@ -1451,7 +1465,8 @@
       "COUGAR",
       "大型椅身"
     ],
-    "description": "COUGAR TITAN PRO V2 是偏傳統電競椅的大型選擇，適合喜歡包覆與遊戲風格的人。",
+    "description": "肩背寬厚的玩家可試坐這款大型高背電競椅。內建 LiftBack 腰靠能依坐姿調整支撐角度與壓力，另有磁吸式記憶泡棉頸枕。",
+    "descriptionSources": ["https://cougargaming.com/tw/products/chairs/titan-pro-v2/", "https://24h.pchome.com.tw/prod/DQBJ6Z-A900JIKKR"],
     "pros": [
       "電競品牌成熟",
       "椅身大",
@@ -1556,7 +1571,8 @@
       "2D 頭枕",
       "網椅"
     ],
-    "description": "MARSRHINO CORSA 補進本分類比較池，重點是高彈力椅背、3D 扶手、2D 頭枕，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "一邊看教學影片、一邊照著打字，可分別用 2D 頭枕與 3D 扶手調整支撐位置。高彈力網布椅背能順著背部動作伸展。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ0A-A900JSBYX"],
     "pros": [
       "規格完整",
       "價格低於進口人體工學椅"
@@ -1658,7 +1674,8 @@
       "電腦椅",
       "人體工學"
     ],
-    "description": "Artso ARC Chair 補進本分類比較池，重點是仿生曲線、辦公椅、電腦椅，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "喜歡流線外型的書房椅，可留意一體成型的仿生曲線與植絨網布。讀到一半想放鬆，椅背可向後傾斜 30 度。",
+    "descriptionSources": ["https://buy.artso.com.tw/SalePage/Index/9582666?lang=zh-TW", "https://24h.pchome.com.tw/prod/DCAKI5-A900HAAZA"],
     "pros": [
       "外型比一般網椅柔和",
       "適合居家辦公"
@@ -1762,7 +1779,8 @@
       "升降",
       "後仰"
     ],
-    "description": "AOTTO 訂製款 補進本分類比較池，重點是電競椅、透氣皮革、升降，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "想用賽車風格布置遊戲區，這款訂製電競椅採透氣皮革。座椅能升降以配合桌高，從鍵鼠換成手把時也能往後靠坐。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ6Z-A900HNDMY"],
     "pros": [
       "價格親民",
       "包覆感比網椅強"
@@ -1867,7 +1885,8 @@
       "透氣",
       "辦公椅"
     ],
-    "description": "IDEA 享愜 補進本分類比較池，重點是護腰、多段調整、透氣，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "辦公時希望腰部有支撐，也在意夏天靠坐的透氣感，可試坐享愜的多段調整款，先確認支撐位置能否配合打字與後靠閱讀的姿勢。",
+    "descriptionSources": ["https://www.findprice.com.tw/g/%E8%AD%B7%E8%85%B0%E9%80%8F%E6%B0%A3%E8%BE%A6%E5%85%AC%E6%A4%85", "https://www.findprice.com.tw/g/idea%20%E8%BE%A6%E5%85%AC%E6%A4%85"],
     "pros": [
       "護腰與透氣性兼顧",
       "價格適合入門升級"
@@ -1963,7 +1982,8 @@
       "高支撐",
       "中高階"
     ],
-    "description": "Artso 巴哈椅 補進本分類比較池，重點是人體工學、辦公椅、高支撐，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "常在座位上午休，巴哈椅的隱藏式腳踏可拉出承托雙腿。分離式網布椅背能調整八段腰靠深淺，椅背傾仰也可分四段鎖定。",
+    "descriptionSources": ["https://buy.artso.com.tw/SalePage/Index/11022335", "https://24h.pchome.com.tw/prod/DQBJ0R-A900JA4SV"],
     "pros": [
       "支撐感比入門椅好",
       "適合長時間辦公"
@@ -2061,7 +2081,8 @@
       "辦公椅",
       "Costco 評價 4.7 / 425 則"
     ],
-    "description": "Ergoking 171 S Plus 是 Costco 評論數很高的人體工學椅，適合想要台灣通路售後與退貨保障的人。",
+    "description": "想在膝後留些空間，可前後調整坡型座墊的深度。這款網布辦公椅坐寬 54 公分，搭配四段升降椅背與可調寬窄的扶手。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Ergoking-Mesh-Chair-171-S-Plus/p/132324"],
     "pros": [
       "Costco 425 則評論、4.7 分",
       "網布椅背適合長時間辦公"
@@ -2161,7 +2182,8 @@
       "PU / 聚酯 / 金屬結構",
       "Costco 評價 4.8 / 13 則"
     ],
-    "description": "Costco 評價不錯的電腦椅候選，補進電競椅價位帶比較。",
+    "description": "偏好彈簧坐墊的支撐感，這款黑紅電競椅將獨立筒藏在座面內。頭枕與扶手可上下調整，椅背也能在後仰途中選定角度固定。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/True-Innovations-Insight-Gaming-Chair-Black-Red/p/1861987"],
     "pros": [
       "價格比高階人體工學椅低",
       "好市多正常新品頁"
@@ -2262,7 +2284,8 @@
       "鋼 / PVC / PU 結構",
       "Costco 評價 4.8 / 5 則"
     ],
-    "description": "Costco 評價不錯的電腦椅候選，補進電競椅價位帶比較。",
+    "description": "房間以灰色布沙發和木質書桌為主，可搭配這款灰色布面電競椅。整椅高約 140 公分，擺在窗邊時可先比對窗台與椅背高度。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Anda-Seat-Fabric-Gaming-Chair-Gray/p/151433"],
     "pros": [
       "價格比高階人體工學椅低",
       "好市多正常新品頁"
@@ -2362,7 +2385,8 @@
       "主動彈性網布腰靠",
       "可加購無段放鬆腳踏"
     ],
-    "description": "Backbone 於 2026 年 7 月推出的全網布人體工學椅，以多段椅背、傾仰、扶手、頭枕與腰靠調整補足工作、娛樂與休息情境。",
+    "description": "椅背和座面都採網布，夏天坐著剪片也能保持通風。六段椅背高度搭配彈性腰靠，休息時可以從四段後仰角度中挑選。",
+    "descriptionSources": ["https://www.backbone.tw/products/orca"],
     "pros": [
       "台灣官方現貨、三年主體保固",
       "全網布與多段支撐調整完整"
@@ -2464,7 +2488,8 @@
       "Class 4 氣壓棒",
       "承重 113 kg"
     ],
-    "description": "iRocks 於 2026 年推出的台灣製人體工學椅，以可調座深、4D 扶手、三段傾仰與高彈力網眼椅背補足七千元內的工作與遊戲座椅選擇。",
+    "description": "大腿較長或坐下常碰到膝窩，可沿滑軌前後移動泡棉座墊。4D 扶手能改變角度，椅背有三段後仰鎖定，背後還藏有掛鉤。",
+    "descriptionSources": ["https://www.i-rocks.com.tw/web/about/news_in.jsp?lang=tw&np_no=NP1782875335452"],
     "pros": [
       "台灣通路現貨、全椅兩年保固",
       "座深、扶手與傾仰調整在同價位帶完整"
@@ -2567,7 +2592,8 @@
       "重量：15 kg",
       "承重：120 kg"
     ],
-    "description": "STRYDER 以低調布面、高椅背、加大泡棉座墊與可上掀扶手切入居家工作／娛樂混合情境，補足清單中七千元內非網布、可收扶手的寬座選項。",
+    "description": "書桌下方有抽屜、扶手容易卡住時，可將兩側扶手向上掀起再推入椅子。黑色仿亞麻高背椅配有加大泡棉坐墊及可調式頭枕。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ0A-A900JCVY5"],
     "pros": [
       "可上掀扶手方便貼近桌面或騰出空間",
       "120 kg 承重、加大座墊與可調頭枕適用身形範圍廣",
@@ -2683,7 +2709,8 @@
       "尺寸：寬 73.5 x 深 48-55 x 高 116-131 cm",
       "承重：120 kg"
     ],
-    "description": "SIDIZ T50 是韓國長銷的多調整人體工學椅，補進九千元級、具座深與座墊傾角調整的非電競椅選項。",
+    "description": "習慣前傾寫字、往後靠著閱讀，原版 T50 可調座深與座墊傾角。同步傾仰機構搭配網布椅背、泡棉座面和 3D 扶手。",
+    "descriptionSources": ["https://www.sidiz.com.tw/blogs/news/best-ergonomic-office-chairs-2026", "https://www.sidiz.com/pages/helpcenter"],
     "pros": [
       "頭枕、腰靠、扶手、座深與傾仰可調範圍完整",
       "網背搭配泡棉座墊，兼顧背部通風與坐墊支撐",
@@ -2795,7 +2822,8 @@
       "重量：27.6 kg；此為商品重量，未使用 88×69×37 cm 包裝尺寸",
       "隨附：記憶泡棉頭枕與自行組裝所需椅身組件；贈品依通路活動，不折抵參考價"
     ],
-    "description": "Iskur V2 的 NewGen 直接後繼款保留動態腰靠與 4D 扶手，改用第 2 代 EPU 皮革和雙密度冷固化泡棉。完整椅身採黑色台灣公司貨自行安裝版本，久坐舒適度仍應親自試坐。",
+    "description": "玩遊戲常隨畫面左右移動身體，可用 HyperFlex 動態腰靠調整高低與深淺。黑色 NewGen 款配有 4D 扶手和記憶泡棉頭枕。",
+    "descriptionSources": ["https://www.pcparty.com.tw/products/razer-iskur-v2-newgen-gaming-chair"],
     "pros": [
       "腰靠可隨姿勢動作並細調高低／前後",
       "4D 扶手與 152° 後躺，調整項目完整",
@@ -2896,7 +2924,8 @@
       "維護／配件：二代泡棉與網布座墊可另購替換；依產品組裝指南安裝，先清潔椅輪與滑動部位",
       "售後／配送：官方5年服務，但椅墊／椅套／網布等耗材為付費保固；外島不配送／安裝"
     ],
-    "description": "T50的明確第二代，重做腰靠、加寬網布頭枕及調整扶手高度，並提供可更換座墊。此版保留泡棉座面，與AIR全網版本分列比較。",
+    "description": "喜歡網背透氣與泡棉坐墊的包覆感，T50 二代黑框款可調腰靠高度及深度。4D 扶手能改變寬窄，想換網座可另購。",
+    "descriptionSources": ["https://www.sidiz.com.tw/products/t50-2nd?variant=46548627980484"],
     "pros": [
       "新腰靠、310mm網布頭枕及4D扶手",
       "二代座墊結構可替換、官方有在台門市試坐",
@@ -2990,7 +3019,8 @@
       "維護／配件：二代泡棉與網布座墊可另購替換；依產品組裝指南安裝，先清潔椅輪與滑動部位",
       "售後／配送：官方5年服務，但椅墊／椅套／網布等耗材為付費保固；外島不配送／安裝"
     ],
-    "description": "T50的明確第二代，重做腰靠、加寬網布頭枕及調整扶手高度，並提供可更換座墊。AIR以全網座面偏透氣取向，與泡棉版坐感分列比較。",
+    "description": "偏好全網布坐感，T50 AIR 二代的座面和椅背都能透氣，另附椅套。同步傾仰可調五段活動範圍，無法固定在單一後仰角度。",
+    "descriptionSources": ["https://www.sidiz.com.tw/products/t50-air-2nd?variant=46552049778884"],
     "pros": [
       "新腰靠、310mm網布頭枕及4D扶手",
       "二代座墊結構可替換、官方有在台門市試坐",
@@ -3081,7 +3111,8 @@
       "重量：PC PARTY 同料號規格列成品約 27.6 kg",
       "保固：台灣購買頁列 3 年機構零件保固，不含正常磨損"
     ],
-    "description": "Iskur V2 X NewGen 採內置腰靠及 2D 扶手，黑綠版本具第二代 EPU 皮革和高密度泡棉坐墊。",
+    "description": "喜歡固定式腰部支撐、不常調整腰枕，可選黑綠色 X NewGen 電競椅。配有 2D 扶手與 CoolTouch 表層，未附獨立頭枕。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ6Z-A900K1MUE"],
     "pros": [
       "固定腰部支撐與 152° 椅背角度",
       "黑綠版同型台灣供貨及三年機構保固可查",
@@ -3187,7 +3218,8 @@
       "燈效：Chroma RGB，可經 2.4 GHz USB 接收器連接電腦或以 Bluetooth LE 連接手機控制",
       "保固：台灣通路標示機構三年，電子零件兩年，除外項目依保固條款"
     ],
-    "description": "具固定弧形腰靠、2D 扶手、鋼製底座與布面泡棉。Soma Chroma 著重 Chroma RGB 燈效，可由椅上面板與連線裝置控制。",
+    "description": "想讓直播背景也有彩色燈效，這款黑色布面電競椅可從電腦或手機控制 Chroma RGB。雙密度泡棉座墊搭配可後仰的椅背。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCBT0K-A900KA99K"],
     "pros": [
       "固定弧形腰靠與最大 155° 後仰",
       "台灣官網明示 150 kg 最大承重與座面尺寸",

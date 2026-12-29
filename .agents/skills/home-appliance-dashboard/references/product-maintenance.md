@@ -4,6 +4,8 @@ Use this reference for recurring catalog work: new products, price/link/image up
 
 ## Baseline
 
+- Write a distinct Traditional Chinese `description` for each SKU. Lead with a practical use case and verified features, including variant limits. Cite the corresponding manufacturer or retailer page in `descriptionSources` as an array of HTTPS links. Keep these fields when refreshing offers. Recheck sources when the model or variant changes. Run `npm run check:data` and follow the appliance-semantic-index skill to refresh search.
+
 - Read `AGENTS.md`, `README.md`, `assets/js/config.js`, `tools/dashboard-contract.js`, and `tools/read-dashboard-products.js`.
 - Treat `assets/js/config.js` `meta` and `tools/dashboard-contract.js` as the code-side source for product/category counts and dates.
 - Keep every category at 20+ products, preserve required brand/category coverage, and update research JSON files whenever evidence-backed fields change.
@@ -101,7 +103,7 @@ https://ecapi-cdn.pchome.com.tw/ecshop/prodapi/v2/prod?id=<PID>&fields=Id,Name,N
 
 - `catalog_maintenance_latest.json` is the committed compact contract: counts, category decisions, changes, exact checked ID sets, exceptions, exchange rates, and manually reviewed discontinuation candidates.
 - `.maintenance-audit.json` is the verbose per-request evidence and `.maintenance-draft.json` is the pending compact decision surface. Keep both out of git and upload them only as short-lived CI artifacts when useful.
-- After the report is final, run `npm run sync:maintenance-metadata`; do not hand-maintain dated log histories in README or AGENTS.
+- After the report is final, run `npm run sync:maintenance-metadata` followed by `npm run generate:categories`. Follow [appliance-semantic-index](../../appliance-semantic-index/SKILL.md) for incremental vectors and first-pass counts, including additions-only or price-only updates. Keep dated README and AGENTS summaries generated.
 
 ## Additions-Only Batches
 

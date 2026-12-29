@@ -1,0 +1,4 @@
+interface:
+  display_name: "家電語意索引維護"
+  short_description: "每日商品定稿後同步本機 BGE 向量，驗證增量重用與索引一致性"
+  default_prompt: "請用 $appliance-semantic-index 同步已定稿家電目錄的語意索引，並回報沿用、重算、移除筆數及驗證結果。"

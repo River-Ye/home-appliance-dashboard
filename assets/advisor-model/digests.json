@@ -1,0 +1,10 @@
+{
+  "bge/config.json": "d4193ead3a810fd694fa8a31d7fc72fbaebc0668b603e398734bf2f6538ff42f",
+  "bge/onnx/model_int8.onnx": "b9837c19ce154ff0726d398ee77abbc03a7faf0476c6f93016c84e531be7ebb5",
+  "bge/tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+  "bge/tokenizer_config.json": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+  "runtime/ort-wasm-simd-threaded.mjs": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3",
+  "runtime/ort-wasm-simd-threaded.wasm": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d",
+  "runtime/ort.wasm.min.mjs": "d2660d8fa03cc5e17dc9f77a27e622c109d46716305f3885ab3491d1d7358120",
+  "runtime/tokenizers.min.mjs": "4878884d45fb48400e0cdb3c9ba1af906ea737260c7beda874aaae3b3490edd6"
+}

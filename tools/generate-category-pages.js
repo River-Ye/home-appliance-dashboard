@@ -33,6 +33,7 @@ const HOMEPAGE_STYLESHEET_SOURCES = [
   "navigation.css",
   "editorial.css",
   "responsive.css",
+  "advisor.css",
 ];
 
 function escapeHtml(value) {

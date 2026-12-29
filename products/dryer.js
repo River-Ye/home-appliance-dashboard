@@ -32,7 +32,8 @@
       "110V／60Hz，先確認排風方向、通風及插座迴路",
       "疊放前須確認相容機種、專用疊架及承重，施工費另詢"
     ],
-    "description": "8 公斤獨立電熱乾衣機，可切換三段溫控。機身高 85 公分，安裝時需另外預留排風空間。",
+    "description": "連日下雨、浴巾晾不乾，這台 8 公斤排風式乾衣機有強、弱和冷風三段溫控，另有鬆柔行程。採 PTC 陶瓷電熱器，使用前需安排排風路徑。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/drying-machine/drying-machine/nh-80rz.html", "https://24h.pchome.com.tw/prod/DPAI1H-A900I7ZB7"],
     "pros": [
       "可與既有洗衣機分開運轉",
       "支援自動烘乾與鬆柔行程"
@@ -139,7 +140,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "洗衣機旁還有地面空間，可把這台 7 公斤落地型烘衣機並排放置。機身寬 60 公分，配不鏽鋼內槽，能依衣物洗標選擇強、弱兩段溫度。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-7%E5%85%AC%E6%96%A4-%E8%90%BD%E5%9C%B0%E5%9E%8B%E4%B9%BE%E8%A1%A3%E6%A9%9F-NH-70G-9194341.html"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -249,7 +251,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "此連結為天然瓦斯版，桶裝瓦斯需另選對應賣場。"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "家裡已接天然瓦斯，平常常要趕著烘乾換洗制服，這台 12 公斤乾衣機有快速烘衣功能。機身寬 73.7 公分，安裝前要確認排風位置。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0214264894319", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12210752"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -357,7 +360,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "想把洗衣和烘衣分開進行，這台美國製天然瓦斯滾筒乾衣機一次可烘 12 公斤，也有速乾行程。若擺在後陽台，先量好機身和管線要用的深度。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0214264894336", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11069807"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -465,7 +469,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "此連結為天然瓦斯版，桶裝瓦斯需另選對應賣場。"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "每週都要換洗好幾套床單，可用這台 16 公斤天然瓦斯烘衣機分批處理。它有快速乾衣功能，機身寬 68.6 公分、深 78.7 公分。",
+    "descriptionSources": ["https://www.whirlpool.com.tw/product/dryers/front-load-dryers?id=8TWGD8620HW", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9161296"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -573,7 +578,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "PChome 桶裝瓦斯版台灣新品；排風管、瓦斯管及束環另備。"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "住家使用桶裝瓦斯，想烘大批毛巾或床單，可看這款 16 公斤滾筒乾衣機。機身深 78.7 公分，預留機門開啟和後方排風管的空間再安排位置。",
+    "descriptionSources": ["https://www.whirlpool.com.tw/product/dryers/front-load-dryers?id=8TWGD5620HW", "https://24h.pchome.com.tw/prod/DPAI1P-A900B8S4H"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -685,7 +691,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "平常衣服自然晾乾，雨天只想加烘幾件急穿的衣物，這台 5 公斤乾衣機採 PTC 加熱。機身深 47.3 公分，適合洗衣區前後空間有限的住家。",
+    "descriptionSources": ["https://www.sanyo.com.tw/product-detail/143", "https://24h.pchome.com.tw/prod/DPAI1J-A900BZ07A"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -794,7 +801,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "這台 7.5 公斤烘衣機採 PTC 自動溫控，冷風和熱風行程可分開選。想把平常晾到半乾的衣服補烘一下，或只吹冷風翻鬆，都能依洗標調整。",
+    "descriptionSources": ["https://www.sanyo.com.tw/product-detail/142", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=8734077"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -898,7 +906,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "洗好的襯衫還要拿來燙，可以選這台 7.5 公斤電子式乾衣機的熨衣行程。配有不鏽鋼內桶和三段自動溫控，也能單獨選冷風。",
+    "descriptionSources": ["https://www.3uo.tw/ecommerce/SD-88U/", "https://sanlux.com.tw/storage/app/uploads/public/622/a9c/114/622a9c11466bf943184393.pdf", "https://24h.pchome.com.tw/prod/DPAI1J-A900AI7JB"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -1001,7 +1010,8 @@
       "請確認排水、電源與散熱空間，疊放前須核對洗衣機與疊架的相容性。",
       "全國電子列宅配到府，拆箱定位與疊放施工費用須另確認。"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "想替小家庭添購獨立烘衣機，這台銀河藍熱泵除濕款寬 59.6 公分，能烘 10 公斤。採垂直送風，搭配 nanoe X 護衣和三重過濾系統。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Panasonic-國際牌-10kg淨護完美乾衣機NH-VS100HP-含基本安裝-11874057.html", "https://www.elifemall.com.tw/product/2149292"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -1108,7 +1118,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Costco 好市多可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "常烘上班穿的襯衫，擔心衣服烘完一團皺，這台 16 公斤瓦斯型滾筒乾衣機有蒸氣清新除皺功能，也會偵測衣物濕度，方便掌握乾衣程度。",
+    "descriptionSources": ["https://www.kela.com.tw/product/2790", "https://www.whirlpool.com.tw/product/dryers/front-load-dryers?id=8TWGD6622HW", "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Whirlpool-16-kg-Gas-Dryer-8TWGD6622HW/p/125469"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -1212,7 +1223,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "洗好衣服想晚一點再烘，可從觸控面板預約烘衣。這台 7 公斤乾衣機寬 59.5 公分、高 68.5 公分，適合拿來處理小家庭每天換洗的衣物。",
+    "descriptionSources": ["https://www.sampo.com.tw/spec.aspx?pd=1274", "https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-7%E5%85%AC%E6%96%A4%E4%B9%BE%E8%A1%A3%E6%A9%9F-SD-7C-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-%E9%81%8B%E9%80%81%E5%88%B0%E5%BA%9C-9971420.html"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -1321,7 +1333,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "全家的衣服、浴巾常累積一大籃，想改用熱泵烘衣，這款獨立滾筒乾衣機有 12 公斤容量。機身寬 59.8 公分，深 67.4 公分，另外預留後方管線空間。",
+    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/products/products_compare.php?prod=TD120XFVEM&gid=A05", "https://tw.buy.yahoo.com/gdsale/HITACHI%E6%97%A5%E7%AB%8B12%E5%85%AC%E6%96%A4%E7%86%B1%E6%B3%B5%E6%BB%BE%E7%AD%92%E4%B9%BE%E8%A1%A3%E6%A9%9FTD120XFVEM-11999506.html"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -1425,7 +1438,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "陽台地板已經擺滿，想把烘衣機放在架子上，可看這台 7 公斤架上型電熱乾衣機。機身高 68 公分，有強弱兩段溫控，需搭配尺寸和承重相符的架子。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPAI1H-A900ALN6H", "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-7%E5%85%AC%E6%96%A4-%E6%9E%B6%E4%B8%8A%E5%9E%8B%E4%B9%BE%E8%A1%A3%E6%A9%9F-NH-L70G-L-%E5%85%89%E6%9B%9C%E7%81%B0-9325579.html"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -1535,7 +1549,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "這台 7 公斤乾衣機能切換強、弱兩段溫度，適合把厚浴巾和薄上衣分批烘。機身寬 60 公分、深 54.5 公分，另有超溫斷路保護。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-7%E5%85%AC%E6%96%A4-%E4%B9%BE%E8%A1%A3%E6%A9%9F-SD-7B-9237299.html"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -1639,7 +1654,8 @@
       "110V／60Hz，先確認排風路徑、排水需求與插座迴路。疊放須確認相容疊架與承重。",
       "myfone 網路門市含標準安裝，額外搬運另計。"
     ],
-    "description": "大同 TAW-D60T 為 6 公斤獨立電熱乾衣機，採陶瓷加熱器，提供冷熱兩段控制。裝機前要留足排風和開門空間。",
+    "description": "陽台前後距離短，這台 6 公斤烘衣機的機身深度為 48 公分。採陶瓷電熱器和不鏽鋼內槽，有冷熱兩段可選，適合少量多次烘衣。",
+    "descriptionSources": ["https://www.rakuten.com.tw/shop/amart/product/895420/", "https://www.myfone.com.tw/mfo/buy/prod/P0000203705606"],
     "pros": [
       "冷熱兩段控制，搭配不鏽鋼內槽",
       "設有高溫自動斷電功能",
@@ -1747,7 +1763,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "喜歡轉旋鈕操作，又想用觸控面板選功能，這台 8 公斤熱風式乾衣機兩種都有。機身寬 59.8 公分，適合在洗衣機旁另設烘衣區。",
+    "descriptionSources": ["https://www.momoshop.com.tw/TP/TP0005657/goodsDetail/TP00056570000891", "https://24h.pchome.com.tw/prod/DPAIB6-A900IBUZM"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -1857,7 +1874,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "烘好衣服沒辦法馬上收，這台 8 公斤電子式乾衣機有防皺功能。採 PTC 自動溫控，內建儲水盒，機身深 58.5 公分，適合小家庭日常烘衣。",
+    "descriptionSources": ["https://www.koiishop.com/product/asd80ua", "https://www.panashop.com.tw/prod/ASD-80UA"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -1960,7 +1978,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "洗衣區想統一黑色或白色家電，這款 10 公斤智慧熱泵乾衣機有兩種顏色可選。機身寬和深各 60 公分，適合想把洗衣、烘衣分開進行的小家庭。",
+    "descriptionSources": ["https://www.myfone.com.tw/mfo/buy/prod/P0000203710306", "https://tw.buy.yahoo.com/gdsale/SAMSUNG-%E4%B8%89%E6%98%9F-10KG-%E6%99%BA%E6%85%A7%E7%86%B1%E6%B3%B5%E4%B9%BE%E8%A1%A3%E6%A9%9F-DV10DB7440GB-DV10DB7440GW-11854932.html"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -2064,7 +2083,8 @@
       "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
-    "description": "聚焦獨立烘衣/乾衣機，依熱泵節能、瓦斯效率、容量、安裝條件、品牌售後與耗材維護排序。",
+    "description": "上班襯衫烘完還要整理，這台 9 公斤熱泵乾衣機有除皺清新功能，會偵測衣物濕度。機身寬 59.8 公分，規劃洗衣間時需確認 220V 電源。",
+    "descriptionSources": ["https://www.fuchia.tw/fuchia/uploads/WQB245A0TC.pdf", "https://tw.buy.yahoo.com/gdsale/BOSCH%E5%8D%9A%E4%B8%96-9%E5%85%AC%E6%96%A4%E9%99%A4%E7%9A%BA%E6%B8%85%E6%96%B0%E7%86%B1%E6%B3%B5%E5%BC%8F%E4%B9%BE%E8%A1%A3%E6%A9%9F-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-220V%E6%8B%89%E9%9B%BB-WQB245A0TC-11757116.html"],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -2168,7 +2188,8 @@
       "蒸氣功能",
       "Costco 評價 4.4 / 14 則"
     ],
-    "description": "Samsung 16 公斤瓦斯乾衣機適合大量衣物與重視乾衣速度的家庭，但安裝條件需先確認。",
+    "description": "大家庭想用瓦斯烘衣，也常需要蒸氣整理衣物，這台滾筒乾衣機能烘 16 公斤。深度 79.4 公分，陽台除了放機器還得留出排風管和開門空間。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPAI1N-A900HJC0S", "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Samsung-16-kg-Smart-Dial-Gas-Dryer-DVG16CG8600WTW/p/144425"],
     "pros": [
       "16 公斤大容量",
       "瓦斯型乾衣速度通常較快"
@@ -2269,7 +2290,8 @@
       "AI Home 觸控螢幕、AI Dry 與 SmartThings",
       "110 V / 60 Hz、800 W"
     ],
-    "description": "Samsung 20 公斤熱泵旗艦以大容量、AI Home 操作與低溫熱泵乾衣為核心，適合大量衣物、寢具與重視節能的家庭。",
+    "description": "一家人的床單、浴巾常常分好幾趟才烘完，這台熱泵乾衣機有 20 公斤容量。可從 AI Home 觸控螢幕操作智慧乾衣，也能連上 SmartThings。",
+    "descriptionSources": ["https://org.downloadcenter.samsung.com/downloadfile/ContentsFile.aspx?CDSite=UNI_TW&OriginYN=N&ModelType=N&ModelName=DV90F20CDSTW&CttFileID=11119806&CDCttType=UM&VPath=UM%2F202511%2F20251119105608553%2FOID127201_IB_DV90F_7LCD_ZH-TW_251103.pdf"],
     "pros": [
       "20 公斤大容量，適合大家庭與大型寢具",
       "熱泵乾衣搭配 AI Dry 與 SmartThings",
@@ -2381,7 +2403,8 @@
       "110V / 60Hz、耗電 300W",
       "瓦斯消耗：LPG 4.47kW／天然氣 4.65kW；接續口 φ9.5mm"
     ],
-    "description": "Rinnai RDT-90-TR-W 是小於美系機身的 9kg 日製瓦斯乾衣機，以快速高溫乾衣與架上操作為主。",
+    "description": "想找有厚衣和床單毛毯專用行程的瓦斯烘衣機，這台日本製機種可烘 9 公斤。採天然瓦斯，另有一般和節能模式，可按織物洗標選用。",
+    "descriptionSources": ["https://www.rinnai.com.tw/Product/V3/179", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11929479"],
     "pros": [
       "9kg 容量與 65cm 寬機身兼顧家庭使用和空間",
       "瓦斯高溫乾衣速度快，床單與厚衣行程完整",
@@ -2490,7 +2513,8 @@
       "本體重量 75kg；開門後總深度約 134cm",
       "110V 插電；無瓦斯、排風與明火需求，可使用水箱免固定排水"
     ],
-    "description": "LG WR-20DW 是 20kg 大容量 Heat Pump 乾衣機，以 110V、AI Dry 與免固定排水補強高容量獨立乾衣帶。",
+    "description": "想把全家衣物集中烘乾，這台 20 公斤熱泵乾衣機有五段乾燥程度可選，還能自動清潔冷凝器。機門打開後總深度約 134 公分，狹長陽台要先量好。",
+    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/dryers/wr-20dw/", "https://24h.pchome.com.tw/prod/DPAI1L-A900HQ772"],
     "pros": [
       "20kg 容量適合大家庭、寢具與大量衣物",
       "Heat Pump 低溫乾衣、AI Dry 與自動洗淨冷凝器功能完整",
@@ -2589,7 +2613,8 @@
       "電力與排水：15A獨立接地插座、漏電斷路器；禁止延長線/多孔插座；需接排水管",
       "維護：定期清潔絲屑與碎屑濾網；疊放需由原廠/指定經銷確認相容機型與固定方式"
     ],
-    "description": "15kg台灣市場獨立熱泵乾衣機，以110V供電、大容量與nanoe X衣物護理供大量洗衣家庭比較；需預留排水、專用電路及門前空間。",
+    "description": "每天要烘一大批毛巾，又在意棉絮清理，這台 15 公斤熱泵除濕式乾衣機配有三重過濾系統。除了 nanoe X 護衣，也能選香氛烘衣。",
+    "descriptionSources": ["https://pmst.panasonic.com.tw/PSMIOUT/DL/DLFiles/3246/0_H_27411.pdf", "https://24h.pchome.com.tw/prod/DPAIGJ-A900JTI62"],
     "pros": [
       "15kg獨立熱泵乾衣，官方明示110V／60Hz",
       "官方手冊提供完整機身尺寸、淨重與安裝淨空",
@@ -2695,7 +2720,8 @@
       "官方說明書要求15A以上專用插座、接地；不可接220V或與大功率電器共用插座",
       "需定期清潔棉絮濾網，預留開門、通風及水箱抽取空間；堆疊需核對專用層架與承重"
     ],
-    "description": "聲寶目前乾衣機目錄除既有7kg電熱SD-7B/SD-7C，另有SD-10DH的10kg變頻熱泵路線，補上容量與低溫循環烘乾選擇。官方規格圖與說明書確認65.2cm機深；部分通路寫62.5cm不採用。",
+    "description": "下班後才收衣服，這台 10 公斤熱泵烘衣機有防皺和衣物清新行程，內桶照明方便找小件衣物。水箱滿了或濾網該清理時，面板也會提醒。",
+    "descriptionSources": ["https://www.sampo.com.tw/spec.aspx?pd=1706", "https://www.sampostore.com.tw/SalePage/Index/11231834"],
     "pros": [
       "10kg熱泵除濕烘乾，容量高於既有7kg電熱款",
       "110V／60Hz，官方明列800W，無需套用海外電力規格",
@@ -2792,7 +2818,8 @@
       "安全／安裝：門安全開關；50kg宜兩人直立搬運，不可橫放或顛倒，疊架相容性另確認",
       "產地：中國（依原廠說明書末頁；不採其他通路誤填台灣）"
     ],
-    "description": "補入10kg、110V熱泵獨立乾衣選項，可使用儲水盒或直排水。這是已現售的補充機型，並非2026新發表或ASD-80UA的已確認直接後繼；需特別評估運轉聲與放置位置。",
+    "description": "想讓衣服烘到適合直接收進衣櫃，或留下些許濕氣方便熨燙，這台 10 公斤熱泵乾衣機提供三段烘乾度，也可提前 24 小時預約。",
+    "descriptionSources": ["https://www.sanyo.com.tw/storage/app/uploads/public/6a1/64b/0d7/6a164b0d7c630045657225.pdf", "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-10%E5%85%AC%E6%96%A4%E7%86%B1%E6%B3%B5%E6%A9%9F%E4%B9%BE%E8%A1%A3%E6%A9%9F-ASD-100UA-10415249.html"],
     "pros": [
       "10kg熱泵除濕乾衣，適合不便增加220V迴路的家庭比較",
       "官方明示110V／60Hz、800W與機身尺寸，安裝需求可先核對",
@@ -2924,7 +2951,8 @@
       "清潔維護：每次前後清棉絮濾網與濕度感測器，按說明書清熱交換器；隨附烘架供合適物品使用",
       "門向／堆疊：門向可改，由原廠服務站評估報價；堆疊須使用相容層架，非任意洗衣機皆可疊放"
     ],
-    "description": "台灣現售10kg、110V熱泵乾衣選項，獨立水箱適合不便增設排水的空間，也可接隨附排水軟管；預留通風與開門空間，並依衣料和清潔習慣評估。",
+    "description": "烘衣機旁沒有排水孔，可用這台 10 公斤熱泵乾衣機的獨立水箱收水。它能感測衣物濕度，有三段乾衣程度可選，也有防皺和兒童安全鎖。",
+    "descriptionSources": ["https://www.tw.sharp/products/kd-fkh10dt", "https://24h.pchome.com.tw/prod/DPAI3F-A900J14XI"],
     "pros": [
       "官方明示110V／60Hz、700W及機身尺寸/淨重，供電與空間可先核對",
       "10kg熱泵除濕與獨立水箱，適合不便拉排風管的家庭比較",
@@ -3029,7 +3057,8 @@
       "重量：55 kg",
       "電源：110V／60Hz，免接瓦斯與排風管"
     ],
-    "description": "LG 10 kg 獨立熱泵乾衣機，可搭配既有洗衣機；雲朵白版本採濕度感測與雙層棉絮濾網。",
+    "description": "不想每次自己抓烘衣時間，這台 10 公斤熱泵乾衣機會感測衣物重量和濕度。能透過 ThinQ 和相容洗衣機配對，另有冷凝器自動清潔功能。",
+    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/dryers/wr-10xw/", "https://24h.pchome.com.tw/prod/DPAI1L-A900KI8KB"],
     "pros": [
       "熱泵除濕乾衣，無須引出排風管",
       "具冷凝器自動清潔與棉絮濾網",

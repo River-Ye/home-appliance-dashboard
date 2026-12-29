@@ -258,6 +258,9 @@
 
   function cardMarkup(product) {
     const rating = retailerRatingText(product);
+    const references = utils.descriptionLinks(product).map(({ url, host, label, accessibleLabel }) =>
+      `<a href="${utils.escapeHtml(url)}" title="${utils.escapeHtml(host)}" aria-label="${utils.escapeHtml(accessibleLabel)}" target="_blank" rel="noopener noreferrer">${utils.escapeHtml(label)}</a>`
+    ).join(" ");
     const category = categoryById.get(product.category);
     const isCompared = state.compare.has(product.id);
     const officialSuggested = product.price.basis === "official_suggested";
@@ -334,6 +337,7 @@
                 </div>
               ` : ""}
               <p class="description">${utils.escapeHtml(product.description)}</p>
+              ${references ? `<p class="fineprint issue-source-links">${references}</p>` : ""}
               <p class="recommendation">${utils.escapeHtml(product.recommendation)}</p>
               <div class="pros-cons">
                 <div>

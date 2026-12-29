@@ -31,7 +31,8 @@
       "淨水/RO/冷熱功能依商品頁",
       "PChome 24h 可信通路低價"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "煮水時在意水垢，又想知道何時該換濾芯，這組廚下淨水器將 PP、軟水樹脂與 S004 濾芯組成三道過濾，並附鵝頸龍頭和流量計。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMCI0L-A900KAHPO"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -147,7 +148,8 @@
       "淨水/RO/冷熱功能依商品頁",
       "PChome 24h 可信通路低價"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "水槽下還要收清潔用品，無桶直出設計省去擺放壓力桶的位置。這款 800G 逆滲透純水機搭配鵝頸龍頭，方便接水煮飯。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMCI0L-A900KAGVT"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -261,7 +263,8 @@
       "淨水/RO/冷熱功能依商品頁",
       "比價以完整主機為準，排除替換濾芯及配件。"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "想在廚房另外設一支飲用水龍頭，可把單道淨水器裝在水槽下方。這組搭配升級的不鏽鋼龍頭，日常裝水壺和接水煮湯都方便。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/EVERPURE-%E6%84%9B%E6%83%A0%E6%B5%A6-%E6%AB%A5%E4%B8%8B%E5%9E%8B-H300NXT-%E7%94%9F%E9%A3%B2%E6%B7%A8%E6%B0%B4%E5%99%A8-%E5%8D%87%E7%B4%9A%E4%B8%8D%E9%8F%BD%E9%8B%BC%E9%BE%8D%E9%A0%AD-12063907.html"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -366,7 +369,8 @@
       "用水條件：無儲水槽、無廢水；直流過濾約 1,000 mL/min",
       "耗材／安裝：依水質及用量更換原廠濾芯；需預留櫥下空間、進水與龍頭孔位"
     ],
-    "description": "免插電的櫥下型奈米過濾淨水器，以3＋2道濾淨提供常溫飲水，沒有RO廢水、儲水槽或加熱／製冷功能。",
+    "description": "廚下沒有插座，可用免插電的奈米淨水器。三加二道過濾含軟水濾芯，能直接供應常溫淨水，無須儲水槽，也沒有加熱或製冷功能。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Coway-%E6%BF%BE%E6%B7%A8%E6%99%BA%E6%8E%A7%E9%A3%B2%E6%B0%B4%E6%A9%9F-%E5%86%B0%E6%BA%AB%E7%9E%AC%E7%86%B1%E6%A1%8C%E4%B8%8A%E5%9E%8B-CHP-7965918.html", "https://24h.pchome.com.tw/prod/DMCI1N-A900HIJUW"],
     "pros": [
       "免插電、無廢水與儲水槽",
       "台灣專用軟水濾芯搭配奈米過濾",
@@ -481,7 +485,8 @@
       "淨水/RO/冷熱功能依商品頁",
       "PChome 24h 可信通路低價"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "經常忘記上次何時換濾芯，可以從這台櫥下型淨水器查看剩餘壽命，並依燈號安排更換。即使家中停電，濾芯使用紀錄也會保留。",
+    "descriptionSources": ["https://www.panasonic.com/tw/consumer/health/water/water-purifier/tk-cb30.html", "https://24h.pchome.com.tw/prod/DMCI0P-A900HEQ1J"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -586,7 +591,8 @@
       "淨水/RO/冷熱功能依商品頁",
       "PChome 24h 可信通路低價"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "老廚房不方便增設插座，這款三道式淨水器免插電，可安裝在水槽下方。想在洗菜備料的同時接一壺過濾水，也能保留檯面空間。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/QFAX6B-A9009Y2C3"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -696,7 +702,8 @@
       "淨水/RO/冷熱功能依商品頁",
       "PChome 24h 可信通路低價"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "想裝 600G 廚下逆滲透淨水器，也在意日後耗材好不好找，這款第三道使用 F0186 RO 膜，換芯時能直接按料號選購。",
+    "descriptionSources": ["https://shop.sakura.com.tw/zh-TW/products/p0261", "https://24h.pchome.com.tw/prod/DMCI1I-A900ICM86"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -798,7 +805,8 @@
       "淨水/RO/冷熱功能依商品頁",
       "PChome 24h 可信通路低價"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "泡綠茶和手沖咖啡想用不同水溫，這款廚下 RO 即熱淨水器可選五段溫度。從龍頭就能接常溫水或熱水，毋須另外燒一壺。",
+    "descriptionSources": ["https://www.philips.com.tw/c-p/AUT7005_96/philips-under-the-sink-system", "https://24h.pchome.com.tw/prod/DMAC6R-A900IUC3J"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -908,7 +916,8 @@
       "淨水/RO/冷熱功能依商品頁",
       "PChome 24h 可信通路低價"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "一次要裝滿煮湯的鍋子和家人的水壺，大水量 RO 直輸系統可直接取水。這款以兩支濾芯做五重過濾，搭配杜邦逆滲透膜。",
+    "descriptionSources": ["https://store.brita.tw/products/mypure-gr1000-dark-grey", "https://24h.pchome.com.tw/prod/DMCI24-A900K16I2"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -1018,7 +1027,8 @@
       "淨水/RO/冷熱功能依商品頁",
       "PChome 24h 可信通路低價"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "水槽下被排水管占去不少空間，想裝逆滲透淨水器可考慮這款兩道式設計。採無桶直出供水，免替儲水桶另外留位置。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/QFAX6B-A9009Y2E9"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -1121,7 +1131,8 @@
       "雙溫防燙龍頭，單道 4H2 生飲淨水器",
       "原廠到府標準安裝"
     ],
-    "description": "HS188 熱飲機搭配 4H2 生飲淨水器，使用雙溫防燙龍頭。購買前須確認檯面開孔、櫥下空間與電源位置。",
+    "description": "既要淨水也要隨手泡熱茶，這組將 HS188 熱飲機接上 4H2 單道淨水器。雙溫防燙龍頭能在同一個位置取用兩種水溫。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/%E6%84%9B%E6%83%A0%E6%B5%A6-HS188-%E7%86%B1%E9%A3%B2%E6%A9%9F-4H2-%E7%94%9F%E9%A3%B2%E6%B7%A8%E6%B0%B4%E5%99%A8-12029795.html"],
     "pros": [
       "整組含淨水器和熱飲機",
       "雙溫防燙龍頭",
@@ -1229,7 +1240,8 @@
       "本產品不含濾芯，需另搭淨水設備",
       "PChome 24h 可信通路低價"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "家裡已有淨水設備，想增加冷熱兩種出水選擇，可以接上這台 110V 廚下飲水機。主機本身不含濾芯，需另搭前端淨水器。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAWEM-A900GDIXH"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -1337,7 +1349,8 @@
       "淨水/RO/冷熱功能依商品頁",
       "PChome 24h 可信通路低價"
     ],
-    "description": "聚焦可安裝於廚下或櫥下的淨水、RO、瞬熱/冷熱飲水系統，優先排除桌上型、直立型與全戶式設備。",
+    "description": "兩人住家想把接飲用水的位置留在廚房，400G 直輸式 RO 淨水器能裝在水槽下。採無儲水桶設計，適合櫃內空間較小的配置。",
+    "descriptionSources": ["https://www.hao-hsing.com.tw/product-detail.php?Key=7", "https://24h.pchome.com.tw/prod/DSBE1F-A900HR4A5"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -1444,7 +1457,8 @@
       "安全：過熱保護、防空燒保護、漏電斷路器與漏水保護",
       "節能：內建8小時保溫不加熱；24小時標準化備用損失0.680kWh"
     ],
-    "description": "P0563為4.2L廚下觸控式熱飲機，採750W加熱，需搭配前端過濾後潔淨水；不是內建RO的一體式淨熱飲機。先核對廚下機身空間、接地插座、給排水及龍頭安裝。P0563與P0563B尾碼混用的通路需另核實實際出貨版。",
+    "description": "家人早餐接連沖咖啡和燕麥飲，4.2 公升儲熱槽可預先備好熱水。這款觸控式廚下熱飲機需要接入已經過濾的水源。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAWFM-A900H55UK"],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -1548,7 +1562,8 @@
       "冰水、常溫及 45、70、90°C 熱水",
       "含基本到府安裝"
     ],
-    "description": "櫥下主機搭配感應龍頭，可取冰水、常溫水或分段熱水。安裝前須先備妥符合原廠條件的獨立供電與管線。",
+    "description": "想讓流理台保持俐落，可用隱藏式感應龍頭取水。這台四道奈米過濾飲水機提供冰水和常溫水，熱飲可選 45、70 或 90°C。",
+    "descriptionSources": ["https://www.3-heart.com.tw/product-355.html"],
     "pros": [
       "冰水、常溫及三段熱水",
       "龍頭採感應操作",
@@ -1656,7 +1671,8 @@
       "UV 滅菌",
       "觸控"
     ],
-    "description": "EVERPOLL EVB-298-E 補進本分類比較池，重點是櫥下型、雙溫、UV 滅菌，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "早上泡茶、運動後裝水，希望都能在同一支龍頭操作，這款櫥下飲水機可用觸控切換兩種水溫，機內另有紫外線處理功能。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMCI17-A900I6OFW"],
     "pros": [
       "櫥下節省檯面",
       "UV 與雙溫適合家庭"
@@ -1755,7 +1771,8 @@
       "Wi-Fi",
       "220V / 50Hz / 2200W，建議專用迴路"
     ],
-    "description": "Culligan US-201C-TW 補進本分類比較池，重點是櫥下 RO、瞬熱、聲控龍頭，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "揉麵團時雙手沾滿麵粉，可透過聲控龍頭操作取水。廚下主機整合 RO 逆滲透與瞬熱功能，支援 Wi-Fi，安裝前需確認 220V 電源。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMCI2F-A900JBNK6"],
     "pros": [
       "聲控與瞬熱規格新",
       "RO 淨水整合度高"
@@ -1855,7 +1872,8 @@
       "主機尺寸：寬 23 x 深 41 x 高 44.7 cm",
       "110V／60Hz，1500W"
     ],
-    "description": "P0532 是 P0531 升級款，整合 600G RO、2L 儲熱與瞬熱大水量，並保留台灣原廠安裝與售後，適合想在有限廚下空間整合淨水與熱飲的人。",
+    "description": "早餐尖峰要連續沖幾杯熱飲，這款 600G RO 淨熱機把 2 公升儲熱槽和瞬熱功能合在一起，採 110V 電源，櫃內需預留約 23 公分機身寬度。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMCI0O-A900K3T62"],
     "pros": [
       "600G RO 與儲瞬熱雙模整合，瞬熱出水量 1.2L／分",
       "具過熱、防空燒、漏電斷路與漏水保護"
@@ -1960,7 +1978,8 @@
       "觸控",
       "節能"
     ],
-    "description": "SAKURA P0531 補進本分類比較池，重點是廚下 RO、雙溫、觸控，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "日常泡茶和裝水壺都能從雙溫觸控龍頭取水。這款整合 RO 淨水與加熱功能，第一道採雙效複合式濾芯，原廠不建議串接冰箱製冰。",
+    "descriptionSources": ["https://shop.sakura.com.tw/products/p0531", "https://24h.pchome.com.tw/prod/DMCI0O-A900JI1JA"],
     "pros": [
       "櫻花售後與安裝網較成熟",
       "RO 與熱水雙機合一"
@@ -2065,7 +2084,8 @@
       "觸控",
       "含安裝"
     ],
-    "description": "Honeywell 廚下觸控型RO冷熱飲水機 補進本分類比較池，重點是廚下 RO、冷熱飲、觸控，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "想把飲水機移到水槽下方，讓料理檯面留給備菜，這款把 RO 逆滲透過濾和冷熱出水整合在一起，取水時用觸控切換即可。",
+    "descriptionSources": ["https://www.momoshop.com.tw/product/13743602"],
     "pros": [
       "冷熱與 RO 一次整合",
       "品牌國際知名"
@@ -2163,7 +2183,8 @@
       "ECO 節能",
       "數位溫度"
     ],
-    "description": "BWT DWH30A 補進本分類比較池，重點是廚下型、加熱器、ECO 節能，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "白天家裡常沒人，想減少持續保溫的時間，可用這款廚下加熱器的節能模式自動啟停加熱。使用前需要另配可生飲的前置淨水器。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/BWT%E5%BE%B7%E5%9C%8B%E5%80%8D%E4%B8%96-%E6%99%BA%E6%85%A7%E5%9E%8B%E6%AB%A5%E4%B8%8B%E5%8A%A0%E7%86%B1%E5%99%A8-DWH30A-9802406.html"],
     "pros": [
       "適合既有淨水器再加熱水",
       "BWT 淨水品牌能見度高"
@@ -2268,7 +2289,8 @@
       "Costco US 2,606 則評論",
       "海外購買需確認耗材、尺寸與安裝規格"
     ],
-    "description": "台灣通路目前未找到符合櫥下 RO 條件的新品頁，故補入 Brondell US 官方現售 Circle 作海外比較；Costco US 評論量另供口碑參考。",
+    "description": "想在原有水槽旁加一支專用濾水龍頭，這款美規廚下逆滲透系統已附龍頭。海外購入前要核對台灣的管路接頭、安裝空間及替換濾芯來源。",
+    "descriptionSources": ["https://www.brondell.com/circle-reverse-osmosis-water-filter-system/"],
     "pros": [
       "Brondell US 官方 exact-model 可購，Costco US 評論量高",
       "符合櫥下 RO 淨水分類，不是桌上型或濾心耗材"
@@ -2353,7 +2375,8 @@
       "重量：10 kg",
       "110V 台灣公司貨；龍頭、進排水與櫃內插座須先丈量"
     ],
-    "description": "TK-RNB601W 是 Panasonic 台灣在售的 600G 無桶直輸式 RO 純水機，以窄 15 公分機身、2:1 廢水比與 TDS 顯示補足高流量櫥下 RO 選項。",
+    "description": "想在裝水時順便查看 TDS 讀值，這台 600G 直輸式 RO 純水機把數字顯示放在龍頭上。兩支濾芯可從側面抽換，裝機時記得留操作空間。",
+    "descriptionSources": ["https://www.yushanwater.com.tw/products/ps_tkrnb601w"],
     "pros": [
       "600G 直輸與無桶設計可減少等待及儲水桶空間",
       "15 公分窄機身較容易安排櫥下空間",
@@ -2459,7 +2482,8 @@
       "110V／60Hz、1600W；需獨立接地插座、進排水與龍頭孔",
       "台灣原廠 1 年保固；原廠安裝自安裝日起算，自行安裝自送達日起算"
     ],
-    "description": "UR-3902AW-1 將 600G RO、冰水與無熱缸瞬熱整合在廚下，適合需要多段溫度與較完整飲水功能的家庭。",
+    "description": "家人有人要冰水、有人要熱茶，九段溫度和六段定量能配合不同杯子。這款 600G RO 飲水機設有純水箱和冰水箱，熱水則採無熱缸瞬熱設計。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAWI0-A900ITF3M"],
     "pros": [
       "110V／60Hz 較容易配合台灣住宅",
       "冰水、常溫與瞬熱集中於同一系統",
@@ -2564,7 +2588,8 @@
       "220V、2150W；需由合格水電配置專用迴路",
       "含台灣原廠一年保固與通路標示基本安裝"
     ],
-    "description": "HR-WF-4TCRO600 以窄 16 公分機身整合 600G RO，採 55°C 儲水加瞬熱的混合模式；不是純無熱桶機，但確有瞬熱加熱能力。",
+    "description": "早上常連續取用溫熱水，可考慮這款結合 55°C 儲水槽與瞬熱加熱的 600G RO 機型。共有四段溫控，安裝需預留 220V 專用迴路。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DSBE1F-A900IHRME"],
     "pros": [
       "600G RO 與瞬熱一體化",
       "16 公分窄機身較利於櫥下配置",
@@ -2668,7 +2693,8 @@
       "220V、3200W；須配置高功率專用迴路",
       "註冊 App 並上傳購買證明後主機 2 年；水路板與加壓馬達 5 年"
     ],
-    "description": "USB10B 以 10.5 公分超窄主機和 3200W 高功率瞬熱換取較快出水，適合裝潢時已能規劃合格 220V 專線的廚房。",
+    "description": "只有窄縫能放熱飲機時，這款主機寬 10.5 公分，採無熱缸瞬熱設計。泡不同茶葉可切換五段水溫，需規劃 220V 高功率專用迴路。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAWHT-A900JVB6I"],
     "pros": [
       "無熱缸與高功率瞬熱",
       "10.5 公分窄機身節省櫥下寬度",
@@ -2772,7 +2798,8 @@
       "110V／60Hz、1600W；需獨立插座，禁止延長線",
       "台灣通路明列 2 年全球保固"
     ],
-    "description": "AUT7063R23/96 以 110V、900G RO、無桶直輸與瞬熱補足高流量廚下選項，機身深度僅約 15.2 公分但寬度達 45 公分。",
+    "description": "經常用大鍋接水煮湯，這款 900G 無桶 RO 淨水器的淨水流量每分鐘約 2.3 公升。想泡杯熱飲也可從智慧龍頭選擇瞬熱水溫。",
+    "descriptionSources": ["https://www.ezonelife.com.tw/products/aut7063r2396"],
     "pros": [
       "110V／60Hz、900G RO 與無桶直輸",
       "2.3 L/min 淨水流量",
@@ -2877,7 +2904,8 @@
       "主機淨重 11.8 kg；ThinQ、UVnano 與機內管線高溫清潔",
       "220V 專用 T 型插座、至少 15A；官方未公開頻率與額定功率"
     ],
-    "description": "WU525BS 是 LG 台灣曾推出的廚下冰溫熱旗艦，提供無水箱、感應加熱、ThinQ、UVnano 與自動管線高溫清潔。",
+    "description": "從小茶杯換到運動水壺，可選 120、250 或 500 毫升定量出水。這台無水箱飲水機支援瞬冰、常溫和瞬熱，需使用 220V 專用插座。",
+    "descriptionSources": ["https://www.lg.com/tw/water-purifier/all-water-purifier/wu525bs/"],
     "pros": [
       "冰水、常溫與瞬熱整合",
       "LG 台灣官方產品資訊、規格與售後政策清楚",
@@ -2981,7 +3009,8 @@
       "220V／60Hz、0–2200W；線徑 3.5 mm²",
       "冷水箱定時 UV；全機 2 年保固、含標準安裝"
     ],
-    "description": "YO-50 採無熱缸石英瞬熱並搭配 BRITA mypure P1，主機僅 10.6 公分寬，另有冷水箱 UV 與五段溫控。",
+    "description": "想把濾水和泡茶設備一起收進廚下，這套將無熱缸瞬熱主機搭配 BRITA mypure P1 淨水器。常溫到 100°C 有五種水溫可選。",
+    "descriptionSources": ["https://www.rewatt.com.tw/yo50/"],
     "pros": [
       "無熱缸瞬熱與五段溫控",
       "10.6 公分窄機身",
@@ -3086,7 +3115,8 @@
       "220V／60Hz；加熱 3000W、待機 6.75W",
       "主機含配件約 4.5 kg，3US-MAX-F01H 為替換濾芯"
     ],
-    "description": "IH1000 採 220V／3000W 瞬熱設計，免設熱水儲桶。套組含 3US-MAX-S01H 淨水系統，冷水鍵供應未加熱的常溫水。",
+    "description": "在水槽邊泡一杯熱茶，無熱缸主機的熱水流量最高每分鐘 450 毫升。此組包含 3US-MAX-S01H 淨水系統，需配置 220V 電源。",
+    "descriptionSources": ["https://www.xiangmai-shop.com.tw/product-613.html"],
     "pros": [
       "3M 濾材與台灣售後體系",
       "無熱缸瞬熱，具防漏水設計，另贈樹脂軟水系統",
@@ -3195,7 +3225,8 @@
       "220V／60Hz、2800W",
       "無鉛、BPA Free；官方商城含基本安裝，特殊鑽孔另計；全機原廠 1 年保固"
     ],
-    "description": "KEW-800U 是 9 公分超薄的無熱缸瞬熱主機，可搭配既有可生飲淨水器，適合櫥下寬度有限但已預留 220V 專線的廚房。",
+    "description": "廚下已經裝了淨水器，只剩狹窄位置，可搭配寬 9 公分的瞬熱主機。石墨黑龍頭有高溫安全鎖，支援 App 設定，需接可生飲的淨水。",
+    "descriptionSources": ["https://shop.kenk.com.tw/product-detail1417.htm"],
     "pros": [
       "9 公分超薄機身",
       "無熱缸瞬熱與 App 設定",
@@ -3298,7 +3329,8 @@
       "需搭配可生飲前端淨水系統",
       "220V；官方購買頁未公開額定頻率與功率"
     ],
-    "description": "TCIH220 是 12 公分窄身的雙溫觸控瞬熱主機，官方現售頁明確標示無熱缸與四段溫度，但電力規格需在下單前補齊。",
+    "description": "沖茶時可用防燙觸控龍頭選 85 或 100°C 熱水，平常也能取溫水。這台無熱缸機型使用 220V 電源，須另接可生飲的前端淨水系統。",
+    "descriptionSources": ["https://tc-water.com.tw/product/tcih220/"],
     "pros": [
       "12 公分窄身與無熱缸瞬熱",
       "100°C 熱水流量公開",
@@ -3402,7 +3434,8 @@
       "220V／60Hz、2100W；需專用迴路",
       "台灣公司貨 1 年原廠保固"
     ],
-    "description": "AVE-T2800 將 RO 與無熱缸瞬熱整合於 14.8 公分窄身主機，熱水流量較保守，適合以飲用與沖泡為主的家庭。",
+    "description": "裝運動水壺時，常溫水每分鐘約可接 2.8 公升，切到 95°C 熱水則約 0.4 公升。這款五合一 RO 瞬熱飲水機需用 220V 專用迴路。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMCI1N-A900HN4ST"],
     "pros": [
       "RO 與瞬熱一體化",
       "14.8 公分窄身、常溫流量 2.8 L/min",
@@ -3517,7 +3550,8 @@
       "AC 110V／60Hz；輸入 12–15A、待機 2W，官方未公開額定瓦數",
       "需 2.0 mm² 以上獨立三孔迴路、15A 以上漏電斷路器與接地"
     ],
-    "description": "DH-1 是台灣設計製造的 110V 無儲熱槽瞬熱主機，體積小且電力條件公開，但售價不含前端濾心與安裝。",
+    "description": "平時只偶爾泡一杯熱茶，這台 110V 廚下瞬熱機無須儲水保溫。接上可生飲的前端淨水器後，約 5 至 7 秒可達設定溫度。",
+    "descriptionSources": ["https://www.dech.com.tw/web/content/slide.slide/1/binary_content?download=true", "https://www.mobile01.com/topicdetail.php?f=168&t=7131776"],
     "pros": [
       "110V／60Hz 無儲熱槽瞬熱",
       "官方說明書可與 DH-1 exact model 對齊",
@@ -3625,7 +3659,8 @@
       "使用水壓：15–45 PSI；原水溫建議不超過 30°C",
       "冰水單次建議不超過 3L，之後約等 10 分鐘"
     ],
-    "description": "WS2-C1 是 CLAR 現售 110V 櫥下瞬冰瞬熱機，11.5 cm 窄機身整合兩道非 RO 淨水與 10–95°C 定溫定量；選購前要確認流量期待、水質與安裝區域。",
+    "description": "想取冰水又不想放儲水缸，這款以活性碳和中空絲膜兩道過濾，提供瞬冰、常溫與瞬熱水。主機寬 11.5 公分，適合狹窄廚下空間。",
+    "descriptionSources": ["https://www.myclar.com/clarws2-c"],
     "pros": [
       "11.5 cm 窄機身、無儲水缸，同時提供瞬冰與瞬熱",
       "110–120V／50–60Hz 規格適合台灣一般家用電力評估",
@@ -3730,7 +3765,8 @@
       "110V：AC 110V／60Hz、最大 1650W、熱水約 300–330 cc/分；接單訂製",
       "進水壓力：1–3 kg/cm²；待機 2W；定量誤差 ±10%、溫度誤差 ±5°C"
     ],
-    "description": "TC-X 是 VOCA 現售的 5.2 cm 薄型櫥下瞬熱主機；本筆鎖定含 R3 無線面板與 F-1Z 濾芯的旗艦配套，110V／220V 版本都需先確認電源、水壓、鑽孔與官方安裝區域。",
+    "description": "沖手沖咖啡時可以從無線觸控面板設定溫度和水量。旗艦組合含 F-1Z 主濾芯，另有接單訂製的 110V 版，熱水流量比 220V 版小。",
+    "descriptionSources": ["https://www.voca.com.tw/Product/Detail?ID=155&class=7"],
     "pros": [
       "5.2 cm 薄型無儲水桶主機，常溫至 95°C 可定溫定量",
       "110V／220V、60Hz 版本可依現場條件評估，220V 熱水流量較高",
@@ -3839,7 +3875,8 @@
       "AC 110V／60Hz、總功率 860W（熱水 750W、冰水 110W）；至少 15A 專用接地插座",
       "工作水壓 0.7–3.5 kg/cm²、進水低於 40°C；TK-9000 另需冷卻水進排水與排水管"
     ],
-    "description": "TK-9000 是千山淨水現售的 HeatPure Ice 三溫廚下主機；本筆鎖定含 PF-207 的預設全效能濾芯組合，其他 RO、電淨盾、軟水或龍頭顏色選項都不拆成重複商品。",
+    "description": "全家泡茶、接冰水或裝大水壺，可用十五段溫控搭配定量出水。這組三溫機搭配 PF-207 濾芯，安裝時需另外安排冷卻水進排水管線。",
+    "descriptionSources": ["https://www.cswater.com.tw/HeatPureIce", "https://www.cswater.com.tw/product-pf207"],
     "pros": [
       "冰、常溫、熱水三溫整合，5–96°C 與 50–3000 ml 可調",
       "零降溫熱水、最高每分鐘 2.5L，並有節能排程與安全偵測",
@@ -3950,7 +3987,8 @@
       "適用自來水；工作水壓 1–4 kg/cm²；檢驗登錄字號 T46298",
       "110V／800W；一級能源效率；官方標示不需另拉專用迴路"
     ],
-    "description": "AQUAS 16cm 窄身櫥下 RO 淨熱一體機，以常溫至 95°C 七段溫控、三段定量和最高 1.6L/min 溫熱出水，提供小櫃體的淨熱整合選擇。",
+    "description": "馬克杯、隨行瓶和大水壺可分別用 240、500 和 1000 毫升定量取水。這台廚下 RO 淨熱機提供七段溫度，最高可選 95°C。",
+    "descriptionSources": ["https://www.shop-aquas.com/products/aquas-aq928"],
     "pros": [
       "16cm 窄身主機，有利於保留櫥下收納空間",
       "七段溫控、三段定量，溫熱水最高每分鐘 1.6L",
@@ -4060,7 +4098,8 @@
       "尺寸：寬 26 x 深 42.5 x 高 42 cm；重量 16kg",
       "AC 110V / 60Hz；適用水壓 0.7–5 kgf/cm²"
     ],
-    "description": "Rinnai RWP-H300 將冰水、冷水與熱水集中在櫥下主機及電子龍頭，適合需要三溫即飲的廚房。",
+    "description": "夏天想喝冰水，晚上又習慣泡熱茶，可透過三溫電子龍頭切換。機內分設 1.3 公升冰水槽與 3.5 公升熱水槽，熱水另有安全鎖。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAW2C-A900BV90K"],
     "pros": [
       "冰、冷、熱三溫一體，熱水槽 3.5L",
       "110V 規格、SUS304 內膽與安全鎖",
@@ -4170,7 +4209,8 @@
       "重量：查不到",
       "AC 110V／750W；安裝前需確認水源、排水、插座與 2–3 kg/cm² 水壓"
     ],
-    "description": "普德 BD-3006BF-RO 把 RO-2604 逆滲透、熱水、溫水與煮沸後冷水整合在櫥下，PChome 公司貨頁並明列兩年保固與免費標準安裝。",
+    "description": "習慣喝煮沸後放涼的水，這套四合一龍頭飲水機搭配五道 RO 逆滲透系統，冷水經煮沸再冷卻。櫃內還要留出放置壓力桶的位置。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAWFH-A900F2DDI"],
     "pros": [
       "補足站內缺少的台灣老牌 Buder，exact model、公開現價與新品庫存可重現",
       "冷水先煮沸再冷卻，並整合 3.6L 熱水與 3.6L 溫水槽",
@@ -4251,7 +4291,8 @@
       "耗材：WS-RCH601-MRO；官方參考壽命約 12–18 個月，依水質及用量調整",
       "安裝：需櫥下空間、龍頭孔位、進水、RO 排水與電源；另預留側面抽芯空間"
     ],
-    "description": "把 RO 過濾與 2.1L 儲熱整合在同一機身，七段水溫適合泡茶、沖飲與一般常溫飲水。這款有熱膽，應依家庭尖峰用水量評估連續熱水需求。",
+    "description": "泡茶可從常溫到 95°C 選七段水溫，2.1 公升不鏽鋼熱膽預先儲熱。這款 600G RO 淨熱機採側抽式換芯，沒有冰水功能。",
+    "descriptionSources": ["https://www.yushanwater.com.tw/products/ws_wsrch601"],
     "pros": [
       "600G RO 與七段溫控整合，減少分開配置加熱器的需求",
       "17cm 機身寬度、側抽換芯，方便規劃櫥下空間",
@@ -4354,7 +4395,8 @@
       "耗材：兩道快拆濾芯；台灣製造，需確認專用濾芯費用與更換週期",
       "安裝：需進水、RO 排水、插座、龍頭孔位及下方換芯空間"
     ],
-    "description": "Min'O R2 以兩道快拆濾芯與無儲水桶設計提供常溫 RO 淨水，適合想保留較多櫥下收納空間的人。此筆保留黑色 LED 龍頭整機配置的上次報價，目前現售與庫存待確認。",
+    "description": "只需常溫水煮飯和裝水瓶，可選這組黑色 LED 龍頭搭配 600G 無桶直出主機。複合濾芯與 RO 膜都能快拆，機器不加熱也不製冷。",
+    "descriptionSources": ["https://www.yushan-water.com.tw/product-detail-3831092.html"],
     "pros": [
       "無儲水桶，省去壓力桶占用的櫥下空間",
       "600G 直出 RO，官方公開機身尺寸與淨重",
@@ -4457,7 +4499,8 @@
       "耗材：WS-UVN500-F01、WS-UVN500-F02、WS-UVN500-LED03，需分別確認更換週期與費用",
       "安裝：需龍頭孔位、進水及供電；無 RO 膜，不能把超濾規格當成 RO 除鹽能力"
     ],
-    "description": "以無鈉樹脂、複合中空絲膜與 LED-UV 模組組成櫥下淨水系統。官方描述保留礦物質，適合比較非 RO 常溫飲水方案；UV 模組仍需要電源。",
+    "description": "想用中空絲膜過濾常溫飲用水，這台廚下超濾機還搭配無鈉樹脂及 LED 紫外線模組。雖然沒有加熱和製冷功能，仍需預留插座。",
+    "descriptionSources": ["https://www.3-heart.com.tw/product-219.html"],
     "pros": [
       "兩道濾芯整合樹脂與超濾，另具 LED-UV 模組",
       "機身淨重約 2.8kg，官方公開本體尺寸",
@@ -4577,7 +4620,8 @@
       "安裝：龍頭需Ø30–35mm孔位；須留主機、水路、排水與維護空間；基本安裝不含所有鑽孔與水電追加工程",
       "售後：PChome頁面列台灣原廠保固1年；自然耗損性零件不含，外島需先洽當地林內經銷商"
     ],
-    "description": "Rinnai RWP-H201以7kg、19cm寬主機提供冷熱雙溫及3.5L熱水槽；相較冰冷熱三溫H300，適合沒有冰水需求、櫥下空間較有限的家庭。必須另搭生飲等級過濾系統並確認水壓與管線。",
+    "description": "已有過濾系統，想加裝冷熱雙溫觸控龍頭，可搭配這台有 3.5 公升熱水槽的機型。內建熱水安全鎖，淨水設備和漏水斷水閥要另配。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPAL47-A900KCQT6"],
     "pros": [
       "110V／60Hz、750W與台灣原廠保固1年均有exact來源",
       "機身寬19cm、淨重7kg，低於同品牌冰冷熱H300的空間及搬運需求",
@@ -4676,7 +4720,8 @@
     "安全：過熱/防空燒/漏電斷路/電子漏水保護；須接地插座、排水與合格安裝",
     "維護：定期換濾心及管路，超過一週不用關水關電；勿搭配外部計時器斷電使用"
   ],
-  "description": "P0533以4L儲熱、RO600G整合及AI用水節能學習搭配霧黑觸控龍頭，與既有P0532的2L儲瞬熱1500W配置不同，按需求作並列比較，沒有官方停產舊款證據。",
+  "description": "每天固定早晚沖熱飲，這款會學習家人的熱水使用時段來調節加熱。600G 直輸 RO 搭配 4 公升熱水槽，霧黑觸控龍頭可查看換芯提示。",
+  "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/SAKURA-櫻花-新品上市-AI機型-全台安裝-廚下雙溫RO淨熱飲機淨水器P0531升級版-P05-12223771.html"],
   "pros": [
     "600G RO與4L熱飲整合，無需另放兩台主機",
     "110V60Hz750W，明示濾心料號及週期",
@@ -4772,7 +4817,8 @@
     "維護：首次/換芯依官方放流20分鐘以上；超過一天不用先放流3–5分鐘，UVC故障燈聯絡原廠",
     "安裝：需進排水、插座、龍頭孔位與檢修換芯空間，機台不可露天曝曬"
   ],
-  "description": "以GR1000無桶RO主機搭配UVC滅菌龍頭的功能版本，與既有一般鵝頸龍頭GR1000有實際功能與價格差異，分開比較。BRITA台灣當代目錄仍列UVC，官方保固及授權康泉可購鏈已確認，不因此移除一般GR1000。",
+  "description": "在意出水口的清潔，可選帶 UVC 龍頭的 1000G 無桶直輸版。機內採雙芯五重過濾，接水時也能從龍頭查看濾芯狀態。",
+  "descriptionSources": ["https://gowater.cc/BRITA-MYPURE-GR-1000-UVC"],
   "pros": [
     "1000G大水量無桶直輸，搭配UVC龍頭",
     "台灣官網列授權經銷商有公開價格與有現貨文字",
@@ -4870,7 +4916,8 @@
     "安裝條件：進水 5–38°C、1–3.5 kg/cm²，須設廢水排水管，冰箱等設備串接另需穩壓器",
     "電力：110V／60Hz 轉 24V DC，75W"
   ],
-  "description": "台灣櫻花 600G 廚下 RO，純水和洗滌用過濾水分流，主機採無儲水桶設計。",
+  "description": "洗菜和煮飯時可分別取用過濾水與 RO 純水。600G 無桶機型的過濾水每分鐘約 2 公升，切到純水則約 1.5 公升。",
+  "descriptionSources": ["https://shop.sakura.com.tw/zh-TW/products/p0265", "https://24h.pchome.com.tw/prod/DMCI0O-A900KIEKX"],
   "pros": [
     "可在同一龍頭選擇 RO 純水或過濾水。",
     "13 cm 寬主機便於安排櫥下空間，含電子顯屏龍頭。"
@@ -4972,7 +5019,8 @@
     "安裝條件：進水 5–38°C、1–3.5 kg/cm²，須設廢水排水管，冰箱等設備串接另需穩壓器",
     "電力：110V／60Hz 轉 24V DC，85W"
   ],
-  "description": "台灣櫻花 800G 廚下 RO，純水和洗滌用過濾水分流，主機採無儲水桶設計。",
+  "description": "想在裝飲用水和接水洗蔬果時都維持相近流量，這款 800G 雙出水機的 RO 純水與過濾水每分鐘各約 2 公升，機身寬 13 公分。",
+  "descriptionSources": ["https://shop.sakura.com.tw/zh-TW/products/p0266", "https://24h.pchome.com.tw/prod/DMCI0O-A900KIEP3"],
   "pros": [
     "可在同一龍頭選擇 RO 純水或過濾水。",
     "13 cm 寬主機便於安排櫥下空間，含電子顯屏龍頭。"

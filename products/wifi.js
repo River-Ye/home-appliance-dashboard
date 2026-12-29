@@ -30,7 +30,8 @@
       "Mesh：支援 AiMesh，二入組可直接全屋串接",
       "2.5G WAN/LAN x 2；支援有線回程"
     ],
-    "description": "ASUS ZenWiFi BD5 2入 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "客廳和書房之間已埋網路線，可把兩台雙頻 Wi-Fi 7 路由器分開放，用有線回程串成 AiMesh。每台有兩個 2.5G 網路埠。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DSBC0Z-A900I6OJ2"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "PChome exact-model 新品頁，價格、圖片與庫存可查核"
@@ -129,7 +130,8 @@
       "Mesh：支援 Deco Mesh，二入組",
       "2.5G/Gigabit 依商品頁"
     ],
-    "description": "TP-Link Deco BE25 2入 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "狹長公寓的光纖入口在客廳，後方臥室卻常收不到訊號，可把兩台 BE5000 雙頻 Wi-Fi 7 節點分置客廳與走廊，組成 Deco Mesh。",
+    "descriptionSources": ["https://www.tp-link.com/tw/home-networking/deco/deco-be25/", "https://24h.pchome.com.tw/prod/DSBC1T-A900I6ACS"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -235,7 +237,8 @@
       "Mesh：支援 AQUILA PRO AI Mesh，三入組",
       "2.5G + Gigabit"
     ],
-    "description": "D-Link M36 3入 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "透天厝想讓三個樓層都設有無線網路，可用這套三入組分層布建。雙頻 Wi-Fi 7 節點採 AQUILA PRO AI Mesh，擺放時須考慮樓板阻隔。",
+    "descriptionSources": ["https://www.unitech.com.tw/product-detail.aspx?ID=44184", "https://www.mren.com.tw/product/show.php?id=040609817175"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -334,7 +337,8 @@
       "Mesh：支援 AiMesh，可日後加購節點",
       "Gigabit 有線埠"
     ],
-    "description": "ASUS RT-BE58U V2 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "小宅先以一台雙頻 Wi-Fi 7 路由器供手機和筆電上網，日後搬家可加購相容的 AiMesh 節點。此為 V2 硬體，更新時要選對應韌體。",
+    "descriptionSources": ["https://www.asus.com/tw/networking-iot-servers/wifi-7/all-series/rt-be58u/helpdesk_bios?model2Name=RT-BE58U", "https://24h.pchome.com.tw/prod/DRAFLT-A900JW0B0"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -439,7 +443,8 @@
       "Mesh：支援 Deco Mesh，二入組",
       "全 2.5G"
     ],
-    "description": "TP-Link Deco BE65 2入 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "一個房間放遊戲電腦、另一個房間放網路儲存設備，兩台三頻 Wi-Fi 7 節點各有 2.5G 網路埠，可就近接線再串成 Deco Mesh。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAN08-A900H851Z"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -544,7 +549,8 @@
       "有線：10G RJ45/SFP+ Combo、2.5G、1G，支援多重回程",
       "官方標示可連接超過 200 台裝置"
     ],
-    "description": "TP-Link 台灣官方標示為新品的 10G Wi-Fi 7 Deco 節點，補足既有 BE65 之上的 BE17000 與 SFP+ 高速回程比較。",
+    "description": "家裡已有高速交換器，想讓無線設備也升級到三頻 Wi-Fi 7，可用 10G 複合埠接入有線網路。這款為單機，其他房間可再加購 Deco 節點。",
+    "descriptionSources": ["https://www.tp-link.com/tw/home-networking/deco/deco-be77/v1/", "https://24h.pchome.com.tw/prod/DRAN08-A900JHOFL"],
     "pros": [
       "10G RJ45/SFP+ Combo 與 2.5G 埠適合高速 NAS、光纖與有線回程",
       "三頻 Wi-Fi 7、MLO 與 Deco Mesh 兼顧單機效能和後續擴充"
@@ -650,7 +656,8 @@
       "Mesh：支援 Orbi Mesh，路由器+2衛星",
       "Gigabit 有線埠"
     ],
-    "description": "NETGEAR Orbi RBE373 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "大坪數住宅可把主路由器放在網路入口，兩顆衛星分別照顧客房和臥室區。整套採雙頻 Wi-Fi 7，衛星位置要選在仍能接到上游訊號的地方。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFJA-A900JG5AK"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -755,7 +762,8 @@
       "Mesh：支援 Synology Mesh",
       "2.5G + Gigabit"
     ],
-    "description": "Synology WRX560 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "書房已用群暉設備，想把網路延伸到另一側臥室，可從雙頻 Wi-Fi 6 主機開始，再加相容節點組 Mesh。另有 2.5G 網路埠可接高速設備。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAGCM-A900FQ3JZ"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -855,7 +863,8 @@
       "Mesh：UniFi AP 可做無線 uplink/漫遊，需 UniFi Network 管理",
       "2.5GbE PoE+ uplink"
     ],
-    "description": "UniFi U7 Pro 是商用/Prosumer Wi-Fi 7 AP，不是單台家用分享器；適合已準備 UniFi Gateway、PoE Switch 或控制器的環境。",
+    "description": "裝潢時已在天花板留網路線，可部署這款美規三頻 Wi-Fi 7 基地台。上行支援 2.5GbE，需搭配 PoE+ 供電與既有路由器，並確認當地頻段規範。",
+    "descriptionSources": ["https://store.ui.com/us/en/category/all-wifi/products/u7-pro"],
     "pros": [
       "UniFi 生態系完整，適合 gateway、switch、AP 一起管理",
       "官方美國通路售價清楚，規格與產品線更新快"
@@ -937,7 +946,8 @@
       "Mesh：UniFi AP 可做無線 uplink/漫遊，需 UniFi Network 管理",
       "Gigabit PoE uplink"
     ],
-    "description": "UniFi U6 Pro 是成熟的 Wi-Fi 6 商用 AP，適合不急著上 6GHz、但希望穩定佈建 UniFi 多 AP 的環境。",
+    "description": "辦公室有 Gigabit 交換器，想在天花板增加一個 Wi-Fi 6 訊號點，可選美規六串流基地台。需備妥 PoE 供電，透過 UniFi Network 管理。",
+    "descriptionSources": ["https://store.ui.com/us/en/category/all-wifi/products/u6-pro"],
     "pros": [
       "UniFi 生態系完整，適合 gateway、switch、AP 一起管理",
       "官方美國通路售價清楚，規格與產品線更新快"
@@ -1056,7 +1066,8 @@
       "Mesh：UniFi AP 可做無線 uplink/漫遊，需 UniFi Network 管理",
       "2.5GbE PoE uplink"
     ],
-    "description": "UniFi U7 Lite 是入門 Wi-Fi 7 AP，適合想用較低單價鋪 2-3 顆 UniFi AP 的家庭工作室或小型辦公室。",
+    "description": "想在小型工作室的天花板裝一台輕巧的 Wi-Fi 7 基地台，美規 U7 Lite 提供四個空間串流與 2.5GbE 上行，需有路由器及 PoE 電源。",
+    "descriptionSources": ["https://store.ui.com/us/en/category/all-wifi/products/u7-lite"],
     "pros": [
       "UniFi 生態系完整，適合 gateway、switch、AP 一起管理",
       "官方美國通路售價清楚，規格與產品線更新快"
@@ -1156,7 +1167,8 @@
       "Mesh：Instant On 多 AP/Smart Mesh 與漫遊，需同系統管理",
       "需 PoE 或相容電源方案"
     ],
-    "description": "Aruba Instant On AP22 是國際商用網路品牌的 Wi-Fi 6 AP，適合想把家用分享器升級成多 AP 漫遊架構的人。",
+    "description": "小店前後分成接待區與辦公區，可用室內型 Wi-Fi 6 基地台搭配 Instant On 的 Smart Mesh 擴充。選點時要先確認能接網路供電或相容電源。",
+    "descriptionSources": ["https://3dc-design.com/product/aruba-instant-on-ap22-r4w02a-%E7%84%A1%E7%B7%9A%E5%9F%BA%E5%9C%B0%E5%8F%B0-%E5%AE%A4%E5%85%A7%E5%9E%8B/"],
     "pros": [
       "國際商用網路品牌，適合多 AP 漫遊與集中管理",
       "台灣通路同型 R4W02A 單台新品可查"
@@ -1242,7 +1254,8 @@
       "Mesh：Instant On 多 AP/Smart Mesh 與漫遊，需同系統管理",
       "需 PoE 或相容電源方案"
     ],
-    "description": "Aruba Instant On AP25 是更高規的 Wi-Fi 6 室內 AP，適合裝置數多、同時連線壓力較高的場域。",
+    "description": "會議室裡多台筆電同時連線，可在現有路由器後加裝這款 4×4 Wi-Fi 6 室內基地台。多間會議室能透過 Instant On 集中管理各台設備。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFJR-A900JB5QX"],
     "pros": [
       "國際商用網路品牌，適合多 AP 漫遊與集中管理",
       "台灣 PChome 可信通路新品，價格與圖片可查核"
@@ -1342,7 +1355,8 @@
       "Mesh：Instant On 多 AP/Smart Mesh 與漫遊，需同系統管理",
       "6GHz 使用需終端與地區規範支援"
     ],
-    "description": "Aruba Instant On AP32 是 Wi-Fi 6E 三頻 AP，適合想要 6GHz 頻段、但仍偏好 Aruba Instant On 管理生態的人。",
+    "description": "辦公室想替新筆電開放 6 GHz，可評估這款 Wi-Fi 6E 基地台。三個頻段中能同時使用兩個，規劃時要核對終端支援與所在地規範。",
+    "descriptionSources": ["https://instant-on.hpe.com/files/HPE-NW-IO_WI-FI-6_data_sheet_A4_0825.pdf#page=5", "https://24h.pchome.com.tw/prod/DRAFJR-A900JB5RW"],
     "pros": [
       "國際商用網路品牌，適合多 AP 漫遊與集中管理",
       "台灣 PChome 可信通路新品，價格與圖片可查核"
@@ -1442,7 +1456,8 @@
       "Mesh：Instant On 多 AP/Smart Mesh 與漫遊，需同系統管理",
       "需 PoE 或相容電源方案"
     ],
-    "description": "Aruba Instant On AP21 是較入門的 Wi-Fi 6 商用 AP，適合想用 Aruba 生態但先控制單顆成本的人。",
+    "description": "小型店面已有路由器，只想替櫃檯增加 Wi-Fi 6 覆蓋，可加裝 AP21 室內基地台。以 Instant On 管理，另需 PoE 或相容電源。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFJR-A900JB6BU"],
     "pros": [
       "國際商用網路品牌，適合多 AP 漫遊與集中管理",
       "台灣 PChome 可信通路新品，價格與圖片可查核"
@@ -1542,7 +1557,8 @@
       "Mesh：UniFi AP 可做無線 uplink/漫遊，需 UniFi Network 管理",
       "Gigabit PoE uplink"
     ],
-    "description": "UniFi U6+ 是較低價的 Wi-Fi 6 AP，適合小型空間或想用多顆低單價 AP 做覆蓋的人。",
+    "description": "走廊天花板只有一條網路線，這款美規小型 Wi-Fi 6 基地台可透過 PoE 取電。提供四個空間串流，適合已有 UniFi 管理環境的住家。",
+    "descriptionSources": ["https://store.ui.com/us/en/category/all-wifi/products/u6-plus"],
     "pros": [
       "UniFi 生態系完整，適合 gateway、switch、AP 一起管理",
       "官方美國通路售價清楚，規格與產品線更新快"
@@ -1648,7 +1664,8 @@
       "Mesh：UniFi AP 可做無線 uplink/漫遊，需 UniFi Network 管理",
       "2.5GbE PoE+ uplink"
     ],
-    "description": "UniFi U7 Pro Max 是更高階的 Wi-Fi 7 AP，適合高密度、重視頻譜掃描與長期規格餘裕的場域。",
+    "description": "開放式工作區有多台新款筆電，可用八串流 Wi-Fi 7 吸頂基地台搭配 2.5GbE 上行。美規機種需確認 6 GHz 可用範圍並備妥 PoE+ 供電。",
+    "descriptionSources": ["https://store.ui.com/us/en/category/all-wifi/products/u7-pro-max"],
     "pros": [
       "UniFi 生態系完整，適合 gateway、switch、AP 一起管理",
       "官方美國通路售價清楚，規格與產品線更新快"
@@ -1745,7 +1762,8 @@
       "Mesh：支援 AiMesh",
       "2.5G/Gigabit 依商品頁"
     ],
-    "description": "ASUS RT-BE82U 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "家中設備多半使用 5 GHz，想先升級雙頻 Wi-Fi 7，可從 BE6500 主路由器開始。若房間隔牆多，還能加入相容的 AiMesh 節點。",
+    "descriptionSources": ["https://www.asus.com/tw/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be82u/techspec/", "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -1844,7 +1862,8 @@
       "Mesh：支援 EasyMesh",
       "10G + 多 Gigabit"
     ],
-    "description": "TP-Link Archer BE700 是支援 EasyMesh 的三頻 Wi-Fi 7 路由器，提供 10G 網路埠，適合有高速有線設備的家庭。",
+    "description": "家裡正要換裝高速寬頻，可用 10G 網路埠接上游設備，再由三頻 Wi-Fi 7 分享給手機和筆電。需要延伸到樓上時能另配 EasyMesh 設備。",
+    "descriptionSources": ["https://www.tp-link.com/tw/home-networking/wifi-router/archer-be700/", "https://www.autobuy.tw/3c/prod_412971"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -1943,7 +1962,8 @@
       "Mesh：支援 AQUILA PRO AI Mesh",
       "2.5G + Gigabit"
     ],
-    "description": "D-Link R95 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "家中已有 AQUILA PRO AI 網狀設備，計畫添購三頻 Wi-Fi 7 路由器時，可先核對相容清單。這款為 BE9500 等級，另提供 2.5G 有線連線。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAF09-A900IXX1D"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2048,7 +2068,8 @@
       "Mesh：可另購相容節點擴充",
       "支援 MLO 與 320 MHz 通道"
     ],
-    "description": "Acer Predator Connect T7 提供 2.4、5 與 6 GHz 三頻 Wi-Fi 7，支援 MLO 多重連接與 Mesh 網路。",
+    "description": "使用支援 Wi-Fi 7 的電競筆電時，可在可用的 6 GHz 頻段採用 320 MHz 通道。這款三頻電競路由器也支援多重連接，需搭配相容裝置。",
+    "descriptionSources": ["https://www.sanjing3c.com.tw/mobile/product.php?id=CLAC003"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2147,7 +2168,8 @@
       "Mesh：支援 Halo Mesh，三入組",
       "Gigabit 有線埠"
     ],
-    "description": "Mercusys Halo H80X 3入 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "想讓客廳、書房和臥室共用同一個無線網路，可用三台 Halo 組成雙頻 Wi-Fi 6 Mesh。各節點另有 Gigabit 網路埠，方便電視就近接線。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFEM-A900F9H1Y"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2252,7 +2274,8 @@
       "Mesh：支援 Xiaomi Mesh，兩件裝",
       "Gigabit 有線埠"
     ],
-    "description": "Xiaomi AX3000 2入 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "兩房公寓可把一台放在客廳，另一台放在通往臥室的走道。這組兩件裝透過小米 Mesh 串連雙頻 Wi-Fi 6，固定使用的桌機也可接網路線。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DYANAI-A900HNEUP"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2343,7 +2366,8 @@
       "Mesh：未特別標示 Mesh",
       "Gigabit 有線埠"
     ],
-    "description": "TP-Link Archer BE220 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "租屋套房想讓新手機用 Wi-Fi 7，桌上型電腦則維持 Gigabit 有線連線，可選這台 BE3600 雙頻路由器。另支援 VPN，方便規劃遠端工作。",
+    "descriptionSources": ["https://www.tp-link.com/tw/home-networking/wifi-router/archer-be220/", "https://24h.pchome.com.tw/prod/DRAN09-A900IK1F1"],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2448,7 +2472,8 @@
       "Mesh：支援 EasyMesh，可用相容節點擴充",
       "2.5G + Gigabit"
     ],
-    "description": "Mercusys MR27BE 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "家用寬頻升級到千兆以上，可先利用 2.5G 網路埠搭配雙頻 Wi-Fi 7。若隔壁房間收訊偏弱，可再選相容的 EasyMesh 設備擴充。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFJ9-A900HSRT9"],
     "pros": [
       "雙 2.5G 埠與 Wi-Fi 7 規格完整，適合入門升級",
       "支援 EasyMesh，可搭配相容節點擴充涵蓋範圍"
@@ -2553,7 +2578,8 @@
       "Mesh：支援 Mesh",
       "Gigabit 有線埠"
     ],
-    "description": "TOTOLINK BE5 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "想在客廳看串流影片、書房開視訊會議，可用 BE5100 雙頻 Wi-Fi 7 路由器分配連線。日後調整格局也能搭配相容的 Mesh 節點。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11911072"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2658,7 +2684,8 @@
       "Mesh：可另購相容 AQUILA PRO AI 路由器或延伸器擴充",
       "1 個 2.5G WAN 與 3 個 2.5G LAN"
     ],
-    "description": "D-Link M36 支援 160 MHz 頻寬及 MLO，具備四個 2.5G 網路埠。若要連接 NAS，可先確認電腦與 NAS 的網路埠速率。",
+    "description": "電腦、遊戲主機和網路儲存設備都想接有線網路，可留意 M36 的 B1 硬體版。它有三個 2.5G 區域網路埠，另有一個 2.5G 外網埠。",
+    "descriptionSources": ["https://www.dlink.com/tw/zh/-/media/product-pages/m/36/datasheet/m36b1datasheetv103ww.pdf#page=2", "https://www.3ctown.com.tw/product_show.php?product_code=0000000098006"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2757,7 +2784,8 @@
       "Mesh：未特別標示 Mesh",
       "Gigabit 有線埠"
     ],
-    "description": "NETGEAR Nighthawk RS100 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "書桌旁放一台分享器就能涵蓋的套房，可選夜鷹系列這款雙頻 Wi-Fi 7 路由器。適合主要使用 2.4 GHz 智慧家電和 5 GHz 筆電的住戶。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFJA-A900JUQYP"],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2862,7 +2890,8 @@
       "Mesh：可作主路由，另購 RT6600ax、WRX560 或 MR2200ac 擴充",
       "1 個 2.5GbE 埠可切換 WAN 或 LAN，另有 1 個 Gigabit WAN 與 3 個 Gigabit LAN"
     ],
-    "description": "Synology RT6600ax 可將家用裝置分到最多五個獨立網路，適合想把工作電腦與智慧家電分開管理的家庭。",
+    "description": "家中有高速網路儲存設備，可將 2.5GbE 埠設為內網使用，也能改接外網。三頻 Wi-Fi 6 主機可搭配 WRX560 等相容機種擴充覆蓋。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAGCM-A900FQBH5"],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2953,7 +2982,8 @@
       "Mesh：支援 AiMesh",
       "多 Gigabit / 10G 依商品頁"
     ],
-    "description": "ASUS RT-BE88U 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "電腦常在家中傳送大型影音檔案，可用 10G 介面銜接相容的有線設備。這台 BE7200 路由器提供雙頻 Wi-Fi 7，也能整合既有 AiMesh 節點。",
+    "descriptionSources": ["https://www.asus.com/tw/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be88u/techspec/", "https://24h.pchome.com.tw/prod/DRAFJ5-A900HRBD9"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -3058,7 +3088,8 @@
       "Mesh：未特別標示 Mesh",
       "雙 10G"
     ],
-    "description": "TP-Link Archer BE805 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "想讓高速寬頻和工作站各用一條 10G 網路線，這台提供獨立的 10G 外網與內網埠。其他行動裝置可用三頻 Wi-Fi 7 連線。",
+    "descriptionSources": ["https://www.tp-link.com/tw/home-networking/wifi-router/archer-be805/", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11189299"],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
@@ -3154,7 +3185,8 @@
       "Mesh：未特別標示 Mesh",
       "雙 10G"
     ],
-    "description": "TP-Link Archer BE900 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "家裡多人同時追劇、打電動和傳檔，可用四頻 Wi-Fi 7 把裝置分散到不同頻段。兩個 10G 介面也方便規劃高速光纖與有線內網。",
+    "descriptionSources": ["https://www.tp-link.com/tw/home-networking/wifi-router/archer-be900/", "https://24h.pchome.com.tw/prod/DRAN5B-A900HF2LS"],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
@@ -3266,7 +3298,8 @@
       "Mesh：未特別標示 Mesh",
       "2.5G/Gigabit 依商品頁"
     ],
-    "description": "NETGEAR Nighthawk RS300 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "桌機在下載遊戲，筆電同時開視訊會議，可讓相容的新裝置改用 6 GHz。這款夜鷹路由器為六串流三頻 Wi-Fi 7，仍保留舊設備常用的頻段。",
+    "descriptionSources": ["https://docs.home.netgear.com/en/user-manuals/nighthawk-routers/rs280rs300be9300/introduction", "https://24h.pchome.com.tw/prod/DRAFJA-A900IFBVA"],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
@@ -3366,7 +3399,8 @@
       "Mesh：未特別標示 Mesh",
       "Gigabit 有線埠"
     ],
-    "description": "Zyxel USG LITE 60AX 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "小型辦公室想從雲端管理網路，又希望同一台設備能提供無線上網，可用這款 AX6000 雙頻 Wi-Fi 6 路由器連接員工筆電與行動裝置。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12327907"],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
@@ -3465,7 +3499,8 @@
       "Mesh：未特別標示 Mesh",
       "2.5G/Gigabit 依商品頁"
     ],
-    "description": "MSI RadiX AXE6600 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "電競電腦已裝 Wi-Fi 6E 網卡，可在近距離使用 6 GHz 頻段，把常用的 5 GHz 留給其他設備。三頻設計也能照顧較舊的智慧家電。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFKS-A900HEQVN"],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
@@ -3570,7 +3605,8 @@
       "Mesh：支援 Mesh",
       "Gigabit 有線埠"
     ],
-    "description": "Acer Connect Ovia T360 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "家裡已有雙頻手機和平板，計畫換新筆電時可先用 BE3600 路由器升級 Wi-Fi 7。這款支援 Mesh，日後可按房間收訊狀況增加相容節點。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFJ8-A900JSZV4"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -3675,7 +3711,8 @@
       "Mesh：支援 Xiaomi Mesh",
       "Gigabit 有線埠"
     ],
-    "description": "Xiaomi AX3000 1入 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "原本的小米 Mesh 只差一個節點就能延伸到書房，可選 AX3000 一件裝。它支援雙頻 Wi-Fi 6，也能用 Gigabit 網路埠接上桌機。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DYANAI-A900HNETW"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -3766,7 +3803,8 @@
       "Mesh：支援 Mesh",
       "Gigabit 有線埠"
     ],
-    "description": "TOTOLINK X30 SE 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "打算將 Wi-Fi 6 從客廳延伸到工作陽台，可用這款聯發科晶片的 AX3000 雙頻路由器組 Mesh。固定的網路設備可走 Gigabit 有線連線。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/TOTOLINK-X30-SE-AX3000-WiFi6-Mesh-%E7%B6%B2%E7%8B%80%E8%B7%AF%E7%94%B1%E5%99%A8%E7%B3%BB%E7%B5%B1-%E5%88%86%E4%BA%AB%E5%99%A8-%E8%81%AF%E7%99%BC%E7%A7%91%E6%99%B6-11961659.html"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -3865,7 +3903,8 @@
       "Mesh：未特別標示 Mesh",
       "雙 10GbE"
     ],
-    "description": "QNAP QHora-301W 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "工作室需要在高速有線網路和無線筆電間傳檔，可用雙 10GbE 介面整合交換器與儲存設備。這台也支援雙頻 Wi-Fi 6 和跨據點 SD-WAN。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11779542"],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
@@ -3964,7 +4003,8 @@
       "Mesh：支援 Mesh",
       "2.5G + Gigabit"
     ],
-    "description": "Cudy AX3000 2.5G Mesh 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "家中設備仍以 Wi-Fi 6 為主，又想把有線網路升級至 2.5G，可選這款 AX3000 雙頻 Mesh 路由器。擴充前先確認既有節點是否相容。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFJ8-A900JX7UY"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -4063,7 +4103,8 @@
       "Mesh：標示網狀路由器，需確認同型號 Mesh 串接",
       "Gigabit 有線埠"
     ],
-    "description": "Cudy WR3600 BE3600 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "想讓手機使用雙頻 Wi-Fi 7，電視盒則接 Gigabit 網路線，可用 WR3600 作為客廳主機。準備跨房間組網時，先核對相容的 Mesh 型號。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFLT-A900JMCU4"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -4168,7 +4209,8 @@
       "Mesh：支援 AiMesh",
       "Gigabit 有線埠"
     ],
-    "description": "ASUS RT-BE3600HP 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "原本使用華碩路由器，想讓新書房也能連上 Wi-Fi 7，可把這台雙頻 BE3600 加入相容的 AiMesh 系統。桌機可另外接有線網路。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFLT-A900KFRPV"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -4265,7 +4307,8 @@
       "Mesh：支援 Deco Mesh，單入可擴充",
       "Gigabit 有線埠"
     ],
-    "description": "TP-Link Deco BE22 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "已有 Deco 網路，想在走廊多設一個漫遊節點，可選這款單入的雙頻 Wi-Fi 7 機型。固定設備仍能透過 Gigabit 網路埠連線。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DSBC5U-A900J0QSL"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -4368,7 +4411,8 @@
       "Mesh：支援 Halo Mesh，二入組",
       "Gigabit 有線埠"
     ],
-    "description": "Mercusys Halo H25BE 2入 是 Wi-Fi 6 以上無線路由器，已排除網卡、延伸器、交換器與福利/展示/拆封品。",
+    "description": "兩台 Halo 可各放在客廳與房間入口，串成雙頻 Wi-Fi 7 網路。這組的有線埠都是 1Gbps，適合現有電視盒和電腦使用千兆網路的家庭。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFLT-A900K123M"],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -4468,7 +4512,8 @@
       "可做 Mesh 擴充節點",
       "Costco 評價 4.7 / 107 則"
     ],
-    "description": "Deco X55 是 Costco 評價穩定的 Wi-Fi 6 Mesh 路由器，適合買 2-3 台延伸全屋覆蓋。",
+    "description": "家中的 Deco 網路到餐廳就變弱，可在中間仍有良好訊號的位置加入 X55。這款 AX3000 雙頻 Wi-Fi 6 節點也能作為主路由器。",
+    "descriptionSources": ["https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/TP-Link-AX3000-Mesh-Wi-Fi-6-System-Deco-X55/p/134457"],
     "pros": [
       "Costco 107 則評論、4.7 分",
       "Deco Mesh 生態成熟"
@@ -4568,7 +4613,8 @@
       "單台路由器；非 Mesh 套組",
       "Costco 評價 4.9 / 22 則"
     ],
-    "description": "Costco 評價不錯的 Wi-Fi 7 路由器候選，補進單台主路由比較。",
+    "description": "開放式套房只想擺一台無線分享器，可選 Archer BE3600 單機。雙頻 Wi-Fi 7 可讓智慧家電使用 2.4 GHz、筆電使用 5 GHz。",
+    "descriptionSources": ["https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/TP-Link-BE3600-Dual-Band-Wi-Fi-7-Router-Archer-BE3600/p/154268"],
     "pros": [
       "Wi-Fi 7 規格新",
       "價格與評價具參考性"
@@ -4669,7 +4715,8 @@
       "單台路由器；支援EasyMesh，非多台Mesh套組",
       "網路埠：1個2.5G WAN＋4個2.5G LAN；USB 3.0"
     ],
-    "description": "Archer BE550三頻Wi-Fi 7單台主路由器，具6GHz頻段與五個2.5G網路埠；支援EasyMesh，擴充節點與原有網路拓樸需另外規劃。",
+    "description": "多台桌機都想接高速網路線，單機就有四個 2.5G 內網埠，外網也支援 2.5G。三頻 Wi-Fi 7 搭配 EasyMesh，另購相容節點可擴充覆蓋。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAN5B-A900H2KB5"],
     "pros": [
       "台灣原廠3年保固與可信新品通路",
       "三頻Wi-Fi 7、五個2.5G埠與EasyMesh支援"
@@ -4769,7 +4816,8 @@
       "電源：AC 110-240V / 50-60Hz；DC 12V / 5A",
       "尺寸：350.41 x 350.41 x 220.6 mm；重量：2kg"
     ],
-    "description": "將 Wi-Fi 7 三頻、雙 10GbE 與獨立 AI 核心整合在單台路由器內，原生 Docker 可把 Home Assistant、Frigate 或 AdGuard Home 等服務放在路由器上運行。",
+    "description": "喜歡自己架設智慧家庭服務，可在這台三頻 Wi-Fi 7 電競路由器上用 Docker 執行 Home Assistant。家中有其他相容華碩設備也能組 AiMesh。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/%E6%98%8C%E9%81%8B%E7%9B%A3%E8%A6%96%E5%99%A8-ASUS-%E8%8F%AF%E7%A2%A9-ROG-Rapture-GT-BE19000AI-WiFi-7-%E4%B8%89%E9%A0%BB%E9%9B%BB%E7%AB%B6-12032656.html"],
     "pros": [
       "獨立 AI 核心與原生 Docker，適合在路由器上整合智慧家庭或網路服務",
       "雙 10GbE、四個 2.5GbE 等高速埠，適合高速 NAS 與多 Gigabit 網路",
@@ -4877,7 +4925,8 @@
       "HomeShield / WPA3 / VPN 用戶端與伺服器 / IPTV MOD",
       "電源：DC 12V / 3.3A；台灣公司貨隨附變壓器"
     ],
-    "description": "Archer BE600 在約六千元價位提供完整三頻 Wi-Fi 7、6GHz、MLO、10GbE 與 EasyMesh，定位介於入門雙頻 Wi-Fi 7 與萬元級旗艦路由器之間。",
+    "description": "已申辦高速寬頻，還要替數台電腦分配網路線，可利用一個 10G 和四個 2.5G 網路埠。這款三頻 Wi-Fi 7 路由器也支援 IPTV 與 VPN。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFKP-A900JM7MV"],
     "pros": [
       "三頻 Wi-Fi 7、6GHz 與 10GbE 規格在價位帶具競爭力",
       "EasyMesh 可依住家格局增購相容節點",
@@ -4994,7 +5043,8 @@
       "八支外接天線、Gaming Network、Guest Network Pro 與 AiProtection",
       "尺寸：350.41 x 350.41 x 220.6 mm；重量：2 kg"
     ],
-    "description": "GT-BE25000 Edition 20 是 ROG 20 週年四頻 Wi-Fi 7 旗艦，以雙 10GbE、四個 2.5GbE、AiMesh 和透明機構設計補進收藏型高階路由器比較。",
+    "description": "遊戲室和影音室都常用 5 GHz，可利用四頻設計中的兩組 5 GHz 分配設備。Edition 20 還有兩個 10G 網路埠，適合佈建高速有線內網。",
+    "descriptionSources": ["https://rog.asus.com/tw/networking/rog-rapture-gt-be25000-edition-20/spec/"],
     "pros": [
       "四頻 Wi-Fi 7、雙 10GbE 與四個 2.5GbE 適合高速 NAS 和多 Gigabit 網路",
       "支援 AiMesh、MLO、320MHz 與完整 ROG 遊戲網路功能",
@@ -5087,7 +5137,8 @@
       "2.6GHz 四核心處理器、1GB RAM、256MB Flash；AiProtection Pro 與 Guest Network Pro",
       "尺寸：235 x 90 x 316 mm；重量：854 g"
     ],
-    "description": "RT-BE86U 是雙頻 BE6800 Wi-Fi 7 路由器，將 10GbE、四個 2.5GbE 等級連接埠、AiMesh 與 ASUS 網路安全功能放進萬元內級距；適合已布建多 Gigabit 網路、但不需要 6GHz 的家庭。",
+    "description": "想用網路線接高速儲存設備，又希望保留現有的雙頻無線網路，可用 10G 與多個 2.5G 介面分配連線。另有兩個 USB 埠，支援 AiMesh。",
+    "descriptionSources": ["https://www.asus.com/tw/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be86u/", "https://24h.pchome.com.tw/prod/DRAFJ5-A900HUUKE"],
     "pros": [
       "10G WAN/LAN 加四個 2.5GbE 等級連接埠，適合高速 NAS 與多 Gigabit 寬頻",
       "支援 AiMesh、MLO、160MHz 與完整 ASUSWRT 管理功能",
@@ -5203,7 +5254,8 @@
       "軟體：黑色 U7-Pro-XG-B 需 UniFi Network 9.1.120 或更新版本",
       "連線注意：已達跨站門檻的 2.5GbE 丟包／不穩回報；部署時須測試所用交換器、線材與韌體組合"
     ],
-    "description": "U7 Pro XG 把 U7 Pro 的有線上行升至 10GbE，維持三頻 Wi-Fi 7 與 UniFi 集中管理。適合已有 Gateway 和 PoE 架構的人；2.5GbE 連線相容性存在跨站集中回報，應在退換貨期驗收。",
+    "description": "辦公室天花板已拉好高速網路線，可用這台六串流 Wi-Fi 7 基地台接上 10GbE 交換器。需搭配既有路由器和 PoE+，供電器另備。",
+    "descriptionSources": ["https://techspecs.ui.com/unifi/wifi/u7-pro-xg", "https://tw.store.ui.com/tw/zh-tw/products/u7-pro-xg?variant=u7-pro-xg-b"],
     "pros": [
       "10GbE 上行與三頻 Wi-Fi 7",
       "可統一管理多 AP 並支援無線 Mesh",
@@ -5323,7 +5375,8 @@
       "供電：隨附變壓器；輸入 AC 100–240V／50–60Hz／1A，輸出 DC 12V／3.3A；每台本體最大功耗 29W（不含變壓器）",
       "操作溫度：0–40°C；每台需插電並保持散熱空間"
     ],
-    "description": "台灣 BE11000 版 Deco BE65 Pro 二入組將 BE65 的有線連接升級為每台兩個 5G 埠，另保留一個 2.5G 埠，適合已有高速寬頻與多 Gigabit 有線回程的 Deco Mesh 家庭。",
+    "description": "客廳與工作室之間已有高速網路線，這套兩入的三頻 Deco 可結合有線和無線回程。台灣版每台提供兩個 5Gbps 與一個 2.5Gbps 網路埠。",
+    "descriptionSources": ["https://www.tp-link.com/tw/home-networking/deco/deco-be65-pro/", "https://www.quickly.com.tw/network/router.php"],
     "pros": [
       "每台兩個 5G 埠，可同時安排高速 WAN 與有線回程",
       "三頻 Wi-Fi 7、6 GHz 與有線／無線混合回程，支援其他 Deco 擴充",
@@ -5429,7 +5482,8 @@
       "容量：官方標示覆蓋 160m²、500+ 用戶端，實際視牆體、干擾與流量而定",
       "軟體：白色 U7-Pro-XGS 需 UniFi Network 9.0.114 或更新版本；6 GHz 頻道與頻寬須按台灣可用範圍設定"
     ],
-    "description": "U7 Pro XGS 在 U7 Pro XG 的 10GbE 與三頻 Wi-Fi 7 架構上，增加 5 GHz 4×4、共八空間串流與獨立頻譜掃描。適合已有 UniFi 管理與 PoE 架構、需要分析干擾和服務較多終端的住宅或工作空間。",
+    "description": "辦公室附近無線網路密集，這款八串流 Wi-Fi 7 基地台可獨立掃描頻譜，協助規劃頻道。支援 10GbE 上行，須搭配路由器與 PoE++ 供電。",
+    "descriptionSources": ["https://tw.store.ui.com/tw/en/category/wifi-flagship/products/u7-pro-xgs"],
     "pros": [
       "10GbE 上行、5 GHz 4×4 與八空間串流，擴充多終端容量",
       "獨立頻譜掃描與 UniFi 多 AP 管理，可協助調整干擾環境",
@@ -5541,7 +5595,8 @@
       "供電：隨附變壓器AC100–240V、DC12V／4A；台灣BSMI D43032，輸入頻率未標示；最大功耗20.291W",
       "機身：194.8×218.9×105.7mm（官方原序，未自行命名軸序）；淨重876g"
     ],
-    "description": "台灣製造、採內藏天線造型的三頻Wi-Fi 7 Mesh主路由候選；與R95同為BE9500平行款，保留既有R95與M36供比較。",
+    "description": "家長想用手機管理孩子的上網時間，可透過 AQUILA PRO AI App 設定。三頻 Wi-Fi 7 路由器有三個 2.5G 內網埠，方便房間分別接線。",
+    "descriptionSources": ["https://www.dlink.com/tw/zh/products/m95-be9500-wi-fi-7-smart-mesh-router", "https://tw.buy.yahoo.com/gdsale/D-Link%E5%8F%8B%E8%A8%8A-M95-BE9500-Wi-Fi-7-MESH%E7%84%A1%E7%B7%9A%E8%B7%AF%E7%94%B1%E5%99%A8-12093613.html"],
     "pros": [
       "2.5G WAN與三個2.5G LAN，適合多台有線裝置與NAS",
       "具6GHz、320MHz與AQUILA PRO AI Mesh，可逐步擴充",
@@ -5640,7 +5695,8 @@
       "尺寸：官方列350.41 x 350.41 x 220.60，未在該欄明示單位/軸序，不自行換算寬深高；產品重量2070g",
       "規格限制：802.11bn仍為Draft，官方不保證與未來最終標準相容；實際效能受終端、頻段與環境影響"
     ],
-    "description": "台灣官方已宣布上市的Wi-Fi8 Draft四頻旗艦，兼具雙10GbE、AiMesh與即時無線網路監測。適合有多Gigabit有線骨幹且願意承擔新規格韌體成熟度風險的進階家庭。",
+    "description": "多人共用遊戲室，可把裝置分配到兩組 5 GHz，另用雙 10G 介面連接有線設備。這款四頻路由器採 Wi-Fi 8 草案規格，新功能需相容設備配合。",
+    "descriptionSources": ["https://rog.asus.com/tw/networking/rog-rapture-gt-bn98/", "https://24h.pchome.com.tw/prod/DRAFLP-A900KTO1P"],
     "pros": [
       "雙10GbE與四個2.5GbE便於連接高速WAN、NAS與有線AiMesh回程",
       "AiMesh支援主路由、節點與AP，便於2–3台擴充規劃",
@@ -5754,7 +5810,8 @@
     "尺寸：原廠列 99 x 111 x 36 mm，淨重 232 g",
     "USB-C 供電，隨附電源供應器及 1 公尺網路線"
   ],
-  "description": "出差時可用飯店網路或手機網路讓多台裝置上線。回家後也能加入相容的華碩 AiMesh 網路，補強書房或客房的訊號。",
+  "description": "出差時可用公共 Wi-Fi 模式接收旅館網路，或以 USB 連接手機分享行動網路。這台迷你雙頻 Wi-Fi 7 路由器回家還能當 AiMesh 節點。",
+  "descriptionSources": ["https://www.asus.com/tw/networking-iot-servers/wifi-7/all-series/rt-be58-go/techspec/", "https://24h.pchome.com.tw/prod/DRAF01-A900JLSIG"],
   "pros": [
     "支援 AiMesh 主機與節點，方便沿用既有華碩設備",
     "機身重 232 公克，支援 USB-C PD 供電"
@@ -5886,7 +5943,8 @@
     "尺寸：原廠列 126 x 93.5 x 36 mm",
     "管理：Tether App 或網頁。隨附電源供應器、網路線及 USB 線"
   ],
-  "description": "可將飯店網路或手機分享的連線提供給同行者，也能接上 USB 儲存裝置分享檔案。外出可用合規格的行動電源供電。",
+  "description": "旅途中想讓筆電和平板共用一條網路，可用迷你路由器接飯店網路線或無線熱點。USB 3.0 還能連相容手機分享網路，或外接儲存裝置分享檔案。",
+  "descriptionSources": ["https://www.tp-link.com/tw/home-networking/wifi-router/tl-wr3602be/", "https://24h.pchome.com.tw/prod/DRAN34-A900JISXY"],
   "pros": [
     "USB-C 供電，可搭配支援 5V／3A 的 PD 或 QC 行動電源",
     "有線、熱點和手機網路分享可依住宿環境選用"
@@ -6023,7 +6081,8 @@
     "四支外接天線，支援波束成形與依裝置設定 QoS",
     "支援路由器、基地台模式，可用 Tether App 或網頁管理"
   ],
-  "description": "比起同系列全 Gigabit 的 Archer BE220，這款將對外網路埠升級到 2.5 Gbps。家中多人同時連線可共用較快的寬頻，單台有線電腦仍受 1 Gbps 埠限制。",
+  "description": "家裡寬頻超過 1Gbps，但電視盒和桌機仍用千兆網路，可選配有 2.5G 外網埠與四個 1G 內網埠的雙頻 Wi-Fi 7 路由器。",
+  "descriptionSources": ["https://www.tp-link.com/tw/home-networking/wifi-router/archer-be225/", "https://24h.pchome.com.tw/prod/DRAN5X-A900KMK99"],
   "pros": [
     "四個 LAN 埠可分別接電視、電腦和遊戲機等裝置",
     "可先買一台，再依房間收訊補 EasyMesh 節點"
@@ -6153,7 +6212,8 @@
     "一個 USB 3.0 埠，可透過 Samba 分享外接儲存裝置",
     "支援路由器、基地台模式，可用 Tether App 或網頁管理"
   ],
-  "description": "保留一個 2.5 Gbps LAN 埠給桌機，另外三個 Gigabit 埠可接電視、主機和其他設備。遊戲中心能調整流量優先順序，家人同時下載時可觀察調整前後的延遲。",
+  "description": "家人下載檔案時也想讓遊戲流量優先，可在路由器上設定裝置優先順序並查看遊戲流量報告。外網和內網各有一個 2.5G 連接埠。",
+  "descriptionSources": ["https://www.tp-link.com/tw/home-networking/wifi-router/archer-ge230/", "https://24h.pchome.com.tw/prod/DRAN5B-A900J20KK"],
   "pros": [
     "具備 2.5 Gbps 對外及對內連接埠，適合有高速網卡的電腦",
     "支援 EasyMesh 有線回程，房間之間已有網路線時可直接利用"
@@ -6289,7 +6349,8 @@
     "每台只有 1 個 2.5 Gbps 自動偵測 WAN／LAN 埠",
     "支援 WPA3，使用 LinksysNOW 網頁介面設定，無需安裝 App"
   ],
-  "description": "這款香港單入版可先獨立使用，再透過配對鍵加入相容的 Cognitive Mesh 節點。主機接上數據機後就沒有空閒網路埠，選購前要先確認有線設備的接法。",
+  "description": "想用瀏覽器直接設定網路，香港單入版可透過 LinksysNOW 操作。這台雙頻 Wi-Fi 7 節點只有一個 2.5G 埠，接上有線外網後就沒有空埠接桌機。",
+  "descriptionSources": ["https://www.obstore.com.hk/products/linksys-velop-micro-7-mesh-be5000-wifi-7-system?variant=45167245066431"],
   "pros": [
     "主機與子節點可使用同一款硬體，方便分次擴充",
     "可直接用瀏覽器設定，支援 2.5 Gbps 網際網路連線"
@@ -6373,7 +6434,8 @@
     "可用行動或有線網路上網，支援 ASUS AiMesh 及有線回程",
     "隨附電源供應器，輸出 DC 12V／2A"
   ],
-  "description": "租屋處暫時沒有光纖時，可插入 4G SIM 卡提供家中網路。之後改接固定寬頻，仍可作為一般無線路由器。",
+  "description": "租屋處還沒裝固網，可插入 Nano SIM 用 4G LTE 上網，再以雙頻 Wi-Fi 7 分享給家人。日後接上有線寬頻，還能加購 AiMesh 節點。",
+  "descriptionSources": ["https://www.asus.com/tw/networking-iot-servers/modem-routers/all-series/4g-be58/", "https://24h.pchome.com.tw/prod/DRAFJ5-A900K4ITI"],
   "pros": [
     "同一台可搭配行動網路與有線寬頻",
     "可另配相容的 AiMesh 節點延伸至其他房間"
@@ -6501,7 +6563,8 @@
     "支援 Deco Mesh、AI 漫遊及有線回程，可搭配其他相容 Deco 節點",
     "台灣下載頁所列 V1 變壓器輸出 DC 12V／3.3A"
   ],
-  "description": "除了接固定寬頻，也能插入 5G SIM 卡當家中的對外連線。配有三個 2.5G 埠，可讓桌機、儲存設備或其他 Deco 節點使用有線網路。",
+  "description": "想把 5G 行動網路分享給全家，可插入 Nano SIM，透過三頻 Wi-Fi 7 供手機與筆電上網。單台有三個 2.5G 網路埠，另可串接其他 Deco。",
+  "descriptionSources": ["https://www.tp-link.com/tw/home-networking/deco/deco-be65-5g/", "https://24h.pchome.com.tw/prod/DRAN5B-A900JS1SL"],
   "pros": [
     "可整合既有 Deco 網路",
     "支援 6 GHz 無線頻段，另有多個高速有線埠"
@@ -6630,7 +6693,8 @@
     "可用 Tether App 設定網路及家長監護",
     "尺寸：長 99 × 寬 99 × 高 190 mm"
   ],
-  "description": "可插 Nano SIM 分享行動網路，也能接上固定寬頻，把行動網路留作備援。兩個 TS-9 接口留給收訊較弱的住家另接天線。",
+  "description": "郊區工作室想先用行動網路上網，這台雙頻 Wi-Fi 6 路由器支援 5G 與 4G SIM 卡，並留有兩個 TS-9 接口，可另接相容天線。",
+  "descriptionSources": ["https://www.tp-link.com/tw/home-networking/5g-4g-router/archer-nx505/", "https://24h.pchome.com.tw/prod/DRAN09-A900KS5C9"],
   "pros": [
     "有線寬頻和行動網路可搭配使用",
     "可沿用相容的 EasyMesh 節點"
@@ -6752,7 +6816,8 @@
     "四核心處理器，遊戲專用連接埠與遊戲面板可管理優先權",
     "六支天線及一個 USB 3.0 埠，可分享儲存裝置"
   ],
-  "description": "適合把寬頻接入 2.5G WAN，再用 2.5G LAN 連接遊戲桌機。面板可查看網路延遲和流量，並調整裝置優先權。",
+  "description": "遊戲主機和家人追劇共用網路，可把主機接到遊戲專用埠，再用遊戲面板調整優先順序。雙頻 Wi-Fi 7 搭配 2.5G 內外網連線。",
+  "descriptionSources": ["https://www.tp-link.com/tw/home-networking/wifi-router/archer-ge400/", "https://24h.pchome.com.tw/prod/DRAN09-A900J9F6M"],
   "pros": [
     "雙頻 Wi-Fi 7 可搭配 EasyMesh 擴充",
     "有獨立 2.5G 寬頻入口和一個同速內網埠"
@@ -6881,7 +6946,8 @@
     "Web 與 D-Link Falcon App 管理，支援訪客網路、家長監護",
     "全球版型錄列尺寸 137 × 146 × 205 mm，重量 660 g"
   ],
-  "description": "可插 SIM 卡分享行動網路，也可以接有線寬頻並設定斷線備援。室內收訊不佳時，另有兩個外接天線孔可用。",
+  "description": "小店希望有線寬頻中斷時能自動切換到行動網路，可搭配 5G 或 4G 門號作為備援。室內主機提供雙頻 Wi-Fi 7，另能設定訪客網路。",
+  "descriptionSources": ["https://www.dlink.com/tw/zh/products/g572-5g-nr-be7200-wi-fi-7-router", "https://24h.pchome.com.tw/prod/DRAFIP-A900KA5X2"],
   "pros": [
     "可在有線與行動網路間自動切換",
     "四個有線內網埠，支援指定 Mesh 機種"
@@ -7003,7 +7069,8 @@
     "IP65 防塵防水外殼，可壁掛、柱裝或置於桌面",
     "支援 Deco App 管理，內含網路線及壁掛、柱裝配件"
   ],
-  "description": "可將已有的 Deco Mesh 網路延伸至陽台或庭院。若有網路線通往安裝位置，可透過符合規格的 PoE 設備同時傳輸資料與供電。",
+  "description": "想把家裡的 Deco 網路延伸到庭院，可將這台 IP65 戶外節點固定在牆面或柱子上。若已拉好網路線，可搭配相容的 PoE 設備供電。",
+  "descriptionSources": ["https://www.tp-link.com/tw/home-networking/deco/deco-be25-outdoor/", "https://24h.pchome.com.tw/prod/DRAN43-A900J0FZ4"],
   "pros": [
     "室內外皆可用，支援兩種供電方式",
     "兩個 2.5G 網路埠，有線回程選擇較多"

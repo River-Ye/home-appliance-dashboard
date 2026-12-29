@@ -13,6 +13,12 @@ Use a dedicated git worktree and short-lived `codex/` branch for repo changes un
 
 For an explicit PR-only request, stop after pushing the feature branch, opening the PR, and verifying CI. Do not merge `main`, deploy Pages, or remove the pending-review branch/worktree without a further request.
 
+## Local shopping advisor
+
+- For every finalized catalog run, additions-only batch or model update, follow [appliance-semantic-index](../appliance-semantic-index/SKILL.md). Preserve the previous index and report first-pass reuse, encoding and removal counts. Draft audits leave the published index intact.
+- Keep each reviewed product’s specs, use cases, pros, cons, tags and exact-model evidence current. The existing `npm run generate:categories` step also refreshes the advisor catalog and incremental offline embeddings. Run after maintenance metadata sync. Treat `assets/advisor/`, `assets/advisor-model/index.json` and `assets/advisor-model/vectors.bin` as generated files.
+- Run `npm run check:advisor` and the existing checks. Keep the semantic model opt-in, local, and independent of the ordinary dashboard. Never forward user needs to inference APIs or page URLs. Review provenance and licenses before updating model/runtime assets.
+
 ## Task Routing
 
 - For product data, prices, links, images, exchange rates, discontinued decisions, release dates, historical lows, or source evidence, read `references/product-maintenance.md`.

@@ -44,7 +44,8 @@
       "重量：約 102 g",
       "隨附配件：DPI切換鍵蓋、USB-C充電線、LIGHTSPEED USB-A接收器、USB延長線、使用者文件"
     ],
-    "description": "保留G502右手拇指支撐與多控制輸入，改用LIGHTFORCE和USB-C充電。非PLUS版本沒有其RGB配置；多鍵與飛梭是重點，不是極輕FPS路線。",
+    "description": "遊戲裡要切換武器，工作時又常翻長文件，這款白色無線滑鼠提供 13 個可自訂控制和雙模式滾輪。右手拇指旁的 DPI 切換鍵可翻轉或拆下。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/g502-x-wireless-lightforce.910-006226", "https://store.logitech.tw/products/g502xlightspeed?variant=40325534384151"],
     "pros": [
       "多個可自訂控制輸入",
       "可切換分段／飛梭滾輪",
@@ -139,7 +140,8 @@
       "重量：60 g",
       "隨附配件：LIGHTSPEED接收器、USB-A轉USB-C線、接收器延長轉接器、握把貼布、選用PTFE底蓋與文件"
     ],
-    "description": "60g普通SUPERLIGHT第二代著重競技移動與簡潔按鍵配置。搭配HERO2和可更新的高回報率，但握型與軟體穩定性比單看DPI更重要。",
+    "description": "低靈敏度玩射擊遊戲常得抬鼠回位，這款白色無線滑鼠重 60 公克，對稱外殼配左側鍵。搭配相容韌體及 G HUB，可將無線回報率調到 8000 Hz。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/pro-x2-superlight-wireless-mouse.910-006641", "https://store.logitech.tw/products/superlight2?variant=40632667013143"],
     "pros": [
       "60g本體適合頻繁抬鼠",
       "標準輪廓與五鍵配置清楚",
@@ -241,7 +243,8 @@
       "重量：60 g",
       "隨附配件：LIGHTSPEED接收器、USB-A轉USB-C充電資料線、接收器延長轉接器、PTFE腳墊POWERPLAY底蓋、握把貼布、清潔布、文件"
     ],
-    "description": "把60g與HERO2放進右手非對稱殼型，比普通SUPERLIGHT2更強調掌側支撐。兩款適合的手型不同，不應因同樣60g就當作顏色變體。",
+    "description": "想要 60 公克的輕量無線滑鼠，又偏好掌心貼著鼠背，黑色 DEX 採右手非對稱高背。搭配 HERO 2 感應器，無線回報率最高 8000 Hz。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/pro-x-superlight-2-dex.910-007360", "https://store.logitech.tw/products/superlight2dex"],
     "pros": [
       "60g右手支撐輪廓",
       "無線8k與有線1k條件明確",
@@ -336,7 +339,8 @@
       "重量：112 g（不含傳輸器和纜線）",
       "隨附配件：HyperSpeed Wireless Dongle、USB傳輸轉接器、USB-A轉USB-C線、重要產品資訊指南；Mouse Dock Pro與Wireless Charging Puck均另購"
     ],
-    "description": "三模連線、多鍵與可自訂飛梭滾輪兼顧遊戲及長文件操作。這筆是35K黑色單滑鼠，8k接收器與無線充電配件都不能默認包含。",
+    "description": "右手拇指有地方靠，還能以四向飛梭滾輪橫移試算表。這款黑色 35K 滑鼠可切換藍牙、2.4 GHz 和有線連接，若要無線 8K，需另購相容接收器。",
+    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-mice/razer-basilisk-v3-pro-35k/RZ01-05240100-R3A1"],
     "pros": [
       "三模連線與多鍵自訂",
       "4向智慧切換HyperScroll",
@@ -432,7 +436,8 @@
       "重量：95 g（不含選配配重）",
       "隨附配件：滑鼠、LIGHTSPEED接收器、1.8m充電／資料線、接收器延長轉接器、10g配重、說明文件"
     ],
-    "description": "保留右手高背與橡膠側握的無線HERO款，重視掌心支撐與可選配重。不是輕量FPS旗艦，與前代非HERO G703須分別核對。",
+    "description": "習慣右手掌握的玩家可把手掌貼上高背，搭配兩側橡膠握面控制移動。黑色 HERO 款能加裝配重，無線遊玩和插線使用都支援 1000 Hz 回報率。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/g703-hero-wireless-gaming-mouse.910-005643", "https://store.logitech.tw/products/g703"],
     "pros": [
       "右手高背與橡膠側握",
       "1000Hz有線／無線雙用",
@@ -527,7 +532,8 @@
       "重量：56 g（黑色）",
       "隨附配件：已確認需專用無線接收器及USB-A轉USB-C連接；本次所讀頁未保存完整裝箱清單，不宣稱額外充電器隨附"
     ],
-    "description": "右手人體工學外型与黑色56g配置，兼顧低重量與完整握持。第四代光學主鍵與24段光學滾輪是硬體重點；8000Hz的續航成本必須和150小時低回報模式分開比較。",
+    "description": "射擊遊戲裡常抬鼠轉身，又想要完整的右手握感，這款黑色滑鼠重 56 公克。24 段光學滾輪方便逐格切換武器，有線與無線都能設定至 8000 Hz。",
+    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-mice/razer-deathadder-v4-pro/RZ01-05330100-R3A1"],
     "pros": [
       "黑色56g右手人體工學",
       "有線／無線最高8000Hz",
@@ -661,7 +667,8 @@
       "重量：54 g（黑色，不含連接線）",
       "隨附配件：滑鼠、隨附專用HyperPolling接收器、USB-A轉USB-C線、防滑鼠貼、重要產品資訊指南"
     ],
-    "description": "右手操作的對稱外形、黑色54g與第二代Focus Pro35K搭配，適合希望降低鼠體重量的FPS玩家。只收標準黑色Pro，不混SE、Faker或其他特別版，無線8000Hz不能套用有線模式。",
+    "description": "右手抓握或指握時，54 公克的黑色標準版方便反覆抬起。對稱外殼把側鍵放在左邊，搭配第二代 35K 感測器，最高 8000 Hz 回報率限無線模式。",
+    "descriptionSources": ["https://mysupport.razer.com/app/answers/detail/a_id/14045/~/at-a-glance%253A-razer-viper-v3-pro-%257C-rz01-0512", "https://fast.tk3c.com/product/252745"],
     "pros": [
       "黑色54g配置",
       "隨附專用HyperPolling接收器",
@@ -795,7 +802,8 @@
       "重量：使用POWERPLAY 68 g；含AA電池 86 g",
       "隨附配件：已確認LIGHTSPEED USB-A接收器、AA電池；其餘完整裝箱清單未核實，POWERPLAY另購"
     ],
-    "description": "AA電池与Bluetooth／LIGHTSPEED雙模式是主要差異，可在筆電辦公與桌機遊戲間轉換。重量需區分AA與另购POWERPLAY條件，不能把68g當開箱即得的AA重量。",
+    "description": "上班用藍牙連筆電，回家用 LIGHTSPEED 接收器玩遊戲。這顆黑色雙模滑鼠含一顆 AA 電池共 86 公克，六個按鍵可依常用操作自訂。",
+    "descriptionSources": ["https://support.logi.com/hc/en-ch/articles/23447365767575-Specification-G309-LIGHTSPEED-Gaming-Mouse", "https://store.logitech.tw/products/g309-lightspeed"],
     "pros": [
       "AA電池可更換",
       "Bluetooth與LIGHTSPEED雙模式",
@@ -882,7 +890,8 @@
       "重量：76 g",
       "隨附配件：M350S滑鼠、預裝AA鹼性電池、使用者與重要資訊文件；不含Logi Bolt接收器"
     ],
-    "description": "以薄型包裝收納、靜音三鍵和三装置切換為主的便攜鼠。相較M350改用Logi Bolt相容性且接收器不在包裝內；長時間使用的手掌支撐應親自確認。",
+    "description": "通勤把玫瑰粉薄型滑鼠放進筆電包，到圖書館用藍牙切換最多三台裝置。三鍵設計有靜音點按，中鍵可自訂，盒內未附 USB 接收器。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/pebble-2-m350s-wireless-mouse.910-006996", "https://store.logitech.tw/products/m350s?variant=40641445527575"],
     "pros": [
       "薄型便於筆電包攜帶",
       "三裝置切換與靜音主鍵",
@@ -989,7 +998,8 @@
       "重量：82 g",
       "隨附配件：滑鼠、AA電池與文件；標準包裝不含Bolt，官店當時圖片標示限量贈接收器，贈品依下單時條款及庫存"
     ],
-    "description": "圓弧小型外觀、靜音主鍵及SmartWheel搭配三裝置切換，適合想兼顾收納與快速捲動的日常辦公。這筆只收2024石墨黑配色，其他顏色與鍵鼠套裝不重複計數。",
+    "description": "石墨黑圓弧小滑鼠能在三台藍牙裝置間切換，靜音主鍵適合共用辦公室。閱讀長網頁時可用 SmartWheel 快速捲動，四個按鍵中有兩個能自訂。",
+    "descriptionSources": ["https://store.logitech.tw/products/popmouse"],
     "pros": [
       "四鍵搭配兩個可自訂鍵",
       "SmartWheel逐行與快速捲動",
@@ -1086,7 +1096,8 @@
       "重量：58 g（不含線材）",
       "隨附配件：有線滑鼠本體與連接線；所查官方／通路頁未完整列出其他隨附配件"
     ],
-    "description": "小型右手對稱外觀的有線電競滑鼠，以58g不含線重量、第三代光學主鍵和六鍵配置為主；不把8500 DPI当成實際延遲指標，也不與無線Pro版混算。",
+    "description": "小手玩家想用有線滑鼠又希望抬起時輕巧，這款黑色六鍵滑鼠不含線重 58 公克。右手用對稱外殼配第三代光學微動，透過 USB 連接。",
+    "descriptionSources": ["https://mysupport.razer.com/app/answers/detail/a_id/13184/~/razer-cobra-%257C-rz01-0465-support-%2526-faqs", "https://www.inpad.com.tw/product.php?act=view&id=9420"],
     "pros": [
       "小型58g不含線材本體",
       "有線供電與六鍵自訂",
@@ -1211,7 +1222,8 @@
       "重量：約 101 g（不含線材）",
       "隨附配件：有線滑鼠本體與連接線；所查官方／通路頁未完整列出其他隨附配件"
     ],
-    "description": "原版26K有線Basilisk V3以右手拇指托、10+1可自訂輸入和四向HyperScroll為重點；適合需要快捷操作而能接受較重機身與線材的人，不是35K或無線Pro。",
+    "description": "習慣右手拇指靠在托座上操作，可用這款 26K 有線滑鼠把遊戲技能分配到 10＋1 個可程式化按鍵。四向滾輪也方便左右瀏覽寬表格。",
+    "descriptionSources": ["https://www.razer.com/newsroom/product-news/the-new-razer-basilisk-v3-everything-a-gamer-wants-in-a-customizable-gaming-mouse", "https://www.inpad.com.tw/product.php?act=view&id=6575"],
     "pros": [
       "四向HyperScroll可切分段與自由滾動",
       "10+1自訂輸入與內建設定檔",
@@ -1327,7 +1339,8 @@
       "重量：99 g",
       "隨附配件：滑鼠、USB-A轉USB-C充電線、使用者文件；不含Logi Bolt接收器"
     ],
-    "description": "便攜機身整合六鍵、靜音點擊及MagSpeed滾輪，適合筆電在多張辦公桌間移動。可在符合官方厚度條件的玻璃上追蹤，但不把8000 DPI視為反應延遲或所有表面的實測保證。",
+    "description": "帶筆電到不同會議室，石墨灰小型靜音滑鼠在厚度至少 4 公釐的玻璃上也能追蹤。MagSpeed 滾輪可快速翻頁，按住側鍵再滾動便能橫移。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/mx-anywhere-3s.910-006935", "https://store.logitech.tw/products/anywhere3s"],
     "pros": [
       "小型機身與三裝置切換",
       "MagSpeed快速捲動及側鍵輔助水平捲動",
@@ -1433,7 +1446,8 @@
       "重量：87.3 g",
       "隨附配件：G403 HERO滑鼠、10g可選裝砝碼、使用者文件"
     ],
-    "description": "以右手高背輪廓、橡膠握把與六鍵配置為重點的有線電競款，省去充電與無線配對。官網現行規格為HERO25K；外形適合與否比最高DPI更重要，購買前應試握。",
+    "description": "桌機放在桌下，這款有線電競滑鼠的 2.1 公尺 USB 線方便走線。高背右手外型配橡膠握把，六個按鍵可自訂，適合固定座位使用。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/g403-hero-gaming-mouse.910-005635", "https://store.logitech.tw/products/g403"],
     "pros": [
       "台灣官店型號與單品價格清楚",
       "六鍵自訂與可選10g砝碼",
@@ -1530,7 +1544,8 @@
       "重量：查不到",
       "隨附配件：M185滑鼠、超小型USB接收器、1顆AA電池（已裝妥）、使用者文件"
     ],
-    "description": "三鍵、AA電池與隨附USB接收器的基本辦公款，台灣燦坤可直接購買。商業型號沿用多年，官方支援文件列多個不同尺寸、重量與軟體能力的硬體版本；這筆不以舊規格承諾當前出貨批次。",
+    "description": "辦公室要替桌機配一顆簡單的無線滑鼠，插上隨附 USB 接收器就能使用。灰色小巧對稱機身採三鍵和逐行滾輪，電力來自一顆 AA 電池。",
+    "descriptionSources": ["https://support.logi.com/hc/en-us/articles/360023302074-M185-Technical-Specifications", "https://fast.tk3c.com/store/333/product/117872"],
     "pros": [
       "台灣可信新品通路與灰色SKU可核對",
       "基本三鍵、接收器與AA電池隨附",
@@ -1627,7 +1642,8 @@
       "重量：查不到",
       "隨附配件：M331滑鼠、USB接收器、1顆AA電池（預裝）、使用者文件"
     ],
-    "description": "三鍵靜音辦公選擇，USB接收器隨插即用，適合不需要側鍵與多裝置切換的人。此SKU經過硬體刷新，官店未鎖NCC批次；需要舊版橡膠側面、Options+或Unifying能力者不宜只憑M331名稱下單。",
+    "description": "夜間用電腦怕點擊聲打擾室友，這款黑色三鍵靜音滑鼠可插 USB 接收器使用。右手拇指旁有支撐，機身沒有側鍵，適合習慣用滾輪逐行閱讀的人。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/m330-silent-plus-mouse.910-004917", "https://www.elifemall.com.tw/product/2095470"],
     "pros": [
       "全國電子列出黑色款完整料號 910-004917",
       "三鍵與隨附接收器，基本辦公容易上手",
@@ -1724,7 +1740,8 @@
       "重量：101.4 g",
       "隨附配件：無線滑鼠、Logi Bolt USB接收器、1顆AA電池、使用者文件"
     ],
-    "description": "標準尺寸靜音滑鼠，附 Bolt 接收器，搭配五鍵與 SmartWheel 滾輪。適合主要使用一台電腦、需要側鍵的辦公使用者。常在多台電腦間切換時，可比較 M750 或 M720。",
+    "description": "常用同一台電腦查資料，可用標準尺寸靜音滑鼠的兩顆側鍵切換上一頁、下一頁。SmartWheel 能逐行或快速捲動，可連藍牙，也附 Bolt 接收器。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/m650-signature-wireless-mouse", "https://store.logitech.tw/products/m650"],
     "pros": [
       "SmartWheel兼顧逐行與快速捲動，五鍵可在Options+自訂",
       "Bolt接收器與AA電池隨附",
@@ -1821,7 +1838,8 @@
       "重量：135 g（含 AA 電池）",
       "隨附配件：M720滑鼠、Unifying接收器、1顆AA電池與使用者文件"
     ],
-    "description": "888元台灣新品單支，三裝置切換鍵放在側邊，配高速滾輪與左右傾斜，適合跨工作電腦、多文件的右手使用者。135g含電池偏辦公支撐取向，不當極輕量競技選擇。",
+    "description": "工作桌上有三台電腦，可直接按滑鼠側邊的切換鍵換機。黑色全尺寸右手握把能承托掌心，雙模式高速滾輪還可左右傾斜，方便核對多欄報表。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/m720-triathlon.910-004793", "https://24h.pchome.com.tw/prod/DSAR0S-1900HRWXS"],
     "pros": [
       "側邊切換三台設備，無需翻到鼠底",
       "高速雙模式與左右傾斜滾輪，適合長文件及試算表",
@@ -1945,7 +1963,8 @@
       "重量：121 g（僅滑鼠）",
       "隨附配件：G502 HERO滑鼠、五個3.6g配重及收納盒、使用者文件"
     ],
-    "description": "1290元的官店多鍵有線款，提供11鍵、双模式滾輪及可調配重，適合需要快捷鍵而接受較重滑鼠的人。現行25K數值來自官方軟體升級；121g重量與塑料線牽引需一併評估，不以DPI作實際瞄準品質排名。",
+    "description": "遊戲需要大量快捷鍵，又想自己調整滑鼠重量，這款黑色有線滑鼠有 11 顆可自訂按鍵和可調配重。雙模式滾輪能在分段與快速捲動間切換。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/g502-hero-gaming-mouse.910-005473", "https://store.logitech.tw/products/g502hero?variant=40018409127959"],
     "pros": [
       "11鍵自訂和雙模式滾輪兼顧遊戲快捷鍵與長文件",
       "可用五個配重調整重量與平衡",
@@ -2079,7 +2098,8 @@
       "重量：99 g",
       "隨附配件：G304滑鼠、LIGHTSPEED USB接收器與使用者文件；現行官網包裝清單未另列電池或延長線"
     ],
-    "description": "官店原版G304，用一顆AA電池供電並提供HERO感應器、六鍵與接收器收納。偏重經濟型無線遊戲與一般工作，不以12000DPI推定實際瞄準表現；99g亦不是極輕量競技定位。",
+    "description": "喜歡用一般電池的玩家可選白色六鍵無線滑鼠，一顆 AA 電池就能供電。帶去外地打遊戲時，LIGHTSPEED 接收器可收進機身，減少遺失機會。",
+    "descriptionSources": ["https://store.logitech.tw/products/g304?variant=40018407981079"],
     "pros": [
       "台灣官店版本，原廠列兩年有限硬體保固",
       "AA供電免充電等待，USB接收器可收納",
@@ -2213,7 +2233,8 @@
       "重量：85 g",
       "隨附配件：G102 LIGHTSYNC滑鼠及使用者文件"
     ],
-    "description": "保留2.1m有線、六鍵與RGB功能的低價入門電競選項。用官網實際標示的高／寬／長順序與85g比較，不把8000DPI或1000Hz當作競技表現保證；採購與研究鎖定第二代LIGHTSYNC。",
+    "description": "想讓桌面燈光搭配莫蘭紫滑鼠，可自行設定第二代 LIGHTSYNC RGB 燈效。六個按鍵能指派常用指令，2.1 公尺 USB 線方便連接桌機。",
+    "descriptionSources": ["https://store.logitech.tw/products/g102?variant=40018407653399"],
     "pros": [
       "499元官店入門價、台灣兩年有限硬體保固",
       "有線不需充電或更換電池，六鍵可自訂",
@@ -2309,7 +2330,8 @@
       "重量：125 g",
       "隨附配件：滑鼠、Unifying USB接收器、USB-A轉USB-C充電連接線、使用者文件"
     ],
-    "description": "以右手57°握持與USB-C充電為主的辦公垂直滑鼠，可在三台裝置間切換。本筆尺寸及125g採台灣現行官網，保留其高／寬／深標籤；舊官方PDF另列高78.5×寬79×長120mm、135g，研究中保留差異，採購前可再向原廠確認。",
+    "description": "想把右手改成接近握手的姿勢，這款石墨灰垂直滑鼠採 57 度傾角。可在三台裝置間切換，平常無線操作，也能接 USB-C 線邊用邊充。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/mx-vertical-ergonomic-mouse.910-005450", "https://store.logitech.tw/products/vertical"],
     "pros": [
       "隨附Unifying接收器與A轉C線，支援無線及有線使用",
       "三裝置切換與Flow辦公工作流程",
@@ -2439,7 +2461,8 @@
       "重量：125 g",
       "隨附配件：Lift滑鼠、Logi Bolt USB接收器、1顆AA電池、快速入門指南"
     ],
-    "description": "以小至中型右手為定位的57°垂直滑鼠，結合靜音SmartWheel、可自訂側鍵與三裝置工作流程。尺寸依台灣官網原始高／寬／深順序保留；白色握把需定期依原廠清潔指引保養。",
+    "description": "小到中等手掌想試垂直握法，可選珍珠白右手版。57 度握角搭配一顆 AA 電池，附 Bolt 接收器也支援藍牙，能輪流操作三台裝置。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/lift-vertical-ergonomic-mouse.910-006483", "https://store.logitech.tw/products/lift?variant=40213292711959"],
     "pros": [
       "小至中型手掌的垂直握姿選項",
       "附Bolt接收器並支援藍牙、最多3台裝置",
@@ -2537,7 +2560,8 @@
       "重量：73.8 g",
       "隨附配件：滑鼠、預裝1顆AA電池、使用者文件；不附Logi Bolt接收器"
     ],
-    "description": "小型三鍵辦公滑鼠，以藍牙直接連接筆電或支援HID滑鼠的行動裝置，不占用USB埠。左右對稱外形與靜音按鍵適合移動辦公，但不提供Easy-Switch多裝置快速切換或電競回報率承諾。",
+    "description": "筆電的 USB 孔已接滿周邊，可直接用藍牙配對這顆珍珠白靜音滑鼠。左右手都能用小巧的對稱外殼，這個版本沒有隨附接收器。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/m240-silent-bluetooth-mouse.910-007126", "https://www.eclife.com.tw/keyboard/moreinfo_195210.htm"],
     "pros": [
       "緊湊左右對稱外形，左右手皆可選用",
       "藍牙配對不需接收器，AA電池最長18個月",
@@ -2606,7 +2630,8 @@
     "score": 78,
     "budget": "value",
     "channel": "tw",
-    "description": "三鍵、一般逐行滾輪與USB超小型接收器構成的基本全尺寸滑鼠。左右對稱外形適合想要較飽滿握感的中大型手掌；不提供藍牙、多裝置切換或進階自訂，不將無線宣傳當作實測零延遲。",
+    "description": "手掌較大、習慣整個掌心靠著滑鼠，這款木炭黑全尺寸機身適合中大手。外型左右對稱，共用電腦時左右手都能操作，隨附 2.4 GHz USB 接收器。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCAN8J-A900AW0RT"],
     "pros": [
       "三鍵配置簡單，左右對稱外形",
       "隨附AA電池與專用接收器，最長18個月續航",
@@ -2702,7 +2727,8 @@
     "score": 86,
     "budget": "mid",
     "channel": "tw",
-    "description": "一般尺寸的右手辦公滑鼠，以三裝置 Easy-Switch、SmartWheel 與可自訂側鍵提供實用多工能力。這筆為台灣非 AI、非大手 L 版的石墨黑單品；比價與負評都需避開相近型號、AI 版及混合賣場。",
+    "description": "一般尺寸的石墨黑靜音滑鼠可切換三台裝置，適合一邊用桌機整理資料、一邊查筆電。六鍵配置帶前後側鍵，SmartWheel 可快速捲動長網頁。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/m750-signature-plus-wireless-mouse", "https://store.logitech.tw/products/m750"],
     "pros": [
       "三裝置切換，Bluetooth／Bolt兩種連線",
       "SmartWheel 精準逐行與快速捲動，配備側鍵及 DPI 鍵",
@@ -2797,7 +2823,8 @@
     "rank": 12,
     "score": 88,
     "budget": "premium",
-    "description": "以拇指轉球、不需在桌面移動機身，並可把本體傾斜 20°。適合願意重新適應指標操作的右手辦公使用者；兩裝置切換與可充电設計好用，但體積及含底板重量不屬於便攜定位。",
+    "description": "桌面擺滿文件時，右手拇指轉動軌跡球就能移動游標。金屬底板可讓機身傾斜 20 度，還能切換兩台裝置，內建電池可充電。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/mx-ergo-s-wireless-trackball-mouse.910-007262", "https://store.logitech.tw/products/ergos?variant=41655899422743"],
     "pros": [
       "20° 可調傾角與精準模式，提供不同右手擺位",
       "Bluetooth／Bolt 並可切換兩台裝置，附 Bolt 接收器",
@@ -2893,7 +2920,8 @@
     "rank": 13,
     "score": 84,
     "budget": "mid",
-    "description": "以固定底座搭配右手拇指球操作，提供 AA 電池、Bolt 及藍牙連線的入門軌跡球選擇。官方台灣規格頁連往此旗艦店石墨灰 SKU；不具 Ergo S 的傾角底板與兩裝置 Easy-Switch，切换連線情境需留意重新配對。",
+    "description": "小桌面想試用軌跡球，這款石墨灰滑鼠採固定角度底座，右手拇指轉球即可控制游標。使用一顆 AA 電池，可選藍牙或 Bolt 接收器連線。",
+    "descriptionSources": ["https://store.logitech.tw/products/m575s?variant=41655872323607"],
     "pros": [
       "機身不用在桌面移動，適合空間受限工作區",
       "隨附 AA 電池與 Logi Bolt 接收器，也支援藍牙",
@@ -2990,7 +3018,8 @@
     "score": 93,
     "budget": "premium",
     "topPick": true,
-    "description": "以多裝置辦公與長文件操作為核心的右手滑鼠；MagSpeed 主滾輪、獨立水平滾輪和 Actions Ring 適合表格及剪輯快捷工作流。150 g 的份量與大型右手外形應先試握，不把官方連線宣傳當作實測延遲。",
+    "description": "剪影片要左右移動時間軸，可用右手拇指撥橫向滾輪，翻長文件再用上方 MagSpeed 滾輪。石墨灰款能切換三台裝置，也可用 Actions Ring 呼叫快捷操作。",
+    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/mx-master-4.910-007567", "https://store.logitech.tw/products/master4?variant=43460457988119"],
     "pros": [
       "MagSpeed 與獨立拇指水平滾輪便於長文件及表格操作",
       "隨附 USB-C Bolt 接收器，可切換三台裝置",
@@ -3086,7 +3115,8 @@
     "rank": 14,
     "score": 88,
     "budget": "premium",
-    "description": "輕量對稱外殼但右手專用，適合希望保留掌心支撐的 FPS 玩家；附 8K 接收器，不必另買高回報率配件。滾輪觸感與握持外形值得先試用，不能從 8000 Hz 直接推定端到端延遲。",
+    "description": "打射擊遊戲時想減輕抬鼠負擔，這款黑色右手專用滑鼠採對稱外殼，機身約 48.4 公克。隨附的無線接收器就能支援最高 8000 Hz 回報率。",
+    "descriptionSources": ["https://store.sony.com.tw/product/spec/8a818bc398bb03830198e40e722d2078", "https://store.sony.com.tw/product/MSE-G500/B"],
     "pros": [
       "48.4 g 本體重量，來源明確排除線材及接收器",
       "附接收器即可選 500–8000 Hz",
@@ -3211,7 +3241,8 @@
       "重量：59 g",
       "隨附配件：滑鼠、無線USB接收器、USB-A轉USB-C線、使用說明書"
     ],
-    "description": "G304經典蛋型的新世代充電款，減至59g並加入藍牙及44K感測器。與名稱相近、較早在中國推出的G304 X LIGHTSPEED規格不同，購買應核對SUPERLIGHT及910-007742。",
+    "description": "喜歡低平蛋形握感又想用藍牙連筆電，這款黑色 SUPERLIGHT 重 59 公克，採 44K 感測器和充電式電池。玩遊戲時可改用 LIGHTSPEED 接收器。",
+    "descriptionSources": ["https://www.logitechg.com/zh-tw/shop/p/g304-x-superlight.910-007742", "https://store.logitech.tw/products/g304x-superlight?variant=45152974733335"],
     "pros": [
       "59g與內建充電電池降低舊G304電池負擔",
       "LIGHTSPEED與藍牙兼顧遊戲及日常",
@@ -3307,7 +3338,8 @@
       "重量：59 g",
       "隨附配件：LIGHTSPEED接收器、USB-A轉USB-C充電資料線、延長轉接器、POWERPLAY底蓋、握貼、清潔布與文件"
     ],
-    "description": "2026 PRO系列新款，以HITS可調觸發與觸覺回饋、59g及有線／無線8K為重點。新技術不直接等於更適合每個人；目前已有靜置耗電與接收器更新的個別使用者候選。",
+    "description": "連點射擊時想自己決定按到多深才觸發，可用 G HUB 調整 HITS 按鍵的觸發點、重置點和觸覺回饋。黑色機身重 59 公克，有線與無線皆支援 8K。",
+    "descriptionSources": ["https://www.logitechg.com/zh-tw/shop/p/pro-x3-superstrike-mouse", "https://store.logitech.tw/products/pro-x3-superstrike?variant=45533947297815"],
     "pros": [
       "HITS可分別調整觸發、重置與回饋",
       "59g、8K有線／無線",
@@ -3404,7 +3436,8 @@
       "重量：約 49 g",
       "隨附配件：Gen-2無線接收器、USB-A轉USB-C線、止滑貼、說明文件；無額外充電底座"
     ],
-    "description": "Viper V3 Pro的官方後繼款，黑色約49g、50K感測器與第二代無線平台，續航和光學滾輪是主要升級。保留仍在售的V3作價格與握感比較；不要把8000Hz當任何電腦都必須啟用。",
+    "description": "習慣以指尖微調準星，這款黑色 50K 滑鼠約重 49 公克，右手抓握也能操作。搭配 24 段光學滾輪，有線和無線回報率最高均為 8000 Hz。",
+    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-mice/razer-viper-v4-pro/RZ01-05630100-R3A1"],
     "pros": [
       "較V3 Pro輕量，黑色約49g",
       "有線／無線8K與180h的1k續航規格",
@@ -3506,7 +3539,8 @@
       "重量：100 g",
       "隨附配件：HyperSpeed Gen-2 mini dongle、USB轉接器、USB-A轉USB-C線、產品資訊指南；Mouse Dock與HyperFlux另購"
     ],
-    "description": "Basilisk V3 Pro後的新一代右手多功能滑鼠，保留拇指托並增加50K、第二代飛梭與無線平台。剛上市已有兩站多位追蹤凍結候選，故列新款參考，建議先確認韌體與退換貨條件。",
+    "description": "想讓同一顆滑鼠兼顧遊戲和辦公，黑色 50K 右手款有拇指托與第二代飛梭滾輪。可用藍牙切換最多三台裝置，也能改接 USB 或 2.4 GHz 無線。",
+    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-mice/razer-basilisk-v4-pro/RZ01-05670100-R3A1"],
     "pros": [
       "三模與最多3台藍牙裝置兼顧多機工作",
       "24／48段與自由捲適合長頁及遊戲操作",
@@ -3611,7 +3645,8 @@
     "隨附配件：滑鼠固定Speedflex線、重要產品資訊指南；100%PTFE鼠腳；無無線接收器或充電配件",
     "尺寸／重量備註：官方為約值，101g不含線材；Support寬75.4mm與台灣通路75.1mm不同，採官方，不混用。"
   ],
-  "description": "Basilisk V3 35K將既有有線Basilisk V3升級為第2代35K感測器與可調Smart-Reel，保留右手拇指托、多鍵及RGB底光。它是有線版本，與已收錄的Basilisk V3 Pro 35K無線版分開比較；舊款並無官方停產明文。",
+  "description": "瀏覽長文件時想自己設定滾輪何時加速，可用 Synapse 調整 Smart-Reel。這款黑色 35K 有線滑鼠保留右手拇指托，提供 11 顆可程式化按鍵。",
+  "descriptionSources": ["https://mysupport.razer.com/app/answers/detail/a_id/14663/~/razer-basilisk-v3-35k-%7C-rz01-0523-support-%26-faqs", "https://24h.pchome.com.tw/prod/DCBF01-A900HWOG2"],
   "pros": [
     "右手拇指托、多鍵及四向自由／段落滾輪適合遊戲和長文件",
     "35K Gen2感測器、光學微動，約101g不含線材",
@@ -3709,7 +3744,8 @@
     "重量：不含線材與接收器 48 g",
     "隨附配件：無線接收器、接收器延長座、2 m ROG Paracord 線、防滑貼、替換鼠腳、保固卡及文件"
   ],
-  "description": "48 g 中大手右手半對稱滑鼠，整合 8K 接收器與三模連線，適合需要頻繁抬鼠與切換多裝置的 FPS 玩家。",
+  "description": "中大手玩家頻繁抬鼠時，可用內縮側腰抓住這款 48 公克的右手半對稱滑鼠。隨附 8K 接收器，插線也能達到 8000 Hz，外出時可用藍牙。",
+  "descriptionSources": ["https://shop.asus.com/tw/90mp0490-bmua00-rog-harpe-ii-ace.html", "https://www.sanjing3c.com.tw/prod-MAAS051.html"],
   "pros": [
     "48 g 本體與收腰外形適合快速抬鼠",
     "無線與有線都有最高 8000 Hz，接收器隨附",
@@ -3813,7 +3849,8 @@
     "重量：本體 55 g",
     "隨附配件：增強型無線接收器、小型無線接收器、USB-C 線、轉接器與替換滑鼠腳貼"
   ],
-  "description": "ZA12-DW 是 ZA 系列的中型高背無線款，55 g 機身、硬體設定與隨附 4K 接收器，適合偏好尾部支撐感的右手抓握玩家。",
+  "description": "抓握時喜歡鼠尾頂住掌心，可選淺灰色中型高背款。對稱機身重 55 公克，側鍵供右手操作，使用隨附的增強型接收器可將無線回報率調至 4000 Hz。",
+  "descriptionSources": ["https://image.benq.com/is/image/benqco/za12-dw-measurement?wid=1400&fmt=png-alpha", "https://24h.pchome.com.tw/prod/DCAN33-A900K2FUA"],
   "pros": [
     "高背中型，與 ZA13-DW 小型及 FK1-DW 大型低背有實質握型差異",
     "55 g 本體，增強接收器可兼作充電座",
@@ -3917,7 +3954,8 @@
     "重量：本體 55 g",
     "隨附配件：增強型無線接收器、小型無線接收器、1.8 m USB-C 線、轉接器與黑白替換滑鼠腳貼"
   ],
-  "description": "FK1-DW 將 FK 系列大型低背握型無線化，以 55 g 機身和隨附 4K 充電接收器，補足偏好長機身、掌心保有微調空間的右手玩家選擇。",
+  "description": "手掌較大又想保留指尖微調空間，這款淺灰色無線滑鼠採低背長機身，重 55 公克。適合右手趴握或抓握，隨附 4K 接收器兼充電座。",
+  "descriptionSources": ["https://image.benq.com/is/image/benqco/fk1-dw-measurement?wid=1400&fmt=png-alpha", "https://24h.pchome.com.tw/prod/DCAN33-A900K2FU6"],
   "pros": [
     "大型低背與高背 ZA12-DW 有實質握型差異",
     "55 g 本體，增強接收器可兼作充電座",
@@ -4021,7 +4059,8 @@
     "重量：本體 79 g",
     "隨附配件：滑鼠、使用者文件；不附Logi Bolt接收器、USB-C線或市電充電器"
   ],
-  "description": "以折疊開關機、79g本體及三裝置藍牙切換補足行動辦公用途；珍珠白consumer版不附Bolt接收器，適合收納空間優先的通勤或出差。 官方折疊尺寸僅列高21、深66 mm，折疊寬度未列，不自行推定。",
+  "description": "出差時把珍珠白滑鼠折起來就能關機收納，展開後左右手都可用觸控板捲動網頁。支援三台藍牙裝置切換，這款未附 Bolt 接收器。",
+  "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/mobi-fold-mouse.910-007634", "https://24h.pchome.com.tw/prod/DCAN87-A900K9KMM"],
   "pros": [
     "折疊即可收納並關機，79g本體便於攜帶",
     "左右手通用，最多配對3台裝置",
@@ -4119,7 +4158,8 @@
     "重量：本體不含電池／接收器 82.9 g；含電池不含接收器 107.9 g",
     "隨附配件：滑鼠、1顆AA電池、使用者文件；不附Logi Bolt接收器"
   ],
-  "description": "用掌心軟墊、右手塑形與SmartWheel補充大手長時間辦公選項；三裝置藍牙切換方便桌機、筆電與平板共用。採用台灣consumer石墨黑，不混入附Bolt與兩年保固的Business版；保留仍現售舊款。",
+  "description": "手掌較大、習慣用右手整理報表，可將掌心靠在軟墊上，拇指另有托座。石墨黑大尺寸滑鼠配備 SmartWheel，藍牙可切換三台裝置，未附接收器。",
+  "descriptionSources": ["https://secure.logitech.com/zh-tw/shop/p/signature-comfort-plus-m850l.910-007723", "https://store.logitech.tw/products/m850l?variant=45152965689367"],
   "pros": [
     "掌墊、拇指托與橡膠側握把提供掌握支撐",
     "SmartWheel兼顧逐行與快速捲動，點擊較安靜",
@@ -4223,7 +4263,8 @@
     "重量：本體 50 g",
     "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m傳輸線及替換鼠貼；原廠與通路腳貼Type H／Type E標示不一，依實際到貨確認"
   ],
-  "description": "FK2-EW 採用中型對稱機身，低鼠背讓指尖有更多微調空間。滑鼠重約 50 g，配備分離式按鍵，隨附可兼作充電座的 8K 無線接收器。",
+  "description": "微調準星時喜歡留點掌心空間，可選中型低背對稱鼠。黑色機身約 50 公克，配上分離式按鍵，隨附的 8K 無線接收器還能當充電座。",
+  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-fk2-ew-measurement?wid=1400&fmt=png-alpha", "https://www.inpad.com.tw/product.php?act=view&id=14728"],
   "pros": [
     "約50g機身，與同系列另一款有實際握型差異",
     "8K接收器隨附並兼作充電座",
@@ -4319,7 +4360,8 @@
     "重量：本體 52 g",
     "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m傳輸線及替換鼠貼；原廠與通路腳貼Type H／Type E標示不一，依實際到貨確認"
   ],
-  "description": "U2-EW 的中型對稱機身兩側內縮，方便抓握時調整移動方向。滑鼠重約 52 g，配備分離式按鍵，隨附可兼作充電座的 8K 無線接收器。",
+  "description": "右手抓握快速變換瞄準方向，兩側內縮的腰身能讓手指扣住滑鼠。這款中型黑色對稱鼠約重 52 公克，搭配分離式按鍵與 可當充電座的 8K 無線接收器。",
+  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-u2-ew-measurement?wid=1400&fmt=png-alpha", "https://www.inpad.com.tw/zh-tw/product.php?act=view&id=14731"],
   "pros": [
     "約52g機身，與同系列另一款有實際握型差異",
     "8K接收器隨附並兼作充電座",
@@ -4416,7 +4458,8 @@
     "重量：本體 55 g",
     "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方Type G與通路Type E標示不一，依實際到貨確認"
   ],
-  "description": "EC1-EW提供EC系列大型右手人體工學握型，以分離式Rhythm Click按鍵、8K回報率及約55g更新DW使用體驗；保留現售DW供價差比較。台灣所選SKU為5490元預購、預計12月底，非現貨。",
+  "description": "偏好整個手掌貼住滑鼠的玩家，可用寬 64.2 公釐的腰身和右手非對稱輪廓承托手掌。黑色大型款約重 55 公克，搭配分離式按鍵，無線回報率最高 8000 Hz。",
+  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-ec1-ew-measurement?wid=1400&fmt=png-alpha", "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c5"],
   "pros": [
     "約55g，保留EC系列右手非對稱握型",
     "8K增強型接收器兼充電座隨附",
@@ -4521,7 +4564,8 @@
     "重量：本體 52 g",
     "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方Type G與通路Type E標示不一，依實際到貨確認"
   ],
-  "description": "EC2-EW提供EC系列中型右手人體工學握型，以分離式Rhythm Click按鍵、8K回報率及約52g更新DW使用體驗；保留現售DW供價差比較。台灣所選SKU為5490元預購、預計12月底，非現貨。",
+  "description": "喜歡右手人體工學曲線但想保留操作空間，可試腰寬 60.8 公釐的中型款。黑色機身約重 52 公克，配 24 段滾輪和 8K 增強型無線接收器。",
+  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-ec2-ew-measurement?wid=1400&fmt=png-alpha", "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c6"],
   "pros": [
     "約52g，保留EC系列右手非對稱握型",
     "8K增強型接收器兼充電座隨附",
@@ -4626,7 +4670,8 @@
     "重量：本體 52 g",
     "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方Type G與通路Type E標示不一，依實際到貨確認"
   ],
-  "description": "EC3-EW提供EC系列小型右手人體工學握型，以分離式Rhythm Click按鍵、8K回報率及約52g更新DW使用體驗；保留現售DW供價差比較。台灣所選SKU為5490元預購、預計12月底，非現貨。",
+  "description": "手小或偏好抓握時，較短的鼠身方便用指尖調整位置。這款黑色小型右手滑鼠重約 52 公克，腰寬 60.5 公釐，隨附 8K 無線接收器。",
+  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-ec3-ew-measurement?wid=1400&fmt=png-alpha", "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c7"],
   "pros": [
     "約52g，保留EC系列右手非對稱握型",
     "8K增強型接收器兼充電座隨附",
@@ -4731,7 +4776,8 @@
     "重量：本體 50 g",
     "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方與PCPARTY列Type H，硬派Type E不同，依實際到貨確認"
   ],
-  "description": "ZA13-EW保留ZA系列小型對稱、高鼠背與較窄腰身，以分離式Rhythm Click按鍵、8K回報率及約50g更新DW使用體驗；保留現售ZA13-DW與ZA12-DW供手型與價差比較。台灣所選SKU為5490元預購、預計12月底，非現貨。",
+  "description": "小手抓握想讓掌心靠住鼠背，這款黑色小型對稱鼠採高背窄腰，側鍵供右手使用。約 50 公克的機身搭配分離式按鍵，無線回報率最高 8000 Hz。",
+  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-za13-ew-measurement?$ResponsivePreset$&fmt=png-alpha", "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-za13-ew?variation=6b091a0753806e000eabf945"],
   "pros": [
     "50g小型高鼠背、57mm腰寬，提供掌心支撐的抓握選擇",
     "8K增強型接收器兼充電座隨附",
@@ -4841,7 +4887,8 @@
     "重量：57 g",
     "隨附配件：USB-A LIGHTSPEED 接收器、USB-A 轉 USB-C 連接線及使用說明書"
   ],
-  "description": "沿用 G304 的蛋形輪廓，改用內建電池，機身降至 57 克。這款台灣版採 HERO 25K 感應器，可在無線與有線模式間切換。",
+  "description": "喜歡蛋形滑鼠又想省下更換電池的步驟，黑色 LIGHTSPEED 款採內建充電電池和 HERO 25K 感應器。機身重 57 公克，接上 USB-C 線也能繼續遊玩。",
+  "descriptionSources": ["https://www.logitechg.com/zh-tw/shop/p/g304x-lightspeed-wireless-gaming-mouse.910-007884", "https://store.logitech.tw/products/g304-x-lightspeed?variant=45534987943959"],
   "pros": [
     "57 克機身適合經常抬鼠或大幅移動",
     "可接線繼續遊戲，不必備用乾電池",

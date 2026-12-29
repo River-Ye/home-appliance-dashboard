@@ -60,6 +60,13 @@
 
 `assets/css/app.css`、`categories/<id>/index.html`、`sitemap.xml`、`llms.txt`，以及 `index.html` 內 `geo-structured-data`／`geo-category-links` marker 之間的內容皆由產生器維護，不可手動修改；`npm run check:geo` 會拒絕缺漏、額外分類目錄或產物漂移。
 
+## 裝置端選購顧問
+
+- 每日商品維護定稿、增刪商品或更新嵌入模型時使用 `.agents/skills/appliance-semantic-index/SKILL.md`。保留前版索引，先同步維護 metadata 再產生分類，回報首輪向量沿用、編碼與移除筆數。草稿不更新正式索引。
+- 維持純靜態。只在主動啟用時讀取同源模型，查詢不得送往 API、分析工具或網址。模型無法執行時保留一般選購和工作台操作。
+- `assets/js/advisor/` 分別管理解析、推薦、控制與本機語意推論。維護商品時由 AI 根據證據整理 `bestFor`、`pros`、`cons`、`tags` 和 `specs`。未知規格、跨型號推論不得當作確定符合。供貨、價格、尺寸優先於語意相似度。
+- `npm run generate:categories` 連動 `npm run generate:advisor`。不要手改 `assets/advisor/` 的產物或 `assets/advisor-model/index.json`、`vectors.bin`。模型、執行引擎及授權見該目錄的 SOURCES.md。產生後執行 `npm run check:advisor` 與原有驗收。
+
 ## Repo-local Skill
 
 - 日系品牌產生矩陣只記錄名冊覆蓋與既有分類規則，metadata 日期與 reason 不等於當日來源覆核；當日研究結論與限制以各類 `japaneseReviewNotes`／`reviewEvidence` 為準。2026-10-21 前的矩陣文案需維持不變，以相容 immutable baseline 與 carried-review 驗證。

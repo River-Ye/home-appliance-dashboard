@@ -268,6 +268,16 @@ function isSearchDiscoveryUrl(value) {
   }
 }
 
+function isDescriptionSource(value) {
+  if (typeof value !== "string" || !/^https:\/\//.test(value) || /[<>"\s]/.test(value)) return false;
+  try {
+    const url = new URL(value);
+    return !url.username && !url.password && !isSearchDiscoveryUrl(value);
+  } catch (_error) {
+    return false;
+  }
+}
+
 function uniqueNormalized(values) {
   return new Set(values.map(normalize).filter(Boolean));
 }
@@ -2384,9 +2394,17 @@ function main() {
   const seenIds = new Set();
   const seenUrls = new Map();
   const seenCategoryBrandModels = new Map();
+  const introductions = new Set();
 
   for (const product of products) {
     validateProduct(product, categoryIds, failures);
+
+    const description = typeof product.description === "string" ? product.description.trim() : "";
+    assert(description && !introductions.has(description), `${product.id} needs a distinct product description`, failures);
+    introductions.add(description);
+    const sources = product.descriptionSources;
+    assert(Array.isArray(sources) && sources.length && sources.every(isDescriptionSource),
+      `${product.id} must cite HTTPS product sources for its description`, failures);
 
     assert(!seenIds.has(product.id), `duplicate product id ${product.id}`, failures);
     seenIds.add(product.id);

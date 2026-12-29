@@ -31,7 +31,8 @@
       "預設程式",
       "全食物調理"
     ],
-    "description": "破壁機標竿品牌，耐用、口感細緻、售後與配件完整。",
+    "description": "做綠拿鐵常要重複調整攪打時間，這台全食物調理機可以用預設程式處理。底座能辨識相容的智慧容杯，換杯調理更方便。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAYE8-A900BKOKK"],
     "pros": [
       "攪打細緻",
       "耐用口碑強"
@@ -133,7 +134,8 @@
       "手動控制",
       "2L 容杯"
     ],
-    "description": "保留 Vitamix 核心攪打能力，價格比 A3500i 低。",
+    "description": "一家人早上都喝蔬果汁，紅色機款搭配 2 公升智慧容杯可以一起打。喜歡保留一點果肉口感，也能手動控制攪打程度。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/QBAO0F-A900AS2G7"],
     "pros": [
       "核心性能強",
       "比 A3500i 划算"
@@ -232,7 +234,8 @@
       "自動清洗",
       "預約"
     ],
-    "description": "適合豆漿、米糊、熱飲，免清洗功能對日常使用很加分。",
+    "description": "前一晚預約隔天的熱豆漿，早餐後再啟動自動清洗，省下刷洗杯底的工夫。這台冷熱破壁調理機也能打果汁或煮蔬菜濃湯。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAY51-A900JD9LY"],
     "pros": [
       "自清潔便利",
       "冷熱料理多"
@@ -328,7 +331,8 @@
       "小家庭容量",
       "預設行程"
     ],
-    "description": "價格親民，適合嘗試冷熱調理與豆漿，不適合高強度商用攪打。",
+    "description": "兩人吃早餐想輪流換口味，可以用預設行程煮熱豆漿，或把新鮮水果打成冷飲。這款冷熱破壁機適合小家庭少量製作。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAY51-A900JCIJ6"],
     "pros": [
       "便宜",
       "品牌與售後較安心"
@@ -432,7 +436,8 @@
       "Auto-iQ",
       "冰沙/果昔"
     ],
-    "description": "海外 CP 值很高的果汁冰沙機，但 120V 與保固風險需自行確認。",
+    "description": "夏天辦聚會，用 72 盎司大壺搭配 Auto-iQ 預設程式，就能分批做冰沙和水果奶昔。這是美規 120V 灰色單機版。",
+    "descriptionSources": ["https://www.abt.com/Ninja-Professional-Plus-Blender-with-Auto-iQ-in-Gray-BN701/p/230106.html"],
     "pros": [
       "海外價格低",
       "冰沙與果昔強"
@@ -521,7 +526,8 @@
       "美國原廠貨",
       "商家用"
     ],
-    "description": "Vitamix VITA PREP 是破壁機類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "小餐館開店前要備好整批青醬和沙拉醬，這款商用調理機用 2.3 匹馬力馬達帶動刀片，搭配 2 公升容杯，方便依出餐量備料。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/QBAO0F-A9008QMG3"],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -619,7 +625,8 @@
       "美國原廠貨",
       "商家用"
     ],
-    "description": "Vitamix VITA PREP 3 是三匹馬力的商用級調理機，適合常做大份量濃湯或堅果醬的人。",
+    "description": "餐廳廚房要把烤過的南瓜和高湯打成滑順湯底，或把堅果打成濃醬，可用這台採三匹馬力高速馬達的商用調理機分批製作。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAY9T-A900G068X"],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -717,7 +724,8 @@
       "Explorian 系列",
       "雙杯組"
     ],
-    "description": "Vitamix E320 Explorian 是破壁機類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "平日用 1.4 公升杯打一人份綠拿鐵，週末再換 2 公升大杯做全家人的果昔。黑色雙杯組能依每次食材多寡換杯。",
+    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/37976", "https://24h.pchome.com.tw/prod/DMAY0G-A900AGMD8"],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -827,7 +835,8 @@
       "全食物調理",
       "白色"
     ],
-    "description": "Vitamix A2500i White 是破壁機類的補充比較型號，依 2026-07-17 通路頁面整理售價、圖片與核心規格。",
+    "description": "偏好白色廚房家電，又想每天做出相近口感的果昔，可以用這款白色調理機的三種內建模式。底座還能自動辨識智慧杯。",
+    "descriptionSources": ["https://www.anyongfresh.com/products/nk05in00029", "https://24h.pchome.com.tw/prod/QBAO0F-A900AS2DJ"],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -932,7 +941,8 @@
       "專業 800",
       "尊爵黑"
     ],
-    "description": "Blendtec Professional 800 尊爵黑搭配隔音罩，適合重視運轉噪音與家用保固的使用者。",
+    "description": "開放式廚房和客廳相連，早上打冰沙時可以闔上一體成形隔音罩，減少攪打聲傳到客廳。這款黑色調理機也能處理冷凍水果。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Blendtec-%E7%BE%8E%E5%9C%8B%E9%AB%98%E6%95%88%E8%83%BD%E9%A3%9F%E7%89%A9%E8%AA%BF%E7%90%86%E6%A9%9F-%E5%B0%88%E6%A5%AD800-%E5%B0%8A%E7%88%B5%E9%BB%91-11744999.html"],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -1035,7 +1045,8 @@
       "SpaceSaver",
       "美國原廠貨"
     ],
-    "description": "Blendtec Connoisseur 825 是破壁機類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "吧檯還要留位置給咖啡機，SpaceSaver 版可節省檯面空間。數位控制搭配預設攪拌程式，方便不同班次製作口感一致的冰沙。",
+    "descriptionSources": ["https://www.blendtec.com/products/spacesaver"],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -1133,7 +1144,8 @@
       "預設行程",
       "寶石紅"
     ],
-    "description": "Blendtec Designer 650 是破壁機類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "每天固定做一杯莓果優格飲，寶石紅的設計師系列調理機有預設攪打行程，放好食材就能開始，不用每次重新估算時間。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAYBB-A900K6VSY"],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -1231,7 +1243,8 @@
       "台灣公司貨",
       "全食物調理"
     ],
-    "description": "Blendtec Total Blender 採三匹馬力馬達，提供 10 段速度與 6 種預設模式，搭配五角容杯。",
+    "description": "想把堅果和蔬果一起打成早餐飲品，這款台灣公司貨搭載三匹馬力馬達。透過數位面板控制攪打，方便調整飲品的細緻程度。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAYBB-A900K3CZM"],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -1330,7 +1343,8 @@
       "果汁/冰沙",
       "入門價位"
     ],
-    "description": "九陽 L19N-Y1W 使用 1.2 公升 Tritan 杯，刀座可拆洗，適合日常打果汁。",
+    "description": "下午想做兩杯芒果冰沙，1.2 公升的容杯適合少量攪打。平時也能把切好的鳳梨和蘋果一起打成現喝的綜合果汁。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAYGB-A900J3NK9"],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -1429,7 +1443,8 @@
       "多功能料理",
       "家用"
     ],
-    "description": "XD XD-A08 是破壁機類的補充比較型號，依 2026-07-09 通路頁面整理售價、圖片與核心規格。",
+    "description": "喜歡調整自製豆漿的濃淡，可以自己決定豆子與水的比例。這台家用破壁豆漿機把研磨和加熱放在一起，省去另起鍋煮的步驟。",
+    "descriptionSources": ["https://www.etmall.com.tw/i/7703817", "https://24h.pchome.com.tw/prod/DMAY4Y-A900J7NYF"],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -1527,7 +1542,8 @@
       "多功能熱飲",
       "預約"
     ],
-    "description": "Joyoung DJ10M-K96G 補進本分類比較池，重點是免清洗、破壁豆漿、多功能熱飲，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "趕著出門也想喝到熱飲，可以先預約早餐時間，讓遠航灰破壁豆漿機完成製漿。倒出豆漿後再用自動清洗功能處理殘渣。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAYGB-A900H26GE"],
     "pros": [
       "自動清洗省事",
       "豆漿與濃湯流程完整"
@@ -1631,7 +1647,8 @@
       "豆漿機",
       "副食品"
     ],
-    "description": "Tefal SP21 補進本分類比較池，重點是冷熱雙全、一鍵清洗、豆漿機，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "想分批準備蔬菜泥和水果泥，1.2 公升玻璃容杯支援冷熱調理，還能做早餐豆漿。用完可啟動一鍵清洗，方便清理刀座周圍。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAYE4-A900JTMQR"],
     "pros": [
       "冷熱料理彈性大",
       "品牌售後比雜牌安心"
@@ -1729,7 +1746,8 @@
       "大容量",
       "歐系品牌"
     ],
-    "description": "Bosch MMBH6P6BTW 補進本分類比較池，重點是超高速、全營養調理、大容量，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "把芹菜、葉菜和水果一起打成綠拿鐵，這台高速調理機用 1400W 馬達帶動六枚不鏽鋼刀片，適合常處理帶纖維食材的家庭。",
+    "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/MMBH6P6BTW", "https://24h.pchome.com.tw/prod/DMAYDL-A900IH6GZ"],
     "pros": [
       "品牌與做工穩",
       "適合果昔與濃湯"
@@ -1833,7 +1851,8 @@
       "冷熱調理",
       "豆漿機"
     ],
-    "description": "Joyoung L18M-Y6G 補進本分類比較池，重點是變頻、輕音設計、冷熱調理，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "家人作息不同，早餐打豆漿時會在意機器聲響。這台冷熱調理機搭配變頻無刷馬達和雙層隔音杯，也能一鍵切換不同料理模式。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/%E4%B9%9D%E9%99%BD-L18M-Y6G-%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%AE%8A%E9%A0%BB%E8%BC%95%E9%9F%B3%E5%86%B7%E7%86%B1%E8%AA%BF%E7%90%86%E6%A9%9F-11812394.html"],
     "pros": [
       "噪音控制比傳統破壁機友善",
       "功能完整"
@@ -1937,7 +1956,8 @@
       "豆漿/果汁",
       "家用"
     ],
-    "description": "Joyoung SMM55 補進本分類比較池，重點是多功能、營養調理、豆漿/果汁，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "忘了前一晚泡黃豆，早上仍可用乾豆快速製漿，行程約 22 分鐘。六葉刀片也能研磨香濃米糊，或把玉米打成飲品。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Joyoung-Multifunctional-Soymilk-Machine-SMM55/p/147018", "https://24h.pchome.com.tw/prod/DMAYGB-A900IW311"],
     "pros": [
       "價格較親民",
       "基本調理需求足夠"
@@ -2036,7 +2056,8 @@
       "6 種冷熱飲品選項",
       "2 種自清潔模式"
     ],
-    "description": "小米官方旗艦館新品頁的冷熱破壁調理機，價格低、容量完整，適合補進入門冷熱調理比較。",
+    "description": "冷飲最多能打 1.75 公升，換做熱飲則以 1.4 公升為上限。這款台灣 110V 破壁機有六種冷熱飲品選項和兩種自清潔模式。",
+    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-blender-pro/specs/", "https://24h.pchome.com.tw/prod/DMAYFG-A900IXDP8"],
     "pros": [
       "價格低且為小米官方旗艦館新品頁",
       "冷熱飲、豆漿與自清潔功能完整"
@@ -2135,7 +2156,8 @@
       "蔬果飲",
       "Costco 評價 4.1 / 120 則"
     ],
-    "description": "東元 XYFYS007W 是 Costco 評論數足夠的低價冷熱破壁調理豆漿機，適合入門比較。",
+    "description": "早餐用黃豆做一壺熱豆漿，運動後想換成冰涼蔬果飲，也能沿用同一台機器。冷熱兩用的破壁設計可減少廚房要擺的家電。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/TECO-Blender-With-Variable-Speeds-XYFYS007W/p/149225"],
     "pros": [
       "價格低",
       "Costco 120 則評論具參考性"
@@ -2233,7 +2255,8 @@
       "110V / 60Hz",
       "重量：約6.5公斤"
     ],
-    "description": "TB401TW多功能調理機兼具大容量調理壺、調理碗與隨行杯，供高馬力攪拌與食物處理用途比較。",
+    "description": "週末用 1.9 公升調理碗切碎配料、2.1 公升調理壺打全家份冰沙。上班日只想做一杯果昔，就換上 700 毫升隨行杯。",
+    "descriptionSources": ["https://sharkninja.tw/products/ninja-blender-tb401tw", "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Ninja-Detect-Food-Processor-TB401TW/p/156889"],
     "pros": [
       "1200W 與多容器配置用途彈性高",
       "台灣總代理官網提供同TB401TW新品與一年保固"
@@ -2332,7 +2355,8 @@
       "110V / 50-60Hz",
       "美國製"
     ],
-    "description": "Costco 評價不錯的調理機候選，依容量、馬力與用途補進比較。",
+    "description": "一兩人份的香蕉牛奶或一小批鷹嘴豆泥，用 1.4 公升容杯就能處理。這款美製黑色調理機採 1200W 馬達，為台灣通路的 110V 版。",
+    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Vitamix-Blender-E310-Black/p/162761"],
     "pros": [
       "品牌與用途明確",
       "通路與價格清楚"
@@ -2438,7 +2462,8 @@
       "尺寸：寬 20.6 x 深 24.7 x 高 39.9 cm；重量 5 kg",
       "110V / 60Hz；加熱 800W、攪拌 450W"
     ],
-    "description": "Panasonic MX-HG4401 以冷熱料理、降噪罩與玻璃杯體，補進日系中價破壁調理機。",
+    "description": "想自己控制濃湯的溫度和顆粒感，這台降噪調理機有五段溫度和十段轉速可調。玻璃杯製作熱飲上限為 1 公升，冷飲為 1.2 公升。",
+    "descriptionSources": ["https://www.myfone.com.tw/mfo/buy/prod/P0000203791886"],
     "pros": [
       "冷飲、熱湯與豆漿等行程整合",
       "容量、尺寸、重量與功率資料完整",
@@ -2552,7 +2577,8 @@
       "配件：含提把飲用蓋、650ml含刀片調理杯、充電馬達底座、原廠專用充電線、食譜書與說明書；不可用BC151 USB-C線替代",
       "售後：台灣總代理新加坡商維諾瓦台灣分公司；一年有限保固，客服0800-000-605，保固範圍及耗損零件除外依說明書"
     ],
-    "description": "補充既有台式高功率破壁機以外的單人冷飲、健身與外出用途。台灣官方明確對照BC151，BC251升級八葉刀座、杯身容量及續航；本款不能加熱煮熟食材，也不能代替大容量台式機的連續重負載用途。",
+    "description": "健身後可用象牙白無線隨行機現打冷蛋白飲，再拆下底座帶走。杯身標稱 650 毫升，攪打時須依最高裝填線加料，限冷涼飲品。",
+    "descriptionSources": ["https://sharkninja.tw/products/blast-max-bc251?variant=44277704523818"],
     "pros": [
       "無線使用，調理杯可從馬達底座取下帶走",
       "三模式與八葉刀座，官方明示較BC151容量及續航升級",

@@ -75,6 +75,15 @@
     }
   }
 
+  function descriptionLinks(product) {
+    if (!Array.isArray(product.descriptionSources)) return [];
+    return product.descriptionSources.map(safeHttpUrl).filter(url => url.startsWith("https://")).map((url, i) => {
+      const host = new URL(url).hostname.replace(/^www\./, "");
+      const label = "介紹來源 " + (i + 1);
+      return { url, host, label, accessibleLabel: product.model + " 商品" + label + " " + host };
+    });
+  }
+
   function issueResearchText(product) {
     const research = product.issueResearch || {};
     const issueText = Array.isArray(research.issues)
@@ -124,6 +133,7 @@
     searchTokens,
     escapeHtml,
     safeHttpUrl,
+    descriptionLinks,
     issueResearchText,
     productText,
   };

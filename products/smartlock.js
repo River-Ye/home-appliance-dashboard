@@ -32,7 +32,8 @@
       "含基本安裝",
       "Yale 台灣通路"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "玄關外就是共用走廊，輸入密碼時可在前後加上其他數字。這款把手鎖保留機械鑰匙，室內安全按鈕也能減少小孩誤開門的機會。",
+    "descriptionSources": ["https://www.sc-smarthome69.com/product/yale-ymf-40/", "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YMF-40A-%E5%9B%9B%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480544.html"],
     "pros": [
       "Yale 鎖具品牌與售後通路成熟",
       "功能完整但價格仍在中階"
@@ -130,7 +131,8 @@
       "含基本安裝",
       "手把式"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "家人習慣用感應卡進門，運動時想少帶東西，也能改用密碼。這款保留傳統下壓把手和機械鑰匙，若要手機連線需先確認選配模組。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YMF-30A-%E5%9B%9B%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480538.html"],
     "pros": [
       "Yale 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -228,7 +230,8 @@
       "藍牙/Wi-Fi",
       "含安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "家裡已用 Apple 家庭控制燈光，可把這款通過 Apple 認證的智慧門鎖納入同一套系統。沒帶手機的家人仍能用指紋、卡片或密碼解鎖。",
+    "descriptionSources": ["https://www.jd-lock.com.tw/product/electronic-lock/no.yale-byyoupro/yale-byyou-pro-%E4%B8%89%E8%89%B2%E6%8A%8A%E6%89%8B%E6%99%BA%E6%85%A7%E9%9B%BB%E5%AD%90%E9%8E%96", "https://24h.pchome.com.tw/prod/DQBS40-A900ITUBT"],
     "pros": [
       "Apple 生態整合是少見亮點",
       "Yale 售後與品牌信任感高"
@@ -333,7 +336,8 @@
       "藍牙",
       "含基本安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "兩手提著採買的食材回家，可用 3D 結構光辨識臉部開門。家人也能選擇指紋、感應卡或個人密碼，出門不必人人攜帶手機。",
+    "descriptionSources": ["https://www.yalehome.com/tw/zh-tw/products/digital-door-locks/facial-smart-locks/luna-pro-plus"],
     "pros": [
       "人臉辨識與推拉式使用方便",
       "Yale 高階線功能完整"
@@ -431,7 +435,8 @@
       "機械鑰匙",
       "含基本安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "玄關想沿用轉動把手的開門習慣，這款可登錄指紋，也能用卡片、密碼或機械鑰匙。若計畫在外操作門鎖，須先確認網路配件。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YDM-7216A-%E4%BA%94%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480545.html"],
     "pros": [
       "Yale 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -529,7 +534,8 @@
       "輔助鎖",
       "含基本安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "家裡的大門主鎖還很好用，可在門上另裝這款電子輔助鎖。日常能刷卡或輸入密碼，也有入侵警報，安裝前先看原把手上方是否有空間。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YDR-343A-%E9%9B%BB%E5%AD%90%E8%BC%94%E5%8A%A9%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480546.html"],
     "pros": [
       "Yale 入門價最親民",
       "適合補強既有門鎖"
@@ -627,7 +633,8 @@
       "藍牙或 Wi-Fi",
       "含安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "想在門口用手機藍牙解鎖，偶爾出門跑步也能空手回家按指紋。這款把手式電子鎖還支援卡片和密碼，可留機械鑰匙備用。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900I7LS6"],
     "pros": [
       "Philips 品牌辨識度高",
       "五合一功能價格合理"
@@ -731,7 +738,8 @@
       "Wi-Fi",
       "防潑水"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "玄關偶有水滴濺到，可考慮配備防潑水設計的 Wi-Fi 把手鎖。平常能用指紋或卡片開門，若門口直接淋雨，仍要請安裝方評估環境。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JPZMY"],
     "pros": [
       "Philips 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -835,7 +843,8 @@
       "Wi-Fi",
       "推拉式"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "想從屋內看清楚按門鈴的人，可用內建電子貓眼查看門外。這款推拉式門鎖支援 Wi-Fi，回家時能用指紋解鎖再順勢推門。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900I7PXH"],
     "pros": [
       "Philips 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -939,7 +948,8 @@
       "Wi-Fi",
       "含安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "抱著孩子回家不方便翻包找卡，可用人臉辨識開鎖。這款支援 Wi-Fi 並整合電子貓眼，家人留在屋內時也能先查看門口的訪客。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900IZX3T"],
     "pros": [
       "Philips 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -1043,7 +1053,8 @@
       "Wi-Fi",
       "七合一"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "家人有的習慣刷臉、有的習慣用指紋，這款可各自選擇解鎖方式，另有卡片和機械鑰匙備用。電子貓眼方便從屋內確認來客。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900I7PXE"],
     "pros": [
       "Philips 高階功能最完整",
       "人臉與貓眼適合高頻出入家庭"
@@ -1147,7 +1158,8 @@
       "Wi-Fi",
       "推拉式"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "想把原本的旋轉門把換成推拉式，星空灰面板適合深色大門。除了 Wi-Fi 連線，日常也可用指紋、卡片或密碼開鎖，換裝前先核對門向。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JBQF3"],
     "pros": [
       "Philips 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -1249,7 +1261,8 @@
       "推拉式",
       "送安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "玄關進出頻繁，偏好按指紋後直接推拉開門，可考慮這款感應式門鎖。家人也能使用密碼或卡片，裝雙層門時需量兩扇門之間的距離。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900K1RGN"],
     "pros": [
       "推拉式價格很有競爭力",
       "功能比同價位入門款完整"
@@ -1351,7 +1364,8 @@
       "推拉式",
       "送安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "提著行李抵家時用人臉辨識解鎖，再順著門向推拉把手。若家人不想登錄臉部資料，也可使用指紋、密碼或感應卡進門。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JA8W9"],
     "pros": [
       "Kaadas 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -1447,7 +1461,8 @@
       "機械鑰匙",
       "送安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "想要 Wi-Fi 連線又偏好一般下壓把手，這款把手式智慧鎖能以指紋解鎖。小朋友可用感應卡，出門散步忘了帶卡還能輸入密碼。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JA8TZ"],
     "pros": [
       "Kaadas 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -1545,7 +1560,8 @@
       "推拉式",
       "Aqara 生態"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "家中已裝有 Aqara 智慧設備，可把這款門鎖納入回家情境，日常用指紋或密碼進門。若想用 NFC 卡開門，要先確認相容卡片是否需另購。",
+    "descriptionSources": ["https://iplace.com.tw/product/aqara-a100-%E6%99%BA%E8%83%BD%E9%96%80%E9%8E%96-2/", "https://24h.pchome.com.tw/prod/DQBS4N-A900I8573"],
     "pros": [
       "Aqara 智慧家庭整合度好",
       "價格比多數旗艦低"
@@ -1645,7 +1661,8 @@
       "指紋/密碼",
       "Aqara 生態"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "習慣戴 Apple Watch 出門，可用相容手錶或 iPhone 操作這款智慧門鎖。已有 Aqara 家庭設備時，選購前先確認門鎖版本與帳號地區相符。",
+    "descriptionSources": ["https://www.jarvis.com.tw/aqara-smart-home/aqara-secure/aqara-d200i-smart-door-lock/", "https://24h.pchome.com.tw/prod/DMAAPF-A900JXSH5"],
     "pros": [
       "Aqara 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -1744,7 +1761,8 @@
       "機械鑰匙",
       "中價位"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "一手提公事包，另一手握上門把就能按指紋解鎖。這款把指紋辨識整合進把手，平時也能刷卡或按密碼，另保留機械鑰匙。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JJ8LG"],
     "pros": [
       "Lockin 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -1842,7 +1860,8 @@
       "推拉式",
       "高階辨識"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "指紋紋路較淺的家人，可改用指靜脈辨識進門。這款推拉式門鎖也能辨識人臉，雙手拿滿物品時便能少一道掏卡片的動作。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JUBVW"],
     "pros": [
       "Lockin 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -1949,7 +1968,8 @@
       "雙鋰電池 5000+2250mAh",
       "門厚 4–10cm / NCC CCAJ24LP1210T0"
     ],
-    "description": "台灣總代理現售的 V5 Max 星際銀，整合掌靜脈、人臉、指紋、密碼、NFC、遠端密碼與機械鑰匙；下單前仍須先確認門體與安裝條件。",
+    "description": "想看清楚玄關外的來客，可以從屋內的四吋螢幕查看 2K 電子貓眼畫面。回家能以掌靜脈、指紋或立體人臉解鎖，適用門厚為 4 至 10 公分。",
+    "descriptionSources": ["https://www.lockin.tw/tw/product-detail/v5max-s"],
     "pros": [
       "台灣官方公開價與 2 年保固",
       "雙電池可輪替充電，並有 Type-C 緊急供電"
@@ -2033,7 +2053,8 @@
       "6735+2250mAh 雙鋰電池",
       "NCC CCAJ25LPAWQ0T7"
     ],
-    "description": "台灣通路現售的 V6 Max（XFCL517），支援掌靜脈、指靜脈、3D 人臉、密碼、App、Siri、HomeKit 與機械鑰匙，商品價含標準安裝。",
+    "description": "同住家人可分別選掌靜脈、指靜脈或 3D 人臉辨識。五吋螢幕方便在門邊查看畫面，已有 Apple 智慧家庭的住戶還能整合 HomeKit。",
+    "descriptionSources": ["https://www.myfone.com.tw/mfo/buy/prod/P0000203764459"],
     "pros": [
       "台灣公開現價並含標準安裝",
       "5 吋螢幕、雙電池與多種生物辨識"
@@ -2118,7 +2139,8 @@
       "AuraCharge 隔空充電 / Matter",
       "6735+2500mAh 雙鋰電池"
     ],
-    "description": "Lockin 於 CES 2026 發表的 V7 Max，加入 AuraCharge 隔空充電、三重生物辨識、雙 5 吋觸控螢幕與 Matter；目前僅以香港行貨作海外參考，香港安裝不適用台灣，換算價未含國際運費、進口稅，AuraCharge 發射器插頭／電壓與台灣保固也須另行確認。",
+    "description": "香港版 V7 Max 內外各有一面五吋螢幕，搭配三鏡頭及掌靜脈辨識。跨境訂購前要分清左右開向，並確認台灣能否安排安裝與維修。",
+    "descriptionSources": ["https://easylock.com.hk/products/lockin-v7-max-gy"],
     "pros": [
       "官方確認支援 Matter、三鏡頭與三重生物辨識",
       "香港授權通路有公開現貨與 HKD 售價"
@@ -2199,7 +2221,8 @@
       "推拉式",
       "Samsung SHP 系列延伸"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "家人習慣不同，有人用手機 App 開鎖，有人出門只帶一張卡，這款推拉鎖兩者都支援。還能使用指紋或密碼，並保留機械鑰匙孔。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JXYBS"],
     "pros": [
       "SHP 系列在電子鎖市場能見度高",
       "推拉式與 APP 功能完整"
@@ -2295,7 +2318,8 @@
       "原廠保固",
       "低門檻升級"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "想替原本的機械鎖加一道電子門禁，這款輔助鎖可刷卡或輸入密碼。若門上已有貓眼或門鍊，安裝前請先確認彼此的孔位與距離。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DXBO0T-A900ENKZA"],
     "pros": [
       "dormakaba 鎖具品牌專業度高",
       "價格低於主鎖款"
@@ -2393,7 +2417,8 @@
       "原廠保固",
       "主鎖"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "打算把舊大門主鎖換成電子鎖，可讓家人各自使用指紋、卡片或密碼，另留實體鑰匙備用。請師傅先比對原鎖匣和門框扣板位置。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DECE4E-A900DXNUC"],
     "pros": [
       "dormakaba 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -2492,7 +2517,8 @@
       "商品重量約3.5kg",
       "門厚、門向、鎖體與天地栓需安裝前確認"
     ],
-    "description": "Costco 上架的 dormakaba ML770 Wi-Fi 六合一智慧電子鎖，提供 APP、遠端密碼分享、指紋、卡片、密碼與鑰匙等開門方式。",
+    "description": "住家兼工作室有多位固定成員，可分別登錄指紋與感應卡，兩者各可容納一百組。這款也能連接 Wi-Fi，搭配手機 App 操作門鎖。",
+    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Home-Safety/dormakaba-ML770-Wi-Fi-6-in-1-Digital-Door-Lock/p/156131"],
     "pros": [
       "dormakaba 鎖具品牌專業度高",
       "Costco 商品頁明確標示 Wi-Fi、開門方式與 2 年保固"
@@ -2590,7 +2616,8 @@
       "推拉式",
       "含基本安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "下班抱著筆電和文件時，可先用臉部辨識解鎖，再推拉開門。家人也能選密碼、指紋或感應卡，換裝時要確認把手與外門之間的間距。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900IAVXZ"],
     "pros": [
       "dormakaba 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -2694,7 +2721,8 @@
       "含基本安裝",
       "韓系品牌"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "家中想保留主鎖，又希望每個人都有自己的進門方式，可加裝這款指紋輔助鎖。能登錄五十組指紋和五十張感應卡，也支援密碼。",
+    "descriptionSources": ["https://www.lovebuyigo.com.tw/products/milre-mi510f"],
     "pros": [
       "Milre 通路能見度高",
       "愛購智能+正常新品頁，價格與圖片可查核"
@@ -2796,7 +2824,8 @@
       "主鎖",
       "三合一"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "不想登錄指紋也能把大門換成電子主鎖。平常刷卡進門，臨時下樓拿包裹沒帶卡時可輸入密碼，另有機械鑰匙可供備用。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900ILR3T"],
     "pros": [
       "Milre 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -2894,7 +2923,8 @@
       "四合一",
       "黑色"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "常用指紋開門的人可利用加大的感應區，解鎖後直接推拉把手。這款黑色門鎖也能刷卡、輸入密碼或用鑰匙，藍牙模組要另購。",
+    "descriptionSources": ["https://home-key.com.tw/product-details.php?id=787"],
     "pros": [
       "四種開鎖方式，可選配藍牙模組",
       "售價含基本安裝"
@@ -2996,7 +3026,8 @@
       "密碼/卡片",
       "含安裝依頁面"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "三合一通風門或橫拉門的門框太窄，可先比對寬 3.7 公分的窄面板。這款把手鎖支援指紋開門，仍需確認門扇結構和鎖匣能否配合。",
+    "descriptionSources": ["https://www.fibrekey.com/tw/ProductDetail/1014/FB63M", "https://24h.pchome.com.tw/prod/DQBS4N-A900I8ITU"],
     "pros": [
       "FIBRE 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -3101,7 +3132,8 @@
       "抗菌塗層",
       "安裝：門厚、門向及施工費向台灣琺博確認"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "常輪晚班、進門怕吵醒家人，可考慮這款採用靜音鎖體的把手鎖。除了指紋、卡片和密碼，也能用相容手機或穿戴裝置搭配智慧鑰匙。",
+    "descriptionSources": ["https://www.fibrekey.com/tw/BlogDetail/7/FIBREF-B70X"],
     "pros": [
       "FIBRE 通路能見度高",
       "原廠提供 FB70X 功能與安裝資料。"
@@ -3199,7 +3231,8 @@
       "遠距通話",
       "防水/抗菌"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "有人按門鈴時想先看再回應，可透過電子貓眼查看訪客，連線後還能遠距通話。回到家可選擇掌靜脈或人臉辨識，減少摸索鑰匙的時間。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900J43AP"],
     "pros": [
       "規格完整，適合追求旗艦功能",
       "辨識方式多元"
@@ -3301,7 +3334,8 @@
       "Wi-Fi",
       "含安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "長輩不想記密碼，可抬手用掌靜脈開門。這款日立智慧鎖把人臉辨識和電子貓眼整合在同一組門鎖，適合想同時更新大門與貓眼的家庭。",
+    "descriptionSources": ["https://online.skm.com.tw/product/862012300004117611"],
     "pros": [
       "HITACHI 通路能見度高",
       "新光三越正常新品頁，價格與圖片可查核"
@@ -3399,7 +3433,8 @@
       "鑰匙/APP",
       "全自動推拉式"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "進出家門不習慣轉動門把，可用 3D 人臉辨識搭配全自動推拉鎖。若玄關還有一道紗門，先核對兩扇門的開向和把手突出距離。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JLLZ3"],
     "pros": [
       "HITACHI 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -3503,7 +3538,8 @@
       "七合一解鎖",
       "含安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "走廊入夜後光線偏暗，這款推拉門鎖內建三百萬畫素電子貓眼，具微光夜視功能。屋內可先查看來客，家人回家則能用人臉或指紋開門。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12199403"],
     "pros": [
       "貓眼與夜視規格清楚",
       "適合重視門外影像的人"
@@ -3605,7 +3641,8 @@
       "把手款",
       "美國品牌"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "偏好握住把手再開門，又想把鑰匙留在家裡，可選 Latch Plus 指紋款。除了指紋還能用密碼或手機操作，需先比對門上的舊鎖孔位。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DECE2S-A900B5V4Y"],
     "pros": [
       "Lockly 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -3704,7 +3741,8 @@
       "含標準安裝",
       "台灣電子鎖品牌"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "大門原本已有長把手，可請師傅評估另裝橫式輔助鎖的位置。平常能辨識指紋、刷卡或輸入密碼，也能設定卡片搭配密碼的雙重驗證。",
+    "descriptionSources": ["https://www.azhou.com.tw/product-42.html"],
     "pros": [
       "單組含原廠標準安裝及四顆鹼性電池",
       "可登錄 100 組指紋、100 張卡片及 4 組密碼"
@@ -3804,7 +3842,8 @@
       "原廠公司貨",
       "日系品牌"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "全家換用電子鎖時，有人想繼續帶傳統鑰匙，有人希望空手出門。這款可用機械鑰匙，也支援指紋、感應卡與密碼，各自沿用熟悉的方式。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900K0KZV"],
     "pros": [
       "SHARP 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -3903,7 +3942,8 @@
       "電子鎖",
       "入門價位"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "早上趕著出門不想翻找鑰匙，回家可以直接按指紋或刷感應卡。G-11 系列有不同配置，訂購時要核對實際版本和舊門的鎖體尺寸。",
+    "descriptionSources": ["https://www.kokolo.com.tw/collections/%E4%BA%BA%E6%B0%A3%E6%8E%A8%E8%96%A6/products/panasonic-%E6%9C%80%E6%96%B0%E6%89%8B%E6%8A%8A%E6%8C%87%E7%B4%8B%E9%9B%BB%E5%AD%90%E9%8E%96%E5%90%AB%E5%AE%89%E8%A3%9D%E8%B2%BB-1"],
     "pros": [
       "Panasonic 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4001,7 +4041,8 @@
       "韓國製造",
       "一次性訪客密碼"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "親友偶爾來家中幫忙照顧寵物，可提供一次性訪客密碼，不必交出日常使用的卡片。這款韓製輔助鎖也能以一般密碼開門。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQAT0B-A900GKLUM"],
     "pros": [
       "HYUNDAI 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4105,7 +4146,8 @@
       "小島快鎖",
       "台灣通路"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "比起記住一長串數字，更習慣在螢幕上畫圖形，可用滑動圖形解鎖。小島快鎖 Z 屬於輔助鎖，保留原主鎖時需先確認門上能否加裝。",
+    "descriptionSources": ["https://www.3elock.com/products/t1", "https://24h.pchome.com.tw/prod/DQBS3C-A900HOV94"],
     "pros": [
       "3E 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4203,7 +4245,8 @@
       "Wi-Fi",
       "含基本安裝"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "手指紋路不易辨識，又想直接用手開門，可選掌靜脈辨識。這款 T9 Plus+ 為 Wi-Fi 版，規劃連網功能前可先確認玄關的無線訊號。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900K03FM"],
     "pros": [
       "3E 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4301,7 +4344,8 @@
       "Wi-Fi",
       "九合一"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "全家共用一扇大門，有人習慣刷臉，有人偏好伸出手掌。這款 Wi-Fi 電子鎖支援人臉、掌靜脈與指紋辨識，另有實體鑰匙可備用。",
+    "descriptionSources": ["https://www.jsddl.com.tw/product-213.html", "https://24h.pchome.com.tw/prod/DQBS4N-A900JG66I"],
     "pros": [
       "3E 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4399,7 +4443,8 @@
       "把手式機械鎖栓，適用門厚 40 至 120 mm",
       "含基本安裝，門向、天地栓與特殊施工費用請事先確認"
     ],
-    "description": "摩根台灣將 T12 的指紋、卡片、密碼、鑰匙與手機列為五種主要開鎖方式。賣場標示的七合一另計臨時密碼及門鈴通知開鎖。安裝前須核對門厚、門向、鎖體與天地栓。",
+    "description": "家事服務人員臨時到訪，可透過手機安排臨時密碼，平時則能握住大把手以指紋進門。此款適用門厚 40 至 120 毫米，天地栓需另行評估。",
+    "descriptionSources": ["https://moorgentaiwan.com/product/moorgen-t12", "https://24h.pchome.com.tw/prod/DQBS4N-A900IDEPI"],
     "pros": [
       "moorgen 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4507,7 +4552,8 @@
       "電子鎖",
       "台灣通路"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "常在出門後想起自己有沒有鎖門，這款關門後會自動上鎖，未能順利上鎖時會發出提示音。若要透過手機遠端操作，須加購網路閘道器。",
+    "descriptionSources": ["https://www.djs.com.tw/product_view_199.html", "https://24h.pchome.com.tw/prod/DQBS4N-A900J5GYW"],
     "pros": [
       "KingNet 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4605,7 +4651,8 @@
       "智慧靜音",
       "高階款"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "家人作息錯開，深夜回家時會在意鎖體聲響，可考慮有靜音設計的指靜脈門鎖。內建電子貓眼，白天也能在屋內查看來訪的人。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JISCM"],
     "pros": [
       "arpha 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4703,7 +4750,8 @@
       "日本製",
       "高階款"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "暖色系玄關想搭配摩卡棕門鎖，這款提供人臉、指紋及掌靜脈辨識。手上抱著大包裹時可刷臉，不想登錄人臉的家人則能選手掌。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900K2WIC"],
     "pros": [
       "Chatlock 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4801,7 +4849,8 @@
       "日本製",
       "旗艦款"
     ],
-    "description": "電子鎖購買前要先確認門厚、門向、鎖體、天地栓與安裝條件；本清單僅列可信通路正常新品。",
+    "description": "木紋大門想保留一致的質感，可搭配 A90 木紋款。家人可依習慣使用掌靜脈、指紋或人臉辨識，安裝前要確認面板能否遮住舊鎖孔。",
+    "descriptionSources": ["https://home-key.com.tw/product-details.php?id=912", "https://24h.pchome.com.tw/prod/DQBS4N-A900K2STR"],
     "pros": [
       "功能規格最滿",
       "日本製與外觀用料有特色"
@@ -4906,7 +4955,8 @@
       "需確認門厚、門向、鎖體與天地栓",
       "Costco 評價 4.7 / 14 則"
     ],
-    "description": "Costco 評價不錯的電子鎖候選，補進門型與安裝條件比較。",
+    "description": "家人常忘記反鎖大門，可依習慣選擇自動或手動上鎖。這款推拉鎖還能設定一次性密碼，親友臨時來幫忙時能單次使用。",
+    "descriptionSources": ["https://www.winnerdoor.com.tw/electronic-locks_detail.php?id=70", "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Home-Safety/dormakaba-4-in-1-Digital-Door-Lock-AS701/p/128973"],
     "pros": [
       "品牌鎖具背景明確",
       "功能比輔助鎖完整"
@@ -5007,7 +5057,8 @@
       "需確認門厚、門向、鎖體與天地栓",
       "Costco 評價 4.2 / 5 則"
     ],
-    "description": "Costco 評價不錯的電子鎖候選，補進門型與安裝條件比較。",
+    "description": "把手整合指紋辨識，握住後就能順勢推拉開門。這款搭配全自動馬達鎖匣，家人還能刷卡、按密碼或使用機械鑰匙，改裝前先核對原有天地栓。",
+    "descriptionSources": ["https://dormakaba-res.cloudinary.com/image/upload/v1742494464/dormakaba-production/1698668585.pdf#page=6", "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Home-Safety/dormakaba-AS901-4-in-1-Digital-Door-Lock/p/137465"],
     "pros": [
       "品牌鎖具背景明確",
       "功能比輔助鎖完整"
@@ -5116,7 +5167,8 @@
       "遠端門鈴視訊、徘徊偵測與警報；雲端歷史影片須另確認訂閱費用",
       "尺寸與淨重：原頁未標示"
     ],
-    "description": "台灣總代理現售的人臉可視電子鎖，原頁提供完整型號DDL720-FVP-7HWS；補入既有702／709系列之外的720新世代選項，舊款仍並行，不據此宣稱停產。",
+    "description": "抱著幼兒回家時能用人臉開門，訪客按鈴則可從四吋螢幕查看廣角夜視畫面。這款 FVP 連上 Wi-Fi 並綁定 App 後，可使用遠端門鈴視訊。",
+    "descriptionSources": ["https://shop.ljtwm.com/products/philips-ddl720-fvp"],
     "pros": [
       "人臉無接觸解鎖，另保留指紋、卡片與機械鑰匙",
       "原頁含基本到府安裝與自安裝日起三年保固",
@@ -5215,7 +5267,8 @@
       "遠端門鈴視訊、徘徊偵測與警報；雲端歷史影片須另確認訂閱費用",
       "尺寸與淨重：原頁未標示"
     ],
-    "description": "台灣總代理現售的掌靜脈可視電子鎖，原頁提供完整型號DDL720-MVP-17HWS；補入既有702／709系列之外的720新世代選項，舊款仍並行，不據此宣稱停產。",
+    "description": "習慣用手掌感應開門，可選 MVP 掌靜脈版。出門時能透過連網門鈴查看訪客，在家則可直接看四吋螢幕，還能替臨時來客設定密碼。",
+    "descriptionSources": ["https://shop.ljtwm.com/products/philips-ddl720-mvp"],
     "pros": [
       "掌靜脈無接觸解鎖，另保留指紋、卡片與機械鑰匙",
       "原頁含基本到府安裝與自安裝日起三年保固",
@@ -5316,7 +5369,8 @@
       "售後：總代理立傑三年原廠保固，自安裝日起算；鋰電池六個月，第二至三年功能故障可依條款以整新機／零件更換；NCC CCAF26LP1270T4",
       "交貨：2026-12-12總代理主區明示現貨陸續寄出中；仍須完成門型評估並預約安裝，實際到貨與施工日期以原廠確認為準"
     ],
-    "description": "飛利浦台灣總代理三鏡頭旗艦選擇，整合掌靜脈、3D人臉與磁吸充電，補足在冊DDL720辨識分型之外的功能帶。2026-12-12原購買頁已恢復現貨陸續寄出與可用購買入口；仍須先完成門型評估及安裝預約，不據新品登場推定其他飛利浦電子鎖停產。",
+    "description": "同時想要掌靜脈、立體人臉辨識和視訊對講，這款有三顆鏡頭與 4.7 吋螢幕。標準安裝套件適用門厚 60 至 90 毫米，其他厚度須先確認配件。",
+    "descriptionSources": ["https://www.ljtwm.com/product/philips-easykey-ddl902-mfvp/", "https://shop.ljtwm.com/products/philips-ddl902-mfvp?variant=43280997449937"],
     "pros": [
       "掌靜脈與3D人臉雙辨識，搭配三鏡頭與4.7吋內螢幕",
       "台灣總代理中文手冊、含標準安裝與三年原廠保固",
@@ -5413,7 +5467,8 @@
       "維護：每半年檢查電池盒/電量，至少每年換電池；夜間、假日與偏遠地區出勤可能另收派工費，現場教學與保固外維修依條款",
       "安裝費：當日官方主頁未明示基本安裝是否含價；特殊鎖體、天地栓、補孔等加價須先現勘確認。"
     ],
-    "description": "FIBRE台灣官方仍公開可選購的FB70K樸實，採AA電池與把手一體指紋，適合希望維持傳統把手操作的家庭。它與在冊FB70X是不同官方型號；原PChome商品頁已改為K型，不能把X款的價格、負評或世代關係直接繼承。官方沒有明示FB70K取代FB70X或X停產。",
+    "description": "習慣靠近家門後用藍牙 App 或握把指紋開鎖，偶爾也想發一次性密碼給親友，可選 FB70K。若要透過 Wi-Fi 遠端開門，需另購雲端設備。",
+    "descriptionSources": ["https://www.fibrekey.com/tw/ProductDetail/2/FB70K"],
     "pros": [
       "台灣官方有完整FB70K規格、門型選項與售後保固",
       "4顆AA電池易更換，另有Type-C應急與機械鑰匙備援",
@@ -5508,7 +5563,8 @@
       "安裝：玄關／大門鎖匣版，基本舊改安裝包含於報價；改孔、遮舊孔、天地栓與偏遠交通可能加價",
       "包裝內容：通路列前後面板、鎖匣、三枚卡扣、三把鑰匙、四顆 AA 電池及說明書"
     ],
-    "description": "FIBRE 琺博 FB79X 極靜把手式電子鎖。保留一般把手操作及機械鑰匙備援，提供兒童安全鈕和一次性密碼。",
+    "description": "家有幼童會伸手扳動門把，可選配有兒童安全鈕和靜音鎖體的把手鎖。平時可用藍牙 App 或指紋開門，Wi-Fi 遠端功能需另配設備。",
+    "descriptionSources": ["https://www.fibrekey.com/tw/ProductDetail/11/FB79X", "https://online.uni-prosperity.com.tw/zh/fibre%E7%90%BA%E5%8D%9A/B042005675801.html"],
     "pros": [
       "把手式指紋搭配兒童安全鈕",
       "前面板標示 IPX6，適合先由安裝方評估戶外潑水環境",
@@ -5613,7 +5669,8 @@
       "供電：可充電鋰離子電池，室外 USB-C 5V DC 緊急供電",
       "隨附：M100 網關、可充電鋰電池、兩把機械鑰匙、鎖舌與固定配件。NFC 卡另購"
     ],
-    "description": "雙手提滿東西回家時，相容的 iPhone 或 Apple Watch 放在身上便可靠近開鎖。若家人使用不同平台，也能各自用指紋或密碼出入。",
+    "description": "美規單舌輔助鎖可搭配相容的 iPhone 或 Apple Watch，利用 UWB 靠近解鎖。使用這項功能還需支援 Thread 的 Apple 家庭中樞。",
+    "descriptionSources": ["https://www.aqara.com/en/product/smart-lock-u400/"],
     "pros": [
       "隨附 M100，方便在 Aqara Home 管理門鎖",
       "保留兩把機械鑰匙與外接緊急供電",

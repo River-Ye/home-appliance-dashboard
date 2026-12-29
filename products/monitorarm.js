@@ -33,7 +33,8 @@
       "USB-A / Type-C 底座，內附線材可自行選擇安裝",
       "VESA 75x75、100x100、100x200、200x100、200x200；夾桌／穿桌支援桌厚 12-45mm，大螢幕建議兩人安裝"
     ],
-    "description": "Raymii LS-116-M1 是這批裡承重標示最高的桌上型懸臂支架，適合 49/57 吋超寬螢幕優先比較。",
+    "description": "大型遊戲螢幕的原廠底座占去太多桌面時，可比較這款氣壓臂。平面螢幕承重上限 30 公斤，曲面為 24 公斤，另支援多種 VESA 孔距。",
+    "descriptionSources": ["https://store.raymii.com.tw/products/raymii-ls-116-m1-saker-heavy-duty-gaming-monitor-arm"],
     "pros": [
       "30kg 承重餘裕最大",
       "明確標示支援大型電競螢幕",
@@ -133,7 +134,8 @@
       "夾桌適用桌板厚度 10 至 45 mm，穿桌適用 10 至 40 mm",
       "氣壓式升降，手臂可伸展 485 mm，底座有 USB 3.0 和 Type-C 各一埠"
     ],
-    "description": "TAYLOR 系列的鋁合金單臂支架，可用於最大 57 吋的螢幕。曲面機種的承重上限比平面機種低 5 kg，購買前請先核對螢幕本體重量。",
+    "description": "深桌上常要把畫面拉近看細節，氣壓臂可伸展 48.5 公分。底座有 USB 3.0 和 Type-C 延伸埠，曲面螢幕承重上限為 22 公斤。",
+    "descriptionSources": ["https://store.raymii.com.tw/products/raymii-ls-104-m1-heavy-duty-aluminum-monitor-arm"],
     "pros": [
       "原廠分列平面與曲面螢幕承重",
       "可調整高度及俯仰角度",
@@ -233,7 +235,8 @@
       "夾桌適用桌板厚度 10 至 85 mm，穿桌適用 30 至 60 mm、孔徑 12 至 45 mm",
       "氣壓彈簧可零負重懸停，底座有兩個 USB 3.0 埠"
     ],
-    "description": "Raymii HALO-MAX2-1M 是 27kg 級高承重款，適合想要較大承重但預算低於三千元的使用者。",
+    "description": "從輕型螢幕換到大尺寸面板，這款氣壓臂零負重也能懸停，承重最高 27 公斤。若使用曲面螢幕，原廠建議多留 3 公斤餘裕。",
+    "descriptionSources": ["https://store.raymii.com.tw/products/raymii-halo-max2-1m-heavy-duty-aluminum-monitor-arm"],
     "pros": [
       "27kg 承重",
       "價格相對漂亮",
@@ -335,7 +338,8 @@
       "鋁合金結構，底座有 USB 3.0 及 Type-C 接口",
       "下臂可鎖定"
     ],
-    "description": "Happy Tech T101-12U 是 27kg 級大型螢幕支架，適合需要高承重與 USB/Type-C 底座的人。",
+    "description": "希望底部手臂保持固定、只移動上方螢幕，可利用下臂鎖定功能。支架承重 2 至 27 公斤，曲面款須在實重上多計 3 公斤。",
+    "descriptionSources": ["https://www.ht88.com.tw/SalePage/Index/9523646"],
     "pros": [
       "27kg 承重",
       "支援 57 吋級距",
@@ -437,7 +441,8 @@
       "俯仰與旋轉調整",
       "氣壓式"
     ],
-    "description": "Raymii LS-129-M1 是偏電競定位的 27kg 高承重支架，規格明確指向大型曲面螢幕。",
+    "description": "用超寬螢幕玩賽車遊戲，想配合方向盤位置調整視角，可選 NEON 系列氣壓臂。支援至 57 吋，可調高度、俯仰與旋轉角度。",
+    "descriptionSources": ["https://store.raymii.com.tw/products/raymii-ls-129-m1-neon-heavy-duty-gaming-monitor-arm", "https://24h.pchome.com.tw/prod/DCAGRJ-A900JZFGW"],
     "pros": [
       "27kg 承重且價格低",
       "強調大型曲面螢幕",
@@ -542,7 +547,8 @@
       "強化轉接頭",
       "大型曲面螢幕防下垂設計"
     ],
-    "description": "Raymii LS-118-M1 是 20kg、49 吋級距的高承重支架，適合 49 吋 DQHD 或較重 45 吋 OLED。",
+    "description": "書桌緊貼牆面，這款氣壓支架可限制手臂向後擺動的範圍，並內建理線空間。承重上限 20 公斤，曲面螢幕建議預留 3 公斤。",
+    "descriptionSources": ["https://store.raymii.com.tw/products/raymii-ls-118-m1-heavy-duty-aluminum-monitor-arm", "https://24h.pchome.com.tw/prod/DCAGTU-A900JXNXN"],
     "pros": [
       "20kg 對多數 49 吋螢幕夠用",
       "價格低於 27/30kg 款",
@@ -648,7 +654,8 @@
       "夾桌適用桌板厚度 10 至 85 mm，穿桌適用 10 至 75 mm",
       "中柱高 409 mm，俯仰範圍 −20° 至 +50°，可左右旋轉各 90°"
     ],
-    "description": "Raymii LS-114-S1 是價格很低的 20kg 級螢幕懸臂支架，適合先控制支架預算。",
+    "description": "桌面不深又想收起原廠腳架，可用 40.9 公分中柱搭配快拆背板。這款支架承重上限 20 公斤，可左右轉動螢幕給旁人看。",
+    "descriptionSources": ["https://store.raymii.com.tw/products/raymii-ls-114-s1-heavy-duty-monitor-arm"],
     "pros": [
       "20kg 規格但價格低",
       "支援 49 吋級距",
@@ -748,7 +755,8 @@
       "適用 VESA 75 × 75、100 × 100 mm，俯仰範圍 −20° 至 +50°",
       "夾桌適用桌板厚度 10 至 85 mm，穿桌適用 10 至 48 mm"
     ],
-    "description": "Raymii LS-114-EX-M1 是 LS-114 系列的加高款，適合需要把 49 吋螢幕抬高或桌面配置較特殊的人。",
+    "description": "想把螢幕抬到筆電上方，這款加高中柱長 80.3 公分，手臂可向前伸出 24.2 公分，適合需要上下調整畫面位置的工作桌。",
+    "descriptionSources": ["https://store.raymii.com.tw/zh-hant/products/raymii-ls-114-ex-m1-heavy-duty-monitor-arm"],
     "pros": [
       "20kg 承重",
       "加高型對大型螢幕更友善",
@@ -849,7 +857,8 @@
       "中柱款",
       "線材收納"
     ],
-    "description": "Happy Tech TC92-10 是中柱款 20kg 支架，適合希望結構簡單、支撐大於靈活伸縮的人。",
+    "description": "49 吋以內的大螢幕想改用中柱式支架，可選擇夾桌或鎖桌安裝。承重上限 20 公斤，附線材收納設計，方便整理桌後的影音線。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCBB69-A900IHPC0"],
     "pros": [
       "20kg 承重",
       "夾桌/鎖桌兩用",
@@ -957,7 +966,8 @@
       "電競燈效",
       "航太級鋁合金"
     ],
-    "description": "TDGB T95-GAMW 是 20kg 級電競風格支架，適合 49 吋以下的大型或寬螢幕。",
+    "description": "偏好帶燈效的電競桌，可用這款鋁合金氣壓臂搭配遊戲周邊。螢幕尺寸範圍為 17 至 49 吋，拆掉底座後重量須在 2 至 20 公斤內。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCAGQ5-A900JJ59E"],
     "pros": [
       "2-20kg 調整範圍清楚",
       "支援 49 吋級距",
@@ -1059,7 +1069,8 @@
       "夾桌/鑽孔安裝",
       "大螢幕需確認重量低於 15kg"
     ],
-    "description": "Loctek D7H 是較有品牌能見度的 15kg 級人體工學支架，適合較重 32/34 吋或部分 45/49 吋輕量螢幕。",
+    "description": "玩遊戲時把畫面拉近，改看影片時再往後推，氣彈簧懸臂可停在慣用視距。適用 6 至 15 公斤螢幕，能夾桌或利用桌孔固定。",
+    "descriptionSources": ["https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/Loctek-Monitor-Arm-Stand-D7HDLB511L/p/159654"],
     "pros": [
       "Loctek 品牌與人體工學產品線較完整",
       "15kg 比一般 8/9kg 支架有餘裕",
@@ -1160,7 +1171,8 @@
       "VESA：75×75／100×100 mm",
       "夾桌安裝，穿桌需另購線孔套件"
     ],
-    "description": "Ergotron LX Pro 主打高品質調整手感與長保固，比起撐 49/57 吋，它更適合一般工作螢幕與高階桌面配置。",
+    "description": "銀色桌面配件想統一風格，可選經典銀單臂支架，搭配 34 吋以內的 VESA 螢幕。隨附桌夾，若要利用桌面線孔固定需另購套件。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCAGUS-A900K7CD8"],
     "pros": [
       "Ergotron 支架口碑強",
       "調整手感與耐用度通常較好",
@@ -1267,7 +1279,8 @@
       "夾桌/穿桌",
       "不建議用於大寬螢幕"
     ],
-    "description": "j5create JTSA101 是一般 17-32 吋螢幕用的氣壓支架，適合標準 24/27/32 吋，不適合 49 吋寬螢幕。",
+    "description": "一般書桌想騰出原廠底座下的空間放鍵盤，可用這款氣壓式單臂架。適用 17 至 32 吋、重量不超過 8 公斤的螢幕。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCAX3N-A900HNTHZ"],
     "pros": [
       "j5create 通路與品牌辨識度高",
       "安裝方式清楚",
@@ -1374,7 +1387,8 @@
       "VESA 75 × 75 或 100 × 100 mm",
       "可夾桌或穿桌，購前確認桌板厚度"
     ],
-    "description": "j5create JTSA102 是雙螢幕支架，每臂 8kg，適合兩台 24/27/32 吋標準螢幕，不是 49 吋超寬螢幕方案。",
+    "description": "一邊查資料、一邊寫報告，雙氣壓臂能分別調整兩台螢幕的位置。每臂可裝 17 至 32 吋、最重 8 公斤的 VESA 螢幕。",
+    "descriptionSources": ["https://www.ubstore.com.tw/products/j5create-jtsa102"],
     "pros": [
       "雙螢幕一次整理",
       "每臂重量標示清楚",
@@ -1475,7 +1489,8 @@
       "一般螢幕用",
       "不建議支撐 34 吋以上寬螢幕"
     ],
-    "description": "Loctek D5S 是低價一般螢幕支架，適合 24/27/32 吋輕量螢幕，並不適合作為大寬螢幕支撐。",
+    "description": "和家人共用同一台桌機，可用氣彈簧隨手調整螢幕高度。這款單臂架適用 17 至 32 吋，面板重量需落在 2 至 9 公斤之間。",
+    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/%E6%A8%82%E6%AD%8CLoctek-%E4%BA%BA%E9%AB%94%E5%B7%A5%E5%AD%B8-%E8%9E%A2%E5%B9%95%E6%94%AF%E6%9E%B6D5S-12033991.html"],
     "pros": [
       "價格低",
       "Loctek 品牌常見",
@@ -1581,7 +1596,8 @@
       "氣壓式",
       "VESA"
     ],
-    "description": "BenQ BSH01 補進本分類比較池，重點是支援 45吋、承重 20kg、氣壓式，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "使用較重的單台螢幕，又常在坐姿和站姿之間切換，氣壓式支架方便跟著改變畫面高度。承重範圍為 2 至 20 公斤，需核對背板孔距。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/desk-tech/monitorarm/bsh01/spec.html", "https://24h.pchome.com.tw/prod/DCAGU1-A900I6WCY"],
     "pros": [
       "品牌售後比雜牌安心",
       "20kg 可支援多數 34/45 吋螢幕"
@@ -1685,7 +1701,8 @@
       "承重 20kg",
       "氣壓式"
     ],
-    "description": "BenQ BDH01 補進本分類比較池，重點是雙臂、支援 35吋、承重 20kg，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "兩台螢幕大小和重量不同，可分別調整左右氣壓臂。每臂承重 2 至 20 公斤，隨附底座加固板，使用時須對照相應的桌板厚度。",
+    "descriptionSources": ["https://www.benq.com/zh-tw/desk-tech/monitorarm/bdh01/buy.html", "https://24h.pchome.com.tw/prod/DCAGU1-A900IX2MD"],
     "pros": [
       "雙螢幕桌面整線方便",
       "單臂承重規格高"
@@ -1793,7 +1810,8 @@
       "組件重量：支臂3.1kg；支桿3.1kg",
       "安裝：不含安裝服務"
     ],
-    "description": "LINDY 40693+40940 補進本分類比較池，重點是氣壓式、70cm C型夾鉗支桿、桌夾，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "工作台有設備擋在螢幕下方，可用 70 公分夾鉗式支桿拉高安裝位置。組合內的氣壓支臂適用 27 至 34 吋、6 至 10 公斤的螢幕。",
+    "descriptionSources": ["https://store.lindy.com.tw/LINDY/moreinfo_696.htm"],
     "pros": [
       "加長支桿對高度調整友善",
       "台灣製造"
@@ -1907,7 +1925,8 @@
       "材質：鐵／鋁合金／塑膠",
       "供電：被動支架，無需用電"
     ],
-    "description": "ErgoGrade EGTC743Q是台灣原廠列售的三螢幕快拆支架，適用三台24吋以內、每臂2–8kg的螢幕。可穿桌或夾桌安裝，需逐台確認VESA、面板重量、曲面限制與桌板結構。",
+    "description": "同時查看三個監控畫面，可將三台 24 吋以內的螢幕裝上快拆支架。每臂適用 2 至 8 公斤，曲面螢幕每台上限為 5.5 公斤。",
+    "descriptionSources": ["https://www.ergograde.com/zh-TW/products/%E5%BF%AB%E6%8B%86%E5%BC%8F%E9%8B%81%E5%90%88%E9%87%91%E6%A1%8C%E4%B8%8A%E5%9E%8B%E4%B8%89%E8%9E%A2%E5%B9%95%E5%A4%9A%E5%8B%95%E5%90%91br%E8%9E%A2%E5%B9%95%E6%94%AF%E6%9E%B6egts743q-20200515220448", "https://24h.pchome.com.tw/prod/DPADYK-A900B0UWS"],
     "pros": [
       "三螢幕各自快拆與角度調整",
       "可夾桌或穿桌，桌板厚度條件明確",
@@ -1991,7 +2010,8 @@
       "氣壓式",
       "曲面螢幕可用"
     ],
-    "description": "易控王 ZENO M10 補進本分類比較池，重點是17-35吋、承重 10kg、氣壓式，適合和同類 Top Pick 依預算、售後與規格一起比較。",
+    "description": "想讓桌上型曲面螢幕能靠近或退後，這款氣壓懸臂支援 17 至 35 吋，承重上限 10 公斤，挑選時可先查面板拆下底座後的重量。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCBAKF-A900GQUVB"],
     "pros": [
       "價格親民",
       "一般 27/32 吋很夠用"
@@ -2090,7 +2110,8 @@
       "夾桌式，桌面厚度 10-85mm",
       "Costco 評價 4.8 / 35 則"
     ],
-    "description": "IRIS DA-4550 是 Costco 上真正的夾桌式單螢幕支架，適合一般 17-32 吋、8kg 內螢幕。",
+    "description": "租屋書桌不方便打孔，可用桌夾固定這款單臂架，適用厚 10 至 85 毫米的桌板。搭配 17 至 32 吋螢幕時，重量上限為 8 公斤。",
+    "descriptionSources": ["https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/IRIS-OHYAMA-Monitor-Arm-Clamp-Type-DA-4550/p/135869"],
     "pros": [
       "Costco 評價 4.8 分",
       "支援尺寸、承重與桌板厚度標示清楚"
@@ -2188,7 +2209,8 @@
       "旋轉 180°-360°、樞軸 ±90°",
       "夾桌支援最厚 53mm，穿桌孔 50.8mm"
     ],
-    "description": "Dell HDA26 是針對大型 Dell UltraSharp 顯示器設計的 20kg 重型單臂支架，特色是指定機型免工具快拆、官方相容性與三年保固。",
+    "description": "使用 Dell U5226KW 或 U4323QE，可直接用免工具快拆接上重型單臂架。支援 10 至 20 公斤，提供 30 公分的高度調整行程。",
+    "descriptionSources": ["https://www.dell.com/zh-tw/shop/dell-pro-%E9%87%8D%E5%9E%8B%E5%96%AE%E4%B8%80%E9%A1%AF%E7%A4%BA%E5%99%A8%E8%87%82%E6%9E%B6-hda26/apd/482-bbgj/%E9%A1%AF%E7%A4%BA%E5%99%A8%E5%92%8C%E9%A1%AF%E7%A4%BA%E5%99%A8%E9%85%8D%E4%BB%B6"],
     "pros": [
       "U5226KW 與 U4323QE 可免工具 Quick Release",
       "20kg 承重涵蓋大型生產力螢幕",
@@ -2291,7 +2313,8 @@
       "桌夾支援 10-80mm 桌板，另支援穿桌安裝",
       "360° 多轉軸調整；VESA 孔距數值未標示，購買前需核對"
     ],
-    "description": "Backbone Titan Link 是台灣通路可單獨購買的 20kg 高承重螢幕手臂，結合 60W Type-C / Type-A 充電孔；Backbone 官方加購資料與 Taiwan Access 單品頁皆對應 exact SKU WB-AC-025-111。",
+    "description": "想讓桌邊也能替手機充電，這款承重最高 20 公斤的螢幕臂設有 USB-C 和 USB-A 充電孔，使用 60W 快充須自備相容充電器。",
+    "descriptionSources": ["https://www.taiwanaccess.com.tw/products/backbone-titan-link"],
     "pros": [
       "20kg 承重涵蓋多數 49 吋大型螢幕",
       "整合 60W Type-C / Type-A 快充孔",
@@ -2397,7 +2420,8 @@
       "夾桌或穿桌安裝；桌板厚度 20-80 mm",
       "俯仰 -60° 至 +15°、旋轉 360°；高度調整範圍約 28.5 cm"
     ],
-    "description": "North Bayou G50 以 16kg 承重與 27-45 吋支援，補進台灣常見 NB 品牌的中價位大型曲面／超寬螢幕支架。",
+    "description": "想在橫向剪片與直向閱讀間切換，可選能旋轉 360 度的氣壓臂。適用 5 至 16 公斤的螢幕，直立前需確認畫面下緣有足夠空間。",
+    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPADWE-A900HHYU2"],
     "pros": [
       "5-16kg 承重涵蓋多數 34-45 吋大型螢幕",
       "同時支援夾桌與穿桌，桌板厚度範圍明確",
@@ -2506,7 +2530,8 @@
       "尺寸：寬 57.8 x 深 15.4 x 高 65.6 cm",
       "支架淨重：5.1 kg"
     ],
-    "description": "AAS01R 是 ROG 2026 新款雙軸機械彈簧支架，補進主流品牌、49 吋與平面 13.5kg／曲面 10.5kg 分開標示的中高承重比較。",
+    "description": "遊戲桌選用雙軸機械彈簧支架，需先區分螢幕形狀。平面款可承載 3 至 13.5 公斤，曲面款為 3 至 10.5 公斤，孔距為 100 × 100 毫米。",
+    "descriptionSources": ["https://www.sinya.com.tw/prod/226165"],
     "pros": [
       "官方分列平面與曲面螢幕承重，選型邊界清楚",
       "最大 49 吋並支援夾桌／穿桌兩種安裝",
@@ -2601,7 +2626,8 @@
       "連接：USB3.0 x1及Type-C x1延伸埠，額定供電未標示；HALO-NEO-1M無RGB燈效",
       "本體尺寸與淨重：查不到；官頁440 x 230 x 145mm為包裝尺寸，4.8kg標作淨重/毛重而無法區分，不當本體規格"
     ],
-    "description": "台灣官網列出的15kg級單螢幕氣壓支架，提供零負重懸停與USB延伸埠，適合標準桌機螢幕的日常升降調整。15–42吋與承重需同時滿足，曲面重心需另留餘裕。",
+    "description": "需要常拆換螢幕，可用快拆卡扣與零負重懸停的氣壓臂。這款無燈效支架適用 15 至 42 吋，底座另有 USB 3.0 和 Type-C 延伸埠。",
+    "descriptionSources": ["https://store.raymii.com.tw/products/raymii-halo-neo-1m-aluminum-monitor-arm"],
     "pros": [
       "台灣官方保固與客服入口明確",
       "0–15kg承重兼顧較輕螢幕，支援標準VESA75/100",
@@ -2706,7 +2732,8 @@
     "材質：鋼、鋁合金、ABS樹脂、POM樹脂；滑蓋式藏線；專用筆電座為另購",
     "供貨與版本：黑色SKU／條碼4582527093520；官店可接單但保留預購、實際交期須確認"
   ],
-  "description": "COFO Eda以上下排列的雙臂配置支援兩台17–40吋螢幕，適合想把橫向桌面留給工作區的人。台灣官方有一年保固，但官頁交期文案過期且仍含預購字樣，收錄為交期需確認的參考。",
+  "description": "桌子不夠寬，想把兩個畫面上下排列，可選黑色 Eda 上下臂款。每台螢幕須為 17 至 40 吋、重 2.5 至 14 公斤，筆電座另購。",
+  "descriptionSources": ["https://www.cofo.com.tw/products/cofo-mount_arms_eda_buy?variant=50303983616302"],
   "pros": [
     "上下堆疊雙螢幕，與並排雙臂配置不同",
     "台灣本型明示桌板、VESA與承重限制",
