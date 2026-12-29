@@ -117058,6 +117058,46 @@
       "candidateReviews": [],
       "reviewerNote": "WDEV250ATW 是森林綠 25 公升款。逐站檢視公開搜尋結果，未見可辨識作者的本機問題回報。原廠 28 公升 WDEV280STW 功率及容量均不同，該機討論不計入。",
       "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "refrigerator-panasonic-nr-e473br-c1",
+      "category": "refrigerator",
+      "brand": "Panasonic",
+      "model": "NR-E473BR-C1",
+      "name": "日本製 468L 日系上質五門變頻冰箱（淺灰米，右開）",
+      "reviewBatch": "refrigerator",
+      "decision": "no_common_issue",
+      "reviewedAt": "2026-12-29",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"NR-E473BR-C1\" Panasonic (開箱 OR 心得 OR 問題 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E473BR-C1%22%20Panasonic%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"NR-E473BR-C1\" Panasonic (災情 OR 問題 OR 故障 OR 心得)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E473BR-C1%22%20Panasonic%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"NR-E473BR-C1\" 冰箱 評價 故障 維修",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E473BR-C1%22%20%E5%86%B0%E7%AE%B1%20%E8%A9%95%E5%83%B9%20%E6%95%85%E9%9A%9C%20%E7%B6%AD%E4%BF%AE"
+        }
+      ],
+      "candidateDisposition": "Mobile01、PTT 與 Dcard 分別搜尋 NR-E473BR-C1，再查 NR-E473BR。三站均未發現可供逐人覆核的同款使用回報。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "查核 Panasonic NR-E473BR-C1 淺灰米右開五門冰箱。比對完整尾碼及系列名稱，三個論壇皆未見該款的候選原文。沒有把不同容量的 NR-E417XT、NR-E509XT 或通路評分併入。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
     }
   ]
 }

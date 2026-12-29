@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-29T07:53:44.987+08:00",
-    "total": 1376,
+    "checkedAt": "2026-12-29T05:27:56.249Z",
+    "total": 1377,
     "commonIssueProducts": 56,
-    "noCommonIssueProducts": 1320,
+    "noCommonIssueProducts": 1321,
     "pendingManualReview": 0,
     "commonIssues": 57,
     "searchUnavailable": 604,
@@ -81,9 +81,10 @@
       "2026-12-27 新增 Acerpure AP535-30W、Acerpure AP755-30W、TP-Link Archer NX505、TP-Link Archer GE400、SHARP DW-X6NT-W、HITACHI MRO-DCS3000 的逐型號研究。既有 1360 筆覆核及日期保留，405 筆逐人證據未變動。",
       "2026-12-28 新增 Acerpure AD555-10W、D-Link G572、Coway AP-0425C、LG AS201SHU0、LG AS251CBZ0、TP-Link Deco BE25-Outdoor 的逐型號研究。既有 1366 筆覆核及日期保留，405 筆逐人證據未變動。",
       "2026-12-28 新增 Panasonic F-P50LH 的逐型號研究。既有 1372 筆覆核及日期保留，405 筆逐人證據未變動。",
-      "2026-12-29 逐款查核 WDEV250ATW、WWHD13801BW、WWHD13801BG 與 RUA-UD1650WF 的 Mobile01、PTT、Dcard 公開結果。林內新品報導與可讀回覆未提供可計入的使用者故障回報，三款惠而浦未找到同型號原文候選。未涵蓋非公開社團或未被搜尋引擎收錄的討論。"
+      "2026-12-29 逐款查核 WDEV250ATW、WWHD13801BW、WWHD13801BG 與 RUA-UD1650WF 的 Mobile01、PTT、Dcard 公開結果。林內新品報導與可讀回覆未提供可計入的使用者故障回報，三款惠而浦未找到同型號原文候選。未涵蓋非公開社團或未被搜尋引擎收錄的討論。",
+      "2026-12-29 另查 Panasonic NR-E473BR-C1。Mobile01、PTT 和 Dcard 的公開搜尋結果未見同型號回報。查核範圍不含私人社團與未收錄內容。"
     ],
-    "researchedThisRun": 4
+    "researchedThisRun": 1
   },
   "results": [
     {
@@ -276584,6 +276585,126 @@
           "candidateUrls": [],
           "candidates": [],
           "note": "查詢未找到 WDEV250ATW 的使用者原文。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": []
+    },
+    {
+      "id": "refrigerator-panasonic-nr-e473br-c1",
+      "category": "refrigerator",
+      "brand": "Panasonic",
+      "model": "NR-E473BR-C1",
+      "name": "日本製 468L 日系上質五門變頻冰箱（淺灰米，右開）",
+      "identity": {
+        "canonicalModel": "NR-E473BR-C1",
+        "lookupLabel": "Panasonic NR-E473BR-C1",
+        "aliases": [
+          "Panasonic NR-E473BR-C1"
+        ],
+        "evidenceUrl": "https://www.3uo.tw/ecommerce/NR-E473BR/"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "status": "completed",
+        "decision": "no_common_issue",
+        "reviewedAt": "2026-12-29",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"NR-E473BR-C1\" Panasonic (開箱 OR 心得 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E473BR-C1%22%20Panasonic%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"NR-E473BR-C1\" Panasonic (災情 OR 問題 OR 故障 OR 心得)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E473BR-C1%22%20Panasonic%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"NR-E473BR-C1\" 冰箱 評價 故障 維修",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E473BR-C1%22%20%E5%86%B0%E7%AE%B1%20%E8%A9%95%E5%83%B9%20%E6%95%85%E9%9A%9C%20%E7%B6%AD%E4%BF%AE"
+          }
+        ],
+        "candidateDisposition": "Mobile01、PTT 與 Dcard 分別搜尋 NR-E473BR-C1，再查 NR-E473BR。三站均未發現可供逐人覆核的同款使用回報。",
+        "representativeSources": [],
+        "candidateReviews": [],
+        "reviewerNote": "查核 Panasonic NR-E473BR-C1 淺灰米右開五門冰箱。比對完整尾碼及系列名稱，三個論壇皆未見該款的候選原文。沒有把不同容量的 NR-E417XT、NR-E509XT 或通路評分併入。",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate"
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-29",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"NR-E473BR-C1\" Panasonic (開箱 OR 心得 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E473BR-C1%22%20Panasonic%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"NR-E473BR-C1\" Panasonic (災情 OR 問題 OR 故障 OR 心得)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E473BR-C1%22%20Panasonic%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"NR-E473BR-C1\" 冰箱 評價 故障 維修",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E473BR-C1%22%20%E5%86%B0%E7%AE%B1%20%E8%A9%95%E5%83%B9%20%E6%95%85%E9%9A%9C%20%E7%B6%AD%E4%BF%AE"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"NR-E473BR-C1\" Panasonic (開箱 OR 心得 OR 問題 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E473BR-C1%22%20Panasonic%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E473BR-C1%22%20Panasonic%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "inspectedAt": "2026-12-29T05:25:10Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "該站完整尾碼查詢無搜尋結果，另查 NR-E473BR 也未見用戶文章。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"NR-E473BR-C1\" Panasonic (災情 OR 問題 OR 故障 OR 心得)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E473BR-C1%22%20Panasonic%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E473BR-C1%22%20Panasonic%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97)",
+          "inspectedAt": "2026-12-29T05:25:10Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "該站完整尾碼查詢無搜尋結果，另查 NR-E473BR 也未見用戶文章。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"NR-E473BR-C1\" 冰箱 評價 故障 維修",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E473BR-C1%22%20%E5%86%B0%E7%AE%B1%20%E8%A9%95%E5%83%B9%20%E6%95%85%E9%9A%9C%20%E7%B6%AD%E4%BF%AE",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E473BR-C1%22%20%E5%86%B0%E7%AE%B1%20%E8%A9%95%E5%83%B9%20%E6%95%85%E9%9A%9C%20%E7%B6%AD%E4%BF%AE",
+          "inspectedAt": "2026-12-29T05:25:10Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "該站完整尾碼查詢無搜尋結果，另查 NR-E473BR 也未見用戶文章。"
         }
       ],
       "evidence": [],

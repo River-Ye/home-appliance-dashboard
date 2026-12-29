@@ -1931,13 +1931,17 @@
     },
     {
       "id": "dryer-panasonic-nh-80rz-w",
-      "dimension": "尺寸：寬 59.5 x 深 60 x 高 74 cm",
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic國際牌8公斤乾衣機NH-80RZ-W-12105618.html",
-      "sourceTitle": "Panasonic國際牌8公斤乾衣機NH-80RZ-W | 脫水/乾衣機 | Yahoo購物中心",
-      "evidenceSnippet": "規格表列「尺寸：長600x寬595x高740mm」，已將長視為深度並換算為 cm。",
+      "dimension": "尺寸：寬 60 x 深 59.5 x 高 85 cm",
+      "sourceUrl": "https://www.panasonic.com/tw/consumer/washing-machine/drying-machine/drying-machine/nh-80rz.html",
+      "sourceTitle": "Panasonic 台灣｜電子式乾衣機 NH-80RZ",
+      "evidenceSnippet": "原廠機身高 850、寬 600、深 595 mm。PChome 釉光白 NH-80RZ-W 本體規格相符，未採外箱尺寸或其他通路的 740 mm 高度。",
       "confidence": "high",
-      "isOfficialSource": false,
-      "checkedAt": "2026-07-09"
+      "isOfficialSource": true,
+      "checkedAt": "2026-12-29",
+      "corroboratingSources": [
+        "https://24h.pchome.com.tw/prod/DPAI1H-A900I7ZB7",
+        "https://www.3uo.tw/ecommerce/NH-80RZ-W/"
+      ]
     },
     {
       "id": "dryer-panasonic-nh-70g-l",
@@ -11968,6 +11972,32 @@
         "https://www.panashop.com.tw/prod/RUA-UD1650WF",
         "https://www.shihjie.com/m/product-info.php?id=11020",
         "https://www.mobile01.com/topicdetail.php?f=168&t=7275866"
+      ]
+    },
+    {
+      "id": "refrigerator-panasonic-nr-e473br-c1",
+      "category": "refrigerator",
+      "brand": "Panasonic",
+      "model": "NR-E473BR-C1",
+      "name": "日本製 468L 日系上質五門變頻冰箱（淺灰米，右開）",
+      "dimension": "尺寸：寬 60 x 深 69.9 x 高 185 cm",
+      "sourceUrl": "https://www.panasonic.com/tw/consumer/refrigerator/five-door/nr-e473br.html",
+      "sourceTitle": "Panasonic 台灣｜日系上質系列無邊框霧面鋼板 5 門電冰箱 NR-E473BR（淺灰米 C1）",
+      "checkedAt": "2026-12-29",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "evidenceSnippet": "NR-E473BR 淺灰米 C1 官網機身高 1850、寬 600、深 699 mm，經濟部節能標章 NR-E473BR-C1 尺寸亦相符。",
+      "weight": "重量：90 kg",
+      "weightSourceUrl": "https://www.panasonic.com/tw/consumer/refrigerator/five-door/nr-e473br.html",
+      "weightSourceTitle": "Panasonic 台灣｜日系上質系列無邊框霧面鋼板 5 門電冰箱 NR-E473BR（淺灰米 C1）",
+      "weightEvidenceSnippet": "Panasonic 台灣 NR-E473BR 淺灰米 C1 的尺寸和重量區列機身 90 kg。",
+      "weightCheckedAt": "2026-12-29",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true,
+      "corroboratingSources": [
+        "https://ea03.moeaea.gov.tw/e0410/01/purchasing/product/fprint.aspx?itemp0=76907",
+        "https://www.3uo.tw/ecommerce/NR-E473BR/",
+        "https://www.fuchia.tw/v2/shop/item/340/4/0/0/0/0/Panasonic-NR-E473BR-C1"
       ]
     }
   ]

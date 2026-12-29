@@ -3823,11 +3823,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 10616,
-    "converted": 10616,
+    "amount": 12490,
+    "converted": 12490,
     "basis": "retailer_current",
-    "confidence": "2026-12-17 核對 PChome 商品原頁、同型號商品編號與庫存",
-    "note": "台灣新品單機價，未扣貨物稅、點數或信用卡回饋。通路容量篩選欄位誤列 7 至 10 公升，機型標題與同型號規格均為每日 11 公升。"
+    "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
+    "note": "PChome RD-220HC 單件 NT$12,490。未扣個人券、點數或信用卡回饋。未扣貨物稅。賣場篩選欄誤列 7 至 10 公升，原廠規格與賣場主標均為每日 11 公升。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMBQ4KA900KEOFP/000001_1788402224.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KEOFP",

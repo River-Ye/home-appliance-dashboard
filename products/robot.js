@@ -622,23 +622,22 @@
     "name": "無限續航滾筒洗地機器人上下水款",
     "price": {
       "currency": "TWD",
-      "amount": 24700,
-      "converted": 24700,
-      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
-      "note": "2026-12-29 Yahoo 上下水款主頁仍標示新品預購、到貨後依訂單順序發貨，未列明確出貨日。保留先前參考價，請向賣場確認交期。",
-      "basis": "retailer_current",
-      "retained": true
+      "amount": 22999,
+      "converted": 22999,
+      "confidence": "2026-12-29 核對同型號主商品價格、供貨與配送條件",
+      "note": "三井 3C 商品 TX11PRO2，上下水款單機網路價，另選折價券與回饋金未扣。可宅配或門市取貨，實際日期請向賣場確認。",
+      "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMBL0LA900JRDAS/000001_1771917633.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/ECOVACS-%E7%A7%91%E6%B2%83%E6%96%AF-DEEBOT-X11-PRO%E7%84%A1%E9%99%90%E7%BA%8C%E8%88%AA%E6%BB%BE%E7%AD%92%E6%B4%97%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-%E6%8E%83%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-11797803.html",
-    "buyLabel": "Yahoo 購物中心（預購）",
+    "image": "https://www.sanjing3c.com.tw/data/images/202608/TX11PRO2.jpg",
+    "buyUrl": "https://www.sanjing3c.com.tw/prod-TX11PRO2.html",
+    "buyLabel": "三井 3C 購物網（上下水款）",
     "specs": [
-      "滾筒洗地",
-      "自動上下水",
-      "氮化鎵瞬時閃充",
-      "全能基站"
+      "滾筒恆壓洗地",
+      "自動上下水基站，適用於有固定進水與排水位置的空間",
+      "氮化鎵瞬時快充",
+      "全能基站，施工與接管配件需另確認"
     ],
-    "description": "Ecovacs DEEBOT X11 PRO 上下水款 是旗艦級掃拖機器人，這筆以 2026-07-09 台灣通路可查售價與規格整理。",
+    "description": "Ecovacs DEEBOT X11 PRO 上下水款搭配自動上下水基站、滾筒洗地和氮化鎵快充，適合有固定進排水位置的家庭。",
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -648,10 +647,10 @@
       "大型基站需要確認家中擺放空間"
     ],
     "bestFor": "想一次買到品牌最高階掃拖體驗、家中面積較大或有毛髮與拖地需求的人。",
-    "recommendation": "先確認基站的進排水位置和施工費。Yahoo 有一位買家說使用十幾天後故障，未描述故障部位。購買前可先問清楚主機與上下水組件如何送修。",
+    "recommendation": "有固定進排水位置，可利用自動換水減少照料。先把接管和施工費列入總預算。Yahoo 同款有一位買家提到使用十幾天後故障，未指明部位，購前可先問清楚主機和基站的送修流程。",
     "score": 95,
     "voltage": "110V 台灣通路",
-    "warranty": "依 Yahoo購物中心與台灣供應商頁面標示。",
+    "warranty": "三井 3C 商品頁標示保固 1 年，主機與上下水組件的適用範圍請分別確認。",
     "tags": [
       "旗艦",
       "上下水",
@@ -703,11 +702,9 @@
         }
       ]
     },
-    "retailerRating": {
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/ECOVACS-%E7%A7%91%E6%B2%83%E6%96%AF-DEEBOT-X11-PRO%E7%84%A1%E9%99%90%E7%BA%8C%E8%88%AA%E6%BB%BE%E7%AD%92%E6%B4%97%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-%E6%8E%83%E5%9C%B0%E6%A9%9F%E5%99%A8%E4%BA%BA-11797803.html",
-      "value": 3.3,
-      "count": 2,
-      "checkedAt": "2026-12-26"
+    "installation": {
+      "status": "not_stated",
+      "note": "此品號對應自動上下水基站，未逐件列出接管配件，也未明示包含到府安裝。進排水位置、管材與施工費須先確認。"
     }
   },
   {
@@ -721,11 +718,11 @@
     "name": "無限續航滾筒洗地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 15999,
-      "converted": 15999,
+      "amount": 17999,
+      "converted": 17999,
       "basis": "retailer_current",
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同DEEBOT X11 PRO公開價NT$15,999，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
+      "note": "PChome DEEBOT X11 PRO 單件 NT$17,999。未扣個人券、點數或信用卡回饋。採標準款報價，上下水版另列。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J5HJ0/000001_1766715791.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JU2MC",
@@ -746,7 +743,7 @@
       "大型基站需要確認家中擺放空間"
     ],
     "bestFor": "想一次買到品牌最高階掃拖體驗、家中面積較大或有毛髮與拖地需求的人。",
-    "recommendation": "同類推薦：列入 Ecovacs 旗艦代表機種，適合和同品牌下一階機型一起比較。",
+    "recommendation": "常清理硬地板、想減少手洗拖布的家庭，可比較這款的滾筒清洗與快充。先確認基站空間、耗材成本、買家對維護的評價及台灣送修方式，再和上下水款的安裝總價比較。",
     "score": 94,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -5895,7 +5892,7 @@
     "每次使用後仍要清理污水箱，另需定期維護滾筒和濾網"
   ],
   "bestFor": "家裡以磁磚等硬地板為主，想用活水滾筒清理常見污漬的家庭。",
-  "recommendation": "先確認床底、基座開蓋與清理水箱的空間。原廠標示的 100°C 是基座清洗滾筒的溫度，地板清潔時不會直接使用沸水。",
+  "recommendation": "先確認床底、基座開蓋與清理水箱的空間。原廠標示的 100°C 是基座清洗滾筒的溫度，地板清潔時不會直接使用沸水。購前也請比較滾筒耗材、清潔維護評價與延長保固條件。",
   "tags": [
     "活水滾筒",
     "清污分流",
@@ -5915,13 +5912,12 @@
     "amount": 16911,
     "converted": 16911,
     "basis": "retailer_current",
-    "confidence": "2026-12-26 核對原刊登供貨條件，金額保留為先前參考價",
-    "note": "追覓台灣商品頁轉至首頁。其他賣場對一般版和 Pro 版標示不一致，NT$16,911 為先前水箱版參考價，請先確認版本與供貨。",
-    "retained": true
+    "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
+    "note": "追覓台灣官方商城一般水箱版單台 NT$16,911。預購說明屬另售的加購品。交期和延長保固資格請向原廠確認。"
   },
   "image": "https://img.shoplineapp.com/media/image_clips/698c46d88656d6860c7221d1/original.jpg?1770800855=&owner_id=61dbf2e6069266001658ea21",
   "buyUrl": "https://www.dreametech.com.tw/products/aqua-10-roller",
-  "buyLabel": "追覓台灣官方商城（供貨待確認）",
+  "buyLabel": "追覓台灣官方商城（水箱版）",
   "historicalLow": {
     "status": "not_found",
     "amount": null,

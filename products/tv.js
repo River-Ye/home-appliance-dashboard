@@ -2003,10 +2003,10 @@
     "name": "65型 4K QLED 120Hz Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 14391,
-      "converted": 14391,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome CQ-65QX250 單件 NT$14,391。所列金額已按 9 折計算，活動至 2026/12/29 08:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
+      "amount": 15990,
+      "converted": 15990,
+      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
+      "note": "PChome CQ-65QX250 單件 NT$15,990。未扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
@@ -2023,7 +2023,7 @@
     ],
     "description": "CHiQ CQ-65QX250 是 65 吋 4K QLED Google TV。通路標示的 120 Hz 使用 DLG 技術，原生面板更新率及各解析度下的輸入限制請另確認。",
     "pros": [
-      "120Hz 規格價格漂亮",
+      "支援 120 Hz DLG 動態顯示",
       "適合預算型客廳"
     ],
     "cons": [
@@ -2031,7 +2031,7 @@
       "HDR 表現不如高階款"
     ],
     "bestFor": "以 65 吋客廳主力電視為主，想看 QLED、Google TV 與品牌售後的人。",
-    "recommendation": "補充推薦：65型 4K QLED 120Hz Google TV 的優勢在120Hz 規格價格漂亮，但仍建議把品牌售後與調校需斟酌納入取捨。",
+    "recommendation": "適合重視大畫面與手機投影的客廳。若要接遊戲主機，購前請另核對 4K 輸入時支援的更新率。",
     "score": 84,
     "voltage": "110V 台灣通路",
     "warranty": "依台灣通路/品牌保固",
@@ -3386,13 +3386,13 @@
       "currency": "TWD",
       "amount": 265050,
       "converted": 265050,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-29 核對 83 吋原廠壁掛架及壁掛安裝版公開價與供貨",
       "basis": "retailer_current",
-      "note": "全聯全電商商品編號 00475238，採 83 吋單機特價，未扣優惠券或支付回饋。"
+      "note": "myfone 商品 P0000203766879，含原廠壁掛架、壁掛安裝及舊機回收。採單件網路價，另列結帳 97 折至 12 月 31 日前，未明列折後金額及確切截止時間，未先扣除。"
     },
-    "image": "https://b2eimg.pxec.com.tw/00475238/d2eafa4e251644ef8089a6092793b798.jpg",
-    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/744284",
-    "buyLabel": "全聯全電商",
+    "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_1088/037/667/ECP0108803766781_1_21077977.jpg",
+    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203766879",
+    "buyLabel": "myfone 網路門市（含壁掛安裝）",
     "specs": [
       "尺寸：不含底座 寬 184.4 x 深 0.995 x 高 106.1 cm；真無線影音盒 寬 24.5 x 深 24.5 x 高 6.98 cm",
       "重量：不含底座 22.5 kg",
@@ -3416,7 +3416,7 @@
     "recommendation": "大型 Wallpaper TV 補充推薦：規格與安裝型態在現有清單中具明顯差異；若不需要極薄貼牆與真無線影音盒，G6／C6 更容易控制預算。",
     "score": 93,
     "voltage": "110V / 60Hz 台灣公司貨",
-    "warranty": "LG 台灣電視 2 年保固；符合登錄資格可享 OLED 面板 5 年保固",
+    "warranty": "myfone 標示保固依原廠公告。LG 台灣電視全機 2 年，OLED 面板 5 年保障須確認適用資格及人工費範圍。",
     "tags": [
       "83吋",
       "OLED",
@@ -3476,6 +3476,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含標準壁掛安裝。通常 3 至 7 個工作天聯絡另約配送。偏遠地區及外島不送，無電梯二樓起搬運加價。特殊牆材、配線及追加施工請先詢價。"
     }
   },
   {

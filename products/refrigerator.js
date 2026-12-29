@@ -5652,6 +5652,107 @@
       }
     ]
   }
+},
+{
+  "id": "refrigerator-panasonic-nr-e473br-c1",
+  "category": "refrigerator",
+  "brand": "Panasonic",
+  "model": "NR-E473BR-C1",
+  "name": "日本製 468L 日系上質五門變頻冰箱（淺灰米，右開）",
+  "channel": "tw",
+  "topPick": false,
+  "budget": "premium",
+  "rank": 56,
+  "installation": {
+    "status": "not_stated",
+    "note": "玉明安排店家或原廠配送安裝，未明示基本安裝全含。跨區、無電梯樓層和拆門可能加價。同址同時回收同項同量舊機，特殊吊運另洽。"
+  },
+  "buyLabel": "玉明電器屋（下單前確認貨源與價格）",
+  "voltage": "110V／60Hz（玉明電器屋同型號規格）",
+  "warranty": "玉明列原廠公司貨，全機 1 年、機板與冷媒 3 年、壓縮機 5 年，範圍以台灣保證書為準。",
+  "image": "https://www.3uo.tw/wp-content/uploads/NR-E473BR.jpg",
+  "buyUrl": "https://www.3uo.tw/ecommerce/NR-E473BR/",
+  "price": {
+    "currency": "TWD",
+    "amount": 42800,
+    "converted": 42800,
+    "basis": "retailer_current",
+    "confidence": "2026-12-29 玉明電器屋同型號主商品與單件公開報價相符",
+    "note": "淺灰米 C1 公開單件價 NT$42,800。賣場要求下單前先確認貨源、價格與交期，未扣會員折扣、補助或登錄回饋。"
+  },
+  "specs": [
+    "容量：468L，日本製右開五門。冷藏 238L、蔬果 95L、冷凍 93L、急速冷凍 25L、製冰 17L。",
+    "尺寸：寬 60 x 深 69.9 x 高 185 cm",
+    "重量：90 kg",
+    "面板：淺灰米無邊框霧面鋼板，蔬果室位於中段。",
+    "保鮮：雙循環獨立冷卻、2°C 冰潤保濕、自動製冰。",
+    "節能：上置式變頻壓縮機、AI ECONAVI，能源效率第 1 級，年耗電量 264 度。",
+    "電壓／頻率：110V／60Hz。",
+    "安裝：配送前確認門寬、電梯、散熱及右開空間，先預約同址舊機回收。"
+  ],
+  "description": "寬 60 cm 的五門機將 95L 蔬果室放在中段，常拿蔬果時少彎腰。急速冷凍和製冰各有獨立空間。",
+  "pros": [
+    "機身寬 60 cm，在窄廚房也有 468L 容量。",
+    "冷凍與急速冷凍分區，備餐和長期冷凍可分開。",
+    "雙循環冷卻搭配第 1 級能效。"
+  ],
+  "cons": [
+    "機身深 69.9 cm、高 185 cm，需另留散熱與拉出抽屜的空間。",
+    "右開門需確認牆邊淨距。90 kg 機身搬運上樓、拆門及跨區配送可能加收費用。",
+    "通路要求下單前核對庫存和報價，未保證確切到貨日。"
+  ],
+  "bestFor": "冰箱位置偏窄，常料理生鮮食材，想把蔬果、冷凍品及冰塊分區存放的家庭。",
+  "recommendation": "先量搬運路徑最窄的門寬和樓梯轉角，再確認右開門能讓抽屜完全拉出。大量採買冷凍品時，另比較 93L 主冷凍室能否放下大包裝，並向通路確認安裝費及舊機回收時間。",
+  "score": 86,
+  "tags": [
+    "468L",
+    "日本製",
+    "五門",
+    "右開",
+    "60cm寬",
+    "自動製冰",
+    "台灣保固"
+  ],
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-29",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"NR-E473BR-C1\" Panasonic (開箱 OR 心得 OR 問題 OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E473BR-C1%22%20Panasonic%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"NR-E473BR-C1\" Panasonic (災情 OR 問題 OR 故障 OR 心得)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E473BR-C1%22%20Panasonic%20(%E7%81%BD%E6%83%85%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"NR-E473BR-C1\" 冰箱 評價 故障 維修",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E473BR-C1%22%20%E5%86%B0%E7%AE%B1%20%E8%A9%95%E5%83%B9%20%E6%95%85%E9%9A%9C%20%E7%B6%AD%E4%BF%AE"
+      }
+    ]
+  },
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-29",
+    "note": "NR-E473BR-C1 可查的兩日價格都高於目前通路報價，另見的低價為福利機或需登錄補助。未用現價推估史低。"
+  }
 }
 ]);
 })();

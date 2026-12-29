@@ -553,19 +553,19 @@
       "currency": "TWD",
       "amount": 28888,
       "converted": 28888,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
+      "note": "PChome EFF3360VWB 單件 NT$28,888。未扣個人券、點數或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h 購物",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR35-A900JVAOT",
     "specs": [
       "洗碗機：Electrolux 伊萊克斯 60cm 13人份 300系列自動開門獨立式洗碗機(EFF3360VWB)",
       "尺寸：寬 59.8 x 深 59.8 x 高 85 cm",
-      "容量/安裝型式依商品頁標示",
-      "PChome 24h 可信通路低價",
+      "容量：13 人份，60 公分獨立式",
+      "電源：110V，額定功率 1000W",
+      "自動開門乾燥，須預留開門空間並確認進排水位置",
       "排除福利品與配件"
     ],
     "description": "涵蓋免安裝小型、桌上型、獨立式、嵌入式與抽屜式洗碗機，依家庭人口、廚房空間、電壓與售後服務排序。",
@@ -580,8 +580,8 @@
       "容量標示需對照實際餐具習慣"
     ],
     "bestFor": "想依家庭人數、廚房形式與安裝條件挑選洗碗機的人。",
-    "recommendation": "洗碗機第 6 推薦：Electrolux EFF3360VWB 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
-    "voltage": "多數為 110V 或依機型不同；需確認插座、專用迴路、進排水與櫃體尺寸",
+    "recommendation": "適合能放下 60 公分獨立機的廚房。自動開門前方要留空，安裝前請確認進排水位置及水電施工費。",
+    "voltage": "110V，1000W。安裝前先確認插座、迴路及進排水。",
     "warranty": "依 PChome 24h 與品牌/供應商頁面標示；安裝費依通路方案",
     "score": 89,
     "budget": "mid",
@@ -644,6 +644,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "主商品區未明列基本安裝是否含價。給排水延伸、改櫃與電路施工另詢。"
     }
   },
   {
@@ -3418,10 +3422,9 @@
       "currency": "TWD",
       "amount": 39888,
       "converted": 39888,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
+      "note": "PChome EFF5581SXA 單件 NT$39,888。未扣個人券、點數或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "installation": {
       "status": "included_basic",
@@ -3429,7 +3432,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMBH1QA900I2KMQ/000001_1789972047.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH1Q-A900I2KMQ",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "類型：60公分獨立式，15人份",
       "SpaceFlex中式碗籃；第三層餐具抽屜與可調整碗籃",
@@ -3519,10 +3522,9 @@
       "currency": "TWD",
       "amount": 49888,
       "converted": 49888,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 賣場標示預購，預計出貨日 2026/12/29 至 2026/12/31。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
+      "note": "PChome EFF7591SXA 單件 NT$49,888。未扣個人券、點數或信用卡回饋。",
+      "basis": "retailer_current"
     },
     "installation": {
       "status": "included_basic",
@@ -3530,7 +3532,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DMBH1QA900I20R4/000001_1789971238.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBH1Q-A900I20R4",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h 購物",
     "specs": [
       "類型：60公分獨立式，15人份",
       "SpaceFlex中式碗籃；第三層餐具抽屜與可調整碗籃",

@@ -1057,35 +1057,37 @@
       "currency": "TWD",
       "amount": 6990,
       "converted": 6990,
-      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
+      "confidence": "2026-12-29 核對同型號主商品價格、供貨與配送條件",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome DL-F610RTWS 主商品兩次僅顯示「有貨通知我」，與庫存資料不一致。保留先前參考價，請向賣場確認實際供貨及安裝交期。",
-      "retained": true
+      "note": "萬家福商城 A142023832501，白色 F610RTWS-TW 含基本安裝。限信用卡付款，未扣點數回饋。台灣本島廠商宅配，下單後 3 至 5 個工作天聯絡，送裝日期另約。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAL8LA900GH6F4/000001_1724400418.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900GH6F4",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://online.uni-prosperity.com.tw/on/demandware.static/-/Sites-uniprosperity-tw-m-inner/default/dw6a6f3b11/images/scm/large/53563181/22454640412_69072040473684_1.jpg",
+    "buyUrl": "https://online.uni-prosperity.com.tw/zh/panasonic/A142023832501.html",
+    "buyLabel": "萬家福線上購物（含原廠基本安裝）",
     "specs": [
-      "儲熱式",
-      "溫水洗淨",
-      "含基本安裝",
-      "入門價位",
+      "儲熱式溫水洗淨，白色",
+      "不鏽鋼噴嘴、噴嘴自淨、漏電保護檢測",
+      "安裝孔距：14 至 21.5 cm，固定孔中心線至馬桶前緣 43.3 至 49.5 cm",
+      "固定孔中心線至後方水箱至少 2.5 cm，特殊形狀馬桶需另確認",
+      "含原廠基本安裝",
       "尺寸：寬 47.4 x 深 51.5 x 高 15.9 cm"
     ],
-    "description": "Panasonic DL-F610RTWS 是免治馬桶類的補充比較型號，依 2026-07-11 通路頁面整理售價、圖片與核心規格。",
+    "description": "Panasonic DL-F610RTWS 採儲熱式溫水洗淨，配備不鏽鋼噴嘴與可拆式便座。先確認固定孔距、水箱間隙與插座位置，再安排安裝。",
     "pros": [
-      "舒適度升級明顯",
-      "高階款除菌、除臭與遙控功能完整"
+      "便座可拆卸，方便清理底部",
+      "不鏽鋼噴嘴可自動清洗",
+      "報價含基本安裝與一年原廠保固"
     ],
     "cons": [
-      "需確認馬桶尺寸與插座位置",
-      "安裝費與基本安裝範圍需看通路"
+      "儲熱式水箱容量有限，連續使用需留意回溫時間",
+      "增設插座與額外管線須另行安排",
+      "原廠須先聯絡確認適用尺寸與送裝日期"
     ],
-    "bestFor": "浴廁已有安全插座，想升級溫水洗淨、除臭或暖風烘乾的人。",
-    "recommendation": "同類推薦：補入 TOTO、Panasonic、KOHLER 不同功能帶，方便看安裝與保固。",
+    "bestFor": "浴廁已有合適電源與供水，想加裝儲熱式溫水洗淨便座的家庭。",
+    "recommendation": "若重視基本洗淨和清潔便利，可先依原廠安裝圖量孔距及馬桶長度。等安裝人員確認適用後再拆封，特殊管線先問報價。",
     "score": 81,
-    "voltage": "110V 台灣通路，浴廁需有安全插座",
-    "warranty": "依 PChome/供應商頁面",
+    "voltage": "110V／60Hz，額定 343W。先確認浴廁安全插座位置與供水條件。",
+    "warranty": "萬家福商城標示原廠保固 1 年，送裝由各區原廠服務站安排。",
     "tags": [
       "Panasonic",
       "低價",
@@ -1143,11 +1145,9 @@
         }
       ]
     },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAL8L-A900GH6F4",
-      "value": 4.7,
-      "count": 93,
-      "checkedAt": "2026-12-27"
+    "installation": {
+      "status": "included_basic",
+      "note": "原廠服務站使用盒內配件定位安裝。增設管線、插座與偏遠地區費用另計，無搬運上樓服務。"
     }
   },
   {

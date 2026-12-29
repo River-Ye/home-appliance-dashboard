@@ -3794,7 +3794,7 @@
     "rank": 16,
     "budget": "mid",
     "channel": "tw",
-    "image": "https://cs-a.ecimg.tw/items/DMAANJA900HZBZV/000001_1729154632.jpg",
+    "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjIzNjY0L3Byb2R1Y3RzLzY1MTY1MzY2LzE3Njk2NjQwMTFfZTRiOTJkODIxZDBkMzg3NzNiNzgucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=46e7fd9692e58844",
     "id": "soundbar-bose-smart-soundbar",
     "topPick": false,
     "brand": "Bose",
@@ -3805,12 +3805,11 @@
       "amount": 19900,
       "converted": 19900,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
-      "retained": true
+      "confidence": "2026-12-29 核對 EEVO+ 主商品、庫存及保固說明",
+      "note": "EEVO+ 產品 65165366，黑色 Smart Soundbar 單機公開價，不含另購低音或後環繞。頁面未指定到貨日，實際交期請向賣場確認。"
     },
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAANJ-A900HZBZV",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyUrl": "https://www.eevo.com.tw/products/bose-smart-soundbar",
+    "buyLabel": "EEVO+ 電創計畫",
     "specs": [
       "類型：單件式智慧聲霸；2024無編號Smart Soundbar，非Smart Soundbar 600或Smart Ultra Soundbar",
       "音效：Dolby Atmos、Bose TrueSpace；五個發音單體含兩個向上發聲，支援A.I. Dialogue Mode",
@@ -3821,7 +3820,7 @@
       "重量：主機 3.13 kg",
       "隨附：遙控器含電池、HDMI線、光纖線、電源線與快速指南；台灣原廠保固1年"
     ],
-    "description": "2024推出的無編號Smart Soundbar以AI對話模式與個人環繞功能更新Smart Soundbar600，適合較小空間。台灣PChome原頁明確是Smart Soundbar；已修正原資料混合600與Ultra的名稱，並獨立重查上市、尺寸、史低與負評。",
+    "description": "2024 年推出的無編號 Smart Soundbar 支援 AI 對話模式和個人環繞，適合較小空間。這筆報價是聲霸單機，與 Smart Soundbar 600、Smart Ultra Soundbar 分開比較。",
     "pros": [
       "機身約69.4cm寬，五單體含上射，支援Dolby Atmos與TrueSpace",
       "HDMI eARC、光纖與多種無線串流，台灣公司貨一年保固",
@@ -3836,7 +3835,7 @@
     "recommendation": "小空間智慧聲霸參考：先確認電視輸出、擺位及低音擴充預算；這是2024 Smart Soundbar，不把600、Ultra或Lifestyle Ultra的功能與災情證據混用。",
     "score": 78,
     "voltage": "AC 100–240V／50/60Hz；額定輸入100W（官方Smart Soundbar手冊第6頁）",
-    "warranty": "台灣公司貨原廠保固1年；PChome原頁明示",
+    "warranty": "EEVO+ 商品頁載明憑發票或購買憑證享一年原廠保固。",
     "tags": [
       "Bose",
       "Dolby Atmos",
@@ -3885,7 +3884,7 @@
     },
     "installation": {
       "status": "not_stated",
-      "note": "PChome單機購買頁未明示含基本安裝；壁掛架、佈線與施工費用需另行確認。機身尺寸與重量由官方英吋／磅換算為約值。"
+      "note": "EEVO+ 單機頁未明示含基本安裝。壁掛架、佈線與施工費需另確認。機身尺寸與重量由官方英吋／磅換算為約值。"
     }
   },
   {

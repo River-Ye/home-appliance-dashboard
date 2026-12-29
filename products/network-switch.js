@@ -1498,9 +1498,10 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "原賣場供貨或版本待確認",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同ES208G公開價NT$2,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "2026-12-29 PChome 此品號庫存為零。 保留先前參考價，購前請向通路確認售價與交期。",
+      "retained": true
     },
     "installation": {
       "status": "excluded",
@@ -1508,7 +1509,7 @@
     },
     "image": "https://cs-a.ecimg.tw/items/DRAN3CA900JMZD8/000001_1776047057.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN3C-A900JMZD8",
-    "buyLabel": "PChome 24h",
+    "buyLabel": "PChome 24h（當日價格／供貨待確認）",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "1g",
@@ -1601,7 +1602,7 @@
     },
     "score": 84,
     "voltage": "台灣 110V／60Hz 通路新品；官方最大功耗以 110V／60Hz 測得，電源供應器輸出 5V DC／0.6A",
-    "warranty": "台灣通路現售；原廠 5 年保固；保固範圍與送修方式依 TP-Link 台灣公告及購買憑證。",
+    "warranty": "台灣原廠 5 年保固，保固範圍與送修方式依 TP-Link 台灣公告及購買憑證。",
     "tags": [
       "1G 8 埠",
       "Easy Managed",

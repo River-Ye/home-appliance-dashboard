@@ -2563,9 +2563,9 @@
       "集塵桶 0.5L；尺寸：29.3 x 25 x 116.2 cm；淨重 3.0kg",
       "BSMI R38795；附二合一縫隙刷、壁掛架與轉接器"
     ],
-    "description": "以四千元內價格提供彎折握桿、綠光顯塵、防纏主刷與可拆電池，補足目錄缺少的 Roborock 入門乾式無線吸塵器。",
+    "description": "入門乾式無線吸塵器，採彎折握桿、綠光顯塵與防纏主刷，電池可拆換。",
     "pros": [
-      "四千元內即有 115AW、彎折握桿與綠光顯塵，規格相對完整",
+      "115 AW 吸力，搭配彎折握桿與綠光顯塵",
       "台灣官網可購原廠替換電池與濾網，並有手持品項售後維修中心"
     ],
     "cons": [
@@ -2586,17 +2586,17 @@
     ],
     "releaseDate": "2025-09-04",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3598,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-05",
-      "note": "已查 Roborock 台灣官網、momo、BigGo、FindPrice、飛比、LBJ 與 Coupang exact-model H10A3A；只取得 NT$3,899 至 NT$4,688 的現價／比價快照，沒有可重現的可信新品歷史曲線與明確最低點日期。Coupang 原頁本輪回應 403，現價不得推定為史低。"
+      "converted": 3598,
+      "sourceUrl": "https://price.shhwa.cc/product/momo/14440294",
+      "sourceTitle": "Lowcast｜momo 14440294 Roborock H60 H10A3A 掃震地刷無線吸塵器",
+      "evidenceSnippet": "Lowcast 記錄 momo 品號 14440294（Roborock H60 H10A3A 掃震地刷無線吸塵器）在 2026-11-11 的公開低點為 NT$3,598，與該商品累計最低價相同。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-29",
+      "note": "核對 momo 主商品規格的 H10A3A、115 AW 及 0.5 L 集塵桶，排除 H60 Hub Pro、集塵袋與折價券。價格紀錄未載明當天剩餘庫存。"
     },
     "issueResearch": {
       "status": "no_common_issue",
