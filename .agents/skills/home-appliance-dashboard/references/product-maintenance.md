@@ -4,7 +4,7 @@ Use this reference for recurring catalog work: new products, price/link/image up
 
 ## Baseline
 
-- Write a distinct Traditional Chinese `description` for each SKU. Lead with a practical use case and verified features, including variant limits. Cite the corresponding manufacturer or retailer page in `descriptionSources` as an array of HTTPS links. Keep these fields when refreshing offers. Recheck sources when the model or variant changes. Run `npm run check:data` and follow the appliance-semantic-index skill to refresh search.
+- For every new or replacement SKU, search by brand and full model, open the original page and check the exact variant. Write a distinct Traditional Chinese `description` with practical uses and verified limits. Keep HTTPS source pages in `descriptionSources` and same-day evidence in `categoryScan[].reviewEvidence` as specified in the [introduction checklist](../../appliance-semantic-index/SKILL.md#新增與替換商品). Keep unverifiable candidates pending. Preserve these fields on offer updates, recheck revised claims and sources, and run `npm run check:data`.
 
 - Read `AGENTS.md`, `README.md`, `assets/js/config.js`, `tools/dashboard-contract.js`, and `tools/read-dashboard-products.js`.
 - Treat `assets/js/config.js` `meta` and `tools/dashboard-contract.js` as the code-side source for product/category counts and dates.

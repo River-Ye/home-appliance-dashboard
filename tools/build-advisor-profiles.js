@@ -3,6 +3,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { readDashboardProducts } = require("./read-dashboard-products");
+const { requireIntroductions } = require("./product-introductions");
 const { products, meta, categories } = readDashboardProducts();
 const report = require("../catalog_maintenance_latest.json");
 globalThis.applianceDashboard = { categories };
@@ -18,9 +19,13 @@ const exceptions = report.sourceAudit.exceptions.map(item => item.id);
 if ([...available, ...exceptions].some(id => !ids.has(id)) || exceptions.some(id => available.has(id))) {
   throw new Error("Catalog has inconsistent availability evidence");
 }
+requireIntroductions(products, report);
 const profiles = products.map(product => {
   const { text, tags } = normalize(product);
   if (!text || !Array.isArray(tags)) throw new Error("Invalid advisor profile " + product.id);
+  if (!text.slice(0, 128).includes(product.description.trim().replace(/\s+/g, " "))) {
+    throw new Error(product.id + " introduction missing or truncated in BGE input");
+  }
   return { id: product.id, text, tags };
 });
 function generate(file, body) {

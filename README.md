@@ -22,7 +22,8 @@
 ### 更新與測試
 
 - 每日商品維護定稿後依[家電語意索引維護技能](.agents/skills/appliance-semantic-index/SKILL.md)，執行 `npm run sync:maintenance-metadata`、`npm run generate:categories`。後者自動執行 `npm run generate:advisor`，更新供貨、同組價格排名、語意摘要及向量。保留前版索引，當編碼器相同時只對未命中舊索引的輸入重新推論。首輪輸出列出總數、沿用、編碼及移除筆數。需推論時使用專案既有 Playwright Chromium，不需模型 API。
-- `npm run check:advisor:incremental` 使用獨立測試目錄，記錄實際送進本機 BGE 模型的文字，驗證調價、換序、增刪、改寫及模型更新。已納入 PR、每日維護和 Pages 使用的 `check:logic` 檢查流程。
+- 每日維護由排程代理逐款開啟新增與替換機型的原廠或可信通路頁，撰寫繁中 `description`，引用 `descriptionSources` 並保留當日同款查核紀錄。查無可信來源時保留待查。定稿及產生顧問資料時會檢查介紹、引用與查核紀錄。`npm run check:data` 再比對 Git 基準，檢查新增 ID 有無遺漏。
+- `npm run check:advisor:incremental` 在獨立目錄驗證送進本機 BGE 的文字。新增或改寫介紹只編碼未命中的輸入，單改來源網址、調價及換序沿用向量。缺少介紹或來源等錯誤會在更新顧問檔案前停止。PR、每日維護和 Pages 的 `check:logic` 都會執行此測試。CI 只驗證資料與流程，實際查閱原頁由排程代理負責。
 - `npm run check:advisor` 檢查目錄與索引版本、依賴檔案雜湊、繁中條件、推薦、裝置端模型及失效處理。已納入 `npm run check:logic`。執行 `npm run check:ui` 可一併檢查一般模式和模型模式的實際操作。
 
 ## 內容

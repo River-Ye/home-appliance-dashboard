@@ -74,7 +74,8 @@ const {
   buildJapaneseBrandReview,
   hasTaiwanCompatiblePower,
 } = require("./japanese-brand-audit");
-const { carriedCategoryReviewMatchesCatalog } = require("./run-daily-catalog-maintenance");
+const { carriedCategoryReviewMatchesCatalog, loadCatalogFromGit } = require("./run-daily-catalog-maintenance");
+const { introductionFailures, isSearchDiscoveryUrl } = require("./product-introductions");
 const { validateExplicitReview } = require("./mark-product-issue-review");
 const {
   canonicalWebsite,
@@ -247,32 +248,6 @@ function isOfficialNetworkSwitchSpecSource(product) {
     const domains = NETWORK_SWITCH_OFFICIAL_DOMAINS.get(product.brand) || [];
     return parsed.protocol === "https:"
       && domains.some((domain) => parsed.hostname === domain || parsed.hostname.endsWith(`.${domain}`));
-  } catch (_error) {
-    return false;
-  }
-}
-
-function isSearchDiscoveryUrl(value) {
-  try {
-    const parsed = new URL(value);
-    const hostname = parsed.hostname.replace(/^www\./, "");
-    return /(^|\.)google\.[a-z.]+$/i.test(hostname)
-      || hostname === "bing.com"
-      || hostname.endsWith(".bing.com")
-      || hostname === "search.yahoo.com"
-      || hostname.endsWith(".search.yahoo.com")
-      || hostname === "duckduckgo.com"
-      || hostname.endsWith(".duckduckgo.com");
-  } catch (_error) {
-    return false;
-  }
-}
-
-function isDescriptionSource(value) {
-  if (typeof value !== "string" || !/^https:\/\//.test(value) || /[<>"\s]/.test(value)) return false;
-  try {
-    const url = new URL(value);
-    return !url.username && !url.password && !isSearchDiscoveryUrl(value);
   } catch (_error) {
     return false;
   }
@@ -2394,17 +2369,13 @@ function main() {
   const seenIds = new Set();
   const seenUrls = new Map();
   const seenCategoryBrandModels = new Map();
-  const introductions = new Set();
+  const report = JSON.parse(fs.readFileSync(path.join(root, "catalog_maintenance_latest.json"), "utf8"));
+  if (!/^[a-f0-9]{40}$/.test(report.baselineRef)) throw new Error("Expected an immutable catalog baseline SHA");
+  const baseline = loadCatalogFromGit(report.baselineRef, categories.map(category => category.id + ".js"));
+  failures.push(...introductionFailures(products, report, baseline));
 
   for (const product of products) {
     validateProduct(product, categoryIds, failures);
-
-    const description = typeof product.description === "string" ? product.description.trim() : "";
-    assert(description && !introductions.has(description), `${product.id} needs a distinct product description`, failures);
-    introductions.add(description);
-    const sources = product.descriptionSources;
-    assert(Array.isArray(sources) && sources.length && sources.every(isDescriptionSource),
-      `${product.id} must cite HTTPS product sources for its description`, failures);
 
     assert(!seenIds.has(product.id), `duplicate product id ${product.id}`, failures);
     seenIds.add(product.id);
@@ -2430,7 +2401,7 @@ function main() {
   const incremental = validateMaintenanceReport(root, categories, products, meta.dataDate, exchange, failures);
   validateResearchDocuments(products, {
     ...readEvidenceDocuments(root),
-    "catalog_maintenance_latest.json": JSON.parse(fs.readFileSync(path.join(root, "catalog_maintenance_latest.json"), "utf8")),
+    "catalog_maintenance_latest.json": report,
   }, failures, incremental, { root, skipCatalogCounts: false });
   validateCategoryContent(products, failures);
 

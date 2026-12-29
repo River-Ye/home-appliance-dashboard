@@ -15,6 +15,8 @@ For an explicit PR-only request, stop after pushing the feature branch, opening 
 
 ## Local shopping advisor
 
+- For every new or replacement SKU, open the exact model's source pages and record the dated evidence before finalization. Follow [the introduction checklist](../appliance-semantic-index/SKILL.md#新增與替換商品) for `description`, `descriptionSources` and `reviewEvidence`. Keep unverifiable candidates pending and report the gap.
+
 - For every finalized catalog run, additions-only batch or model update, follow [appliance-semantic-index](../appliance-semantic-index/SKILL.md). Preserve the previous index and report first-pass reuse, encoding and removal counts. Draft audits leave the published index intact.
 - Keep each reviewed product’s specs, use cases, pros, cons, tags and exact-model evidence current. The existing `npm run generate:categories` step also refreshes the advisor catalog and incremental offline embeddings. Run after maintenance metadata sync. Treat `assets/advisor/`, `assets/advisor-model/index.json` and `assets/advisor-model/vectors.bin` as generated files.
 - Run `npm run check:advisor` and the existing checks. Keep the semantic model opt-in, local, and independent of the ordinary dashboard. Never forward user needs to inference APIs or page URLs. Review provenance and licenses before updating model/runtime assets.

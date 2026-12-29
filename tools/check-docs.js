@@ -66,9 +66,15 @@ function main() {
   assertFileExists(skillPath);
   assert(agents.includes(skillPath) && repoSkill.includes("appliance-semantic-index"),
     "Catalog maintenance must reference the semantic index skill");
+  const indexSkill = read(skillPath);
+  for (const field of ["descriptionSources", "reviewEvidence", "descriptionReviews"]) {
+    assert(indexSkill.includes(field), "Daily product introduction instructions missing " + field);
+  }
   // Keep this check outside the advisor suite so removing that suite is visible in CI.
   for (const [script, command] of [
     ["check", "npm run check:logic"],
+    ["check", "npm run check:data"],
+    ["check:data", "node tools/verify-data.js"],
     ["check:logic", "npm run check:advisor"],
     ["check:advisor", "npm run check:advisor:incremental"],
     ["check:advisor:incremental", "node --test tools/test-advisor-incremental.js"],

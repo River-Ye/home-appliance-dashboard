@@ -17,6 +17,7 @@ const {
 } = require("./pchome-product-api");
 const { normalizeExchangeDate } = require("./update-maintenance-metadata");
 const { readDashboardProducts } = require("./read-dashboard-products");
+const { requireIntroductions } = require("./product-introductions");
 const { CHECKED_AT } = require("./verified-product-issues");
 const { readEvidenceDocuments, resolveIssueEvidenceDate } = require("./incremental-catalog-audit");
 const {
@@ -1386,6 +1387,7 @@ async function main() {
   }
 
   if (WRITE) {
+    requireIntroductions(catalog.products, compact, baselineById);
     writeChangedCategories(catalog.categories);
     updateConfig(exchange, catalog.products.length, catalog.categories.length, checkedAt);
     updateDashboardContract(
