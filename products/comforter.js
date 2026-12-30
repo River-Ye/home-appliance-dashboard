@@ -2571,9 +2571,10 @@
         "converted": 5787,
         "basis": "retailer_current",
         "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-13 PChome 同DEBCLL-A900JCC6A公開價NT$5,787，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+        "note": "PChome 雙人 0.8 公斤填充款已無庫存，僅開放到貨通知。保留先前 NT$5,787 參考價，請先確認尺寸、補貨日與售價。",
+        "retained": true
       },
-      "buyLabel": "PChome",
+      "buyLabel": "PChome（到貨通知）",
       "historicalLow": {
         "status": "found",
         "amount": 5787,
@@ -2861,6 +2862,44 @@
         "confidence": "medium",
         "checkedAt": "2026-12-17",
         "note": "採同一刊登可查的歷次新品單件價。未計入個人券、點數、信用卡回饋或贈品價值。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-ikea-smasporre-10458588");
+    Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 1299,
+        "currency": "TWD",
+        "converted": 1299,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/smasporre-art-10458588",
+        "sourceTitle": "IKEA 台灣｜SMÅSPORRE - 四季被, 150x200 公分（104.585.88）",
+        "evidenceSnippet": "IKEA 台灣 104.585.88 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,299，11-03 網路庫存 103 件。11-05 同貨號調至 NT$1,599。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 150 × 200 公分的整組四季被，含涼被與暖被。採台灣官網單件標價，未計運費、會員券或點數。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "comforter-ikea-smasporre-00458584");
+    Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 1699,
+        "currency": "TWD",
+        "converted": 1699,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/smasporre-art-00458584",
+        "sourceTitle": "IKEA 台灣｜SMÅSPORRE - 四季被, 200x200 公分（004.585.84）",
+        "evidenceSnippet": "IKEA 台灣 004.585.84 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,699，11-03 網路庫存 11 件。11-05 同貨號調至 NT$1,999。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 200 × 200 公分的整組四季被，含涼被與暖被。採台灣官網單件標價，未計運費、會員券或點數。"
       }
     });
   }

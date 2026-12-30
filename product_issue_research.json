@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-30T07:49:47.761+08:00",
-    "total": 1379,
+    "checkedAt": "2026-12-30T07:38:56.252Z",
+    "total": 1380,
     "commonIssueProducts": 56,
-    "noCommonIssueProducts": 1323,
+    "noCommonIssueProducts": 1324,
     "pendingManualReview": 0,
     "commonIssues": 57,
     "searchUnavailable": 604,
@@ -83,9 +83,10 @@
       "2026-12-28 新增 Panasonic F-P50LH 的逐型號研究。既有 1372 筆覆核及日期保留，405 筆逐人證據未變動。",
       "2026-12-29 逐款查核 WDEV250ATW、WWHD13801BW、WWHD13801BG 與 RUA-UD1650WF 的 Mobile01、PTT、Dcard 公開結果。林內新品報導與可讀回覆未提供可計入的使用者故障回報，三款惠而浦未找到同型號原文候選。未涵蓋非公開社團或未被搜尋引擎收錄的討論。",
       "2026-12-29 另查 Panasonic NR-E473BR-C1。Mobile01、PTT 和 Dcard 的公開搜尋結果未見同型號回報。查核範圍不含私人社團與未收錄內容。",
-      "2026-12-30 分別查閱 NR-E419XT-W1 與 90MP055G-BKTA30 在 Mobile01、PTT、Dcard 的公開搜尋。未找到同款使用者故障回報，私人社團和未收錄內容未涵蓋。"
+      "2026-12-30 分別查閱 NR-E419XT-W1 與 90MP055G-BKTA30 在 Mobile01、PTT、Dcard 的公開搜尋。未找到同款使用者故障回報，私人社團和未收錄內容未涵蓋。",
+      "2026-12-30 查核 ASUS XG27JCEG 在 Mobile01、PTT、Dcard 的公開文章。未見同款搜尋候選，未涵蓋私人論壇或未被搜尋引擎收錄的回報。"
     ],
-    "researchedThisRun": 2
+    "researchedThisRun": 1
   },
   "results": [
     {
@@ -276946,6 +276947,128 @@
           "candidateUrls": [],
           "candidates": [],
           "note": "Dcard 精確查詢沒有此料號鍵盤的回報。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [],
+      "reports": []
+    },
+    {
+      "id": "monitor-asus-rog-strix-xg27jceg",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "XG27JCEG",
+      "name": "ROG Strix 5K 27 吋雙模式電競螢幕（5K 80Hz／QHD 320Hz）",
+      "identity": {
+        "canonicalModel": "XG27JCEG",
+        "lookupLabel": "ASUS XG27JCEG",
+        "aliases": [
+          "ASUS XG27JCEG",
+          "ROG Strix 5K XG27JCEG"
+        ],
+        "evidenceUrl": "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-5k-xg27jceg/spec/"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "status": "completed",
+        "decision": "no_common_issue",
+        "reviewedAt": "2026-12-30",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"XG27JCEG\" ASUS (開箱 OR 心得 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22XG27JCEG%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"XG27JCEG\" ASUS (故障 OR 災情 OR 心得)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22XG27JCEG%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"XG27JCEG\" ASUS 螢幕 問題",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22XG27JCEG%22%20ASUS%20%E8%9E%A2%E5%B9%95%20%E5%95%8F%E9%A1%8C"
+          }
+        ],
+        "candidateDisposition": "以 XG27JCEG 完整型號分別查 Mobile01 開箱及問題、PTT 故障心得、Dcard 螢幕問題，三站皆無同型號搜尋候選。",
+        "representativeSources": [],
+        "candidateReviews": [],
+        "reviewerNote": "逐站檢視 ASUS XG27JCEG 的公開搜尋，未取得可歸屬於這台 5K 80Hz 機種的第一人稱問題。XG27JCG 是另一種更新率的機型，不共用其回報。搜尋不含私密或未收錄內容。",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate"
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-30",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"XG27JCEG\" ASUS (開箱 OR 心得 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22XG27JCEG%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"XG27JCEG\" ASUS (故障 OR 災情 OR 心得)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22XG27JCEG%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"XG27JCEG\" ASUS 螢幕 問題",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22XG27JCEG%22%20ASUS%20%E8%9E%A2%E5%B9%95%20%E5%95%8F%E9%A1%8C"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"XG27JCEG\" ASUS (開箱 OR 心得 OR 問題 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22XG27JCEG%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22XG27JCEG%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "inspectedAt": "2026-12-30T07:37:11.472Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "未取得 Mobile01 的 XG27JCEG 開箱或故障文章。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"XG27JCEG\" ASUS (故障 OR 災情 OR 心得)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22XG27JCEG%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22XG27JCEG%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)",
+          "inspectedAt": "2026-12-30T07:37:11.472Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "PTT 的問題與心得查詢未列出 XG27JCEG 回報。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"XG27JCEG\" ASUS 螢幕 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22XG27JCEG%22%20ASUS%20%E8%9E%A2%E5%B9%95%20%E5%95%8F%E9%A1%8C",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22XG27JCEG%22%20ASUS%20%E8%9E%A2%E5%B9%95%20%E5%95%8F%E9%A1%8C",
+          "inspectedAt": "2026-12-30T07:37:11.472Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "Dcard 螢幕問題未找到 XG27JCEG 的使用者文章。"
         }
       ],
       "evidence": [],

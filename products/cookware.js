@@ -1074,11 +1074,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEDG3BA900GQDVZ/000001_1776769920.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1099,
-      "converted": 1099,
+      "amount": 990,
+      "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
-      "note": "2026-12-30 Yahoo 購物中心 饗樂系列不沾鍋具4件組 單件 NT$1,099。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
+      "note": "Yahoo 購物中心 饗樂系列不沾鍋具4件組 單組 NT$990。已按單件 9 折計算，活動至 2026/12/30 18:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -1615,10 +1615,10 @@
     "name": "低身湯鍋 2.5L",
     "price": {
       "currency": "TWD",
-      "amount": 2288,
-      "converted": 2288,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同Belmonte 20cm公開價NT$2,288，未另扣個人券、點數與信用卡回饋。",
+      "amount": 2488,
+      "converted": 2488,
+      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
+      "note": "PChome Belmonte 20cm 單件 NT$2,488。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900J9BIR/000001_1758078020.jpg",
@@ -1631,7 +1631,9 @@
       "湯鍋"
     ],
     "description": "兩人晚餐煮壽喜燒，20 公分的低身湯鍋方便圍著夾肉片和豆腐。這款不鏽鋼鍋有 2.5 公升容量，也可拿來煮一鍋關東煮。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWMJ-A900J9BIR"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEAWMJ-A900J9BIR"
+    ],
     "pros": [
       "尺寸適合小家庭",
       "WMF 售後與質感穩"
@@ -1722,10 +1724,9 @@
       "currency": "TWD",
       "amount": 5999,
       "converted": 5999,
-      "confidence": "2026-12-26 未能驗證此型號與版本的當日售價",
-      "note": "保留先前參考價。未能驗證此型號與版本的當日售價，購買前請向通路確認。先前紀錄：2026-12-25 恆隆行 P3860 公開活動價 NT$5,999，WMF Fusiontec Mineral 12.5 cm、1.7 L 鉑金色單鍋贈刀叉。未折算贈品、點數或刷卡回饋，活動結束後價格及供貨請重查。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-30 核對恆隆行 P3860 的同款活動頁與下單選項",
+      "note": "恆隆行 P3860 鉑金色 WMF Fusiontec Mineral 12.5 cm、1.7 L 壺型鍋，單件活動價 NT$5,999。未折算隨附牛排刀叉，活動結束後請重新確認價格及供貨。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900JMZA5/000001_1768290148.jpg",
     "buyUrl": "https://inv.hengstyle.com/5f7969d8/P3860",
@@ -1737,7 +1738,9 @@
       "陶晶鍋"
     ],
     "description": "想在爐邊留個位置熱牛奶，這只壺型陶晶鍋直徑 12.5 公分，鍋身向上延伸，容量有 1.7 公升，煮一人份湯麵也合用。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/WMF%E5%BE%B7%E5%9C%8B%E8%A3%BDFusiontecMineral%E5%A3%BA%E5%9E%8B%E9%8D%8B12-5cm1-7L%E9%89%91%E9%87%91%E8%89%B2%E9%99%B6%E6%99%B6%E9%8D%8B-11964316.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/WMF%E5%BE%B7%E5%9C%8B%E8%A3%BDFusiontecMineral%E5%A3%BA%E5%9E%8B%E9%8D%8B12-5cm1-7L%E9%89%91%E9%87%91%E8%89%B2%E9%99%B6%E6%99%B6%E9%8D%8B-11964316.html"
+    ],
     "pros": [
       "材質耐用且好清潔",
       "適合單人小鍋"

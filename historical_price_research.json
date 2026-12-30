@@ -1,14 +1,14 @@
 {
   "summary": {
     "checkedAt": "2026-12-30T00:00:00.000+08:00",
-    "sourcePolicy": "2026-12-30 以 1377 筆基準清單全量查核公開價格基準（通路現價或明示官方建議售價）、購買連結與可信新品狀態，並複核最終 1379 筆商品圖片、全部 1008 筆 found 史低來源、原廠停產訊號與同批次匯率。官方建議售價不自動寫成通路現價或史低；PChome exact-model 現貨頁有正值 Price.Low 時採公開折扣價，否則採 Price.P；Qty 0、福利品、展示機與配件不寫回。其他頁面的結構化價格差異列入人工覆核候選，阻擋、暫時錯誤與單次頁面失效只列稽核，不臆測停產或史低失效。",
-    "total": 1379,
-    "researchedThisRun": 1379,
-    "found": 1008,
-    "missing": 371,
+    "sourcePolicy": "2026-12-30 以 1379 筆基準清單全量查核公開價格基準（通路現價或明示官方建議售價）、購買連結與可信新品狀態，並複核最終 1380 筆商品圖片、全部 1022 筆 found 史低來源、原廠停產訊號與同批次匯率。官方建議售價不自動寫成通路現價或史低；PChome exact-model 現貨頁有正值 Price.Low 時採公開折扣價，否則採 Price.P；Qty 0、福利品、展示機與配件不寫回。其他頁面的結構化價格差異列入人工覆核候選，阻擋、暫時錯誤與單次頁面失效只列稽核，不臆測停產或史低失效。",
+    "total": 1380,
+    "researchedThisRun": 1380,
+    "found": 1022,
+    "missing": 358,
     "byConfidence": {
-      "not_found": 371,
-      "medium": 766,
+      "not_found": 358,
+      "medium": 780,
       "high": 242
     },
     "exchange": {
@@ -21,19 +21,19 @@
       "HKD_TWD": 4.2166472838350755,
       "KRW_TWD": 0.024826389636489945
     },
-    "lastMaintenanceCheckAt": "2026-12-30T00:09:03.803Z",
-    "currentPriceChanged": 17,
-    "currentBuyLinkChanged": 6,
-    "currentPriceDrops": 10,
+    "lastMaintenanceCheckAt": "2026-12-30T07:47:04.531Z",
+    "currentPriceChanged": 12,
+    "currentBuyLinkChanged": 4,
+    "currentPriceDrops": 5,
     "currentPriceRises": 7,
     "currentPriceFallbacks": 0,
-    "historicalLowUpdated": 9,
+    "historicalLowUpdated": 13,
     "historicalLowInvalidated": 0,
     "catalogEntriesReplaced": 0,
     "catalogReplacementNotes": [],
-    "currentImageChanged": 6,
+    "currentImageChanged": 3,
     "discontinuedRemoved": 0,
-    "newProductsAdded": 2,
+    "newProductsAdded": 1,
     "discontinuedRemovalNotes": [],
     "catalogEntriesRemoved": 0,
     "catalogRemovalNotes": [],
@@ -438,7 +438,7 @@
       "brand": "Sony",
       "model": "Y-65XR80",
       "name": "BRAVIA 8 65 型 XR OLED 4K HDR Google TV 顯示器",
-      "currentPrice": 84510,
+      "currentPrice": 93900,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPAD06-A900HLBJO",
       "currentBuyLabel": "PChome",
@@ -950,7 +950,7 @@
       "brand": "CHiQ",
       "model": "CQ-65QX250",
       "name": "65型 4K QLED 120Hz Google TV",
-      "currentPrice": 14391,
+      "currentPrice": 15990,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DPADTO-A900JNMOP",
       "currentBuyLabel": "PChome",
@@ -9971,7 +9971,7 @@
       "brand": "Roborock",
       "model": "Qrevo Curv 2 Flow",
       "name": "滾筒全自動洗拖烘掃地機器人",
-      "currentPrice": 18999,
+      "currentPrice": 18899,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
       "currentBuyLabel": "PChome",
@@ -10776,7 +10776,7 @@
       "brand": "eufy",
       "model": "Omni S2",
       "name": "12 合 1 自清潔 AI 掃拖機器人",
-      "currentPrice": 28912,
+      "currentPrice": 27912,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900JOEN3",
       "currentBuyLabel": "PChome",
@@ -10840,7 +10840,7 @@
       "brand": "eufy",
       "model": "Omni E25",
       "name": "自清潔掃拖一體全能機器人",
-      "currentPrice": 12112,
+      "currentPrice": 11112,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900IUBA2",
       "currentBuyLabel": "PChome",
@@ -15281,10 +15281,10 @@
       "brand": "TATUNG",
       "model": "TAW-D60T",
       "name": "TATUNG TAW-D60T",
-      "currentPrice": 6910,
+      "currentPrice": 7544,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203705606",
-      "currentBuyLabel": "myfone 網路門市（含標準安裝）",
+      "currentBuyUrl": "https://www.etmall.com.tw/i/7491714",
+      "currentBuyLabel": "東森購物網（含標準安裝）",
       "historicalLow": {
         "status": "found",
         "amount": 6256,
@@ -19521,7 +19521,7 @@
       "brand": "Tefal",
       "model": "饗樂系列不沾鍋具4件組",
       "name": "Tefal 饗樂系列不沾鍋具4件組",
-      "currentPrice": 1099,
+      "currentPrice": 990,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/Tefal%E6%B3%95%E5%9C%8B%E7%89%B9%E7%A6%8F-%E9%A5%97%E6%A8%82%E7%B3%BB%E5%88%97%E4%B8%8D%E6%B2%BE%E9%8D%8B%E5%85%B74%E4%BB%B6%E7%B5%84-28cm%E7%82%92%E9%8D%8B-16cm%E6%B9%AF%E9%8D%8B-16cm%E9%8D%8B%E8%93%8B-%E9%8D%8B%E9%8F%9F-10238240.html",
       "currentBuyLabel": "Yahoo購物中心｜同型號新品",
@@ -19738,7 +19738,7 @@
       "brand": "WMF",
       "model": "Belmonte 20cm",
       "name": "低身湯鍋 2.5L",
-      "currentPrice": 2288,
+      "currentPrice": 2488,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEAWMJ-A900J9BIR",
       "currentBuyLabel": "PChome",
@@ -19834,7 +19834,7 @@
         "BigGo WMF Fusiontec Mineral 12.5cm: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/WMF%20Fusiontec%20Mineral%2012.5cm/product?p=1"
       ],
       "priceBasis": "retailer_current",
-      "priceLabel": "先前參考價"
+      "priceLabel": "通路現價"
     },
     {
       "id": "cookware-extra-18-deawtga900fchlz",
@@ -24563,7 +24563,7 @@
       "brand": "Whirlpool",
       "model": "WSO322EB",
       "name": "32 公升獨立式萬用蒸烤爐",
-      "currentPrice": 15800,
+      "currentPrice": 15484,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8",
       "currentBuyLabel": "PChome",
@@ -34917,7 +34917,7 @@
       "brand": "ASUS",
       "model": "RT-BE82U",
       "name": "BE6500 雙頻 Wi-Fi 7 路由器",
-      "currentPrice": 4990,
+      "currentPrice": 4999,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/ASUS-%E8%8F%AF%E7%A2%A9-RT-BE82U-WiFi-7-%E9%9B%99%E9%A0%BB-BE6500-%E8%B7%AF%E7%94%B1%E5%99%A8-%E5%88%86%E4%BA%AB%E5%99%A8-11798654.html",
       "currentBuyLabel": "Yahoo購物中心｜同型號新品",
@@ -50072,34 +50072,49 @@
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 1199,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "2026-09-01 以 Chrome 核對 exact SKU 004.426.73 的 IKEA 台灣官方商城 現售頁，並執行 exact-model 上市／發售／開賣／launch／release／史低／價格歷史查詢；未取得可公開重現、具日期且同一版本的可信新品歷史最低價，現價不倒推為史低。"
+        "converted": 1199,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-00442673",
+        "sourceTitle": "IKEA 台灣｜NATTJASMIN - 雙人床包, 深灰色, 150x200 公分（004.426.73）",
+        "evidenceSnippet": "IKEA 台灣 004.426.73 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,199，11-03 網路庫存 40 件。11-05 同貨號調至 NT$1,299。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限深灰色 150 × 200 公分雙人床包，不含枕套。採台灣官網單件標價，未計運費、會員券或點數。"
       },
       "checkedSources": [
         "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-00442673",
-        "https://www.google.com/search?q=%22004.426.73%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)"
+        "https://www.google.com/search?q=%22004.426.73%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/bedsheet.js#L174-L183",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/bedsheet.js#L176-L185"
       ],
       "priceChecks": [
         {
           "kind": "official_price",
           "url": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-00442673",
-          "query": "IKEA 004.426.73 現價",
-          "outcome": "排除作為史低：exact SKU 新品頁只支持 2026-09-01 通路現價 NT$1199，未提供歷史低點日期。"
+          "query": "IKEA 004.426.73 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：IKEA 台灣 004.426.73 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,199，11-03 網路庫存 40 件。11-05 同貨號調至 NT$1,299。"
         },
         {
           "kind": "search_query",
           "url": "https://www.google.com/search?q=%22004.426.73%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)",
           "query": "\"004.426.73\" (上市 OR 發售 OR 開賣 OR launch OR release OR 史低 OR 價格歷史)",
           "outcome": "排除：official 頁只證明 2026-09-01 現價；exact-model 查詢沒有同版本、具日期、可公開重現且能確認新品身分的最低價來源。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/bedsheet.js#L174-L183",
+          "query": "IKEA 004.426.73 2026-10-31 公開價格紀錄",
+          "outcome": "2026-10-31 的定稿記錄亦列同款 NT$1,199，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/bedsheet.js#L176-L185",
+          "query": "IKEA 004.426.73 2026-11-04 公開價格紀錄",
+          "outcome": "2026-11-04 的定稿記錄亦列同款 NT$1,199，用於對照通路原頁，不單獨作為史低證據。"
         }
       ],
       "rejectedCandidates": [
@@ -50824,34 +50839,49 @@
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 549,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "2026-09-01 以 Chrome 核對 exact SKU 403.355.48 的 IKEA 台灣官方商城 現售頁，並執行 exact-model 上市／發售／開賣／launch／release／史低／價格歷史查詢；未取得可公開重現、具日期且同一版本的可信新品歷史最低價，現價不倒推為史低。"
+        "converted": 549,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/ullvide-art-40335548",
+        "sourceTitle": "IKEA 台灣｜ULLVIDE - 床包, 灰色, 90x200 公分（403.355.48）",
+        "evidenceSnippet": "IKEA 台灣 403.355.48 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$549，11-03 網路庫存 11 件。11-05 同貨號調至 NT$599。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限灰色 90 × 200 公分單人床包，不含枕套。採台灣官網單件標價，未計運費、會員券或點數。"
       },
       "checkedSources": [
         "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/ullvide-art-40335548",
-        "https://www.google.com/search?q=%22403.355.48%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)"
+        "https://www.google.com/search?q=%22403.355.48%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/bedsheet.js#L672-L681",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/bedsheet.js#L674-L683"
       ],
       "priceChecks": [
         {
           "kind": "official_price",
           "url": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/ullvide-art-40335548",
-          "query": "IKEA 403.355.48 現價",
-          "outcome": "排除作為史低：exact SKU 新品頁只支持 2026-09-01 通路現價 NT$549，未提供歷史低點日期。"
+          "query": "IKEA 403.355.48 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：IKEA 台灣 403.355.48 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$549，11-03 網路庫存 11 件。11-05 同貨號調至 NT$599。"
         },
         {
           "kind": "search_query",
           "url": "https://www.google.com/search?q=%22403.355.48%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)",
           "query": "\"403.355.48\" (上市 OR 發售 OR 開賣 OR launch OR release OR 史低 OR 價格歷史)",
           "outcome": "排除：official 頁只證明 2026-09-01 現價；exact-model 查詢沒有同版本、具日期、可公開重現且能確認新品身分的最低價來源。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/bedsheet.js#L672-L681",
+          "query": "IKEA 403.355.48 2026-10-31 公開價格紀錄",
+          "outcome": "2026-10-31 的定稿記錄亦列同款 NT$549，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/bedsheet.js#L674-L683",
+          "query": "IKEA 403.355.48 2026-11-04 公開價格紀錄",
+          "outcome": "2026-11-04 的定稿記錄亦列同款 NT$549，用於對照通路原頁，不單獨作為史低證據。"
         }
       ],
       "rejectedCandidates": [
@@ -50918,34 +50948,49 @@
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 999,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "2026-09-01 以 Chrome 核對 exact SKU 004.426.68 的 IKEA 台灣官方商城 現售頁，並執行 exact-model 上市／發售／開賣／launch／release／史低／價格歷史查詢；未取得可公開重現、具日期且同一版本的可信新品歷史最低價，現價不倒推為史低。"
+        "converted": 999,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-00442668",
+        "sourceTitle": "IKEA 台灣｜NATTJASMIN - 床包, 深灰色, 120x200 公分（004.426.68）",
+        "evidenceSnippet": "IKEA 台灣 004.426.68 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$999，11-03 網路庫存 2 件。11-05 同貨號調至 NT$1,199。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限深灰色 120 × 200 公分單人加寬床包。採台灣官網單件標價，未計運費、會員券或點數。"
       },
       "checkedSources": [
         "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-00442668",
-        "https://www.google.com/search?q=%22004.426.68%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)"
+        "https://www.google.com/search?q=%22004.426.68%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/bedsheet.js#L734-L743",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/bedsheet.js#L736-L745"
       ],
       "priceChecks": [
         {
           "kind": "official_price",
           "url": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-00442668",
-          "query": "IKEA 004.426.68 現價",
-          "outcome": "排除作為史低：exact SKU 新品頁只支持 2026-09-01 通路現價 NT$999，未提供歷史低點日期。"
+          "query": "IKEA 004.426.68 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：IKEA 台灣 004.426.68 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$999，11-03 網路庫存 2 件。11-05 同貨號調至 NT$1,199。"
         },
         {
           "kind": "search_query",
           "url": "https://www.google.com/search?q=%22004.426.68%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)",
           "query": "\"004.426.68\" (上市 OR 發售 OR 開賣 OR launch OR release OR 史低 OR 價格歷史)",
           "outcome": "排除：official 頁只證明 2026-09-01 現價；exact-model 查詢沒有同版本、具日期、可公開重現且能確認新品身分的最低價來源。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/bedsheet.js#L734-L743",
+          "query": "IKEA 004.426.68 2026-10-31 公開價格紀錄",
+          "outcome": "2026-10-31 的定稿記錄亦列同款 NT$999，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/bedsheet.js#L736-L745",
+          "query": "IKEA 004.426.68 2026-11-04 公開價格紀錄",
+          "outcome": "2026-11-04 的定稿記錄亦列同款 NT$999，用於對照通路原頁，不單獨作為史低證據。"
         }
       ],
       "rejectedCandidates": [
@@ -50965,34 +51010,49 @@
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 1299,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "2026-09-01 以 Chrome 核對 exact SKU 904.426.78 的 IKEA 台灣官方商城 現售頁，並執行 exact-model 上市／發售／開賣／launch／release／史低／價格歷史查詢；未取得可公開重現、具日期且同一版本的可信新品歷史最低價，現價不倒推為史低。"
+        "converted": 1299,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-90442678",
+        "sourceTitle": "IKEA 台灣｜NATTJASMIN - 床包, 深灰色, 180x200 公分（904.426.78）",
+        "evidenceSnippet": "IKEA 台灣 904.426.78 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,299，11-03 網路庫存 66 件。11-05 同貨號調至 NT$1,399。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限深灰色 180 × 200 公分雙人加大床包。採台灣官網單件標價，未計運費、會員券或點數。"
       },
       "checkedSources": [
         "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-90442678",
-        "https://www.google.com/search?q=%22904.426.78%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)"
+        "https://www.google.com/search?q=%22904.426.78%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/bedsheet.js#L765-L774",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/bedsheet.js#L767-L776"
       ],
       "priceChecks": [
         {
           "kind": "official_price",
           "url": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-90442678",
-          "query": "IKEA 904.426.78 現價",
-          "outcome": "排除作為史低：exact SKU 新品頁只支持 2026-09-01 通路現價 NT$1299，未提供歷史低點日期。"
+          "query": "IKEA 904.426.78 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：IKEA 台灣 904.426.78 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,299，11-03 網路庫存 66 件。11-05 同貨號調至 NT$1,399。"
         },
         {
           "kind": "search_query",
           "url": "https://www.google.com/search?q=%22904.426.78%22%20(%E4%B8%8A%E5%B8%82%20OR%20%E7%99%BC%E5%94%AE%20OR%20%E9%96%8B%E8%B3%A3%20OR%20launch%20OR%20release%20OR%20%E5%8F%B2%E4%BD%8E%20OR%20%E5%83%B9%E6%A0%BC%E6%AD%B7%E5%8F%B2)",
           "query": "\"904.426.78\" (上市 OR 發售 OR 開賣 OR launch OR release OR 史低 OR 價格歷史)",
           "outcome": "排除：official 頁只證明 2026-09-01 現價；exact-model 查詢沒有同版本、具日期、可公開重現且能確認新品身分的最低價來源。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/bedsheet.js#L765-L774",
+          "query": "IKEA 904.426.78 2026-10-31 公開價格紀錄",
+          "outcome": "2026-10-31 的定稿記錄亦列同款 NT$1,299，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/bedsheet.js#L767-L776",
+          "query": "IKEA 904.426.78 2026-11-04 公開價格紀錄",
+          "outcome": "2026-11-04 的定稿記錄亦列同款 NT$1,299，用於對照通路原頁，不單獨作為史低證據。"
         }
       ],
       "rejectedCandidates": [
@@ -51422,29 +51482,32 @@
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 1299,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "2026-09-01 以 exact SKU「104.585.88」分別查 BigGo 與 FindPrice；未取得同尺寸、同版本、具日期且可公開重現的可信新品史低，不以本次現價或跨版本價格推定。"
+        "converted": 1299,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/smasporre-art-10458588",
+        "sourceTitle": "IKEA 台灣｜SMÅSPORRE - 四季被, 150x200 公分（104.585.88）",
+        "evidenceSnippet": "IKEA 台灣 104.585.88 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,299，11-03 網路庫存 103 件。11-05 同貨號調至 NT$1,599。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 150 × 200 公分的整組四季被，含涼被與暖被。採台灣官網單件標價，未計運費、會員券或點數。"
       },
       "checkedSources": [
         "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/smasporre-art-10458588",
         "https://www.google.com/search?q=site%3Abiggo.com.tw%20%22104.585.88%22",
-        "https://www.google.com/search?q=site%3Afindprice.com.tw%20%22104.585.88%22"
+        "https://www.google.com/search?q=site%3Afindprice.com.tw%20%22104.585.88%22",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/37fb8b5bc62bb37e57b8ed1b1686168b6fce05f2/products/comforter.js#L140-L150",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/comforter.js#L140-L150"
       ],
       "priceChecks": [
         {
           "kind": "official_price",
           "url": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/smasporre-art-10458588",
-          "query": "104.585.88 current price",
-          "outcome": "排除作為史低：exact SKU 新品頁只支持 2026-09-01 通路現價 NT$1299，不提供歷史低點日期。"
+          "query": "IKEA 104.585.88 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：IKEA 台灣 104.585.88 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,299，11-03 網路庫存 103 件。11-05 同貨號調至 NT$1,599。"
         },
         {
           "kind": "search_query",
@@ -51457,6 +51520,18 @@
           "url": "https://www.google.com/search?q=site%3Afindprice.com.tw%20%22104.585.88%22",
           "query": "site:findprice.com.tw \"104.585.88\"",
           "outcome": "FindPrice exact-model 查詢未提供同尺寸、同版本、具日期且可公開重現的可信新品歷史低點。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/37fb8b5bc62bb37e57b8ed1b1686168b6fce05f2/products/comforter.js#L140-L150",
+          "query": "IKEA 104.585.88 2026-10-31 公開價格紀錄",
+          "outcome": "2026-10-31 的定稿記錄亦列同款 NT$1,299，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/comforter.js#L140-L150",
+          "query": "IKEA 104.585.88 2026-11-04 公開價格紀錄",
+          "outcome": "2026-11-04 的定稿記錄亦列同款 NT$1,299，用於對照通路原頁，不單獨作為史低證據。"
         }
       ],
       "rejectedCandidates": [
@@ -51478,29 +51553,32 @@
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 1699,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "2026-09-01 以 exact SKU「004.585.84」分別查 BigGo 與 FindPrice；未取得同尺寸、同版本、具日期且可公開重現的可信新品史低，不以本次現價或跨版本價格推定。"
+        "converted": 1699,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/smasporre-art-00458584",
+        "sourceTitle": "IKEA 台灣｜SMÅSPORRE - 四季被, 200x200 公分（004.585.84）",
+        "evidenceSnippet": "IKEA 台灣 004.585.84 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,699，11-03 網路庫存 11 件。11-05 同貨號調至 NT$1,999。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 200 × 200 公分的整組四季被，含涼被與暖被。採台灣官網單件標價，未計運費、會員券或點數。"
       },
       "checkedSources": [
         "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/smasporre-art-00458584",
         "https://www.google.com/search?q=site%3Abiggo.com.tw%20%22004.585.84%22",
-        "https://www.google.com/search?q=site%3Afindprice.com.tw%20%22004.585.84%22"
+        "https://www.google.com/search?q=site%3Afindprice.com.tw%20%22004.585.84%22",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/37fb8b5bc62bb37e57b8ed1b1686168b6fce05f2/products/comforter.js#L174-L184",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/comforter.js#L174-L184"
       ],
       "priceChecks": [
         {
           "kind": "official_price",
           "url": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/duvets/smasporre-art-00458584",
-          "query": "004.585.84 current price",
-          "outcome": "排除作為史低：exact SKU 新品頁只支持 2026-09-01 通路現價 NT$1699，不提供歷史低點日期。"
+          "query": "IKEA 004.585.84 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：IKEA 台灣 004.585.84 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,699，11-03 網路庫存 11 件。11-05 同貨號調至 NT$1,999。"
         },
         {
           "kind": "search_query",
@@ -51513,6 +51591,18 @@
           "url": "https://www.google.com/search?q=site%3Afindprice.com.tw%20%22004.585.84%22",
           "query": "site:findprice.com.tw \"004.585.84\"",
           "outcome": "FindPrice exact-model 查詢未提供同尺寸、同版本、具日期且可公開重現的可信新品歷史低點。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/37fb8b5bc62bb37e57b8ed1b1686168b6fce05f2/products/comforter.js#L174-L184",
+          "query": "IKEA 004.585.84 2026-10-31 公開價格紀錄",
+          "outcome": "2026-10-31 的定稿記錄亦列同款 NT$1,699，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/comforter.js#L174-L184",
+          "query": "IKEA 004.585.84 2026-11-04 公開價格紀錄",
+          "outcome": "2026-11-04 的定稿記錄亦列同款 NT$1,699，用於對照通路原頁，不單獨作為史低證據。"
         }
       ],
       "rejectedCandidates": [
@@ -51868,9 +51958,9 @@
       "currentPrice": 5787,
       "currentCurrency": "TWD",
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DEBCLL-A900JCC6A",
-      "currentBuyLabel": "PChome",
+      "currentBuyLabel": "PChome（到貨通知）",
       "priceBasis": "retailer_current",
-      "priceLabel": "通路現價",
+      "priceLabel": "先前參考價",
       "historicalLow": {
         "status": "found",
         "amount": 5787,
@@ -53493,27 +53583,56 @@
       "currentBuyUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/klubbsporre-art-80446097",
       "currentBuyLabel": "IKEA 台灣（804.460.97）",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 1499,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "已逐一查核 804.460.97 的確切版本官方現價、品牌／通路頁與價格歷史查詢；沒有找到可回溯且排除會員、套裝、福利品與跨版本的可靠史低，因此不以現價或劃線價推定。"
+        "converted": 1499,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/klubbsporre-art-80446097",
+        "sourceTitle": "IKEA 台灣｜KLUBBSPORRE - 人體工學枕 側睡/仰睡, 41x70 公分（804.460.97）",
+        "evidenceSnippet": "IKEA 台灣 804.460.97 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,499，11-03 網路庫存 370 件。11-05 同貨號調至 NT$1,799。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 41 × 70 公分側睡／仰睡用記憶枕。採台灣官網單件標價，未計運費、會員券或點數。"
       },
       "checkedSources": [
         "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/klubbsporre-art-80446097",
-        "https://tw.search.yahoo.com/search?p=%22804.460.97%22%20%22IKEA%20KLUBBSPORRE%20%E6%B6%BC%E6%84%9F%E8%A8%98%E6%86%B6%E6%9E%95%2041x70x13%20804.460.97%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC"
+        "https://tw.search.yahoo.com/search?p=%22804.460.97%22%20%22IKEA%20KLUBBSPORRE%20%E6%B6%BC%E6%84%9F%E8%A8%98%E6%86%B6%E6%9E%95%2041x70x13%20804.460.97%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/pillow.js#L181-L182",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/pillow.js#L185-L186"
       ],
       "rejectedCandidates": [
         "未採用 804.460.97 現價或未附可回溯日期的劃線價；無法證明為同一 SKU 的可信新品史低。"
       ],
       "reviewNote": "以 804.460.97 完整型號逐筆核對官方現價與價格歷史查詢，未找到排除會員、套裝、福利品、二手及跨版本後仍可重現的可靠史低。",
-      "checkedAt": "2026-09-01"
+      "checkedAt": "2026-09-01",
+      "priceChecks": [
+        {
+          "kind": "official_price",
+          "url": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/klubbsporre-art-80446097",
+          "query": "IKEA 804.460.97 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：IKEA 台灣 804.460.97 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,499，11-03 網路庫存 370 件。11-05 同貨號調至 NT$1,799。"
+        },
+        {
+          "kind": "search_query",
+          "url": "https://tw.search.yahoo.com/search?p=%22804.460.97%22%20%22IKEA%20KLUBBSPORRE%20%E6%B6%BC%E6%84%9F%E8%A8%98%E6%86%B6%E6%9E%95%2041x70x13%20804.460.97%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC",
+          "query": "\"804.460.97\" \"IKEA KLUBBSPORRE 涼感記憶枕 41x70x13 804.460.97\" 最低價 價格",
+          "outcome": "沿用舊查核入口。舊紀錄未取得可採用的同品號歷日價格，這次採用台灣官網歷日資料。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/pillow.js#L181-L182",
+          "query": "IKEA 804.460.97 2026-10-31 公開價格紀錄",
+          "outcome": "2026-10-31 的定稿記錄亦列同款 NT$1,499，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/pillow.js#L185-L186",
+          "query": "IKEA 804.460.97 2026-11-04 公開價格紀錄",
+          "outcome": "2026-11-04 的定稿記錄亦列同款 NT$1,499，用於對照通路原頁，不單獨作為史低證據。"
+        }
+      ]
     },
     {
       "id": "pillow-ikea-hargangel",
@@ -53561,27 +53680,56 @@
       "currentBuyUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/kvarnven-art-10507348",
       "currentBuyLabel": "IKEA 台灣（側仰睡 105.073.48）",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 1899,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "已逐一查核 105.073.48 的確切版本官方現價、品牌／通路頁與價格歷史查詢；沒有找到可回溯且排除會員、套裝、福利品與跨版本的可靠史低，因此不以現價或劃線價推定。"
+        "converted": 1899,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/kvarnven-art-10507348",
+        "sourceTitle": "IKEA 台灣｜KVARNVEN - 人體工學枕 側睡/仰睡, 39x69 公分（105.073.48）",
+        "evidenceSnippet": "IKEA 台灣 105.073.48 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,899，11-03 網路庫存 6 件。11-05 同貨號調至 NT$1,999。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 39 × 69 公分側睡／仰睡版，趴睡版為其他貨號。採台灣官網單件標價，未計運費、會員券或點數。"
       },
       "checkedSources": [
         "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/kvarnven-art-10507348",
-        "https://tw.search.yahoo.com/search?p=%22105.073.48%22%20%22IKEA%20KVARNVEN%20%E5%81%B4%E4%BB%B0%E7%9D%A1%E4%BA%BA%E9%AB%94%E5%B7%A5%E5%AD%B8%E6%9E%95%2039x69x13%20105.073.48%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC"
+        "https://tw.search.yahoo.com/search?p=%22105.073.48%22%20%22IKEA%20KVARNVEN%20%E5%81%B4%E4%BB%B0%E7%9D%A1%E4%BA%BA%E9%AB%94%E5%B7%A5%E5%AD%B8%E6%9E%95%2039x69x13%20105.073.48%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/pillow.js#L194-L195",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/pillow.js#L198-L199"
       ],
       "rejectedCandidates": [
         "未採用 105.073.48 現價或未附可回溯日期的劃線價；無法證明為同一 SKU 的可信新品史低。"
       ],
       "reviewNote": "以 105.073.48 完整型號逐筆核對官方現價與價格歷史查詢，未找到排除會員、套裝、福利品、二手及跨版本後仍可重現的可靠史低。",
-      "checkedAt": "2026-09-01"
+      "checkedAt": "2026-09-01",
+      "priceChecks": [
+        {
+          "kind": "official_price",
+          "url": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/kvarnven-art-10507348",
+          "query": "IKEA 105.073.48 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：IKEA 台灣 105.073.48 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,899，11-03 網路庫存 6 件。11-05 同貨號調至 NT$1,999。"
+        },
+        {
+          "kind": "search_query",
+          "url": "https://tw.search.yahoo.com/search?p=%22105.073.48%22%20%22IKEA%20KVARNVEN%20%E5%81%B4%E4%BB%B0%E7%9D%A1%E4%BA%BA%E9%AB%94%E5%B7%A5%E5%AD%B8%E6%9E%95%2039x69x13%20105.073.48%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC",
+          "query": "\"105.073.48\" \"IKEA KVARNVEN 側仰睡人體工學枕 39x69x13 105.073.48\" 最低價 價格",
+          "outcome": "沿用舊查核入口。舊紀錄未取得可採用的同品號歷日價格，這次採用台灣官網歷日資料。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/pillow.js#L194-L195",
+          "query": "IKEA 105.073.48 2026-10-31 公開價格紀錄",
+          "outcome": "2026-10-31 的定稿記錄亦列同款 NT$1,899，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/pillow.js#L198-L199",
+          "query": "IKEA 105.073.48 2026-11-04 公開價格紀錄",
+          "outcome": "2026-11-04 的定稿記錄亦列同款 NT$1,899，用於對照通路原頁，不單獨作為史低證據。"
+        }
+      ]
     },
     {
       "id": "pillow-ikea-kvarnven-stomach",
@@ -53876,27 +54024,56 @@
       "currentBuyUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/senapsmott-art-70580326",
       "currentBuyLabel": "IKEA 台灣（705.803.26）",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 799,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "已逐一查核 705.803.26 的確切版本官方現價、品牌／通路頁與價格歷史查詢；沒有找到可回溯且排除會員、套裝、福利品與跨版本的可靠史低，因此不以現價或劃線價推定。"
+        "converted": 799,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/senapsmott-art-70580326",
+        "sourceTitle": "IKEA 台灣｜SENAPSMOTT - 枕頭/高枕, 使用散熱布料, 50x80 公分（705.803.26）",
+        "evidenceSnippet": "IKEA 台灣 705.803.26 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$799，11-03 網路庫存 28 件。11-05 同貨號調至 NT$899。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 50 × 80 公分散熱布料高枕。採台灣官網單件標價，未計運費、會員券或點數。"
       },
       "checkedSources": [
         "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/senapsmott-art-70580326",
-        "https://tw.search.yahoo.com/search?p=%22705.803.26%22%20%22IKEA%20SENAPSMOTT%20%E6%B6%BC%E6%84%9F%E7%BA%96%E7%B6%AD%E9%AB%98%E6%9E%95%2050x80%20705.803.26%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC"
+        "https://tw.search.yahoo.com/search?p=%22705.803.26%22%20%22IKEA%20SENAPSMOTT%20%E6%B6%BC%E6%84%9F%E7%BA%96%E7%B6%AD%E9%AB%98%E6%9E%95%2050x80%20705.803.26%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/pillow.js#L250-L251",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/pillow.js#L256-L257"
       ],
       "rejectedCandidates": [
         "未採用 705.803.26 現價或未附可回溯日期的劃線價；無法證明為同一 SKU 的可信新品史低。"
       ],
       "reviewNote": "以 705.803.26 完整型號逐筆核對官方現價與價格歷史查詢，未找到排除會員、套裝、福利品、二手及跨版本後仍可重現的可靠史低。",
-      "checkedAt": "2026-09-01"
+      "checkedAt": "2026-09-01",
+      "priceChecks": [
+        {
+          "kind": "official_price",
+          "url": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/senapsmott-art-70580326",
+          "query": "IKEA 705.803.26 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：IKEA 台灣 705.803.26 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$799，11-03 網路庫存 28 件。11-05 同貨號調至 NT$899。"
+        },
+        {
+          "kind": "search_query",
+          "url": "https://tw.search.yahoo.com/search?p=%22705.803.26%22%20%22IKEA%20SENAPSMOTT%20%E6%B6%BC%E6%84%9F%E7%BA%96%E7%B6%AD%E9%AB%98%E6%9E%95%2050x80%20705.803.26%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC",
+          "query": "\"705.803.26\" \"IKEA SENAPSMOTT 涼感纖維高枕 50x80 705.803.26\" 最低價 價格",
+          "outcome": "沿用舊查核入口。舊紀錄未取得可採用的同品號歷日價格，這次採用台灣官網歷日資料。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/pillow.js#L250-L251",
+          "query": "IKEA 705.803.26 2026-10-31 公開價格紀錄",
+          "outcome": "2026-10-31 的定稿記錄亦列同款 NT$799，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/pillow.js#L256-L257",
+          "query": "IKEA 705.803.26 2026-11-04 公開價格紀錄",
+          "outcome": "2026-11-04 的定稿記錄亦列同款 NT$799，用於對照通路原頁，不單獨作為史低證據。"
+        }
+      ]
     },
     {
       "id": "pillow-ikea-gaffelklocka",
@@ -53911,27 +54088,56 @@
       "currentBuyUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/gaffelklocka-art-40628626",
       "currentBuyLabel": "IKEA 台灣（406.286.26）",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 899,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "已逐一查核 406.286.26 的確切版本官方現價、品牌／通路頁與價格歷史查詢；沒有找到可回溯且排除會員、套裝、福利品與跨版本的可靠史低，因此不以現價或劃線價推定。"
+        "converted": 899,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/gaffelklocka-art-40628626",
+        "sourceTitle": "IKEA 台灣｜GAFFELKLOCKA - 枕頭/高枕，50x80 公分（406.286.26）",
+        "evidenceSnippet": "IKEA 台灣 406.286.26 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$899，11-03 網路庫存 22 件。11-05 同貨號調至 NT$999。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 50 × 80 公分高枕，未合併其他高度。採台灣官網單件標價，未計運費、會員券或點數。"
       },
       "checkedSources": [
         "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/gaffelklocka-art-40628626",
-        "https://tw.search.yahoo.com/search?p=%22406.286.26%22%20%22IKEA%20GAFFELKLOCKA%20%E9%AB%98%E6%94%AF%E6%92%90%E7%BA%96%E7%B6%AD%E6%9E%95%2050x80%20406.286.26%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC"
+        "https://tw.search.yahoo.com/search?p=%22406.286.26%22%20%22IKEA%20GAFFELKLOCKA%20%E9%AB%98%E6%94%AF%E6%92%90%E7%BA%96%E7%B6%AD%E6%9E%95%2050x80%20406.286.26%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/pillow.js#L256-L257",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/pillow.js#L262-L263"
       ],
       "rejectedCandidates": [
         "未採用 406.286.26 現價或未附可回溯日期的劃線價；無法證明為同一 SKU 的可信新品史低。"
       ],
       "reviewNote": "以 406.286.26 完整型號逐筆核對官方現價與價格歷史查詢，未找到排除會員、套裝、福利品、二手及跨版本後仍可重現的可靠史低。",
-      "checkedAt": "2026-09-01"
+      "checkedAt": "2026-09-01",
+      "priceChecks": [
+        {
+          "kind": "official_price",
+          "url": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/gaffelklocka-art-40628626",
+          "query": "IKEA 406.286.26 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：IKEA 台灣 406.286.26 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$899，11-03 網路庫存 22 件。11-05 同貨號調至 NT$999。"
+        },
+        {
+          "kind": "search_query",
+          "url": "https://tw.search.yahoo.com/search?p=%22406.286.26%22%20%22IKEA%20GAFFELKLOCKA%20%E9%AB%98%E6%94%AF%E6%92%90%E7%BA%96%E7%B6%AD%E6%9E%95%2050x80%20406.286.26%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC",
+          "query": "\"406.286.26\" \"IKEA GAFFELKLOCKA 高支撐纖維枕 50x80 406.286.26\" 最低價 價格",
+          "outcome": "沿用舊查核入口。舊紀錄未取得可採用的同品號歷日價格，這次採用台灣官網歷日資料。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/pillow.js#L256-L257",
+          "query": "IKEA 406.286.26 2026-10-31 公開價格紀錄",
+          "outcome": "2026-10-31 的定稿記錄亦列同款 NT$899，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/pillow.js#L262-L263",
+          "query": "IKEA 406.286.26 2026-11-04 公開價格紀錄",
+          "outcome": "2026-11-04 的定稿記錄亦列同款 NT$899，用於對照通路原頁，不單獨作為史低證據。"
+        }
+      ]
     },
     {
       "id": "pillow-3m-anti-003",
@@ -54016,27 +54222,56 @@
       "currentBuyUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/bruksvara-art-20560364",
       "currentBuyLabel": "IKEA 台灣（205.603.64）",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 399,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-09-01",
-        "note": "已逐一查核 205.603.64 的確切版本官方現價、品牌／通路頁與價格歷史查詢；沒有找到可回溯且排除會員、套裝、福利品與跨版本的可靠史低，因此不以現價或劃線價推定。"
+        "converted": 399,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/bruksvara-art-20560364",
+        "sourceTitle": "IKEA 台灣｜BRUKSVARA - 枕頭/高枕, 50x80 公分（205.603.64）",
+        "evidenceSnippet": "IKEA 台灣 205.603.64 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$399，11-03 網路庫存 314 件。11-05 同貨號調至 NT$499。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 50 × 80 公分高枕，未合併其他高度。採台灣官網單件標價，未計運費、會員券或點數。"
       },
       "checkedSources": [
         "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/bruksvara-art-20560364",
-        "https://tw.search.yahoo.com/search?p=%22205.603.64%22%20%22IKEA%20BRUKSVARA%20%E8%81%9A%E9%85%AF%E7%BA%96%E7%B6%AD%E9%AB%98%E6%9E%95%2050x80%20205.603.64%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC"
+        "https://tw.search.yahoo.com/search?p=%22205.603.64%22%20%22IKEA%20BRUKSVARA%20%E8%81%9A%E9%85%AF%E7%BA%96%E7%B6%AD%E9%AB%98%E6%9E%95%2050x80%20205.603.64%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/pillow.js#L278-L279",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/pillow.js#L284-L285"
       ],
       "rejectedCandidates": [
         "未採用 205.603.64 現價或未附可回溯日期的劃線價；無法證明為同一 SKU 的可信新品史低。"
       ],
       "reviewNote": "以 205.603.64 完整型號逐筆核對官方現價與價格歷史查詢，未找到排除會員、套裝、福利品、二手及跨版本後仍可重現的可靠史低。",
-      "checkedAt": "2026-09-01"
+      "checkedAt": "2026-09-01",
+      "priceChecks": [
+        {
+          "kind": "official_price",
+          "url": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/bruksvara-art-20560364",
+          "query": "IKEA 205.603.64 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：IKEA 台灣 205.603.64 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$399，11-03 網路庫存 314 件。11-05 同貨號調至 NT$499。"
+        },
+        {
+          "kind": "search_query",
+          "url": "https://tw.search.yahoo.com/search?p=%22205.603.64%22%20%22IKEA%20BRUKSVARA%20%E8%81%9A%E9%85%AF%E7%BA%96%E7%B6%AD%E9%AB%98%E6%9E%95%2050x80%20205.603.64%22%20%E6%9C%80%E4%BD%8E%E5%83%B9%20%E5%83%B9%E6%A0%BC",
+          "query": "\"205.603.64\" \"IKEA BRUKSVARA 聚酯纖維高枕 50x80 205.603.64\" 最低價 價格",
+          "outcome": "沿用舊查核入口。舊紀錄未取得可採用的同品號歷日價格，這次採用台灣官網歷日資料。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/b6882756bae93bb317bca8e1e21ece86ee019a7c/products/pillow.js#L278-L279",
+          "query": "IKEA 205.603.64 2026-10-31 公開價格紀錄",
+          "outcome": "2026-10-31 的定稿記錄亦列同款 NT$399，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/91aa5665ecd025e274b4362818fc7fad008c17b9/products/pillow.js#L284-L285",
+          "query": "IKEA 205.603.64 2026-11-04 公開價格紀錄",
+          "outcome": "2026-11-04 的定稿記錄亦列同款 NT$399，用於對照通路原頁，不單獨作為史低證據。"
+        }
+      ]
     },
     {
       "id": "pillow-ikea-pilspinnare-low",
@@ -59092,7 +59327,7 @@
       "brand": "SHARP",
       "model": "DW-UX19HT-C",
       "name": "乾淨方PRO+ 19L 雙氣流AIoT雙變頻除濕機（奶茶棕）",
-      "currentPrice": 18900,
+      "currentPrice": 19900,
       "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900KFFAP",
       "currentBuyLabel": "PChome（奶茶棕）",
       "currentCurrency": "TWD",
@@ -63138,24 +63373,26 @@
       "currentBuyUrl": "https://www.3cu.com.tw/products/bdsv130jjr",
       "currentBuyLabel": "信源電器｜雪霧白右開",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 53990,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-11-17",
-        "note": "Lowcast 的 PChome 同型刊登有 NT$56,028 逐日記錄，但無當時正庫存可獨立核實，且本輪全電商有公開更低現價。無同門向可重現的合格舊價，未以現價推定史低。"
+        "converted": 53990,
+        "sourceUrl": "https://pxbox.es.pxmart.com.tw/product/1000750",
+        "sourceTitle": "全聯全電商｜HITACHI 日立 BD-SV130JJR 日製 13／8 公斤洗脫烘，雪霧白右開（00525195）",
+        "evidenceSnippet": "全聯全電商 00525195 於 2026-12-13 至 12-28 每天均列 BD-SV130JJR 右開款特價 NT$53,990，原價 NT$59,990，可加入購物車。",
+        "sourceKind": "retailer_promo",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限雪霧白右開、洗 13／烘 8 公斤單機。須另約配送，安裝及搬運費依現場條件確認。未扣會員券、刷卡或登記回饋。"
       },
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
       "checkedSources": [
         "https://price.shhwa.cc/product/pchome/DPAI1K-A900KNVQB",
         "https://pxbox.es.pxmart.com.tw/product/1000750",
-        "https://feebee.com.tw/s/日製變頻右開滾筒洗脫烘洗衣機/"
+        "https://feebee.com.tw/s/日製變頻右開滾筒洗脫烘洗衣機/",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/9f574ab2ddfa02f093ee2891cfb64cfbf57fd7df/products/washerdryer.js#L3750-L3767",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/8008ab30f41fa70aecc075dd24bf7b075192633a/products/washerdryer.js#L3857-L3874"
       ],
       "rejectedCandidates": [
         "飛比為橫向比價及其他門向，欠缺當日同右開版可購紀錄及條件。",
@@ -63169,16 +63406,29 @@
           "outcome": "有日期價格曲線，無同日可購條件的第二份原始證據。"
         },
         {
-          "query": "BD-SV130JJR 現價",
+          "kind": "retailer_price",
           "url": "https://pxbox.es.pxmart.com.tw/product/1000750",
-          "purpose": "同 SKU 通路現價",
-          "outcome": "新機公開現售價，無法外推舊日。"
+          "query": "HITACHI BD-SV130JJR 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：全聯全電商 00525195 於 2026-12-13 至 12-28 每天均列 BD-SV130JJR 右開款特價 NT$53,990，原價 NT$59,990，可加入購物車。"
         },
         {
           "query": "BD-SV130JJR 比價",
           "url": "https://feebee.com.tw/s/日製變頻右開滾筒洗脫烘洗衣機/",
           "purpose": "跨通路價格搜尋",
           "outcome": "飛比為橫向比價及其他門向，欠缺當日同右開版可購紀錄及條件。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/9f574ab2ddfa02f093ee2891cfb64cfbf57fd7df/products/washerdryer.js#L3750-L3767",
+          "query": "HITACHI BD-SV130JJR 2026-12-13 公開價格紀錄",
+          "outcome": "2026-12-13 的定稿記錄亦列同款 NT$53,990，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/8008ab30f41fa70aecc075dd24bf7b075192633a/products/washerdryer.js#L3857-L3874",
+          "query": "HITACHI BD-SV130JJR 2026-12-28 公開價格紀錄",
+          "outcome": "2026-12-28 的定稿記錄亦列同款 NT$53,990，用於對照通路原頁，不單獨作為史低證據。"
         }
       ]
     },
@@ -63399,17 +63649,17 @@
       "currentBuyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11959282",
       "currentBuyLabel": "Yahoo 購物中心",
       "historicalLow": {
-        "status": "not_found",
-        "amount": null,
+        "status": "found",
+        "amount": 12540,
         "currency": "TWD",
-        "converted": null,
-        "sourceUrl": "",
-        "sourceTitle": "",
-        "evidenceSnippet": "",
-        "sourceKind": "not_found",
-        "confidence": "not_found",
-        "checkedAt": "2026-11-18",
-        "note": "已核對同型號 Lowcast PChome 與 LBJ Yahoo 日期曲線、各原通路及 BigGo。Lowcast 同 PID 曾記 NT$13,580；LBJ 同 Yahoo 刊登有 NT$12,665，兩曲線均無當日庫存及折扣條件存檔，未作可信可購史低。全聯本輪公開單件價 NT$12,540 為現價，不直接作歷史最低點。"
+        "converted": 12540,
+        "sourceUrl": "https://pxbox.es.pxmart.com.tw/product/641144",
+        "sourceTitle": "全聯全電商｜SANLUX 台灣三洋 16 公升／日除濕機 SDH-V160N（00419511）",
+        "evidenceSnippet": "全聯全電商 00419511 於 2026-12-13 至 12-28 每天均列 SDH-V160N 單件 94 折價 NT$12,540，折前 NT$13,340，可加入購物車。",
+        "sourceKind": "retailer_promo",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 16 公升／日機型，廠商宅配，不含上樓或安裝。未扣會員券、登記贈點或支付回饋。"
       },
       "priceBasis": "retailer_current",
       "priceLabel": "通路現價",
@@ -63419,14 +63669,17 @@
         "https://price.shhwa.cc/product/pchome/DMBQ0H-A900J42UF",
         "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1269192511&cgp=12665",
         "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11959282",
-        "https://biggo.com.tw/s/SDH-V160N"
+        "https://biggo.com.tw/s/SDH-V160N",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/9f574ab2ddfa02f093ee2891cfb64cfbf57fd7df/products/dehumidifier.js#L2979-L3000",
+        "https://github.com/River-Ye/home-appliance-dashboard/blob/8008ab30f41fa70aecc075dd24bf7b075192633a/products/dehumidifier.js#L3074-L3095"
       ],
       "priceChecks": [
         {
-          "query": "SDH-V160N",
+          "kind": "retailer_price",
           "url": "https://pxbox.es.pxmart.com.tw/product/641144",
-          "purpose": "台灣同型號新品可購及公開折價",
-          "outcome": "全聯新品 InStock，原價 NT$13,340、單件公開 NT$12,540，有效至 2026-11-30 23:59:59 台灣時間。"
+          "query": "SANLUX SDH-V160N 單件歷史報價",
+          "purpose": "同品號跨日期原頁、價格、版本與可購條件",
+          "outcome": "採用：全聯全電商 00419511 於 2026-12-13 至 12-28 每天均列 SDH-V160N 單件 94 折價 NT$12,540，折前 NT$13,340，可加入購物車。"
         },
         {
           "query": "SDH-V160N",
@@ -63457,6 +63710,18 @@
           "url": "https://biggo.com.tw/s/SDH-V160N",
           "purpose": "exact-model 多通路比價與歷史候選",
           "outcome": "檢查 exact-model 比價入口；本輪採用可核對的原始通路現售價，未找到另外可採用的同 SKU 歷史點。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/9f574ab2ddfa02f093ee2891cfb64cfbf57fd7df/products/dehumidifier.js#L2979-L3000",
+          "query": "SANLUX SDH-V160N 2026-12-13 公開價格紀錄",
+          "outcome": "2026-12-13 的定稿記錄亦列同款 NT$12,540，用於對照通路原頁，不單獨作為史低證據。"
+        },
+        {
+          "kind": "price_history",
+          "url": "https://github.com/River-Ye/home-appliance-dashboard/blob/8008ab30f41fa70aecc075dd24bf7b075192633a/products/dehumidifier.js#L3074-L3095",
+          "query": "SANLUX SDH-V160N 2026-12-28 公開價格紀錄",
+          "outcome": "2026-12-28 的定稿記錄亦列同款 NT$12,540，用於對照通路原頁，不單獨作為史低證據。"
         }
       ],
       "rejectedCandidates": [
@@ -66645,10 +66910,10 @@
           "outcome": "飛比列東森 17,955 元，已另開正式刊登頁查核。排除 HDF-H1301 濾網。"
         }
       ],
-      "currentPrice": 18900,
+      "currentPrice": 22900,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://www.etmall.com.tw/i/8034974",
-      "currentBuyLabel": "東森購物網"
+      "currentBuyUrl": "https://24h.pchome.com.tw/prod/DMBQ30-A900KNIUV",
+      "currentBuyLabel": "PChome 24h購物"
     },
     {
       "id": "monitor-asus-pg32ucdm3",
@@ -69567,8 +69832,8 @@
       "name": "UFB 16 公升增壓瓦斯熱水器（屋內強制排氣）",
       "currentPrice": 27200,
       "currentCurrency": "TWD",
-      "currentBuyUrl": "https://www.hc888.com.tw/product/rinnai-rua-ud1650wf-16l-water-heater/",
-      "currentBuyLabel": "宏騏水電廚具衛浴",
+      "currentBuyUrl": "https://www.etmall.com.tw/i/7983079",
+      "currentBuyLabel": "東森購物網（雙北含基本安裝）",
       "historicalLow": {
         "status": "not_found",
         "amount": null,
@@ -69913,6 +70178,40 @@
         "https://www.3ctown.com.tw/product_show.php?product_code=0000000099915",
         "https://biggo.com.tw/s/90MP055G-BKTA30/",
         "https://feebee.com.tw/s/90MP055G-BKTA30/"
+      ],
+      "rejectedCandidates": []
+    },
+    {
+      "id": "monitor-asus-rog-strix-xg27jceg",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "XG27JCEG",
+      "name": "ROG Strix 5K 27 吋雙模式電競螢幕（5K 80Hz／QHD 320Hz）",
+      "currentPrice": 22888,
+      "currentCurrency": "TWD",
+      "currentBuyUrl": "https://www.pchot.com.tw/products/rog-strix-5k-xg27jceg",
+      "currentBuyLabel": "PCHOT 線上電競",
+      "historicalLow": {
+        "status": "found",
+        "amount": 22888,
+        "currency": "TWD",
+        "converted": 22888,
+        "sourceUrl": "https://www.coolpc.com.tw/tw/shop/monitor/asus-rogstrixxg27jceg-271121/",
+        "sourceTitle": "5K看得清清楚楚，原價少看兩千？華碩 ROG Strix XG27JCEG 新品優惠降價再送支架！ – 原價屋Coolpc",
+        "evidenceSnippet": "原價屋 2026 年 11 月 21 日公布華碩 XG27JCEG 活動單價由 24,900 元降至 22,888 元，未要求搭機或刷指定卡。",
+        "sourceKind": "retailer_promo",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "採同款公開活動價，不折算贈品。當時各店庫存未能回查，BigGo 與飛比另列的賣場價格未核實成交條件。"
+      },
+      "priceBasis": "retailer_current",
+      "priceLabel": "通路現價",
+      "checkedSources": [
+        "https://www.coolpc.com.tw/tw/shop/monitor/asus-rogstrixxg27jceg-271121/",
+        "https://www.pchot.com.tw/products/rog-strix-5k-xg27jceg",
+        "https://www.dct-gaming.com/zh-hant/products/rog-strix-5k-xg27jceg",
+        "https://biggo.com.tw/s/XG27JCEG/",
+        "https://feebee.com.tw/s/XG27JCEG/"
       ],
       "rejectedCandidates": []
     }

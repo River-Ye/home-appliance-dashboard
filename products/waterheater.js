@@ -5355,7 +5355,7 @@
       "basis": "retailer_current",
       "scope": "single_unit",
       "confidence": "原賣場供貨或版本待確認",
-      "note": "2026-12-29 原 PChome 連結未回傳相同品號，無法核實 NG1 天然瓦斯版。 保留先前參考價，購前請向通路確認售價與交期。",
+      "note": "PChome 已恢復天然氣款刊登，但未能確認可選 NG1 規格。保留原 NG1 參考價，請先確認氣別、報價及施工條件。",
       "retained": true
     },
     "installation": {
@@ -5380,7 +5380,9 @@
       "安裝／加價：原報價未明列基本安裝。FE 排氣、管材、鑽孔、搬運及追加施工費請由合格技師場勘後報價。"
     ],
     "description": "重視花灑水流與換季水溫，可用 AI 四季溫配合直流變頻渦輪增壓。這款 16 公升強制排氣熱水器選用 NG1 天然氣版本。",
-    "descriptionSources": ["https://shop.sakura.com.tw/zh-TW/products/dh1693h"],
+    "descriptionSources": [
+      "https://shop.sakura.com.tw/zh-TW/products/dh1693h"
+    ],
     "pros": [
       "雙核感測與智控微火",
       "溫升 25°C 時每分鐘供應 16 公升熱水，熱效率 83%"
@@ -5558,21 +5560,21 @@
   "budget": "premium",
   "rank": 49,
   "type": "gas",
-  "buyUrl": "https://www.hc888.com.tw/product/rinnai-rua-ud1650wf-16l-water-heater/",
-  "buyLabel": "宏騏水電廚具衛浴",
-  "image": "https://www.hc888.com.tw/wp-content/uploads/2026/11/hc-rinnai-ruaud1650wf-main-01-700x700.webp",
+  "buyUrl": "https://www.etmall.com.tw/i/7983079",
+  "buyLabel": "東森購物網（雙北含基本安裝）",
+  "image": "https://media.etmall.com.tw/nximg/007983/7983079/7983079_xxl.jpg?t=22887947213",
   "price": {
     "currency": "TWD",
     "amount": 27200,
     "converted": 27200,
     "basis": "retailer_current",
-    "confidence": "2026-12-29 宏騏 RUA-UD1650WF 三種氣別各一台的公開單價",
-    "note": "天然氣 NG1、NG2 或桶裝 LPG 三選一，逐項可訂。運費及到貨日期需與門市確認，未計入施工費。",
+    "confidence": "2026-12-30 東森同型號兩個氣別選項的主商品單價",
+    "note": "東森 7983079 限雙北市含基本安裝，天然瓦斯與桶裝瓦斯兩個選項均為 NT$27,200。天然氣用戶須先確認 NG1 或 NG2 規格，配送日期另約，未扣回饋。",
     "scope": "single_unit"
   },
   "installation": {
-    "status": "not_stated",
-    "note": "宏騏未明列主機價含安裝。請合格技師場勘，分別確認排氣管、洗孔、配管、舊機拆除及運費。"
+    "status": "included_basic",
+    "note": "雙北市含基本安裝，限原箱零件。請合格技師場勘，另確認排氣管、洗孔、改管、配線、拆舊及運費。現場無法安裝可能酌收 300 至 500 元空趟費。"
   },
   "specs": [
     "類型：瓦斯瞬熱式（屋內強制排氣）",
@@ -5586,25 +5588,28 @@
     "排氣／給排水：強制排氣風管 2 吋，冷熱水及瓦斯接頭 PF 1/2 吋",
     "安全裝置：通路列多重安全保護，個別保護項目待核對原廠手冊",
     "溫控／操作：35 至 60°C 共 16 段，水量伺服器，不可外接溫控器",
-    "安裝／加價：公開價未明列含施工，排氣管、洗孔、改管及拆舊費另洽"
+    "安裝／加價：雙北市含原箱零件基本安裝，排氣管、洗孔、配線、改管及拆舊費另洽"
   ],
   "description": "希望沖澡水流帶有奈米氣泡，又需要增壓功能，這款屋內強制排氣機內建增壓馬達與水量伺服器。16 公升款須依住家瓦斯種類選購。",
-  "descriptionSources": ["https://www.rinnai.com.tw/Product/V3/238", "https://www.hc888.com.tw/product/rinnai-rua-ud1650wf-16l-water-heater/"],
+  "descriptionSources": [
+    "https://www.etmall.com.tw/i/7983079",
+    "https://www.okonline.com.tw/product/detail/2756643"
+  ],
   "pros": [
     "增壓泵整合在機身內",
     "可用 16 段溫度設定調整出水",
-    "賣場可分別選擇 NG1、NG2 與桶裝 LPG"
+    "賣場可選天然或桶裝瓦斯，雙北含基本安裝"
   ],
   "cons": [
     "三種氣別分屬不同規格，訂購前須確認供氣種類",
     "屋內安裝須有合規的戶外排氣路徑",
-    "不支援外接溫控器，主機價也未列明施工範圍"
+    "不支援外接溫控器，基本安裝限雙北市且不含洗孔與配線"
   ],
   "bestFor": "已有合規強制排氣條件，希望在機身內整合增壓泵的住宅。",
   "recommendation": "先向供氣單位確認氣別，再請合格技師按原廠接管圖核對排氣、安裝淨空及供水。比較報價時把運費、拆舊與管材一起算入。",
   "score": 84,
   "voltage": "110V／60Hz，屋內 FE 強制排氣型",
-  "warranty": "宏騏提供在地售後諮詢，符合條件者享台灣林內原廠保固。安裝後須按原廠流程登錄，期限與延長資格以審核結果為準。",
+  "warranty": "東森商品頁列保固一年，請保留購買憑證並確認台灣林內保固登錄及延長資格。",
   "tags": [
     "屋內 FE",
     "16 L/min",

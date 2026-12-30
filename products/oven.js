@@ -1474,10 +1474,10 @@
     "name": "32 公升獨立式萬用蒸烤爐",
     "price": {
       "currency": "TWD",
-      "amount": 15800,
-      "converted": 15800,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome WSO322EB 單件 NT$15,800。未另扣個人券、點數或信用卡回饋。",
+      "amount": 15484,
+      "converted": 15484,
+      "confidence": "2026-12-30 核對 PChome 主商品、單件折扣及供貨",
+      "note": "2026-12-30 PChome WSO322EB 單件 98 折 NT$15,484，網路價 NT$15,800。商品頁列直降活動至 2026/12/31 23:59:59，未另扣優惠券、P 幣或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBJ6QA900EO9M8/000001_1716271473.jpg",
@@ -1492,7 +1492,10 @@
       "旋風"
     ],
     "description": "週末要烤一大盤餅乾，可以用 32 公升獨立式蒸烤爐的旋風模式讓熱風循環。平時想做清蒸魚，也有蒸氣功能可用。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-32%E5%85%AC%E5%8D%87%E7%8D%A8%E7%AB%8B%E5%BC%8F%E8%92%B8%E7%83%A4%E7%88%90-WSO322EB-9918064.html", "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-32%E5%85%AC%E5%8D%87%E7%8D%A8%E7%AB%8B%E5%BC%8F%E8%92%B8%E7%83%A4%E7%88%90-WSO322EB-9918064.html",
+      "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO9M8"
+    ],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"

@@ -4436,8 +4436,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 EC1-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。",
+    "confidence": "2026-12-30 核對預購交期，保留先前參考價",
+    "note": "PCPARTY 大型黑色 EC1-EW 仍開放預購，預計 2027 年 1 月底交貨。保留先前單支參考價 NT$5,490，下單前請確認交期。",
     "retained": true
   },
   "installation": {
@@ -4461,14 +4461,17 @@
     "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方Type G與通路Type E標示不一，依實際到貨確認"
   ],
   "description": "偏好整個手掌貼住滑鼠的玩家，可用寬 64.2 公釐的腰身和右手非對稱輪廓承托手掌。黑色大型款約重 55 公克，搭配分離式按鍵，無線回報率最高 8000 Hz。",
-  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-ec1-ew-measurement?wid=1400&fmt=png-alpha", "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c5"],
+  "descriptionSources": [
+    "https://image.benq.com/is/image/benqco/07-ec1-ew-measurement?wid=1400&fmt=png-alpha",
+    "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c5"
+  ],
   "pros": [
     "約55g，保留EC系列右手非對稱握型",
     "8K增強型接收器兼充電座隨附",
     "硬體免驅動調整主要設定，支援Motion Sync與效能模式"
   ],
   "cons": [
-    "台灣目前為預購，12月底為預計交期且可變更",
+    "台灣仍為預購，預計 2027 年 1 月底交貨，實際日期依通路通知",
     "8K Performance on官方續航約22小時，遠短於1K關閉效能模式",
     "新EW長期第一人稱資料稀少；V/A與最終鼠貼型號仍需到貨核對"
   ],
@@ -4542,8 +4545,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 EC2-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。",
+    "confidence": "2026-12-30 核對預購交期，保留先前參考價",
+    "note": "PCPARTY 中型黑色 EC2-EW 為預購，交期改為 2027 年 1 月底。保留先前單支參考價 NT$5,490，交貨日依代理商通知。",
     "retained": true
   },
   "installation": {
@@ -4567,14 +4570,17 @@
     "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方Type G與通路Type E標示不一，依實際到貨確認"
   ],
   "description": "喜歡右手人體工學曲線但想保留操作空間，可試腰寬 60.8 公釐的中型款。黑色機身約重 52 公克，配 24 段滾輪和 8K 增強型無線接收器。",
-  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-ec2-ew-measurement?wid=1400&fmt=png-alpha", "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c6"],
+  "descriptionSources": [
+    "https://image.benq.com/is/image/benqco/07-ec2-ew-measurement?wid=1400&fmt=png-alpha",
+    "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c6"
+  ],
   "pros": [
     "約52g，保留EC系列右手非對稱握型",
     "8K增強型接收器兼充電座隨附",
     "硬體免驅動調整主要設定，支援Motion Sync與效能模式"
   ],
   "cons": [
-    "台灣目前為預購，12月底為預計交期且可變更",
+    "台灣仍為預購，預計 2027 年 1 月底交貨，實際日期依通路通知",
     "8K Performance on官方續航約22小時，遠短於1K關閉效能模式",
     "新EW長期第一人稱資料稀少；V/A與最終鼠貼型號仍需到貨核對"
   ],
@@ -4648,8 +4654,8 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 EC3-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。",
+    "confidence": "2026-12-30 核對預購交期，保留先前參考價",
+    "note": "PCPARTY 小型黑色 EC3-EW 預計 2027 年 1 月底交貨，目前仍為預購。保留先前單支參考價 NT$5,490，請先確認交期。",
     "retained": true
   },
   "installation": {
@@ -4673,14 +4679,17 @@
     "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方Type G與通路Type E標示不一，依實際到貨確認"
   ],
   "description": "手小或偏好抓握時，較短的鼠身方便用指尖調整位置。這款黑色小型右手滑鼠重約 52 公克，腰寬 60.5 公釐，隨附 8K 無線接收器。",
-  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-ec3-ew-measurement?wid=1400&fmt=png-alpha", "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c7"],
+  "descriptionSources": [
+    "https://image.benq.com/is/image/benqco/07-ec3-ew-measurement?wid=1400&fmt=png-alpha",
+    "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-ec-ew?variation=6b08f6954c03f7001433c1c7"
+  ],
   "pros": [
     "約52g，保留EC系列右手非對稱握型",
     "8K增強型接收器兼充電座隨附",
     "硬體免驅動調整主要設定，支援Motion Sync與效能模式"
   ],
   "cons": [
-    "台灣目前為預購，12月底為預計交期且可變更",
+    "台灣仍為預購，預計 2027 年 1 月底交貨，實際日期依通路通知",
     "8K Performance on官方續航約22小時，遠短於1K關閉效能模式",
     "新EW長期第一人稱資料稀少；V/A與最終鼠貼型號仍需到貨核對"
   ],

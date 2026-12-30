@@ -3938,7 +3938,10 @@
       "110 V／60 Hz，手冊列標準洗衣 190 W、標準烘衣 1350 W（30°C）"
     ],
     "description": "想找右開門又能自動加洗衣精和柔軟精的滾筒，這款可洗 13 公斤、烘 8 公斤。搭配約 65°C 低溫風熨斗，適合常洗上班襯衫的家庭。",
-    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/manual/User_manual_BD-SV130JJ_250319.pdf", "https://www.3cu.com.tw/products/bdsv130jjr"],
+    "descriptionSources": [
+      "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/manual/User_manual_BD-SV130JJ_250319.pdf",
+      "https://www.3cu.com.tw/products/bdsv130jjr"
+    ],
     "pros": [
       "右開對部分牆面或走道配置更方便",
       "具洗劑及柔軟劑自動投入",
@@ -3963,17 +3966,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 53990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-17",
-      "note": "Lowcast 的 PChome 同型刊登有 NT$56,028 逐日記錄，但無當時正庫存可獨立核實，且本輪全電商有公開更低現價。無同門向可重現的合格舊價，未以現價推定史低。"
+      "converted": 53990,
+      "sourceUrl": "https://pxbox.es.pxmart.com.tw/product/1000750",
+      "sourceTitle": "全聯全電商｜HITACHI 日立 BD-SV130JJR 日製 13／8 公斤洗脫烘，雪霧白右開（00525195）",
+      "evidenceSnippet": "全聯全電商 00525195 於 2026-12-13 至 12-28 每天均列 BD-SV130JJR 右開款特價 NT$53,990，原價 NT$59,990，可加入購物車。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2026-12-30",
+      "note": "限雪霧白右開、洗 13／烘 8 公斤單機。須另約配送，安裝及搬運費依現場條件確認。未扣會員券、刷卡或登記回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-30T07:49:47.761+08:00",
-    "total": 1379,
-    "researchedThisRun": 2,
+    "checkedAt": "2026-12-30T07:38:56.252Z",
+    "total": 1380,
+    "researchedThisRun": 1,
     "found": 401,
-    "missing": 978,
+    "missing": 979,
     "byConfidence": {
       "official": 195,
-      "not_found": 975,
+      "not_found": 976,
       "retailer_explicit": 27,
       "credible_article": 57,
       "high": 92,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "只採明示該型號上市或發表時間的來源，日期精度依據原文。既有逐筆日期與來源維持不變。",
-    "scopeNote": "本批查核 Panasonic NR-E419XT-W1 及 ASUS 90MP055G-BKTA30，未找到明示台灣版本上市日的原頁。其他商品保留既有證據日期。"
+    "scopeNote": "本批新增 XG27JCEG，未找到明示台灣上市日期的原頁。保留先前型號的查證日期。"
   },
   "results": [
     {
@@ -43101,6 +43101,28 @@
         "https://rog.asus.com/tw/keyboards/keyboards/aura-rgb/rog-strix-morph-96-x-wireless/",
         "https://www.3ctown.com.tw/product_show.php?product_code=0000000099915",
         "https://www.sanjing3c.com.tw/prod.php?id=KEYAS054A"
+      ]
+    },
+    {
+      "id": "monitor-asus-rog-strix-xg27jceg",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "XG27JCEG",
+      "name": "ROG Strix 5K 27 吋雙模式電競螢幕（5K 80Hz／QHD 320Hz）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-5k-xg27jceg/",
+      "sourceTitle": "ROG Strix 5K XG27JCEG 電競螢幕 | 27 - 31.5 吋 | 電競 顯示器｜ROG - Republic of Gamers｜ROG 台灣",
+      "evidenceSnippet": "華碩台灣產品頁未明示 XG27JCEG 的發售日期。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-30",
+      "reason": "原價屋列的是新品促銷公告，無法用該日推定台灣上市時間。",
+      "query": "\"XG27JCEG\" ASUS 台灣 上市 發售 開賣",
+      "checkedSources": [
+        "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-5k-xg27jceg/",
+        "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-5k-xg27jceg/spec/",
+        "https://www.coolpc.com.tw/tw/shop/monitor/asus-rogstrixxg27jceg-271121/",
+        "https://www.pchot.com.tw/products/rog-strix-5k-xg27jceg"
       ]
     }
   ]

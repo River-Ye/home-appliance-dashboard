@@ -8293,6 +8293,110 @@
       "Thunderbolt 4",
       "KVM"
     ]
+  },
+  {
+    "id": "monitor-asus-rog-strix-xg27jceg",
+    "category": "monitor",
+    "brand": "ASUS",
+    "model": "XG27JCEG",
+    "name": "ROG Strix 5K 27 吋雙模式電競螢幕（5K 80Hz／QHD 320Hz）",
+    "rank": 85,
+    "topPick": false,
+    "budget": "premium",
+    "channel": "tw",
+    "price": {
+      "currency": "TWD",
+      "amount": 22888,
+      "converted": 22888,
+      "confidence": "2026-12-30 同款兩家台灣通路公開價一致",
+      "basis": "retailer_current",
+      "note": "PCHOT 單台 NT$22,888，廠商配送約 2 至 3 個工作天，偏遠及離島可能加收運費。未折抵會員優惠或限量贈品。"
+    },
+    "image": "https://img.shoplineapp.com/media/image_clips/6b0fb17d66e6d43e1f94faf1/original.jpg?1796190589=&owner_id=6128a61f2fc3f6003d5c1b78",
+    "buyUrl": "https://www.pchot.com.tw/products/rog-strix-5k-xg27jceg",
+    "buyLabel": "PCHOT 線上電競",
+    "installation": {
+      "status": "not_stated",
+      "note": "賣場未列到府安裝，物流配送至一樓。壁掛、懸臂施工與樓層搬運費另詢。"
+    },
+    "specs": [
+      "27 吋 16:9 平面 Fast IPS，防眩光，5120 × 2880",
+      "雙模式：5K 最高 80Hz 或 QHD 最高 320Hz，均需超頻",
+      "DisplayHDR 400、KVM、DP 1.4 DSC、HDMI 2.1 × 2、USB-C 影像與 15W 供電",
+      "尺寸：不含底座寬 61.4 x 深 9.0 x 高 36.7 cm，含底座寬 61.4 x 深 21.9 x 高 51.0 cm",
+      "重量：不含底座 4.6 kg，含底座 6.8 kg",
+      "VESA 100 × 100 mm，支架可升降 110 mm",
+      "原廠列 DP 線、電源線、USB B 轉 A 線、收納袋、貼紙、入門手冊與保固卡，限量支架另向賣場確認"
+    ],
+    "description": "白天用 27 吋 5K 看程式碼，晚上玩射擊遊戲可切到 QHD。超頻時兩種模式分別最高 80Hz 和 320Hz，USB-C 只供電 15W。",
+    "descriptionSources": [
+      "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-5k-xg27jceg/spec/",
+      "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-5k-xg27jceg/",
+      "https://www.pchot.com.tw/products/rog-strix-5k-xg27jceg"
+    ],
+    "pros": [
+      "5K 適合檢查細小字形和照片細節",
+      "切換到 QHD 可提高遊戲更新率",
+      "內建 KVM，兩台電腦可共用鍵鼠"
+    ],
+    "cons": [
+      "跑到 320Hz 要降至 QHD 並啟用超頻",
+      "USB-C 供電有限，多數筆電仍需接電源",
+      "沒有內建喇叭，需另接耳機或音響"
+    ],
+    "bestFor": "在同一張桌上編輯文字、修圖和玩高幀率遊戲，願意切換解析度的使用者。",
+    "recommendation": "若重視文字細節，又想在遊戲中追求高幀率，可以考慮這款。先確認顯示卡輸出和線材支援所需模式。桌深須留出底座與走線空間，改裝懸臂則要核對 4.6 公斤面板的承重範圍和孔距。",
+    "releaseDate": "找不到",
+    "historicalLow": {
+      "status": "found",
+      "amount": 22888,
+      "currency": "TWD",
+      "converted": 22888,
+      "sourceUrl": "https://www.coolpc.com.tw/tw/shop/monitor/asus-rogstrixxg27jceg-271121/",
+      "sourceTitle": "5K看得清清楚楚，原價少看兩千？華碩 ROG Strix XG27JCEG 新品優惠降價再送支架！ – 原價屋Coolpc",
+      "evidenceSnippet": "原價屋 2026 年 11 月 21 日公布華碩 XG27JCEG 活動單價由 24,900 元降至 22,888 元，未要求搭機或刷指定卡。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2026-12-30",
+      "note": "採同款公開活動價，不折算贈品。當時各店庫存未能回查，BigGo 與飛比另列的賣場價格未核實成交條件。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-30",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"XG27JCEG\" ASUS (開箱 OR 心得 OR 問題 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22XG27JCEG%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"XG27JCEG\" ASUS (故障 OR 災情 OR 心得)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22XG27JCEG%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"XG27JCEG\" ASUS 螢幕 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22XG27JCEG%22%20ASUS%20%E8%9E%A2%E5%B9%95%20%E5%95%8F%E9%A1%8C"
+        }
+      ]
+    },
+    "score": 87,
+    "voltage": "AC 100–240V，50/60Hz",
+    "warranty": "華碩台灣 LCD 顯示器主機保固 36 個月，請保存購買憑證，另確認序號與配件保固。",
+    "tags": [
+      "27吋",
+      "5K",
+      "雙模式",
+      "QHD 320Hz",
+      "KVM",
+      "USB-C"
+    ]
   }
 ]);
 })();

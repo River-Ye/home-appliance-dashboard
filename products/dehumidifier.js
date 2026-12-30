@@ -2800,11 +2800,11 @@
     "name": "乾淨方PRO+ 19L 雙氣流AIoT雙變頻除濕機（奶茶棕）",
     "price": {
       "currency": "TWD",
-      "amount": 18900,
-      "converted": 18900,
+      "amount": 19900,
+      "converted": 19900,
       "basis": "retailer_current",
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 PChome 同DW-UX19HT-C公開價NT$18,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
+      "note": "PChome DW-UX19HT-C 單件 NT$19,900。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2829,7 +2829,9 @@
       "耗材／配件：離子元件IZ-C90ME，官方最長19000小時，實際依環境；替換濾網、排水管供應與是否隨附購前確認"
     ],
     "description": "奶茶棕這款每天可除濕 19 公升，衣服掛得高可往正上方吹，鞋子放低處則可切換下烘。想依作息開關機，可用 COCORO HOME 排程。",
-    "descriptionSources": ["https://tw.sharp/products/dw-ux19ht-c"],
+    "descriptionSources": [
+      "https://tw.sharp/products/dw-ux19ht-c"
+    ],
     "pros": [
       "AI連網控濕與APP定時，方便外出前調整",
       "5.8L快取水箱、萬向輪與下烘送風",
@@ -3136,7 +3138,9 @@
       "重量：19 kg"
     ],
     "description": "想在手機上調控家裡濕度，也想過濾灰塵，這台 16 公升變頻除濕機有 Wi-Fi 和 HEPA 12 濾網。水箱滿了會停機，也能接水管連續排水。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11959282"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11959282"
+    ],
     "pros": [
       "16 L／日與一級能效，適合濕氣較重的中大空間",
       "水箱 5.2 L，亦能外接連續排水",
@@ -3160,17 +3164,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 12540,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-11-18",
-      "note": "已核對同型號 Lowcast PChome 與 LBJ Yahoo 日期曲線、各原通路及 BigGo。Lowcast 同 PID 曾記 NT$13,580；LBJ 同 Yahoo 刊登有 NT$12,665，兩曲線均無當日庫存及折扣條件存檔，未作可信可購史低。全聯本輪公開單件價 NT$12,540 為現價，不直接作歷史最低點。"
+      "converted": 12540,
+      "sourceUrl": "https://pxbox.es.pxmart.com.tw/product/641144",
+      "sourceTitle": "全聯全電商｜SANLUX 台灣三洋 16 公升／日除濕機 SDH-V160N（00419511）",
+      "evidenceSnippet": "全聯全電商 00419511 於 2026-12-13 至 12-28 每天均列 SDH-V160N 單件 94 折價 NT$12,540，折前 NT$13,340，可加入購物車。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2026-12-30",
+      "note": "限 16 公升／日機型，廠商宅配，不含上樓或安裝。未扣會員券、登記贈點或支付回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -5009,10 +5013,10 @@
   "rank": 48,
   "budget": "premium",
   "releaseDate": "找不到",
-  "warranty": "台灣東森列全機一年、壓縮機三年。總代理創興另列壓縮機五年、冷媒管路三年、其他零件一年，購買前請確認此通路適用的保固年限。",
+  "warranty": "PChome 列保固一年、壓縮機三年。總代理創興另列壓縮機五年、冷媒管路三年、其他零件一年，購前請確認這筆訂單適用的條款。",
   "installation": {
     "status": "not_stated",
-    "note": "東森列一般宅配，未列到府安裝。連續排水位置及管路如需施工，請另行詢價。"
+    "note": "PChome 列廠商宅配，未列到府安裝。連續排水位置及管路如需施工，請另行詢價。"
   },
   "score": 84,
   "voltage": "台灣版 110V／60Hz，額定消耗功率 325W，電流 3.0A。",
@@ -5116,16 +5120,16 @@
       }
     ]
   },
-  "buyUrl": "https://www.etmall.com.tw/i/8034974",
-  "buyLabel": "東森購物網",
-  "image": "https://media.etmall.com.tw/nximg/008034/8034974/8034974-1_xxl.jpg?t=23048381317",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ30-A900KNIUV",
+  "buyLabel": "PChome 24h購物",
+  "image": "https://img.pchome.com.tw/cs/items/DMBQ30A900KNIUV/000001_1797933779.jpg",
   "price": {
     "currency": "TWD",
-    "amount": 18900,
-    "converted": 18900,
+    "amount": 22900,
+    "converted": 22900,
     "basis": "retailer_current",
-    "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
-    "note": "東森 8034974 單台網路價 NT$18,900，不計滿額登記、節能補助或銀行回饋。"
+    "confidence": "2026-12-30 核對同型號主商品單件售價與供貨條件",
+    "note": "PChome DMBQ30-A900KNIUV 單台售價，廠商出貨。未扣折價券、登記贈品或信用卡回饋。"
   }
 },
 {

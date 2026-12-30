@@ -525,11 +525,11 @@
     "name": "滾筒全自動洗拖烘掃地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 18999,
-      "converted": 18999,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 18899,
+      "converted": 18899,
+      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-25 PChome 同Qrevo Curv 2 Flow公開價NT$18,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome Qrevo Curv 2 Flow 單件 NT$18,899。單件折扣價，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JA04J/000001_1783562731.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
@@ -541,7 +541,9 @@
       "全能基站"
     ],
     "description": "每天都要拖餐桌下和孩子的遊戲區，滾筒會一邊轉動一邊清洗，減少把上一區的髒污帶到下一區。收工後由基站接手洗淨和烘乾。",
-    "descriptionSources": ["https://taiwan.roborock.com/pages/roborock-qrevo-curv-2-flow"],
+    "descriptionSources": [
+      "https://taiwan.roborock.com/pages/roborock-qrevo-curv-2-flow"
+    ],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -551,7 +553,7 @@
       "部分新功能會留給旗艦款"
     ],
     "bestFor": "想要全能基站與高階清潔體驗，但不想把預算推到最高的人。",
-    "recommendation": "綜合推薦：價格約頂級旗艦一半，仍有滾筒拖地、全能基站與 Roborock 口碑，CP/功能/售後最均衡。",
+    "recommendation": "常拖餐桌周圍、預算在兩萬元內，可把滾筒即時清洗與基站洗烘列為優先條件。賣場評價較多，挑選時仍要分開看清潔表現、滾筒耗材費和售後維修條件。",
     "score": 95,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -616,7 +618,7 @@
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
       "value": 4.9,
       "count": 213,
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -2038,11 +2040,11 @@
     "name": "12 合 1 自清潔 AI 掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 28912,
-      "converted": 28912,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "amount": 27912,
+      "converted": 27912,
+      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-26 PChome 同Omni S2公開價NT$28,912，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome Omni S2 單件 NT$27,912。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900JOEN3/000001_1782120334.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900JOEN3",
@@ -2054,7 +2056,9 @@
       "全能機器人"
     ],
     "description": "從硬地板掃到客廳地毯，機器人能調整吸力並抬起拖把。回到硬地時由自清潔滾筒加壓擦洗，適合家裡混用多種地面材質的人。",
-    "descriptionSources": ["https://eufy.com.tw/tw/products/t2081w11"],
+    "descriptionSources": [
+      "https://eufy.com.tw/tw/products/t2081w11"
+    ],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -2064,7 +2068,7 @@
       "大型基站需要確認家中擺放空間"
     ],
     "bestFor": "想一次買到品牌最高階掃拖體驗、家中面積較大或有毛髮與拖地需求的人。",
-    "recommendation": "eufy 旗艦代表：Anker 生態系品牌的高階全能款，適合重視自清潔與簡潔 App 體驗的人。",
+    "recommendation": "硬地和地毯交錯、希望少清洗拖布時，再考慮為 S2 的自動調整和基站加價。這個賣場的評價仍少，購前宜確認耗材供應和過保維修費。",
     "score": 90,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -2129,7 +2133,7 @@
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900JOEN3",
       "value": 5,
       "count": 3,
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -2143,11 +2147,11 @@
     "name": "自清潔掃拖一體全能機器人",
     "price": {
       "currency": "TWD",
-      "amount": 12112,
-      "converted": 12112,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "amount": 11112,
+      "converted": 11112,
+      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-26 PChome 同Omni E25公開價NT$12,112，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome Omni E25 單件 NT$11,112。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900IUBA2/000001_1782120226.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900IUBA2",
@@ -2159,7 +2163,9 @@
       "自清潔基站"
     ],
     "description": "梳頭後的浴室門口常同時有落髮和腳印，伸縮滾刷能減少髮絲纏繞，再用活水洗地。回到自清潔基站後，少一道手洗拖布的工夫。",
-    "descriptionSources": ["https://eufy.com.tw/tw/products/t2353w11"],
+    "descriptionSources": [
+      "https://eufy.com.tw/tw/products/t2353w11"
+    ],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -2169,7 +2175,7 @@
       "部分新功能會留給旗艦款"
     ],
     "bestFor": "想要全能基站與高階清潔體驗，但不想把預算推到最高的人。",
-    "recommendation": "eufy 次旗艦甜點：用不到 S2 高階完整包時，E25 的吸力、活水洗地與價格更均衡。",
+    "recommendation": "家裡常有頭髮和腳印，又想控制預算，可先比較 E25 的伸縮滾刷與活水洗地。賣場評價可參考清潔體驗，另向代理商確認滾刷耗材價格和基站送修方式。",
     "score": 88,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -2234,7 +2240,7 @@
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900IUBA2",
       "value": 4.9,
       "count": 55,
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-30"
     }
   },
   {

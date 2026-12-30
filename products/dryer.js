@@ -1633,18 +1633,18 @@
     "brand": "TATUNG",
     "model": "TAW-D60T",
     "name": "TATUNG TAW-D60T",
-    "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_1088/036/460/ECP0108803646053_1_20294876.jpg",
+    "image": "https://media.etmall.com.tw/nximg/007491/7491714/7491714_xxl.jpg?t=21263368820",
     "price": {
       "currency": "TWD",
-      "amount": 6910,
-      "converted": 6910,
-      "confidence": "2026-12-29 核對同型號主商品價格、供貨與配送條件",
-      "note": "myfone 商品 P0000203705606，6 公斤乾衣機單件網路價，含標準安裝。未扣刷卡回饋或登記抽獎，通常 3 至 7 個工作天聯絡另約配送。",
+      "amount": 7544,
+      "converted": 7544,
+      "confidence": "2026-12-30 核對同型號主商品單件售價與供貨條件",
+      "note": "東森商品 7491714 的 6 公斤白色單機網路價，含標準安裝。通常 3 至 7 個工作天內聯絡約定配送，未扣刷卡或登記回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "myfone 網路門市（含標準安裝）",
-    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203705606",
+    "buyLabel": "東森購物網（含標準安裝）",
+    "buyUrl": "https://www.etmall.com.tw/i/7491714",
     "specs": [
       "烘衣機：TATUNG 大同 6 公斤乾衣機 TAW-D60T",
       "容量：6kg",
@@ -1652,10 +1652,13 @@
       "乾衣方式：陶瓷電熱器、冷熱兩段控制",
       "不鏽鋼內槽、高溫自動斷電",
       "110V／60Hz，先確認排風路徑、排水需求與插座迴路。疊放須確認相容疊架與承重。",
-      "myfone 網路門市含標準安裝，額外搬運另計。"
+      "東森購物網含標準安裝，額外搬運另計。"
     ],
     "description": "陽台前後距離短，這台 6 公斤烘衣機的機身深度為 48 公分。採陶瓷電熱器和不鏽鋼內槽，有冷熱兩段可選，適合少量多次烘衣。",
-    "descriptionSources": ["https://www.rakuten.com.tw/shop/amart/product/895420/", "https://www.myfone.com.tw/mfo/buy/prod/P0000203705606"],
+    "descriptionSources": [
+      "https://www.etmall.com.tw/i/7491714",
+      "https://www.yc8899.com.tw/yc8899/index.php?action=product_detail&prod_no=P0122500336679"
+    ],
     "pros": [
       "冷熱兩段控制，搭配不鏽鋼內槽",
       "設有高溫自動斷電功能",
@@ -1669,7 +1672,7 @@
     "bestFor": "日常乾衣量不大，能預留排風空間且希望控制購機預算的家庭。",
     "recommendation": "以少量衣物分批乾衣為主時，可比較這款含標準安裝的報價。若要疊放或另接排風管，先確認空間、承重與追加費用。",
     "voltage": "110V／60Hz 電熱式。購買前確認插座、迴路負載與排風條件。",
-    "warranty": "myfone 提醒保固期限依原廠公告，請保存購買憑證並確認送修方式。",
+    "warranty": "東森未明列保固年限，期限依大同公告。購前請確認送修方式並保存購買憑證。",
     "score": 81,
     "budget": "value",
     "tags": [
@@ -1733,7 +1736,7 @@
     },
     "installation": {
       "status": "included_basic",
-      "note": "含標準安裝。無電梯自二樓起每樓另收 100 至 200 元，商品簡介列偏遠地區及外島不送。排風工程與疊架先另詢價。"
+      "note": "標準安裝限隨機配件，額外材料與管線另計。無電梯自二樓起每樓另收 100 至 200 元，偏遠地區及外島配送受限，排風施工與疊架另詢。"
     }
   },
   {

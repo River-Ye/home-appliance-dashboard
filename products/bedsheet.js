@@ -1728,5 +1728,81 @@
     });
   }
 
+  {
+    const product = products.find(({ id }) => id === "bedsheet-ikea-00442673");
+    Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 1199,
+        "currency": "TWD",
+        "converted": 1199,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-00442673",
+        "sourceTitle": "IKEA 台灣｜NATTJASMIN - 雙人床包, 深灰色, 150x200 公分（004.426.73）",
+        "evidenceSnippet": "IKEA 台灣 004.426.73 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,199，11-03 網路庫存 40 件。11-05 同貨號調至 NT$1,299。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限深灰色 150 × 200 公分雙人床包，不含枕套。採台灣官網單件標價，未計運費、會員券或點數。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "bedsheet-ikea-40335548");
+    Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 549,
+        "currency": "TWD",
+        "converted": 549,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/ullvide-art-40335548",
+        "sourceTitle": "IKEA 台灣｜ULLVIDE - 床包, 灰色, 90x200 公分（403.355.48）",
+        "evidenceSnippet": "IKEA 台灣 403.355.48 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$549，11-03 網路庫存 11 件。11-05 同貨號調至 NT$599。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限灰色 90 × 200 公分單人床包，不含枕套。採台灣官網單件標價，未計運費、會員券或點數。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "bedsheet-ikea-00442668");
+    Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 999,
+        "currency": "TWD",
+        "converted": 999,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-00442668",
+        "sourceTitle": "IKEA 台灣｜NATTJASMIN - 床包, 深灰色, 120x200 公分（004.426.68）",
+        "evidenceSnippet": "IKEA 台灣 004.426.68 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$999，11-03 網路庫存 2 件。11-05 同貨號調至 NT$1,199。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限深灰色 120 × 200 公分單人加寬床包。採台灣官網單件標價，未計運費、會員券或點數。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "bedsheet-ikea-90442678");
+    Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 1299,
+        "currency": "TWD",
+        "converted": 1299,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/bedlinen/sheets-and-pillow-cases/nattjasmin-art-90442678",
+        "sourceTitle": "IKEA 台灣｜NATTJASMIN - 床包, 深灰色, 180x200 公分（904.426.78）",
+        "evidenceSnippet": "IKEA 台灣 904.426.78 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,299，11-03 網路庫存 66 件。11-05 同貨號調至 NT$1,399。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限深灰色 180 × 200 公分雙人加大床包。採台灣官網單件標價，未計運費、會員券或點數。"
+      }
+    });
+  }
+
   dashboard.registerProducts("bedsheet", products);
 })();

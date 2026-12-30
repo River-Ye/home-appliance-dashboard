@@ -117178,6 +117178,46 @@
       "candidateReviews": [],
       "reviewerNote": "逐一檢視 90MP055G-BKTA30 中文 STORM V2 的公開搜尋。未把雪軸 90MP055F-BKTA30 或無 X 的 Morph 96 評論併入。私人社團和未收錄文章不在範圍內。",
       "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "monitor-asus-rog-strix-xg27jceg",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "XG27JCEG",
+      "name": "ROG Strix 5K 27 吋雙模式電競螢幕（5K 80Hz／QHD 320Hz）",
+      "reviewBatch": "monitor",
+      "decision": "no_common_issue",
+      "reviewedAt": "2026-12-30",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"XG27JCEG\" ASUS (開箱 OR 心得 OR 問題 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22XG27JCEG%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"XG27JCEG\" ASUS (故障 OR 災情 OR 心得)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22XG27JCEG%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"XG27JCEG\" ASUS 螢幕 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22XG27JCEG%22%20ASUS%20%E8%9E%A2%E5%B9%95%20%E5%95%8F%E9%A1%8C"
+        }
+      ],
+      "candidateDisposition": "以 XG27JCEG 完整型號分別查 Mobile01 開箱及問題、PTT 故障心得、Dcard 螢幕問題，三站皆無同型號搜尋候選。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "逐站檢視 ASUS XG27JCEG 的公開搜尋，未取得可歸屬於這台 5K 80Hz 機種的第一人稱問題。XG27JCG 是另一種更新率的機型，不共用其回報。搜尋不含私密或未收錄內容。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
     }
   ]
 }

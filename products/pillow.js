@@ -1381,6 +1381,19 @@
   {
     const product = products.find(({ id }) => id === "pillow-ikea-bruksvara-high");
     Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 399,
+        "currency": "TWD",
+        "converted": 399,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/bruksvara-art-20560364",
+        "sourceTitle": "IKEA 台灣｜BRUKSVARA - 枕頭/高枕, 50x80 公分（205.603.64）",
+        "evidenceSnippet": "IKEA 台灣 205.603.64 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$399，11-03 網路庫存 314 件。11-05 同貨號調至 NT$499。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 50 × 80 公分高枕，未合併其他高度。採台灣官網單件標價，未計運費、會員券或點數。"
+      },
       "price": {
         "currency": "TWD",
         "amount": 499,
@@ -1430,6 +1443,19 @@
   {
     const product = products.find(({ id }) => id === "pillow-ikea-kvarnven-side-back");
     Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 1899,
+        "currency": "TWD",
+        "converted": 1899,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/kvarnven-art-10507348",
+        "sourceTitle": "IKEA 台灣｜KVARNVEN - 人體工學枕 側睡/仰睡, 39x69 公分（105.073.48）",
+        "evidenceSnippet": "IKEA 台灣 105.073.48 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,899，11-03 網路庫存 6 件。11-05 同貨號調至 NT$1,999。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 39 × 69 公分側睡／仰睡版，趴睡版為其他貨號。採台灣官網單件標價，未計運費、會員券或點數。"
+      },
       "price": {
         "currency": "TWD",
         "amount": 1999,
@@ -1440,6 +1466,63 @@
         "retained": true
       },
       "buyLabel": "IKEA 台灣（側仰睡 105.073.48）"
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-ikea-klubbsporre");
+    Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 1499,
+        "currency": "TWD",
+        "converted": 1499,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/klubbsporre-art-80446097",
+        "sourceTitle": "IKEA 台灣｜KLUBBSPORRE - 人體工學枕 側睡/仰睡, 41x70 公分（804.460.97）",
+        "evidenceSnippet": "IKEA 台灣 804.460.97 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$1,499，11-03 網路庫存 370 件。11-05 同貨號調至 NT$1,799。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 41 × 70 公分側睡／仰睡用記憶枕。採台灣官網單件標價，未計運費、會員券或點數。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-ikea-senapsmott-high");
+    Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 799,
+        "currency": "TWD",
+        "converted": 799,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/senapsmott-art-70580326",
+        "sourceTitle": "IKEA 台灣｜SENAPSMOTT - 枕頭/高枕, 使用散熱布料, 50x80 公分（705.803.26）",
+        "evidenceSnippet": "IKEA 台灣 705.803.26 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$799，11-03 網路庫存 28 件。11-05 同貨號調至 NT$899。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 50 × 80 公分散熱布料高枕。採台灣官網單件標價，未計運費、會員券或點數。"
+      }
+    });
+  }
+
+  {
+    const product = products.find(({ id }) => id === "pillow-ikea-gaffelklocka");
+    Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 899,
+        "currency": "TWD",
+        "converted": 899,
+        "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/gaffelklocka-art-40628626",
+        "sourceTitle": "IKEA 台灣｜GAFFELKLOCKA - 枕頭/高枕，50x80 公分（406.286.26）",
+        "evidenceSnippet": "IKEA 台灣 406.286.26 於 2026-10-31 至 11-04 連續五天的線上單價為 NT$899，11-03 網路庫存 22 件。11-05 同貨號調至 NT$999。",
+        "sourceKind": "retailer_page",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 50 × 80 公分高枕，未合併其他高度。採台灣官網單件標價，未計運費、會員券或點數。"
+      }
     });
   }
 
