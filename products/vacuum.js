@@ -224,16 +224,15 @@
     "name": "寵物家庭濕拖無線吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 11111,
-      "converted": 11111,
-      "confidence": "2026-12-26 預購，保留先前參考價",
-      "note": "2026-12-26 PChome 預購報價 NT$11,111，預計出貨 2027/01/15。保留先前參考價，交期請向賣場確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "amount": 12900,
+      "converted": 12900,
+      "confidence": "2026-12-30 核對主商品型號、配色、配件、單件優惠及出貨",
+      "note": "Yahoo 自營永夜灰 A9K-MOP3 單件 NT$12,900，已按 9 折計算。活動至 2027/03/31 23:59:59（台灣時間），此賣場刊登期限較早，至 2027/01/09 10:43:59。未扣點數或個人回饋，出貨日依結帳頁確認。",
+      "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAX8KA900JI8XJ/000001_1764582934.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900JI8XJ",
-    "buyLabel": "PChome（預購）",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/FF5F0D6DCC-SP-21858348.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/LG%E6%A8%82%E9%87%91-CordZero-A9K-%E6%BF%95%E6%8B%96%E7%84%A1%E7%B7%9A%E5%90%B8%E5%A1%B5%E5%99%A8-%E6%B0%B8%E5%A4%9C%E7%81%B0-A9K-MOP3-11942940.html",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "無線吸塵",
       "濕拖吸頭",
@@ -241,7 +240,9 @@
       "多配件"
     ],
     "description": "貓砂盆四周散落砂粒，走道又常有腳印，可以先用無線吸塵器清掉乾燥碎屑，再換上濕拖吸頭擦地，省去另外拿拖把的工夫。",
-    "descriptionSources": ["https://www.lg.com/tw/vacuum-cleaners/cordless-vacuums/a9k-mop3/"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/vacuum-cleaners/cordless-vacuums/a9k-mop3/"
+    ],
     "pros": [
       "價格合理",
       "可吸可拖"
@@ -254,7 +255,7 @@
     "recommendation": "想要 LG 品牌但預算有限，A9K 系列比旗艦更實際。",
     "score": 86,
     "voltage": "110V 台灣公司貨",
-    "warranty": "台灣保固",
+    "warranty": "Yahoo 自營賣場標示原廠 1 年保固，範圍列新品瑕疵，請留存購買憑證並向 LG 確認電池與配件條款。",
     "tags": [
       "CP 值",
       "寵物",
@@ -312,11 +313,9 @@
         }
       ]
     },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900JI8XJ",
-      "value": 5,
-      "count": 26,
-      "checkedAt": "2026-12-26"
+    "installation": {
+      "status": "not_stated",
+      "note": "未列到府安裝，請預留收納立架及充電空間。"
     }
   },
   {
@@ -2355,8 +2354,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26489,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 26442,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -2374,7 +2373,9 @@
       "官方型號 HHR32F；充電座 HCBBT，120V / 60Hz、350W"
     ],
     "description": "美規洗地機可用蒸氣處理乾硬污漬、熱水清理油點，也能切到吸水模式收走積水。蒸氣與熱水模式最長約半小時，充電座需使用 120V 電源。",
-    "descriptionSources": ["https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum"],
+    "descriptionSources": [
+      "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum"
+    ],
     "pros": [
       "蒸氣、熱水與泡沫三種深層清潔整合於單機",
       "30,000Pa 吸力、180° 躺平與最長 100 分鐘 Eco 續航"
@@ -2399,14 +2400,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22516,
+      "converted": 22475,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-29 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-30 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3999,7 +4000,9 @@
     "重量：5.19 kg（整機淨重）"
   ],
   "description": "廚房用雙滾刷洗地，臥室換照明地刷乾吸，車內再拆成手持機清理座椅。洗地後可讓底座自動清洗滾刷，再用約 70°C 熱風烘乾。",
-  "descriptionSources": ["https://www.electrolux.com.tw/appliances/wet-dry-vacuum/efw81713/"],
+  "descriptionSources": [
+    "https://www.electrolux.com.tw/appliances/wet-dry-vacuum/efw81713/"
+  ],
   "pros": [
     "淨水、污水分開收集，髒污感測可調整吸力",
     "滾刷可在充電座上清洗和熱風烘乾"
@@ -4019,11 +4022,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 7888,
-    "converted": 7888,
+    "amount": 7111,
+    "converted": 7111,
     "basis": "retailer_current",
-    "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-26 PChome 同EFW81713公開價NT$7,888，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+    "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+    "note": "PChome EFW81713 單件 NT$7,111。單件活動價，活動至 2026/12/31 10:00:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
   },
   "image": "https://www.electrolux.com.tw/globalassets/appliances/vacuum-cleaner/efw81713/efw81713-fr-1500.png?width=375",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAXBD-A900KCKBU",

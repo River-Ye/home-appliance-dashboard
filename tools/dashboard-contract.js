@@ -1,5 +1,5 @@
 const EXPECTED_CATEGORY_COUNT = 37;
-const EXPECTED_PRODUCT_COUNT = 1377;
+const EXPECTED_PRODUCT_COUNT = 1379;
 const MIN_PRODUCTS_PER_CATEGORY = 20;
 const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["tv", 49],
@@ -18,7 +18,7 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["bedsheet", 30],
   ["comforter", 32],
   ["pillow", 33],
-  ["refrigerator", 56],
+  ["refrigerator", 57],
   ["cookware", 29],
   ["knife", 23],
   ["blender", 26],
@@ -37,7 +37,7 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["monitor-light", 20],
   ["monitorarm", 27],
   ["mouse", 47],
-  ["keyboard", 38],
+  ["keyboard", 39],
   ["mousepad", 33],
 ]);
 const DATE_PATTERN = /^(找不到|\d{4}(?:[-/.]\d{1,2}(?:[-/.]\d{1,2})?)?)$/;
@@ -52,7 +52,7 @@ const DIMENSION_CATEGORY_COUNTS = new Map([
   ["bedsheet", 30],
   ["comforter", 32],
   ["pillow", 33],
-  ["refrigerator", 56],
+  ["refrigerator", 57],
   ["coffee", 26],
   ["oven", 29],
   ["dishwasher", 40],
@@ -62,7 +62,7 @@ const DIMENSION_CATEGORY_COUNTS = new Map([
   ["network-switch", 20],
   ["monitor-light", 20],
   ["mouse", 47],
-  ["keyboard", 38],
+  ["keyboard", 39],
   ["mousepad", 33],
 ]);
 const DIMENSION_CATEGORIES = new Set(DIMENSION_CATEGORY_COUNTS.keys());
@@ -84,7 +84,7 @@ const WEIGHT_CATEGORY_COUNTS = new Map([
   ["waterheater", 49],
   ["monitor-light", 20],
   ["mouse", 47],
-  ["keyboard", 38],
+  ["keyboard", 39],
   ["mousepad", 33],
   ["bedsheet", 30],
   ["comforter", 32],
@@ -103,7 +103,7 @@ const PERIPHERAL_TYPES = {
 };
 const PERIPHERAL_BUDGET_COUNTS = {
   mouse: new Map([["value", 6], ["mid", 17], ["premium", 24]]),
-  keyboard: new Map([["value", 6], ["mid", 14], ["premium", 18]]),
+  keyboard: new Map([["value", 6], ["mid", 14], ["premium", 19]]),
   mousepad: new Map([["value", 6], ["mid", 12], ["premium", 15]]),
 };
 const PERIPHERAL_SPEC_PREFIXES = {

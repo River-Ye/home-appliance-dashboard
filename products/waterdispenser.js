@@ -2274,8 +2274,8 @@
     "price": {
       "currency": "USD",
       "amount": 314.99,
-      "converted": 10430,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 10411,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Circle Reverse Osmosis 同規格原購買頁公開價 USD 314.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2290,7 +2290,9 @@
       "海外購買需確認耗材、尺寸與安裝規格"
     ],
     "description": "想在原有水槽旁加一支專用濾水龍頭，這款美規廚下逆滲透系統已附龍頭。海外購入前要核對台灣的管路接頭、安裝空間及替換濾芯來源。",
-    "descriptionSources": ["https://www.brondell.com/circle-reverse-osmosis-water-filter-system/"],
+    "descriptionSources": [
+      "https://www.brondell.com/circle-reverse-osmosis-water-filter-system/"
+    ],
     "pros": [
       "Brondell US 官方 exact-model 可購，Costco US 評論量高",
       "符合櫥下 RO 淨水分類，不是桌上型或濾心耗材"
@@ -2314,14 +2316,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9602,
+      "converted": 9585,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-29 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-30 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",

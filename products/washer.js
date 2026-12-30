@@ -2796,18 +2796,18 @@
     "name": "15kg DDM 變頻直立式洗衣機",
     "price": {
       "currency": "TWD",
-      "amount": 19490,
-      "converted": 19490,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 17514,
+      "converted": 17514,
+      "confidence": "2026-12-30 核對主商品型號、配色、規格、單件報價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome AW-T26D1600XTA(MG) 單件 NT$19,490。未另扣個人券、點數或信用卡回饋。"
+      "note": "Yahoo 自營莫蘭迪灰款單台 NT$18,832，單件 93 折後 NT$17,514，活動至 2027/03/31 23:59:59（台灣時間）。由出貨廠商聯絡約定送貨時間，未扣點數或刷卡回饋。"
     },
-    "image": "https://img.pchome.com.tw/cs/items/DPAI1GA900K9EPD/000001_1785143567.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD",
-    "buyLabel": "PChome 24h購物",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/ec48d764d4-Gd-12138798.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/TOSHIBA-%E6%9D%B1%E8%8A%9D-15KG-DDM%E8%AE%8A%E9%A0%BB%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%A1%A3%E6%A9%9F-AW-T26D1600XTA-MG-%E8%8E%AB%E8%98%AD%E8%BF%AA%E7%81%B0-12138798.html",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "installation": {
       "status": "included_basic",
-      "note": "PChome exact-model 頁明列基本運送、拆箱定位與舊機回收；跨區、偏遠、無電梯樓層、吊車／拆窗與特殊進排水施工另計，插座、門寬及地面水平仍須先確認。"
+      "note": "Yahoo 自營頁列基本安裝和舊機回收。偏遠、無電梯樓層、吊車、拆窗和特殊進排水施工可能加價，請先確認門寬、地面水平及接地插座。"
     },
     "specs": [
       "洗衣容量 15kg；直立式 DDM 變頻",
@@ -2818,11 +2818,14 @@
       "110V / 60Hz；上掀式需預留開蓋高度與進排水空間"
     ],
     "description": "不想每次洗衣都猜洗衣精該倒多少，這台 15 公斤直立洗衣機有 SenseDose 自動投入功能。機身寬 59.9 公分，搭配 DDM 變頻馬達。",
-    "descriptionSources": ["https://www.toshiba-lifestyle.com/tw/laundries/top-load-washer/aw-t26d1600xta-mg", "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD"],
+    "descriptionSources": [
+      "https://www.toshiba-lifestyle.com/tw/laundries/top-load-washer/aw-t26d1600xta-mg",
+      "https://24h.pchome.com.tw/prod/DPAI1G-A900K9EPD"
+    ],
     "pros": [
       "15kg 容量搭配 DDM 變頻，適合家庭大量衣物",
       "SenseDose 自動投入與 THE GREATWAVES 降低日常操作負擔",
-      "官方本體尺寸明確，PChome 明列基本配送定位與回收"
+      "官方列出本體尺寸，Yahoo 自營頁列基本安裝與舊機回收"
     ],
     "cons": [
       "官方頁標題與規格表容量文字不一致，本資料依 exact-model 規格表採 15kg",
@@ -2833,7 +2836,7 @@
     "recommendation": "Toshiba 品牌補強：以官方規格表的 15kg 為準；購買前先量門寬、上掀高度、進排水與地面水平。",
     "score": 88,
     "voltage": "110V / 60Hz、600W；需接地插座與穩定進排水",
-    "warranty": "台灣公司貨；全機 1 年、控制基板與軸心 3 年、變頻馬達本體 10 年（依原廠與通路條款）",
+    "warranty": "Yahoo 自營賣場規格列全機 1 年、馬達 10 年。控制基板、軸心和到府維修範圍請向台灣原廠確認。",
     "tags": [
       "15kg",
       "DDM變頻",
@@ -2999,7 +3002,10 @@
     "機身重量：46 kg（全聯同型號規格）"
   ],
   "description": "這台晨霧米直立洗衣機可洗脫 15 公斤，配有泡洗淨和銀離子功能。常洗毛巾、棉質衣物的家庭，可用雙絲屑過濾和自動槽洗淨減輕清理負擔。",
-  "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/inverter/na-v150tts.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12342048"],
+  "descriptionSources": [
+    "https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/inverter/na-v150tts.html",
+    "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12342048"
+  ],
   "pros": [
     "機身正面不需保留滾筒門的迴轉空間",
     "雙絲屑過濾搭配自動槽洗淨，方便日常保養"
@@ -3070,8 +3076,8 @@
     "amount": 18201,
     "converted": 18201,
     "basis": "retailer_current",
-    "confidence": "2026-12-22 核對 Yahoo 自營賣場主商品及同型號公開價",
-    "note": "晨霧米單件公開活動價，未另扣登記回饋、點數及信用卡優惠。配送由廠商聯繫約定，實際時間以物流通知為準。"
+    "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+    "note": "Yahoo 購物中心晨霧米 NA-V150TT-LW，單件 87折 NT$18,201。本商品刊登至 2027/11/09 14:50:59，早於活動截止時間 2028/12/31 23:59:59（台灣時間）。未扣點數或個人回饋。由廠商聯絡約定送貨時間。"
   }
 },
   {

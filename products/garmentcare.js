@@ -714,8 +714,8 @@
     "price": {
       "currency": "USD",
       "amount": 2199,
-      "converted": 72814,
-      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 72682,
+      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-26 LG 美國官網未能確認可購庫存。保留先前參考價，未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -741,7 +741,9 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "這款美規鏡面電子衣櫥配有 5 個衣架和 1 個褲架。早上趕著出門，可用約 22 分鐘的快速清新行程，或用內建手持蒸氣機整理局部摺痕。",
-    "descriptionSources": ["https://www.lg.com/us/washers-dryers/lg-sc5gmr80h-styler-steam-closet"],
+    "descriptionSources": [
+      "https://www.lg.com/us/washers-dryers/lg-sc5gmr80h-styler-steam-closet"
+    ],
     "pros": [
       "5 件容量與新一代雙蒸氣",
       "免固定給排水",
@@ -759,14 +761,14 @@
       "status": "found",
       "amount": 1999,
       "currency": "USD",
-      "converted": 66191,
+      "converted": 66072,
       "sourceUrl": "https://www.lg.com/us/washers-dryers/lg-sc5gmr80h-styler-steam-closet",
       "sourceTitle": "LG 美國官網｜SC5GMR80H 鏡面 Styler 電子衣櫥",
       "evidenceSnippet": "2026-11-22 至 2026-12-03 間，LG 美國官網有 8 天記錄 SC5GMR80H 黑色星期五單機價格 USD 1,999，主商品可加入購物車。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
       "checkedAt": "2026-12-29",
-      "note": "限美國配送區 90210 的單機公開價，不含跨商品優惠、贈品折價或信用卡回饋。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-29 USD/TWD 匯率換算。"
+      "note": "限美國配送區 90210 的單機公開價，不含跨商品優惠、贈品折價或信用卡回饋。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-30 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -828,8 +830,8 @@
     "price": {
       "currency": "USD",
       "amount": 1999,
-      "converted": 66191,
-      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 66072,
+      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-26 LG 美國官網未能確認可購庫存。保留先前參考價，未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -855,7 +857,9 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "想一次整理多件上班服，這台美規米色電子衣櫥有 5 個衣架和 1 個褲架。支援 AI 清新和智慧乾燥，臨時要出門也能選約 22 分鐘的快速護理。",
-    "descriptionSources": ["https://www.lg.com/us/washers-dryers/lg-sc5mar4g-styler-steam-closet"],
+    "descriptionSources": [
+      "https://www.lg.com/us/washers-dryers/lg-sc5mar4g-styler-steam-closet"
+    ],
     "pros": [
       "5 件容量與新一代雙蒸氣",
       "免固定給排水",
@@ -942,8 +946,8 @@
     "price": {
       "currency": "USD",
       "amount": 1699,
-      "converted": 56258,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 56156,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 LG S3MFBN 同規格原購買頁公開價 USD 1,699，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -968,7 +972,9 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "更衣室空間不大，這台美規鏡面蒸氣電子衣櫥寬 44.5 公分，配 3 個衣架和 1 個褲架。能用蒸氣整理上衣，也能單獨護理西裝褲的褲線。",
-    "descriptionSources": ["https://www.lg.com/us/washers-dryers/lg-s3mfbn-styler-steam-closet"],
+    "descriptionSources": [
+      "https://www.lg.com/us/washers-dryers/lg-s3mfbn-styler-steam-closet"
+    ],
     "pros": [
       "44.5 cm 窄機身",
       "TrueSteam、熱泵與褲線護理",
@@ -1055,8 +1061,8 @@
     "price": {
       "currency": "USD",
       "amount": 1499,
-      "converted": 49635,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 49546,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 LG S3WFBN 同規格原購買頁公開價 USD 1,499，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1081,7 +1087,9 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "白色衣櫃旁想加一台電子衣櫥，這款美規白色機型能掛 3 件上衣和 1 件長褲。動態衣架搭配蒸氣清新行程，潮濕天氣還可用熱泵柔護乾燥。",
-    "descriptionSources": ["https://www.lg.com/us/washers-dryers/lg-s3wfbn-styler-steam-closet"],
+    "descriptionSources": [
+      "https://www.lg.com/us/washers-dryers/lg-s3wfbn-styler-steam-closet"
+    ],
     "pros": [
       "44.5 cm 窄機身",
       "TrueSteam、熱泵與褲線護理",
@@ -1168,8 +1176,8 @@
     "price": {
       "currency": "USD",
       "amount": 1499,
-      "converted": 49635,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 49546,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 LG 美國僅列其他機種及零售商查詢，頁面上的 S3CW 並非 S3RFBN。 保留先前參考價 USD 1,499，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1195,7 +1203,9 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "常穿襯衫和西裝褲，這台美規深咖啡色電子衣櫥可用蒸氣整理衣物，另有專用褲架維持褲線。寬 44.5 公分的櫥內可放 3 個衣架和 1 個褲架。",
-    "descriptionSources": ["https://www.lg.com/us/washers-dryers/lg-s3rfbn-styler-steam-closet"],
+    "descriptionSources": [
+      "https://www.lg.com/us/washers-dryers/lg-s3rfbn-styler-steam-closet"
+    ],
     "pros": [
       "44.5 cm 窄機身",
       "TrueSteam、熱泵與褲線護理",
@@ -1282,8 +1292,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2327320,
-      "converted": 57570,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 57779,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,327,320，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1309,7 +1319,10 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "家裡有好幾套西裝要輪流穿，這台韓版水晶鏡面電子衣櫥可掛 5 至 9 件上衣和 3 件下身衣物。配有雙噴射蒸氣、皺褶集中護理區和細塵濾網。",
-    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df90h24r5c-d2c/DF90H24R5C/", "https://prod.danawa.com/info/?pcode=108410873"],
+    "descriptionSources": [
+      "https://www.samsung.com/sec/airdresser/airdresser-df90h24r5c-d2c/DF90H24R5C/",
+      "https://prod.danawa.com/info/?pcode=108410873"
+    ],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1396,8 +1409,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2061500,
-      "converted": 50994,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 51180,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,061,500，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1423,7 +1436,10 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "長大衣和一般外套想分開整理，這款韓版白色電子衣櫥有長衣物專用行程和 AI 乾燥。能掛 5 至 9 件上衣和 2 件下身衣物，另附層架。",
-    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df90h24r4d-d2c/DF90H24R4D/", "https://prod.danawa.com/info/?pcode=107770493"],
+    "descriptionSources": [
+      "https://www.samsung.com/sec/airdresser/airdresser-df90h24r4d-d2c/DF90H24R4D/",
+      "https://prod.danawa.com/info/?pcode=107770493"
+    ],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1510,8 +1526,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2061500,
-      "converted": 50994,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 51180,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,061,500，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1537,7 +1553,10 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "出差回來想整理行李箱裡壓皺的衣服，這台韓版鉑金色電子衣櫥有皺褶集中護理區和雙噴射蒸氣。可放 5 至 9 件上衣和 2 件下身衣物。",
-    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df90h24r4p-d2c/DF90H24R4P/", "https://prod.danawa.com/info/?pcode=107770475"],
+    "descriptionSources": [
+      "https://www.samsung.com/sec/airdresser/airdresser-df90h24r4p-d2c/DF90H24R4P/",
+      "https://prod.danawa.com/info/?pcode=107770475"
+    ],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1624,8 +1643,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1970600,
-      "converted": 48746,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 48923,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,970,600，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1651,7 +1670,10 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "這台韓版炭灰色電子衣櫥配有細塵濾網和層架，可掛 5 至 9 件上衣和 2 件下身衣物。適合一家人整理通勤外套，潮濕天氣也能用空間除濕。",
-    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df90h24r4b-d2c/DF90H24R4B/", "https://prod.danawa.com/info/?pcode=107770397"],
+    "descriptionSources": [
+      "https://www.samsung.com/sec/airdresser/airdresser-df90h24r4b-d2c/DF90H24R4B/",
+      "https://prod.danawa.com/info/?pcode=107770397"
+    ],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1738,8 +1760,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1919030,
-      "converted": 47470,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 47643,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,919,030，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1765,7 +1787,10 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "主要整理襯衫、外套，偶爾才護理長褲，這款韓版鏡面電子衣櫥可掛 5 至 9 件上衣和 1 件下身衣物。支援急速護理與 AI 乾燥，未附層架。",
-    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df80h24r1c-d2c/DF80H24R1C/", "https://prod.danawa.com/info/?pcode=108411020"],
+    "descriptionSources": [
+      "https://www.samsung.com/sec/airdresser/airdresser-df80h24r1c-d2c/DF80H24R1C/",
+      "https://prod.danawa.com/info/?pcode=108411020"
+    ],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1852,8 +1877,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1694250,
-      "converted": 41910,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 42062,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,694,250，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1879,7 +1904,10 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "這台韓版白色 Slim 電子衣櫥寬 59.5 公分，能掛 5 至 9 件上衣和 1 件下身衣物。適合以上衣為主的衣櫃，換季時可用長衣物行程整理大衣。",
-    "descriptionSources": ["https://www.samsung.com/sec/airdresser/airdresser-df80h24r1d-d2c/DF80H24R1D/", "https://prod.danawa.com/info/?pcode=108411242"],
+    "descriptionSources": [
+      "https://www.samsung.com/sec/airdresser/airdresser-df80h24r1d-d2c/DF80H24R1D/",
+      "https://prod.danawa.com/info/?pcode=108411242"
+    ],
     "pros": [
       "上衣 5–9 件的大容量配置",
       "Dual Air Wash、Dual Jet Steam 與 AI 乾燥",
@@ -1966,8 +1994,8 @@
     "price": {
       "currency": "JPY",
       "amount": 328680,
-      "converted": 66944,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 66780,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 Sofmap 列 328,680 日圓，須調貨，預計約一個半月出貨。 保留先前參考價 JPY 328,680，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1993,7 +2021,10 @@
       "海外風險：TWD 為匯率換算參考，未含國際運費與進口稅；須另核對插頭／電壓、安裝責任及台灣保固。"
     ],
     "description": "想在衣櫃旁放一台左開門電子衣櫥，這款日規 Smart Closet 寬 45 公分，能吊掛 3 件衣物。外套沾上味道可用 nanoe X 消臭，另有蒸氣除皺和熱泵乾燥。",
-    "descriptionSources": ["https://panasonic.jp/smartcloset/products/HCC-R600AR.html", "https://www.sofmap.com/product_detail.aspx?sku=24993039"],
+    "descriptionSources": [
+      "https://panasonic.jp/smartcloset/products/HCC-R600AR.html",
+      "https://www.sofmap.com/product_detail.aspx?sku=24993039"
+    ],
     "pros": [
       "69 kg 與 173.4 cm 高度相對緊湊",
       "nanoe X、蒸氣皺褶與熱泵乾燥",

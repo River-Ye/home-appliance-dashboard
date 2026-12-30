@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29",
+  "checkedAt": "2026-12-30",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -117097,6 +117097,86 @@
       "representativeSources": [],
       "candidateReviews": [],
       "reviewerNote": "查核 Panasonic NR-E473BR-C1 淺灰米右開五門冰箱。比對完整尾碼及系列名稱，三個論壇皆未見該款的候選原文。沒有把不同容量的 NR-E417XT、NR-E509XT 或通路評分併入。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "refrigerator-panasonic-nr-e419xt-w1",
+      "category": "refrigerator",
+      "brand": "Panasonic",
+      "model": "NR-E419XT-W1",
+      "name": "日製 406L 日系上質五門變頻冰箱（月霜白）",
+      "reviewBatch": "refrigerator",
+      "decision": "no_common_issue",
+      "reviewedAt": "2026-12-30",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+        }
+      ],
+      "candidateDisposition": "分別查閱 Mobile01、PTT 與 Dcard 的 NR-E419XT-W1 使用心得、問題與故障搜尋結果，另以 NR-E419XT 交叉搜尋，未取得同型號使用者文章。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "Panasonic NR-E419XT-W1 為月霜白 406L 五門款。三站完整 W1 尾碼及不帶色碼的查詢皆未見同款候選，未將舊款 E417XT、其他容量或賣場促銷列為獨立回報。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "keyboard-asus-rog-strix-morph-96-x-storm",
+      "category": "keyboard",
+      "brand": "ASUS",
+      "model": "90MP055G-BKTA30",
+      "name": "ROG Strix Morph 96 X Wireless（中文 ROG NX 暴風軸 V2）",
+      "reviewBatch": "keyboard",
+      "decision": "no_common_issue",
+      "reviewedAt": "2026-12-30",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"90MP055G-BKTA30\" ASUS (開箱 OR 心得 OR 問題 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%2290MP055G-BKTA30%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"90MP055G-BKTA30\" ASUS (故障 OR 災情 OR 心得)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2290MP055G-BKTA30%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"90MP055G-BKTA30\" ASUS 鍵盤 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%2290MP055G-BKTA30%22%20ASUS%20%E9%8D%B5%E7%9B%A4%20%E5%95%8F%E9%A1%8C"
+        }
+      ],
+      "candidateDisposition": "三站以 90MP055G-BKTA30 完整料號查詢均無候選。另以 Morph 96 X 暴風軸搜尋只見零售商商品資訊，沒有同款原使用者故障回報。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "逐一檢視 90MP055G-BKTA30 中文 STORM V2 的公開搜尋。未把雪軸 90MP055F-BKTA30 或無 X 的 Morph 96 評論併入。私人社團和未收錄文章不在範圍內。",
       "attestation": "manual_cross_site_search_reviewed_no_candidate"
     }
   ]

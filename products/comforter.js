@@ -1323,6 +1323,19 @@
   {
     const product = products.find(({ id }) => id === "comforter-hola-wool-016788505");
     Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 2108,
+        "currency": "TWD",
+        "converted": 2108,
+        "sourceUrl": "https://www.hola.com.tw/p/016788505",
+        "sourceTitle": "HOLA 和樂家居｜100%可水洗法國羊毛防蟎冬被雙人（016788505）",
+        "evidenceSnippet": "2026-12-18 至 12-22，HOLA 商品 016788505 連續五天標示精選抗寒商品 85 折，單件由 NT$2,480 降至 NT$2,108，可加入購物車。12-23 恢復 NT$2,480。",
+        "sourceKind": "retailer_promo",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 180 × 210 公分雙人款，填充 1.4 公斤法國羊毛。採當日原頁的單件折後價，不計任選三件、滿額優惠或個人折價券。"
+      },
       "price": {
         "currency": "TWD",
         "amount": 2480,
@@ -1339,6 +1352,19 @@
   {
     const product = products.find(({ id }) => id === "comforter-hola-wool-016788504");
     Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 1853,
+        "currency": "TWD",
+        "converted": 1853,
+        "sourceUrl": "https://www.hola.com.tw/p/016788504",
+        "sourceTitle": "HOLA 和樂家居｜100%可水洗法國羊毛防蟎冬被單人（016788504）",
+        "evidenceSnippet": "2026-12-18 至 12-22，HOLA 商品 016788504 連續五天標示精選抗寒商品 85 折，單件由 NT$2,180 降至 NT$1,853，可加入購物車。12-23 恢復 NT$2,180。",
+        "sourceKind": "retailer_promo",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 150 × 210 公分單人款，填充 1.1 公斤法國羊毛。採當日原頁的單件折後價，不計任選三件、滿額優惠或個人折價券。"
+      },
       "price": {
         "currency": "TWD",
         "amount": 2180,
@@ -1457,6 +1483,19 @@
   {
     const product = products.find(({ id }) => id === "comforter-hola-down-014301109");
     Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 3128,
+        "currency": "TWD",
+        "converted": 3128,
+        "sourceUrl": "https://www.hola.com.tw/p/014301109",
+        "sourceTitle": "HOLA 和樂家居｜90/10可水洗長效防蟎羽絨薄被單人（014301109）",
+        "evidenceSnippet": "2026-12-18 至 12-22，HOLA 商品 014301109 連續五天標示精選抗寒商品 85 折，單件由 NT$3,680 降至 NT$3,128，可加入購物車。12-23 恢復 NT$3,680。",
+        "sourceKind": "retailer_promo",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 150 × 210 公分單人薄被，填充 300 公克，羽絨佔 90%。採當日原頁的單件折後價，不計任選三件、滿額優惠或個人折價券。"
+      },
       "price": {
         "currency": "TWD",
         "amount": 3680,
@@ -2660,8 +2699,8 @@
         "amount": 1112,
         "converted": 1112,
         "basis": "retailer_current",
-        "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-21 PChome 同QFAV6Z-A9009HY1D公開價NT$1,112，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+        "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+        "note": "PChome QFAV6Z-A9009HY1D 單件 NT$1,112。未另扣個人券、點數或信用卡回饋。"
       },
       "buyLabel": "PChome 24h",
       "historicalLow": {

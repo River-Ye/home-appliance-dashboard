@@ -4780,10 +4780,10 @@
       "currency": "TWD",
       "amount": 59850,
       "converted": 59850,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "由原多商品比較頁改為直接指向同型 HP-600。Yahoo 專頁主價 NT$59,850，立即購買與加入購物車可用，公開單件 95 折截至 2029-11-30T13:27:59+08:00；廠商聯絡約定送貨。"
+      "note": "Yahoo 購物中心一體式熱泵 HP-600，單件 95折 NT$59,850。本商品刊登至 2028/02/04 14:32:59，早於活動截止時間 2029/11/30 13:27:59（台灣時間）。未扣點數或個人回饋。由廠商聯絡約定送貨時間。"
     },
     "installation": {
       "status": "included_basic",
@@ -4807,7 +4807,10 @@
       "安裝／加價：通路公開價標示含基本安裝；偏遠、樓層、吊掛、基礎與超額配管配電另計"
     ],
     "description": "狹長型設備區想放下一體式熱泵，可先比對 65 公分寬、41 公分深的機身。內建 150 公升儲槽，以電子恆溫維持日常用水溫度。",
-    "descriptionSources": ["https://www.suntek.com.tw/productdetail_en.php?id=119", "https://tw.buy.yahoo.com/gdsale/%E5%96%84%E9%A8%B0-%E5%AE%B6%E7%94%A8%E5%9E%8B%E4%B8%80%E9%AB%94%E5%BC%8F%E7%86%B1%E6%B3%B5%E7%86%B1%E6%B0%B4%E5%99%A8HP-600-10812025.html"],
+    "descriptionSources": [
+      "https://www.suntek.com.tw/productdetail_en.php?id=119",
+      "https://tw.buy.yahoo.com/gdsale/%E5%96%84%E9%A8%B0-%E5%AE%B6%E7%94%A8%E5%9E%8B%E4%B8%80%E9%AB%94%E5%BC%8F%E7%86%B1%E6%B3%B5%E7%86%B1%E6%B0%B4%E5%99%A8HP-600-10812025.html"
+    ],
     "pros": [
       "以熱泵搬運熱能，長期用電效率通常優於純電熱",
       "具台灣公開售價、電力規格與在地保固資訊",

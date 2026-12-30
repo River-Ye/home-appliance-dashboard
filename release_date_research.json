@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-29T05:27:56.249Z",
-    "total": 1377,
-    "researchedThisRun": 1,
+    "checkedAt": "2026-12-30T07:49:47.761+08:00",
+    "total": 1379,
+    "researchedThisRun": 2,
     "found": 401,
-    "missing": 976,
+    "missing": 978,
     "byConfidence": {
       "official": 195,
-      "not_found": 973,
+      "not_found": 975,
       "retailer_explicit": 27,
       "credible_article": 57,
       "high": 92,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "只採明示該型號上市或發表時間的來源，日期精度依據原文。既有逐筆日期與來源維持不變。",
-    "scopeNote": "新增 Panasonic NR-E473BR-C1。沒有查到明示上市時間，保留既有各款的原證據日期。"
+    "scopeNote": "本批查核 Panasonic NR-E419XT-W1 及 ASUS 90MP055G-BKTA30，未找到明示台灣版本上市日的原頁。其他商品保留既有證據日期。"
   },
   "results": [
     {
@@ -43045,6 +43045,62 @@
           "title": "Panasonic國際牌冰箱 468公升、日製變頻五門冰箱 NR-E473BR-C1淺灰米",
           "outcome": "購買頁列有單價與安裝說明，未標發售日。"
         }
+      ]
+    },
+    {
+      "id": "refrigerator-panasonic-nr-e419xt-w1",
+      "category": "refrigerator",
+      "brand": "Panasonic",
+      "model": "NR-E419XT-W1",
+      "name": "日製 406L 日系上質五門變頻冰箱（月霜白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "checkedAt": "2026-12-30",
+      "query": "\"NR-E419XT-W1\" 台灣 新上市 發售 新品 Panasonic 實際上市日期",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "auditDisposition": "confirmed_not_found",
+      "reason": "原廠網頁、台灣官方商城及節能標章均未指明本款發售時間。未採認證起日、店家上架時間或通路活動日期。",
+      "checkedSources": [
+        {
+          "url": "https://www.panasonic.com/tw/consumer/refrigerator/five-door/nr-e419xt.html",
+          "title": "五門電冰箱 日系上質系列 無邊框霧面鋼板 NR-E419XT - Panasonic 台灣",
+          "outcome": "NR-E419XT 月霜白 W1 提供機身規格與節能活動資訊，未明示上市時間。"
+        },
+        {
+          "url": "https://ea03.moeaea.gov.tw/e0410/01/purchasing/product/fprint.aspx?itemp0=76413",
+          "title": "節能標章全球資訊網",
+          "outcome": "證書 1150722 於 2026-08-20 生效，非發售日。"
+        },
+        {
+          "url": "https://pstw.panasonic.com.tw/Shop/product/detail/IKQ1QFY84NKIUSQ3DRGQ/NR-E419XT-W1",
+          "title": "406L五門日系上質系列無邊框霧面鋼板電冰箱 NR-E419XT - Panasonic 台灣松下官方購物商城",
+          "outcome": "官方商城提供 406L 規格與配送方式，未明示發售時間。"
+        }
+      ]
+    },
+    {
+      "id": "keyboard-asus-rog-strix-morph-96-x-storm",
+      "category": "keyboard",
+      "brand": "ASUS",
+      "model": "90MP055G-BKTA30",
+      "name": "ROG Strix Morph 96 X Wireless（中文 ROG NX 暴風軸 V2）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://rog.asus.com/tw/keyboards/keyboards/aura-rgb/rog-strix-morph-96-x-wireless/",
+      "sourceTitle": "ROG Strix Morph 96 X Wireless｜三模客製化無線電競鍵盤｜ROG 台灣",
+      "evidenceSnippet": "ASUS 台灣產品介紹及兩間同料號通路未列台灣中文暴風軸版上市日期。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-30",
+      "reason": "無台灣 90MP055G-BKTA30 發售公告，不採促銷起日及圖檔月份。",
+      "query": "\"90MP055G-BKTA30\" 台灣 上市 發售 date ROG Strix Morph 96 X Wireless",
+      "checkedSources": [
+        "https://rog.asus.com/tw/keyboards/keyboards/aura-rgb/rog-strix-morph-96-x-wireless/",
+        "https://www.3ctown.com.tw/product_show.php?product_code=0000000099915",
+        "https://www.sanjing3c.com.tw/prod.php?id=KEYAS054A"
       ]
     }
   ]

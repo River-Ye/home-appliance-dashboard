@@ -436,8 +436,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16554,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 16525,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Breville Joule Oven Air Fryer Pro 同規格原購買頁公開價 USD 499.95，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -453,7 +453,9 @@
       "App 輔助"
     ],
     "description": "初次烤整雞想跟著食譜操作，可用手機 App 輔助設定烘烤步驟。這款美規 120V 智慧烤箱也能氣炸，共有十三種預設功能。",
-    "descriptionSources": ["https://www.breville.com/en-us/product/bov950"],
+    "descriptionSources": [
+      "https://www.breville.com/en-us/product/bov950"
+    ],
     "pros": [
       "烤箱與氣炸能力強",
       "智慧食譜體驗佳"
@@ -1992,9 +1994,9 @@
       "currency": "TWD",
       "amount": 41724,
       "converted": 41724,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome VE8966 單件 NT$41,724。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-30 PChome VE8966 單件 NT$41,724。單件享 95 折，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
@@ -2008,7 +2010,10 @@
       "多功能"
     ],
     "description": "規劃整排廚具，想在同一個位置蒸魚、烤麵包和微波復熱，可以預留空間給這款變頻蒸烘烤微波爐。機身寬 59.5 公分，開孔前需另核對安裝圖。",
-    "descriptionSources": ["https://www.svago-kitchens.com.tw/Product/View/81491", "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI"],
+    "descriptionSources": [
+      "https://www.svago-kitchens.com.tw/Product/View/81491",
+      "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI"
+    ],
     "pros": [
       "多合一且外型較整合",
       "適合規劃家電櫃"
@@ -2406,8 +2411,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 14873,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 449.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -2425,7 +2430,9 @@
       "120V 美規；PFAS／PTFE-free 玻璃烹調容器"
     ],
     "description": "冷掉的炸物想熱透又保有酥脆外皮，可用 FusionCrisp 結合微波和氣炸。這台美規 120V 機型採平板式爐腔，配約 5.2 公升玻璃籃。",
-    "descriptionSources": ["https://www.sharkninja.com/ninja-crispi-microwave/MW101.html"],
+    "descriptionSources": [
+      "https://www.sharkninja.com/ninja-crispi-microwave/MW101.html"
+    ],
     "pros": [
       "微波與氣炸真正整合，能快速加熱後再做酥脆表面",
       "5.5qt PFAS／PTFE-free 玻璃籃可直接備料、烹調與上桌",

@@ -1403,8 +1403,8 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-27 PChome 同RZ02-03330400-R3M1公開價NT$990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "PChome RZ02-03330400-R3M1 單件 NT$990。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1427,7 +1427,10 @@
       "隨附配件：滑鼠墊；其他配件所查頁未標示"
     ],
     "description": "全尺寸鍵盤旁還想留大範圍甩鼠空間，這張黑面綠底 XXL 長桌墊有 94 × 41 公分。微織布面兼顧滑動和急停，整張厚 4 毫米，底部有防滑設計。",
-    "descriptionSources": ["https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2", "https://24h.pchome.com.tw/prod/DCBF0P-A900HPP42"],
+    "descriptionSources": [
+      "https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2",
+      "https://24h.pchome.com.tw/prod/DCBF0P-A900HPP42"
+    ],
     "pros": [
       "官方明示XXL寬深與4mm厚度",
       "可同放鍵盤與低靈敏度滑鼠活動區",
@@ -2805,11 +2808,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 1290,
-      "converted": 1290,
+      "amount": 1127,
+      "converted": 1127,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "PC PARTY 凱璇資訊 QcK Heavy XXL 黑色 公開售價 NT$1,290。未另扣會員優惠、點數或刷卡回饋。"
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "PC PARTY 單張黑色 67500，900 × 400 × 4 mm，促銷價 NT$1,127。未另扣會員優惠。"
     },
     "installation": {
       "status": "not_stated",
@@ -2832,7 +2835,10 @@
       "隨附配件：滑鼠墊；其他配件未標示"
     ],
     "description": "喜歡厚實的布面桌墊，這張黑色 QcK Heavy XXL 厚 4 毫米，底層是加厚防滑橡膠。90 × 40 公分的微織布面能同時放鍵盤和滑鼠，可輕柔手洗。",
-    "descriptionSources": ["https://us.maxgaming.com/us/mousepads/qck-xxl", "https://www.pcparty.com.tw/products/steelseries-qck-heavy-xxl-gaming-mousepad"],
+    "descriptionSources": [
+      "https://us.maxgaming.com/us/mousepads/qck-xxl",
+      "https://www.pcparty.com.tw/products/steelseries-qck-heavy-xxl-gaming-mousepad"
+    ],
     "pros": [
       "900mm寬的鍵鼠共用桌面",
       "可依官方方法手洗",
@@ -2904,11 +2910,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 1290,
-      "converted": 1290,
+      "amount": 1227,
+      "converted": 1227,
       "basis": "retailer_current",
-      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
-      "note": "PC PARTY 目前選中 Speed L 63430（490 × 420 × 3.5 mm），排除 XL 63431。 原頁單件 TWD 1,290，可選購。"
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "PC PARTY 預選 Speed L 63430，單張 NT$1,227。未採 XL 63431 或會員折抵。"
     },
     "installation": {
       "status": "not_stated",
@@ -2931,7 +2937,10 @@
       "隨附配件：滑鼠墊；其他配件未標示"
     ],
     "description": "快速轉身、連續追蹤目標時想減少滑鼠拖曳感，這張速度型布墊採低摩擦表面和氯丁橡膠泡棉底。49 × 42 公分的面積方便用整隻手臂移動滑鼠。",
-    "descriptionSources": ["https://www.maxgaming.com/en/mousepads/steelseries-qck-performance-l-speed", "https://www.pcparty.com.tw/products/steelseries-qck-perf-speed-gaming-mousepad-performance"],
+    "descriptionSources": [
+      "https://www.maxgaming.com/en/mousepads/steelseries-qck-performance-l-speed",
+      "https://www.pcparty.com.tw/products/steelseries-qck-perf-speed-gaming-mousepad-performance"
+    ],
     "pros": [
       "明確區分Speed表面",
       "低輪廓縫邊",

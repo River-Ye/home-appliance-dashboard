@@ -849,8 +849,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6887,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 6875,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -864,7 +864,9 @@
       "2.5GbE PoE+ uplink"
     ],
     "description": "裝潢時已在天花板留網路線，可部署這款美規三頻 Wi-Fi 7 基地台。上行支援 2.5GbE，需搭配 PoE+ 供電與既有路由器，並確認當地頻段規範。",
-    "descriptionSources": ["https://store.ui.com/us/en/category/all-wifi/products/u7-pro"],
+    "descriptionSources": [
+      "https://store.ui.com/us/en/category/all-wifi/products/u7-pro"
+    ],
     "pros": [
       "UniFi 生態系完整，適合 gateway、switch、AP 一起管理",
       "官方美國通路售價清楚，規格與產品線更新快"
@@ -932,8 +934,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5795,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 5784,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -947,7 +949,9 @@
       "Gigabit PoE uplink"
     ],
     "description": "辦公室有 Gigabit 交換器，想在天花板增加一個 Wi-Fi 6 訊號點，可選美規六串流基地台。需備妥 PoE 供電，透過 UniFi Network 管理。",
-    "descriptionSources": ["https://store.ui.com/us/en/category/all-wifi/products/u6-pro"],
+    "descriptionSources": [
+      "https://store.ui.com/us/en/category/all-wifi/products/u6-pro"
+    ],
     "pros": [
       "UniFi 生態系完整，適合 gateway、switch、AP 一起管理",
       "官方美國通路售價清楚，規格與產品線更新快"
@@ -1052,8 +1056,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3609,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 3603,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1067,7 +1071,9 @@
       "2.5GbE PoE uplink"
     ],
     "description": "想在小型工作室的天花板裝一台輕巧的 Wi-Fi 7 基地台，美規 U7 Lite 提供四個空間串流與 2.5GbE 上行，需有路由器及 PoE 電源。",
-    "descriptionSources": ["https://store.ui.com/us/en/category/all-wifi/products/u7-lite"],
+    "descriptionSources": [
+      "https://store.ui.com/us/en/category/all-wifi/products/u7-lite"
+    ],
     "pros": [
       "UniFi 生態系完整，適合 gateway、switch、AP 一起管理",
       "官方美國通路售價清楚，規格與產品線更新快"
@@ -1543,8 +1549,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4702,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 4693,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1558,7 +1564,9 @@
       "Gigabit PoE uplink"
     ],
     "description": "走廊天花板只有一條網路線，這款美規小型 Wi-Fi 6 基地台可透過 PoE 取電。提供四個空間串流，適合已有 UniFi 管理環境的住家。",
-    "descriptionSources": ["https://store.ui.com/us/en/category/all-wifi/products/u6-plus"],
+    "descriptionSources": [
+      "https://store.ui.com/us/en/category/all-wifi/products/u6-plus"
+    ],
     "pros": [
       "UniFi 生態系完整，適合 gateway、switch、AP 一起管理",
       "官方美國通路售價清楚，規格與產品線更新快"
@@ -1650,8 +1658,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10165,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 10147,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1665,7 +1673,9 @@
       "2.5GbE PoE+ uplink"
     ],
     "description": "開放式工作區有多台新款筆電，可用八串流 Wi-Fi 7 吸頂基地台搭配 2.5GbE 上行。美規機種需確認 6 GHz 可用範圍並備妥 PoE+ 供電。",
-    "descriptionSources": ["https://store.ui.com/us/en/category/all-wifi/products/u7-pro-max"],
+    "descriptionSources": [
+      "https://store.ui.com/us/en/category/all-wifi/products/u7-pro-max"
+    ],
     "pros": [
       "UniFi 生態系完整，適合 gateway、switch、AP 一起管理",
       "官方美國通路售價清楚，規格與產品線更新快"
@@ -2351,11 +2361,11 @@
     "name": "BE3600 雙頻 Gigabit Wi-Fi 7 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 2099,
-      "converted": 2099,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 2299,
+      "converted": 2299,
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome Archer BE220 單件 NT$2,099。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome Archer BE220 單件 NT$2,299。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFLVA900K13CR/000001_1779257487.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAN09-A900IK1F1",
@@ -2367,7 +2377,10 @@
       "Gigabit 有線埠"
     ],
     "description": "租屋套房想讓新手機用 Wi-Fi 7，桌上型電腦則維持 Gigabit 有線連線，可選這台 BE3600 雙頻路由器。另支援 VPN，方便規劃遠端工作。",
-    "descriptionSources": ["https://www.tp-link.com/tw/home-networking/wifi-router/archer-be220/", "https://24h.pchome.com.tw/prod/DRAN09-A900IK1F1"],
+    "descriptionSources": [
+      "https://www.tp-link.com/tw/home-networking/wifi-router/archer-be220/",
+      "https://24h.pchome.com.tw/prod/DRAN09-A900IK1F1"
+    ],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
@@ -6331,9 +6344,9 @@
   "price": {
     "currency": "HKD",
     "amount": 899,
-    "converted": 3798,
+    "converted": 3791,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-29 匯率換算",
+    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-30 匯率換算",
     "note": "香港單入版原廠行貨，未含國際運費及進口稅。購買前請確認跨境配送、變壓器電壓、插頭與台灣保固。"
   },
   "installation": {
@@ -6350,7 +6363,9 @@
     "支援 WPA3，使用 LinksysNOW 網頁介面設定，無需安裝 App"
   ],
   "description": "想用瀏覽器直接設定網路，香港單入版可透過 LinksysNOW 操作。這台雙頻 Wi-Fi 7 節點只有一個 2.5G 埠，接上有線外網後就沒有空埠接桌機。",
-  "descriptionSources": ["https://www.obstore.com.hk/products/linksys-velop-micro-7-mesh-be5000-wifi-7-system?variant=45167245066431"],
+  "descriptionSources": [
+    "https://www.obstore.com.hk/products/linksys-velop-micro-7-mesh-be5000-wifi-7-system?variant=45167245066431"
+  ],
   "pros": [
     "主機與子節點可使用同一款硬體，方便分次擴充",
     "可直接用瀏覽器設定，支援 2.5 Gbps 網際網路連線"

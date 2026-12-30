@@ -869,10 +869,10 @@
     "name": "BRAVIA 8 65 型 XR OLED 4K HDR Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 93900,
-      "converted": 93900,
-      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
-      "note": "PChome Y-65XR80 單機公開價 NT$93,900，未扣折價券、贈品或登記回饋。",
+      "amount": 84510,
+      "converted": 84510,
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "PChome Y-65XR80 單件 NT$84,510。單件折扣價，活動至 2026/12/30 09:00:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD06A900HLBJO/000001_1776334113.jpg",
@@ -888,7 +888,10 @@
       "手機投影：AirPlay / Chromecast"
     ],
     "description": "喜歡晚上看懸疑片，這台 65 吋 OLED 能讓暗處保持深黑。內建 Google TV，含底座深約 24.8 公分，方便先量好電視櫃。",
-    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/televisions-projectors-monitors/y-65xr80/specifications", "https://24h.pchome.com.tw/prod/DPAD06-A900HLBJO"],
+    "descriptionSources": [
+      "https://www.sony.com.tw/zh/electronics/support/televisions-projectors-monitors/y-65xr80/specifications",
+      "https://24h.pchome.com.tw/prod/DPAD06-A900HLBJO"
+    ],
     "pros": [
       "同尺寸規格可直接比價",
       "台灣通路資訊與圖片完整"
@@ -2022,10 +2025,10 @@
     "name": "65型 4K QLED 120Hz Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 15990,
-      "converted": 15990,
-      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
-      "note": "PChome CQ-65QX250 單件 NT$15,990。未扣個人券、點數或信用卡回饋。",
+      "amount": 14391,
+      "converted": 14391,
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "PChome CQ-65QX250 單件 NT$14,391。已按單件 9 折計算，活動至 2026/12/30 08:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
@@ -2041,7 +2044,10 @@
       "手機投影：AirPlay / Chromecast"
     ],
     "description": "平常看 4K 串流，偶爾打電動，這台 65 吋 QLED 有 Google TV 和 DLG 遊戲模式。標示的 120Hz 指的是開啟倍頻後的更新率。",
-    "descriptionSources": ["https://www.heran.com.tw/product/cq-65qx250/", "https://24h.pchome.com.tw/prod/DPADTO-A900JNMOP"],
+    "descriptionSources": [
+      "https://www.heran.com.tw/product/cq-65qx250/",
+      "https://24h.pchome.com.tw/prod/DPADTO-A900JNMOP"
+    ],
     "pros": [
       "支援 120 Hz DLG 動態顯示",
       "適合預算型客廳"

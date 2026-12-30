@@ -217,9 +217,9 @@
       "currency": "TWD",
       "amount": 11305,
       "converted": 11305,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-29 Yahoo 購物中心 HT-B600 單件 NT$11,305。所列金額已按 95 折計算，活動至 2026/12/29 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-30 Yahoo 購物中心 HT-B600 單件 NT$11,305。單件享 95 折，活動至 2026/12/30 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMC1Q/000001_1781726516.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613",
@@ -233,7 +233,10 @@
       "重量：主機 3.1 kg；重低音 7.7 kg"
     ],
     "description": "沙發背後沒地方擺喇叭，這組 3.1.2 聲道聲霸加無線重低音就能播放杜比全景聲，適合用兩件式音響在客廳看動作片。",
-    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-b600/specifications", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613"],
+    "descriptionSources": [
+      "https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-b600/specifications",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613"
+    ],
     "pros": [
       "價格好入手",
       "對白與低頻改善明顯"
@@ -318,9 +321,9 @@
       "currency": "TWD",
       "amount": 19314,
       "converted": 19314,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-29 Yahoo 購物中心 HT-A7100 單件 NT$19,314。所列金額已按 95 折計算，活動至 2026/12/29 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-30 Yahoo 購物中心 HT-A7100 單件 NT$19,314。單件享 95 折，活動至 2026/12/30 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
@@ -336,7 +339,10 @@
       "重量：主機 4.6 kg"
     ],
     "description": "想把遊戲主機先接聲霸再接電視，Bar 7 支援 4K 120Hz 影像直通和 VRR。九個單體搭配空間校正，能依客廳配置調整音場。",
-    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-a7100/specifications", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565"],
+    "descriptionSources": [
+      "https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-a7100/specifications",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565"
+    ],
     "pros": [
       "單件式即可提供天空聲道與寬廣音場",
       "HDMI 2.1 遊戲直通規格完整"
@@ -1138,8 +1144,8 @@
       "currency": "TWD",
       "amount": 9491,
       "converted": 9491,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 Yahoo 購物中心 HT-S40R 單件 NT$9,491。所列金額已按 95 折計算，活動至 2026/12/29 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "2026-12-30 Yahoo 購物中心 HT-S40R 單件 NT$9,491。單件享 95 折，活動至 2026/12/30 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
@@ -1154,7 +1160,10 @@
       "重量：主機 2 kg；無線擴大器 0.8 kg；重低音 7.8 kg"
     ],
     "description": "想從電視內建喇叭升級到實體 5.1 聲道，這套附重低音與後環繞喇叭。週末在客廳打掃時，還能用手機藍牙播放音樂。",
-    "descriptionSources": ["https://www.sony.com.tw/en/electronics/sound-bars/ht-s40r/specifications", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12241542"],
+    "descriptionSources": [
+      "https://www.sony.com.tw/en/electronics/sound-bars/ht-s40r/specifications",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12241542"
+    ],
     "pros": [
       "安裝門檻低",
       "可快速補強電視音場"
@@ -1659,9 +1668,9 @@
       "currency": "TWD",
       "amount": 25180,
       "converted": 25180,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-29 Yahoo 購物中心 HT-A8000 單件 NT$25,180。所列金額已按 95 折計算，活動至 2026/12/29 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "2026-12-30 Yahoo 購物中心 HT-A8000 單件 NT$25,180。單件享 95 折，活動至 2026/12/30 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165",
@@ -1675,7 +1684,10 @@
       "重量：主機 4.7 kg"
     ],
     "description": "電視櫃只想擺一支聲霸，Bar 8 把 11 個單體放進同一機身，搭配空間音場技術播放杜比全景聲電影，適合沙發靠牆的客廳。",
-    "descriptionSources": ["https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-a8000/specifications", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165"],
+    "descriptionSources": [
+      "https://www.sony.com.tw/zh/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-a8000/specifications",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165"
+    ],
     "pros": [
       "音場與人聲強化表現好",
       "適合 Sony 電視搭配"
@@ -2073,8 +2085,8 @@
     "price": {
       "currency": "USD",
       "amount": 1299.99,
-      "converted": 43046,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 42968,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "Marshall 美國 Heston 120，官網兩次顯示 USD 1299.99，可加入購物袋。未含國際運費、進口稅，電壓、插頭、台灣保固及配送地區需另確認。"
     },
@@ -2091,7 +2103,10 @@
       "重量：主機 7.04 kg"
     ],
     "description": "客廳音響同時拿來打電動和聽歌，Heston 120 支援 4K 120Hz 影像直通，也能用 AirPlay 2 或 Google Cast 播放手機音樂。",
-    "descriptionSources": ["https://www.marshall.com/gb/en/product/heston-120", "https://www.marshall.com/us/en/product/heston-120"],
+    "descriptionSources": [
+      "https://www.marshall.com/gb/en/product/heston-120",
+      "https://www.marshall.com/us/en/product/heston-120"
+    ],
     "pros": [
       "5.1.2 聲道與雙後置低音單體規格完整",
       "外觀辨識度高，音樂串流支援完整"
@@ -2116,14 +2131,14 @@
       "status": "found",
       "amount": 999.99,
       "currency": "USD",
-      "converted": 33112,
+      "converted": 33052,
       "sourceUrl": "https://www.marshall.com/us/en/product/heston-120",
       "sourceTitle": "Marshall 美國官網｜Heston 120 黑色聲霸（1006887）",
       "evidenceSnippet": "2026-12-13、12-15、12-21 與 12-27（台灣時間），Marshall 美國官網 Heston 120 黑色單機（1006887）由 USD 1,299.99 特價至 USD 999.99，可加入購物袋，預估 2 個工作天送達美國境內。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
       "checkedAt": "2026-12-28",
-      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-29 USD/TWD 匯率換算。"
+      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-30 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2176,8 +2191,8 @@
     "price": {
       "currency": "USD",
       "amount": 699.99,
-      "converted": 23178,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 23136,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "Marshall 美國 Heston 60，官網兩次顯示 USD 699.99，可加入購物袋。未含國際運費、進口稅，電壓、插頭、台灣保固及配送地區需另確認。"
     },
@@ -2194,7 +2209,9 @@
       "重量：主機 2.76 kg"
     ],
     "description": "想把舊播放器和新電視接到同一支聲霸，這款小型 5.1 聲道機種有 3.5mm 類比輸入和 HDMI eARC，還能另接主動式重低音。",
-    "descriptionSources": ["https://www.marshall.com/us/en/product/heston-60?pid=1008949"],
+    "descriptionSources": [
+      "https://www.marshall.com/us/en/product/heston-60?pid=1008949"
+    ],
     "pros": [
       "尺寸較短，桌面與壁掛彈性高",
       "支援 DTS:X 與主流 Wi-Fi 串流"
@@ -2220,14 +2237,14 @@
       "status": "found",
       "amount": 499.99,
       "currency": "USD",
-      "converted": 16556,
+      "converted": 16526,
       "sourceUrl": "https://www.marshall.com/us/en/product/heston-60?pid=1008949",
       "sourceTitle": "Marshall 美國官網｜Heston 60 黑色聲霸（1008949）",
       "evidenceSnippet": "2026-12-13、12-15、12-21 與 12-27（台灣時間），Marshall 美國官網 Heston 60 黑色單機（1008949）由 USD 699.99 特價至 USD 499.99，可加入購物袋，預估 2 個工作天送達美國境內。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
       "checkedAt": "2026-12-28",
-      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-29 USD/TWD 匯率換算。"
+      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-30 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2603,7 +2620,10 @@
       "重量：主機 5.93 kg；後環繞喇叭每只 1.3 kg；重低音 12 kg"
     ],
     "description": "想在開放式客廳臨時架設家庭劇院，這組 11.1.4 聲道聲霸的無線後環繞可拆下使用，標示續航最長 10 小時，另有雙 8 吋低音單體。",
-    "descriptionSources": ["https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfd85926a/pdfs/JBL_BAR_1300MK2_Specsheet_EN.pdf", "https://24h.pchome.com.tw/prod/DMAAHG-A900JK94E"],
+    "descriptionSources": [
+      "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwfd85926a/pdfs/JBL_BAR_1300MK2_Specsheet_EN.pdf",
+      "https://24h.pchome.com.tw/prod/DMAAHG-A900JK94E"
+    ],
     "pros": [
       "可拆式後環繞兼顧實體包圍感與彈性擺位",
       "六顆天空聲道與雙 8 吋重低音，電影沉浸規格完整",
@@ -2630,14 +2650,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 35865,
+      "converted": 35777,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-29 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-30 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3740,9 +3760,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23145,
+      "converted": 23104,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
     },
@@ -3763,7 +3783,9 @@
       "美國黑色版 SKU：BMULTUS1BLK；未含國際運費、進口稅與台灣保固"
     ],
     "description": "臥室電視櫃不大又想聽天空聲道，這款美規黑色 Beam Ultra 內有兩顆向上發聲單體。睡前追劇能開夜間模式，另有人聲增強功能。",
-    "descriptionSources": ["https://www.sonos.com/en-us/shop/beam-ultra"],
+    "descriptionSources": [
+      "https://www.sonos.com/en-us/shop/beam-ultra"
+    ],
     "pros": [
       "獨立向上發聲單體與對話增強，兼顧緊湊尺寸與 Atmos 高度音效",
       "可加購 Sonos 重低音與相容後環繞，支援 Wi-Fi、藍牙與 AirPlay 2"

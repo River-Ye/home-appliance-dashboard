@@ -1141,6 +1141,24 @@
   {
     const product = products.find(({ id }) => id === "bedsheet-hola-014366794");
     Object.assign(product, {
+      "historicalLow": {
+        "status": "found",
+        "amount": 3042,
+        "currency": "TWD",
+        "converted": 3042,
+        "sourceUrl": "https://www.hola.com.tw/p/014366794",
+        "sourceTitle": "HOLA 和樂家居｜查莉100%亞麻床包雙人 暮灰（014366794）",
+        "evidenceSnippet": "HOLA 於 2026-11-04 的商品 014366794 購物車價及 12-13 的同色雙人床包頁均列 NT$3,042，全館限時 9 折。12-14 單件回到 NT$3,380。",
+        "sourceKind": "retailer_promo",
+        "confidence": "medium",
+        "checkedAt": "2026-12-30",
+        "note": "限 150 × 186 公分暮灰雙人單件床包，排除四件組與其他顏色。採當日原頁的單件折後價，不計任選三件、滿額優惠或個人折價券。"
+      },
+      "cons": [
+        "售價高，亞麻初用觸感與自然皺褶不一定適合偏好平滑表面的人。",
+        "仍須依床墊實量與個人材質觸感決定",
+        "未查得雙人暮灰款的上市日，歷史單價只對應品號 014366794"
+      ],
       "price": {
         "currency": "TWD",
         "amount": 3380,
@@ -1684,9 +1702,9 @@
         "amount": 799,
         "converted": 799,
         "basis": "retailer_current",
-        "confidence": "2026-12-29 核對預購交期，金額保留為先前參考價",
+        "confidence": "2026-12-30 交期或供貨待確認",
         "retained": true,
-        "note": "2026-12-29 PChome 宜得利單人床包預購報價 NT$799，預計出貨 2027/01/05 至 2027/01/07。保留先前參考價，交期請向賣場確認。"
+        "note": "PChome 宜得利 2115100119403 單人床包 預購報價 NT$719，單件 9 折至 2026/12/30 23:59:59（台灣時間），預計 2027/01/06 至 2027/01/08 出貨。保留先前參考價，交期請向賣場確認。"
       },
       "buyLabel": "PChome（當日價格／供貨待確認）",
       "pros": [

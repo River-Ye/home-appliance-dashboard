@@ -2408,35 +2408,39 @@
       "currency": "TWD",
       "amount": 14990,
       "converted": 14990,
-      "confidence": "PChome 2026-07-28 exact-model 公開價；有正值 Price.Low 時優先於 Price.P"
+      "confidence": "2026-12-30 核對商品編號、主圖、單件售價及供貨條件",
+      "note": "PChome 南紡購物中心單台 NT$14,990，廠商出貨，不適用 24 小時到貨。未扣折價券或信用卡回饋。",
+      "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DSABW6A900JKTWS/000001_1783559760.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABW6-A900JKTWS",
-    "buyLabel": "PChome",
+    "image": "https://img.pchome.com.tw/cs/items/DSABW5A900JI7X5/000001_1778225361.jpg",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900JI7X5",
+    "buyLabel": "PChome（南紡購物中心）",
     "specs": [
       "27 吋",
       "2K/QHD",
       "QD-OLED",
       "280Hz",
-      "HDR400",
-      "重量：未標示（通路頁未明確列出）"
+      "VESA DisplayHDR True Black 400",
+      "重量：不含底座約 4.59 kg，含底座約 6.09 kg（原廠估值）"
     ],
     "description": "想用桌機玩 2K 280Hz 遊戲，偶爾也接筆電，這台 QD-OLED 的 USB-C 可傳影像，但供電上限 18W，筆電充電器建議留著。",
-    "descriptionSources": ["https://www.gigabyte.com/tw/Monitor/MO27Q2A/sp"],
+    "descriptionSources": [
+      "https://www.gigabyte.com/tw/Monitor/MO27Q2A/sp"
+    ],
     "pros": [
       "280Hz OLED",
       "內建喇叭",
       "價格中段"
     ],
     "cons": [
-      "庫存少",
+      "USB-C 的 18W 供電不足以替多數筆電充電",
       "OLED 保固細節要確認"
     ],
     "bestFor": "想要比 240Hz 更高、但不想上 360/480Hz 價格的人。",
     "recommendation": "OLED 中價推薦：規格完整，價格比頂級競技 OLED 友善。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "台灣通路列 3 年保固，亮暗點依技嘉認定。OLED 烙印的承保條件及送修方式請先向賣場確認。",
     "tags": [
       "OLED",
       "280Hz",
@@ -2493,6 +2497,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "賣場未列到府安裝。請先確認桌深與顯卡輸出，若另購支架須核對 VESA 孔距及不含底座的機身重量。"
     }
   },
   {
@@ -2508,13 +2516,13 @@
       "currency": "TWD",
       "amount": 7799,
       "converted": 7799,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 Yahoo 購物中心 VG2719U-4K 單件 NT$7,799。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-30 核對商品編號、主圖、單件售價及供貨條件",
+      "note": "PChome 單台 NT$7,799，倉庫出貨，配送時間依地區與結帳頁為準。未另扣點數或刷卡回饋。通路別名另寫 VG2708U-2K，請核對訂單與外箱均為 VG2719U-4K。",
       "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DSABEZA900K1N6R/000001_1782816950.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12115260",
-    "buyLabel": "Yahoo 購物中心（自營）",
+    "image": "https://img.pchome.com.tw/cs/items/DSABEZA900K0W5Y/000001_1779162858.jpg",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSABEZ-A900K0W5Y",
+    "buyLabel": "PChome",
     "specs": [
       "27 吋",
       "4K/UHD",
@@ -2524,7 +2532,9 @@
       "重量：不含底座 4.2 kg，淨重 6.2 kg"
     ],
     "description": "在家工作想少接幾條線，這台 27 吋 4K IPS 可透過 USB-C 傳輸影像並提供最高 96W 電力，還有可調整的支架與內建雙喇叭。",
-    "descriptionSources": ["https://www.viewsonic.com/tw/products/sheet/VG2719U-4K"],
+    "descriptionSources": [
+      "https://www.viewsonic.com/tw/products/sheet/VG2719U-4K"
+    ],
     "pros": [
       "4K 價格低",
       "USB-C",
@@ -2538,7 +2548,7 @@
     "recommendation": "4K CP 推薦：想要便宜 4K USB-C 工作螢幕，可以優先看它。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "Yahoo 自營賣場標示 3 年保固，範圍依原廠及通路條款，請保留購買證明。",
+    "warranty": "ViewSonic 台灣液晶螢幕全機保固 3 年，VG 系列另有 1 年無亮點保固，判定依原廠條款，請保留購買憑證。",
     "tags": [
       "4K",
       "USB-C",
@@ -2595,6 +2605,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "賣場未列到府安裝。請先確認桌深與顯卡輸出，若另購支架須核對 VESA 孔距及不含底座的機身重量。"
     }
   },
   {

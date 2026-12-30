@@ -1079,8 +1079,9 @@
       "amount": 2089,
       "converted": 2089,
       "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
-      "note": "全電商日本京瓷黑刃 16 cm，滿一件 95 折，未再扣回饋，可下單，公開價 NT$2,089。",
-      "basis": "retailer_current"
+      "note": "全電商日本京瓷黑刃 16 cm，滿一件 95 折，未再扣回饋，當時公開價 NT$2,089。原頁目前無法核實供貨，替代頁未標出完整料號。僅保留先前報價。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "全聯全電商",
@@ -1093,11 +1094,13 @@
       "原廠台灣代理商商品"
     ],
     "description": "切水梨或蘋果時若在意金屬味，可以用這把 16 公分黑刃陶瓷刀。刀刃以二氧化鋯製成，刀身輕薄，適合處理新鮮蔬果。",
-    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/189587"],
+    "descriptionSources": [
+      "https://pxbox.es.pxmart.com.tw/product/189587"
+    ],
     "pros": [
       "16cm 尺寸可作為日常蔬果與去骨肉類主力刀",
       "精密陶瓷不生鏽、不易殘留金屬味",
-      "全聯全電商 exact-model 頁可直接購買"
+      "刀身輕薄，適合切片與蔬果備料"
     ],
     "cons": [
       "不可切冷凍食品、骨頭、玉米等硬食材",

@@ -1202,9 +1202,9 @@
     "price": {
       "currency": "USD",
       "amount": 103.99,
-      "converted": 3443,
+      "converted": 3437,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。同版本供貨待確認，保留先前參考價。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
     },
@@ -1231,7 +1231,9 @@
       "隨附配件：本體、無線旋鈕；美國版完整盒裝與變壓器隨附內容購前確認"
     ],
     "description": "想讓遊戲桌同時有白光和 RGB 背景燈，可用無線旋鈕操作磁吸燈條。若要透過 Wi-Fi 搭配智慧家庭服務，需先確認販售地區支援。",
-    "descriptionSources": ["https://en.yeelight.com/product/led-screen-light-bar-pro/"],
+    "descriptionSources": [
+      "https://en.yeelight.com/product/led-screen-light-bar-pro/"
+    ],
     "pros": [
       "前後燈分工，可搭配智慧服務",
       "提供實體無線旋鈕",
@@ -1301,9 +1303,9 @@
     "price": {
       "currency": "USD",
       "amount": 79.99,
-      "converted": 2649,
+      "converted": 2644,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-24 Quntis 官網 F51BK 兩次查得 USD 79.99，同款標示有庫存。不同地區頁面另見 USD 69.99。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1329,7 +1331,10 @@
       "隨附配件：燈體、夾具、無線旋鈕（2顆AAA）、1.8mUSB線、說明書；變壓器未確認"
     ],
     "description": "睡前習慣在電腦旁讀書，可用無線旋鈕調整 51 公分直線燈條的亮度，並設定兩小時後關燈。前燈也能隨環境光自動調整。",
-    "descriptionSources": ["https://www.quntis.com/bn/blogs/support-manuals/user-manual-quntis-monitor-light-bar-focus-51-cm-20-1-inch-black", "https://www.quntis.com/products/monitor-light-bar-pro-with-remote-control-eye-care-technology-computer-monitor-lamp-with-auto-dimming-no-screen-glare"],
+    "descriptionSources": [
+      "https://www.quntis.com/bn/blogs/support-manuals/user-manual-quntis-monitor-light-bar-focus-51-cm-20-1-inch-black",
+      "https://www.quntis.com/products/monitor-light-bar-pro-with-remote-control-eye-care-technology-computer-monitor-lamp-with-auto-dimming-no-screen-glare"
+    ],
     "pros": [
       "5W前照工作燈，無RGB干擾",
       "自動調光與2小時定時",
@@ -1399,9 +1404,9 @@
     "price": {
       "currency": "USD",
       "amount": 85.99,
-      "converted": 2847,
+      "converted": 2842,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-13 Quntis FR52GY 同規格原購買頁公開價 USD 85.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1427,7 +1432,10 @@
       "隨附配件：燈體、夾具、遙控器及L形USB線；電池／變壓器隨附規格需確認"
     ],
     "description": "常離開座位接電話，52 公分感應掛燈會在靠近時亮起，離席約五分鐘後熄滅。無線遙控可分段調光，也能長按微調。",
-    "descriptionSources": ["https://www.quntis.com/de/blogs/support-manuals/user-manual-quntis-monitor-light-bar-focus-radar-52-cm-20-5-inch-grey", "https://www.quntis.com/products/quntis-screenlinear-deluxe-pro-monitor-light-bar-20-1-asymmetric-led-screen-light-with-touch-radar-sensor-high-cri-eye-care-illumination-stepless-dimming-remote-control-built-in-battery-grey"],
+    "descriptionSources": [
+      "https://www.quntis.com/de/blogs/support-manuals/user-manual-quntis-monitor-light-bar-focus-radar-52-cm-20-5-inch-grey",
+      "https://www.quntis.com/products/quntis-screenlinear-deluxe-pro-monitor-light-bar-20-1-asymmetric-led-screen-light-with-touch-radar-sensor-high-cri-eye-care-illumination-stepless-dimming-remote-control-built-in-battery-grey"
+    ],
     "pros": [
       "人體感應與環境光雙感測",
       "5W額定供電資訊明確",
@@ -1497,9 +1505,9 @@
     "price": {
       "currency": "USD",
       "amount": 84.99,
-      "converted": 2814,
+      "converted": 2809,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-13 Quntis F45BK 同規格原購買頁公開價 USD 84.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1525,7 +1533,10 @@
       "隨附配件：燈體、可調背夾、USB線、說明書；商品含遙控，電池／變壓器規格未確認"
     ],
     "description": "曲面螢幕上方想搭配弧形燈條，這款 45 公分前照燈可直接觸控，也能從座位用無線遙控器調整亮度，另支援自動感光。",
-    "descriptionSources": ["https://www.quntis.com/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-focus-45-cm-17-7-inch-black", "https://www.quntis.com/products/screenlinear-glow-for-curved-17-72inch"],
+    "descriptionSources": [
+      "https://www.quntis.com/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-focus-45-cm-17-7-inch-black",
+      "https://www.quntis.com/products/screenlinear-glow-for-curved-17-72inch"
+    ],
     "pros": [
       "曲線前照與自動調光",
       "燈體及遙控雙控制",
@@ -1595,9 +1606,9 @@
     "price": {
       "currency": "USD",
       "amount": 66.99,
-      "converted": 2218,
+      "converted": 2214,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-24 Quntis 官網 I51GY 兩次查得 USD 66.99，同款標示有庫存。不同地區頁面另見 USD 69.99。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1623,7 +1634,10 @@
       "隨附配件：燈體、夾具、遙控器與1.8m L形USB線；變壓器／電池規格未確認"
     ],
     "description": "工作時單開前燈，玩遊戲再切換成彩色背光或雙燈模式。51 公分直線燈條提供四段色溫，遙控器可選擇多種 RGB 燈效。",
-    "descriptionSources": ["https://www.quntis.com/blogs/support-manuals/user-manual-quntis-monitor-light-bar-im-51-cm-20-1-inch-grey", "https://www.quntis.com/products/quntis-rgb-pro-monitor-light-bar-with-remote-15-modes-gaming-backlight-4-colors-brightness-dimmable-fronlight-20-ra95-eye-care-monitor-lamp-no-screen-glare-upgraded-clip-for-all-monitor"],
+    "descriptionSources": [
+      "https://www.quntis.com/blogs/support-manuals/user-manual-quntis-monitor-light-bar-im-51-cm-20-1-inch-grey",
+      "https://www.quntis.com/products/quntis-rgb-pro-monitor-light-bar-with-remote-15-modes-gaming-backlight-4-colors-brightness-dimmable-fronlight-20-ra95-eye-care-monitor-lamp-no-screen-glare-upgraded-clip-for-all-monitor"
+    ],
     "pros": [
       "RGB背光及前照分工",
       "1.8m線材與相容夾厚有明示",
@@ -1693,9 +1707,9 @@
     "price": {
       "currency": "USD",
       "amount": 75.99,
-      "converted": 2516,
+      "converted": 2512,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-24 Quntis 官網 G66BK 兩次查得 USD 75.99，同款標示有庫存。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1721,7 +1735,10 @@
       "隨附配件：雙頭燈體、夾具、遙控器；USB線與美規電源配件完整清單需確認"
     ],
     "description": "寬螢幕兩旁也要放文件，66 公分雙燈頭能分別調整照射方向。背面提供暖白氣氛光，適合偏好柔和素色背景的工作桌。",
-    "descriptionSources": ["https://www.quntis.com/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-glow-66-cm-26-inch-black", "https://www.quntis.com/products/quntis-led-monitor-light-bar-for-curved-screens-eye-caring-screen-lamp-with-backlight-remote-control-adjustable-brightness"],
+    "descriptionSources": [
+      "https://www.quntis.com/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-glow-66-cm-26-inch-black",
+      "https://www.quntis.com/products/quntis-led-monitor-light-bar-for-curved-screens-eye-caring-screen-lamp-with-backlight-remote-control-adjustable-brightness"
+    ],
     "pros": [
       "雙頭可調涵蓋較寬工作區",
       "暖白背光適合不喜RGB者",
@@ -1791,9 +1808,9 @@
     "price": {
       "currency": "USD",
       "amount": 75.99,
-      "converted": 2516,
+      "converted": 2512,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-24 Quntis 官網 I66BK 兩次查得 USD 75.99，同款標示有庫存。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1819,7 +1836,10 @@
       "隨附配件：雙頭燈體、夾具、遙控器、L形USB-C線；美規變壓器完整額定／電池隨附狀態需確認"
     ],
     "description": "電競桌左右兩邊都需要補光，可調整 66 公分雙燈頭的展開角度。前燈可自動感光，背面另有 15 種 RGB 模式可供切換。",
-    "descriptionSources": ["https://www.quntis.com/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-im-66-cm-26-inch-black", "https://www.quntis.com/products/quntis-foldable-dual-head-led-monitor-light-bar-wide-angle-screen-lamp-for-curved-monitors-with-rgb-backlight-remote-control-eye-care-design"],
+    "descriptionSources": [
+      "https://www.quntis.com/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-im-66-cm-26-inch-black",
+      "https://www.quntis.com/products/quntis-foldable-dual-head-led-monitor-light-bar-wide-angle-screen-lamp-for-curved-monitors-with-rgb-backlight-remote-control-eye-care-design"
+    ],
     "pros": [
       "雙頭可分向照明與RGB背光",
       "有自動調光",
@@ -1837,14 +1857,14 @@
       "status": "found",
       "amount": 69.99,
       "currency": "USD",
-      "converted": 2318,
+      "converted": 2313,
       "sourceUrl": "https://www.quntis.com/products/quntis-foldable-dual-head-led-monitor-light-bar-wide-angle-screen-lamp-for-curved-monitors-with-rgb-backlight-remote-control-eye-care-design",
       "sourceTitle": "Quntis｜I66BK 黑色 66 cm RGB 雙頭螢幕掛燈（美規）",
       "evidenceSnippet": "2026-12-05 至 12-13，Quntis 官網 I66BK 美規黑色 RGB 版連續 9 天顯示單件 USD 69.99。購買選項與商品資料均對應 LI-HY-2218-BK-US-QU，且標示有貨。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-12-29",
-      "note": "排除多件折扣及白光背照版。未含國際運費與進口稅，電壓、插頭及台灣保固須另確認；依 2026-12-29 USD/TWD 匯率換算。"
+      "note": "排除多件折扣及白光背照版。未含國際運費與進口稅，電壓、插頭及台灣保固須另確認；依 2026-12-30 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1889,9 +1909,9 @@
     "price": {
       "currency": "USD",
       "amount": 89.99,
-      "converted": 2980,
+      "converted": 2974,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-24 官方標示缺貨，保留先前參考價 USD 89.99。未含國際運費及進口稅，供電、插頭與台灣保固須另確認。",
       "retained": true
     },
@@ -1918,7 +1938,10 @@
       "隨附配件：燈體、夾具、遙控器；電池／USB線／變壓器完整清單需確認"
     ],
     "description": "播放音樂時想讓牆面燈光跟著節拍變化，這款 45 公分弧形掛燈支援聲音同步 RGB，前方工作燈則可觸控或用遙控器調光。",
-    "descriptionSources": ["https://www.quntis.com/de/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-im-music-sync-45-cm-17-7-inch-black", "https://www.quntis.com/products/quntis-monitor-light-bar-with-dual-control-adjustable-brightness-color-temperature-11-rgb-modes"],
+    "descriptionSources": [
+      "https://www.quntis.com/de/blogs/support-manuals/user-manual-quntis-curved-monitor-light-bar-im-music-sync-45-cm-17-7-inch-black",
+      "https://www.quntis.com/products/quntis-monitor-light-bar-with-dual-control-adjustable-brightness-color-temperature-11-rgb-modes"
+    ],
     "pros": [
       "聲音同步RGB是不同於Focus45的獨立功能",
       "燈體與桌面雙控制",

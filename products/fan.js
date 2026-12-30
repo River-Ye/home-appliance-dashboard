@@ -428,8 +428,8 @@
       "currency": "TWD",
       "amount": 3051,
       "converted": 3051,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 自營單件9折，活動至2026-12-31T23:59:59+08:00。不計點數、贈品、個人券及刷卡回饋。",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "Yahoo 購物中心 F-S16LMD 單件 NT$3,051。已按單件 9 折計算，活動至 2027/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLMA900EOROV/000001_1757038312.jpg",
@@ -442,7 +442,9 @@
       "節能"
     ],
     "description": "換季時家裡沒有地方收整支立扇，這款 16 吋五葉風扇可以拆開收納。平常坐在客廳用遙控器就能操作，也有忽強忽弱的自然風。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-s16lmd.html"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-s16lmd.html"
+    ],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -1145,8 +1147,8 @@
       "currency": "TWD",
       "amount": 3027,
       "converted": 3027,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 Yahoo 購物中心自營 PJ-DC16VT-W 單件 NT$3,027，未扣點數或信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "Yahoo 購物中心 PJ-DC16VT-W 單件 NT$3,027。已按單件 92 折計算，活動至 2027/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABPEA900JZZ0Q/000001_1778477239.jpg",
@@ -1159,7 +1161,9 @@
       "立扇"
     ],
     "description": "一家人坐在客廳看電視，可以用遙控器開啟擺頭。這款 16 吋七葉 DC 立扇在標準模式下有 8 段風速，最長能定時 8 小時關機。",
-    "descriptionSources": ["https://tw.sharp/products/pj-dc16vt-w"],
+    "descriptionSources": [
+      "https://tw.sharp/products/pj-dc16vt-w"
+    ],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"

@@ -1150,7 +1150,7 @@
       "amount": 7990,
       "converted": 7990,
       "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
-      "note": "2026-12-29 PChome Kangaroo Pro 泡棉座 預購報價 NT$7,990，預計出貨 2027/01/09 至 2027/01/12。保留先前參考價，交期請向賣場確認。",
+      "note": "PChome Kangaroo Pro 泡棉座單張 NT$7,990，商品資料列預計 2027/01/10 至 2027/01/12 出貨，與內文交期不一致。保留先前參考價，請先向賣場確認。",
       "basis": "retailer_current",
       "retained": true
     },
@@ -1164,7 +1164,10 @@
       "辦公椅"
     ],
     "description": "希望網布椅背透氣，又喜歡柔軟坐感，這款袋鼠椅採泡棉座墊與子母雙框設計。椅背可分三段鎖定，方便在辦公和休息間切換。",
-    "descriptionSources": ["https://www.backbone.tw/products/kangaroo", "https://24h.pchome.com.tw/prod/DQBJ0A-A900IGLW6"],
+    "descriptionSources": [
+      "https://www.backbone.tw/products/kangaroo",
+      "https://24h.pchome.com.tw/prod/DQBJ0A-A900IGLW6"
+    ],
     "pros": [
       "價格不到萬元",
       "網椅取向",

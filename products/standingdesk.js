@@ -755,8 +755,8 @@
       "currency": "TWD",
       "amount": 6840,
       "converted": 6840,
-      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
-      "note": "2026-12-29 PChome UP006 1260WH/WH 預購報價 NT$7,600，預計出貨 2027/01/05 至 2027/01/07。保留先前參考價，交期請向賣場確認。",
+      "confidence": "2026-12-30 交期或供貨待確認",
+      "note": "PChome 宜得利 UP006 1260WH/WH 預購報價 NT$7,641，單件 9 折至 2026/12/30 23:59:59（台灣時間），預計 2027/01/06 至 2027/01/08 出貨。保留先前參考價，交期請向賣場確認。",
       "basis": "retailer_current",
       "retained": true
     },
@@ -771,7 +771,9 @@
       "桌板厚度：未標示"
     ],
     "description": "小套房要在床邊留出走道，這款白色電動升降桌深約 60 公分。120 公分寬的桌面可並排放置筆電與平常翻閱的參考書。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQCI0A-A900K15SP"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQCI0A-A900K15SP"
+    ],
     "pros": [
       "適合較窄的工作區",
       "可切換站姿與坐姿",
@@ -857,8 +859,8 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-29 核對預購交期，金額保留為先前參考價",
-      "note": "2026-12-29 PChome UP006 1460WH/WH 預購報價 NT$8,500，預計出貨 2027/01/05 至 2027/01/07。保留先前參考價，交期請向賣場確認。",
+      "confidence": "2026-12-30 交期或供貨待確認",
+      "note": "PChome 宜得利 UP006 1460WH/WH 預購報價 NT$8,541，單件 9 折至 2026/12/30 23:59:59（台灣時間），預計 2027/01/06 至 2027/01/08 出貨。保留先前參考價，交期請向賣場確認。",
       "basis": "retailer_current",
       "retained": true
     },
@@ -873,7 +875,9 @@
       "桌板厚度：未標示"
     ],
     "description": "靠牆擺放兩個螢幕又希望桌子不要太深，可挑 140 × 60 公分的白色款。電動升降讓閱讀文件和站著簡報能共用一張桌子。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQCI0A-A900K15T1"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQCI0A-A900K15T1"
+    ],
     "pros": [
       "桌寬更實用",
       "價格仍在一萬元內",

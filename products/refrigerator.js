@@ -1134,8 +1134,8 @@
       "currency": "TWD",
       "amount": 11900,
       "converted": 11900,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 Yahoo購物中心同SR-F12GD公開價NT$11,900，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "Yahoo 購物中心SR-F12GD 含基本安裝及舊機回收，單件 95折 NT$11,900。本商品刊登至 2027/03/23 15:21:59，早於活動截止時間 2027/03/31 23:59:59（台灣時間）。未扣點數或個人回饋。由廠商聯絡約定送貨時間。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1151,7 +1151,10 @@
       "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
     ],
     "description": "套房想把飲料和冷凍食品分開放，又不常囤貨，這台 117 公升直冷式雙門冰箱寬約 47 公分。上層放常拿的飲料，下層則可冷凍冰品。",
-    "descriptionSources": ["https://www.sampo.com.tw/spec.aspx?pd=1766", "https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-%E6%98%9F%E6%BC%BE%E7%BE%8E%E6%BB%BF%E4%B8%8A%E5%86%B7%E8%97%8F%E4%B8%8B%E5%86%B7%E5%87%8D%E8%AE%8A%E9%A0%BB%E7%8E%BB%E7%92%83%E7%9B%B4%E5%86%B7%E5%BC%8F%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-SR-F12GD-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-%E8%88%8A%E6%A9%9F%E5%9B%9E%E6%94%B6-12028482.html"],
+    "descriptionSources": [
+      "https://www.sampo.com.tw/spec.aspx?pd=1766",
+      "https://tw.buy.yahoo.com/gdsale/SAMPO%E8%81%B2%E5%AF%B6-%E6%98%9F%E6%BC%BE%E7%BE%8E%E6%BB%BF%E4%B8%8A%E5%86%B7%E8%97%8F%E4%B8%8B%E5%86%B7%E5%87%8D%E8%AE%8A%E9%A0%BB%E7%8E%BB%E7%92%83%E7%9B%B4%E5%86%B7%E5%BC%8F%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-SR-F12GD-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-%E8%88%8A%E6%A9%9F%E5%9B%9E%E6%94%B6-12028482.html"
+    ],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -5811,6 +5814,110 @@
     "confidence": "not_found",
     "checkedAt": "2026-12-29",
     "note": "NR-E473BR-C1 可查的兩日價格都高於目前通路報價，另見的低價為福利機或需登錄補助。未用現價推估史低。"
+  }
+},
+{
+  "id": "refrigerator-panasonic-nr-e419xt-w1",
+  "category": "refrigerator",
+  "brand": "Panasonic",
+  "model": "NR-E419XT-W1",
+  "name": "日製 406L 日系上質五門變頻冰箱（月霜白）",
+  "channel": "tw",
+  "topPick": false,
+  "budget": "premium",
+  "rank": 57,
+  "installation": {
+    "status": "included_basic",
+    "note": "愛買標示含配送與安裝。請先確認搬運門寬、樓梯或電梯限制、散熱與開門空間。跨區、拆門及特殊吊運費用另洽，舊機回收須事先約定。"
+  },
+  "buyLabel": "Yahoo 購物中心／愛買（付款後 30 個工作天出貨）",
+  "voltage": "110V（台灣 Yahoo 同款規格未明示頻率，安裝前核對機身銘牌）",
+  "warranty": "愛買列保固 1 年，台灣售後範圍依原廠保證書。",
+  "image": "https://img.yec.tw/cl/api/res/1.2/Ss4cWchYarVHa5F5XpaQUg--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/a99b/item/p0830266676682-item-5f50xf4x0500x0500-m.jpg",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0830266676682",
+  "price": {
+    "currency": "TWD",
+    "amount": 44528,
+    "converted": 44528,
+    "basis": "retailer_current",
+    "confidence": "2026-12-30 Yahoo 購物中心愛買主商品單件公開折扣價",
+    "note": "月霜白 W1，滿 1 件 9 折至 2027-02-11 23:59:59（台灣時間），原價 NT$49,475。付款後預計 30 個工作天出貨，由愛買聯絡安排配送。未扣點數、信用卡或汰舊補助。"
+  },
+  "specs": [
+    "容量：406L 日本製五門變頻冰箱，月霜白 W1 無邊框霧面鋼板。",
+    "尺寸：寬 60 x 深 67.9 x 高 181.8 cm",
+    "重量：85 kg",
+    "保鮮：-3°C 微凍結、新鮮凍結、智慧保濕蔬果室與自動製冰。",
+    "節能：AI ECONAVI，能源效率第 1 級，年耗電量 252 度。",
+    "電壓：110V，通路未列頻率。",
+    "安裝：須確認門寬、散熱、門片與抽屜展開淨距，大型家電搬運和同址舊機回收應先預約。"
+  ],
+  "description": "小廚房想把肉品和蔬果分開收納，可用微凍結與保濕蔬果室。這款五門冰箱寬 60 公分，還要留出開門和散熱空間。",
+  "descriptionSources": [
+    "https://www.panasonic.com/tw/consumer/refrigerator/five-door/nr-e419xt.html",
+    "https://ea03.moeaea.gov.tw/e0410/01/purchasing/product/fprint.aspx?itemp0=76413",
+    "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0830266676682"
+  ],
+  "pros": [
+    "60 公分寬的機身提供五門分區，方便小家庭分別存放生鮮食材。",
+    "具備自動製冰和微凍結功能，年耗電標示 252 度。"
+  ],
+  "cons": [
+    "深 67.9 公分，抽屜拉出時須再留走道。",
+    "機身重 85 公斤，搬運前要核對樓梯轉角、電梯及門框淨寬。",
+    "付款後預計 30 個工作天才出貨，急用者須先確認交期。"
+  ],
+  "bestFor": "冰箱擺放寬度有限、常準備冷藏肉品和蔬果，又希望分區整理食材的家庭。",
+  "recommendation": "先量門框淨寬及完整搬運路線，再確認五個門片與抽屜都能充分打開。更換舊冰箱時，向愛買約妥出貨日、特殊搬運加價及同址舊機回收時間。",
+  "score": 84,
+  "tags": [
+    "406L",
+    "日本製",
+    "五門",
+    "60cm寬",
+    "微凍結",
+    "自動製冰",
+    "台灣保固"
+  ],
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2026-12-30",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+      }
+    ]
+  },
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2026-12-30",
+    "note": "未取得 NR-E419XT-W1 月霜白版的可驗證歷日價格。不同尾碼的紀錄、個人拍賣、單次比價及現價均未作史低。"
   }
 }
 ]);

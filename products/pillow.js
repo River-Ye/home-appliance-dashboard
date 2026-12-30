@@ -1161,11 +1161,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 494,
-        "converted": 494,
+        "amount": 549,
+        "converted": 549,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-13 宜得利 N HOTEL3 STD 米白色，貨號 7550721，單顆 494 元，未扣滿額折價券。"
+        "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+        "note": "宜得利 N HOTEL3 STD 米白色 7550721，單顆 NT$549。未折抵會員點數。"
       },
       "buyLabel": "NITORI 宜得利台灣（7550721）"
     });

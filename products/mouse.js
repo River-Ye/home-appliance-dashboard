@@ -3116,7 +3116,10 @@
     "score": 88,
     "budget": "premium",
     "description": "打射擊遊戲時想減輕抬鼠負擔，這款黑色右手專用滑鼠採對稱外殼，機身約 48.4 公克。隨附的無線接收器就能支援最高 8000 Hz 回報率。",
-    "descriptionSources": ["https://store.sony.com.tw/product/spec/8a818bc398bb03830198e40e722d2078", "https://store.sony.com.tw/product/MSE-G500/B"],
+    "descriptionSources": [
+      "https://store.sony.com.tw/product/spec/8a818bc398bb03830198e40e722d2078",
+      "https://store.sony.com.tw/product/MSE-G500/B"
+    ],
     "pros": [
       "48.4 g 本體重量，來源明確排除線材及接收器",
       "附接收器即可選 500–8000 Hz",
@@ -3141,9 +3144,8 @@
       "amount": 1990,
       "converted": 1990,
       "basis": "retailer_current",
-      "confidence": "2026-12-28 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Sony 台灣 MSE-G500 黑色僅提供貨到通知，保留先前參考價。",
-      "retained": true
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "Sony 台灣商城黑色 MSE-G500/B 可加入購物車，單支限時優惠 NT$1,990，未折算贈品。"
     },
     "installation": {
       "status": "not_stated",

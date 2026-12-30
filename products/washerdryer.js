@@ -564,9 +564,9 @@
       "currency": "TWD",
       "amount": 43433,
       "converted": 43433,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-18 Yahoo購物中心同NA-V170MDH-W公開價NT$43,433，未另扣個人券、點數與信用卡回饋。公開活動至2028-12-31T23:59:59+08:00。"
+      "note": "Yahoo 購物中心晶鑽白 NA-V170MDH-W，單件 87折 NT$43,433。本商品刊登至 2026/12/31 00:00:59，早於活動截止時間 2028/12/31 23:59:59（台灣時間）。未扣點數或個人回饋。由廠商聯絡約定送貨時間。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（自營）",
@@ -575,18 +575,21 @@
       "洗烘衣機：Panasonic國際牌 17公斤 變頻溫水洗脫烘滾筒洗衣機 晶鑽白 NA-V170MDH-W",
       "洗/乾容量：17kg / 10kg",
       "尺寸：寬 64 x 深 77.3 x 高 103.5 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：依商品頁標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：循環溫風，未見熱泵或冷凝方式說明",
+      "蒸氣/除菌：有除蟎抗敏行程及 nanoe X 抑制槽內黑黴，未明列蒸氣功能",
+      "自動投入：可自動投入洗劑",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
     ],
     "description": "這台晶鑽白變頻滾筒有溫水洗程，可洗 17 公斤、烘 10 公斤。週末一起洗全家的床單和衣物時，可把床單拿去晾，留下急穿的衣服烘乾。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/roller/na-v170mdh.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10264524"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/washing-machine/roller/na-v170mdh.html",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10264524"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
-      "高階機型有熱泵、自動投入或蒸氣功能"
+      "可自動投入洗劑，另有除蟎抗敏行程"
     ],
     "cons": [
       "乾衣容量通常低於洗衣容量",
@@ -594,9 +597,9 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 6 推薦：Panasonic NA-V170MDH-W 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "常洗全家床單又想省下量洗劑的時間，可考慮這款自動投入機型。洗衣 17 公斤、烘乾 10 公斤，滿載要分批烘，全程耗時較長，也要預留過保後的維修費。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
+    "warranty": "Yahoo 賣場列全機保固 1 年、馬達 5 年。保固範圍依原廠規定。",
     "score": 91,
     "budget": "mid",
     "tags": [
@@ -660,7 +663,7 @@
     },
     "installation": {
       "status": "included_basic",
-      "note": "賣場報價含標準安裝及舊機回收。偏遠地區、樓層、特殊搬運或追加施工費用須另確認。"
+      "note": "含標準安裝與舊機回收，偏遠地區及外島不配送。無電梯樓層搬運和特殊施工可能加價，配送日由物流約定。"
     }
   },
   {
@@ -1575,9 +1578,9 @@
       "currency": "TWD",
       "amount": 18846,
       "converted": 18846,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 Yahoo購物中心同TWD-BJ130M4G公開價NT$18,846，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。"
+      "note": "Yahoo 購物中心白色 TWD-BJ130M4G，單件 93折 NT$18,846。本商品刊登至 2026/12/31 23:59:59，早於活動截止時間 2027/03/31 23:59:59（台灣時間）。未扣點數或個人回饋。由廠商聯絡約定送貨時間。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -1586,18 +1589,21 @@
       "洗烘衣機：TOSHIBA東芝 TWD-BJ130M4G 12公斤 變頻溫水洗脫烘滾筒洗衣機 白色",
       "洗/乾容量：12kg / 8kg",
       "尺寸：寬 59.5 x 深 64.5 x 高 85 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：依商品頁標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：高溫空氣循環，未明列熱泵或冷凝方式",
+      "蒸氣/除菌：高溫抗菌行程使用 60°C 熱水，未明列蒸氣功能",
+      "自動投入：說明書指示將洗劑放入洗劑盒，未明列自動計量",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
     ],
     "description": "這台白色變頻滾筒可洗 12 公斤、烘 8 公斤，配有溫水洗和 S 型洗衣槳。機身寬 59.5 公分，適合洗衣區只留一個機位又想兼顧烘衣的家庭。",
-    "descriptionSources": ["https://www.toshiba-lifestyle.com/tw/laundries/washer-dryer/twd-bj130m4g", "https://tw.buy.yahoo.com/gdsale/TOSHIBA%E6%9D%B1%E8%8A%9D-TWD-BJ130M4G-12%E5%85%AC%E6%96%A4-%E8%AE%8A%E9%A0%BB%E6%BA%AB%E6%B0%B4%E6%B4%97%E8%84%AB%E7%83%98%E6%BB%BE%E7%AD%92%E6%B4%97%E8%A1%A3%E6%A9%9F-%E7%99%BD%E8%89%B2-11624484.html"],
+    "descriptionSources": [
+      "https://www.toshiba-lifestyle.com/tw/laundries/washer-dryer/twd-bj130m4g",
+      "https://tw.buy.yahoo.com/gdsale/TOSHIBA%E6%9D%B1%E8%8A%9D-TWD-BJ130M4G-12%E5%85%AC%E6%96%A4-%E8%AE%8A%E9%A0%BB%E6%BA%AB%E6%B0%B4%E6%B4%97%E8%84%AB%E7%83%98%E6%BB%BE%E7%AD%92%E6%B4%97%E8%A1%A3%E6%A9%9F-%E7%99%BD%E8%89%B2-11624484.html"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
-      "高階機型有熱泵、自動投入或蒸氣功能"
+      "洗劑速溶渦輪搭配 S 型洗衣槳，另有高溫抗菌行程"
     ],
     "cons": [
       "乾衣容量通常低於洗衣容量",
@@ -1605,9 +1611,9 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 16 推薦：Toshiba TWD-BJ130M4G 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
-    "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
+    "recommendation": "需要溫水洗又只有一個機位時，可考慮這台滾筒。洗衣 12 公斤、烘乾 8 公斤，滿桶要分批烘，全程洗烘較耗時。保固期滿後，烘乾系統的維修費用也要列入預算。",
+    "voltage": "台灣 AC 110V／60Hz。須預留進排水、通風及開門空間。",
+    "warranty": "Yahoo 賣場列全機保固 1 年、馬達 10 年。保固範圍依原廠規定。",
     "score": 81,
     "budget": "value",
     "tags": [
@@ -1668,6 +1674,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "Yahoo 賣場含基本安裝。樓層搬運、延長水管、拆裝櫃體和舊機回收須先確認範圍及費用。"
     }
   },
   {
@@ -3290,11 +3300,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 64201,
-      "converted": 64201,
+      "amount": 67860,
+      "converted": 67860,
       "basis": "retailer_current",
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 myfone 左開 NA-LX128EL 含基本安裝及舊機回收，網路限定價 64,201 元，可放入購物車，未扣登錄贈品。"
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "myfone 日製左開 NA-LX128EL，含基本安裝及舊機回收。單台網路限定價 NT$67,860，未扣原廠登錄贈品。"
     },
     "installation": {
       "status": "included_basic",
@@ -3319,7 +3329,10 @@
       "保養：乾燥及排水棉絮濾網需依說明書定期清理"
     ],
     "description": "習慣把深淺色衣物分開洗、輪流用不同洗劑，這台日製左開滾筒可分裝兩種洗劑和柔軟精，自動投入。洗衣容量 12 公斤，熱泵烘衣容量 6 公斤。",
-    "descriptionSources": ["https://pmst.panasonic.com.tw/PSMIOUT/DL/DLFiles/3228/0_H_27382.pdf", "https://www.myfone.com.tw/mfo/buy/prod/P0000203745173"],
+    "descriptionSources": [
+      "https://pmst.panasonic.com.tw/PSMIOUT/DL/DLFiles/3228/0_H_27382.pdf",
+      "https://www.myfone.com.tw/mfo/buy/prod/P0000203745173"
+    ],
     "pros": [
       "12/6公斤熱泵洗烘整合，免在兩台機器間搬衣",
       "潑水性恢復、蒸氣護衣及三道洗劑自動投入",

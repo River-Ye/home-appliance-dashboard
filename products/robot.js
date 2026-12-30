@@ -727,11 +727,11 @@
     "name": "無限續航滾筒洗地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 17999,
-      "converted": 17999,
+      "amount": 14999,
+      "converted": 14999,
       "basis": "retailer_current",
-      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
-      "note": "PChome DEEBOT X11 PRO 單件 NT$17,999。未扣個人券、點數或信用卡回饋。採標準款報價，上下水版另列。"
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "PChome DEEBOT X11 PRO 單件 NT$14,999。已折 NT$3,000，活動至 2026/12/31 10:00:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J5HJ0/000001_1766715791.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JU2MC",
@@ -743,7 +743,9 @@
       "全能基站"
     ],
     "description": "飯後雙手忙著收餐具，可以用語音叫機器人來洗地。滾筒負責擦掉腳印和湯汁痕跡，回到基站時還能快速補充電力，方便接著清下一區。",
-    "descriptionSources": ["https://www.ecovacs.com/tw/deebot-robotic-vacuum-cleaner/deebot-x11pro"],
+    "descriptionSources": [
+      "https://www.ecovacs.com/tw/deebot-robotic-vacuum-cleaner/deebot-x11pro"
+    ],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -1438,8 +1440,8 @@
     "price": {
       "currency": "EUR",
       "amount": 899,
-      "converted": 31788,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 31648,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-25 Narwal 德國官網 Flow 2 黑色標準基站套裝 EUR 899。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1453,7 +1455,9 @@
       "滾筒刷洗地"
     ],
     "description": "德國版可用熱水搭配循環拖布擦洗地面，適合廚房常有油漬、客廳又容易積毛的家庭。從海外購入前要先確認基站電壓和耗材供應。",
-    "descriptionSources": ["https://de.narwal.com/products/narwal-flow-2-saugroboter-mit-selbstreinigung?variant=52366680523028"],
+    "descriptionSources": [
+      "https://de.narwal.com/products/narwal-flow-2-saugroboter-mit-selbstreinigung?variant=52366680523028"
+    ],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -1537,8 +1541,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18268,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 18235,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1553,7 +1557,9 @@
       "All-in-One Dock"
     ],
     "description": "毛孩的玩具常散落在走道上，視覺避障能協助繞開障礙。這款海外版掃拖機器人回座後可用熱水洗布，跨區使用前要核對供電與保固。",
-    "descriptionSources": ["https://www.geekbuying.com/item/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438.html"],
+    "descriptionSources": [
+      "https://www.geekbuying.com/item/Narwal-Freo-Z10-Ultra-Robot-Vacuum-with-Base-Station-Gray-528438.html"
+    ],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -2244,8 +2250,8 @@
       "currency": "TWD",
       "amount": 13217,
       "converted": 13217,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-09 Yahoo購物中心同Omni C28公開價NT$13,217，未另扣個人券、點數與信用卡回饋。公開活動至2027-03-31T23:59:59+08:00。",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "Yahoo 購物中心黑色 Omni C28，單件 95折 NT$13,217。本商品刊登至 2027/02/12 16:18:59，早於活動截止時間 2027/03/31 23:59:59（台灣時間）。未扣點數或個人回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900K13C9/000001_1782120164.jpg",
@@ -2258,7 +2264,9 @@
       "全能入門定位"
     ],
     "description": "每天遛狗回來都得擦玄關，活水洗地能帶走鞋印和爪印，伸縮滾刷也有助於處理散落的毛髮。清掃後可交給基站自動清潔。",
-    "descriptionSources": ["https://eufy.com.tw/products/t211aw10"],
+    "descriptionSources": [
+      "https://eufy.com.tw/products/t211aw10"
+    ],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -2737,8 +2745,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18211,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 18178,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -2753,7 +2761,9 @@
       "官網標示 In Stock"
     ],
     "description": "想把每天拖地前後的補水、洗布和晾乾都交給機器處理，這款美規掃拖機器人的基站可自動完成。帶回台灣前需確認基站電壓及插頭。",
-    "descriptionSources": ["https://www.sharkninja.com/shark-powerdetect-2-in-1-robot-vacuum-and-mop-with-nevertouch-pro-base/RV2820ZE.html"],
+    "descriptionSources": [
+      "https://www.sharkninja.com/shark-powerdetect-2-in-1-robot-vacuum-and-mop-with-nevertouch-pro-base/RV2820ZE.html"
+    ],
     "pros": [
       "官方頁目前有明確折扣價與庫存",
       "基站維護自動化程度高"
@@ -2938,8 +2948,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13245,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 13221,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -2954,7 +2964,10 @@
       "海外購買需確認電壓、耗材與保固"
     ],
     "description": "這款美規掃拖機器人搭配多功能基站，方便每天清理餐桌下的碎屑和腳印。美國 Costco 頁面僅供規格參考，跨區使用前需確認電壓和保固。",
-    "descriptionSources": ["https://support.roborock.com/hc/en-us/articles/42020930374553-Roborock-QX-Revo-FCC-User-Manual", "https://www.costco.com/p/-/roborock-qx-revo-robot-vacuum-and-mop-with-multifunctional-dock/4000233271"],
+    "descriptionSources": [
+      "https://support.roborock.com/hc/en-us/articles/42020930374553-Roborock-QX-Revo-FCC-User-Manual",
+      "https://www.costco.com/p/-/roborock-qx-revo-robot-vacuum-and-mop-with-multifunctional-dock/4000233271"
+    ],
     "pros": [
       "5500Pa、雙旋轉拖布與多功能基站規格完整",
       "掃拖與基站自動化完整"
@@ -5942,7 +5955,9 @@
     "5,200 mAh 電池，充電約 3.5 小時"
   ],
   "description": "小孩吃飯滴落的湯汁容易被踩到別處，這款水箱版用 27 公分寬的滾筒擦地，同時刮走髒水，分開收進污水箱。回站後會自動洗烘滾筒。",
-  "descriptionSources": ["https://www.dreametech.com.tw/products/aqua-10-roller"],
+  "descriptionSources": [
+    "https://www.dreametech.com.tw/products/aqua-10-roller"
+  ],
   "pros": [
     "清水和污水分開儲存，拖地時同步清潔滾筒",
     "回座自動集塵與烘乾，可減少手洗拖布次數"
@@ -5952,7 +5967,7 @@
     "每次使用後仍要清理污水箱，另需定期維護滾筒和濾網"
   ],
   "bestFor": "家裡以磁磚等硬地板為主，想用活水滾筒清理常見污漬的家庭。",
-  "recommendation": "先確認床底、基座開蓋與清理水箱的空間。原廠標示的 100°C 是基座清洗滾筒的溫度，地板清潔時不會直接使用沸水。購前也請比較滾筒耗材、清潔維護評價與延長保固條件。",
+  "recommendation": "先確認床底、基座開蓋與清理水箱的空間。原廠測得的 100°C 是基座清洗盤加熱器上方的最高溫，滾筒和地板實際接觸的溫度會有差異。購前請比較耗材費、清潔維護評價與延長保固條件。",
   "tags": [
     "活水滾筒",
     "清污分流",
@@ -5960,7 +5975,7 @@
     "水箱版"
   ],
   "voltage": "台灣基座 110V／50–60Hz，集塵 650W、熱水清洗 390W，主機 14.4V／75W。",
-  "warranty": "台灣原廠基本保固 12 個月。先前官網延長保固活動是否適用，請依購買憑證向原廠確認。",
+  "warranty": "PChome 商品頁標示保固 1 年。延長保固資格請以購買憑證向台灣原廠確認。",
   "installation": {
     "status": "not_stated",
     "note": "水箱版放置在平整耐水地面，基座上方預留至少 30 cm 取放水箱。自動加注清潔液模組需另購，施工與安裝費用另詢。"
@@ -5969,27 +5984,27 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 16911,
-    "converted": 16911,
+    "amount": 14999,
+    "converted": 14999,
     "basis": "retailer_current",
-    "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
-    "note": "追覓台灣官方商城一般水箱版單台 NT$16,911。預購說明屬另售的加購品。交期和延長保固資格請向原廠確認。"
+    "confidence": "2026-12-30 核對主商品編號、規格圖、水箱容量、單件售價及供貨條件",
+    "note": "PChome 單台網路價 NT$17,980，至 2026/12/31 23:59:59 單件折扣價 NT$14,999。主標及規格圖為 Aqua 10 Roller 水箱版，通路別名另寫 Pro，結帳前請確認為一般水箱版。"
   },
-  "image": "https://img.shoplineapp.com/media/image_clips/698c46d88656d6860c7221d1/original.jpg?1770800855=&owner_id=61dbf2e6069266001658ea21",
-  "buyUrl": "https://www.dreametech.com.tw/products/aqua-10-roller",
-  "buyLabel": "追覓台灣官方商城（水箱版）",
+  "image": "https://img.pchome.com.tw/cs/items/DMBL3EA900KGAQJ/000001_1794448195.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBL3E-A900KGAQJ",
+  "buyLabel": "PChome（水箱版）",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 14999,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-12-25",
-    "note": "PChome 同一商品編號在名稱與別名分別列一般版和 Pro 版，無法將其歷史紀錄歸給一般版。momo 過往價格又高於官網現價，保留未確認。"
+    "converted": 14999,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBL3E-A900KGAQJ",
+    "sourceTitle": "Lowcast｜PChome 追覓 Aqua 10 Roller 水箱版（DMBL3E-A900KGAQJ）",
+    "evidenceSnippet": "Lowcast 追蹤 85 天的最低價為 NT$14,999，2026-12-25 PChome 同品號主頁及商品資料均列此單價，庫存 20 台。主標與規格圖均為 Aqua 10 Roller，基座清、污水箱分別為 4 與 3.5 公升。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2026-12-30",
+    "note": "僅採當日主標、主圖和水箱規格相符的一般版單機，未折抵贈點或信用卡回饋。賣場資料的別名另寫 Pro，購買前請確認出貨版本。"
   },
   "issueResearch": {
     "status": "no_common_issue",

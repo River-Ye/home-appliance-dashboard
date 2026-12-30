@@ -1558,13 +1558,13 @@
       "currency": "TWD",
       "amount": 5990,
       "converted": 5990,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 Yahoo 購物中心 EM450.M 單件 NT$5,990。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-30 核對主商品型號、配色、規格、單件報價與供貨條件",
+      "note": "Yahoo 自營銀色 EM450.M 單台 NT$5,990，未扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAT03A900J5HMT/000007_1755771859.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/Delonghi-官方直營-EM450-M-半自動義式咖啡機-11985428.html",
-    "buyLabel": "Yahoo購物（De’Longhi官方直營）",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/C691A8AF79-SP-23580023.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E7%BE%A9%E5%A4%A7%E5%88%A9-Delonghi-%E5%95%A1%E8%A1%8C%E5%AE%B6-%E5%8D%8A%E8%87%AA%E5%8B%95%E7%BE%A9%E5%BC%8F%E5%92%96%E5%95%A1%E6%A9%9F-EM450-M-12294353.html",
+    "buyLabel": "Yahoo 購物中心（自營）",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",
@@ -1580,7 +1580,10 @@
       "耗材／配件相容性：金屬濾杯／沖煮配件；相容耗材型號查不到；購買前依台灣代理型號確認供應"
     ],
     "description": "練習義式濃縮時，能從壓力錶觀察每次填壓後的萃取變化。這款半自動機使用預先磨好的咖啡粉，蒸氣奶泡系統也能手動調整。",
-    "descriptionSources": ["https://www.stilusa.com.tw/zh-TW/products/em450m", "https://tw.buy.yahoo.com/gdsale/Delonghi-官方直營-EM450-M-半自動義式咖啡機-11985428.html"],
+    "descriptionSources": [
+      "https://www.stilusa.com.tw/zh-TW/products/em450m",
+      "https://tw.buy.yahoo.com/gdsale/Delonghi-官方直營-EM450-M-半自動義式咖啡機-11985428.html"
+    ],
     "pros": [
       "壓力錶、Thermoblock 與金屬配件適合觀察萃取狀態",
       "台灣新品通路提供 TWD 公開價與本地保固",
@@ -1596,16 +1599,16 @@
     "releaseDate": "2025",
     "historicalLow": {
       "status": "found",
-      "amount": 5990,
+      "amount": 5570,
       "currency": "TWD",
-      "converted": 5990,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=571908732&cgp=5990",
-      "sourceTitle": "LBJ De'Longhi 品牌旗艦 EM450.M exact-model 新品價格曲線",
-      "evidenceSnippet": "品牌旗艦 exact-model 曲線自 2025-11-01 至 2026-08-04 多次記錄 5,990 元。",
+      "converted": 5570,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAT03-A900J5HMT",
+      "sourceTitle": "Lowcast｜PChome DeLonghi 官方直營 EM450.M 半自動義式咖啡機",
+      "evidenceSnippet": "PChome 官方直營刊登 DMAT03-A900J5HMT 的 Lowcast 95 天價格紀錄中，2026-12-12 最低、最高及收盤均為 NT$5,570，為追蹤期間最低。PChome 同品號商品名與別名均標示 EM 450.M。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-08-04",
-      "note": "LBJ 可重現 De'Longhi 品牌旗艦 exact-model 新品自 2025-11-01 至 2026-08-04 多次為 5,990 元；EC885 與配件候選均排除。"
+      "confidence": "medium",
+      "checkedAt": "2026-12-30",
+      "note": "僅採 EM450.M 單機公開追蹤價，未另折抵個人券、點數或信用卡回饋。低價當日庫存及出貨時間無法回溯。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1647,13 +1650,17 @@
     },
     "score": 82,
     "voltage": "110V／60Hz 台灣公司貨；使用前確認獨立接地插座與迴路負載",
-    "warranty": "台灣 DeLonghi 原廠公司貨；欣格官方頁標示原廠保固 1 年",
+    "warranty": "Yahoo 自營賣場標示原廠保固 1 年，另列上網登錄延長 1 年，適用資格和期限請向台灣代理商確認。",
     "tags": [
       "半自動",
       "CP 值",
       "外接磨豆",
       "台灣公司貨"
-    ]
+    ],
+    "installation": {
+      "status": "excluded",
+      "note": "賣場不提供到府安裝，請預留水箱取放和蒸汽管操作空間。"
+    }
   },
   {
     "id": "coffee-philips-psa3218-10",
@@ -2220,11 +2227,11 @@
     "name": "La Specialista Arte Evo 半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 26900,
-      "converted": 26900,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 27900,
+      "converted": 27900,
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome EC9255M 單件 NT$26,900。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome EC9255M 單件 NT$27,900。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",
@@ -2244,7 +2251,10 @@
       "耗材／配件相容性：51mm 沖煮把手與濾杯；原廠金屬填壓器、接粉環、奶缸與清潔配件；可搭配 De'Longhi 除垢劑"
     ],
     "description": "下午臨時想喝冷萃，這台半自動義式機約五分鐘就能做一杯。切回熱萃時有三段水溫可選，研磨粗細與出粉份量也能分別調整。",
-    "descriptionSources": ["https://www.stilusa.com.tw/zh-TW/products/ec9255m", "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K"],
+    "descriptionSources": [
+      "https://www.stilusa.com.tw/zh-TW/products/ec9255m",
+      "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K"
+    ],
     "pros": [
       "8 段磨豆、40 段份量與三段萃取溫度，保留手動調整空間",
       "熱萃、冷萃與 My LatteArt 蒸汽棒整合在同一台機器",
@@ -2559,7 +2569,10 @@
       "currency": "TWD",
       "amount": 56050,
       "converted": 56050,
-      "confidence": "禧龍企業台灣進口商 2026-08-04 exact-model 公開新品價；台灣公司貨／原廠通路"
+      "confidence": "禧龍企業台灣進口商 2026-08-04 exact-model 公開新品價；台灣公司貨／原廠通路",
+      "retained": true,
+      "note": "保留先前報價。原頁目前無法核實供貨，其他銀色版的額定功率資料不同，請先確認版本及交期。",
+      "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAT09A900JCI6N/000001_1786502280.jpg",
     "buyUrl": "https://www.tiamo-cafe.com.tw/ec99/rwd1627/product.asp?category_id=141&prodid=HG6477",
@@ -2579,10 +2592,12 @@
       "耗材／配件相容性：58mm 8.5g／18g 濾杯、清洗藥錠、水箱型軟水器；購買前依台灣代理型號確認供應"
     ],
     "description": "想分開控制沖咖啡與打奶泡的溫度，這款 110V 雙鍋爐機採兩組 PID 溫控。可調預浸時間，適合搭配獨立磨豆機比較不同豆子的表現。",
-    "descriptionSources": ["https://www.ranciliogroup.com/app/uploads/2019/09/2022_Rancilio_Homeline_Catalogue_ZH-TC.pdf"],
+    "descriptionSources": [
+      "https://www.ranciliogroup.com/app/uploads/2019/09/2022_Rancilio_Homeline_Catalogue_ZH-TC.pdf"
+    ],
     "pros": [
       "雙鍋爐、雙 PID、可調預浸與 58 mm 把手適合精細控制",
-      "台灣新品通路提供 TWD 公開價與本地保固",
+      "台灣進口商列有本地維修服務",
       "寬 25.0 x 深 42.0 x 高 39.0 cm、20 kg 已納入檯面與搬運評估"
     ],
     "cons": [

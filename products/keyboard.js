@@ -3008,7 +3008,9 @@
       "隨附配件：已核USB-A轉USB-C線與額外Mac／Windows鍵帽；其餘包裝清單圖片未逐件確認，購前洽台灣官方"
     ],
     "description": "日常打字和遊戲想用不同觸發深度，黑木特仕版可在 0.2 至 3.8 公釐間調整星雲磁軸。75% 英文鍵盤支援三模連線，鍵帽沒有注音印字。",
-    "descriptionSources": ["https://www.keychron.com.tw/products/keychron-k2-he-wireless-magnetic-switch-keyboard?variant=46813890674947"],
+    "descriptionSources": [
+      "https://www.keychron.com.tw/products/keychron-k2-he-wireless-magnetic-switch-keyboard?variant=46813890674947"
+    ],
     "pros": [
       "三模連線、USB與2.4GHz均1000Hz",
       "可調觸發與Rapid Trigger／DKS",
@@ -3033,17 +3035,17 @@
     "warranty": "Keychron台灣官網一般產品12個月保固，鍵帽3個月；製造瑕疵可能以零件更換處理，特仕版換貨不保證相同外觀。需留購買證明、圖片／影片，洽support@keychron.com.tw。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "已跑KBKCK2HF1於飛比及BigGo完整SKU價格搜尋：飛比有燦坤4490與同家族列表，BigGo零exact結果。飛比原頁木特仕黑良興4490、環球4490；東森4300但原連結無法讀到與還原，不採歷史低點。BigGo品名原頁錯誤不能核曲線；白色、套組與全木TMRHF1W均不同版本，不把4490現價當史低。 不將4490當成歷史最低價；4300未能在原頁重現，沒有日期／促銷條件證据。"
+      "converted": 3990,
+      "sourceUrl": "https://www.keychron.com.tw/products/keychron-k2-he-wireless-magnetic-switch-keyboard?variant=46813890674947",
+      "sourceTitle": "Keychron 台灣｜K2 HE 黑木特仕版英文鍵盤（KBKCK2HF1）",
+      "evidenceSnippet": "Keychron 台灣官網 KBKCK2HF1（選項 46813890674947）2026-11-02 列 NT$4,490，11-03、11-04 降至 NT$3,990 且有貨。12-13 至 12-28 間另有 16 天的同款單件報價為 NT$3,990。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2026-12-30",
+      "note": "限黑色木飾、英文鍵帽、Gateron 雙軌星雲磁軸，排除白色版、標準鋁框與全木版。未計訂閱折價券或加購優惠。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3415,7 +3417,9 @@
       "隨附配件：Type-C線、Type-A對Type-C轉接器、接收器延長座、USB-A 2.4GHz接收器、拔鍵／拔軸器、螺絲起子、六角扳手及Mac／Windows鍵帽；未列USB市電變壓器"
     ],
     "description": "平日用數字區輸入報表，遊戲時可把有線或 2.4 GHz 回報率調到 8000 Hz。黑色全尺寸注音鍵盤配旋鈕和 Silk POM 紅軸，也能連藍牙。",
-    "descriptionSources": ["https://www.keychron.com.tw/products/keychron-v6-ultra-8k-wireless-custom-mechanical-keyboard?variant=47941623480579"],
+    "descriptionSources": [
+      "https://www.keychron.com.tw/products/keychron-v6-ultra-8k-wireless-custom-mechanical-keyboard?variant=47941623480579"
+    ],
     "pros": [
       "原生注音、全尺寸數字區與旋鈕，兼顧文書與遊戲",
       "有線/2.4GHz最高8K、另支援三裝置藍牙與4000mAh電池",
@@ -3427,7 +3431,7 @@
       "台灣原店一名同紅軸無線不能用；海外同SilkPOM紅軸另有卡鍵持續輸入／CapsLock凍結及按壓阻力個案，地區版未明；仍未達六人／兩原站，需在鑑賞期驗收三模"
     ],
     "bestFor": "需要注音與完整數字區，希望兼顧8K遊戲和日常文書，能接受ZMK設定與較大體積的桌機使用者。",
-    "recommendation": "兼顧辦公與遊戲時，可比較 V6 Max 和 V6 Ultra 在韌體、回報率與續航上的差異。到貨先逐鍵測試有線、2.4GHz與藍牙，確認實際主機/干擾環境後再客製拆改；查不到本台灣紅軸版上市日及可靠史低，不套用海外英文、德文或Hybrid版本資料。",
+    "recommendation": "兼顧辦公與遊戲時，可比較 V6 Max 和 V6 Ultra 在韌體、回報率與續航上的差異。到貨先逐鍵測試有線、2.4GHz與藍牙，確認實際主機/干擾環境後再客製拆改。台灣紅軸版上市日未明，價格以黑色注音版為準。",
     "tags": [
       "台灣公司貨",
       "辦公推薦",
@@ -3442,17 +3446,17 @@
     "warranty": "Keychron Taiwan一年／12個月有限保固；V系列製造瑕疵以更換故障零件為主，拆卸/不當改裝可能不保，保存台灣購買證明並依台灣官方support@keychron.com.tw條款申請。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 3990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-24",
-      "note": "未找到台灣黑色注音KBKCV6UD1 SilkPOM紅軸成品可驗證歷史低價。已讀官方/FinShop/PChome黑紅新品現價4290，未帶歷史日期，不以現價推史低；BigGo完整SKU入口不可讀；Geizhals V6U-D1-DE為德文版排除，亦不混AU/US同SKU英文版、香蕉軸、V6Max或V6UltraHybrid。"
+      "converted": 3990,
+      "sourceUrl": "https://www.keychron.com.tw/products/keychron-v6-ultra-8k-wireless-custom-mechanical-keyboard?variant=47941623480579",
+      "sourceTitle": "Keychron 台灣｜V6 Ultra 8K 注音機械鍵盤（KBKCV6UD1）",
+      "evidenceSnippet": "Keychron 台灣官網 KBKCV6UD1（選項 47941623480579）2026-11-02 列 NT$4,290，11-03、11-04 降至 NT$3,990 且有貨。12-13 至 12-28 間另有 16 天的同款單件報價為 NT$3,990。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2026-12-30",
+      "note": "限台灣黑色注音版、Silk POM 紅軸，不含香蕉軸、靜音軸或其他語言版。未計訂閱折價券或加購優惠。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3897,6 +3901,119 @@
       "TKL",
       "8000Hz",
       "電競"
+    ]
+  },
+  {
+    "id": "keyboard-asus-rog-strix-morph-96-x-storm",
+    "category": "keyboard",
+    "brand": "ASUS",
+    "model": "90MP055G-BKTA30",
+    "name": "ROG Strix Morph 96 X Wireless（中文 ROG NX 暴風軸 V2）",
+    "rank": 39,
+    "budget": "premium",
+    "channel": "tw",
+    "topPick": false,
+    "type": "mechanical",
+    "variantFamily": "ROG Strix Morph 96 X Wireless",
+    "price": {
+      "amount": 5490,
+      "currency": "TWD",
+      "converted": 5490,
+      "basis": "retailer_current",
+      "confidence": "2026-12-30 三井 KEYAS054A，同料號 3CTown 交叉核對",
+      "note": "三井單把 NT$5,490，頁面標示優惠至 2026 年 12 月 31 日，未扣領券、會員回饋或贈品。可選宅配或門市取貨，取貨請等通知。"
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "自行連接 USB 或配對接收器與藍牙，未列到府服務。"
+    },
+    "image": "https://www.sanjing3c.com.tw/data/images/202610/KEYAS054A.jpg",
+    "buyUrl": "https://www.sanjing3c.com.tw/prod.php?id=KEYAS054A",
+    "buyLabel": "三井 3C｜中文 STORM V2 風暴軸",
+    "specs": [
+      "類型：機械式成品鍵盤",
+      "配列：96% 緊湊配置，保留數字區與多媒體旋鈕",
+      "鍵帽語言／材質：中文，PBT 熱昇華不透光鍵帽",
+      "軸體：ROG NX 暴風軸 V2；通路稱風暴軸 STORM V2，觸發點 1.8 mm，段落阻力 65 gf",
+      "熱插拔：支援 NX V2 機械軸，南向 PCB，Gasket 結構與矽膠減震",
+      "連線：USB 2.0 Type-C 轉 Type-A、RF 2.4 GHz、藍牙 5.1，可配對三個藍牙裝置",
+      "回報率：USB 與 2.4 GHz 均為 1000 Hz，藍牙未標示",
+      "供電／續航：USB 充電，原廠 2.4 GHz 測試預設燈效超過 100 小時、關燈超過 590 小時，視使用情況而異",
+      "系統／軟體：Windows 11、macOS 10.11 以上，支援 Gear Link、全鍵編程及 N 鍵無衝突",
+      "尺寸：查不到",
+      "重量：本體 1125 g（不含線材）",
+      "隨附配件：可拆式手托、Omni 接收器、二合一拔鍵拔軸器、USB 延長器與連接線、星形扳手、貼紙及手冊。活動贈品另計"
+    ],
+    "description": "常用數字鍵輸入報表又想多留滑鼠空間，這款中文 96% 三模鍵盤可熱插拔。暴風軸 V2 段落清楚，敲擊聲在安靜辦公室較明顯。",
+    "descriptionSources": [
+      "https://www.sanjing3c.com.tw/prod.php?id=KEYAS054A",
+      "https://www.3ctown.com.tw/product_show.php?product_code=0000000099915",
+      "https://rog.asus.com/tw/keyboards/keyboards/aura-rgb/rog-strix-morph-96-x-wireless/",
+      "https://rog.asus.com/tw/keyboards/keyboards/aura-rgb/rog-strix-morph-96-x-wireless/spec/"
+    ],
+    "pros": [
+      "數字區和旋鈕都保留，另附可拆手托",
+      "能在有線、接收器與藍牙裝置間切換",
+      "暴風軸回饋明確，可自行換軸"
+    ],
+    "cons": [
+      "暴風軸有明顯敲擊聲，共用空間先試打",
+      "鍵帽字樣不透光，暗處辨識較吃力",
+      "技術表未標尺寸軸序，擺放時另留手托空間"
+    ],
+    "bestFor": "會用數字區輸入資料、偏好有段落感機械軸，也想在工作與遊戲裝置間切換的人。",
+    "recommendation": "偏好按下時有清楚回饋，可選這把暴風軸版。若常深夜打字，先比較同系列線性雪軸的聲音和手感。下單請核對中文料號 90MP055G-BKTA30。",
+    "releaseDate": "找不到",
+    "historicalLow": {
+      "status": "not_found",
+      "amount": null,
+      "currency": "TWD",
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-30",
+      "note": "BigGo 的通路同列兩種軸體，飛比亦未核實 90MP055G-BKTA30 獨立歷日價格。三井及 3CTown 單件報價未作為史低。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-30",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"90MP055G-BKTA30\" ASUS (開箱 OR 心得 OR 問題 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%2290MP055G-BKTA30%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"90MP055G-BKTA30\" ASUS (故障 OR 災情 OR 心得)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2290MP055G-BKTA30%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"90MP055G-BKTA30\" ASUS 鍵盤 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%2290MP055G-BKTA30%22%20ASUS%20%E9%8D%B5%E7%9B%A4%20%E5%95%8F%E9%A1%8C"
+        }
+      ]
+    },
+    "score": 86,
+    "voltage": "USB 有線供電及充電，無線使用內建電池。原廠未標示此版本的充電電壓與電流。",
+    "warranty": "三井列台灣原廠兩年保固與雙向收送，送修前確認購買憑證、自行換軸或拆裝的保固範圍。",
+    "tags": [
+      "電競推薦",
+      "中文鍵帽",
+      "暴風軸 V2",
+      "數字鍵區",
+      "熱插拔",
+      "三模連線",
+      "手托"
     ]
   }
 ]);

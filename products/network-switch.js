@@ -327,7 +327,7 @@
         "桌面",
         "壁掛"
       ],
-      "specSourceUrl": "https://www.tp-link.com/tw/business-networking/easy-smart-switch/tl-sg108/"
+      "specSourceUrl": "https://www.tp-link.com/tw/business-networking/soho-switch-unmanaged/tl-sg108/v9/?app=t"
     },
     "specs": [
       "主連接埠：8 個 10M／100M／1G RJ45",
@@ -337,17 +337,19 @@
       "PoE：不支援",
       "外殼：金屬",
       "散熱：無風扇",
-      "最大功耗：3.75 W（官方目前產品頁規格）",
+      "最大功耗：3.75 W（V9 原廠 220V／50Hz 測試值，通路未指定硬體版，下單前請核對）",
       "操作溫度：0–40°C",
       "尺寸：寬 15.8 x 深 10.1 x 高 2.5 cm",
       "安裝方式：桌面／壁掛；需預留接頭與線材彎折空間",
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
     "description": "小辦公室想把桌機、印表機與檔案伺服器接在同一個有線網路，這款八埠 Gigabit 交換器插線即可使用，也能掛牆省下桌面。",
-    "descriptionSources": ["https://www.tp-link.com/tw/business-networking/soho-switch-unmanaged/tl-sg108/v4/?app=t", "https://24h.pchome.com.tw/prod/DRAF2J-A75089227"],
+    "descriptionSources": [
+      "https://www.tp-link.com/tw/business-networking/soho-switch-unmanaged/tl-sg108/v9/?app=t"
+    ],
     "pros": [
       "八個主要 RJ45 全部支援 1G",
-      "金屬外殼、無風扇，官方最大功耗 3.75 W（官方目前產品頁規格）（官方 V4；不同硬體版可能不同）",
+      "金屬外殼採無風扇設計，桌面或壁掛皆可",
       "40°C 操作溫度上限與台灣原廠保固均有來源"
     ],
     "cons": [
@@ -356,7 +358,7 @@
       "沒有獨立高速 uplink，所有流量共用八個 RJ45"
     ],
     "bestFor": "以 1G 網路為主、重視低功耗與長期穩定的弱電箱。",
-    "recommendation": "1G 入門推薦：價格低、功耗低且有台灣三年保固；購買時仍應核對硬體版本。",
+    "recommendation": "八個 Gigabit 埠適合家用有線分接。下單前先問清硬體版本和三年保固，V9 的最大功耗數據不能直接套用到其他版本。",
     "releaseDate": "2013-01-10",
     "historicalLow": {
       "status": "found",
@@ -392,8 +394,8 @@
       ]
     },
     "score": 94,
-    "voltage": "台灣通路版本；原廠電源輸入支援 100–240 V AC、50/60Hz，實際插頭與電源線以台灣出貨為準",
-    "warranty": "台灣通路現售；原廠 3 年保固；保固範圍與送修方式依品牌台灣公告及購買憑證。",
+    "voltage": "PChome 列 BSMI 許可字號 D38330。通路與 V9 規格均列外接變壓器輸出 5V DC／0.6A。市電輸入請看隨附變壓器銘牌，勿混用其他硬體版本的電源。",
+    "warranty": "台灣原廠主機保固 3 年，隨附電源供應器保固 3 個月。請保留購買憑證並確認版本。",
     "tags": [
       "1G 8 埠",
       "無網管",
@@ -685,9 +687,9 @@
       "currency": "TWD",
       "amount": 699,
       "converted": 699,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同DGS-108公開價NT$699，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome DGS-108 單件 NT$699。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -740,7 +742,10 @@
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
     "description": "家中有些房間偶爾才接電腦，這款支援 EEE 節能的八埠 Gigabit 交換器可配合相容裝置降低閒置耗電，金屬外殼採無風扇散熱。",
-    "descriptionSources": ["https://support.dlink.com/resource/products/DGS-105/REVE/DGS-105-DGS-108_REVE_DATASHEET_1.00_EN.PDF", "https://24h.pchome.com.tw/prod/DRAJ34-A9006KACN"],
+    "descriptionSources": [
+      "https://support.dlink.com/resource/products/DGS-105/REVE/DGS-105-DGS-108_REVE_DATASHEET_1.00_EN.PDF",
+      "https://24h.pchome.com.tw/prod/DRAJ34-A9006KACN"
+    ],
     "pros": [
       "八個主要 RJ45 全部支援 1G",
       "金屬外殼、無風扇，官方最大功耗 5.12 W（Rev.E）",
@@ -1097,9 +1102,9 @@
       "currency": "TWD",
       "amount": 1299,
       "converted": 1299,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同DGS-1100-08V2公開價NT$1,299，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome DGS-1100-08V2 單件 NT$1,299。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -1152,7 +1157,10 @@
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
     "description": "工作室想把訪客和辦公設備分組管理，可用這款八埠千兆網管交換器設定 VLAN，還能偵測網路線誤接造成的迴圈。",
-    "descriptionSources": ["https://www.dlink.com/tw/zh/products/dgs-1100-08v2-8-port-gigabit-smart-managed-switch", "https://24h.pchome.com.tw/prod/DRAF09-A900B2TML"],
+    "descriptionSources": [
+      "https://www.dlink.com/tw/zh/products/dgs-1100-08v2-8-port-gigabit-smart-managed-switch",
+      "https://24h.pchome.com.tw/prod/DRAF09-A900B2TML"
+    ],
     "pros": [
       "八個主要 RJ45 全部支援 1G",
       "金屬外殼、無風扇，官方最大功耗 4.94 W",

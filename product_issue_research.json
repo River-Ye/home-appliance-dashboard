@@ -1,9 +1,9 @@
 {
   "summary": {
-    "checkedAt": "2026-12-29T05:27:56.249Z",
-    "total": 1377,
+    "checkedAt": "2026-12-30T07:49:47.761+08:00",
+    "total": 1379,
     "commonIssueProducts": 56,
-    "noCommonIssueProducts": 1321,
+    "noCommonIssueProducts": 1323,
     "pendingManualReview": 0,
     "commonIssues": 57,
     "searchUnavailable": 604,
@@ -82,9 +82,10 @@
       "2026-12-28 新增 Acerpure AD555-10W、D-Link G572、Coway AP-0425C、LG AS201SHU0、LG AS251CBZ0、TP-Link Deco BE25-Outdoor 的逐型號研究。既有 1366 筆覆核及日期保留，405 筆逐人證據未變動。",
       "2026-12-28 新增 Panasonic F-P50LH 的逐型號研究。既有 1372 筆覆核及日期保留，405 筆逐人證據未變動。",
       "2026-12-29 逐款查核 WDEV250ATW、WWHD13801BW、WWHD13801BG 與 RUA-UD1650WF 的 Mobile01、PTT、Dcard 公開結果。林內新品報導與可讀回覆未提供可計入的使用者故障回報，三款惠而浦未找到同型號原文候選。未涵蓋非公開社團或未被搜尋引擎收錄的討論。",
-      "2026-12-29 另查 Panasonic NR-E473BR-C1。Mobile01、PTT 和 Dcard 的公開搜尋結果未見同型號回報。查核範圍不含私人社團與未收錄內容。"
+      "2026-12-29 另查 Panasonic NR-E473BR-C1。Mobile01、PTT 和 Dcard 的公開搜尋結果未見同型號回報。查核範圍不含私人社團與未收錄內容。",
+      "2026-12-30 分別查閱 NR-E419XT-W1 與 90MP055G-BKTA30 在 Mobile01、PTT、Dcard 的公開搜尋。未找到同款使用者故障回報，私人社團和未收錄內容未涵蓋。"
     ],
-    "researchedThisRun": 1
+    "researchedThisRun": 2
   },
   "results": [
     {
@@ -276709,6 +276710,247 @@
       ],
       "evidence": [],
       "rejectedCandidates": []
+    },
+    {
+      "id": "refrigerator-panasonic-nr-e419xt-w1",
+      "category": "refrigerator",
+      "brand": "Panasonic",
+      "model": "NR-E419XT-W1",
+      "name": "日製 406L 日系上質五門變頻冰箱（月霜白）",
+      "identity": {
+        "canonicalModel": "NR-E419XT-W1",
+        "lookupLabel": "Panasonic NR-E419XT-W1",
+        "aliases": [
+          "Panasonic NR-E419XT-W1"
+        ],
+        "evidenceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0830266676682"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "status": "completed",
+        "decision": "no_common_issue",
+        "reviewedAt": "2026-12-30",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+          }
+        ],
+        "candidateDisposition": "分別查閱 Mobile01、PTT 與 Dcard 的 NR-E419XT-W1 使用心得、問題與故障搜尋結果，另以 NR-E419XT 交叉搜尋，未取得同型號使用者文章。",
+        "representativeSources": [],
+        "candidateReviews": [],
+        "reviewerNote": "Panasonic NR-E419XT-W1 為月霜白 406L 五門款。三站完整 W1 尾碼及不帶色碼的查詢皆未見同款候選，未將舊款 E417XT、其他容量或賣場促銷列為獨立回報。",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate"
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-30",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)",
+          "inspectedAt": "2026-12-29T23:39:36Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "完整型號查詢無候選，另以 NR-E419XT 搜尋該站也未見同款原文。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)",
+          "inspectedAt": "2026-12-29T23:39:38Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "完整型號查詢無候選，另以 NR-E419XT 搜尋該站也未見同款原文。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"NR-E419XT-W1\" Panasonic 冰箱 (問題 OR 故障 OR 心得 OR 災情)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E419XT-W1%22%20Panasonic%20%E5%86%B0%E7%AE%B1%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85)",
+          "inspectedAt": "2026-12-29T23:39:40Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "完整型號查詢無候選，另以 NR-E419XT 搜尋該站也未見同款原文。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": []
+    },
+    {
+      "id": "keyboard-asus-rog-strix-morph-96-x-storm",
+      "category": "keyboard",
+      "brand": "ASUS",
+      "model": "90MP055G-BKTA30",
+      "name": "ROG Strix Morph 96 X Wireless（中文 ROG NX 暴風軸 V2）",
+      "identity": {
+        "canonicalModel": "90MP055G-BKTA30",
+        "lookupLabel": "ASUS 90MP055G-BKTA30",
+        "aliases": [
+          "ASUS 90MP055G-BKTA30"
+        ],
+        "evidenceUrl": "https://www.sanjing3c.com.tw/prod.php?id=KEYAS054A"
+      },
+      "workflowStatus": "completed",
+      "manualReview": {
+        "status": "completed",
+        "decision": "no_common_issue",
+        "reviewedAt": "2026-12-30",
+        "checkedPlatforms": [
+          "Mobile01",
+          "PTT",
+          "Dcard"
+        ],
+        "queries": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"90MP055G-BKTA30\" ASUS (開箱 OR 心得 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%2290MP055G-BKTA30%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"90MP055G-BKTA30\" ASUS (故障 OR 災情 OR 心得)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2290MP055G-BKTA30%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"90MP055G-BKTA30\" ASUS 鍵盤 問題",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%2290MP055G-BKTA30%22%20ASUS%20%E9%8D%B5%E7%9B%A4%20%E5%95%8F%E9%A1%8C"
+          }
+        ],
+        "candidateDisposition": "三站以 90MP055G-BKTA30 完整料號查詢均無候選。另以 Morph 96 X 暴風軸搜尋只見零售商商品資訊，沒有同款原使用者故障回報。",
+        "representativeSources": [],
+        "candidateReviews": [],
+        "reviewerNote": "逐一檢視 90MP055G-BKTA30 中文 STORM V2 的公開搜尋。未把雪軸 90MP055F-BKTA30 或無 X 的 Morph 96 評論併入。私人社團和未收錄文章不在範圍內。",
+        "attestation": "manual_cross_site_search_reviewed_no_candidate"
+      },
+      "issueResearch": {
+        "status": "no_common_issue",
+        "checkedAt": "2026-12-30",
+        "summary": "截至查核日，查無達門檻的集中負評／災情",
+        "issues": [],
+        "checkedSources": [
+          {
+            "platform": "Mobile01",
+            "targetHost": "mobile01.com",
+            "query": "site:mobile01.com \"90MP055G-BKTA30\" ASUS (開箱 OR 心得 OR 問題 OR 故障)",
+            "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%2290MP055G-BKTA30%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)"
+          },
+          {
+            "platform": "PTT",
+            "targetHost": "ptt.cc",
+            "query": "site:ptt.cc \"90MP055G-BKTA30\" ASUS (故障 OR 災情 OR 心得)",
+            "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2290MP055G-BKTA30%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)"
+          },
+          {
+            "platform": "Dcard",
+            "targetHost": "dcard.tw",
+            "query": "site:dcard.tw \"90MP055G-BKTA30\" ASUS 鍵盤 問題",
+            "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%2290MP055G-BKTA30%22%20ASUS%20%E9%8D%B5%E7%9B%A4%20%E5%95%8F%E9%A1%8C"
+          }
+        ]
+      },
+      "searchChecks": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"90MP055G-BKTA30\" ASUS (開箱 OR 心得 OR 問題 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%2290MP055G-BKTA30%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "searchUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%2290MP055G-BKTA30%22%20ASUS%20(%E9%96%8B%E7%AE%B1%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C)",
+          "inspectedAt": "2026-12-29T23:45:09.506Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "Mobile01 未查得含完整台灣料號的開箱或故障討論。"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"90MP055G-BKTA30\" ASUS (故障 OR 災情 OR 心得)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2290MP055G-BKTA30%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)",
+          "searchUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2290MP055G-BKTA30%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)",
+          "inspectedAt": "2026-12-29T23:45:09.506Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "PTT 未見中文 STORM V2 完整料號的使用心得或災情。"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"90MP055G-BKTA30\" ASUS 鍵盤 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%2290MP055G-BKTA30%22%20ASUS%20%E9%8D%B5%E7%9B%A4%20%E5%95%8F%E9%A1%8C",
+          "searchUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%2290MP055G-BKTA30%22%20ASUS%20%E9%8D%B5%E7%9B%A4%20%E5%95%8F%E9%A1%8C",
+          "inspectedAt": "2026-12-29T23:45:09.506Z",
+          "result": "no_exact_model_result",
+          "resultCount": 0,
+          "candidateUrls": [],
+          "candidates": [],
+          "note": "Dcard 精確查詢沒有此料號鍵盤的回報。"
+        }
+      ],
+      "evidence": [],
+      "rejectedCandidates": [],
+      "reports": []
     }
   ]
 }

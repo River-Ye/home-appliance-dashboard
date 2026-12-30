@@ -1143,11 +1143,11 @@
     "name": "EASYKEY DDL801 推拉式智能門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 20852,
-      "converted": 20852,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 19900,
+      "converted": 19900,
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome DDL801 單件 NT$20,852。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome DDL801 單件 NT$19,900。已折 NT$2,050，活動至 2027/01/12 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JBQF3/000001_1782804231.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JBQF3",
@@ -1159,7 +1159,9 @@
       "推拉式"
     ],
     "description": "想把原本的旋轉門把換成推拉式，星空灰面板適合深色大門。除了 Wi-Fi 連線，日常也可用指紋、卡片或密碼開鎖，換裝前先核對門向。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JBQF3"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900JBQF3"
+    ],
     "pros": [
       "Philips 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -2121,9 +2123,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40715,
+      "converted": 40640,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "note": "2026-12-13 Lockin V7 Max 同規格原購買頁公開價 HKD 9,638，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -2140,7 +2142,9 @@
       "6735+2500mAh 雙鋰電池"
     ],
     "description": "香港版 V7 Max 內外各有一面五吋螢幕，搭配三鏡頭及掌靜脈辨識。跨境訂購前要分清左右開向，並確認台灣能否安排安裝與維修。",
-    "descriptionSources": ["https://easylock.com.hk/products/lockin-v7-max-gy"],
+    "descriptionSources": [
+      "https://easylock.com.hk/products/lockin-v7-max-gy"
+    ],
     "pros": [
       "官方確認支援 Matter、三鏡頭與三重生物辨識",
       "香港授權通路有公開現貨與 HKD 售價"

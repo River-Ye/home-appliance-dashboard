@@ -115,8 +115,8 @@
       "currency": "TWD",
       "amount": 2176,
       "converted": 2176,
-      "confidence": "2026-11-22 核對原商品主區及同一商品公開價和供貨條件",
-      "note": "2026-11-22 Yahoo購物中心同PCF-SC15T公開價NT$2,176，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "Yahoo 購物中心 PCF-SC15T 單件 NT$2,176。已按單件 95 折計算，活動至 2027/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/84AF7BD589-SP-6895694.jpg",
@@ -129,7 +129,9 @@
       "小坪數"
     ],
     "description": "小套房的床和書桌在不同方向，可把這款桌上型循環扇放在兩者之間，開啟上下左右擺頭。風力有 5 段，躺下後仍能用遙控器操作。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=8331428"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=8331428"
+    ],
     "pros": [
       "體積小",
       "價格合理且有遙控"
@@ -1131,9 +1133,9 @@
       "currency": "TWD",
       "amount": 1889,
       "converted": 1889,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心自營，XYFXA1101CB 單件公開價 NT$1,889。滿 1 件享 95 折，活動至 2026-12-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。"
+      "note": "Yahoo 購物中心 XYFXA1101CB 單件 NT$1,889。已按單件 95 折計算，活動至 2027/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE18A900K5EJK/000001_1782367256.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12051909",
@@ -1145,7 +1147,9 @@
       "聲控"
     ],
     "description": "正在摺衣服或做家事，雙手騰不出來時可用語音控制。這台 11 吋 DC 循環扇有 12 段風速和立體擺頭，晚上也能切換睡眠風。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12051909"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12051909"
+    ],
     "pros": [
       "聲控與 DC 規格完整",
       "台灣品牌維修較安心"
@@ -1230,9 +1234,9 @@
       "currency": "TWD",
       "amount": 2455,
       "converted": 2455,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$2,455，主購買按鈕可用。公開活動截至 2026-12-31T23:59:59+08:00。"
+      "note": "Yahoo 購物中心 MYDC-8877 單件 NT$2,455。已按單件 85 折計算，活動至 2027/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMABLXA900GDS4D/000001_1685677114.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/I-COOL-18%E5%90%8B%E5%BE%AE%E9%9B%BB%E8%85%A6360%E5%BA%A6DC%E7%AF%80%E8%83%BD%E5%BE%AA%E7%92%B0%E6%89%87-MYDC-8877-10590383.html",
@@ -1244,7 +1248,9 @@
       "微電腦"
     ],
     "description": "客廳中央常有人走動，想讓四周都吹得到風，這台台灣製的 18 吋循環扇採用七片扇葉和 DC 直流馬達，可開啟 360 度送風。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/I-COOL-18%E5%90%8B%E5%BE%AE%E9%9B%BB%E8%85%A6360%E5%BA%A6DC%E7%AF%80%E8%83%BD%E5%BE%AA%E7%92%B0%E6%89%87-MYDC-8877-10590383.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/I-COOL-18%E5%90%8B%E5%BE%AE%E9%9B%BB%E8%85%A6360%E5%BA%A6DC%E7%AF%80%E8%83%BD%E5%BE%AA%E7%92%B0%E6%89%87-MYDC-8877-10590383.html"
+    ],
     "pros": [
       "大尺寸覆蓋廣",
       "360 度循環彈性高"

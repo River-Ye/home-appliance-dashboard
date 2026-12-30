@@ -1397,7 +1397,11 @@
       "尺寸：查不到"
     ],
     "description": "想在保留原馬桶的情況下增加溫水沖洗功能，可選 C3-150 電腦馬桶蓋。此為台灣 K-8297TW-0 版本，安裝需另約，先比對便器尺寸和孔距。",
-    "descriptionSources": ["https://www.kohler.com.tw/binaries/content/assets/related-documents-for-literature/tw-2025-2026%E5%9E%8B%E9%8C%84-0508_small-file.pdf", "https://www.studiokohler.com/products/bathroom/toilet-seats/8297tw", "https://24h.pchome.com.tw/prod/DEDW26-A900KH653"],
+    "descriptionSources": [
+      "https://www.kohler.com.tw/binaries/content/assets/related-documents-for-literature/tw-2025-2026%E5%9E%8B%E9%8C%84-0508_small-file.pdf",
+      "https://www.studiokohler.com/products/bathroom/toilet-seats/8297tw",
+      "https://24h.pchome.com.tw/prod/DEDW26-A900KH653"
+    ],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -1418,17 +1422,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 14900,
+      "converted": 14900,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ KOHLER C3-150: Yahoo購物中心 【麗室衛浴】美國 KOHLER K8297 C3-150 電腦馬桶蓋專用零件固定板1240758-SP 型號/規格不相符；LBJ KOHLER C3-150: Momo富邦購物 (店+)【KOHLER】✦築昂✦美國KOHLER C3-150電腦馬桶蓋 K-8297TW-0 型號/規格不相符；LBJ KOHLER C3-150: Yahoo購物中心 【 麗室衛浴】美國 KOHLER K-8297 電腦馬桶蓋 C3-150 (110V/60HZ) 型號/規格不相符。"
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMALE4-A900FW2KJ",
+      "sourceTitle": "Lowcast｜PChome KOHLER C3-150 電腦免治馬桶蓋（DMALE4-A900FW2KJ）",
+      "evidenceSnippet": "PChome 舊品號 DMALE4-A900FW2KJ 的 81 天價格紀錄均為 NT$14,900，2026-12-01 至 12-11 可逐日核對。momo 築昂 11-01、11-04、11-05 的 C3-150（K-8297TW-0）單一規格也列同額，均註明預計次日出貨。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2026-12-30",
+      "note": "採單台商品價格，未計個人折價券、刷卡回饋或施工費。舊刊登已停止更新，當時 PChome 庫存不詳。現行 DEDW26-A900KH653 不含安裝。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1980,8 +1984,8 @@
     "price": {
       "currency": "USD",
       "amount": 479.99,
-      "converted": 15894,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-29 匯率換算",
+      "converted": 15865,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Swash CL1700 同規格原購買頁公開價 USD 479.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1997,7 +2001,9 @@
       "尺寸：查不到"
     ],
     "description": "家裡是美規長型馬桶，可先比對這款遙控溫水便座的 elongated 座型。從美國選購前須核對 120V 供電、進水接頭和現場安裝條件。",
-    "descriptionSources": ["https://www.brondell.com/swash-cl1700-advanced-bidet-seat/"],
+    "descriptionSources": [
+      "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/"
+    ],
     "pros": [
       "Brondell US 官方 exact-model 頁可直接核對價格與規格",
       "價格相對 TOTO 高階款低"
@@ -2021,14 +2027,14 @@
       "status": "found",
       "amount": 383.99,
       "currency": "USD",
-      "converted": 12715,
+      "converted": 12692,
       "sourceUrl": "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/",
       "sourceTitle": "Brondell US：Swash CL1700 Advanced Bidet Seat",
       "evidenceSnippet": "Brondell US 官方 exact-model 頁於 2026-08-28 顯示 Swash CL1700 sale price US$383.99。",
       "sourceKind": "official_sale",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-29 USD/TWD 匯率換算。"
+      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-30 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",

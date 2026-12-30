@@ -3835,7 +3835,9 @@
     "重量：17 kg"
   ],
   "description": "睡前想讓房間再除濕幾小時，可用手機操作並設定 1 至 12 小時後關機。這台每天可除濕 11 公升，有 HEPA 濾網和 PM2.5、異味感測燈。",
-  "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/715877"],
+  "descriptionSources": [
+    "https://pxbox.es.pxmart.com.tw/product/715877"
+  ],
   "pros": [
     "兼具乾衣與 HEPA 集塵功能，可用手機調整濕度",
     "水箱最大容量約 5.3 公升，機底有萬向滾輪"
@@ -3863,11 +3865,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 12490,
-    "converted": 12490,
+    "amount": 10616,
+    "converted": 10616,
     "basis": "retailer_current",
-    "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
-    "note": "PChome RD-220HC 單件 NT$12,490。未扣個人券、點數或信用卡回饋。未扣貨物稅。賣場篩選欄誤列 7 至 10 公升，原廠規格與賣場主標均為每日 11 公升。"
+    "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+    "note": "PChome RD-220HC 單件 NT$10,616。已按單件 85 折計算，活動至 2027/01/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。未扣貨物稅。賣場篩選欄誤列 7 至 10 公升，原廠規格與賣場主標均為每日 11 公升。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMBQ4KA900KEOFP/000001_1788402224.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KEOFP",
@@ -5024,7 +5026,9 @@
     "重量：17 kg"
   ],
   "description": "晾衣區離排水口有一段距離，這台附 5 公尺排水管，也可以用 7.1 公升水箱集水。每天可除濕 23 公升，能用手機切換乾衣或睡眠模式。",
-  "descriptionSources": ["https://www.trusting.com.tw/products/dehumidifiers-honeywell-hn16ln"],
+  "descriptionSources": [
+    "https://www.trusting.com.tw/products/dehumidifiers-honeywell-hn16ln"
+  ],
   "pros": [
     "和 RD-460VJ 同為每日 23 公升，水箱比日立的高水位多約 1.8 公升",
     "可用手機查看濕度，並切換乾衣或睡眠模式"
@@ -5117,11 +5121,11 @@
   "image": "https://media.etmall.com.tw/nximg/008034/8034974/8034974-1_xxl.jpg?t=23048381317",
   "price": {
     "currency": "TWD",
-    "amount": 17955,
-    "converted": 17955,
+    "amount": 18900,
+    "converted": 18900,
     "basis": "retailer_current",
-    "confidence": "2026-12-21 核對東森購物網商品頁、型號、公開優惠價與供貨",
-    "note": "東森購物網單機公開優惠價，不扣除另領折價券、退稅、登記贈品、點數或刷卡回饋。"
+    "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+    "note": "東森 8034974 單台網路價 NT$18,900，不計滿額登記、節能補助或銀行回饋。"
   }
 },
 {

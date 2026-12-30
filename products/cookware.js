@@ -7,8 +7,8 @@
   dashboard.registerProducts("cookware", [
   {
     "id": "cookware-tefal-daisy-28cm-ih",
-    "rank": 1,
-    "topPick": true,
+    "rank": 2,
+    "topPick": false,
     "brand": "Tefal",
     "model": "Daisy 28cm IH",
     "name": "Tefal Daisy 28cm IH",
@@ -18,8 +18,9 @@
       "amount": 899,
       "converted": 899,
       "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "全聯全電商 G1671924 單鍋售價，不含玻璃蓋。未計入全支付回饋。",
-      "basis": "retailer_current"
+      "note": "全聯全電商 G1671924 單鍋售價，不含玻璃蓋。未計入全支付回饋。原頁供貨待查，其他同款通路已售完。保留先前單鍋參考價。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "channel": "tw",
     "buyLabel": "全聯全電商",
@@ -30,19 +31,21 @@
       "單鍋，不含玻璃蓋"
     ],
     "description": "想用 IH 電磁爐炒一盤青菜，可以看鍋中央的感溫紅心抓下菜時機。這款 28 公分不沾小炒鍋為單鍋版，玻璃蓋需另購。",
-    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/246184"],
+    "descriptionSources": [
+      "https://pxbox.es.pxmart.com.tw/product/246184"
+    ],
     "pros": [
-      "品牌知名度與通路穩定",
-      "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
-      "同類低價以可信通路查核"
+      "適用 IH 電磁爐",
+      "感溫紅心方便掌握下鍋時機",
+      "28 公分鍋面可炒家庭份量的配菜"
     ],
     "cons": [
       "需確認自家爐具是否支援 IH",
       "不沾鍋需避免高溫空燒與金屬鏟",
-      "鑄鐵/不鏽鋼款重量與保養門檻較高"
+      "未附玻璃蓋，悶煮時要另備鍋蓋"
     ],
-    "bestFor": "想一次比較日常不沾鍋、湯鍋、不鏽鋼鍋與鑄鐵鍋的家庭。",
-    "recommendation": "本類 Top Pick：價格漂亮、品牌售後成熟，28cm IH 不沾小炒鍋最適合多數家庭日常煎炒。",
+    "bestFor": "常用電磁爐煎炒、家裡已有合用鍋蓋的人。",
+    "recommendation": "常用 IH 爐快炒、需要 28 公分鍋面，可留意這款感溫紅心炒鍋。單鍋不附玻璃蓋，目前供貨待確認。",
     "voltage": "無電壓需求；IH/電磁爐相容性依商品頁與鍋底標示",
     "warranty": "全聯全電商未明列保固年限，購前請向供應商確認。",
     "score": 94,
@@ -111,8 +114,8 @@
   },
   {
     "id": "cookware-buffalo-26cm",
-    "rank": 2,
-    "topPick": false,
+    "rank": 1,
+    "topPick": true,
     "brand": "Buffalo",
     "model": "小牛石英陶瓷 26cm",
     "name": "Buffalo 小牛石英陶瓷 26cm",
@@ -136,19 +139,21 @@
       "排除福利品/配件/旋鈕"
     ],
     "description": "家裡交替使用瓦斯爐和電磁爐，這只 26 公分石英陶瓷不沾炒鍋兩邊都能用。鍋緣有雙導角，左右手都方便倒出醬汁。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWN3-A900JOVE3"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEAWN3-A900JOVE3"
+    ],
     "pros": [
-      "品牌知名度與通路穩定",
-      "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
-      "同類低價以可信通路查核"
+      "適用瓦斯和 IH 爐",
+      "雙導角可從兩側倒出醬汁",
+      "石英陶瓷不沾塗層，便於清理"
     ],
     "cons": [
       "需確認自家爐具是否支援 IH",
       "不沾鍋需避免高溫空燒與金屬鏟",
-      "鑄鐵/不鏽鋼款重量與保養門檻較高"
+      "需要一次炒大份量時，可比較更大的鍋徑"
     ],
-    "bestFor": "想一次比較日常不沾鍋、湯鍋、不鏽鋼鍋與鑄鐵鍋的家庭。",
-    "recommendation": "鍋具第 2 推薦：Buffalo 小牛石英陶瓷 26cm 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
+    "bestFor": "小家庭備餐、想在瓦斯爐和電磁爐交替使用一只鍋的人。",
+    "recommendation": "本類 Top Pick，26 公分鍋面適合小家庭煎炒，兼用瓦斯和 IH 爐，雙導角方便左右手盛菜。購前請確認鍋底與爐面尺寸。",
     "voltage": "無電壓需求；IH/電磁爐相容性依商品頁與鍋底標示",
     "warranty": "依 PChome 24h 與品牌/供應商頁面標示",
     "score": 93,
@@ -1069,11 +1074,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEDG3BA900GQDVZ/000001_1776769920.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 990,
-      "converted": 990,
+      "amount": 1099,
+      "converted": 1099,
       "basis": "retailer_current",
-      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
-      "note": "Yahoo 購物中心單組 NT$990，已按單件 9 折計算，活動至 2026/12/29 18:59:59（台灣時間）。未扣點數、刷卡回饋或贈品。"
+      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "note": "2026-12-30 Yahoo 購物中心 饗樂系列不沾鍋具4件組 單件 NT$1,099。未另扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -1085,7 +1090,9 @@
       "排除福利品/配件/旋鈕"
     ],
     "description": "剛搬家想同時炒菜和煮湯，四件組裡有 28 公分不沾炒鍋、16 公分湯鍋和鍋鏟。隨附的 16 公分鍋蓋是給湯鍋用的。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Tefal%E6%B3%95%E5%9C%8B%E7%89%B9%E7%A6%8F-%E9%A5%97%E6%A8%82%E7%B3%BB%E5%88%97%E4%B8%8D%E6%B2%BE%E9%8D%8B%E5%85%B74%E4%BB%B6%E7%B5%84-28cm%E7%82%92%E9%8D%8B-16cm%E6%B9%AF%E9%8D%8B-16cm%E9%8D%8B%E8%93%8B-%E9%8D%8B%E9%8F%9F-10238240.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Tefal%E6%B3%95%E5%9C%8B%E7%89%B9%E7%A6%8F-%E9%A5%97%E6%A8%82%E7%B3%BB%E5%88%97%E4%B8%8D%E6%B2%BE%E9%8D%8B%E5%85%B74%E4%BB%B6%E7%B5%84-28cm%E7%82%92%E9%8D%8B-16cm%E6%B9%AF%E9%8D%8B-16cm%E9%8D%8B%E8%93%8B-%E9%8D%8B%E9%8F%9F-10238240.html"
+    ],
     "pros": [
       "兩種鍋型可分開處理主菜和湯品",
       "附湯鍋蓋與鍋鏟"
