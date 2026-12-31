@@ -1157,9 +1157,9 @@
       "currency": "TWD",
       "amount": 4750,
       "converted": 4750,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome LX Pro 單件 NT$4,750。單件已達滿額門檻，所列金額已折 NT$240，活動至 2027/01/04 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome LX Pro 單件 NT$4,750。單件達活動門檻，已折 NT$240，活動至 2027/01/03 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCAGUSA900K7CD8/000001_1789035732.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGUS-A900K7CD8",
@@ -1172,7 +1172,9 @@
       "夾桌安裝，穿桌需另購線孔套件"
     ],
     "description": "銀色桌面配件想統一風格，可選經典銀單臂支架，搭配 34 吋以內的 VESA 螢幕。隨附桌夾，若要利用桌面線孔固定需另購套件。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCAGUS-A900K7CD8"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DCAGUS-A900K7CD8"
+    ],
     "pros": [
       "Ergotron 支架口碑強",
       "調整手感與耐用度通常較好",
@@ -1997,8 +1999,8 @@
       "currency": "TWD",
       "amount": 1130,
       "converted": 1130,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome ZENO M10 單件 NT$1,130。單件已達滿額門檻，所列金額已折 NT$60，活動至 2027/01/04 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "note": "PChome ZENO M10 單件 NT$1,130。單件達活動門檻，已折 NT$60，活動至 2027/01/03 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBAKFA900HAFJO/000001_1709791102.jpg",
@@ -2011,7 +2013,9 @@
       "曲面螢幕可用"
     ],
     "description": "想讓桌上型曲面螢幕能靠近或退後，這款氣壓懸臂支援 17 至 35 吋，承重上限 10 公斤，挑選時可先查面板拆下底座後的重量。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCBAKF-A900GQUVB"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DCBAKF-A900GQUVB"
+    ],
     "pros": [
       "價格親民",
       "一般 27/32 吋很夠用"
@@ -2239,14 +2243,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11893,
+      "converted": 11867,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-30 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-31 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

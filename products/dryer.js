@@ -1633,18 +1633,18 @@
     "brand": "TATUNG",
     "model": "TAW-D60T",
     "name": "TATUNG TAW-D60T",
-    "image": "https://media.etmall.com.tw/nximg/007491/7491714/7491714_xxl.jpg?t=21263368820",
+    "image": "https://rs.joo.com.tw/website/uploads_product/website_1225/P0122500336679_3_2121810.jpeg?_18455",
     "price": {
       "currency": "TWD",
-      "amount": 7544,
-      "converted": 7544,
-      "confidence": "2026-12-30 核對同型號主商品單件售價與供貨條件",
-      "note": "東森商品 7491714 的 6 公斤白色單機網路價，含標準安裝。通常 3 至 7 個工作天內聯絡約定配送，未扣刷卡或登記回饋。",
+      "amount": 7072,
+      "converted": 7072,
+      "confidence": "2026-12-31 核對同型號主商品單件售價與供貨條件",
+      "note": "永昌商品 P0122500336679 的白色 6 公斤單機售價，提供宅配，未列到貨日及安裝費。",
       "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "東森購物網（含標準安裝）",
-    "buyUrl": "https://www.etmall.com.tw/i/7491714",
+    "buyLabel": "永昌創新國際",
+    "buyUrl": "https://www.yc8899.com.tw/yc8899/index.php?action=product_detail&prod_no=P0122500336679",
     "specs": [
       "烘衣機：TATUNG 大同 6 公斤乾衣機 TAW-D60T",
       "容量：6kg",
@@ -1652,27 +1652,27 @@
       "乾衣方式：陶瓷電熱器、冷熱兩段控制",
       "不鏽鋼內槽、高溫自動斷電",
       "110V／60Hz，先確認排風路徑、排水需求與插座迴路。疊放須確認相容疊架與承重。",
-      "東森購物網含標準安裝，額外搬運另計。"
+      "永昌提供宅配，未明列安裝服務。"
     ],
     "description": "陽台前後距離短，這台 6 公斤烘衣機的機身深度為 48 公分。採陶瓷電熱器和不鏽鋼內槽，有冷熱兩段可選，適合少量多次烘衣。",
     "descriptionSources": [
-      "https://www.etmall.com.tw/i/7491714",
-      "https://www.yc8899.com.tw/yc8899/index.php?action=product_detail&prod_no=P0122500336679"
+      "https://www.yc8899.com.tw/yc8899/index.php?action=product_detail&prod_no=P0122500336679",
+      "https://www.yk01.com.tw/products/tawd60t"
     ],
     "pros": [
       "冷熱兩段控制，搭配不鏽鋼內槽",
       "設有高溫自動斷電功能",
-      "網路價含標準安裝"
+      "開門時自動停止運轉，可設定最長 200 分鐘"
     ],
     "cons": [
       "洗衣量超過 6 公斤時需分批乾衣",
       "排風與用電條件須先確認，疊放另查相容疊架",
-      "無電梯搬運可能加價，偏遠地區及外島配送受限"
+      "需先確認配送範圍、樓層搬運與安裝費用"
     ],
     "bestFor": "日常乾衣量不大，能預留排風空間且希望控制購機預算的家庭。",
-    "recommendation": "以少量衣物分批乾衣為主時，可比較這款含標準安裝的報價。若要疊放或另接排風管，先確認空間、承重與追加費用。",
+    "recommendation": "陽台空間有限、每次烘衣量在 6 公斤以內，可選這款深 48 公分的機型。若要疊放或接排風管，請先核對空間、承重與施工報價。",
     "voltage": "110V／60Hz 電熱式。購買前確認插座、迴路負載與排風條件。",
-    "warranty": "東森未明列保固年限，期限依大同公告。購前請確認送修方式並保存購買憑證。",
+    "warranty": "永昌商品頁標示保固 1 年。請保留購買憑證，並向通路確認送修方式。",
     "score": 81,
     "budget": "value",
     "tags": [
@@ -1735,8 +1735,8 @@
       ]
     },
     "installation": {
-      "status": "included_basic",
-      "note": "標準安裝限隨機配件，額外材料與管線另計。無電梯自二樓起每樓另收 100 至 200 元，偏遠地區及外島配送受限，排風施工與疊架另詢。"
+      "status": "not_stated",
+      "note": "永昌列有宅配，未說明是否含拆箱定位或安裝。樓層搬運、排風施工與疊架費用請先詢問。"
     }
   },
   {

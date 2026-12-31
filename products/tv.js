@@ -869,10 +869,10 @@
     "name": "BRAVIA 8 65 型 XR OLED 4K HDR Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 93900,
-      "converted": 93900,
-      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
-      "note": "PChome Y-65XR80 單件 NT$93,900。未另扣個人券、點數或信用卡回饋。",
+      "amount": 84510,
+      "converted": 84510,
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "note": "PChome Y-65XR80 單件 NT$84,510。折扣活動至 2026/12/31 09:00:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPAD06A900HLBJO/000001_1776334113.jpg",
@@ -2025,10 +2025,10 @@
     "name": "65型 4K QLED 120Hz Google TV",
     "price": {
       "currency": "TWD",
-      "amount": 15990,
-      "converted": 15990,
-      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
-      "note": "PChome CQ-65QX250 單件 NT$15,990。未另扣個人券、點數或信用卡回饋。",
+      "amount": 14391,
+      "converted": 14391,
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "note": "PChome CQ-65QX250 單件 NT$14,391。單件 9 折，活動至 2026/12/31 08:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DPADTOA900JNE73/000001_1768523868.jpg",
@@ -2992,42 +2992,43 @@
     "name": "70 型 4K QLED Google TV 智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 25999,
-      "converted": 25999,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "amount": 32900,
+      "converted": 32900,
+      "confidence": "2026-12-31 核對同型號主商品單件售價與供貨條件",
+      "note": "單台含桌上型基本安裝，頁面顯示庫存 3 件，配送日期須向客服確認。壁掛配件另購。",
+      "basis": "retailer_current"
     },
-    "image": "https://cs-b.ecimg.tw/items/DPADIKA900JFCPA/000001_1762407157.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPADIK-A900JFCPA",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://shop.kmb.com.tw/wp-content/uploads/2026/03/70pqt8169-96-1.jpg",
+    "buyUrl": "https://shop.kmb.com.tw/product/philips-display-device-70pqt8169-96/",
+    "buyLabel": "金門電器 KM SELECT",
     "specs": [
       "尺寸：不含底座 寬 156.7 x 深 9.4 x 高 87.4 cm；含底座 寬 156.7 x 深 32.4 x 高 94 cm",
       "重量：查不到",
       "70 吋 4K QLED / 原生 60Hz",
       "Google TV / Dolby Vision / Dolby Atmos",
       "2GB 記憶體 / 32GB 儲存空間",
-      "手機投影：通路頁未標示",
-      "Yahoo 現售 exact-model 評價 5.0 / 1 則（小樣本）"
+      "手機投影：內建 Chromecast，iOS 需第三方 App",
+      "HDMI 3 組、USB 2 組，腳座距離 129.2 cm"
     ],
     "description": "全家各有慣用的串流服務，這台 70 吋 4K QLED 內建 Google TV 和 32GB 儲存空間，適合安裝多個影音 App，輪流選片。",
-    "descriptionSources": ["https://shop.kmb.com.tw/product/philips-display-device-70pqt8169-96/"],
+    "descriptionSources": [
+      "https://shop.kmb.com.tw/product/philips-display-device-70pqt8169-96/"
+    ],
     "pros": [
       "QLED、Dolby Vision 與 Dolby Atmos 規格完整",
       "32GB 儲存空間較適合安裝串流 App",
       "台灣三年原廠保固"
     ],
     "cons": [
-      "exact-model 評價只有 1 則，不能視為穩定口碑",
-      "原生 60Hz，部分賣場的 120Hz 字樣不採用",
-      "台灣 exact-model 通路頁未明示手機投影能力"
+      "桌上擺放需確認櫃面深度與兩腳座間距",
+      "面板更新率為 60Hz，重視高刷新遊戲時需留意",
+      "iOS 投放需搭配第三方 App"
     ],
     "bestFor": "想要 70 吋 QLED、Dolby Vision 與較大 App 儲存空間，並重視三年保固的人。",
-    "recommendation": "本批影音規格優先：QLED 與雙 Dolby 完整；但 5 星只有 1 則，建議實機確認動態畫面、亮度與操作速度。",
+    "recommendation": "適合想在客廳用 Google TV 選片、用手機投放影片的家庭。售價含桌上安裝，請先依 129.2 公分的腳座間距與 32.4 公分的含座深度量好電視櫃。",
     "score": 82,
-    "voltage": "台灣通路公司貨；安裝前依產品銘牌確認電壓",
-    "warranty": "台灣原廠 3 年保固",
+    "voltage": "110V，電源頻率依機身銘牌確認",
+    "warranty": "商品規格圖標示全機 3 年保固，提供到府維修收送。保固條件依飛利浦保證書。",
     "tags": [
       "70吋",
       "QLED",
@@ -3086,6 +3087,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含桌上型基本安裝。壁掛架、壁掛施工與非標準工程另計，偏遠地區及外島請先詢問配送範圍與物流費。"
     }
   },
   {
@@ -3099,48 +3104,50 @@
     "name": "70 型 4K QLED Google TV 智慧顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 22999,
-      "converted": 22999,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "amount": 22990,
+      "converted": 22990,
+      "confidence": "2026-12-31 核對同型號主商品單件售價與供貨條件",
+      "note": "單台標價，無安裝。另列家電 95 折，未明示單件最後實付額及期限，未再扣折。通常 3 至 7 個工作天內聯絡約配，偏遠地區及外島不送。",
+      "basis": "retailer_current"
     },
-    "image": "https://cs-b.ecimg.tw/items/DPADIKA900K0GIF/000001_1778751319.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPADIK-A900K0GIF",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://img0.e-payless.com.tw/upload/image/2026/03-05/261936c62562479e974517a467c786eb.jpg_1.jpg",
+    "buyUrl": "https://www.e-payless.com.tw/product/detail/125907",
+    "buyLabel": "百利市購物中心",
     "specs": [
       "尺寸：不含底座 寬 156.7 x 深 9.4 x 高 87.4 cm",
       "重量：查不到",
       "70 吋 4K QLED / 原生 60Hz",
       "Google TV / Dolby Vision / Dolby Atmos",
       "2GB 記憶體 / 32GB 儲存空間",
-      "手機投影：通路頁未標示",
-      "Yahoo 已停售 exact-model 頁仍可重現 5.0 / 1 則；現售 PChome 無公開評價"
+      "手機投影：內建 Chromecast，iOS 需第三方 App",
+      "HDMI 3 組、USB 2 組"
     ],
     "description": "想在沙發上看 4K 電影，這台 70 吋 QLED 支援杜比視界與全景聲，面板為 60Hz。機身寬約 157 公分，方便核對電視牆尺寸。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Philips-%E9%A3%9B%E5%88%A9%E6%B5%A6-70%E5%9E%8B4K-QLED-Google-TV-%E6%99%BA%E6%85%A7%E9%A1%AF%E7%A4%BA%E5%99%A8-70PQT8159-11489866.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Philips-%E9%A3%9B%E5%88%A9%E6%B5%A6-70%E5%9E%8B4K-QLED-Google-TV-%E6%99%BA%E6%85%A7%E9%A1%AF%E7%A4%BA%E5%99%A8-70PQT8159-11489866.html",
+      "https://www.e-payless.com.tw/product/detail/125907"
+    ],
     "pros": [
       "QLED、Google TV 與雙 Dolby 規格齊全",
       "32GB 儲存空間與三年保固",
-      "台灣可信新品通路仍有庫存"
+      "可透過 Chromecast 將手機內容投到大螢幕"
     ],
     "cons": [
-      "僅已停售 Yahoo 頁留有 1 則 exact-model 評價，現售頁沒有公開評價",
-      "與 70PQT8169 的公開差異不明顯，需向通路確認實際版本",
-      "原生 60Hz，且通路頁未明示手機投影能力"
+      "通路不含安裝，偏遠地區與外島不配送",
+      "iOS 投放需搭配第三方 App",
+      "原生 60Hz，無法以 120Hz 顯示遊戲畫面"
     ],
-    "bestFor": "想比較同價位 Philips 70 吋 QLED 的通路、贈品與安裝條件的人。",
-    "recommendation": "本批同品牌備選：規格與 8169 接近，應以實際庫存、安裝與贈品條件決定；已停售頁的 1 則 5 星只能當初步訊號。",
+    "bestFor": "已有安裝安排，偏好用 Google TV 觀賞電影或用手機投放影片的家庭。",
+    "recommendation": "若已有合適的電視櫃與安裝人手，可用這款比較 70 吋 QLED 的單機預算。若需請人搬運或壁掛，請把施工費一起納入。",
     "score": 80,
-    "voltage": "台灣通路公司貨；安裝前依產品銘牌確認電壓",
-    "warranty": "台灣原廠 3 年保固",
+    "voltage": "110V，電源頻率依機身銘牌確認",
+    "warranty": "聲寶百利市列公司正貨、附原廠保固證明。飛利浦同款規格圖列全機 3 年保固，請保留發票及保證書。",
     "tags": [
       "70吋",
       "QLED",
       "Google TV",
       "Dolby Vision",
-      "同價備選"
+      "不含安裝"
     ],
     "releaseDate": "找不到",
     "historicalLow": {
@@ -3193,6 +3200,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "僅宅配，未含桌上安裝或壁掛。下單前請自行安排搬運、定位與安裝並確認工資，回收需另選。"
     }
   },
   {
@@ -3533,20 +3544,19 @@
     "name": "65 型 Xtreme Mini LED 144Hz Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 42900,
-      "converted": 42900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 47000,
+      "converted": 47000,
+      "confidence": "2026-12-31 核對同型號主商品單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "retained": true
+      "note": "65 吋單台含標準安裝與舊機回收。商家標示可訂購，約 3 至 7 天，確切交期請向門市確認。"
     },
     "installation": {
       "status": "included_basic",
-      "note": "PChome exact-model 新品頁標示含標準桌上型基本安裝與舊機回收；壁掛架、壁掛施工、特殊牆面、偏遠地區及吊車等另計。"
+      "note": "標準安裝含一般搬運定位，可回收同址同類同數量舊機。壁掛另計，無電梯每層 100 至 200 元，偏遠地區加收 500 元起，吊車等特殊施工另詢。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DPADO2A900JNY07/000001_1778569654.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPADO2-A900JNY07",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://www.unbox.tw/wp-content/uploads/norm_237907.jpg",
+    "buyUrl": "https://www.unbox.tw/product/%e3%80%90%e5%a4%8f%e6%99%ae%e3%80%9165%e5%9e%8b-aquos-xled%e7%b3%bb%e5%88%97-%e8%81%af%e7%b6%b2%e9%a1%af%e7%a4%ba%e5%99%a8-4t-c65hu8500x",
+    "buyLabel": "老王電器",
     "specs": [
       "65 吋 4K（3840 x 2160）Xtreme Mini LED",
       "原生 144Hz；X7 AI 影像處理器與 Deep Chroma QD",
@@ -3558,11 +3568,14 @@
       "額定消耗功率：315W"
     ],
     "description": "看電影的客廳白天和晚上光線差很多，這台 65 吋 Mini LED 支援 Dolby Vision IQ。原生 144Hz 也適合接電腦玩高速遊戲。",
-    "descriptionSources": ["https://tw.sharp/products/4t-c65hu8500x"],
+    "descriptionSources": [
+      "https://tw.sharp/products/4t-c65hu8500x",
+      "https://www.unbox.tw/product/%e3%80%90%e5%a4%8f%e6%99%ae%e3%80%9165%e5%9e%8b-aquos-xled%e7%b3%bb%e5%88%97-%e8%81%af%e7%b6%b2%e9%a1%af%e7%a4%ba%e5%99%a8-4t-c65hu8500x"
+    ],
     "pros": [
       "Xtreme Mini LED、量子點廣色域與 144Hz 規格完整",
       "Google Cast 與 Miracast 都有官方明示，手機投影選擇完整",
-      "台灣官方 exact-model 規格、公司貨活動與新品通路可交叉核對"
+      "通路提供標準安裝、同類舊機回收與原廠報修協助"
     ],
     "cons": [
       "機身含底座 26.8 kg，搬運與壁掛應至少兩人並核對牆體承重",
@@ -3570,7 +3583,7 @@
       "尚未查到明確上市日期"
     ],
     "bestFor": "想在 65 吋級距比較 Mini LED、144Hz 遊戲與 Google TV，並重視台灣公司貨安裝售後的客廳使用者。",
-    "recommendation": "Mini LED 品牌補足推薦：在 SHARP 既有色彩與日本品牌偏好之外，補上高刷新與雙手機投影協定的實質比較差異。",
+    "recommendation": "適合白天看球賽、晚上看電影或接電腦玩遊戲的客廳。想用 4K 144Hz，請先確認顯示卡與線材支援，壁掛另估施工費。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
@@ -3625,7 +3638,7 @@
     },
     "score": 91,
     "voltage": "110V／60Hz 台灣公司貨；額定消耗功率 315W",
-    "warranty": "SHARP 台灣公司貨；PChome exact-model 新品頁標示全機 3 年保固，依原廠保證書與登錄條件",
+    "warranty": "老王電器提供原廠公司貨。台灣夏普電視整機保固 2 年，符合資格的新品完成原廠註冊後延至 3 年，請保留保證書與購買憑證。",
     "tags": [
       "65吋",
       "Mini LED",

@@ -19,9 +19,9 @@
       "currency": "TWD",
       "amount": 17460,
       "converted": 17460,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$17,460，主購買按鈕可用。公開活動截至 2027-01-02T09:59:59+08:00。"
+      "note": "Yahoo 購物中心 YMF-40A 單件 NT$17,460。單件 97 折，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。由廠商聯繫確認配送時間。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IAG1Z/000001_1754276294.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YMF-40A-%E5%9B%9B%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480544.html",
@@ -33,7 +33,10 @@
       "Yale 台灣通路"
     ],
     "description": "玄關外就是共用走廊，輸入密碼時可在前後加上其他數字。這款把手鎖保留機械鑰匙，室內安全按鈕也能減少小孩誤開門的機會。",
-    "descriptionSources": ["https://www.sc-smarthome69.com/product/yale-ymf-40/", "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YMF-40A-%E5%9B%9B%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480544.html"],
+    "descriptionSources": [
+      "https://www.sc-smarthome69.com/product/yale-ymf-40/",
+      "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YMF-40A-%E5%9B%9B%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480544.html"
+    ],
     "pros": [
       "Yale 鎖具品牌與售後通路成熟",
       "功能完整但價格仍在中階"
@@ -118,9 +121,9 @@
       "currency": "TWD",
       "amount": 16490,
       "converted": 16490,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$16,490，主購買按鈕可用。公開活動截至 2027-01-02T09:59:59+08:00。"
+      "note": "Yahoo 購物中心 YMF-30A 單件 NT$16,490。單件 97 折，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。由廠商聯繫確認配送時間。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I5HGS/000001_1733814561.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YMF-30A-%E5%9B%9B%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480538.html",
@@ -132,7 +135,9 @@
       "手把式"
     ],
     "description": "家人習慣用感應卡進門，運動時想少帶東西，也能改用密碼。這款保留傳統下壓把手和機械鑰匙，若要手機連線需先確認選配模組。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YMF-30A-%E5%9B%9B%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480538.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YMF-30A-%E5%9B%9B%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480538.html"
+    ],
     "pros": [
       "Yale 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -422,9 +427,9 @@
       "currency": "TWD",
       "amount": 18430,
       "converted": 18430,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$18,430，主購買按鈕可用。公開活動截至 2027-01-02T09:59:59+08:00。"
+      "note": "Yahoo 購物中心 YDM-7216A 單件 NT$18,430。單件 97 折，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。由廠商聯繫確認配送時間。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I5H7X/000001_1733811821.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YDM-7216A-%E4%BA%94%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480545.html",
@@ -436,7 +441,9 @@
       "含基本安裝"
     ],
     "description": "玄關想沿用轉動把手的開門習慣，這款可登錄指紋，也能用卡片、密碼或機械鑰匙。若計畫在外操作門鎖，須先確認網路配件。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YDM-7216A-%E4%BA%94%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480545.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YDM-7216A-%E4%BA%94%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480545.html"
+    ],
     "pros": [
       "Yale 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -521,9 +528,9 @@
       "currency": "TWD",
       "amount": 7760,
       "converted": 7760,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$7,760，主購買按鈕可用。公開活動截至 2027-01-02T09:59:59+08:00。"
+      "note": "Yahoo 購物中心 YDR-343A 單件 NT$7,760。單件 97 折，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。由廠商聯繫確認配送時間。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IAG3B/000001_1754286009.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YDR-343A-%E9%9B%BB%E5%AD%90%E8%BC%94%E5%8A%A9%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480546.html",
@@ -535,7 +542,9 @@
       "含基本安裝"
     ],
     "description": "家裡的大門主鎖還很好用，可在門上另裝這款電子輔助鎖。日常能刷卡或輸入密碼，也有入侵警報，安裝前先看原把手上方是否有空間。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YDR-343A-%E9%9B%BB%E5%AD%90%E8%BC%94%E5%8A%A9%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480546.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YDR-343A-%E9%9B%BB%E5%AD%90%E8%BC%94%E5%8A%A9%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480546.html"
+    ],
     "pros": [
       "Yale 入門價最親民",
       "適合補強既有門鎖"
@@ -2123,9 +2132,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40640,
+      "converted": 40700,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-13 Lockin V7 Max 同規格原購買頁公開價 HKD 9,638，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -4030,11 +4039,11 @@
     "name": "HDL-1100S 二合一智慧電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 6599,
-      "converted": 6599,
-      "confidence": "2026-11-04 Chrome人工核對原商品主價格與可購狀態。",
+      "amount": 6335,
+      "converted": 6335,
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
       "basis": "retailer_current",
-      "note": "2026-11-04 晚間原生Chrome覆核：HDL-1100S主商品公開顯示NT$6599，加入購物車可用；如頁面有活動折後/折扣價，僅採已顯示金額，不另扣會員券、點數、信用卡或登錄回饋。限時活動及出貨條件依原頁。"
+      "note": "PChome HDL-1100S 單件 NT$6,335。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQAT0BA900GKLUM/000001_1691734006.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQAT0B-A900GKLUM",
@@ -4046,7 +4055,9 @@
       "一次性訪客密碼"
     ],
     "description": "親友偶爾來家中幫忙照顧寵物，可提供一次性訪客密碼，不必交出日常使用的卡片。這款韓製輔助鎖也能以一般密碼開門。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQAT0B-A900GKLUM"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQAT0B-A900GKLUM"
+    ],
     "pros": [
       "HYUNDAI 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -5547,16 +5558,16 @@
       "amount": 19900,
       "converted": 19900,
       "basis": "retailer_current",
-      "confidence": "萬家福 B042005675801 原頁以 FB79X 品名、主價 NT$19,900、購買控制及同 SKU InStock Offer 交叉核對。",
-      "note": "台灣原廠供貨，整組鎖匣及基本舊改安裝 NT$19,900。促銷點數與支付回饋不計入。顏色、門況及可施工日期需向原廠確認。"
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "note": "琺博官網 FB79X 極靜標價 NT$19,900，可選門厚、開向與顏色。安裝費及施工時間請先詢問。"
     },
     "installation": {
-      "status": "included_basic",
-      "note": "萬家福列基本舊改安裝。特殊門扇改孔、遮舊孔、附加材料及偏遠交通另計。門向、鎖匣、天地栓與既有孔位先請原廠評估。安裝收貨後先預約，依通路要求由技師拆封。"
+      "status": "not_stated",
+      "note": "原廠提供安裝，商品頁未列基本施工是否含在售價內。門厚、門向、鎖匣和天地栓須先評估，改孔、遮舊孔與偏遠交通費另詢。"
     },
     "image": "https://www.fibrekey.com/images/pdt2/tw/0202407091503236469.webp",
-    "buyUrl": "https://online.uni-prosperity.com.tw/zh/fibre%E7%90%BA%E5%8D%9A/B042005675801.html",
-    "buyLabel": "萬家福線上購物（含基本安裝）",
+    "buyUrl": "https://www.fibrekey.com/tw/ProductDetail/11/FB79X",
+    "buyLabel": "琺博台灣官網",
     "specs": [
       "類型：把手式指紋電子鎖，具兒童安全鈕及原廠靜音鎖體設計",
       "開門：藍牙 App、指紋、感應卡、密碼、一次性密碼、機械鑰匙",
@@ -5564,11 +5575,13 @@
       "供電：4 顆 AA 鹼性電池，專用鋰電池選配",
       "防護：原廠標示前面板 IPX6；實際暴露程度與門扇排水請安裝方評估",
       "門厚：原廠規格 45–70 mm 或 71–91 mm，91 mm 以上另訂；向內／外及左右開向須核對套件",
-      "安裝：玄關／大門鎖匣版，基本舊改安裝包含於報價；改孔、遮舊孔、天地栓與偏遠交通可能加價",
-      "包裝內容：通路列前後面板、鎖匣、三枚卡扣、三把鑰匙、四顆 AA 電池及說明書"
+      "安裝：先確認鎖匣、門向及天地栓，舊孔修整及基本施工費須另詢。",
+      "配件：訂購前確認鎖匣、卡片、機械鑰匙和電池的數量。"
     ],
-    "description": "家有幼童會伸手扳動門把，可選配有兒童安全鈕和靜音鎖體的把手鎖。平時可用藍牙 App 或指紋開門，Wi-Fi 遠端功能需另配設備。",
-    "descriptionSources": ["https://www.fibrekey.com/tw/ProductDetail/11/FB79X", "https://online.uni-prosperity.com.tw/zh/fibre%E7%90%BA%E5%8D%9A/B042005675801.html"],
+    "description": "家裡有幼童，挑把手鎖可留意兒童安全鈕。這款支援藍牙 App 和指紋開門，採靜音鎖體，訂購前要先量門厚並確認內外開方向。",
+    "descriptionSources": [
+      "https://www.fibrekey.com/tw/ProductDetail/11/FB79X"
+    ],
     "pros": [
       "把手式指紋搭配兒童安全鈕",
       "前面板標示 IPX6，適合先由安裝方評估戶外潑水環境",
@@ -5577,19 +5590,19 @@
     "cons": [
       "有線路需求的 Wi-Fi 遠端功能須另購配件",
       "門厚、孔位和天地栓相容須現勘，部分門型另收工料",
-      "通路及原廠的面板尺寸文案不一致，改孔前以原廠現勘和開孔圖為準"
+      "改孔前請依原廠現勘結果和開孔圖確認面板能否遮住舊孔"
     ],
     "bestFor": "希望保留傳統把手、需要指紋和兒童安全鈕，且能先請原廠確認門型的家庭。",
-    "recommendation": "以 NT$19,900 含基本安裝作比較基準，先量門扇厚度並提供開向及鎖匣照片確認總價。",
+    "recommendation": "房門附近有臥室、在意開關門聲時可考慮靜音鎖體。先量門厚並提供開向及鎖匣照片，確認天地栓能否保留和安裝總價。",
     "score": 83,
     "voltage": "4 顆 3 號 AA 鹼性電池，專用鋰電池為選配",
-    "warranty": "萬家福直供商品頁載明機械零件 3 年、電子零件 2 年，不含電池漏液。FIBRE 台灣客服 03-5359846。",
+    "warranty": "琺博保固書列新品機械結構 3 年、電子器件 2 年，請確認登錄期限、保固起算日與電池漏液等除外條件。",
     "tags": [
       "把手式",
       "指紋",
       "兒童安全",
       "AA電池",
-      "基本安裝",
+      "安裝另詢",
       "台灣通路"
     ],
     "releaseDate": "找不到",

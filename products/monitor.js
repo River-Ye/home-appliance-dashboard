@@ -8397,6 +8397,130 @@
       "KVM",
       "USB-C"
     ]
+  },
+  {
+    "id": "monitor-asus-rog-swift-pg27ucwm",
+    "category": "monitor",
+    "brand": "ASUS",
+    "model": "PG27UCWM",
+    "name": "ROG Swift OLED 26.5 吋 4K 240Hz／FHD 480Hz 雙模式電競螢幕",
+    "rank": 86,
+    "topPick": false,
+    "budget": "premium",
+    "channel": "tw",
+    "price": {
+      "currency": "TWD",
+      "amount": 29888,
+      "converted": 29888,
+      "confidence": "2026-12-31 PChome 南紡購物中心原頁及同品號庫存確認",
+      "basis": "retailer_current",
+      "note": "南紡購物中心單台報價，由廠商宅配，未承諾 24 小時到貨。未折抵點數、優惠券或信用卡回饋。"
+    },
+    "image": "https://cs-a.ecimg.tw/items/DSABW5A900KNPOR/000001_1793765182.jpg",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSABW5-A900KNPOR",
+    "buyLabel": "PChome 24h 購物／南紡購物中心（廠商出貨）",
+    "installation": {
+      "status": "not_stated",
+      "note": "原頁僅列廠商宅配。螢幕支架與壁掛施工費用另詢。"
+    },
+    "specs": [
+      "26.5 吋 16:9 鏡面 Tandem RGB OLED，3840 × 2160。",
+      "雙模式：4K 240Hz 或 Full HD 480Hz，0.03ms GTG。",
+      "連接：DP 2.1 UHBR20、HDMI 2.1 × 2、USB-C 影像輸入與 90W 供電、KVM，無內建揚聲器。",
+      "尺寸：不含底座寬 60.6 x 深 6.3 x 高 36.9 cm，含底座寬 60.6 x 深 25.6 x 高 54.8 cm",
+      "重量：不含底座 5.4 kg，含底座 8.1 kg",
+      "支架可升降 11 cm，VESA 壁掛孔距 100 × 100 mm。",
+      "配件：DP80、HDMI、USB 3.2、USB-C 及電源線，另附 VESA 壁掛套件、擦拭布、收納袋、貼紙、快速入門手冊與保固卡。"
+    ],
+    "description": "一台螢幕兼顧 4K 遊戲與競技射擊。切到 Full HD 才能跑 480Hz，USB-C 可供電 90W，鏡面螢幕要避開窗戶反光。",
+    "descriptionSources": [
+      "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-swift-oled-pg27ucwm/spec/",
+      "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-swift-oled-pg27ucwm/",
+      "https://press.asus.com/tw/news/press-releases/rog-swift-oled-pg27ucwm-pg32ucwm-tandem-rgb/",
+      "https://24h.pchome.com.tw/prod/DSABW5-A900KNPOR"
+    ],
+    "pros": [
+      "桌機和筆電可透過 KVM 共用鍵鼠。",
+      "4K 模式最高 240Hz，適合需要畫面細節的遊戲。",
+      "支架可旋轉和升降，支援直向閱讀。"
+    ],
+    "cons": [
+      "480Hz 模式會把解析度降到 1920 × 1080。",
+      "鏡面會反射室內光源，長時間顯示固定介面也要留意 OLED 殘影風險。",
+      "沒有內建喇叭，需另備耳機或音箱。"
+    ],
+    "bestFor": "想在有限桌寬上連接遊戲主機和筆電，並願意依遊戲類型切換解析度的玩家。",
+    "recommendation": "先核對顯卡與連接埠能否輸出所選更新率。桌深要容納 25.6 公分深的底座並留走線空間。使用懸臂時，確認承重範圍涵蓋 5.4 公斤面板和實際配件。",
+    "releaseDate": "2026-08-10",
+    "historicalLow": {
+      "status": "found",
+      "amount": 28992,
+      "currency": "TWD",
+      "converted": 28992,
+      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12337047",
+      "sourceTitle": "ROG Swift OLED PG27UCWM 電競螢幕 27吋 240Hz 4K 0.03ms 可旋轉 電腦螢幕 螢幕 | 27型螢幕 | Yahoo購物中心",
+      "evidenceSnippet": "Yahoo 自營賣場 12337047 的 PG27UCWM 單件 97 折。12 月 31 日 07:36 核到原價 29,888 元、折後 28,992 元，可加入購物車，活動至 2026 年 12 月 31 日 07:59:59。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2026-12-31",
+      "note": "台灣時間 12 月 30 日 20:00 開始的單件活動，未扣登記贈品、點數與刷卡回饋。南紡同款 50 天低價為 29,888 元。較低的商城比價結果未能回查賣場條件。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-31",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PG27UCWM\" ASUS (故障 OR 心得 OR 烙印)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PG27UCWM%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%83%99%E5%8D%B0)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PG27UCWM\" ASUS (故障 OR 災情 OR 閃爍)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PG27UCWM%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E9%96%83%E7%88%8D)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"PG27UCWM\" ASUS 螢幕 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22PG27UCWM%22%20ASUS%20%E8%9E%A2%E5%B9%95%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PG27UCWM\" 心得",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PG27UCWM%22%20%E5%BF%83%E5%BE%97"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PG27UCWM\" 斜視 殘影",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PG27UCWM%22%20%E6%96%9C%E8%A6%96%20%E6%AE%98%E5%BD%B1"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PG27UCWM\" USB-C",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PG27UCWM%22%20USB-C"
+        }
+      ]
+    },
+    "score": 88,
+    "voltage": "AC 100–240V，50/60Hz",
+    "warranty": "華碩台灣原廠保固 3 年，含面板烙印。請保留購買憑證。",
+    "tags": [
+      "26.5吋",
+      "4K 240Hz",
+      "Full HD 480Hz",
+      "OLED",
+      "雙模式",
+      "KVM",
+      "USB-C 90W"
+    ]
   }
 ]);
 })();

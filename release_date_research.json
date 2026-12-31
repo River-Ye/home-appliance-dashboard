@@ -1,13 +1,13 @@
 {
   "summary": {
-    "checkedAt": "2026-12-30T07:38:56.252Z",
-    "total": 1380,
-    "researchedThisRun": 1,
-    "found": 401,
-    "missing": 979,
+    "checkedAt": "2026-12-31T07:44:20.961+08:00",
+    "total": 1383,
+    "researchedThisRun": 3,
+    "found": 402,
+    "missing": 981,
     "byConfidence": {
-      "official": 195,
-      "not_found": 976,
+      "official": 196,
+      "not_found": 978,
       "retailer_explicit": 27,
       "credible_article": 57,
       "high": 92,
@@ -15,7 +15,7 @@
       "unknown": 3
     },
     "sourcePolicy": "只採明示該型號上市或發表時間的來源，日期精度依據原文。既有逐筆日期與來源維持不變。",
-    "scopeNote": "本批新增 XG27JCEG，未找到明示台灣上市日期的原頁。保留先前型號的查證日期。"
+    "scopeNote": "本批查核 TCF23461GTW、PG27UCWM 與 G-SR 4。保留既有商品的上市資料及來源日期。"
   },
   "results": [
     {
@@ -38379,7 +38379,7 @@
       "category": "purifier",
       "brand": "SHARP",
       "model": "FP-S72T-B",
-      "name": "SHARP 清淨方 Purefit Middle 雙向速淨智慧空氣清淨機（玄岩棕）",
+      "name": "SHARP 清淨方 Purefit Middle 雙向速淨智慧空氣清淨機（玄岩黑）",
       "previousReleaseDate": "找不到",
       "releaseDate": "2026-10-01",
       "sourceUrl": "https://survey.fashionguide.com.tw/doctors/16587",
@@ -39934,7 +39934,7 @@
       "category": "mouse",
       "brand": "ZOWIE",
       "model": "ZA13-EW",
-      "name": "ZA13-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "name": "ZA13-EW 黑色 8K 無線電競滑鼠",
       "previousReleaseDate": "找不到",
       "releaseDate": "找不到",
       "sourceUrl": "",
@@ -43123,6 +43123,80 @@
         "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-5k-xg27jceg/spec/",
         "https://www.coolpc.com.tw/tw/shop/monitor/asus-rogstrixxg27jceg-271121/",
         "https://www.pchot.com.tw/products/rog-strix-5k-xg27jceg"
+      ]
+    },
+    {
+      "id": "bidet-toto-tcf23461gtw",
+      "category": "bidet",
+      "brand": "TOTO",
+      "model": "TCF23461GTW",
+      "name": "WASHLET S1 瞬熱式溫水洗淨便座（側邊操作）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.twtoto.com.tw/product-new.aspx",
+      "sourceTitle": "新品上市 | TOTO 台灣",
+      "evidenceSnippet": "TOTO 台灣將 TCF23461GTW 列為 S1 新品，未見明確的台灣上市日期。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-31",
+      "reason": "產品資料更新日、圖面製作日及單一通路預告開賣日均無法證明全台發售日期。",
+      "query": "\"TCF23461GTW\" 台灣 上市 日期 台灣東陶 TOTO",
+      "checkedSources": [
+        "https://www.twtoto.com.tw/product-new.aspx",
+        "https://www.twtoto.com.tw/product-detail.aspx?id=3061&mid=2",
+        "https://www.momoshop.com.tw/product/16074173"
+      ]
+    },
+    {
+      "id": "monitor-asus-rog-swift-pg27ucwm",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "PG27UCWM",
+      "name": "ROG Swift OLED 26.5 吋 4K 240Hz／FHD 480Hz 雙模式電競螢幕",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-08-10",
+      "sourceUrl": "https://press.asus.com/tw/news/press-releases/rog-swift-oled-pg27ucwm-pg32ucwm-tandem-rgb/",
+      "sourceTitle": "根本強！ROG Tandem RGB OLED電競螢幕再創玩家新視界 | 華碩新聞中心 ASUS Pressroom | 官方華碩新聞、最新消息與新聞稿",
+      "evidenceSnippet": "華碩 2026 年 8 月 10 日台北訊明示同日推出 PG27UCWM 及 PG32UCWM，並列出兩款各自的建議售價。",
+      "confidence": "official",
+      "sourceKind": "official_launch_announcement",
+      "checkedAt": "2026-12-31",
+      "reason": "官方明示當天推出。原價屋亦公告 PG27UCWM 在台獨家首發，庫存與贈品不作常態配件。",
+      "auditQueries": [
+        "ASUS PG27UCWM 台灣 上市 2026 發售 原價屋 價格"
+      ],
+      "checkedSources": [
+        {
+          "title": "根本強！ROG Tandem RGB OLED電競螢幕再創玩家新視界 | 華碩新聞中心 ASUS Pressroom | 官方華碩新聞、最新消息與新聞稿",
+          "url": "https://press.asus.com/tw/news/press-releases/rog-swift-oled-pg27ucwm-pg32ucwm-tandem-rgb/"
+        },
+        {
+          "title": "真 RGB 覺醒，4K/240Hz OLED 全面解放！ROG Swift PG27UCWM／PG32UCWM 全台獨家首發，限量送 ROG Aura 掛燈！ – 原價屋Coolpc",
+          "url": "https://www.coolpc.com.tw/tw/shop/monitor/rog-swift-pg32ucwm-pg27ucwm-20260810ad/"
+        }
+      ]
+    },
+    {
+      "id": "mousepad-zowie-g-sr-4",
+      "category": "mousepad",
+      "brand": "ZOWIE",
+      "model": "G-SR 4",
+      "name": "G-SR 4 控制型電競滑鼠墊（黑色 L，470 × 390 mm）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://zowie.benq.com/zh-tw/mouse-pad/g-sr-4.html",
+      "sourceTitle": "ZOWIE G-SR 4 電競滑鼠墊 | ZOWIE 台灣 | ZOWIE 台灣",
+      "evidenceSnippet": "台灣原廠將 G-SR 4 標記為新品並對照 G-SR III，未載台灣上市或發售日期。",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-31",
+      "reason": "美國站列 2027 年 2 月供應，不能推及台灣。發文時間、預購標記及查到可購的日期也不作上市日期。",
+      "query": "ZOWIE \"G-SR 4\" 台灣 上市 開賣 後繼 G-SR III 滑鼠墊",
+      "checkedSources": [
+        "https://zowie.benq.com/zh-tw/mouse-pad/g-sr-4.html",
+        "https://zowie.benq.com/zh-tw/mouse-pad/g-sr-iii.html",
+        "https://www.pcparty.com.tw/products/zowie-g-sr-4",
+        "https://www.inpad.com.tw/product.php?act=view&id=14780",
+        "https://zowie.benq.com/en-us/mouse-pad/g-sr-4.html",
+        "https://www.reddit.com/r/Zowie/comments/1ykhmju/introducing_the_new_gsr_4_mousepad_with_dynamic/"
       ]
     }
   ]

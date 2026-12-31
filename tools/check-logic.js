@@ -928,7 +928,6 @@ async function main() {
       ["tv-extra-8-dpad09-a900j9faz", "DPAD09-A900J9FAZ"],
       ["tv-extra-18-dpadtoa900jne73", "DPADTO-A900JNMOP"],
       ["tv-jvc-70tg2", "DPADK9-A900HY2CU"],
-      ["tv-philips-70pqt8159", "DPADIK-A900K0GIF"],
       ["vac-lg-a9x", "DMAX8K-A900HLX9W"],
       ["waterdispenser--uw-2262hw-1", "DMAWEM-A900GDIXH"],
       ["waterdispenser-sakura-p0532", "DMCI0O-A900K3T62"],
@@ -2030,6 +2029,33 @@ async function main() {
       && !loweredCoffeeHistoricalResearch.results[0].priceChecks[0].outcome.includes("18,800"),
     "historical research sync should repair a stale accepted structured price check amount",
   );
+  const usdSource = "https://retailer.example/light";
+  const usdLow = { status: "found", sourceUrl: usdSource, amount: 75.99, currency: "USD" };
+  const usdProduct = {
+    id: "monitor-light-usd",
+    price: { currency: "USD", amount: 90, converted: 2970 },
+    historicalLow: usdLow,
+  };
+  const usdEvidence = "採用：灰色單件 US$75.99，未折抵會員點數。";
+  const usdResearch = { results: [{
+    id: usdProduct.id,
+    historicalLow: usdLow,
+    priceChecks: [{ url: usdSource, outcome: usdEvidence }],
+  }] };
+  syncHistoricalResearchRows(usdResearch, [usdProduct]);
+  assert(usdResearch.results[0].priceChecks[0].outcome === usdEvidence, "keep accepted decimal USD evidence intact");
+  usdResearch.results[0].priceChecks[0].outcome = "採用：TWD 75.99";
+  syncHistoricalResearchRows(usdResearch, [usdProduct]);
+  assert(
+    usdResearch.results[0].priceChecks[0].outcome.includes("USD 75.99"),
+    "a matching number with an incorrect currency is not the same price",
+  );
+  usdResearch.results[0].priceChecks[0].outcome = "採用：USD 175.99";
+  syncHistoricalResearchRows(usdResearch, [usdProduct]);
+  assert(
+    usdResearch.results[0].priceChecks[0].outcome.includes("USD 75.99"),
+    "repair a stale amount without changing its currency or matching a partial price",
+  );
   assertThrows(
     () => syncHistoricalResearchRows(
       { results: [] },
@@ -2498,6 +2524,13 @@ async function main() {
       componentModels: ["CHC-75WT", "WT-200AWE"],
     }),
     "composite heat-pump sources should match when every exact component model appears separately",
+  );
+  const totoPrice = { basis: "official_suggested" };
+  assert(
+    hasOfficialSuggestedPriceSource({ price: totoPrice, buyUrl: "https://www.twtoto.com.tw/product-detail.aspx?id=3061&mid=2" })
+      && !hasOfficialSuggestedPriceSource({ price: totoPrice, buyUrl: "https://store.twtoto.com.tw/product-detail.aspx?id=3061" })
+      && !hasOfficialSuggestedPriceSource({ price: totoPrice, buyUrl: "https://www.twtoto.com.tw.example.org/" }),
+    "TOTO recommended prices must use the verified Taiwan product site",
   );
   const sharpSuggested = { basis: "official_suggested" };
   assert(

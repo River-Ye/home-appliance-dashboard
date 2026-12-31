@@ -2919,7 +2919,7 @@
     "category": "purifier",
     "brand": "SHARP",
     "model": "FP-S72T-B",
-    "name": "SHARP 清淨方 Purefit Middle 雙向速淨智慧空氣清淨機（玄岩棕）",
+    "name": "SHARP 清淨方 Purefit Middle 雙向速淨智慧空氣清淨機（玄岩黑）",
     "rank": 30,
     "topPick": false,
     "budget": "mid",
@@ -2937,7 +2937,7 @@
       "status": "not_stated",
       "note": "台灣 110V 插座供電，可自行裝妥濾網與定位；通路頁未標示到府安裝服務。"
     },
-    "image": "https://i1.momoshop.com.tw/1793265220/goodsimg/0015/795/994/15795994_L.jpg",
+    "image": "https://www.tw.sharp/sites/default/files/styles/resize_640x640/public/2026-11/FP-S72T-B.png?itok=MB2TnFpc",
     "buyUrl": "https://www.momoshop.com.tw/product/15795994",
     "buyLabel": "momo 購物網（價格與供貨待確認）",
     "specs": [
@@ -2949,8 +2949,12 @@
       "尺寸：28.5 寬 × 28.5 深 × 52.5 高 cm",
       "重量：約 7.2 kg"
     ],
-    "description": "貓狗常在客廳活動，這款玄岩棕清淨機可用手機開啟寵物行程，依毛髮和異味調整運轉。機身從左右兩側進氣，擺放時記得留出空間。",
-    "descriptionSources": ["https://www.tw.sharp/products/fp-s72t?v=1922"],
+    "description": "貓狗常在客廳活動，可用 COCORO HOME 開啟寵物模式，讓這台玄岩黑清淨機依毛髮和異味調整運轉。左右兩側都要進氣，擺放時別讓窗簾或家具擋住。",
+    "descriptionSources": [
+      "https://www.tw.sharp/products/fp-s72t?v=1921",
+      "https://www.tw.sharp/news/2026-12-01",
+      "https://tw.sharp/sites/default/files/uploads_service/CS%E8%AA%AA%E6%98%8E%E6%9B%B8/%E9%99%A4%E6%BF%95%E6%A9%9F/FP-S72T-L%E3%80%81FP-S72T-B%E3%80%81FP-S70T-W%E3%80%81FP-S70T-H%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E%E6%9B%B8.pdf"
+    ],
     "pros": [
       "機身占地 28.5 × 28.5 cm，擺放較有彈性",
       "原廠提供雙側集塵、活性碳與替換型號",
@@ -2975,7 +2979,7 @@
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-12",
-      "note": "採同一台灣 momo FP-S72T-B 玄岩棕單機歷史曲線，最低可驗證觀測點為 2026-10-28 NT$14,900。排除預購集資贈品方案、其他色碼、濾網及個人優惠。現查通路單件價與已查史低相同。"
+      "note": "採台灣 momo 同一品號 FP-S72T-B 單機歷史曲線，最低可驗證觀測點為 2026-10-28 新台幣 14,900 元。依完整型號與 B 色碼比對，顏色以台灣夏普命名為準。排除預購集資贈品方案、其他色碼、濾網及個人優惠。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3011,7 +3015,7 @@
     },
     "score": 84,
     "voltage": "110V／60Hz 台灣公司貨",
-    "warranty": "momo 標示台灣 1 年保固；台灣夏普客服 0809-090-510",
+    "warranty": "台灣夏普空氣清淨機整機保固 1 年。符合原廠延保資格並完成產品登錄，馬達保固可延至 5 年，請保留保證書與購買憑證。",
     "tags": [
       "寵物模式",
       "雙側進風",

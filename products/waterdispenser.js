@@ -2274,8 +2274,8 @@
     "price": {
       "currency": "USD",
       "amount": 314.99,
-      "converted": 10411,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 10430,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Circle Reverse Osmosis 同規格原購買頁公開價 USD 314.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2316,14 +2316,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9585,
+      "converted": 9602,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-30 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-31 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2892,7 +2892,7 @@
       "amount": 44900,
       "converted": 44900,
       "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 TWD 44,900，購前請先確認供貨與實際金額。",
+      "note": "LG 台灣結構化資料列 NT$44,900，購買頁仍有存取限制。保留先前參考價，請確認可訂購狀態、交期和安裝條件。",
       "basis": "retailer_current",
       "retained": true
     },
@@ -2907,7 +2907,9 @@
       "220V 專用 T 型插座、至少 15A；官方未公開頻率與額定功率"
     ],
     "description": "從小茶杯換到運動水壺，可選 120、250 或 500 毫升定量出水。這台無水箱飲水機支援瞬冰、常溫和瞬熱，需使用 220V 專用插座。",
-    "descriptionSources": ["https://www.lg.com/tw/water-purifier/all-water-purifier/wu525bs/"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/water-purifier/all-water-purifier/wu525bs/"
+    ],
     "pros": [
       "冰水、常溫與瞬熱整合",
       "LG 台灣官方產品資訊、規格與售後政策清楚",
@@ -2932,17 +2934,17 @@
     ],
     "releaseDate": "2025-05-07",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 42900,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-08",
-      "note": "已查 LG 台灣官方產品頁、官方商城、FindPrice、BigGo 與 LBJ exact-model 查詢；NT$44,900 只是本輪官方現價，未取得可重現的歷史曲線與最低點日期，故維持 not_found。"
+      "converted": 42900,
+      "sourceUrl": "https://www.lg.com/tw/water-purifier/all-water-purifier/wu525bs/",
+      "sourceTitle": "LG 台灣｜WU525BS 淨水 Bar 廚下型冰溫熱飲水機",
+      "evidenceSnippet": "LG 台灣 2026 年 11 月 4、5、12 日同款 WU525BS 官網售價皆為 NT$42,900，商品資料列有庫存，劃線價為 NT$49,900。",
+      "sourceKind": "official_sale",
+      "confidence": "medium",
+      "checkedAt": "2026-12-31",
+      "note": "採台灣官網單機售價，未扣會員券、刷卡或點數。送貨、基本安裝及追加施工依原廠條件。"
     },
     "issueResearch": {
       "status": "no_common_issue",

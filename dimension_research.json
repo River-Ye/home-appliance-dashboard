@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "sourcePolicy": "本站共 21 類尺寸、13 類重量研究，尺寸涵蓋 電視、Soundbar、冷氣、洗衣機、烘衣機、洗烘衣機(多功能型)、電子衣櫥（衣物護理機）、床包、棉被、枕頭、冰箱、咖啡機、多功能氣炸烤箱／微波爐、洗碗機、熱水器、免治馬桶、網路交換器、螢幕燈、滑鼠、鍵盤、滑鼠墊。優先採 exact-model／相同版本的官方產品頁、官方規格表或官方 PDF，其次為可信新品通路。只採本體／機身／明確組件的尺寸與淨重，排除包裝、外箱尺寸與毛重；來源沒有明示軸序時不自行推定。既有家電與床包、棉被、枕頭維持 cm／kg，滑鼠、鍵盤與滑鼠墊使用 mm／g 並保留來源軸序。滑鼠墊厚度、床包可包覆高度另列；棉被的填充重量與整件淨重分開記錄。冷氣分列室內機與室外機，熱泵複合熱水器分列主機與儲槽。generatedAt 為最新證據批次日期，既有逐筆 checkedAt 與 weightCheckedAt 保留原查核日期，不表示重新查核。",
   "results": [
     {
@@ -11722,7 +11722,7 @@
       "category": "mouse",
       "brand": "ZOWIE",
       "model": "ZA13-EW",
-      "name": "ZA13-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "name": "ZA13-EW 黑色 8K 無線電競滑鼠",
       "dimension": "尺寸：長 121.7 x 寬 62.8 x 高 40.2 mm（原廠本體標尺）；前高 29.1 mm",
       "sourceUrl": "https://image.benq.com/is/image/benqco/07-za13-ew-measurement?$ResponsivePreset$&fmt=png-alpha",
       "sourceTitle": "ZOWIE台灣 ZA13-EW本體標尺圖",
@@ -12049,6 +12049,54 @@
       "corroboratingSources": [
         "https://www.sanjing3c.com.tw/prod.php?id=KEYAS054A",
         "https://www.3ctown.com.tw/product_show.php?product_code=0000000099915"
+      ]
+    },
+    {
+      "id": "bidet-toto-tcf23461gtw",
+      "category": "bidet",
+      "brand": "TOTO",
+      "model": "TCF23461GTW",
+      "name": "WASHLET S1 瞬熱式溫水洗淨便座（側邊操作）",
+      "dimension": "尺寸：寬 47.2 x 深 53.1 x 高 16.8 cm",
+      "sourceUrl": "https://www.twtoto.com.tw/upload/TO_ProductUpload/PU_File/20261106_6809_AB690HE1-3N.pdf",
+      "sourceTitle": "TOTO 台灣 TCF23461GTW 溫水洗淨便座使用說明書",
+      "evidenceSnippet": "原廠使用說明書第 36 頁明列 TCF23461GTW 寬 472、深 531、高 168 mm，換算為 47.2、53.1、16.8 cm。",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "checkedAt": "2026-12-31",
+      "weight": "重量：約 4 kg",
+      "weightSourceUrl": "https://www.twtoto.com.tw/upload/TO_ProductUpload/PU_File/20261106_6809_AB690HE1-3N.pdf",
+      "weightSourceTitle": "TOTO 台灣 TCF23461GTW 溫水洗淨便座使用說明書",
+      "weightEvidenceSnippet": "第 36 頁 TCF23461GTW 本體質量約 4 kg。",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true,
+      "weightCheckedAt": "2026-12-31"
+    },
+    {
+      "id": "mousepad-zowie-g-sr-4",
+      "category": "mousepad",
+      "brand": "ZOWIE",
+      "model": "G-SR 4",
+      "name": "G-SR 4 控制型電競滑鼠墊（黑色 L，470 × 390 mm）",
+      "dimension": "尺寸：長 470 x 寬 390 mm",
+      "sourceUrl": "https://www.inpad.com.tw/product.php?act=view&id=14780",
+      "sourceTitle": "ZOWIE G-SR 4 布質滑鼠墊 黑色_布質鼠墊_★滑鼠墊_滑鼠|鼠墊|滑鼠周邊 | 硬派精璽線上購物網",
+      "evidenceSnippet": "硬派 G-SR 4 黑色款本體規格明列長、寬、高為 470、390、3.5 mm。ZOWIE 台灣列 470 × 390 mm，PC PARTY 另列厚度 3.5 mm。",
+      "confidence": "medium",
+      "isOfficialSource": false,
+      "checkedAt": "2026-12-31",
+      "weight": "重量：查不到",
+      "weightSourceUrl": "https://zowie.benq.com/zh-tw/mouse-pad/g-sr-4.html",
+      "weightSourceTitle": "ZOWIE G-SR 4 電競滑鼠墊 | ZOWIE 台灣 | ZOWIE 台灣",
+      "weightEvidenceSnippet": "ZOWIE 台灣及亞太版、硬派與 PC PARTY 原頁均未列 G-SR 4 黑色 L 布墊本體淨重，不以運送或包裝重量推算。",
+      "weightConfidence": "not_found",
+      "weightIsOfficialSource": true,
+      "weightCheckedAt": "2026-12-31",
+      "checkedSources": [
+        "https://zowie.benq.com/zh-tw/mouse-pad/g-sr-4.html",
+        "https://www.inpad.com.tw/product.php?act=view&id=14780",
+        "https://www.pcparty.com.tw/products/zowie-g-sr-4",
+        "https://zowie.benq.com/en-ap/mouse-pad/g-sr-4.html"
       ]
     }
   ]

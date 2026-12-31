@@ -15,11 +15,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR1PA900I386D/000001_1738721735.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 22000,
-      "converted": 22000,
+      "amount": 21500,
+      "converted": 21500,
       "basis": "retailer_current",
-      "confidence": "2026-12-29 核對原商品單台售價、安裝與供貨條件",
-      "note": "老王電器 NP-K1YWHR2TW 單台 NT$22,000，含標準安裝與舊機回收，交期約 3 至 7 天。額外配管及特殊水龍頭另詢。"
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "note": "老王電器 NP-K1YWHR2TW 單台 NT$21,500，含標準安裝與舊機回收，預計約 3 至 7 天到貨。特殊水龍頭及額外配管另詢。"
     },
     "channel": "tw",
     "buyLabel": "老王電器（含標準安裝）",
@@ -32,7 +32,10 @@
       "須接進排水，含標準安裝"
     ],
     "description": "不想拆掉流理台下的收納櫃，可把六人份洗碗機放在水槽旁。機身深 34.4 公分，打開門需要 57.9 公分，還要接好進排水管。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/kitchen/dishwasher/np-k1ywhr2tw.html", "https://www.unbox.tw/product/%E3%80%90panasonic-%E5%9C%8B%E9%9A%9B%E3%80%91%E8%87%AA%E5%8B%95%E6%B4%97%E7%A2%97%E6%A9%9F-np-k1ywhr2tw"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/kitchen/dishwasher/np-k1ywhr2tw.html",
+      "https://www.unbox.tw/product/%E3%80%90panasonic-%E5%9C%8B%E9%9A%9B%E3%80%91%E8%87%AA%E5%8B%95%E6%B4%97%E7%A2%97%E6%A9%9F-np-k1ywhr2tw"
+    ],
     "pros": [
       "桌上型可保留櫥櫃空間",
       "深度 34.4 cm，適合較淺的流理台",

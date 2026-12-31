@@ -536,6 +536,17 @@ function assertCategoryPageContracts(categories, products, meta) {
       assert(specs.length >= 2 && specs.length <= 3 && new Set(specs).size === specs.length
         && specs.every((spec) => product.specs.some((source) => escapeHtml(source) === spec)),
         `${file} catalog item ${product.id} must contain two or three distinct source specifications`);
+      const requiredDetails = {
+        tv: ["手機投影：", "尺寸：", "重量："],
+        keyboard: ["配列：", "鍵帽語言／材質：", "軸體："],
+        mouse: ["握型／慣用手：", "連線：", "重量："],
+      }[product.category] || [];
+      for (const label of requiredDetails) {
+        assert(specs.some((spec) => spec.includes(label)), `${file} ${product.id} missing comparison detail ${label}`);
+      }
+      if (product.category === "cookware") {
+        assert(!/依商品頁標示|可信(?:台灣新品)?通路|非配件|Costco 評價/.test(specList), `${file} ${product.id} shows a sourcing note as a specification`);
+      }
       for (const value of [product.brand, product.model, product.name, product.description, product.releaseDate]) {
         assert(catalogItemText.includes(String(value)), `${file} catalog item ${product.id} is missing source-backed content: ${value}`);
       }

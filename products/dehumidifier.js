@@ -2937,7 +2937,9 @@
       "耗材／配件：離子元件IZ-C90ME，官方最長19000小時，實際依環境；替換濾網、排水管供應與是否隨附購前確認"
     ],
     "description": "客餐廳相連又常在室內晾衣，這台雪霧白雙變頻機每天可除濕 25 公升。除了衣物乾燥和脫臭模式，還能用手機調整濕度，從側面接管連續排水。",
-    "descriptionSources": ["https://www.tw.sharp/products/dw-ux25ht?v=1918"],
+    "descriptionSources": [
+      "https://www.tw.sharp/products/dw-ux25ht?v=1918"
+    ],
     "pros": [
       "AI連網控濕與APP定時，方便外出前調整",
       "5.8L快取水箱、萬向輪與下烘送風",
@@ -2967,7 +2969,7 @@
     },
     "score": 86,
     "voltage": "台灣官方110V／60Hz；插電落地除濕機，連續排水需外接管，不使用海外電壓規格。",
-    "warranty": "本體3年、壓縮機5年台灣保固。本次不將保固表其他類別位置的DW-UX25HT-H/W文字套作壓縮機10年，延保資格購前另向原廠確認。",
+    "warranty": "台灣夏普除濕機本體保固 3 年、壓縮機 5 年。原廠公布的壓縮機 10 年延保名單未列 DW-UX25HT-W，購前請確認保證書條款。",
     "tags": [
       "2026新款",
       "雙變頻",
@@ -6021,7 +6023,9 @@
     "尺寸：寬 29 × 深 24 × 高 52 cm，淨重 12.6 kg"
   ],
   "description": "晾衣架高低不同，可選上擺、下擺或廣角送風，再設定 2、4 或 6 小時定時。這台每天除濕 8 公升，平時能選 50% 或 60% 自動控濕。",
-  "descriptionSources": ["https://store.acerpure.com.tw/products/acerpure-dry-ad1-ad555"],
+  "descriptionSources": [
+    "https://store.acerpure.com.tw/products/acerpure-dry-ad1-ad555"
+  ],
   "pros": [
     "自動控濕有兩個目標值可選",
     "可水洗前置濾網，附萬向輪與兒童鎖"
@@ -6048,27 +6052,27 @@
   },
   "price": {
     "currency": "TWD",
-    "amount": 7990,
-    "converted": 7990,
+    "amount": 7590,
+    "converted": 7590,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "PChome 霧面白主機單件報價，未扣優惠券或抽獎贈品。"
+    "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+    "note": "PChome AD555-10W 單件 NT$7,590。已折 NT$400，活動至 2027/01/04 07:00:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMBQ16A900JMLJE/000001_1767927085.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ16-A900JMLJE",
   "buyLabel": "PChome 24h",
   "historicalLow": {
     "status": "found",
-    "amount": 7990,
+    "amount": 7590,
     "currency": "TWD",
-    "converted": 7990,
-    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBQ16-A900JMLJE",
-    "sourceTitle": "Lowcast 比價趨勢｜PChome DMBQ16-A900JMLJE AD555-10W",
-    "evidenceSnippet": "DMBQ16-A900JMLJE 對應 AD555-10W。96 天公開紀錄中，2026 年 12 月 1 至 14 日為 7,990 元，12 月 15 日調高後次日又回到 7,990 元。",
-    "sourceKind": "price_history",
+    "converted": 7590,
+    "sourceUrl": "https://www.e-payless.com.tw/product/detail/151929",
+    "sourceTitle": "【Acerpure】DRY AD1 小晴天 8L智慧靜音除濕機 AD555-10W - E-PAYLESS 百利市購物中心",
+    "evidenceSnippet": "2026 年 12 月 31 日百利市 P26012100038 的 AD555-10W 8 公升款標 NT$7,590，可單台結帳。PChome 同型號 DMBQ16-A900JMLJE 單件折 400 元後亦為 NT$7,590。",
+    "sourceKind": "retailer_promo",
     "confidence": "medium",
-    "checkedAt": "2026-12-28",
-    "note": "採同編號小晴天的歷史價格曲線，涵蓋 2026 年 12 月多次調價。低價日庫存未另確認，未扣個人折價券、刷卡回饋、點數或贈品價值。"
+    "checkedAt": "2026-12-31",
+    "note": "比先前價格曲線低 400 元。百利市每人限一件，未抵個人券、點數及信用卡回饋。"
   },
   "issueResearch": {
     "status": "no_common_issue",

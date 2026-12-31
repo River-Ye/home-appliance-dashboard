@@ -602,15 +602,15 @@
     "name": "LG Styler 蒸氣電子衣櫥 亞麻紋象牙白",
     "price": {
       "currency": "TWD",
-      "amount": 37799,
-      "converted": 37799,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-26 Costco好市多同E523IR公開單品價NT$37,799（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "amount": 43900,
+      "converted": 43900,
+      "confidence": "2026-12-31 核對同型號主商品單件售價與供貨條件",
+      "note": "賈維斯 E523IR 亞麻紋象牙白單機價，含基本配送。送貨區域及到貨日須另確認，未另扣限時免運或會員優惠。",
       "basis": "retailer_current"
     },
-    "image": "https://www.costco.com.tw/medias/sys_master/images/ha6/h6b/81437973610526.jpg",
-    "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/LG-WiFi-Styler-Smart-Enabled-Steam-Closet-E523IR/p/133957",
-    "buyLabel": "Costco 好市多",
+    "image": "https://www.jarvis.com.tw/images/detailed/14/lg-E523IR-gallery-1.jpg",
+    "buyUrl": "https://www.jarvis.com.tw/appliances/lg/styler/lg-styler-s3-linen-ivory-e523ir-tw/",
+    "buyLabel": "賈維斯科技",
     "specs": [
       "容量：3 件吊掛衣物＋褲管護理",
       "護理技術：TrueSteam 蒸氣護理與 Moving Hanger 動態衣架",
@@ -628,7 +628,10 @@
       "材質限制：依衣物洗標與原廠行程使用；皮革、毛皮、黏合飾件及不耐熱材質不得自行推定可處理。"
     ],
     "description": "上班常穿西裝褲、在意褲線整不整齊，這款亞麻紋象牙白電子衣櫥有褲管護理功能。機身寬 44.5 公分，可吊掛 3 件衣物，也能用蒸氣除味。",
-    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/styler/e523ir/", "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/LG-WiFi-Styler-Smart-Enabled-Steam-Closet-E523IR/p/133957"],
+    "descriptionSources": [
+      "https://www.jarvis.com.tw/appliances/lg/styler/lg-styler-s3-linen-ivory-e523ir-tw/",
+      "https://www.afastor.com/tw/product/e523ir"
+    ],
     "pros": [
       "44.5 cm 窄機身",
       "台灣 110V 與品牌售後",
@@ -640,7 +643,7 @@
       "需定期補水、倒水與清潔濾網"
     ],
     "bestFor": "空間有限、以少量制服、西裝或外套日常護理為主的人。",
-    "recommendation": "亞麻紋象牙白 3 件款，適合偏好非鏡面門板且可使用 Costco 新品通路的人。",
+    "recommendation": "適合想在有限空間內用蒸氣照護襯衫、西裝褲，又偏好亞麻紋象牙白門板的人。下單前請量好搬運通道及開門空間。",
     "releaseDate": "2021-02",
     "historicalLow": {
       "status": "not_found",
@@ -695,12 +698,16 @@
     },
     "score": 89,
     "voltage": "110V／60Hz 台灣版本；需接地插座並確認防傾倒固定",
-    "warranty": "LG 台灣與Costco 好市多標示保固；安裝及額外施工依通路",
+    "warranty": "賈維斯標示 LG 台灣原廠保固，未列保固年限。請向通路確認期限與到府服務範圍。",
     "tags": [
       "3 件",
       "亞麻紋",
       "褲管護理"
-    ]
+    ],
+    "installation": {
+      "status": "not_stated",
+      "note": "含基本配送，未明列是否含安裝。無電梯自二樓起每樓 200 元，偏遠地區、拆門及特殊搬運另外計費。請先確認防傾倒固定與門向。"
+    }
   },
   {
     "id": "garmentcare-lg-sc5gmr80h",
@@ -714,8 +721,8 @@
     "price": {
       "currency": "USD",
       "amount": 2199,
-      "converted": 72682,
-      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 72813,
+      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-31 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-26 LG 美國官網未能確認可購庫存。保留先前參考價，未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -761,14 +768,14 @@
       "status": "found",
       "amount": 1999,
       "currency": "USD",
-      "converted": 66072,
+      "converted": 66191,
       "sourceUrl": "https://www.lg.com/us/washers-dryers/lg-sc5gmr80h-styler-steam-closet",
       "sourceTitle": "LG 美國官網｜SC5GMR80H 鏡面 Styler 電子衣櫥",
       "evidenceSnippet": "2026-11-22 至 2026-12-03 間，LG 美國官網有 8 天記錄 SC5GMR80H 黑色星期五單機價格 USD 1,999，主商品可加入購物車。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
       "checkedAt": "2026-12-29",
-      "note": "限美國配送區 90210 的單機公開價，不含跨商品優惠、贈品折價或信用卡回饋。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-30 USD/TWD 匯率換算。"
+      "note": "限美國配送區 90210 的單機公開價，不含跨商品優惠、贈品折價或信用卡回饋。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-31 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -830,8 +837,8 @@
     "price": {
       "currency": "USD",
       "amount": 1999,
-      "converted": 66072,
-      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 66191,
+      "confidence": "保留先前參考價，供貨待確認。ExchangeRate-API 2026-12-31 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-26 LG 美國官網未能確認可購庫存。保留先前參考價，未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -946,8 +953,8 @@
     "price": {
       "currency": "USD",
       "amount": 1699,
-      "converted": 56156,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 56257,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 LG S3MFBN 同規格原購買頁公開價 USD 1,699，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -989,17 +996,17 @@
     "recommendation": "鏡面 3 件海外款；功能接近，應以 exact model、現價與門板外觀比較，不列台灣 Top Pick。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1599,
       "currency": "USD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-23",
-      "note": "已查核 S3MFBN 的 LG 官方產品頁與 Best Buy exact-model 新品頁；未找到可重現、符合 exact-model 且排除會員個人化折扣、信用卡回饋、點數、福利品、展示機、拆封品、二手及整新品的歷史最低價，因此不以本輪現價推定史低。"
+      "converted": 52946,
+      "sourceUrl": "https://www.lg.com/us/washers-dryers/lg-s3mfbn-styler-steam-closet",
+      "sourceTitle": "LG 美國｜S3MFBN Styler 鏡面款，附三個衣架",
+      "evidenceSnippet": "LG 美國 2026 年 11 月 4 日下午及 11 月 5、12、13 日，S3MFBN 鏡面版均為 US$1,599，官網新品報價與有庫存標示相符。",
+      "sourceKind": "official_sale",
+      "confidence": "medium",
+      "checkedAt": "2026-12-31",
+      "note": "限美國鏡面三件款單機，不含加購服務，未扣套購或回收折抵。海外報價未含國際運費、進口稅。電壓、插頭、變壓器及台灣保固須另確認；依 2026-12-31 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1061,8 +1068,8 @@
     "price": {
       "currency": "USD",
       "amount": 1499,
-      "converted": 49546,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 49635,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 LG S3WFBN 同規格原購買頁公開價 USD 1,499，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1176,8 +1183,8 @@
     "price": {
       "currency": "USD",
       "amount": 1499,
-      "converted": 49546,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 49635,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-15 LG 美國僅列其他機種及零售商查詢，頁面上的 S3CW 並非 S3RFBN。 保留先前參考價 USD 1,499，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1292,8 +1299,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2327320,
-      "converted": 57779,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 57773,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,327,320，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1409,8 +1416,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2061500,
-      "converted": 51180,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 51174,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,061,500，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1526,8 +1533,8 @@
     "price": {
       "currency": "KRW",
       "amount": 2061500,
-      "converted": 51180,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 51174,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 2,061,500，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1643,8 +1650,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1970600,
-      "converted": 48923,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 48918,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,970,600，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1760,8 +1767,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1919030,
-      "converted": 47643,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 47637,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,919,030，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1877,8 +1884,8 @@
     "price": {
       "currency": "KRW",
       "amount": 1694250,
-      "converted": 42062,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 42058,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 KRW 1,694,250，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -1994,8 +2001,8 @@
     "price": {
       "currency": "JPY",
       "amount": 328680,
-      "converted": 66780,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 66990,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-15 Sofmap 列 328,680 日圓，須調貨，預計約一個半月出貨。 保留先前參考價 JPY 328,680，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true

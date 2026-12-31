@@ -749,27 +749,33 @@ function syncAcceptedHistoricalPriceCheck(previous, historicalLow) {
   if (adoptedIndex < 0) return priceChecks;
   const adoptedCheck = priceChecks[adoptedIndex];
   const adoptedOutcome = String(adoptedCheck?.outcome || "").trim();
-  const adoptedDigits = adoptedOutcome.replace(/\D/g, "");
+  const amounts = adoptedOutcome.matchAll(/(?:(NT\$|US\$|TWD|USD|GBP|EUR|JPY|CNY|HKD|KRW)\s*)?(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?/gi);
   const acceptedCheckAligned = /^(採用|accepted)[：:]/i.test(adoptedOutcome)
-    && adoptedDigits.includes(String(historicalLow.amount));
+    && Array.from(amounts).some(([, prefix, whole, fraction = ""]) => {
+      const unit = prefix?.toUpperCase();
+      const currency = { "NT$": "TWD", "US$": "USD" }[unit] || unit;
+      return (!currency || currency === (historicalLow.currency || "TWD"))
+        && Number(whole.replaceAll(",", "") + fraction) === Number(historicalLow.amount);
+    });
   const foundLowChanged = (
     previousLow?.status !== historicalLow.status
     || previousLow?.sourceUrl !== historicalLow.sourceUrl
+    || (previousLow?.currency || "TWD") !== (historicalLow.currency || "TWD")
     || Number(previousLow?.amount) !== Number(historicalLow.amount)
   );
   if (!foundLowChanged && acceptedCheckAligned) return priceChecks;
-  const adoptedAmount = Number(historicalLow.amount).toLocaleString("en-US");
+  const adoptedAmount = `${historicalLow.currency || "TWD"} ${Number(historicalLow.amount).toLocaleString("en-US")}`;
   return priceChecks.map((check, index) => {
     if (index === adoptedIndex) {
       return {
         ...check,
-        outcome: `採用：exact-model 公開新品促銷價 TWD ${adoptedAmount}，於 ${historicalLow.checkedAt || MAINTENANCE_DATE} 覆核。`,
+        outcome: `採用：exact-model 公開新品促銷價 ${adoptedAmount}，於 ${historicalLow.checkedAt || MAINTENANCE_DATE} 覆核。`,
       };
     }
     if (/^(採用|accepted)[：:]/i.test(String(check?.outcome || "").trim())) {
       return {
         ...check,
-        outcome: `覆核：先前採用來源已由較低的 exact-model 新品價 TWD ${adoptedAmount} 取代。`,
+        outcome: `覆核：先前採用來源已由較低的 exact-model 新品價 ${adoptedAmount} 取代。`,
       };
     }
     return check;

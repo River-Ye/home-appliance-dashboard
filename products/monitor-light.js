@@ -1202,9 +1202,9 @@
     "price": {
       "currency": "USD",
       "amount": 103.99,
-      "converted": 3437,
+      "converted": 3443,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "confidence": "2026-12-16 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-16 原商品頁已失效，重查時轉往品牌首頁。同版本供貨待確認，保留先前參考價。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
     },
@@ -1303,9 +1303,9 @@
     "price": {
       "currency": "USD",
       "amount": 79.99,
-      "converted": 2644,
+      "converted": 2649,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-24 Quntis 官網 F51BK 兩次查得 USD 79.99，同款標示有庫存。不同地區頁面另見 USD 69.99。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1404,9 +1404,9 @@
     "price": {
       "currency": "USD",
       "amount": 85.99,
-      "converted": 2842,
+      "converted": 2847,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-13 Quntis FR52GY 同規格原購買頁公開價 USD 85.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1450,17 +1450,17 @@
     "recommendation": "自動開關燈補充款：人體感應不等於對所有螢幕或姿勢通用；先核對厚度及曲率衝突。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 75.99,
       "currency": "USD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "FR52GY：已查exact-model價格歷史／最低價搜尋，命中主要為官方現售頁及支援頁，未取得具日期、同一SKU且可公開重現的可信新品歷史最低價；商品現價、劃線價及滿額優惠均不推定史低。 海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。"
+      "converted": 2516,
+      "sourceUrl": "https://www.quntis.com/products/quntis-screenlinear-deluxe-pro-monitor-light-bar-20-1-asymmetric-led-screen-light-with-touch-radar-sensor-high-cri-eye-care-illumination-stepless-dimming-remote-control-built-in-battery-grey",
+      "sourceTitle": "Quntis｜FR52GY Focus Radar 52 cm 灰色感應螢幕掛燈",
+      "evidenceSnippet": "Quntis 官網 2026 年 10 月 31 日及 11 月 1、4、13 日，灰色 FR52GY（45136574742594）單件均為 US$75.99。新品有庫存，頁面有加入購物車選項。",
+      "sourceKind": "official_sale",
+      "confidence": "medium",
+      "checkedAt": "2026-12-31",
+      "note": "限 52 公分人體感應款。未扣多件優惠或折價券。海外報價未含國際運費、進口稅。電壓、插頭、變壓器及台灣保固須另確認；依 2026-12-31 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1505,9 +1505,9 @@
     "price": {
       "currency": "USD",
       "amount": 84.99,
-      "converted": 2809,
+      "converted": 2814,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-13 Quntis F45BK 同規格原購買頁公開價 USD 84.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -1551,17 +1551,17 @@
     "recommendation": "曲線前照候選：比直線款多一種燈體形狀，仍須核對凸背與薄邊框，不因曲線外觀推定任何大螢幕相容。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 69.99,
       "currency": "USD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "F45BK：已查exact-model價格歷史／最低價搜尋，命中主要為官方現售頁及支援頁，未取得具日期、同一SKU且可公開重現的可信新品歷史最低價；商品現價、劃線價及滿額優惠均不推定史低。 海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。"
+      "converted": 2318,
+      "sourceUrl": "https://www.quntis.com/products/screenlinear-glow-for-curved-17-72inch",
+      "sourceTitle": "Quntis｜F45BK Focus 45 cm 黑色曲線前照螢幕掛燈",
+      "evidenceSnippet": "Quntis 官網 2026 年 10 月 31 日及 11 月 3、4、5 日的 F45BK（41588497449026）均列單支 US$69.99。黑色 Focus 45 公分款標為新品有庫存。",
+      "sourceKind": "official_sale",
+      "confidence": "medium",
+      "checkedAt": "2026-12-31",
+      "note": "僅採 Focus 45 公分前照款，另列的音樂同步款價格分開比較。未扣多件優惠。海外報價未含國際運費、進口稅。電壓、插頭、變壓器及台灣保固須另確認；依 2026-12-31 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1606,9 +1606,9 @@
     "price": {
       "currency": "USD",
       "amount": 66.99,
-      "converted": 2214,
+      "converted": 2218,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-24 Quntis 官網 I51GY 兩次查得 USD 66.99，同款標示有庫存。不同地區頁面另見 USD 69.99。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1707,9 +1707,9 @@
     "price": {
       "currency": "USD",
       "amount": 75.99,
-      "converted": 2512,
+      "converted": 2516,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-24 Quntis 官網 G66BK 兩次查得 USD 75.99，同款標示有庫存。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1808,9 +1808,9 @@
     "price": {
       "currency": "USD",
       "amount": 75.99,
-      "converted": 2512,
+      "converted": 2516,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-24 Quntis 官網 I66BK 兩次查得 USD 75.99，同款標示有庫存。請依配送地再確認售價與交期。未含國際運費及進口稅，供電、插頭及台灣保固須另確認。"
     },
     "installation": {
@@ -1857,14 +1857,14 @@
       "status": "found",
       "amount": 69.99,
       "currency": "USD",
-      "converted": 2313,
+      "converted": 2318,
       "sourceUrl": "https://www.quntis.com/products/quntis-foldable-dual-head-led-monitor-light-bar-wide-angle-screen-lamp-for-curved-monitors-with-rgb-backlight-remote-control-eye-care-design",
       "sourceTitle": "Quntis｜I66BK 黑色 66 cm RGB 雙頭螢幕掛燈（美規）",
       "evidenceSnippet": "2026-12-05 至 12-13，Quntis 官網 I66BK 美規黑色 RGB 版連續 9 天顯示單件 USD 69.99。購買選項與商品資料均對應 LI-HY-2218-BK-US-QU，且標示有貨。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-12-29",
-      "note": "排除多件折扣及白光背照版。未含國際運費與進口稅，電壓、插頭及台灣保固須另確認；依 2026-12-30 USD/TWD 匯率換算。"
+      "note": "排除多件折扣及白光背照版。未含國際運費與進口稅，電壓、插頭及台灣保固須另確認；依 2026-12-31 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1909,9 +1909,9 @@
     "price": {
       "currency": "USD",
       "amount": 89.99,
-      "converted": 2974,
+      "converted": 2980,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-24 官方標示缺貨，保留先前參考價 USD 89.99。未含國際運費及進口稅，供電、插頭與台灣保固須另確認。",
       "retained": true
     },
@@ -1956,17 +1956,17 @@
     "recommendation": "音樂RGB功能候選，並非Focus45換色版；官網描述不一致項目如實保留未知，不以此款作台灣綜合首選。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 79.99,
       "currency": "USD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "IMS45BK：已查exact-model價格歷史／最低價搜尋，命中主要為官方現售頁及支援頁，未取得具日期、同一SKU且可公開重現的可信新品歷史最低價；商品現價、劃線價及滿額優惠均不推定史低。 海外新品價格未含國際運費、進口稅；需核對電壓、插頭與USB變壓器額定，台灣保固及跨國送修不保證。"
+      "converted": 2649,
+      "sourceUrl": "https://www.quntis.com/products/quntis-monitor-light-bar-with-dual-control-adjustable-brightness-color-temperature-11-rgb-modes",
+      "sourceTitle": "Quntis｜IMS45BK IM Music Sync 45 cm 黑色 RGB 螢幕掛燈",
+      "evidenceSnippet": "Quntis 官網 2026 年 10 月 31 日及 11 月 2、3、4、13 日，IMS45BK（42696539144258）單支均為 US$79.99。11 月 13 日該頁列出庫存 403 件。",
+      "sourceKind": "official_sale",
+      "confidence": "medium",
+      "checkedAt": "2026-12-31",
+      "note": "限 IM Music Sync 45 公分黑色單支。當時庫存僅作歷史佐證，未扣多件優惠。海外報價未含國際運費、進口稅。電壓、插頭、變壓器及台灣保固須另確認；依 2026-12-31 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",

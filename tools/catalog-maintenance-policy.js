@@ -108,7 +108,6 @@ const REVIEWED_PCHOME_BINDINGS = new Map([
   ["tv-extra-8-dpad09-a900j9faz", "DPAD09-A900J9FAZ"],
   ["tv-extra-18-dpadtoa900jne73", "DPADTO-A900JNMOP"],
   ["tv-jvc-70tg2", "DPADK9-A900HY2CU"],
-  ["tv-philips-70pqt8159", "DPADIK-A900K0GIF"],
   ["vac-lg-a9x", "DMAX8K-A900HLX9W"],
   ["vacuum-extra-10-dmax8k-a900hlxaq", "DMAX8K-A900HLXAQ"],
   ["vacuum-hitachi-pv-xh4q", "DMAX03-A900K8PLW"],

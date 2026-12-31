@@ -1,5 +1,5 @@
 const EXPECTED_CATEGORY_COUNT = 37;
-const EXPECTED_PRODUCT_COUNT = 1380;
+const EXPECTED_PRODUCT_COUNT = 1383;
 const MIN_PRODUCTS_PER_CATEGORY = 20;
 const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["tv", 49],
@@ -27,18 +27,18 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["waterdispenser", 48],
   ["dishwasher", 40],
   ["waterheater", 49],
-  ["bidet", 23],
+  ["bidet", 24],
   ["smartlock", 57],
   ["wifi", 67],
   ["network-switch", 20],
   ["standingdesk", 28],
   ["chair", 32],
-  ["monitor", 80],
+  ["monitor", 81],
   ["monitor-light", 20],
   ["monitorarm", 27],
   ["mouse", 47],
   ["keyboard", 39],
-  ["mousepad", 33],
+  ["mousepad", 34],
 ]);
 const DATE_PATTERN = /^(找不到|\d{4}(?:[-/.]\d{1,2}(?:[-/.]\d{1,2})?)?)$/;
 const WASHER_DRYER_CAPACITY_PATTERN = /^洗\/乾容量：\d+(?:\.\d+)?kg \/ \d+(?:\.\d+)?kg$/;
@@ -56,14 +56,14 @@ const DIMENSION_CATEGORY_COUNTS = new Map([
   ["coffee", 26],
   ["oven", 29],
   ["dishwasher", 40],
-  ["bidet", 23],
+  ["bidet", 24],
   ["aircon", 30],
   ["waterheater", 49],
   ["network-switch", 20],
   ["monitor-light", 20],
   ["mouse", 47],
   ["keyboard", 39],
-  ["mousepad", 33],
+  ["mousepad", 34],
 ]);
 const DIMENSION_CATEGORIES = new Set(DIMENSION_CATEGORY_COUNTS.keys());
 const EXPECTED_DIMENSION_PRODUCT_COUNT = [...DIMENSION_CATEGORY_COUNTS.values()]
@@ -85,7 +85,7 @@ const WEIGHT_CATEGORY_COUNTS = new Map([
   ["monitor-light", 20],
   ["mouse", 47],
   ["keyboard", 39],
-  ["mousepad", 33],
+  ["mousepad", 34],
   ["bedsheet", 30],
   ["comforter", 32],
   ["pillow", 33],
@@ -104,7 +104,7 @@ const PERIPHERAL_TYPES = {
 const PERIPHERAL_BUDGET_COUNTS = {
   mouse: new Map([["value", 6], ["mid", 17], ["premium", 24]]),
   keyboard: new Map([["value", 6], ["mid", 14], ["premium", 19]]),
-  mousepad: new Map([["value", 6], ["mid", 12], ["premium", 15]]),
+  mousepad: new Map([["value", 6], ["mid", 12], ["premium", 16]]),
 };
 const PERIPHERAL_SPEC_PREFIXES = {
   mouse: ["類型：", "握型／慣用手：", "連線：", "感測器／解析度：", "回報率：", "按鍵／滾輪：", "供電／續航：", "系統／軟體：", "尺寸：", "重量：", "隨附配件："],
@@ -171,6 +171,7 @@ const PRICE_BASIS_VALUES = new Set(["retailer_current", "official_suggested"]);
 const INSTALLATION_STATUS_VALUES = new Set(["included_basic", "excluded", "not_stated"]);
 const OFFICIAL_SUGGESTED_PRICE_HOSTS = new Set([
   "tw.sharp",
+  "www.twtoto.com.tw",
   "tecohome.com.tw",
   "rinnai.com.tw",
   "sakura.com.tw",

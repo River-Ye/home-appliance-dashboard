@@ -1984,8 +1984,8 @@
     "price": {
       "currency": "USD",
       "amount": 479.99,
-      "converted": 15865,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 15893,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Swash CL1700 同規格原購買頁公開價 USD 479.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2027,14 +2027,14 @@
       "status": "found",
       "amount": 383.99,
       "currency": "USD",
-      "converted": 12692,
+      "converted": 12715,
       "sourceUrl": "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/",
       "sourceTitle": "Brondell US：Swash CL1700 Advanced Bidet Seat",
       "evidenceSnippet": "Brondell US 官方 exact-model 頁於 2026-08-28 顯示 Swash CL1700 sale price US$383.99。",
       "sourceKind": "official_sale",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-30 USD/TWD 匯率換算。"
+      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-31 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2375,6 +2375,124 @@
       "自動開蓋",
       "雙風道烘乾",
       "110V"
+    ]
+  },
+  {
+    "id": "bidet-toto-tcf23461gtw",
+    "category": "bidet",
+    "brand": "TOTO",
+    "model": "TCF23461GTW",
+    "name": "WASHLET S1 瞬熱式溫水洗淨便座（側邊操作）",
+    "rank": 25,
+    "topPick": false,
+    "budget": "mid",
+    "channel": "tw",
+    "price": {
+      "currency": "TWD",
+      "amount": 14800,
+      "converted": 14800,
+      "confidence": "2026-12-31 TOTO 台灣官方定價，供貨及安裝另詢",
+      "basis": "official_suggested",
+      "note": "原廠僅列便座定價，無法確認交期。請向台灣經銷商確認供貨和施工費。"
+    },
+    "image": "https://i3.momoshop.com.tw/1798610023/goodsimg/0016/074/173/16074173_R_m.webp",
+    "buyUrl": "https://www.twtoto.com.tw/product-detail.aspx?id=3061&mid=2",
+    "buyLabel": "TOTO 台灣官方建議售價（供貨另詢）",
+    "installation": {
+      "status": "not_stated",
+      "note": "原廠定價未寫明含安裝。請先確認便器形狀、孔距及附近水電位置，另詢止水栓更換、增設插座與拆舊費用。"
+    },
+    "specs": [
+      "形式：瞬熱式溫水洗淨便座，側邊操作面板，非整座馬桶。",
+      "洗淨：臀部與下身洗淨，可關閉加熱或調整水溫至約 35–40°C。",
+      "座溫：可關閉加熱或調至約 28–36°C，具前噴霧功能。",
+      "尺寸：寬 47.2 x 深 53.1 x 高 16.8 cm",
+      "重量：約 4 kg",
+      "供電：AC 110V／60Hz，額定 685W、最大 1144W，請確認有接地及漏電保護。",
+      "供水：流動時至少 0.05 MPa，靜止時最高 0.75 MPa，給水軟管長 70 cm。",
+      "安裝：圖示固定孔中心距 14 cm，孔中心線到機身後緣 5 cm。另量孔至馬桶前緣和水箱距離，請經銷商核對相容便器。",
+      "配件：安裝板、接水部件及文件，特殊便器需要的轉接配件另詢。"
+    ],
+    "description": "冬天如廁可調座溫，瞬熱洗淨不用等水箱蓄熱。前噴霧先潤濕便器，側邊面板要留操作空間，安裝前先核對孔距及接地插座。",
+    "descriptionSources": [
+      "https://www.twtoto.com.tw/upload/TO_ProductUpload/PU_File/20261106_6809_AB690HE1-3N.pdf",
+      "https://www.twtoto.com.tw/upload/TO_ProductUpload/PU_PDF/20261106_2534_AB690HE1-3N.pdf",
+      "https://www.twtoto.com.tw/upload/TO_ProductUpload/PU_File/20261106_9391_AB690HE1-3N.pdf",
+      "https://www.twtoto.com.tw/product-detail.aspx?id=3061&mid=2"
+    ],
+    "pros": [
+      "洗淨水溫和座溫可分開調整。",
+      "前噴霧在使用前先潤濕便器內側，減少污物附著。"
+    ],
+    "cons": [
+      "側邊面板需要伸手操作，窄隔間應先量側牆間距。",
+      "一般安裝表未列 S1 的便器長度範圍，特殊外形須另行確認。",
+      "官網定價未列安裝費或交貨日。"
+    ],
+    "bestFor": "想保留原有馬桶，加裝溫熱座圈和即熱沖洗，且能操作側邊按鍵的家庭。",
+    "recommendation": "先將馬桶型號、兩孔間距、孔到前緣及水箱的距離交給經銷商比對。依原廠安裝指引，馬桶一公尺內應有接地三孔插座，另請專業人員確認 15A 以上電源、漏電保護與給水壓力。",
+    "releaseDate": "找不到",
+    "historicalLow": {
+      "status": "not_found",
+      "amount": null,
+      "currency": "TWD",
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-31",
+      "note": "BigGo 僅連到同一筆尚未開賣的 momo 商品。飛比未提供可核實的價格紀錄，原廠定價與通路預告均未採為史低。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-31",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"TCF23461GTW\" TOTO (免治 OR 故障 OR 安裝)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22TCF23461GTW%22%20TOTO%20(%E5%85%8D%E6%B2%BB%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%AE%89%E8%A3%9D)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"TCF23461GTW\" TOTO (心得 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22TCF23461GTW%22%20TOTO%20(%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"TCF23461GTW\" TOTO 便座",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22TCF23461GTW%22%20TOTO%20%E4%BE%BF%E5%BA%A7"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"TCF23461GTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22TCF23461GTW%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"TCF23461GTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22TCF23461GTW%22"
+        }
+      ]
+    },
+    "score": 80,
+    "voltage": "AC 110V，60Hz，額定 685W、最大 1144W",
+    "warranty": "台灣東陶自購買日起保固 1 年，請保留已填妥的保證書及購買憑證。",
+    "tags": [
+      "瞬熱式",
+      "前噴霧",
+      "溫熱便座",
+      "側邊操作",
+      "110V",
+      "台灣保固"
     ]
   }
 ]);

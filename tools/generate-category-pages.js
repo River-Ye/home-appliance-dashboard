@@ -346,9 +346,23 @@ function productMarkup(product, index) {
         </article>`;
 }
 
+// Keep the same comparison fields visible across variants, even in the compact list.
+const CATALOG_COMPARISON_FIELDS = {
+  tv: ["尺寸：", "重量：", "手機投影："],
+  keyboard: ["配列：", "鍵帽語言／材質：", "軸體："],
+  mouse: ["握型／慣用手：", "連線：", "重量："],
+};
+
 function catalogSpecs(product) {
+  const fields = CATALOG_COMPARISON_FIELDS[product.category];
+  if (fields) {
+    return fields.map((label) => product.specs.find((spec) => spec.includes(label))).filter(Boolean);
+  }
   // Older records mix retailer promotions and purchase filters into the specs.
   const specs = [...new Set(product.specs)].filter((item) => !/可信通路|^排除|贈|送好禮|送安裝|◆送|^【/.test(item));
+  if (product.category === "cookware") {
+    return specs.filter((item) => !/依商品頁標示|可信台灣新品通路|非配件|Costco 評價/.test(item)).slice(0, 3);
+  }
   const visible = [product.brand, product.model, product.name, product.description];
   const details = specs.filter((item) => (
     !visible.some((text) => text.includes(item))

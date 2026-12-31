@@ -1868,21 +1868,20 @@
       "currency": "TWD",
       "converted": 1811,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
-      "retained": true
+      "confidence": "2026-12-31 核對 PC PARTY 主商品中文選項與單件售價",
+      "note": "黑色中文紅軸版單件 NT$1,811，未加購滑鼠墊或另扣會員優惠。可直接訂購，交期依配送方式而定。"
     },
     "installation": {
       "status": "not_stated",
       "note": "完整成品鍵盤，無到府安裝；確認桌面空間、USB連接埠及作業系統。"
     },
-    "image": "https://img.pchome.com.tw/cs/items/DCAHIRA900GQBDJ/000001_1697164205.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCAHIR-A900GQBDJ",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://img.shoplineapp.com/media/image_clips/65279ae40d2fdd0017570c8d/original.jpg?1697094371",
+    "buyUrl": "https://www.pcparty.com.tw/products/corsair-k70-core-se-gaming-keyboard-1",
+    "buyLabel": "PC PARTY（中文紅軸）",
     "specs": [
       "類型：有線機械鍵盤",
       "配列：全尺寸 104 鍵，含數字區與多功能旋鈕",
-      "鍵帽語言／材質：TW 繁體中文；非北美版 ABS 塗裝鍵帽",
+      "鍵帽語言／材質：TW 繁體中文 ABS。原廠列非北美版為塗裝，賣場另稱雙色射出，製程需確認",
       "軸體：CORSAIR MLX Red 線性紅軸，出廠預潤；觸發力 45 gf、觸發行程 1.9 mm、總行程 4 mm",
       "熱插拔：官方所查規格未標示支援，不當作免焊換軸款",
       "連線：USB Type-A 有線；原廠標示固定式連接線",
@@ -1894,7 +1893,10 @@
       "隨附配件：鍵盤、安全說明及保固卡；所選 CH-910971E-TW 明示不含掌托"
     ],
     "description": "聽音樂打字時，手指轉動多功能旋鈕就能調音量。黑色繁中 104 鍵有線款使用出廠預潤的 MLX 線性紅軸，配雙層消音海綿緩和敲擊聲。",
-    "descriptionSources": ["https://www.corsair.com/tw/tw/p/gaming-keyboards/ch-910971e-tw/k70-core-rgb-mechanical-gaming-keyboard-black-tw-ch-910971e-tw", "https://24h.pchome.com.tw/prod/DCAHIR-A900GQBDJ"],
+    "descriptionSources": [
+      "https://www.corsair.com/tw/tw/p/gaming-keyboards/ch-910971e-tw/k70-core-rgb-mechanical-gaming-keyboard-black-tw-ch-910971e-tw",
+      "https://www.pcparty.com.tw/products/corsair-k70-core-se-gaming-keyboard-1"
+    ],
     "pros": [
       "完整中文 104 鍵含數字區，旋鈕可調音量／縮放／捲動",
       "預潤 MLX Red 與雙層消音泡棉，兼顧輸入與遊戲",
@@ -1902,7 +1904,7 @@
     ],
     "cons": [
       "固定 USB 線、沒有無線連線；掌托須另購",
-      "非北美版為 ABS 塗裝鍵帽，不冒稱北美雙色射出",
+      "原廠非北美版與賣場的 ABS 鍵帽製程說明不同，在意塗裝或雙色射出時請先確認實品。",
       "已見未確認台灣 SKU 的連擊個案；收到後宜逐鍵測試，異常先依官方指引更新或洽保固"
     ],
     "bestFor": "想用全尺寸中文鍵盤辦公，且需要旋鈕、RGB及遊戲回報率的人",
@@ -1943,7 +1945,7 @@
     },
     "score": 85,
     "voltage": "USB 主機供電；使用官方要求的 USB 3.0／3.1 Type-A 埠，額定電壓／電流未標示，不直接連接台灣市電。",
-    "warranty": "台灣 PChome 新品；官方 CH-910971E-TW 標示兩年有限保固，依台灣售後條款與購買憑證辦理。",
+    "warranty": "PC PARTY 中文紅軸版標示保固兩年，原廠 CH-910971E-TW 列兩年有限保固，請保留台灣購買憑證。",
     "tags": [
       "電競推薦",
       "中文鍵帽",

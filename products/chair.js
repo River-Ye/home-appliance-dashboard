@@ -1150,7 +1150,7 @@
       "amount": 7990,
       "converted": 7990,
       "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
-      "note": "PChome Kangaroo Pro 泡棉座單張 NT$7,990，商品資料列預計 2027/01/10 至 2027/01/12 出貨，與內文交期不一致。保留先前參考價，請先向賣場確認。",
+      "note": "PChome Kangaroo Pro 泡棉座單張 NT$7,990，預計 2027/01/11 至 2027/01/13 出貨，與內文列下單後 1 至 3 個工作天寄出不一致。保留先前參考價，請先確認交期。",
       "basis": "retailer_current",
       "retained": true
     },
@@ -1666,11 +1666,14 @@
       "currency": "TWD",
       "amount": 5688,
       "converted": 5688,
-      "confidence": "PChome 2026-07-11 API 查核價"
+      "confidence": "PChome 2026-07-11 API 查核價",
+      "basis": "retailer_current",
+      "preorder": true,
+      "note": "PChome 預購報價，預計 2027/01/07 至 2027/01/11 出貨。請向通路確認實際交期與組裝方式。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKI5A900HAAZA/000001_1734059628.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAKI5-A900HAAZA",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome 24h（預購）",
     "specs": [
       "仿生曲線",
       "辦公椅",
@@ -1678,7 +1681,10 @@
       "人體工學"
     ],
     "description": "喜歡流線外型的書房椅，可留意一體成型的仿生曲線與植絨網布。讀到一半想放鬆，椅背可向後傾斜 30 度。",
-    "descriptionSources": ["https://buy.artso.com.tw/SalePage/Index/9582666?lang=zh-TW", "https://24h.pchome.com.tw/prod/DCAKI5-A900HAAZA"],
+    "descriptionSources": [
+      "https://buy.artso.com.tw/SalePage/Index/9582666?lang=zh-TW",
+      "https://24h.pchome.com.tw/prod/DCAKI5-A900HAAZA"
+    ],
     "pros": [
       "外型比一般網椅柔和",
       "適合居家辦公"
@@ -1974,11 +1980,14 @@
       "currency": "TWD",
       "amount": 17888,
       "converted": 17888,
-      "confidence": "PChome 2026-07-11 API 查核價"
+      "confidence": "PChome 2026-07-11 API 查核價",
+      "basis": "retailer_current",
+      "preorder": true,
+      "note": "PChome 預購報價，預計 2027/01/07 至 2027/01/11 出貨。請向通路確認實際交期與組裝方式。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0RA900JA4SV/000001_1758791091.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ0R-A900JA4SV",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome 24h（預購）",
     "specs": [
       "人體工學",
       "辦公椅",
@@ -1986,7 +1995,10 @@
       "中高階"
     ],
     "description": "常在座位上午休，巴哈椅的隱藏式腳踏可拉出承托雙腿。分離式網布椅背能調整八段腰靠深淺，椅背傾仰也可分四段鎖定。",
-    "descriptionSources": ["https://buy.artso.com.tw/SalePage/Index/11022335", "https://24h.pchome.com.tw/prod/DQBJ0R-A900JA4SV"],
+    "descriptionSources": [
+      "https://buy.artso.com.tw/SalePage/Index/11022335",
+      "https://24h.pchome.com.tw/prod/DQBJ0R-A900JA4SV"
+    ],
     "pros": [
       "支撐感比入門椅好",
       "適合長時間辦公"
@@ -2492,7 +2504,9 @@
       "承重 113 kg"
     ],
     "description": "大腿較長或坐下常碰到膝窩，可沿滑軌前後移動泡棉座墊。4D 扶手能改變角度，椅背有三段後仰鎖定，背後還藏有掛鉤。",
-    "descriptionSources": ["https://www.i-rocks.com.tw/web/about/news_in.jsp?lang=tw&np_no=NP1782875335452"],
+    "descriptionSources": [
+      "https://www.i-rocks.com.tw/web/about/news_in.jsp?lang=tw&np_no=NP1782875335452"
+    ],
     "pros": [
       "台灣通路現貨、全椅兩年保固",
       "座深、扶手與傾仰調整在同價位帶完整"
@@ -2515,17 +2529,17 @@
     ],
     "releaseDate": "2026",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 5911,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-04",
-      "note": "已查 iRocks 官方新品與商品頁、PCPARTY、Yahoo 購物、富廉網、BigGo、FindPrice 與 LBJ exact-model 公開入口；NT$6,641 只證明本次 PCPARTY 現貨價，沒有可重現的同型號歷史價格曲線或明確最低點日期，因此不以現價推定史低。"
+      "converted": 5911,
+      "sourceUrl": "https://www.pcparty.com.tw/en/products/i-rocks-i-rocks-t36",
+      "sourceTitle": "PCPARTY｜iRocks T36 人體工學椅，單寧藍、暮織灰、晨光綠",
+      "evidenceSnippet": "PCPARTY 2026 年 10 月 31 日及 11 月 13 日的 T36 三個顏色均列 10 月 16 日至 11 月 16 日活動價 NT$5,911。單寧藍、暮織灰與晨光綠各有可售數量。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2026-12-31",
+      "note": "僅計一張 T36 椅的公開價。會員價欄為空，另購安裝或配送服務未計。"
     },
     "issueResearch": {
       "status": "no_common_issue",

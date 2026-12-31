@@ -753,16 +753,15 @@
     "name": "電動升降桌 UP006 1260WH/WH",
     "price": {
       "currency": "TWD",
-      "amount": 6840,
-      "converted": 6840,
-      "confidence": "2026-12-30 交期或供貨待確認",
-      "note": "PChome 宜得利 UP006 1260WH/WH 預購報價 NT$7,641，單件 9 折至 2026/12/30 23:59:59（台灣時間），預計 2027/01/06 至 2027/01/08 出貨。保留先前參考價，交期請向賣場確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "amount": 8490,
+      "converted": 8490,
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "note": "宜得利 白色 120 × 60 公分，原廠編號 2190700008043。PChome 已開放單件購買，未再列預購，實際交期依配送地區確認。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15SP/000001_1779286467.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15SP",
-    "buyLabel": "PChome（預購）",
+    "buyLabel": "PChome 24h",
     "specs": [
       "電動升降",
       "商品尺寸：約長 120 × 寬 60 × 高 71 cm",
@@ -859,14 +858,13 @@
       "currency": "TWD",
       "amount": 9490,
       "converted": 9490,
-      "confidence": "2026-12-30 交期或供貨待確認",
-      "note": "PChome 宜得利 UP006 1460WH/WH 預購報價 NT$8,541，單件 9 折至 2026/12/30 23:59:59（台灣時間），預計 2027/01/06 至 2027/01/08 出貨。保留先前參考價，交期請向賣場確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "note": "宜得利 白色 140 × 60 公分，原廠編號 2190700008128。PChome 已開放單件購買，未再列預購，實際交期依配送地區確認。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15T1",
-    "buyLabel": "PChome（預購）",
+    "buyLabel": "PChome 24h",
     "specs": [
       "電動升降",
       "商品尺寸：約長 140 × 寬 60 × 高 71 cm",

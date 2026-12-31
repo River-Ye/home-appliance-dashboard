@@ -559,32 +559,32 @@
     "brand": "Panasonic",
     "model": "NA-V170MDH-W",
     "name": "Panasonic NA-V170MDH-W",
-    "image": "https://img.yec.tw/zp/MerchandiseImages/50A8962C97-SP-12443254.jpg",
+    "image": "https://cs-a.ecimg.tw/items/DPAIGJA900FPU1B/000001_1669952833.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 43433,
-      "converted": 43433,
-      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "amount": 45360,
+      "converted": 45360,
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心晶鑽白 NA-V170MDH-W，單件 87折 NT$43,433。本商品刊登至 2026/12/31 00:00:59，早於活動截止時間 2028/12/31 23:59:59（台灣時間）。未扣點數或個人回饋。由廠商聯絡約定送貨時間。"
+      "note": "PChome 白色 NA-V170MDH-W 單機 NT$45,360，含基本運送、安裝與舊機回收。大型家電需另約配送，未扣信用卡或登記回饋。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo 購物中心（自營）",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10264524",
+    "buyLabel": "PChome 24h（含基本安裝）",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAIGJ-A900FPU1B",
     "specs": [
-      "洗烘衣機：Panasonic國際牌 17公斤 變頻溫水洗脫烘滾筒洗衣機 晶鑽白 NA-V170MDH-W",
+      "洗烘衣機：Panasonic國際牌 17公斤 變頻溫水洗脫烘滾筒洗衣機 白色 NA-V170MDH-W",
       "洗/乾容量：17kg / 10kg",
       "尺寸：寬 64 x 深 77.3 x 高 103.5 cm",
       "烘乾方式：循環溫風，未見熱泵或冷凝方式說明",
       "蒸氣/除菌：有除蟎抗敏行程及 nanoe X 抑制槽內黑黴，未明列蒸氣功能",
       "自動投入：可自動投入洗劑",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
+      "安裝前確認進排水位置、插座、門向、地面水平與機門開啟空間。"
     ],
-    "description": "這台晶鑽白變頻滾筒有溫水洗程，可洗 17 公斤、烘 10 公斤。週末一起洗全家的床單和衣物時，可把床單拿去晾，留下急穿的衣服烘乾。",
+    "description": "這台白色變頻滾筒有溫水洗程，可洗 17 公斤、烘 10 公斤。週末一起洗全家的床單和衣物時，可把床單拿去晾，留下急穿的衣服烘乾。",
     "descriptionSources": [
       "https://www.panasonic.com/tw/consumer/washing-machine/roller/na-v170mdh.html",
-      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10264524"
+      "https://24h.pchome.com.tw/prod/DPAIGJ-A900FPU1B"
     ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
@@ -599,7 +599,7 @@
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
     "recommendation": "常洗全家床單又想省下量洗劑的時間，可考慮這款自動投入機型。洗衣 17 公斤、烘乾 10 公斤，滿載要分批烘，全程耗時較長，也要預留過保後的維修費。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
-    "warranty": "Yahoo 賣場列全機保固 1 年、馬達 5 年。保固範圍依原廠規定。",
+    "warranty": "PChome 商品規格列保固 1 年，範圍與延保條件請依原廠保證書確認。",
     "score": 91,
     "budget": "mid",
     "tags": [
@@ -663,7 +663,7 @@
     },
     "installation": {
       "status": "included_basic",
-      "note": "含標準安裝與舊機回收，偏遠地區及外島不配送。無電梯樓層搬運和特殊施工可能加價，配送日由物流約定。"
+      "note": "含基本運送、安裝與舊機回收。樓層搬運、偏遠地區、加長管線和改接排水另詢。"
     }
   },
   {

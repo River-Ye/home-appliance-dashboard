@@ -132,11 +132,9 @@
     "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWN3-A900JOVE3",
     "specs": [
-      "鍋具：牛頭牌 小牛石英陶瓷不沾平圓炒鍋26cm",
-      "小牛石英陶不沾鍋炒鍋26cm (雙導角/不含PFOA,PFAS/ 塑化劑檢測通過 / 瓦斯爐 . IH爐適用/不沾鍋)",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "26 公分不沾炒鍋",
+      "雙導角鍋緣",
+      "適用瓦斯爐和 IH 電磁爐"
     ],
     "description": "家裡交替使用瓦斯爐和電磁爐，這只 26 公分石英陶瓷不沾炒鍋兩邊都能用。鍋緣有雙導角，左右手都方便倒出醬汁。",
     "descriptionSources": [
@@ -245,13 +243,14 @@
     "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWMW-A900JMZB6",
     "specs": [
-      "鍋具：膳魔師新一代厚鑄耐摩不沾鍋單柄深煎鍋 30 公分（KFM-030D-R）",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "口徑 30 公分，鍋身高 8.5 公分",
+      "三層不沾塗層",
+      "單柄深煎鍋，電木握把"
     ],
     "description": "30 公分的厚鑄深煎鍋留有足夠的翻炒空間，整把空心菜下鍋也好拌開。單柄搭配不沾內層，適合常做大份量家常菜的人。",
-    "descriptionSources": ["https://www.shopthermos.jp/shop/g/g500067000000/"],
+    "descriptionSources": [
+      "https://www.shopthermos.jp/shop/g/g500067000000/"
+    ],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -349,13 +348,14 @@
     "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWMW-A900JCBKJ",
     "specs": [
-      "鍋具：WMF Durado 陶瓷不沾平底鍋 24cm",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "24 公分陶瓷不沾平底鍋",
+      "三層厚底",
+      "適用瓦斯爐和 IH 電磁爐"
     ],
     "description": "早餐想煎一張蛋餅，再把起司和火腿包進去，24 公分的平底鍋攤蛋很方便。陶瓷不沾表面也讓餅皮容易翻面。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWMW-A900JCBKJ"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEAWMW-A900JCBKJ"
+    ],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -459,13 +459,14 @@
     "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWN3-A900JSN52",
     "specs": [
-      "鍋具：Fissler 瓷安系列 Cianmic 28cm不沾單柄炒鍋(含蓋)-柔桃色",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "28 公分單柄不沾炒鍋",
+      "附玻璃蓋",
+      "磁化鍋底，可用於 IH 電磁爐"
     ],
     "description": "柔桃色的 28 公分單柄炒鍋附鍋蓋，先用不沾鍋面煎香雞腿，再加醬油和蔥段蓋起來燜煮，從煎到燒用同一鍋就好。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWN3-A900JSN52"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEAWN3-A900JSN52"
+    ],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -563,14 +564,14 @@
     "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWMW-A900J5MY9",
     "specs": [
-      "鍋具：Zwilling 雙人牌 Joy Plus 不鏽鋼不沾深鍋 24cm (電磁爐 IH爐可用)",
-      "Zwilling 雙人牌 Joy Plus 不鏽鋼深鍋 24cm 不鏽鋼鍋 平底鍋 炒鍋 (電磁爐 IH爐可用)",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "24 公分不鏽鋼深鍋",
+      "蜂巢網面與多層複合鍋底",
+      "適用 IH 電磁爐"
     ],
     "description": "租屋處只有電磁爐，也能用這只 24 公分不鏽鋼深鍋做番茄肉醬。鍋壁夠深能拌入麵條，不沾內層方便收拾。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWMW-A900J5MY9"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEAWMW-A900J5MY9"
+    ],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -669,13 +670,14 @@
     "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWTG-A900FCFJC",
     "specs": [
-      "鍋具：LE CREUSET-超完美不沾鍋系列-TNS 單柄單耳煎鍋 28cm",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "28 公分單柄單耳煎鍋",
+      "六層結構，不沾鍋面",
+      "防熱手柄"
     ],
     "description": "煎好一整盤蘿蔔糕要移鍋時，除了長柄，對側還有短耳能幫忙分攤重量。28 公分不沾鍋面可將多片糕排開一起煎。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWTG-A900FCFJC"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEAWTG-A900FCFJC"
+    ],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -876,13 +878,15 @@
     "buyLabel": "Costco 好市多",
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/WMF-Astoria-Stainless-Steel-Stock-Pot-with-Glass-Lid-20-cm-25-L/p/161691",
     "specs": [
-      "鍋具：WMF ASTORIA 低身湯鍋 20cm 2.5L",
-      "尺寸與材質依商品頁標示",
-      "可信台灣新品通路公開價",
-      "排除福利品/配件/旋鈕"
+      "20 公分不鏽鋼低身湯鍋",
+      "容量 2.5 公升",
+      "附玻璃上蓋"
     ],
     "description": "煮味噌湯時，從玻璃蓋就能留意湯面動靜。這款 20 公分不鏽鋼低身湯鍋容量為 2.5 公升，鍋身較淺，舀料方便。",
-    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/WMF-Astoria-Stainless-Steel-Stock-Pot-with-Glass-Lid-20-cm-25-L/p/161691", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11965999"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/WMF-Astoria-Stainless-Steel-Stock-Pot-with-Glass-Lid-20-cm-25-L/p/161691",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11965999"
+    ],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -980,13 +984,14 @@
     "buyLabel": "輕頑味 CheerWants",
     "buyUrl": "https://cheerwants.com/fissler-cooker-fry-pan-28cm-3-0l",
     "specs": [
-      "鍋具：Fissler Levital 經典不沾平底鍋 28cm 不沾鍋 煎鍋 (電磁爐 IH爐可用)",
-      "尺寸與材質依商品頁標示",
-      "原廠貨號 157-121-28-100-0／EAN 4009209389233，台灣同型可購",
-      "排除福利品/配件/旋鈕"
+      "28 公分不沾平煎鍋",
+      "通路與原廠容量標示不同，請核對貨號 157-121-28-100-0",
+      "全鋼鍋底，適用 IH 電磁爐"
     ],
     "description": "喜歡少油煎魚的人可以把魚片攤在 28 公分的平底鍋上，樂維特不沾塗層方便翻面，也能直接搭配家裡的電磁爐使用。",
-    "descriptionSources": ["https://cheerwants.com/fissler-cooker-fry-pan-28cm-3-0l"],
+    "descriptionSources": [
+      "https://cheerwants.com/fissler-cooker-fry-pan-28cm-3-0l"
+    ],
     "pros": [
       "IH 相容與 CookStar 鍋底可在同款商品參考頁核對",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -1074,11 +1079,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEDG3BA900GQDVZ/000001_1776769920.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 990,
-      "converted": 990,
+      "amount": 1099,
+      "converted": 1099,
       "basis": "retailer_current",
-      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
-      "note": "Yahoo 購物中心 饗樂系列不沾鍋具4件組 單組 NT$990。已按單件 9 折計算，活動至 2026/12/30 18:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "note": "Yahoo 購物中心 饗樂系列不沾鍋具4件組 單組 NT$1,099。未另扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -1184,24 +1189,24 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900I0PS9/000001_1763364607.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1799,
-      "converted": 1799,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 1499,
+      "converted": 1499,
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
       "basis": "retailer_current",
-      "note": "2026-12-25 PChome 同雅登雙鍋組 18cm公開價NT$1,799，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome 雅登雙鍋組 18cm 單件 NT$1,499。未另扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWMJ-A900I0PS9",
     "specs": [
-      "鍋具：【牛頭牌】雅登雙鍋組18cm(提把調理鍋+單把湯鍋)",
-      "【buffalo_牛頭牌】雅登不鏽鋼湯鍋組18cm_單柄湯鍋調理鍋複合蓋(304不鏽鋼/露營鍋/泡麵鍋/IH/電磁爐適用/雙鍋組)",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "18 公分調理鍋與單柄湯鍋，共附一個複合蓋",
+      "304 不鏽鋼",
+      "適用 IH 電磁爐"
     ],
     "description": "露營備料可用提把調理鍋盛放洗好的菜，再拿單柄湯鍋煮麵。兩只都是 18 公分不鏽鋼鍋，回家也能搭配 IH 電磁爐使用。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWMJ-A900I0PS9"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEAWMJ-A900I0PS9"
+    ],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -1305,13 +1310,13 @@
     "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAW03-A900BSUA7",
     "specs": [
-      "鍋具：【Sambonet】Titan/雙耳平底鍋附蓋/28cm",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "28 公分平底鍋",
+      "雙耳設計，附鍋蓋"
     ],
     "description": "想把西班牙海鮮飯連鍋端上桌，28 公分平底鍋方便把米和蝦子鋪開。附蓋可以燜飯，兩側短耳也不會占去太多桌面。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAW03-A900BSUA7"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEAW03-A900BSUA7"
+    ],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -1409,13 +1414,14 @@
     "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWGA-A900B4V1I",
     "specs": [
-      "鍋具：【CookPower鍋寶】微晶透明湯鍋(黑底) OG-42BK",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "微晶透明湯鍋，黑色鍋底",
+      "容量約 4.2 公升（±5%）",
+      "高硼矽耐熱玻璃鍋蓋"
     ],
     "description": "燉煮整鍋蔬菜湯時，透過透明鍋身就能看見水位和鍋裡食材翻滾的情形。黑底微晶湯鍋適合想隨時留意湯量的人。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWGA-A900B4V1I"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEAWGA-A900B4V1I"
+    ],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -1520,13 +1526,14 @@
     "buyLabel": "PChome（當日價格／供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEER19-A900GPL2R",
     "specs": [
-      "鍋具：LE CREUSET-典藏琺瑯鑄鐵鍋圓鍋16cm(醇酒紅-金頭-內鍋白)",
-      "尺寸與材質依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品/配件/旋鈕"
+      "16 公分琺瑯鑄鐵圓鍋",
+      "容量 1.3 公升",
+      "醇酒紅鍋身與金色鍋鈕"
     ],
     "description": "醇酒紅搭金色鍋鈕的 16 公分琺瑯鑄鐵圓鍋，適合慢燉一人份洋蔥湯。白色內壁讓洋蔥從透明炒到焦糖色的過程更容易觀察。",
-    "descriptionSources": ["https://www.lecreuset.com.br/panela-redonda-signature-rhone-16cm/21177169494441.html"],
+    "descriptionSources": [
+      "https://www.lecreuset.com.br/panela-redonda-signature-rhone-16cm/21177169494441.html"
+    ],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
@@ -1725,12 +1732,13 @@
       "amount": 5999,
       "converted": 5999,
       "confidence": "2026-12-30 核對恆隆行 P3860 的同款活動頁與下單選項",
-      "note": "恆隆行 P3860 鉑金色 WMF Fusiontec Mineral 12.5 cm、1.7 L 壺型鍋，單件活動價 NT$5,999。未折算隨附牛排刀叉，活動結束後請重新確認價格及供貨。",
-      "basis": "retailer_current"
+      "note": "恆隆行鉑金色壺型鍋活動頁已下架，Yahoo 同色款也已停售。保留上次 NT$5,999 參考價，購買前請確認供貨和價格。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWMJA900JMZA5/000001_1768290148.jpg",
     "buyUrl": "https://inv.hengstyle.com/5f7969d8/P3860",
-    "buyLabel": "恆隆行（公開活動頁）",
+    "buyLabel": "恆隆行（原活動已結束）",
     "specs": [
       "12.5cm",
       "1.7L",

@@ -1545,7 +1545,10 @@
       "隨附配件：M185滑鼠、超小型USB接收器、1顆AA電池（已裝妥）、使用者文件"
     ],
     "description": "辦公室要替桌機配一顆簡單的無線滑鼠，插上隨附 USB 接收器就能使用。灰色小巧對稱機身採三鍵和逐行滾輪，電力來自一顆 AA 電池。",
-    "descriptionSources": ["https://support.logi.com/hc/en-us/articles/360023302074-M185-Technical-Specifications", "https://fast.tk3c.com/store/333/product/117872"],
+    "descriptionSources": [
+      "https://support.logi.com/hc/en-us/articles/360023302074-M185-Technical-Specifications",
+      "https://fast.tk3c.com/store/333/product/117872"
+    ],
     "pros": [
       "台灣可信新品通路與灰色SKU可核對",
       "基本三鍵、接收器與AA電池隨附",
@@ -1560,17 +1563,17 @@
     "recommendation": "先核底部M/N與接收器，尤其要替換MK270等套組滑鼠時；不以相同M185商業名稱保證可重新配對。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 439,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "已查M185與910-002258價格、BigGo及飛比。飛比原頁649是現價，搜尋低价488未還原歷史日期／硬體版；PTT500元為終身會員贈品，299/290留言無原始交易頁；海外與仿品候選不採。2011首代與現售六種M/N不自動同版，不能以現價或第一代促銷推史低。 2026-09-01再次精確SKU BigGo查詢無可核結果，史低搜尋只返非相關列表，未新增可靠歷史候選。"
+      "converted": 439,
+      "sourceUrl": "https://www.tk3c.com/product/117872",
+      "sourceTitle": "燦坤線上購物｜羅技 M185 黑灰色 910-002258（117872）",
+      "evidenceSnippet": "燦坤 117872 在 2026 年 11 月 12、13 日均列 M185 黑灰色 910-002258 促銷價 NT$439，會員價另列 NT$649。兩天的新品庫存分別為 2,649 和 2,629 件。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2026-12-31",
+      "note": "依 910-002258 單支販售料號比較，未指定底部硬體批次。未計滿額登記禮或分期回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3828,8 +3831,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-    "note": "2026-12-29 PChome ZA12-DW 單件 NT$4,750。單件已達滿額門檻，所列金額已折 NT$240，活動至 2027/01/04 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+    "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+    "note": "PChome ZA12-DW 單件 NT$4,750。單件達活動門檻，已折 NT$240，活動至 2027/01/03 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -3852,7 +3855,10 @@
     "隨附配件：增強型無線接收器、小型無線接收器、USB-C 線、轉接器與替換滑鼠腳貼"
   ],
   "description": "抓握時喜歡鼠尾頂住掌心，可選淺灰色中型高背款。對稱機身重 55 公克，側鍵供右手操作，使用隨附的增強型接收器可將無線回報率調至 4000 Hz。",
-  "descriptionSources": ["https://image.benq.com/is/image/benqco/za12-dw-measurement?wid=1400&fmt=png-alpha", "https://24h.pchome.com.tw/prod/DCAN33-A900K2FUA"],
+  "descriptionSources": [
+    "https://image.benq.com/is/image/benqco/za12-dw-measurement?wid=1400&fmt=png-alpha",
+    "https://24h.pchome.com.tw/prod/DCAN33-A900K2FUA"
+  ],
   "pros": [
     "高背中型，與 ZA13-DW 小型及 FK1-DW 大型低背有實質握型差異",
     "55 g 本體，增強接收器可兼作充電座",
@@ -3933,8 +3939,8 @@
     "amount": 4750,
     "converted": 4750,
     "basis": "retailer_current",
-    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-    "note": "2026-12-29 PChome FK1-DW 單件 NT$4,750。單件已達滿額門檻，所列金額已折 NT$240，活動至 2027/01/04 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+    "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+    "note": "PChome FK1-DW 單件 NT$4,750。單件達活動門檻，已折 NT$240，活動至 2027/01/03 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -3957,7 +3963,10 @@
     "隨附配件：增強型無線接收器、小型無線接收器、1.8 m USB-C 線、轉接器與黑白替換滑鼠腳貼"
   ],
   "description": "手掌較大又想保留指尖微調空間，這款淺灰色無線滑鼠採低背長機身，重 55 公克。適合右手趴握或抓握，隨附 4K 接收器兼充電座。",
-  "descriptionSources": ["https://image.benq.com/is/image/benqco/fk1-dw-measurement?wid=1400&fmt=png-alpha", "https://24h.pchome.com.tw/prod/DCAN33-A900K2FU6"],
+  "descriptionSources": [
+    "https://image.benq.com/is/image/benqco/fk1-dw-measurement?wid=1400&fmt=png-alpha",
+    "https://24h.pchome.com.tw/prod/DCAN33-A900K2FU6"
+  ],
   "pros": [
     "大型低背與高背 ZA12-DW 有實質握型差異",
     "55 g 本體，增強接收器可兼作充電座",
@@ -4239,19 +4248,19 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 5490,
-    "converted": 5490,
+    "amount": 4890,
+    "converted": 4890,
     "basis": "retailer_current",
-    "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
-    "note": "硬派精璽 FK2-EW 黑色 8K 版單件 NT$5,490，原頁可直接下單。實際出貨日依賣場通知。"
+    "confidence": "2026-12-31 核對 PChome 主商品、庫存與單件折抵門檻",
+    "note": "PChome DCAN33-A900KS492 黑色單件 5,490 元，符合滿 5,000 元折 600 元的活動門檻，折後 4,890 元。活動至 2027-01-03 23:59，未扣個人折價券、刷卡或點數回饋。實際到貨日依配送區域而定。"
   },
   "installation": {
     "status": "not_stated",
     "note": "USB接收器與隨附線材可自行連接；通路未提供到府安裝服務。"
   },
   "image": "https://image.benq.com/is/image/benqco/04-fk2-ew-front-left45?wid=1000&hei=1000&fmt=png-alpha",
-  "buyUrl": "https://www.inpad.com.tw/product.php?act=view&id=14728",
-  "buyLabel": "硬派精璽線上購物網（黑色）",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900KS492",
+  "buyLabel": "PChome 24h 購物（黑色）",
   "specs": [
     "類型：標準型無線電競滑鼠，黑色 FK2-EW",
     "握型／慣用手：中型對稱機身、右手側鍵；低鼠背，留較多指尖微調空間；原廠腰寬 58.8 mm",
@@ -4263,17 +4272,21 @@
     "系統／軟體：免驅動，硬體調整DPI、回報率、工作高度、點擊回應與Motion Sync；官方未列完整OS版本表",
     "尺寸：長 125.1 x 寬 64.9 x 高 36.4 mm（原廠本體標尺）；前高 29.2 mm",
     "重量：本體 50 g",
-    "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m傳輸線及替換鼠貼；原廠與通路腳貼Type H／Type E標示不一，依實際到貨確認"
+    "隨附配件：8K 增強型無線接收器兼充電座、USB Type-C 轉接器、1.8 m 線及替換鼠貼。原廠列 Type H，硬派列 Type E，請向賣場確認出貨版本。"
   ],
   "description": "微調準星時喜歡留點掌心空間，可選中型低背對稱鼠。黑色機身約 50 公克，配上分離式按鍵，隨附的 8K 無線接收器還能當充電座。",
-  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-fk2-ew-measurement?wid=1400&fmt=png-alpha", "https://www.inpad.com.tw/product.php?act=view&id=14728"],
+  "descriptionSources": [
+    "https://zowie.benq.com/zh-tw/mouse/fk2-ew.html",
+    "https://www.inpad.com.tw/product.php?act=view&id=14728",
+    "https://24h.pchome.com.tw/prod/DCAN33-A900KS492"
+  ],
   "pros": [
     "約50g機身，與同系列另一款有實際握型差異",
     "8K接收器隨附並兼作充電座",
     "免驅動硬體設定，支援Motion Sync與效能模式"
   ],
   "cons": [
-    "原廠與硬派標示的替換鼠貼型號不同，若在意配件版本，請先向賣場確認。",
+    "不同來源的替換鼠貼型號有出入，若在意配件版本，請先向賣場確認。",
     "8K效能模式官方續航約22小時，明顯短於1K省電設定",
     "新款長期第一人稱回報仍少，不借舊DW耐用性或U2-EW個案推定"
   ],
@@ -4315,7 +4328,7 @@
   },
   "score": 85,
   "voltage": "USB 2.0／3.0接收器與USB線供電／充電；本次台灣官方產品頁未列額定V/A，下載搜尋未提供本款EW手冊，不由USB外型、NCC或BSMI推算；未列隨附市電變壓器。",
-  "warranty": "硬派精璽商品頁標示滑鼠原廠保固一年。請保留購買憑證，鼠貼等耗材依原廠條款辦理。",
+  "warranty": "ZOWIE 台灣電競滑鼠本體自發票日起保固 1 年。線材、鼠貼等耗材不在免費保固範圍，專案商品另依活動條款。",
   "tags": [
     "電競推薦",
     "8K",
@@ -4336,19 +4349,19 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 5490,
-    "converted": 5490,
+    "amount": 4890,
+    "converted": 4890,
     "basis": "retailer_current",
-    "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
-    "note": "硬派精璽 U2-EW 黑色 8K 版單件 NT$5,490，原頁可直接下單。實際出貨日依賣場通知。"
+    "confidence": "2026-12-31 核對 PChome 主商品、庫存與單件折抵門檻",
+    "note": "PChome DCAN33-A900KS4GC 黑色單件 5,490 元，符合滿 5,000 元折 600 元的活動門檻，折後 4,890 元。活動至 2027-01-03 23:59，未扣個人折價券、刷卡或點數回饋。實際到貨日依配送區域而定。"
   },
   "installation": {
     "status": "not_stated",
     "note": "USB接收器與隨附線材可自行連接；通路未提供到府安裝服務。"
   },
   "image": "https://image.benq.com/is/image/benqco/04-u2-ew-front-left45?wid=1000&hei=1000&fmt=png-alpha",
-  "buyUrl": "https://www.inpad.com.tw/zh-tw/product.php?act=view&id=14731",
-  "buyLabel": "硬派精璽線上購物網（黑色）",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900KS4GC",
+  "buyLabel": "PChome 24h 購物（黑色）",
   "specs": [
     "類型：標準型無線電競滑鼠，黑色 U2-EW",
     "握型／慣用手：中型對稱機身、右手側鍵；左右側內縮腰身，偏抓握與多角度移動；原廠腰寬 58.4 mm",
@@ -4360,17 +4373,21 @@
     "系統／軟體：免驅動，硬體調整DPI、回報率、工作高度、點擊回應與Motion Sync；官方未列完整OS版本表",
     "尺寸：長 123.3 x 寬 64.3 x 高 38.1 mm（原廠本體標尺）；前高 31.8 mm",
     "重量：本體 52 g",
-    "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m傳輸線及替換鼠貼；原廠與通路腳貼Type H／Type E標示不一，依實際到貨確認"
+    "隨附配件：8K 增強型無線接收器兼充電座、USB Type-C 轉接器、1.8 m 線及替換鼠貼。原廠列 Type H，硬派列 Type E，請向賣場確認出貨版本。"
   ],
-  "description": "右手抓握快速變換瞄準方向，兩側內縮的腰身能讓手指扣住滑鼠。這款中型黑色對稱鼠約重 52 公克，搭配分離式按鍵與 可當充電座的 8K 無線接收器。",
-  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-u2-ew-measurement?wid=1400&fmt=png-alpha", "https://www.inpad.com.tw/zh-tw/product.php?act=view&id=14731"],
+  "description": "右手抓握快速變換瞄準方向，兩側內縮的腰身能讓手指扣住滑鼠。這款中型黑色對稱鼠約重 52 公克，搭配分離式按鍵與可當充電座的 8K 無線接收器。",
+  "descriptionSources": [
+    "https://zowie.benq.com/zh-tw/mouse/u2-ew.html",
+    "https://www.inpad.com.tw/zh-tw/product.php?act=view&id=14731",
+    "https://24h.pchome.com.tw/prod/DCAN33-A900KS4GC"
+  ],
   "pros": [
     "約52g機身，與同系列另一款有實際握型差異",
     "8K接收器隨附並兼作充電座",
     "免驅動硬體設定，支援Motion Sync與效能模式"
   ],
   "cons": [
-    "原廠與硬派標示的替換鼠貼型號不同，若在意配件版本，請先向賣場確認。",
+    "不同來源的替換鼠貼型號有出入，若在意配件版本，請先向賣場確認。",
     "8K效能模式官方續航約22小時，明顯短於1K省電設定",
     "早期贈樣評測仍提指紋油痕與偏響滾輪，未達集中災情門檻"
   ],
@@ -4412,7 +4429,7 @@
   },
   "score": 86,
   "voltage": "USB 2.0／3.0接收器與USB線供電／充電；本次台灣官方產品頁未列額定V/A，下載搜尋未提供本款EW手冊，不由USB外型、NCC或BSMI推算；未列隨附市電變壓器。",
-  "warranty": "硬派精璽商品頁標示滑鼠原廠保固一年。請保留購買憑證，鼠貼等耗材依原廠條款辦理。",
+  "warranty": "ZOWIE 台灣電競滑鼠本體自發票日起保固 1 年。線材、鼠貼等耗材不在免費保固範圍，專案商品另依活動條款。",
   "tags": [
     "電競推薦",
     "8K",
@@ -4752,7 +4769,7 @@
   "category": "mouse",
   "brand": "ZOWIE",
   "model": "ZA13-EW",
-  "name": "ZA13-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+  "name": "ZA13-EW 黑色 8K 無線電競滑鼠",
   "type": "standard",
   "rank": 46,
   "budget": "premium",
@@ -4760,22 +4777,21 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 5490,
-    "converted": 5490,
+    "amount": 4890,
+    "converted": 4890,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 ZA13-EW 黑色款仍為預購，通路預估 12月底 到貨。 保留先前參考價 TWD 5,490，購前請先確認供貨與實際金額。",
-    "retained": true
+    "confidence": "2026-12-31 核對 PChome 主商品、庫存與單件折抵門檻",
+    "note": "PChome DCAN33-A900KS4DU 黑色單件 5,490 元，符合滿 5,000 元折 600 元的活動門檻，折後 4,890 元。活動至 2027-01-03 23:59，未扣個人折價券、刷卡或點數回饋。實際到貨日依配送區域而定。"
   },
   "installation": {
     "status": "not_stated",
     "note": "USB接收器與隨附線材自行連接；通路未列到府安裝。"
   },
   "image": "https://image.benq.com/is/image/benqco/04-za13-ew-front-left45?$ResponsivePreset$&fmt=png-alpha&wid=1400",
-  "buyUrl": "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-za13-ew?variation=6b091a0753806e000eabf945",
-  "buyLabel": "台灣新品預購（查看原頁交期）",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900KS4DU",
+  "buyLabel": "PChome 24h 購物（黑色）",
   "specs": [
-    "類型：標準型無線電競滑鼠，黑色 ZA13-EW（台灣預購）",
+    "類型：標準型無線電競滑鼠，黑色 ZA13-EW",
     "握型／慣用手：小型對稱機身、右手專用側鍵與高鼠背；偏好掌心支撐的抓握玩家，前寬60mm、腰寬57mm，建議先試握",
     "連線：2.4 GHz無線；USB 2.0／3.0隨插即用，未列藍牙",
     "感測器／解析度：光學；官方台灣頁未列感測器料號，DPI 400／800／1000／1200／1600／3200，另可調100–42000",
@@ -4785,22 +4801,26 @@
     "系統／軟體：免驅動硬體調整DPI、回報率、工作高度、點擊回應與Motion Sync；Auto Game Mode透過ZOWIE Setting to Share，官方未列完整OS版本表",
     "尺寸：長 121.7 x 寬 62.8 x 高 40.2 mm（原廠本體標尺）；前高 29.1 mm",
     "重量：本體 50 g",
-    "隨附配件：8K增強型無線接收器兼充電座、USB Type-C轉接器、1.8m線及替換鼠貼；官方與PCPARTY列Type H，硬派Type E不同，依實際到貨確認"
+    "隨附配件：8K 增強型無線接收器兼充電座、USB Type-C 轉接器、1.8 m 線及替換鼠貼。原廠列 Type H，硬派列 Type E，請向賣場確認出貨版本。"
   ],
   "description": "小手抓握想讓掌心靠住鼠背，這款黑色小型對稱鼠採高背窄腰，側鍵供右手使用。約 50 公克的機身搭配分離式按鍵，無線回報率最高 8000 Hz。",
-  "descriptionSources": ["https://image.benq.com/is/image/benqco/07-za13-ew-measurement?$ResponsivePreset$&fmt=png-alpha", "https://www.pcparty.com.tw/zh-hant/products/pcparty-zowie-za13-ew?variation=6b091a0753806e000eabf945"],
+  "descriptionSources": [
+    "https://zowie.benq.com/zh-tw/mouse/za13-ew.html",
+    "https://www.inpad.com.tw/product.php?act=view&id=14729",
+    "https://24h.pchome.com.tw/prod/DCAN33-A900KS4DU"
+  ],
   "pros": [
     "50g小型高鼠背、57mm腰寬，提供掌心支撐的抓握選擇",
     "8K增強型接收器兼充電座隨附",
     "硬體免驅動調整主要設定，支援Motion Sync與效能模式"
   ],
   "cons": [
-    "台灣目前為預購，12月底為預計交期且可變更",
+    "小型高背會頂住掌心，偏好低背或手掌較大者宜先試握",
     "8K Performance on官方續航約22小時，遠短於1K關閉效能模式",
     "新EW長期第一人稱資料稀少；額定V/A與最終鼠貼型號仍需到貨核對"
   ],
   "bestFor": "可等待預購、偏好小型高鼠背與窄腰抓握的FPS右手玩家，購前先試握。",
-  "recommendation": "電競握型補充：先比較ZA13-EW與現售ZA13-DW／ZA12-DW的尺寸及價差，評估8K的CPU負載、續航與手型；預購交付前不作台灣Top Pick。",
+  "recommendation": "試握時先確認掌心支撐與側鍵位置，再和 ZA13-DW、ZA12-DW 比較尺寸與價差。使用 8K 回報率前，請考慮電腦負載和充電頻率。",
   "releaseDate": "找不到",
   "historicalLow": {
     "status": "not_found",
@@ -4849,10 +4869,9 @@
   },
   "score": 85,
   "voltage": "USB 2.0／3.0接收器與USB線供電／充電；本次台灣官方產品頁未列額定V/A，台灣EW手冊／下載／保固支援路徑404。exact QSG連到美國download頁但modelID空白、本輪未取得手冊，不借DW、NCC或BSMI推算；未列隨附市電變壓器。",
-  "warranty": "PCPARTY台灣新品預購，同商品頁所選ZA13-EW選項及規格明列1年保固；依發票與原廠條款，耗材另依規定。",
+  "warranty": "ZOWIE 台灣電競滑鼠本體自發票日起保固 1 年。線材、鼠貼等耗材不在免費保固範圍，專案商品另依活動條款。",
   "tags": [
     "電競推薦",
-    "台灣預購",
     "8K",
     "50g",
     "右手專用",

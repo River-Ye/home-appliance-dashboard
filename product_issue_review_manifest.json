@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30",
+  "checkedAt": "2026-12-31",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -104052,7 +104052,7 @@
       "category": "mouse",
       "brand": "ZOWIE",
       "model": "ZA13-EW",
-      "name": "ZA13-EW 黑色 8K 無線電競滑鼠（台灣預購）",
+      "name": "ZA13-EW 黑色 8K 無線電競滑鼠",
       "status": "completed",
       "reviewedAt": "2026-12-02",
       "reviewBatch": "mouse",
@@ -117218,6 +117218,310 @@
       "candidateReviews": [],
       "reviewerNote": "逐站檢視 ASUS XG27JCEG 的公開搜尋，未取得可歸屬於這台 5K 80Hz 機種的第一人稱問題。XG27JCG 是另一種更新率的機型，不共用其回報。搜尋不含私密或未收錄內容。",
       "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "bidet-toto-tcf23461gtw",
+      "category": "bidet",
+      "brand": "TOTO",
+      "model": "TCF23461GTW",
+      "name": "WASHLET S1 瞬熱式溫水洗淨便座（側邊操作）",
+      "reviewBatch": "bidet",
+      "decision": "no_common_issue",
+      "reviewedAt": "2026-12-31",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"TCF23461GTW\" TOTO (免治 OR 故障 OR 安裝)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22TCF23461GTW%22%20TOTO%20(%E5%85%8D%E6%B2%BB%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%AE%89%E8%A3%9D)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"TCF23461GTW\" TOTO (心得 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22TCF23461GTW%22%20TOTO%20(%E5%BF%83%E5%BE%97%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"TCF23461GTW\" TOTO 便座",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22TCF23461GTW%22%20TOTO%20%E4%BE%BF%E5%BA%A7"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"TCF23461GTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22TCF23461GTW%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"TCF23461GTW\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22TCF23461GTW%22"
+        }
+      ],
+      "candidateDisposition": "在 Mobile01、PTT、Dcard 以 TCF23461GTW 搜尋，未找到同一商品的公開使用紀錄。前兩站再只查型號，也無候選文章。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "TOTO 台灣已列 TCF23461GTW，但查得的 momo 賣場仍在開賣前。三個討論站尚無可核實的同款第一手問題，不能由此推斷耐用度，其他 S 系列也未納入。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "monitor-asus-rog-swift-pg27ucwm",
+      "category": "monitor",
+      "brand": "ASUS",
+      "model": "PG27UCWM",
+      "name": "ROG Swift OLED 26.5 吋 4K 240Hz／FHD 480Hz 雙模式電競螢幕",
+      "reviewBatch": "monitor",
+      "decision": "no_common_issue",
+      "reviewedAt": "2026-12-31",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PG27UCWM\" ASUS (故障 OR 心得 OR 烙印)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PG27UCWM%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E5%BF%83%E5%BE%97%20OR%20%E7%83%99%E5%8D%B0)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PG27UCWM\" ASUS (故障 OR 災情 OR 閃爍)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PG27UCWM%22%20ASUS%20(%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E9%96%83%E7%88%8D)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"PG27UCWM\" ASUS 螢幕 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22PG27UCWM%22%20ASUS%20%E8%9E%A2%E5%B9%95%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PG27UCWM\" 心得",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PG27UCWM%22%20%E5%BF%83%E5%BE%97"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PG27UCWM\" 斜視 殘影",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PG27UCWM%22%20%E6%96%9C%E8%A6%96%20%E6%AE%98%E5%BD%B1"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PG27UCWM\" USB-C",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PG27UCWM%22%20USB-C"
+        }
+      ],
+      "candidateDisposition": "PG27UCWM 共核對 Mobile01 兩篇、PTT 四篇。各有一篇未寫清尺寸的供電回覆、單一作者實測、一組原文及轉錄，另兩篇為購前詢問。Dcard 未見同款候選。",
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&p=3&t=7287909",
+          "title": "ROG 推出 Swift OLED PG27UCWM / PG32UCWM 電競螢幕（第 3 頁）"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7268643",
+          "title": "想了解看看~詢問OLED螢幕 - Mobile01"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1786733257.A.D18.html",
+          "title": "[心得] PG27UCWM 和 PG27UCDM 簡單比較"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/LCD/M.1767527005.A.259.html",
+          "title": "[情報] 華碩發表PG27UCWM RGB-stripe排列"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1767527195.A.F90.html",
+          "title": "Fw: [情報] 華碩發表PG27UCWM Tandem WOLED+RGB-stripe排列"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1787424322.A.191.html",
+          "title": "[請益] 4k WOLED選擇很少嗎"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&p=3&t=7287909",
+          "title": "ROG 推出 Swift OLED PG27UCWM / PG32UCWM 電競螢幕（第 3 頁）",
+          "locator": "7287909 串第 24 樓，文章 93638317",
+          "reviewedAuthors": [
+            "h348213"
+          ],
+          "exactModel": false,
+          "independentAuthors": 0,
+          "sourceExcerpt": "使用者稱關掉螢幕後連接的筆電停止透過 USB-C 充電，希望有選項可繼續供電。",
+          "specificReason": "同串討論 27 與 32 吋，該回覆未指明尺寸或型號，也只提到擔心烙印，未能歸入 PG27UCWM 的實際故障。",
+          "reviewedAt": "2026-12-31",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7268643",
+          "title": "想了解看看~詢問OLED螢幕 - Mobile01",
+          "locator": "7268643 串第 5 樓下方，6 月 25 日 21:36 回覆",
+          "reviewedAuthors": [
+            "太極封印"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "發問者追問 PG27UCWM 值不值得考慮，討論如何選擇 OLED。",
+          "specificReason": "此處明確提到型號，內容僅詢問他人看法，沒有購買後的使用或維修經過。",
+          "reviewedAt": "2026-12-31",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1786733257.A.D18.html",
+          "title": "[心得] PG27UCWM 和 PG27UCDM 簡單比較",
+          "locator": "PC_Shopping 主文，白色畫面視角與短期殘留段落",
+          "reviewedAuthors": [
+            "storym94374"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者並排使用 PG27UCWM 和 PG27UCDM，前者白底斜視會變暗偏色，左右明暗畫面切換後看見短暫分界。",
+          "specificReason": "PG27UCWM 的視角變化及短期殘影各為同一位作者的實測，未證實永久烙印，也未找到第二站同型號相同現象的足量回報。",
+          "reviewedAt": "2026-12-31",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/LCD/M.1767527005.A.259.html",
+          "title": "[情報] 華碩發表PG27UCWM RGB-stripe排列",
+          "locator": "LCD 板 1 月 4 日主文及剪輯討論",
+          "reviewedAuthors": [
+            "a849070",
+            "k6991652"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者整理新品像素排列、亮度與面板資訊，留言者談剪片調色時的觀察。",
+          "specificReason": "發表資訊及一般螢幕調色經驗沒有證實使用 PG27UCWM，未見同款第一手故障報告。",
+          "reviewedAt": "2026-12-31",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1767527195.A.F90.html",
+          "title": "Fw: [情報] 華碩發表PG27UCWM Tandem WOLED+RGB-stripe排列",
+          "locator": "PC_Shopping 第 1 段標示轉錄自 LCD #1fMb9T9P",
+          "reviewedAuthors": [
+            "a849070"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "同一作者將 LCD 板的面板發表文章轉到電腦購物板，仍以新品規格為主。",
+          "specificReason": "原發文者與 LCD 板相同且註明來源，此轉錄不計第二筆，沒有新增可確認的同款故障個案。",
+          "reviewedAt": "2026-12-31",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1787424322.A.191.html",
+          "title": "[請益] 4k WOLED選擇很少嗎",
+          "locator": "PC_Shopping 主文開頭，8 月 23 日",
+          "reviewedAuthors": [
+            "mayolane"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者找 27 吋 4K WOLED，擔心 PG27UCWM 的底座放不下，詢問其他選項。",
+          "specificReason": "桌面能否容納底座是購前空間條件，沒有實際購入本款後碰到產品異常的敘述。",
+          "reviewedAt": "2026-12-31",
+          "outcome": "excluded"
+        }
+      ],
+      "reviewerNote": "PG27UCWM 有一人實測反映暫時殘影及側看偏色，尚未達跨站六人門檻。未混入 PG27UCDM 或 PG32UCWM 回報，也未把同作者的轉錄文算成新使用者。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "mousepad-zowie-g-sr-4",
+      "category": "mousepad",
+      "brand": "ZOWIE",
+      "model": "G-SR 4",
+      "name": "G-SR 4 控制型電競滑鼠墊（黑色 L，470 × 390 mm）",
+      "reviewBatch": "mousepad",
+      "decision": "no_common_issue",
+      "reviewedAt": "2026-12-31",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"G-SR 4\" ZOWIE 滑鼠墊",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22G-SR%204%22%20ZOWIE%20%E6%BB%91%E9%BC%A0%E5%A2%8A"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"G-SR 4\" ZOWIE 滑鼠墊",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22G-SR%204%22%20ZOWIE%20%E6%BB%91%E9%BC%A0%E5%A2%8A"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"G-SR 4\" ZOWIE 滑鼠墊",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22G-SR%204%22%20ZOWIE%20%E6%BB%91%E9%BC%A0%E5%A2%8A"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com/r/Zowie \"G-SR 4\" ZOWIE",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%2Fr%2FZowie%20%22G-SR%204%22%20ZOWIE"
+        }
+      ],
+      "candidateDisposition": "台灣三站未搜到 ZOWIE G-SR 4 的確切文章。另讀 Reddit 新品貼文及可見回覆，排除舊版心得、展示試用及尚未使用的推測。",
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1ykhmju/introducing_the_new_gsr_4_mousepad_with_dynamic/",
+          "title": "Introducing the New G-SR 4 Mousepad with Dynamic Speed Glide"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1ykhmju/introducing_the_new_gsr_4_mousepad_with_dynamic/",
+          "title": "Introducing the New G-SR 4 Mousepad with Dynamic Speed Glide",
+          "locator": "r/Zowie 內 ZOWIESupport 的發表文，lottinw 及 arnzi 留言與原發文者回覆",
+          "exactModel": true,
+          "reviewedAuthors": [
+            "ZOWIESupport",
+            "lottinw",
+            "arnzi"
+          ],
+          "independentAuthors": 0,
+          "sourceExcerpt": "ZOWIESupport 說明 G-SR 4 靠彈性纖維在快甩和慢移時提供不同阻力。lottinw 回憶在展場試用開發中產品，arnzi 質疑滑感是否一致。",
+          "specificReason": "展場體驗未證實為量產版本，也沒有反映異常。對變速滑感的疑慮未敘述實際使用故障，另有未入手或談 G-SR III 的回覆，均未列為獨立負評。",
+          "outcome": "excluded",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "reviewerNote": "核讀 G-SR 4 原始討論。沒有足以歸給同一量產版本的親身異常紀錄，未達兩個原始網站合計六名獨立使用者的門檻。公開討論時間短，無法評斷長期耐用性。",
+      "attestation": "manual_original_pages_reviewed"
     }
   ]
 }

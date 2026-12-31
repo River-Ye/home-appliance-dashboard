@@ -2302,8 +2302,8 @@
       "currency": "TWD",
       "amount": 1039,
       "converted": 1039,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome 8X597AA 單件 NT$1,039。單件已達滿額門檻，所列金額已折 NT$60，活動至 2027/01/04 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "note": "PChome 8X597AA 單件 NT$1,039。單件達活動門檻，已折 NT$60，活動至 2027/01/03 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "installation": {
@@ -2327,7 +2327,10 @@
       "隨附配件：滑鼠墊；原廠datasheet另列保固卡"
     ],
     "description": "辦公室共用座位常要擦拭桌面，這張灰面黑底桌墊可依 HP 指引使用相容的消毒濕巾。70 × 30 公分的防潑水再生聚酯纖維布面可放鍵盤和滑鼠。",
-    "descriptionSources": ["https://www.hp-store.com.tw/products/hp-205-sanitizable-desk-mat-%E6%A1%8C%E5%A2%8A%E6%BB%91%E9%BC%A0%E5%A2%8A-8x597aa", "https://24h.pchome.com.tw/prod/DHAG9F-A900HACFH"],
+    "descriptionSources": [
+      "https://www.hp-store.com.tw/products/hp-205-sanitizable-desk-mat-%E6%A1%8C%E5%A2%8A%E6%BB%91%E9%BC%A0%E5%A2%8A-8x597aa",
+      "https://24h.pchome.com.tw/prod/DHAG9F-A900HACFH"
+    ],
     "pros": [
       "700mm寬可將鍵盤與滑鼠放在同一表面",
       "有相容清洁方式與擦拭測試條件",
@@ -3289,6 +3292,121 @@
           "targetHost": "mobile01.com",
           "query": "site:mobile01.com \"RZ02-05490700-R3M1\" (problem OR issue OR failure OR 問題 OR 故障)",
           "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RZ02-05490700-R3M1%22%20%28problem%20OR%20issue%20OR%20failure%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%29"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mousepad-zowie-g-sr-4",
+    "category": "mousepad",
+    "brand": "ZOWIE",
+    "model": "G-SR 4",
+    "name": "G-SR 4 控制型電競滑鼠墊（黑色 L，470 × 390 mm）",
+    "rank": 34,
+    "budget": "premium",
+    "channel": "tw",
+    "type": "cloth",
+    "variantFamily": "G-SR 4",
+    "topPick": false,
+    "price": {
+      "currency": "TWD",
+      "amount": 1150,
+      "converted": 1150,
+      "basis": "retailer_current",
+      "confidence": "2026-12-31 核對 PC PARTY 黑色 L 的單件售價及可購數量",
+      "note": "PC PARTY 黑色 L 標價 NT$1,150，查核時可訂購 5 件，未標預購。選超商取貨需要拆箱，需保留原箱者請先向店家確認配送方式。"
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "平放桌面使用，先量滑鼠可活動範圍，無固定施工需求。"
+    },
+    "image": "https://img.shoplineapp.com/media/image_clips/6b34737d6bbfbb623b8c47db/original.jpg?1798599548=&owner_id=58463ef36170691735790100",
+    "buyUrl": "https://www.pcparty.com.tw/products/zowie-g-sr-4",
+    "buyLabel": "PC PARTY（黑色 L）",
+    "specs": [
+      "類型：控制型布質電競滑鼠墊，G-SR 4 黑色 L",
+      "表面材質：彈性纖維布面",
+      "表面特性：快速甩動時較順，慢速微調時強調穩定制動，表布具防潮處理",
+      "底材／防滑：高密度平整橡膠底，軟硬適中，底部防滑",
+      "尺寸：長 470 x 寬 390 mm",
+      "厚度：3.5 mm",
+      "重量：查不到",
+      "邊緣處理：縫邊設計",
+      "清潔保養：保持布面及鼠腳乾淨，原廠未標示可否機洗，請先洽品牌確認",
+      "供電／功能：被動式布墊，不需供電，無燈光或充電功能",
+      "隨附配件：滑鼠墊，未另列配件"
+    ],
+    "description": "射擊遊戲常先大幅甩槍再微調準星，這款彈性纖維布墊隨滑動速度改變阻力。黑色 L 長 470、寬 390 毫米，窄桌先量鍵盤旁的空間。",
+    "descriptionSources": [
+      "https://zowie.benq.com/zh-tw/mouse-pad/g-sr-4.html",
+      "https://www.pcparty.com.tw/products/zowie-g-sr-4",
+      "https://www.inpad.com.tw/product.php?act=view&id=14780"
+    ],
+    "pros": [
+      "彈性布面兼顧快速移動與慢速瞄準",
+      "高密度橡膠底防滑，四周採縫邊",
+      "布面有防潮設計"
+    ],
+    "cons": [
+      "偏好固定滑動阻力的玩家宜先試用",
+      "桌面需預留 470 × 390 mm 平整區域",
+      "超商取件需拆箱，保留原箱的需求要先洽店家"
+    ],
+    "bestFor": "打射擊遊戲時常快速轉身再微調準星、想找控制型布墊的玩家。",
+    "recommendation": "先試快速甩動和低速追蹤的手感，再確認鍵盤旁能完整攤平 L 號布墊。原廠未標示機洗條件。",
+    "score": 87,
+    "voltage": "非電器，無需供電。",
+    "warranty": "台灣 PC PARTY 列購買 7 日內新品故障提供換貨服務，未明示更長的保固期間。",
+    "tags": [
+      "電競推薦",
+      "控制型",
+      "防潮布面",
+      "防滑橡膠底",
+      "縫邊"
+    ],
+    "releaseDate": "找不到",
+    "historicalLow": {
+      "status": "not_found",
+      "amount": null,
+      "currency": "TWD",
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2026-12-31",
+      "note": "PC PARTY 的 1,150 元為當下單件價，硬派同額款式標示預購，BigGo 未查得可重現的同尺寸台灣歷史低價，飛比未見完整型號的價格紀錄。未使用新客優惠或舊版價格。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2026-12-31",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"G-SR 4\" ZOWIE 滑鼠墊",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22G-SR%204%22%20ZOWIE%20%E6%BB%91%E9%BC%A0%E5%A2%8A"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"G-SR 4\" ZOWIE 滑鼠墊",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22G-SR%204%22%20ZOWIE%20%E6%BB%91%E9%BC%A0%E5%A2%8A"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"G-SR 4\" ZOWIE 滑鼠墊",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22G-SR%204%22%20ZOWIE%20%E6%BB%91%E9%BC%A0%E5%A2%8A"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com/r/Zowie \"G-SR 4\" ZOWIE",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%2Fr%2FZowie%20%22G-SR%204%22%20ZOWIE"
         }
       ]
     }

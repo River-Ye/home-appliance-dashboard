@@ -2083,7 +2083,10 @@
       "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
     "description": "房間約 7 坪、冬天用不到暖氣，這台單冷變頻冷氣有 4.3 kW 冷房能力。室內機寬 97.8 公分，智慧溫濕控制與聲控可按需求選配。",
-    "descriptionSources": ["https://www.heran.com.tw/product/hi-sl41r_ho-sl41r/", "https://www.3uo.tw/ecommerce/HO-SL41R/"],
+    "descriptionSources": [
+      "https://www.heran.com.tw/product/hi-sl41r_ho-sl41r/",
+      "https://www.3uo.tw/ecommerce/HO-SL41R/"
+    ],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 6.01、能源效率第 1 級",
@@ -2098,17 +2101,17 @@
     "recommendation": "冷專推薦：完整組價與安裝邊界清楚；實際能力仍應由合格空調技師依熱負載場勘。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 28800,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-14",
-      "note": "已查核 BigGo 與 FindPrice 的 exact indoor／outdoor model pair 價格結果；未取得可公開重現且符合新品、完整室內外機組、非會員個人化優惠的歷史最低價。現價與官方建議售價均未冒充史低。"
+      "converted": 28800,
+      "sourceUrl": "https://www.3uo.tw/ecommerce/HO-SL41R/",
+      "sourceTitle": "玉明電器｜禾聯 HI-SL41R／HO-SL41R 防沼尊榮變頻冷專一對一組合",
+      "evidenceSnippet": "2026-11-01 玉明電器同頁列室內機 HI-SL41R 和室外機 HO-SL41R，整組特價 NT$28,800，顯示有庫存並可加入購物車。11 月 3 日同組改列 NT$29,500。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2026-12-31",
+      "note": "含 5 米內銅管與控制線基本安裝，安全範圍內免費回收舊機。超長配管或特殊施工另計。"
     },
     "issueResearch": {
       "status": "no_common_issue",

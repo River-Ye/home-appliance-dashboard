@@ -525,11 +525,11 @@
     "name": "滾筒全自動洗拖烘掃地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 18899,
-      "converted": 18899,
-      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
+      "amount": 19999,
+      "converted": 19999,
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
       "basis": "retailer_current",
-      "note": "PChome Qrevo Curv 2 Flow 單件 NT$18,899。單件折扣價，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome Qrevo Curv 2 Flow 單件 NT$19,999。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JA04J/000001_1783562731.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
@@ -618,7 +618,7 @@
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JA04J",
       "value": 4.9,
       "count": 213,
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -1442,8 +1442,8 @@
     "price": {
       "currency": "EUR",
       "amount": 899,
-      "converted": 31648,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 31563,
+      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-25 Narwal 德國官網 Flow 2 黑色標準基站套裝 EUR 899。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1543,8 +1543,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18235,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 18268,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -2751,8 +2751,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18178,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 18211,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -2954,8 +2954,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13221,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-30 匯率換算",
+      "converted": 13244,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -4581,11 +4581,11 @@
     "name": "旗艦滾筒活水掃拖機器人（台灣R5765U）",
     "price": {
       "currency": "TWD",
-      "amount": 30980,
-      "converted": 30980,
+      "amount": 32980,
+      "converted": 32980,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 PChome 單件 NT$30,980。MOVA Z70 Ultra Roller Complete 黑色 R5765U，含基站，未含另購上下水模組。未扣個人券、點數或刷卡回饋。"
+      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "note": "PChome Z70 Ultra Roller Complete 單件 NT$32,980。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -4607,7 +4607,9 @@
       "配件：Complete包含邊刷、滾筒拖布、塵袋、HEPA濾網、地面清潔液及寵物除臭液；依台灣配件清單"
     ],
     "description": "從磁磚走上地毯時，遮罩會隔開濕滾筒。台灣配件組另含寵物除臭液和備用塵袋，適合客廳有大面地毯、又常要清理寵物腳印的家庭。",
-    "descriptionSources": ["https://tw.mova.tech/collections/mova-robot-vacuums/products/mova-z70-ultra-roller-complete"],
+    "descriptionSources": [
+      "https://tw.mova.tech/collections/mova-robot-vacuums/products/mova-z70-ultra-roller-complete"
+    ],
     "pros": [
       "活水滾筒搭配雙伸出貼邊",
       "大水箱及熱水洗拖布降低手動換水頻率",
@@ -4619,7 +4621,7 @@
       "9cm僅特定組合台階；台灣實際上下水施工另計"
     ],
     "bestFor": "大面積硬地板、願意保養水箱與滾筒，並已確認家具底部及基站空間的家庭。",
-    "recommendation": "旗艦補充：36,000Pa、活水滾筒與大水箱提供不同於S70薄型路線的選擇；官方把Z70定位為Z60平台升級，保留S70用途差異，不把Z70當S70直接替代。",
+    "recommendation": "重視寵物毛髮與硬地拖洗時，可比較 36,000 Pa 吸力、活水滾筒與水箱容量。這個賣場的評價樣本仍少，購前宜把滾筒耗材費、基站維修和到府服務一起算入預算。",
     "score": 89,
     "voltage": "台灣R5765U基座110V／50–60Hz；主機14.4V電池，熱水清洗最高1160W",
     "warranty": "台灣PChome exact-model列全機2年；依MOVA台灣原廠保固條款，耗材除外",
@@ -4679,7 +4681,7 @@
       "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL5W-A900KBZVM",
       "value": 5,
       "count": 1,
-      "checkedAt": "2026-12-27"
+      "checkedAt": "2026-12-31"
     }
   },
   {
