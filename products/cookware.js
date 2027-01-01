@@ -764,10 +764,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWMQA900JO5Y3/000001_1769140380.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 13276,
-      "converted": 13276,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 Yahoo購物中心同圓形鑄鐵鍋 26cm公開價NT$13,276，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T09:59:59+08:00。",
+      "amount": 17020,
+      "converted": 17020,
+      "confidence": "2027-01-01 10:00 活動結束後複查 Yahoo 自營同款單件售價",
+      "note": "Yahoo 自營賣場 7909398，26 公分、5.2 公升石墨灰單鍋。78 折活動已結束，公開單件價 NT$17,020，可宅配。未另扣折價券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -779,7 +779,9 @@
       "法國製，適用 IH 電磁爐"
     ],
     "description": "聚餐前燉一鍋紅酒牛肉，26 公分圓鍋有 5.2 公升容量，放得下肉塊和根莖蔬菜。石墨灰琺瑯鑄鐵鍋也能用在 IH 爐上。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Staub-%E5%9C%93%E5%BD%A2%E7%90%BA%E7%91%AF%E9%91%84%E9%90%B5%E9%8D%8B-26cm-5-2L-%E7%9F%B3-7909398.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Staub-%E5%9C%93%E5%BD%A2%E7%90%BA%E7%91%AF%E9%91%84%E9%90%B5%E9%8D%8B-26cm-5-2L-%E7%9F%B3-7909398.html"
+    ],
     "pros": [
       "品牌知名度與通路穩定",
       "涵蓋入門不沾到高階不鏽鋼/鑄鐵",

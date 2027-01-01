@@ -434,7 +434,7 @@
 ## 價格與匯率
 
 <!-- catalog-maintenance-summary:start -->
-- 2027-01-01 09:41（台灣時間）完成 1388 筆商品、37 類價格與來源全量查核；544 筆 PChome SKU API 已完成（350 筆 exact model、137 筆人工 SKU 綁定可寫入，3 筆型號未自動確認），更新 242 筆公開價格（137 筆下修、105 筆上修），13 筆缺貨／預購保留狀態提醒。
+- 2027-01-01 10:01（台灣時間）完成 1388 筆商品、37 類價格與來源全量查核；544 筆 PChome SKU API 已完成（350 筆 exact model、137 筆人工 SKU 綁定可寫入，3 筆型號未自動確認），更新 243 筆公開價格（137 筆下修、106 筆上修），13 筆缺貨／預購保留狀態提醒。
 - 本次增量新增 dishwasher-only-okd08-m22、monitor-benq-pv2750u、purifier-hitachi-udp-g25、refrigerator-panasonic-nr-e509xt-w1、robot-electrolux-efr82224；本次增量沒有移除停產產品。逐類人工新品覆核已完成，所有分類至少 20 筆；停產只採品牌官方明確證據，缺貨、反爬或單次連線錯誤不作為刪除依據。
 - 圖片查核覆蓋 1388 筆；1191 筆來源可由 exact model 或人工 SKU 綁定確認，197 筆來源例外與 0 筆圖片例外保留原資料。史低為 1045 筆 `found`、343 筆 `not_found`，本輪首次查得 10 筆、其他更新 14 筆；489 筆來源可重現，其餘保留原逐筆證據且未臆測失效。
 - ExchangeRate-API 最新批次為 2027-01-01 00:02 UTC，USD/TWD 33.169023；40 筆外幣商品已重算。完整摘要與例外保存在 `catalog_maintenance_latest.json`。

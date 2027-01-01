@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "dataDate": "2027-01-01",
-  "checkedAt": "2027-01-01T01:41:04.006Z",
+  "checkedAt": "2027-01-01T02:01:08.725Z",
   "baselineRef": "b3f4f75cfdb19634d54d470b6ef127c54164d0c0",
   "policy": {
     "exactModelOrReviewedSourceBindingOnly": true,
@@ -35,9 +35,9 @@
       "robot-electrolux-efr82224"
     ],
     "catalogEntriesReplaced": [],
-    "priceChanges": 242,
+    "priceChanges": 243,
     "priceDrops": 137,
-    "priceRises": 105,
+    "priceRises": 106,
     "linkChanges": 55,
     "imageChanges": 38,
     "historicalLowChanges": 24,
@@ -26495,6 +26495,13 @@
           "title": "DE BUYER 輕礦藍鐵深炒煎鍋 24cm #5214.24／28cm #5214.28 | 易生活ELiving直營店 | 樂天市場Rakuten",
           "observation": "台灣樂天易生活的商品標題明列 28 公分對應 5214.28，24 公分另為 5214.24。兩尺寸共用頁面，未採用區間價或起價。",
           "checkedAt": "2027-01-01T01:34:09Z"
+        },
+        {
+          "sourceUrl": "https://tw.buy.yahoo.com/gdsale/Staub-%E5%9C%93%E5%BD%A2%E7%90%BA%E7%91%AF%E9%91%84%E9%90%B5%E9%8D%8B-26cm-5-2L-%E7%9F%B3-7909398.html",
+          "title": "Staub 圓形鑄鐵鍋 26cm 5.2L 石墨灰 法國製 湯鍋 燉鍋 (電磁爐 IH爐可用) | 鑄鐵鍋 | Yahoo購物中心",
+          "checkedAt": "2027-01-01T02:00:24.812Z",
+          "httpStatus": 200,
+          "observation": "Staub 圓形鑄鐵鍋 26cm，主商品 SKU 21814110。1 月 1 日 10 時前後複核，09:59:59 優惠結束。購買區、單件價格及 JSON-LD 均顯示 NT$17,020，可宅配且無預購。"
         }
       ]
     },
@@ -53708,6 +53715,14 @@
         "currency": "TWD",
         "basis": "retailer_current",
         "source": "https://24h.pchome.com.tw/prod/DEAWTG-A900FCFJC"
+      },
+      {
+        "id": "cookware-staub-26cm",
+        "before": 13276,
+        "after": 17020,
+        "currency": "TWD",
+        "basis": "retailer_current",
+        "source": "https://tw.buy.yahoo.com/gdsale/Staub-%E5%9C%93%E5%BD%A2%E7%90%BA%E7%91%AF%E9%91%84%E9%90%B5%E9%8D%8B-26cm-5-2L-%E7%9F%B3-7909398.html"
       },
       {
         "id": "cookware-tefal-4",
