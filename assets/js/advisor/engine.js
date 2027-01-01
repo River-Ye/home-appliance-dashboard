@@ -53,8 +53,14 @@
       ? "auto" : /手動|手作|蒸氣奶泡管/.test(milkSpec) ? "manual" : undefined;
     const areaText = specs.find(s => s.includes("坪")) || "";
     const area = areaText.match(/([\d.]+)\s*[-~～–至]\s*([\d.]+)\s*坪/) || areaText.match(/([\d.]+)\s*坪/);
-    const uncertain = /不(?:支援|含|適用|提供|能把)|非內建|藍牙或\s*Wi[- ]?Fi|未(?:標示|確認|提供|列)|查不到|無(?:法|內建|ThinQ|Wi[- ]?Fi)|沒有|依商品頁|另購|選配|另確認|無此功能|：無$/i;
-    const terms = specs.flatMap(s => s.split(/[；。，、]/)).filter(s => !uncertain.test(s));
+    const uncertain = /未(?:標示|確認|提供|見|明?列|在.{0,12}明列)|資訊不一致|查不到|依商品頁|另購|選配|另確認|藍牙或\s*Wi[- ]?Fi/i;
+    const absent = /不(?:支援|含|適用|提供|能把|具備)|非內建|沒有|無(?:法|內建|ThinQ|Wi[- ]?Fi|此功能|獨立|腿托|\s*\d+(?:\.\d+)?\s*GHz)|：無$/i;
+    // A dosing field can qualify its label after a comma. Read it before splitting.
+    const terms = specs.flatMap(line => {
+      if (/^自動投入[：:]/.test(line) && (uncertain.test(line) || absent.test(line) || /列無|[：:]\s*無/.test(line))) return [];
+      const value = line.replace(/^蒸氣[／/]除菌[：:]/, "");
+      return value.split(/[；。，、]/).filter(term => !uncertain.test(term) && !absent.test(term));
+    });
     const features = traits.filter(([, pattern]) => terms.some(s => pattern.test(s))).map(([tag]) => tag);
     if (product.installation?.status === "included_basic") features.push("基本安裝");
     if (milk === "auto") features.push("自動奶泡");
@@ -74,7 +80,7 @@
       milk,
       roomMax: product.roomSizeUpperPing ?? number(area?.[2] ?? area?.[1]),
       roomMin: area?.[2] ? Number(area[1]) : undefined,
-      searchable: [brand, model, name, ...terms].map(keyword).join(" "),
+      searchable: [brand, model, (name || "").replace(/不含安裝/g, ""), ...terms].map(keyword).join(" "),
     };
   }
 

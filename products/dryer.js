@@ -15,10 +15,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/AC7DC27581-SP-22704432.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 9351,
-      "converted": 9351,
-      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
-      "note": "PChome NH-80RZ-W 單件 NT$9,351。已按單件 9 折計算，活動至 2027/02/28 23:59:59（台灣時間）。未扣個人券、點數或信用卡回饋。",
+      "amount": 9143,
+      "converted": 9143,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome NH-80RZ-W 品號公開折扣價 NT$9,143。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -33,7 +33,10 @@
       "疊放前須確認相容機種、專用疊架及承重，施工費另詢"
     ],
     "description": "連日下雨、浴巾晾不乾，這台 8 公斤排風式乾衣機有強、弱和冷風三段溫控，另有鬆柔行程。採 PTC 陶瓷電熱器，使用前需安排排風路徑。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/drying-machine/drying-machine/nh-80rz.html", "https://24h.pchome.com.tw/prod/DPAI1H-A900I7ZB7"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/washing-machine/drying-machine/drying-machine/nh-80rz.html",
+      "https://24h.pchome.com.tw/prod/DPAI1H-A900I7ZB7"
+    ],
     "pros": [
       "可與既有洗衣機分開運轉",
       "支援自動烘乾與鬆柔行程"
@@ -125,9 +128,9 @@
       "currency": "TWD",
       "amount": 7731,
       "converted": 7731,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$7,731，主購買按鈕可用。公開活動截至 2026-12-31T23:59:59+08:00。"
+      "note": "Yahoo 購物中心 NH-70G-L 單件 NT$7,731。單件 9折，活動至 2027/03/31 23:59:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -141,7 +144,9 @@
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
     "description": "洗衣機旁還有地面空間，可把這台 7 公斤落地型烘衣機並排放置。機身寬 60 公分，配不鏽鋼內槽，能依衣物洗標選擇強、弱兩段溫度。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-7%E5%85%AC%E6%96%A4-%E8%90%BD%E5%9C%B0%E5%9E%8B%E4%B9%BE%E8%A1%A3%E6%A9%9F-NH-70G-9194341.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-7%E5%85%AC%E6%96%A4-%E8%90%BD%E5%9C%B0%E5%9E%8B%E4%B9%BE%E8%A1%A3%E6%A9%9F-NH-70G-9194341.html"
+    ],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -234,11 +239,11 @@
     "image": "https://img.yec.tw/cl/api/res/1.2/iFm9i1b_52efUsXGHSir.Q--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/dcbb/item/p0214264894319-item-d588xf4x1000x1000-m.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 21800,
-      "converted": 21800,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同8TWGD5010PW公開價NT$21,800，未另扣個人券、點數與信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 20710,
+      "converted": 20710,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 8TWGD5010PW 單件 NT$20,710。單件 95折，活動至 2027/01/04 07:00:59（台灣時間）。天然瓦斯版，排風及瓦斯管線須另確認。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 自營（天然瓦斯）",
@@ -252,7 +257,10 @@
       "此連結為天然瓦斯版，桶裝瓦斯需另選對應賣場。"
     ],
     "description": "家裡已接天然瓦斯，平常常要趕著烘乾換洗制服，這台 12 公斤乾衣機有快速烘衣功能。機身寬 73.7 公分，安裝前要確認排風位置。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0214264894319", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12210752"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0214264894319",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12210752"
+    ],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -343,11 +351,11 @@
     "image": "https://img.yec.tw/cl/api/res/1.2/dTQkRZMaDozHzQpNUgXVHg--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/e17f/item/p0214264894336-item-8fcdxf4x1000x1000-m.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 20599,
-      "converted": 20599,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營 8TWGD5050PW 單件 NT$20,599。天然瓦斯版含基本安裝，管線、搬運及疊架費用另詢。未扣個人券、點數及信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 22500,
+      "converted": 22500,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 8TWGD5050PW 單件 NT$22,500。天然瓦斯版，基本安裝外的管線、搬運及疊架費用另詢。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（天然瓦斯）",
@@ -361,7 +369,10 @@
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
     "description": "想把洗衣和烘衣分開進行，這台美國製天然瓦斯滾筒乾衣機一次可烘 12 公斤，也有速乾行程。若擺在後陽台，先量好機身和管線要用的深度。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0214264894336", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11069807"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0214264894336",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11069807"
+    ],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -885,43 +896,42 @@
     "brand": "SANLUX",
     "model": "SD-88U",
     "name": "SANLUX SD-88U",
-    "image": "https://img.yec.tw/zp/MerchandiseImages/ddde675d26-Gd-7010187.jpg",
+    "image": "https://www.3uo.tw/wp-content/uploads/SD-88U-600x600.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 7990,
-      "converted": 7990,
-      "confidence": "2026-12-20 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-20 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "amount": 9300,
+      "converted": 9300,
+      "confidence": "2027-01-01 核對玉明電器同款商品及購買選項",
+      "note": "玉明電器 SD-88U 單件 NT$9,300。下單前須先向客服確認貨源與價格。跨區配送、無電梯樓層搬運、拆門等費用另計。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1J-A900AI7JB",
+    "buyLabel": "玉明電器",
+    "buyUrl": "https://www.3uo.tw/ecommerce/SD-88U/",
     "specs": [
       "烘衣機：【SANLUX 台灣三洋】7.5KG 電子式乾衣機 SD-88U",
       "容量：7.5kg",
       "尺寸：寬 66 x 深 59 x 高 74 cm",
-      "乾衣方式：依商品頁標示",
-      "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
-      "排除洗脫烘、福利品、展示機、底座與配件頁"
+      "乾衣方式：電熱式，五種自動行程、三段溫度自動調節",
+      "不鏽鋼內桶，左開門",
+      "疊放前須確認專用疊架與承重"
     ],
-    "description": "洗好的襯衫還要拿來燙，可以選這台 7.5 公斤電子式乾衣機的熨衣行程。配有不鏽鋼內桶和三段自動溫控，也能單獨選冷風。",
-    "descriptionSources": ["https://www.3uo.tw/ecommerce/SD-88U/", "https://sanlux.com.tw/storage/app/uploads/public/622/a9c/114/622a9c11466bf943184393.pdf", "https://24h.pchome.com.tw/prod/DPAI1J-A900AI7JB"],
+    "description": "要把衣服分批烘乾，這台 7.5 公斤電熱乾衣機有五種自動行程與三段溫度調節。門向左開，擺放時要留出取放衣物的空間。",
+    "descriptionSources": [
+      "https://www.3uo.tw/ecommerce/SD-88U/"
+    ],
     "pros": [
-      "獨立烘乾效率通常優於洗脫烘二合一",
-      "熱泵、瓦斯與電熱不同需求可比較",
-      "安裝條件與售後風險納入排序"
+      "五種自動行程可依衣物選擇",
+      "提供三段自動溫度調節"
     ],
     "cons": [
-      "需確認排風、排水、瓦斯或專用迴路",
-      "疊放時需另查同品牌疊架與重量限制",
-      "高階熱泵機價格明顯較高"
+      "安裝前須確認排風動線、用電迴路與插座",
+      "左開門與疊放高度都要預留使用空間"
     ],
     "bestFor": "希望縮短曬衣等待時間，或沒有陽台、常洗寢具與大量衣物的家庭。",
-    "recommendation": "烘衣機第 9 推薦：SANLUX SD-88U 以容量、乾衣方式、價格與售後服務綜合評估，適合依空間與管線條件比較。",
-    "voltage": "電壓依機型不同，瓦斯/電熱/熱泵需分開確認；需注意排風、排水、疊放與專用迴路",
-    "warranty": "依可信通路與品牌/供應商頁面標示；安裝、瓦斯管線、疊放架與搬運費依通路方案",
+    "recommendation": "有獨立烘衣空間、每次衣量在 7.5 公斤以內可考慮。先向通路確認搬運、安裝與排風條件。",
+    "voltage": "110V／60Hz 電熱式，安裝前須依原廠說明確認迴路、插座及排風。",
+    "warranty": "玉明電器列全機保固 1 年。跨區、無電梯樓層及拆門搬運費另詢。",
     "score": 88,
     "budget": "value",
     "tags": [
@@ -1423,9 +1433,9 @@
       "currency": "TWD",
       "amount": 8440,
       "converted": 8440,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$8,440，主購買按鈕可用。公開活動截至 2026-12-31T23:59:59+08:00。"
+      "note": "Yahoo 購物中心 NH-L70G-L 單件 NT$8,440。單件 88折，活動至 2027/03/31 23:59:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -1439,7 +1449,10 @@
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
     "description": "陽台地板已經擺滿，想把烘衣機放在架子上，可看這台 7 公斤架上型電熱乾衣機。機身高 68 公分，有強弱兩段溫控，需搭配尺寸和承重相符的架子。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPAI1H-A900ALN6H", "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-7%E5%85%AC%E6%96%A4-%E6%9E%B6%E4%B8%8A%E5%9E%8B%E4%B9%BE%E8%A1%A3%E6%A9%9F-NH-L70G-L-%E5%85%89%E6%9B%9C%E7%81%B0-9325579.html"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DPAI1H-A900ALN6H",
+      "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-7%E5%85%AC%E6%96%A4-%E6%9E%B6%E4%B8%8A%E5%9E%8B%E4%B9%BE%E8%A1%A3%E6%A9%9F-NH-L70G-L-%E5%85%89%E6%9B%9C%E7%81%B0-9325579.html"
+    ],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -1964,11 +1977,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/04F73DE2ED-SP-21351939.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 36900,
-      "converted": 36900,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同DV10DB7440GB/DV10DB7440GW公開價NT$36,900，未另扣個人券、點數與信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 35055,
+      "converted": 35055,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 DV10DB7440GB/DV10DB7440GW 單件 NT$35,055。單件 95折，活動至 2027/01/04 07:00:59（台灣時間）。黑色 GB、白色 GW 均可選。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -1982,7 +1995,10 @@
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
     "description": "洗衣區想統一黑色或白色家電，這款 10 公斤智慧熱泵乾衣機有兩種顏色可選。機身寬和深各 60 公分，適合想把洗衣、烘衣分開進行的小家庭。",
-    "descriptionSources": ["https://www.myfone.com.tw/mfo/buy/prod/P0000203710306", "https://tw.buy.yahoo.com/gdsale/SAMSUNG-%E4%B8%89%E6%98%9F-10KG-%E6%99%BA%E6%85%A7%E7%86%B1%E6%B3%B5%E4%B9%BE%E8%A1%A3%E6%A9%9F-DV10DB7440GB-DV10DB7440GW-11854932.html"],
+    "descriptionSources": [
+      "https://www.myfone.com.tw/mfo/buy/prod/P0000203710306",
+      "https://tw.buy.yahoo.com/gdsale/SAMSUNG-%E4%B8%89%E6%98%9F-10KG-%E6%99%BA%E6%85%A7%E7%86%B1%E6%B3%B5%E4%B9%BE%E8%A1%A3%E6%A9%9F-DV10DB7440GB-DV10DB7440GW-11854932.html"
+    ],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -2057,6 +2073,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝。無電梯樓層費、疊放架、排水配管及施工費另詢。"
     }
   },
   {
@@ -2069,11 +2089,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/254DF81A1E-SP-20893325.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 49900,
-      "converted": 49900,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同WQB245A0TC公開價NT$49,900，未另扣個人券、點數與信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 45908,
+      "converted": 45908,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 WQB245A0TC 單件 NT$45,908。單件 92折，活動至 2027/01/04 07:30:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -2087,7 +2107,10 @@
       "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機、底座與配件頁"
     ],
     "description": "上班襯衫烘完還要整理，這台 9 公斤熱泵乾衣機有除皺清新功能，會偵測衣物濕度。機身寬 59.8 公分，規劃洗衣間時需確認 220V 電源。",
-    "descriptionSources": ["https://www.fuchia.tw/fuchia/uploads/WQB245A0TC.pdf", "https://tw.buy.yahoo.com/gdsale/BOSCH%E5%8D%9A%E4%B8%96-9%E5%85%AC%E6%96%A4%E9%99%A4%E7%9A%BA%E6%B8%85%E6%96%B0%E7%86%B1%E6%B3%B5%E5%BC%8F%E4%B9%BE%E8%A1%A3%E6%A9%9F-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-220V%E6%8B%89%E9%9B%BB-WQB245A0TC-11757116.html"],
+    "descriptionSources": [
+      "https://www.fuchia.tw/fuchia/uploads/WQB245A0TC.pdf",
+      "https://tw.buy.yahoo.com/gdsale/BOSCH%E5%8D%9A%E4%B8%96-9%E5%85%AC%E6%96%A4%E9%99%A4%E7%9A%BA%E6%B8%85%E6%96%B0%E7%86%B1%E6%B3%B5%E5%BC%8F%E4%B9%BE%E8%A1%A3%E6%A9%9F-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-220V%E6%8B%89%E9%9B%BB-WQB245A0TC-11757116.html"
+    ],
     "pros": [
       "獨立烘乾效率通常優於洗脫烘二合一",
       "熱泵、瓦斯與電熱不同需求可比較",
@@ -2100,7 +2123,7 @@
     ],
     "bestFor": "希望縮短曬衣等待時間，或沒有陽台、常洗寢具與大量衣物的家庭。",
     "recommendation": "烘衣機第 20 推薦：Bosch WQB245A0TC 以容量、乾衣方式、價格與售後服務綜合評估，適合依空間與管線條件比較。",
-    "voltage": "電壓依機型不同，瓦斯/電熱/熱泵需分開確認；需注意排風、排水、疊放與專用迴路",
+    "voltage": "220V／60Hz，賣場列 900W。須確認專用迴路、排水與疊放空間。",
     "warranty": "依可信通路與品牌/供應商頁面標示；安裝、瓦斯管線、疊放架與搬運費依通路方案",
     "score": 77,
     "budget": "premium",
@@ -2162,6 +2185,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝與 220V 明線拉電，免費限由電源延伸 10 公尺內。超距、鑽牆、暗管和疊放架須另詢。"
     }
   },
   {
@@ -2177,13 +2204,14 @@
       "currency": "TWD",
       "amount": 27999,
       "converted": 27999,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 Costco好市多同DVG16CG8600WTW公開單品價NT$27,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
-      "basis": "retailer_current"
+      "confidence": "2027-01-01 供貨與價格資訊相互矛盾，保留先前參考價",
+      "note": "好市多品號 144425 的頁面價格與商品資料不一致，且開啟後轉至錯誤頁。保留先前參考價，購買前請向賣場確認庫存與報價。",
+      "basis": "retailer_current",
+      "retained": true
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h6d/h02/208447528140830.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Samsung-16-kg-Smart-Dial-Gas-Dryer-DVG16CG8600WTW/p/144425",
-    "buyLabel": "Costco 好市多",
+    "buyLabel": "Costco 好市多（供貨及售價待確認）",
     "specs": [
       "16 公斤乾衣容量",
       "瓦斯型",
@@ -2192,7 +2220,10 @@
       "Costco 評價 4.4 / 14 則"
     ],
     "description": "大家庭想用瓦斯烘衣，也常需要蒸氣整理衣物，這台滾筒乾衣機能烘 16 公斤。深度 79.4 公分，陽台除了放機器還得留出排風管和開門空間。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPAI1N-A900HJC0S", "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Samsung-16-kg-Smart-Dial-Gas-Dryer-DVG16CG8600WTW/p/144425"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DPAI1N-A900HJC0S",
+      "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Samsung-16-kg-Smart-Dial-Gas-Dryer-DVG16CG8600WTW/p/144425"
+    ],
     "pros": [
       "16 公斤大容量",
       "瓦斯型乾衣速度通常較快"
@@ -2202,7 +2233,7 @@
       "安裝與疊放條件需先確認"
     ],
     "bestFor": "有瓦斯與排風條件、衣物量大的家庭。",
-    "recommendation": "好市多補充推薦：DVG16CG8600WTW 是 Costco 可買的大容量瓦斯乾衣候選，評價 4.4 分。",
+    "recommendation": "16 公斤瓦斯乾衣機適合大批衣物，先請專業人員確認瓦斯種類、排風管路、安裝與疊放空間。賣場報價有落差，請先詢問實際庫存及安裝費。",
     "score": 84,
     "voltage": "台灣通路；瓦斯型需確認瓦斯、排風、插座與安裝空間",
     "warranty": "依 Costco 好市多商品頁、品牌保固與退貨政策",
@@ -2495,11 +2526,11 @@
     "name": "20kg AI Heat Pump 免曬衣乾衣機",
     "price": {
       "currency": "TWD",
-      "amount": 42655,
-      "converted": 42655,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 41900,
+      "converted": 41900,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同WR-20DW公開價NT$42,655，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome WR-20DW 品號公開報價 NT$41,900。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAI1LA900HQ772/000001_1762826049.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1L-A900HQ772",
@@ -2517,7 +2548,10 @@
       "110V 插電；無瓦斯、排風與明火需求，可使用水箱免固定排水"
     ],
     "description": "想把全家衣物集中烘乾，這台 20 公斤熱泵乾衣機有五段乾燥程度可選，還能自動清潔冷凝器。機門打開後總深度約 134 公分，狹長陽台要先量好。",
-    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/dryers/wr-20dw/", "https://24h.pchome.com.tw/prod/DPAI1L-A900HQ772"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/washer-dryers/dryers/wr-20dw/",
+      "https://24h.pchome.com.tw/prod/DPAI1L-A900HQ772"
+    ],
     "pros": [
       "20kg 容量適合大家庭、寢具與大量衣物",
       "Heat Pump 低溫乾衣、AI Dry 與自動洗淨冷凝器功能完整",
@@ -2928,11 +2962,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 27900,
-      "converted": 27900,
+      "amount": 24900,
+      "converted": 24900,
       "basis": "retailer_current",
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同KD-FKH10DT公開價NT$27,900，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome KD-FKH10DT 品號公開報價 NT$24,900。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -2955,7 +2989,10 @@
       "門向／堆疊：門向可改，由原廠服務站評估報價；堆疊須使用相容層架，非任意洗衣機皆可疊放"
     ],
     "description": "烘衣機旁沒有排水孔，可用這台 10 公斤熱泵乾衣機的獨立水箱收水。它能感測衣物濕度，有三段乾衣程度可選，也有防皺和兒童安全鎖。",
-    "descriptionSources": ["https://www.tw.sharp/products/kd-fkh10dt", "https://24h.pchome.com.tw/prod/DPAI3F-A900J14XI"],
+    "descriptionSources": [
+      "https://www.tw.sharp/products/kd-fkh10dt",
+      "https://24h.pchome.com.tw/prod/DPAI3F-A900J14XI"
+    ],
     "pros": [
       "官方明示110V／60Hz、700W及機身尺寸/淨重，供電與空間可先核對",
       "10kg熱泵除濕與獨立水箱，適合不便拉排風管的家庭比較",
@@ -3037,11 +3074,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 31612,
-      "converted": 31612,
+      "amount": 32900,
+      "converted": 32900,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 PChome 同WR-10XW公開價NT$31,612，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome WR-10XW 品號公開報價 NT$32,900。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3061,7 +3098,10 @@
       "電源：110V／60Hz，免接瓦斯與排風管"
     ],
     "description": "不想每次自己抓烘衣時間，這台 10 公斤熱泵乾衣機會感測衣物重量和濕度。能透過 ThinQ 和相容洗衣機配對，另有冷凝器自動清潔功能。",
-    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/dryers/wr-10xw/", "https://24h.pchome.com.tw/prod/DPAI1L-A900KI8KB"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/washer-dryers/dryers/wr-10xw/",
+      "https://24h.pchome.com.tw/prod/DPAI1L-A900KI8KB"
+    ],
     "pros": [
       "熱泵除濕乾衣，無須引出排風管",
       "具冷凝器自動清潔與棉絮濾網",

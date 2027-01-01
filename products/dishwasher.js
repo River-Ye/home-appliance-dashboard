@@ -15,11 +15,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR1PA900I386D/000001_1738721735.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 21500,
-      "converted": 21500,
+      "amount": 22000,
+      "converted": 22000,
       "basis": "retailer_current",
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
-      "note": "老王電器 NP-K1YWHR2TW 單台 NT$21,500，含標準安裝與舊機回收，預計約 3 至 7 天到貨。特殊水龍頭及額外配管另詢。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "老王電器桌上型洗碗機單台 NT$22,000，含標準安裝及舊機回收，約 3 至 7 天。特殊水龍頭及額外配管另詢。"
     },
     "channel": "tw",
     "buyLabel": "老王電器（含標準安裝）",
@@ -255,16 +255,16 @@
     "specs": [
       "洗碗機：日本東芝TOSHIBA 4人份智慧WiFi洗烘存洗碗機 DWS-34BTW",
       "尺寸：寬 42 x 深 44 x 高 47 cm",
-      "容量/安裝型式依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品與配件"
+      "四人份，Wi-Fi 智慧控制",
+      "洗滌、烘乾與存放"
     ],
     "description": "吃完早餐趕著出門，可以用手機 App 預約清洗、查看進度。這台四人份桌上型洗碗機也能獨立烘乾，手洗過的餐具同樣用得上。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBR24-1900I024G"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMBR24-1900I024G"
+    ],
     "pros": [
-      "從入門免安裝到高階嵌入式都有覆蓋",
-      "品牌售後與零件取得性納入考量",
-      "同型號以可信通路低價查核"
+      "四人份容量",
+      "支援 Wi-Fi 及洗烘存功能"
     ],
     "cons": [
       "需確認進排水、櫃體尺寸與門片開啟空間",
@@ -272,7 +272,7 @@
       "容量標示需對照實際餐具習慣"
     ],
     "bestFor": "想依家庭人數、廚房形式與安裝條件挑選洗碗機的人。",
-    "recommendation": "洗碗機第 3 推薦：Toshiba DWS-34BTW 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
+    "recommendation": "小家庭可先比對四人份碗盤的裝載方式，確認檯面深度和用水條件，再查同款交期。",
     "voltage": "多數為 110V 或依機型不同；需確認插座、專用迴路、進排水與櫃體尺寸",
     "warranty": "依 PChome 24h 與品牌/供應商頁面標示；安裝費依通路方案",
     "score": 92,
@@ -361,16 +361,16 @@
     "specs": [
       "洗碗機：TOSHIBA東芝 DW-05T1-TW 6人份免安裝全自動洗碗機",
       "尺寸：寬 55 x 深 34.5 x 高 50 cm",
-      "容量/安裝型式依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除福利品與配件"
+      "六人份，免安裝",
+      "全自動洗碗"
     ],
     "description": "租屋處不方便改水龍頭，可用隨附的摺疊水箱供水，再將排水管引至水槽。六人份雙層碗籃方便分放碗盤，開門後總深約 71 公分。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBR0P-A900HORFG"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMBR0P-A900HORFG"
+    ],
     "pros": [
-      "從入門免安裝到高階嵌入式都有覆蓋",
-      "品牌售後與零件取得性納入考量",
-      "同型號以可信通路低價查核"
+      "六人份容量",
+      "免安裝設計，適合不方便施工的廚房"
     ],
     "cons": [
       "需確認進排水、櫃體尺寸與門片開啟空間",
@@ -378,7 +378,7 @@
       "容量標示需對照實際餐具習慣"
     ],
     "bestFor": "想依家庭人數、廚房形式與安裝條件挑選洗碗機的人。",
-    "recommendation": "洗碗機第 4 推薦：Toshiba DW-05T1-TW 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
+    "recommendation": "檯面寬度足以容納 55 公分機身，再評估加水及排水動線。選購前確認六人份版本能否供貨。",
     "voltage": "多數為 110V 或依機型不同；需確認插座、專用迴路、進排水與櫃體尺寸",
     "warranty": "依 PChome 24h 與品牌/供應商頁面標示；安裝費依通路方案",
     "score": 91,
@@ -454,11 +454,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR0NA900IH50L/000001_1782870878.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 26900,
-      "converted": 26900,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 25900,
+      "converted": 25900,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同SMS2ITI06X公開價NT$26,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome SMS2ITI06X 品號公開折扣價 NT$25,900。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -880,11 +880,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR25A900IUNDB/000001_1747970581.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 20992,
-      "converted": 20992,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 24320,
+      "converted": 24320,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同H500公開價NT$20,992，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome H500 品號公開報價 NT$24,320。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -898,7 +898,10 @@
       "排除福利品與配件"
     ],
     "description": "親友聚餐常用上大盤和湯碗，十六人份的 H500 可獨立放置，也可配合櫥櫃安裝。此款採 230V 電源，安裝費需另外估算。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBR25-A900IUNDB", "https://pxbox.es.pxmart.com.tw/product/547495"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMBR25-A900IUNDB",
+      "https://pxbox.es.pxmart.com.tw/product/547495"
+    ],
     "pros": [
       "從入門免安裝到高階嵌入式都有覆蓋",
       "品牌售後與零件取得性納入考量",
@@ -1638,11 +1641,11 @@
     "name": "桌上型洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 9754,
-      "converted": 9754,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 11000,
+      "converted": 11000,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同KDW-156W公開價NT$9,754，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome KDW-156W 品號公開報價 NT$11,000。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBR0PA900JBV02/000001_1762938951.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBR0P-A900JBV02",
@@ -1655,7 +1658,10 @@
       "免大型裝修"
     ],
     "description": "小廚房想把洗碗和烘碗集中在同一處，這款六人份桌上機寬 44.5 公分，支援自動開關門。放在吊櫃下方時要確認門片能自由活動。",
-    "descriptionSources": ["https://kedw.kenk.com.tw/product", "https://24h.pchome.com.tw/prod/DMBR0P-A900JBV02"],
+    "descriptionSources": [
+      "https://kedw.kenk.com.tw/product",
+      "https://24h.pchome.com.tw/prod/DMBR0P-A900JBV02"
+    ],
     "pros": [
       "價格比歐系嵌入式低",
       "適合租屋或小家庭"
@@ -1665,7 +1671,7 @@
       "品牌知名度較低"
     ],
     "bestFor": "租屋、小家庭或想比較桌上型與嵌入式洗碗機的人。",
-    "recommendation": "補充推薦：桌上型洗碗機 的優勢在價格比歐系嵌入式低，但仍建議把容量有限納入取捨。",
+    "recommendation": "適合水槽旁有足夠檯面的小家庭。六人份容量要先比對常用碗盤尺寸，擺放時請確認進排水方式、110V 插座位置和自動開門所需空間。",
     "score": 86,
     "voltage": "110V 台灣通路",
     "warranty": "依台灣通路/品牌保固",
@@ -3586,7 +3592,10 @@
       "安裝：台灣產品頁要求嵌櫃預留61cm寬；含上蓋高85–86.5cm，不含上蓋高82–83.5cm，須依官方安裝指南場勘"
     ],
     "description": "宴客後有高腳杯和多種深淺餐盤，可用杯架固定杯腳、調整碗籃分層清洗。這台十五人份洗碗機用衛星噴水臂沖洗，洗後自動開門風乾。",
-    "descriptionSources": ["https://www.electrolux.com.tw/appliances/dishwashers/eff7591sxa/", "https://24h.pchome.com.tw/prod/DMBH1Q-A900I20R4"],
+    "descriptionSources": [
+      "https://www.electrolux.com.tw/appliances/dishwashers/eff7591sxa/",
+      "https://24h.pchome.com.tw/prod/DMBH1Q-A900I20R4"
+    ],
     "pros": [
       "具台灣110V供電、官方尺寸與淨重證據",
       "中式碗籃及餐具抽屜有利放置家用深碗與筷匙",
@@ -3610,17 +3619,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 46388,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-23",
-      "note": "已人工查PChome exact新品公開價、台灣官方現售頁及FindPrice／飛比完整型號價格搜尋。比價頁只有現價索引且擷取日期有差異，未取得可確認的同型號可信新品歷史最低價時間點；不以今日現價推定史低。遠東百貨2026母親節DM明列過往55800元活動，但本次現價已更低，該DM不能證明歷史最低價。"
+      "converted": 46388,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBH1Q-A900I20R4",
+      "sourceTitle": "PChome｜Electrolux 極淨呵護 700 EFF7591SXA 獨立式洗碗機",
+      "evidenceSnippet": "2026-12-15 兩次核對 DMBH1Q-A900I20R4，EFF7591SXA 含基本安裝和免費場勘，單台 NT$49,888 折 3,500 元，通路折後價 NT$46,388，庫存 10 台。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2027-01-01",
+      "note": "12 月 4 日 NT$46,376 的配送欄標示預購，未納入。12 月 15 日可下單且無預購標示，未扣贈品、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3775,11 +3784,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 25600,
-      "converted": 25600,
+      "amount": 22529,
+      "converted": 22529,
       "basis": "retailer_current",
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 PChome 同HDWE16-46SC6SA公開價NT$25,600，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome HDWE16-46SC6SA 品號公開報價 NT$22,529。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -3802,7 +3811,10 @@
       "安裝：完整機身高85cm；可移除上蓋作櫥下安裝，櫃位依原廠圖場勘，側面至少1mm、後方至少10mm，電源插頭須可及；不含基本安裝"
     ],
     "description": "外食日和開伙日的餐具髒污程度不同，H600 能感應髒污調整清洗。十六人份機身可獨立擺放或拆上蓋嵌櫃，需確認 230V 電源並另約安裝。",
-    "descriptionSources": ["https://www.haierpro.com.tw/wp-content/uploads/HDWE16-46SC6SA-%E6%B2%99%E7%89%B9%E6%B4%97%E7%A2%97%E6%A9%9F-%E8%AA%AA%E6%98%8E%E6%9B%B8_compressed.pdf", "https://24h.pchome.com.tw/prod/DMBR25-A900IUN3O"],
+    "descriptionSources": [
+      "https://www.haierpro.com.tw/wp-content/uploads/HDWE16-46SC6SA-%E6%B2%99%E7%89%B9%E6%B4%97%E7%A2%97%E6%A9%9F-%E8%AA%AA%E6%98%8E%E6%9B%B8_compressed.pdf",
+      "https://24h.pchome.com.tw/prod/DMBR25-A900IUN3O"
+    ],
     "pros": [
       "16人份與可調式碗籃適合家庭鍋碗集中清洗",
       "官方同型號說明書可核對60Hz、機身尺寸與50kg淨重",
@@ -4263,6 +4275,135 @@
     "蒸汽預洗",
     "110V",
     "Home Connect"
+  ]
+},
+{
+  "id": "dishwasher-only-okd08-m22",
+  "category": "dishwasher",
+  "brand": "only",
+  "model": "OKD08-M22",
+  "name": "8–9 人份雙層桌上型智慧洗碗機（美型白，不含安裝）",
+  "rank": 41,
+  "topPick": false,
+  "budget": "mid",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 17990,
+    "converted": 17990,
+    "confidence": "2027-01-01 核對 momo 品號 14074744 白色單機、單件售價與供貨",
+    "basis": "retailer_current",
+    "note": "白色單機，不含安裝。廠商接單後另約送貨時間，未扣個人折價券或回饋。"
+  },
+  "image": "https://i2.momoshop.com.tw/1792573825/goodsimg/0014/074/744/14074744_R_m.webp",
+  "buyUrl": "https://www.momoshop.com.tw/product/14074744",
+  "buyLabel": "momo 購物網（不含安裝）",
+  "installation": {
+    "status": "excluded",
+    "note": "須請專業人員安裝，確認接地與漏電保護。可向原廠另購 NT$2,000 安裝服務，花東僅宅配。開孔、延長管路、改櫃及跨區搬運費需先詢價。"
+  },
+  "specs": [
+    "容量：通路標示 8–9 人份，原廠說明書歸為 8 人系列機型 D。",
+    "形式：白色雙層桌上型，可獨立擺放或嵌入櫥櫃。",
+    "行程：強力、標準、經濟、玻璃、90 分鐘、快速及自清洗。經濟洗用水 9 L，標示 195 分鐘，另計進排水及加熱時間。",
+    "乾燥：洗後需開門拉出碗籃，以餘熱蒸發水氣，無獨立烘乾功能。",
+    "配件：上下碗籃、筷叉籃、進水管與加鹽漏斗，水龍頭另備。",
+    "尺寸：寬 55 x 深 50 x 高 59.5 cm",
+    "重量：25.5 kg",
+    "安裝：嵌櫃淨高至少 61 cm，背後建議留 5 cm 以上，門全開深約 96.4 cm。",
+    "進排水：接冷水，進水水壓 0.04–1 MPa，排水出口距機底不高於 75 cm，管口勿浸水。",
+    "電力：110V／60Hz、580W，須用接地專用插座。"
+  ],
+  "description": "晚餐後把杯碗和大盤分兩層洗，下層支架能調角度。這台白色桌上型洗碗機也能嵌櫃，洗完要開門靠餘熱乾燥，櫃前要留開門空間。",
+  "descriptionSources": [
+    "https://www.relonintl.com.tw/products/okd08-m22",
+    "https://www.relonintl.com.tw/pages/kitchen-appliances-manual",
+    "https://www.momoshop.com.tw/product/14074744"
+  ],
+  "pros": [
+    "下層四排支架能調整角度，可依餐具形狀安排空間。",
+    "有玻璃洗、快速洗及預約功能，能按餐具與作息選行程。"
+  ],
+  "cons": [
+    "快速洗後餘熱較少，餐具可能還有水珠。",
+    "機身高 59.5 cm，嵌入要預留更多空間，另需安排進排水及安裝費。"
+  ],
+  "bestFor": "有水槽旁檯面或足夠櫃高，想分層清洗盤碗，洗後能自行開門晾乾的家庭。",
+  "recommendation": "常得分批洗餐具，可拿這款雙層機與同系列 OKD06-M22 比較。先量櫃高、門前走道和水槽距離，確認接地、冷水與排水位置，再把施工費加進預算。若習慣洗完直接收乾餐具，應另比較有主動烘乾的款式。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2027-01-01",
+    "note": "BigGo 與飛比未能核實同款白色單機的歷日低價。9,999 元賣場另含洗滌組與洗碗粉，排除套組、福利品及含安裝方案。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2027-01-01",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"OKD08-M22\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22OKD08-M22%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"OKD08-M22\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22OKD08-M22%22"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"OKD08-M22\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22OKD08-M22%22"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"OKD08-M22\" only (災情 OR 送修 OR 心得)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22OKD08-M22%22%20only%20(%E7%81%BD%E6%83%85%20OR%20%E9%80%81%E4%BF%AE%20OR%20%E5%BF%83%E5%BE%97)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"OKD08-M22\" only (洗碗機 OR 故障 OR 缺點)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22OKD08-M22%22%20only%20(%E6%B4%97%E7%A2%97%E6%A9%9F%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%BC%BA%E9%BB%9E)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"OKD08-M22\" (洗碗 OR 維修)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22OKD08-M22%22%20(%E6%B4%97%E7%A2%97%20OR%20%E7%B6%AD%E4%BF%AE)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"OKD08-M22\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22OKD08-M22%22"
+      }
+    ]
+  },
+  "score": 84,
+  "voltage": "台灣版 110V／60Hz，580W，使用接地專用插座。",
+  "warranty": "台灣美第家用全機保固 1 年，憑保證書或購買憑證辦理。碗籃、水管等附件不在保固範圍。",
+  "tags": [
+    "桌上型",
+    "可嵌入",
+    "雙層碗籃",
+    "餘熱乾燥",
+    "110V",
+    "8–9 人份"
   ]
 }
 ]);

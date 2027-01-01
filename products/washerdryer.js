@@ -15,11 +15,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/3a594d8137-Gd-10216764.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 18612,
-      "converted": 18612,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同WD-S90VDW公開價NT$18,612，未另扣個人券、點數與信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 17682,
+      "converted": 17682,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 WD-S90VDW 單件 NT$17,682。單件 95折，活動至 2027/01/04 07:00:59（台灣時間）。冰瓷白，賣場明列不含安裝。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（自營）",
@@ -28,18 +28,21 @@
       "洗烘衣機：LG WD-S90VDW 冰瓷白，9 公斤蒸洗脫烘",
       "洗/乾容量：9kg / 6kg",
       "尺寸：寬 60 x 深 61.5 x 高 85 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：有標示",
-      "自動投入：依商品頁標示",
-      "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "廠商聯絡約配，基本安裝範圍與加價項目請先確認。"
+      "烘乾方式：未明列熱泵或冷凝方式",
+      "蒸氣/除菌：具蒸氣洗程",
+      "自動投入：無 ezDispense 自動洗劑投入",
+      "洗滿 9 公斤須分批烘，需預留散熱、排水及開門空間",
+      "廠商約配，報價不含安裝。"
     ],
     "description": "兩人住、陽台放不下第二台烘衣機，這台冰瓷白滾筒能洗 9 公斤、烘 6 公斤。有蒸氣洗和 Wi-Fi 連線，想一次洗到乾就按烘衣容量放衣服。",
-    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s90vdw/", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11979824"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s90vdw/",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11979824"
+    ],
     "pros": [
-      "一機完成洗脫烘，對小空間更友善",
-      "免另找烘衣機與疊架空間",
-      "高階機型有熱泵、自動投入或蒸氣功能"
+      "9 公斤洗衣與 6 公斤烘乾共用一個機位",
+      "有蒸氣洗及 Wi-Fi 連線",
+      "機身寬 60 公分，方便核對安裝空間"
     ],
     "cons": [
       "乾衣容量通常低於洗衣容量",
@@ -47,9 +50,9 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "綜合推薦：LG WD-S90VDW 在洗/乾容量、價格、台灣售後與多功能便利性之間最均衡。",
-    "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
+    "recommendation": "兩人份日常衣物常在 6 公斤內，又想省下乾衣機的位置，可選這台蒸氣滾筒。洗衣上限 9 公斤，烘衣只有 6 公斤，洗滿分批烘會拉長全程時間。購前也要估算過保後的維修費。",
+    "voltage": "110V，須確認插座、進排水、散熱及開門空間。",
+    "warranty": "Yahoo 賣場列全機 1 年、馬達 10 年，範圍依原廠保固條款。",
     "score": 96,
     "budget": "value",
     "tags": [
@@ -110,6 +113,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "廠商聯絡約配，賣場明列不含安裝。安裝、進排水及搬運費用須另詢。"
     }
   },
   {
@@ -135,14 +142,16 @@
       "洗烘衣機：Whirlpool 惠而浦 10.5(KG) 變頻洗脫烘滾筒式洗衣機 WWEB10701BS",
       "洗/乾容量：10.5kg / 7kg",
       "尺寸：寬 60 x 深 63.5 x 高 85 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：依商品頁標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：1 小時快速洗脫烘適用 1 公斤衣物，通路未明列熱泵或冷凝方式",
+      "蒸氣/除菌：所查規格未明列蒸氣功能",
+      "自動投入：所查規格未明列洗劑自動投入",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "排除福利品、展示機、底座與配件頁"
     ],
     "description": "這台變頻滾筒洗脫烘寬 60 公分、高 85 公分，適合想把洗衣機放進檯面下方的小家庭。一次可洗 10.5 公斤，若要接著烘乾則以 7 公斤為限。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPAI1P-A900E4O8Q"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DPAI1P-A900E4O8Q"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -154,7 +163,7 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 2 推薦：Whirlpool WWEB10701BS 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "常洗少量急穿衣物，可留意這款的 1 小時洗脫烘，該行程限 1 公斤。一般可洗 10.5 公斤、烘 7 公斤，滿桶分批烘的全程時間更長。預算也要計入烘乾系統的維修費。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 95,
@@ -248,14 +257,18 @@
       "洗烘衣機：HITACHI日立10.5公斤變頻蒸氣洗脫烘滾筒洗衣機BDD1054HVO",
       "洗/乾容量：10.5kg / 7kg",
       "尺寸：寬 60 x 深 63.5 x 高 85 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：有標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：有 1 小時快速洗脫烘，原廠規格未明列熱泵或冷凝方式",
+      "蒸氣/除菌：蒸氣洗滌、高溫抗菌洗程與熱水槽洗淨",
+      "自動投入：原廠規格未明列洗劑自動投入",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
+      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁",
+      "潔淨白、左開門。安裝前確認門片迴轉及管線空間。"
     ],
     "description": "平時想用蒸氣洗浴巾，雨天再接著烘乾，這台潔淨白變頻滾筒可洗 10.5 公斤、烘 7 公斤。機身深 63.5 公分，門前還得留取衣空間。",
-    "descriptionSources": ["https://www.rakuten.com.tw/shop/dianqilife/product/mrlezf2uf/", "https://tw.buy.yahoo.com/gdsale/HITACHI%E6%97%A5%E7%AB%8B10-5%E5%85%AC%E6%96%A4%E8%AE%8A%E9%A0%BB%E8%92%B8%E6%B0%A3%E6%B4%97%E8%84%AB%E7%83%98%E6%BB%BE%E7%AD%92%E6%B4%97%E8%A1%A3%E6%A9%9FBDD1054HVO-12123864.html"],
+    "descriptionSources": [
+      "https://www.rakuten.com.tw/shop/dianqilife/product/mrlezf2uf/",
+      "https://tw.buy.yahoo.com/gdsale/HITACHI%E6%97%A5%E7%AB%8B10-5%E5%85%AC%E6%96%A4%E8%AE%8A%E9%A0%BB%E8%92%B8%E6%B0%A3%E6%B4%97%E8%84%AB%E7%83%98%E6%BB%BE%E7%AD%92%E6%B4%97%E8%A1%A3%E6%A9%9FBDD1054HVO-12123864.html"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -267,7 +280,7 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 3 推薦：HITACHI BDD1054HVO 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "偏好左開門、想用蒸氣洗程，可先量好機門迴轉空間。這台能洗 10.5 公斤、烘 7 公斤，洗滿須分批烘，全程會更久，不能照 1 小時快洗烘估算。也要先問清楚到府維修費。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 94,
@@ -342,11 +355,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/16E678AC30-SP-17622644.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 12490,
-      "converted": 12490,
-      "confidence": "2026-12-26 核對原商品主區公開價與供貨條件",
+      "amount": 11900,
+      "converted": 11900,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-26 PChome 同WEHC10BBS公開價NT$12,490，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome WEHC10BBS 品號公開折扣價 NT$11,900。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -355,14 +368,17 @@
       "洗烘衣機：Whirlpool惠而浦 10公斤洗脫烘滾筒洗衣機 WEHC10BBS",
       "洗/乾容量：10kg / 6kg",
       "尺寸：寬 60 x 深 63.5 x 高 85 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：依商品頁標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：烘衣上限 6 公斤，所查通路未明列熱泵或冷凝方式",
+      "蒸氣/除菌：有溫水洗，所查規格未明列蒸氣功能",
+      "自動投入：所查規格未明列洗劑自動投入",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "比價以同型號洗脫烘主機為準，排除福利品、展示機、底座及配件。"
     ],
     "description": "小家庭想找能溫水洗、偶爾又要烘衣的滾筒，這款可洗 10 公斤、烘 6 公斤。洗滿一桶時，可先把要晾的衣服拿出來，再烘剩下的毛巾。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Whirlpool惠而浦-10公斤洗脫烘滾筒洗衣機-WEHC10BBS-11192285.html", "https://24h.pchome.com.tw/prod/DPAI1P-A900BAABZ"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Whirlpool惠而浦-10公斤洗脫烘滾筒洗衣機-WEHC10BBS-11192285.html",
+      "https://24h.pchome.com.tw/prod/DPAI1P-A900BAABZ"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -374,7 +390,7 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 4 推薦：Whirlpool WEHC10BBS 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "平常用溫水洗、雨天只想烘毛巾，6 公斤烘衣量較容易安排。洗滿 10 公斤若全要烘，就得分批處理，全程會花更久。比較單洗機與這款時，別漏算烘乾功能的維修成本。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 93,
@@ -468,14 +484,17 @@
       "洗烘衣機：SAMSUNG三星 12公斤蒸洗脫烘滾筒灰色洗衣機(WD12T504DBN)",
       "洗/乾容量：12kg / 8kg",
       "尺寸：寬 60 x 深 65 x 高 85 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：有標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：可定時烘乾，原廠規格未明列熱泵或冷凝方式",
+      "蒸氣/除菌：支援蒸氣殺菌",
+      "自動投入：原廠規格列無智慧洗劑添加功能",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
     ],
     "description": "想用同一台機器蒸洗和烘乾，這款灰色 AI 衣管家滾筒能洗 12 公斤、烘 8 公斤。泡泡洗淨搭配智慧控制，適合平時衣物多、雨天只烘部分衣物的家庭。",
-    "descriptionSources": ["https://www.samsung.com/tw/washers-and-dryers/washer-dryer-combo/wd5100t-front-loading-ai-control-air-wash-drum-clean-12kg-plus-8kg-gray-wd12t504dbn-tw/", "https://tw.buy.yahoo.com/gdsale/SAMSUNG%E4%B8%89%E6%98%9F-12%E5%85%AC%E6%96%A4%E8%92%B8%E6%B4%97%E8%84%AB%E7%83%98%E6%BB%BE%E7%AD%92%E7%81%B0%E8%89%B2%E6%B4%97%E8%A1%A3%E6%A9%9F-WD12T504DBN-12045641.html"],
+    "descriptionSources": [
+      "https://www.samsung.com/tw/washers-and-dryers/washer-dryer-combo/wd5100t-front-loading-ai-control-air-wash-drum-clean-12kg-plus-8kg-gray-wd12t504dbn-tw/",
+      "https://tw.buy.yahoo.com/gdsale/SAMSUNG%E4%B8%89%E6%98%9F-12%E5%85%AC%E6%96%A4%E8%92%B8%E6%B4%97%E8%84%AB%E7%83%98%E6%BB%BE%E7%AD%92%E7%81%B0%E8%89%B2%E6%B4%97%E8%A1%A3%E6%A9%9F-WD12T504DBN-12045641.html"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -487,7 +506,7 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 5 推薦：Samsung WD12T504DBN/TW 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "常把可蒸洗的衣服集中處理，可考慮這款灰色滾筒。單洗可放 12 公斤，連續洗烘要控制在 8 公斤內。若洗滿再分批烘，全程耗時會增加，長期也要預留整機維修費。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 92,
@@ -676,11 +695,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/88F364AB6B-SP-11096810.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 27112,
-      "converted": 27112,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 29888,
+      "converted": 29888,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同WD-S13VDW公開價NT$27,112，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome WD-S13VDW 品號公開報價 NT$29,888。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -689,14 +708,17 @@
       "洗烘衣機：LG樂金13公斤蒸氣洗脫烘AI自動洗劑洗衣機WD-S13VDW",
       "洗/乾容量：13kg / 8kg",
       "尺寸：寬 60 x 深 61.5 x 高 85 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：有標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：原廠規格未明列熱泵或冷凝方式",
+      "蒸氣/除菌：支援蒸氣洗",
+      "自動投入：支援 ezDispense 自動洗劑投入",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "比價以同型號洗脫烘主機為準，排除福利品、展示機、底座與配件。"
     ],
     "description": "懶得每次量洗衣精，這台冰瓷白蒸氣滾筒可自動投入洗劑，還能連 Wi-Fi。洗衣容量 13 公斤，想洗完直接烘乾時，一次放 8 公斤以內。",
-    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s13vdw/", "https://24h.pchome.com.tw/prod/DPAI1L-A900EP6CY"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s13vdw/",
+      "https://24h.pchome.com.tw/prod/DPAI1L-A900EP6CY"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -708,7 +730,7 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 7 推薦：LG WD-S13VDW 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "每天開洗又不想反覆量洗劑，可用這台的自動投入功能。13 公斤洗衣量搭配 8 公斤烘衣量，洗滿須另晾或分批烘，全程較久。購前宜比較自動投放和乾衣系統的保固與維修費。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 90,
@@ -802,14 +824,16 @@
       "洗烘衣機：Whirlpool惠而浦 17/10kg 洗脫烘滾筒洗衣機 8TWFC6820LW",
       "洗/乾容量：17kg / 10kg",
       "尺寸：寬 68.6 x 深 80.2 x 高 98.2 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：有標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：無排氣式，可單獨烘衣。手冊建議烘衣時衣物不超過半筒，乾衣時間較長。",
+      "蒸氣/除菌：蒸氣深層洗淨",
+      "自動投入：Load & Go 洗劑智慧投放，使用 HE 高效能洗劑",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "PChome 列典雅白、左開，含拆箱定位，接管與配件另確認"
     ],
     "description": "大家庭想要蒸氣洗，又不想另外找位置放乾衣機，這台滾筒洗脫烘能洗 17 公斤、烘 10 公斤。機身深 80.2 公分，換機時先留意走道是否夠寬。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPAI1P-A900F1KY7"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DPAI1P-A900F1KY7"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -821,8 +845,8 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 8 推薦：Whirlpool 8TWFC6820LW 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
-    "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
+    "recommendation": "大家庭若多半晾衣，17 公斤洗衣容量能減少分批清洗的次數。乾衣上限 10 公斤，整桶都要烘會拉長全程時間。機身深 80.2 公分，除管線外也要留檢修空間，並估算到府維修費。",
+    "voltage": "台灣版手冊列 120V／60Hz，洗衣 1,000W、乾衣 1,200W。請依機身銘牌確認供電、插座和安裝條件。",
     "warranty": "PChome 列原廠保固，期限與範圍依惠而浦台灣保證書。",
     "score": 89,
     "budget": "mid",
@@ -919,14 +943,17 @@
       "洗烘衣機：HITACHI日立10公斤日本原裝AI智慧直立式洗脫烘洗衣機BWDV100EJ",
       "洗/乾容量：10kg / 5.5kg",
       "尺寸：寬 61 x 深 63.5 x 高 106 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：依商品頁標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：低溫烘乾或標準烘衣，單獨烘衣也要給水，請定期清理烘乾濾網。",
+      "蒸氣/除菌：有溫水噴霧，未確認蒸氣洗功能",
+      "自動投入：按洗劑量顯示添加洗劑，未確認自動計量投放",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
     ],
     "description": "習慣從上面丟衣服，也想要烘衣功能，這台日本製 AI 直立洗脫烘可洗 10 公斤、烘 5.5 公斤。適合洗衣機前方走道窄、上方能掀蓋的陽台。",
-    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/manual/BWDV100EJ_manual.pdf", "https://tw.buy.yahoo.com/gdsale/HITACHI%E6%97%A5%E7%AB%8B10%E5%85%AC%E6%96%A4%E6%97%A5%E6%9C%AC%E5%8E%9F%E8%A3%9DAI%E6%99%BA%E6%85%A7%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%84%AB%E7%83%98%E6%B4%97%E8%A1%A3%E6%A9%9FBWDV100EJ-11998155.html"],
+    "descriptionSources": [
+      "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/manual/BWDV100EJ_manual.pdf",
+      "https://tw.buy.yahoo.com/gdsale/HITACHI%E6%97%A5%E7%AB%8B10%E5%85%AC%E6%96%A4%E6%97%A5%E6%9C%AC%E5%8E%9F%E8%A3%9DAI%E6%99%BA%E6%85%A7%E7%9B%B4%E7%AB%8B%E5%BC%8F%E6%B4%97%E8%84%AB%E7%83%98%E6%B4%97%E8%A1%A3%E6%A9%9FBWDV100EJ-11998155.html"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -938,8 +965,8 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 9 推薦：HITACHI BWDV100EJ 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
-    "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
+    "recommendation": "前方走道窄、上方能掀蓋，可選這台直立式洗脫烘。單洗可放 10 公斤，乾衣上限 5.5 公斤，洗滿分兩批烘的全程時間較長。常用烘衣功能前，先比較過保後的維修費。",
+    "voltage": "原廠手冊列 110V／60Hz，最大洗衣 10 公斤、烘衣 5.5 公斤。請預留上蓋開啟空間並確認進排水。",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 88,
     "budget": "mid",
@@ -1032,14 +1059,17 @@
       "洗烘衣機：LG樂金 18公斤 蒸洗脫烘 AI DD蒸氣滾筒洗衣機 夜墨灰 WD-S18NDB",
       "洗/乾容量：18kg / 10kg",
       "尺寸：寬 65 x 深 78 x 高 95 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：有標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：原廠規格未明列熱泵或冷凝方式",
+      "蒸氣/除菌：支援蒸氣洗",
+      "自動投入：支援 ezDispense 自動洗劑投入",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "PChome 台灣同型新品；排除福利品、展示機、底座與配件頁"
     ],
     "description": "想把大批衣服和寢具集中洗，這台夜墨灰 AI DD 滾筒可洗 18 公斤，還有蒸氣洗程。烘衣容量為 10 公斤，滿桶洗完要分批烘。",
-    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s18ndb/", "https://24h.pchome.com.tw/prod/DPAI1L-A900HWROD"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/washer-dryers/front-loading-washing-machines/wd-s18ndb/",
+      "https://24h.pchome.com.tw/prod/DPAI1L-A900HWROD"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -1051,7 +1081,7 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 10 推薦：LG WD-S18NDB 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "適合平日要自動加洗劑、週末集中洗大批衣物的家庭。一次可洗 18 公斤，烘乾上限 10 公斤，洗滿要分批烘，全程更久。趕時間可先挑出適合晾乾的衣物。選購時也要評估自動投入與烘乾系統的維修成本。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 87,
@@ -1146,14 +1176,16 @@
       "洗烘衣機：SAMSUNG三星 WD12DB9B84GNTW 蒸洗脫烘 12+7KG Bespoke AI智慧滾筒洗衣機",
       "洗/乾容量：12kg / 7kg",
       "尺寸：寬 60 x 深 55 x 高 85 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：依商品頁標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：可定時烘乾，原廠規格未明列熱泵或冷凝方式",
+      "蒸氣/除菌：蒸氣除菌",
+      "自動投入：依衣量自動添加洗衣精與柔軟精",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "排除福利品、展示機、底座與配件頁"
     ],
     "description": "這台松石白 Bespoke AI 滾筒可洗 12 公斤、烘 7 公斤，能偵測衣物量、柔軟度和髒污程度來調整洗程，適合每天衣量差很多的家庭。",
-    "descriptionSources": ["https://www.samsung.com/tw/washers-and-dryers/washer-dryer-combo/wd9400d-combo-space-max-ai-wash-ai-home-12kg-plus-7kg-white-wd12db9b84gntw/"],
+    "descriptionSources": [
+      "https://www.samsung.com/tw/washers-and-dryers/washer-dryer-combo/wd9400d-combo-space-max-ai-wash-ai-home-12kg-plus-7kg-white-wd12db9b84gntw/"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -1165,7 +1197,7 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 11 推薦：Samsung WD12DB9B84GNTW 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "每日衣量差異大，可選松石白款的智慧洗衣和洗劑添加功能。洗衣上限 12 公斤，乾衣只有 7 公斤，超過就要分批烘，全程更久。先確認控制面板及自動投放組件的維修費用。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 86,
@@ -1253,14 +1285,17 @@
       "洗烘衣機：SAMSUNG三星 WD12DB9B84GDTW 蒸洗脫烘 12+7KG Bespoke AI智慧滾筒洗衣機",
       "洗/乾容量：12kg / 7kg",
       "尺寸：寬 60 x 深 55 x 高 85 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：依商品頁標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：可定時烘乾，原廠規格未明列熱泵或冷凝方式",
+      "蒸氣/除菌：蒸氣除菌",
+      "自動投入：依衣量自動添加洗衣精與柔軟精",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "Yahoo 自營同型號新品，配送、安裝與回收依賣場方案"
     ],
     "description": "走道較窄，想找機身淺一點的洗脫烘，可看這台淨深 55 公分的深林灰蒸氣滾筒。洗衣 12 公斤、烘衣 7 公斤，機門和管線空間要另外算。",
-    "descriptionSources": ["https://www.samsung.com/tw/washers-and-dryers/washer-dryer-combo/wd9400d-combo-space-max-ai-wash-ai-home-12kg-plus-7kg-silver-wd12db9b84gdtw/", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11572054"],
+    "descriptionSources": [
+      "https://www.samsung.com/tw/washers-and-dryers/washer-dryer-combo/wd9400d-combo-space-max-ai-wash-ai-home-12kg-plus-7kg-silver-wd12db9b84gdtw/",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11572054"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -1272,7 +1307,7 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 12 推薦：Samsung WD12DB9B84GDTW 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "深林灰款機身深 55 公分，陽台較窄時仍要另留門片和管線空間。可洗 12 公斤、烘 7 公斤，若常一次洗滿，分批烘會增加全程耗時。也要確認整機保固期滿後的維修成本。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
     "warranty": "Yahoo 自營此賣場列 1 年保固，範圍依原廠條款，請保留購買證明。",
     "score": 85,
@@ -1347,11 +1382,11 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1HA900AMJJK/000001_1761009175.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 22410,
-      "converted": 22410,
-      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
+      "amount": 21912,
+      "converted": 21912,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "PChome NA-V120HDH-G 晶漾銀 單件 NT$22,410。已按單件 9 折計算，活動至 2027/02/28 23:59:59（台灣時間）。未扣個人券、點數或信用卡回饋。"
+      "note": "PChome NA-V120HDH 品號公開折扣價 NT$21,912。晶漾銀 NA-V120HDH-G。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -1367,7 +1402,10 @@
       "PChome 可信通路公開單件優惠價；排除福利品、展示機、底座與配件頁"
     ],
     "description": "毛巾、襯衫想分開洗，這台滾筒洗脫烘有五段溫水洗和泡洗淨，還能調整乾衣程度。一次可洗 12 公斤、烘 8 公斤，機身寬和深各 59.5 公分。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Panasonic國際牌-12KG-變頻洗脫烘滾筒洗衣機-NA-V120HDH-G-9125106.html", "https://24h.pchome.com.tw/prod/DPAI1H-A900AMJJK"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Panasonic國際牌-12KG-變頻洗脫烘滾筒洗衣機-NA-V120HDH-G-9125106.html",
+      "https://24h.pchome.com.tw/prod/DPAI1H-A900AMJJK"
+    ],
     "pros": [
       "一機完成洗脫烘，省下另放乾衣機的空間",
       "可選五段溫水洗"
@@ -1476,14 +1514,17 @@
       "洗烘衣機：Whirlpool 惠而浦 15(KG) 變頻洗脫烘滾筒式洗衣機 8TWFC6810LW",
       "洗/乾容量：15kg / 10kg",
       "尺寸：寬 68.6 x 深 80.2 x 高 98.2 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：有標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：無排氣式，可單獨烘衣。手冊建議烘衣時衣物不超過半筒，乾衣時間較長。",
+      "蒸氣/除菌：蒸氣深層洗淨",
+      "自動投入：Load & Go 洗劑智慧投放，使用 HE 高效能洗劑",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "PChome 可信通路低價；排除福利品、展示機、底座與配件頁"
     ],
     "description": "這台 15 公斤變頻滾筒能接著烘乾最多 10 公斤衣物，適合平常衣服自己晾、遇上梅雨季想把毛巾和制服一次洗到乾的家庭。機身寬 68.6 公分。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Whirlpool-惠而浦-15-KG-變頻洗脫烘滾筒式洗衣機-8TWFC6810LW-11724574.html", "https://24h.pchome.com.tw/prod/DPAI1P-A900F1KXB"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Whirlpool-惠而浦-15-KG-變頻洗脫烘滾筒式洗衣機-8TWFC6810LW-11724574.html",
+      "https://24h.pchome.com.tw/prod/DPAI1P-A900F1KXB"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -1495,8 +1536,8 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 15 推薦：Whirlpool 8TWFC6810LW 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
-    "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
+    "recommendation": "家中已有晾衣空間，想在梅雨季加烘制服和毛巾，可比較這台左開滾筒。洗衣 15 公斤、烘衣 10 公斤，滿桶分批洗烘全程較久。購前還要考量洗劑投放裝置的維修費。",
+    "voltage": "台灣版手冊列 120V／60Hz，洗衣 1,000W、乾衣 1,200W。請依機身銘牌確認供電、插座和安裝條件。",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 82,
     "budget": "mid",
@@ -1573,18 +1614,18 @@
     "brand": "Toshiba",
     "model": "TWD-BJ130M4G",
     "name": "Toshiba TWD-BJ130M4G",
-    "image": "https://img.yec.tw/zp/MerchandiseImages/BBB6EC9A68-SP-20100014.jpg",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/0D1B549961-SP-23899273.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 18846,
-      "converted": 18846,
-      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "amount": 19437,
+      "converted": 19437,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心白色 TWD-BJ130M4G，單件 93折 NT$18,846。本商品刊登至 2026/12/31 23:59:59，早於活動截止時間 2027/03/31 23:59:59（台灣時間）。未扣點數或個人回饋。由廠商聯絡約定送貨時間。"
+      "note": "Yahoo 白色 TWD-BJ130M4G 單台 NT$19,437，原價 NT$20,900，單件 93 折至 2027/03/31 23:59:59（台灣時間）。廠商聯絡約配，未扣點數或個人回饋。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/TOSHIBA%E6%9D%B1%E8%8A%9D-TWD-BJ130M4G-12%E5%85%AC%E6%96%A4-%E8%AE%8A%E9%A0%BB%E6%BA%AB%E6%B0%B4%E6%B4%97%E8%84%AB%E7%83%98%E6%BB%BE%E7%AD%92%E6%B4%97%E8%A1%A3%E6%A9%9F-%E7%99%BD%E8%89%B2-11624484.html",
+    "buyLabel": "Yahoo 購物中心（自營）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12361215",
     "specs": [
       "洗烘衣機：TOSHIBA東芝 TWD-BJ130M4G 12公斤 變頻溫水洗脫烘滾筒洗衣機 白色",
       "洗/乾容量：12kg / 8kg",
@@ -1595,10 +1636,10 @@
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
     ],
-    "description": "這台白色變頻滾筒可洗 12 公斤、烘 8 公斤，配有溫水洗和 S 型洗衣槳。機身寬 59.5 公分，適合洗衣區只留一個機位又想兼顧烘衣的家庭。",
+    "description": "洗衣區只有一個機位，這台寬 59.5 公分的白色滾筒可用溫水洗衣。洗衣上限 12 公斤，烘乾上限 8 公斤，滿桶衣物要分批烘。",
     "descriptionSources": [
-      "https://www.toshiba-lifestyle.com/tw/laundries/washer-dryer/twd-bj130m4g",
-      "https://tw.buy.yahoo.com/gdsale/TOSHIBA%E6%9D%B1%E8%8A%9D-TWD-BJ130M4G-12%E5%85%AC%E6%96%A4-%E8%AE%8A%E9%A0%BB%E6%BA%AB%E6%B0%B4%E6%B4%97%E8%84%AB%E7%83%98%E6%BB%BE%E7%AD%92%E6%B4%97%E8%A1%A3%E6%A9%9F-%E7%99%BD%E8%89%B2-11624484.html"
+      "https://www.toshiba-lifestyle.com/tw/washing-machine/laundry/front-loading/toshiba-12kg-the-great-waves-inverter-front-load-washing-machine-twd-bj130m4g",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12361215"
     ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
@@ -1613,7 +1654,7 @@
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
     "recommendation": "需要溫水洗又只有一個機位時，可考慮這台滾筒。洗衣 12 公斤、烘乾 8 公斤，滿桶要分批烘，全程洗烘較耗時。保固期滿後，烘乾系統的維修費用也要列入預算。",
     "voltage": "台灣 AC 110V／60Hz。須預留進排水、通風及開門空間。",
-    "warranty": "Yahoo 賣場列全機保固 1 年、馬達 10 年。保固範圍依原廠規定。",
+    "warranty": "Yahoo 列原廠保固 1 年，東芝台灣另列變頻馬達本體保固 10 年，範圍依原廠條款。",
     "score": 81,
     "budget": "value",
     "tags": [
@@ -1677,7 +1718,7 @@
     },
     "installation": {
       "status": "included_basic",
-      "note": "Yahoo 賣場含基本安裝。樓層搬運、延長水管、拆裝櫃體和舊機回收須先確認範圍及費用。"
+      "note": "賣場送基本安裝，特殊搬運、加長管線、舊機回收與拆裝櫃體費用須另確認。"
     }
   },
   {
@@ -1690,11 +1731,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/41046DB844-SP-12334280.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 37260,
-      "converted": 37260,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 Yahoo購物中心同NA-V150MDH公開價NT$37,260，未另扣個人券、點數與信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 35025,
+      "converted": 35025,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 NA-V150MDH 單件 NT$35,025。單件 94折，活動至 2027/01/04 07:00:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -1703,14 +1744,16 @@
       "洗烘衣機：Panasonic 國際牌 15/10kg滾筒式溫水洗脫烘ECONAVI變頻洗衣機 NA-V150MDH -含基本安裝+舊機回收",
       "洗/乾容量：15kg / 10kg",
       "尺寸：寬 64 x 深 77.3 x 高 103.5 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：依商品頁標示",
-      "自動投入：有標示",
-      "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
+      "烘乾方式：通路列溫風循環，原廠頁未明列熱泵或冷凝方式。",
+      "蒸氣/除菌：主商品列溫水洗，未明列蒸氣洗程",
+      "自動投入：洗劑自動投入",
+      "乾衣上限 10 公斤，預留散熱、排水及開門空間",
+      "含基本安裝與舊機回收，搬運加價須先確認。"
     ],
     "description": "平日常用溫水洗衣服、雨天才需要烘乾，這款 ECONAVI 變頻滾筒可洗 15 公斤、烘 10 公斤。機身高 103.5 公分，上方有層板要先比對高度。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-15-10kg%E6%BB%BE%E7%AD%92%E5%BC%8F%E6%BA%AB%E6%B0%B4%E6%B4%97%E8%84%AB%E7%83%98%E8%AE%8A%E9%A0%BB%E6%B4%97%E8%A1%A3%E6%A9%9F-NA-V150MDH%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-10266758.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-15-10kg%E6%BB%BE%E7%AD%92%E5%BC%8F%E6%BA%AB%E6%B0%B4%E6%B4%97%E8%84%AB%E7%83%98%E8%AE%8A%E9%A0%BB%E6%B4%97%E8%A1%A3%E6%A9%9F-NA-V150MDH%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-10266758.html"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -1722,7 +1765,7 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 17 推薦：Panasonic NA-V150MDH 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "想省下每次量洗衣精的步驟，可用這款的洗劑自動投入。洗衣 15 公斤，乾衣上限 10 公斤，若洗滿又全要烘，分批處理會拉長全程時間。先問清楚自動投入和乾衣功能的過保維修費。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 80,
@@ -1785,6 +1828,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝及舊機回收。額外搬運和管線費用另計，現場空間不符可能收空趟費。"
     }
   },
   {
@@ -1811,14 +1858,17 @@
       "洗烘衣機：SANLUX台灣三洋12公斤滾筒洗脫烘變頻洗衣機AWD-1260KA",
       "洗/乾容量：12kg / 6kg",
       "尺寸：寬 60 x 深 61 x 高 85 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：依商品頁標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：冷凝除濕式，可選快速洗乾或單乾衣",
+      "蒸氣/除菌：原廠規格未明列蒸氣功能",
+      "自動投入：原廠規格列柔軟劑經洗劑盒投入，未明列洗劑自動計量",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "排除福利品、展示機、底座與配件頁"
+      "排除福利品、展示機、底座與配件頁",
+      "含門深度 63 公分，進排水管和開門空間另留。"
     ],
     "description": "衣服丟進洗衣機才想起還有襪子沒洗，這台滾筒支援中途加衣，也有夜間洗程。洗衣容量 12 公斤，冷凝烘乾容量 6 公斤。",
-    "descriptionSources": ["https://www.sanyo.com.tw/product-detail/874"],
+    "descriptionSources": [
+      "https://www.sanyo.com.tw/product-detail/874"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -1830,7 +1880,7 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 18 推薦：SANLUX AWD-1260KA 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "習慣睡前洗衣，可考慮這款的夜間洗程。洗衣可放 12 公斤，冷凝乾衣上限僅 6 公斤。洗滿後至少要烘兩批，全程較久，購前也要比較冷凝系統的維修成本。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 79,
@@ -1918,14 +1968,17 @@
       "洗烘衣機：SANLUX台灣三洋13公斤洗脫烘滾筒洗衣機AWD-1390HA",
       "洗/乾容量：13kg / 9kg",
       "尺寸：寬 60 x 深 63.1 x 高 85 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：依商品頁標示",
-      "自動投入：依商品頁標示",
+      "烘乾方式：冷凝除濕式，可選快速洗乾或單乾衣",
+      "蒸氣/除菌：原廠規格未明列蒸氣功能",
+      "自動投入：原廠規格列柔軟劑經洗劑盒投入，未明列洗劑自動計量",
       "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
       "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
     ],
     "description": "常把換洗衣物累積到週末才處理，這台直驅變頻滾筒可洗 13 公斤、烘 9 公斤。除了多種洗衣行程，還有槽洗淨功能方便定期保養。",
-    "descriptionSources": ["https://www.sanyo.com.tw/product-detail/932", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12134314"],
+    "descriptionSources": [
+      "https://www.sanyo.com.tw/product-detail/932",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12134314"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -1937,7 +1990,7 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 19 推薦：SANLUX AWD-1390HA 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
+    "recommendation": "習慣週末集中洗衣，可比較這款直驅滾筒。單洗上限 13 公斤，若要一次洗到乾，以冷凝乾衣的 9 公斤為限，分批烘會拉長全程時間。除定期槽洗淨外，也要把過保維修費列入長期預算。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 78,
@@ -2012,27 +2065,30 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/c6118894bf-Gd-10375207.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 15888,
-      "converted": 15888,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 15094,
+      "converted": 15094,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同ES-ND10DH公開價NT$15,888，未另扣個人券、點數與信用卡回饋。"
+      "note": "Yahoo 購物中心 ES-ND10DH 單件 NT$15,094。單件 95折，活動至 2027/01/04 07:00:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（自營）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11694331",
     "specs": [
-      "洗烘衣機：SAMPO聲寶 10公斤抑菌蒸能洗脫烘變頻滾筒洗衣機ES-ND10DH，安裝與回收方案請先確認",
+      "洗烘衣機：聲寶 ES-ND10DH 10 公斤變頻滾筒洗脫烘",
       "洗/乾容量：10kg / 6kg",
       "尺寸：寬 59.5 x 深 61 x 高 84.5 cm",
-      "烘乾方式：依商品頁標示",
-      "蒸氣/除菌：有標示",
-      "自動投入：依商品頁標示",
-      "乾衣容量通常低於洗衣容量；需確認散熱、排水與門向",
-      "Yahoo購物 可信通路低價；排除福利品、展示機、底座與配件頁"
+      "烘乾方式：標準與尼龍烘衣會依濕度調整時間，另有 60 分鐘快速洗烘，未明列熱泵或冷凝方式。",
+      "蒸氣/除菌：蒸氣除臭、抗敏及柔洗",
+      "自動投入：原廠規格未明列洗劑自動投入",
+      "洗衣滿載須分批烘，須確認散熱、排水和開門空間",
+      "規格列含基本安裝，舊機回收及追加施工另詢。"
     ],
     "description": "想幫沾上火鍋味的外衣除味，可依洗標選用蒸氣除臭，另有蒸氣柔洗。這台變頻滾筒寬 59.5 公分，日常可洗 10 公斤、烘 6 公斤。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/SAMPO聲寶-10KG-抑菌蒸能洗-洗脫烘變頻滾筒洗衣機-ES-ND10DH-含基本安裝-舊機回收-10375207.html", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11694331"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/SAMPO聲寶-10KG-抑菌蒸能洗-洗脫烘變頻滾筒洗衣機-ES-ND10DH-含基本安裝-舊機回收-10375207.html",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11694331"
+    ],
     "pros": [
       "一機完成洗脫烘，對小空間更友善",
       "免另找烘衣機與疊架空間",
@@ -2044,8 +2100,8 @@
       "高階多功能機維修成本與機身重量較高"
     ],
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
-    "recommendation": "洗烘衣機第 20 推薦：SAMPO ES-ND10DH 以洗乾容量、價格、功能與售後風險綜合評估，適合小空間家庭比較。",
-    "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
+    "recommendation": "常用蒸氣為外衣除味，可依洗標選擇行程。洗衣 10 公斤、烘衣 6 公斤，滿桶分批烘會拉長全程時間，別用 60 分鐘快速洗烘估算。建議一併詢問濕度感測或加熱零件的維修費用。",
+    "voltage": "110V／60Hz，須確認進排水、散熱與開門空間。",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 77,
     "budget": "value",
@@ -2107,6 +2163,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "規格列含基本安裝，額外施工、搬運與舊機回收範圍請向廠商確認。"
     }
   },
   {
@@ -2134,10 +2194,15 @@
       "滾筒洗脫烘",
       "尺寸：寬 60 x 深 65.9 x 高 85 cm",
       "UltimateCare 700",
-      "Costco 評價 4.4 / 47 則"
+      "Costco 評價 4.4 / 47 則",
+      "SensorWash 髒污感測、蒸氣清新、洗乾 60。潔淨 45 指洗衣行程，不含烘乾。",
+      "本次查閱的產品頁未明列乾衣機制與洗劑自動投放功能，購前請確認。"
     ],
     "description": "家裡常有沾到食物的衣服要洗，這台 UltimateCare 700 滾筒能依衣物重量挑選洗程，搭配緩衝式滾筒設計。一次能洗 12 公斤，烘乾上限為 9 公斤。",
-    "descriptionSources": ["https://www.electrolux.com.tw/appliances/washing-machines/eww1243r7wc/", "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-12-kg-9-kg-UltimateCare-700-Washer-Dryer-EWW1243R7WC/p/152411"],
+    "descriptionSources": [
+      "https://www.electrolux.com.tw/appliances/washing-machines/eww1243r7wc/",
+      "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-12-kg-9-kg-UltimateCare-700-Washer-Dryer-EWW1243R7WC/p/152411"
+    ],
     "pros": [
       "洗/乾容量標示清楚",
       "Costco 評論數具參考性"
@@ -2147,7 +2212,7 @@
       "全程洗烘時間較長、維修成本需考量"
     ],
     "bestFor": "陽台空間有限、想用一台機器完成洗烘的家庭。",
-    "recommendation": "好市多補充推薦：EWW1243R7WC 是 Costco 上評價穩定的洗脫烘候選，可對照 LG、Samsung、Panasonic 同級機。",
+    "recommendation": "家中衣物髒污程度不一，可用這款的髒污感測功能。滿載 12 公斤的 45 分鐘洗程只計洗衣，乾衣上限為 9 公斤，若分批烘，全程要留更長時間。另需估算到府維修費。",
     "score": 85,
     "voltage": "110V 台灣通路；需確認進排水、插座、門向與地面水平",
     "warranty": "依 Costco 好市多商品頁、品牌保固與退貨政策",
@@ -2235,10 +2300,15 @@
       "尺寸：寬 60 x 深 66.4 x 高 85.7 cm",
       "110V",
       "機身重量 86 公斤",
-      "Costco 評價 4.6 / 18 則"
+      "Costco 評價 4.6 / 18 則",
+      "高溫蒸氣洗、溫濕度感測、DD 直驅變頻馬達",
+      "本次查閱的產品頁未明列乾衣機制與洗劑自動投放功能，購前請確認。"
     ],
     "description": "希望床單、毛巾能用蒸氣洗，這台 13 公斤滾筒洗脫烘有五種洗滌水流和空氣墊設計。烘衣容量 8 公斤，洗滿時可先挑出需要晾乾的衣物。",
-    "descriptionSources": ["https://tw.sharp/products/es-fd13bt", "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/SHARP-13-kg8-kg-Front-Load-Washer-and-Dryer-Combo-ES-FD13BT/p/155140"],
+    "descriptionSources": [
+      "https://tw.sharp/products/es-fd13bt",
+      "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/SHARP-13-kg8-kg-Front-Load-Washer-and-Dryer-Combo-ES-FD13BT/p/155140"
+    ],
     "pros": [
       "一台整合洗衣與烘衣",
       "容量資訊清楚"
@@ -2248,7 +2318,7 @@
       "全程洗烘時間長、維修成本較高"
     ],
     "bestFor": "空間有限但需要洗烘整合的人",
-    "recommendation": "好市多補充推薦：13 公斤 / 8 公斤滾筒洗脫烘衣機 評價不錯，補進洗烘衣機分類作為 Costco 候選比較。",
+    "recommendation": "想用蒸氣清洗床單和毛巾，可先依洗標分揀。洗衣上限 13 公斤，烘衣為 8 公斤，洗滿後分批烘乾會增加全程耗時。若每天都烘，宜比較整機保固與過保維修費。",
     "score": 85,
     "voltage": "110V；需確認專用插座、進排水、門向與地面水平",
     "warranty": "依 Costco 好市多商品頁與品牌保固標示",
@@ -2337,10 +2407,15 @@
       "尺寸：寬 60 x 深 65.9 x 高 85 cm",
       "金級省水標章",
       "全機 2 年 / 馬達 10 年",
-      "Costco 評價 4.1 / 15 則"
+      "Costco 評價 4.1 / 15 則",
+      "洗劑預混與蒸氣護理，另有洗乾 60。潔淨 45 指洗衣行程，不含烘乾。",
+      "本次查閱的產品頁未明列乾衣機制與洗劑自動投放功能，購前請確認。"
     ],
     "description": "常在衣服上看到沒溶開的洗劑，可留意這台有 UltraMix 混合技術的滾筒洗脫烘。洗衣容量 11 公斤、烘衣 7 公斤，另有金級省水標章。",
-    "descriptionSources": ["https://www.electrolux.com.tw/appliances/washing-machines/eww1123p5wc/", "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-11-kg-7-kg-Ultimate-Care-500-Washer-Dryer-EWW1123P5WC/p/151339"],
+    "descriptionSources": [
+      "https://www.electrolux.com.tw/appliances/washing-machines/eww1123p5wc/",
+      "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-11-kg-7-kg-Ultimate-Care-500-Washer-Dryer-EWW1123P5WC/p/151339"
+    ],
     "pros": [
       "一台整合洗衣與烘衣",
       "容量資訊清楚"
@@ -2350,7 +2425,7 @@
       "全程洗烘時間長、維修成本較高"
     ],
     "bestFor": "空間有限但需要洗烘整合的人",
-    "recommendation": "好市多補充推薦：11 公斤 / 7 公斤 Ultimate Care 500 洗脫烘衣機 評價不錯，補進洗烘衣機分類作為 Costco 候選比較。",
+    "recommendation": "在意洗劑殘留，可留意這款的洗劑預混功能。單洗可放 11 公斤，想一次洗到乾就別超過 7 公斤，分批烘會拉長全程時間。全機和馬達的保固年限不同，先問清楚烘乾系統的維修費。",
     "score": 82,
     "voltage": "110V / 60Hz；需確認專用插座、進排水、門向與地面水平",
     "warranty": "依 Costco 好市多商品頁，全機 2 年、馬達 10 年標示",
@@ -2423,10 +2498,10 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900KAQP8/000007_1794412889.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 82900,
-      "converted": 82900,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome WD-S1818PB 單件 NT$82,900。未另扣個人券、點數或信用卡回饋。",
+      "amount": 79888,
+      "converted": 79888,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome WD-S1818PB 品號公開報價 NT$79,888。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2443,7 +2518,10 @@
       "機重 144kg；訂購前確認搬運動線、進排水與插座"
     ],
     "description": "想一邊烘毛巾、一邊洗下一批衣服，這組 WashTower 上下兩筒能同時運轉，洗衣和熱泵烘衣各 18 公斤。洗完要自己把衣服移到上筒。",
-    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/washtower/wd-s1818pb/", "https://24h.pchome.com.tw/prod/DPAI1L-A900KAQP8"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/washer-dryers/washtower/wd-s1818pb/",
+      "https://24h.pchome.com.tw/prod/DPAI1L-A900KAQP8"
+    ],
     "pros": [
       "18kg 洗衣與 18kg 乾衣同容量，不需分批烘",
       "洗乾可同步運作，Heat Pump 低溫乾衣兼顧效率與護衣",
@@ -2542,11 +2620,11 @@
     "image": "https://img.pchome.com.tw/cs/items/DPAI1LA900IXKBU/000007_1752484626.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 92900,
-      "converted": 92900,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 88888,
+      "converted": 88888,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome WD-S2220B 單件 NT$92,900。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome WD-S2220B 品號公開報價 NT$88,888。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -2561,7 +2639,10 @@
       "大型機身需先確認兩組 110V 專用迴路、進排水、搬運與門向空間"
     ],
     "description": "全家週末要洗好幾批床單和衣物，這組雙筒洗烘塔下方能洗 22 公斤，上方可熱泵烘乾 20 公斤。整機高 189 公分，安裝前記得量好吊櫃高度。",
-    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/washtower/wd-s2220b/", "https://24h.pchome.com.tw/prod/DPAI1L-A900IXKBU"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/washer-dryers/washtower/wd-s2220b/",
+      "https://24h.pchome.com.tw/prod/DPAI1L-A900IXKBU"
+    ],
     "pros": [
       "洗 22kg／乾 20kg，棉被與大量衣物處理能力強",
       "熱泵低溫乾衣、自動洗劑與智慧行程配對完整",
@@ -2763,10 +2844,10 @@
     "image": "https://pstw.panasonic.com.tw/shop/Upload/Product/20260514190222S44S2J5E.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 40410,
-      "converted": 40410,
-      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
-      "note": "PChome NA-SD10TB 單件 NT$40,410。已按單件 9 折計算，活動至 2027/02/28 23:59:59（台灣時間）。未扣個人券、點數或信用卡回饋。",
+      "amount": 39512,
+      "converted": 39512,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome NA-SD10TB 品號公開折扣價 NT$39,512。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -2783,7 +2864,10 @@
       "左開門；需 15A 接地專用插座、進排水與通風，機背至少預留 1cm"
     ],
     "description": "這台日本製滾筒可洗 10.5 公斤、低溫風乾 6 公斤，洗衣精可自動投入。出門前發現外套有味道或摺痕，可依洗標選用蒸氣除味除皺。",
-    "descriptionSources": ["https://pmst.panasonic.com.tw/PSMIOUT/DL/DLFiles/3285/0_H_27456.pdf", "https://24h.pchome.com.tw/prod/DPAI1H-A900JXCDB"],
+    "descriptionSources": [
+      "https://pmst.panasonic.com.tw/PSMIOUT/DL/DLFiles/3285/0_H_27456.pdf",
+      "https://24h.pchome.com.tw/prod/DPAI1H-A900JXCDB"
+    ],
     "pros": [
       "60cm 寬、10.5kg 洗衣容量，較容易放入一般台灣洗衣空間",
       "低溫風乾、蒸氣除味除皺與溫水槽洗淨功能完整",
@@ -2877,11 +2961,11 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1LA900JQKW2/000007_1772511081.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 78210,
-      "converted": 78210,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 74300,
+      "converted": 74300,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-29 Yahoo 購物中心 WD-S22FHDB 單件 NT$78,210。未另扣個人券、點數或信用卡回饋。"
+      "note": "Yahoo 購物中心 WD-S22FHDB 單件 NT$74,300。單件 95折，活動至 2027/01/04 07:00:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心（自營）",
@@ -2896,7 +2980,10 @@
       "110V / 60Hz；需先確認進排水、接地專用插座、門寬與搬運動線"
     ],
     "description": "想用熱泵低溫烘衣，又不想每次都量洗劑，這台單筒可洗 22 公斤、烘 15 公斤，搭配 ezDispense 自動投放，還能自動清潔冷凝器。",
-    "descriptionSources": ["https://www.lg.com/tw/about-lg/press-and-media/washcombo-ai-washer-new-launch-20260313/", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12053523"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/about-lg/press-and-media/washcombo-ai-washer-new-launch-20260313/",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12053523"
+    ],
     "pros": [
       "洗 22kg／乾 15kg，可處理大家庭日常衣物與床品",
       "熱泵低溫乾衣、易拉潔濾網與冷凝器自動清潔兼顧護衣與維護",
@@ -2908,7 +2995,7 @@
       "單筒洗乾無法像上下雙筒洗衣塔同時處理下一批衣物，且整合機維修成本較集中"
     ],
     "bestFor": "需要 22kg 大容量洗衣、偏好單筒熱泵乾衣，並能在購買前完成空間與搬運場勘的家庭。",
-    "recommendation": "大容量單筒熱泵補強：WD-S22FHDB 比現有 Samsung WD90H22AHSTW 矮 12cm、淺 3.5cm 且輕 33kg；但乾衣容量為 15kg 而非 20kg，洗滿 22kg 時仍要留意分批與完整洗烘時間。",
+    "recommendation": "想用單筒熱泵、又受上方吊櫃限制，可留意這台 99 公分高的機身。能洗 22 公斤、烘 15 公斤，滿載分批烘的全程時間較長。壓縮機和整機的保固期限不同，另須評估過保維修費。",
     "voltage": "110V / 60Hz；需接地專用插座並依 LG 台灣安裝條件施作",
     "warranty": "全機 1 年、主機板 3 年、變頻馬達與熱泵壓縮機 10 年（依 LG 台灣原廠條款）",
     "score": 90,
@@ -2979,6 +3066,10 @@
       "value": 5,
       "count": 1,
       "checkedAt": "2026-12-26"
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝。機重 112 公斤，搬運動線、樓層加價及進排水改管須另確認。"
     }
   },
   {
@@ -2993,11 +3084,11 @@
     "name": "17公斤 Heat Pump 智慧聯網洗脫烘（夜幕黑）",
     "price": {
       "currency": "TWD",
-      "amount": 59760,
-      "converted": 59760,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 66400,
+      "converted": 66400,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同NA-V170RPH-K公開價NT$59,760，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome NA-V170RPH-K 品號公開報價 NT$66,400。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_2041/036/699/ECP0204103669957_1_20458150.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAIER-A900KLOGO",
@@ -3017,7 +3108,10 @@
       "110V 台灣公司貨；需確認進排水、接地插座、門向與地面水平"
     ],
     "description": "這台夜幕黑滾筒可洗 17 公斤、熱泵低溫烘乾 10 公斤。適合想把洗烘集中在同一筒的家庭，機門打開後總深度約 130 公分，先量好陽台走道。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/roller/na-v170rph.html", "https://24h.pchome.com.tw/prod/DPAIER-A900KLOGO"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/washing-machine/roller/na-v170rph.html",
+      "https://24h.pchome.com.tw/prod/DPAIER-A900KLOGO"
+    ],
     "pros": [
       "17kg 洗衣、10kg 熱泵乾衣，適合大家庭日常洗乾整合",
       "低溫熱泵、nanoe X、溫水洗與雙效自動槽洗淨功能完整",
@@ -3029,7 +3123,7 @@
       "全程洗烘時間與整合機維修成本通常高於單洗機，跨站覆核未找到 exact-model 集中災情"
     ],
     "bestFor": "需要 17kg 大容量洗衣、偏好低溫熱泵乾衣與 Panasonic 聯網自動投入，且能預留開門深度的家庭。",
-    "recommendation": "Panasonic 日系熱泵旗艦補強：NA-V170RPH-K 適合希望一機洗乾又重視護衣的人；容量比較務必以 17/10kg 分開看，滿載洗衣不能直接視為滿載乾衣。",
+    "recommendation": "想低溫烘衣又不想搬動濕衣，可選這款單筒熱泵。洗衣上限 17 公斤，乾衣只有 10 公斤，洗滿就要分批烘，全程較久。先量好開門後約 130 公分的深度，並確認熱泵維修費。",
     "score": 92,
     "voltage": "110V 台灣公司貨；需依原廠條件配置接地插座、進排水並保持地面水平",
     "warranty": "全機 1 年、控制基板與驅動組 3 年、洗衣／脫水馬達 5 年（依 Panasonic 台灣原廠條款）",
@@ -3108,27 +3202,30 @@
       "currency": "TWD",
       "amount": 50000,
       "converted": 50000,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同WNC554A0TC公開價NT$50,000，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome 白色 WNC554A0TC 單台 NT$50,000，含標準安裝與 220V 拉電。廠商出貨、獨立結帳，未折抵 P 幣及個人回饋。"
     },
-    "image": "https://img.pchome.com.tw/cs/items/DPAID7A900IHEVX/000001_1776657918.jpg",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/BOSCH%E5%8D%9A%E4%B8%96-10-7%E5%85%AC%E6%96%A4%E9%AB%98%E6%95%88%E6%99%BA%E6%85%A7%E6%BB%BE%E7%AD%92%E6%B4%97%E8%84%AB%E7%83%98-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-220V%E6%8B%89%E9%9B%BB-WNC554A0TC-11546320.html",
-    "buyLabel": "Yahoo購物中心",
+    "image": "https://img.pchome.com.tw/cs/items/DPAID7A900IHEVX/000001_1790853869.jpg",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DPAID7-A900IHEVX",
+    "buyLabel": "PChome 24h 購物",
     "installation": {
       "status": "included_basic",
-      "note": "Yahoo exact-model 頁標示含基本安裝與 220V 拉電；Bosch 當期活動的拉線範圍為 10m，超距、換配電、鑽孔、無電梯樓層與特殊進排水施工另計，須先確認單相 220V 接地迴路。"
+      "note": "賣場含標準安裝與 220V 拉電，須有接地及進排水。原廠另列 10 公尺內拉電活動，適用範圍、超距、鑽孔和換配電費用請先向賣場確認。"
     },
     "specs": [
       "洗/乾容量：10kg / 7kg",
-      "最高脫水轉速 1400 rpm；AutoDry 濕度感測",
+      "最高脫水轉速 1400 rpm，AutoDry 濕度感測、蒸氣除皺",
       "i-DOS 智慧洗劑自動投入、Home Connect 與少量衣物 45 分鐘洗烘",
       "尺寸：寬 59.8 x 深 61.6 x 高 84.8 cm",
       "左鉸鏈門、不可改門向；Aqua Secure 進水防護",
       "單相 220V / 60Hz、2000W、10A"
     ],
     "description": "平日只洗幾件上班服，可用少量衣物 45 分鐘洗烘行程。這台滾筒最多可洗 10 公斤、烘 7 公斤，會自動投入洗劑，也能感測衣物濕度。",
-    "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/washers-dryers/washer-dryers/washerdryers2/WNC554A0TC", "https://tw.buy.yahoo.com/gdsale/BOSCH%E5%8D%9A%E4%B8%96-10-7%E5%85%AC%E6%96%A4%E9%AB%98%E6%95%88%E6%99%BA%E6%85%A7%E6%BB%BE%E7%AD%92%E6%B4%97%E8%84%AB%E7%83%98-%E5%90%AB%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-220V%E6%8B%89%E9%9B%BB-WNC554A0TC-11546320.html"],
+    "descriptionSources": [
+      "https://www.bosch-home.com.tw/zh/mkt-product/washers-dryers/washer-dryers/washerdryers2/WNC554A0TC",
+      "https://24h.pchome.com.tw/prod/DPAID7-A900IHEVX"
+    ],
     "pros": [
       "10/7kg 容量、1400rpm 與 AutoDry 規格清楚",
       "i-DOS 自動投入、Home Connect 與 45 分鐘少量洗烘實用",
@@ -3140,10 +3237,10 @@
       "全程洗烘時間與整合機維修成本通常高於單洗、單烘組合"
     ],
     "bestFor": "可配置 220V、重視自動投入與遠端管理，且能接受 10/7kg 洗乾容量差的家庭。",
-    "recommendation": "Bosch 220V 歐規補強：功能與尺寸完整；採購前先核對 10m 拉線邊界、插座、進排水、左開門與維修空間。",
+    "recommendation": "少量換洗可用 45 分鐘洗烘行程。一般洗衣上限 10 公斤，乾衣為 7 公斤，洗滿要分批烘，全程更久。購前要確認左開門、單相 220V 插座和拉線費用，也要預留自動投放及烘乾系統的維修費。",
     "score": 89,
     "voltage": "單相 220V / 60Hz、2000W、10A；需獨立接地迴路並由合格人員施工",
-    "warranty": "Bosch 台灣公司貨；全機 2 年、EcoSilence Drive 無刷馬達 10 年（依原廠登錄與條款）",
+    "warranty": "PChome 列原廠保固，馬達 10 年。全機保固期限與登錄條件請向 Bosch 台灣確認。",
     "tags": [
       "洗/乾容量：10kg / 7kg",
       "i-DOS",
@@ -3300,11 +3397,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 67860,
-      "converted": 67860,
+      "amount": 64201,
+      "converted": 64201,
       "basis": "retailer_current",
-      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
-      "note": "myfone 日製左開 NA-LX128EL，含基本安裝及舊機回收。單台網路限定價 NT$67,860，未扣原廠登錄贈品。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "myfone 日製左開款網路限定價 NT$64,201，含基本安裝與舊機回收，未扣原廠登錄回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3510,10 +3607,11 @@
     "name": "Panasonic NA-V1515SP AI智慧雙控洗15kg／烘15kg 熱泵洗烘衣機（冰鑽白完整雙塔）",
     "price": {
       "currency": "TWD",
-      "amount": 86400,
-      "converted": 86400,
+      "amount": 77760,
+      "converted": 77760,
       "basis": "retailer_current",
-      "confidence": "2026-10-23實讀全國電子NA-V1515SP-W完整洗烘組公開價86400元；未扣會員券、信用卡或登錄回饋。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "全國電子冰鑽白雙塔 NA-V1515SP-W 整組 NT$77,760。門市在下單後七個工作日內致電約定安裝時間，並未承諾七日內到貨。"
     },
     "installation": {
       "status": "not_stated",
@@ -3537,7 +3635,10 @@
       "需兩人搬運並由指定經銷商安裝；定期清潔三重過濾與水箱/排水"
     ],
     "description": "想把一整桶衣服移上去烘，這組洗烘塔上下兩筒容量都是 15 公斤。下筒支援溫水泡洗，上筒用熱泵低溫烘乾，洗完需自行移衣。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/washing-and-drying-all-in-one/na-v1515sp.html", "https://www.elifemall.com.tw/product/2159001"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/washing-machine/washing-and-drying-all-in-one/na-v1515sp.html",
+      "https://www.elifemall.com.tw/product/2159001"
+    ],
     "pros": [
       "洗15kg、烘15kg，兩獨立滾筒適合連續處理多批衣物",
       "台灣官方說明書同型號確認110V／60Hz、157kg與完整安裝邊界",
@@ -3707,11 +3808,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 19900,
-      "converted": 19900,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "amount": 20900,
+      "converted": 20900,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-12 PChome 同TWD-T33B135UWTA(WS)公開價NT$19,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome TWD-T33B135UWTA(WS) 品號公開報價 NT$20,900。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3731,7 +3832,10 @@
       "水壓：0.05–1 MPa，原廠手冊另列參考深度 66 cm、開門參考深度 113 cm"
     ],
     "description": "常洗深色衣服，想用冷水護色，可選這台 12.5 公斤變頻滾筒的 ColorAlive 行程。另有 8 公斤冷凝烘乾功能，能透過手機接收完成提醒。",
-    "descriptionSources": ["https://www.toshiba-lifestyle.com/tw/washing-machine/laundry/front-loading/toshiba-12-5kg-the-great-waves-2-0-inverter-iot-front-load-washing-machine-twd-t33b135uwta-ws", "https://24h.pchome.com.tw/prod/DPAI1G-A900KDERC"],
+    "descriptionSources": [
+      "https://www.toshiba-lifestyle.com/tw/washing-machine/laundry/front-loading/toshiba-12-5kg-the-great-waves-2-0-inverter-iot-front-load-washing-machine-twd-t33b135uwta-ws",
+      "https://24h.pchome.com.tw/prod/DPAI1G-A900KDERC"
+    ],
     "pros": [
       "12.5／8 kg 一機處理，支援蒸氣洗與遠端通知",
       "台灣 110V／60Hz，官方手冊列明機身及開門參考尺寸"
@@ -3816,11 +3920,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 64308,
-      "converted": 64308,
+      "amount": 69900,
+      "converted": 69900,
       "basis": "retailer_current",
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同BD-SZ150KJ公開價NT$64,308，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome BD-SZ150KJ 品號公開報價 NT$69,900。左開款，請先確認基本安裝與搬運費用。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3841,7 +3945,10 @@
       "電源：110V／60Hz；洗衣 230W，手冊 30°C 條件標準乾衣 1,240W"
     ],
     "description": "洗衣區適合左開門，又習慣用洗衣膠囊，這台日製滾筒有專用膠囊行程。可洗 15 公斤、烘 8 公斤，採熱泵風熨斗，約 65°C 烘乾。",
-    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=BDSZ150KJ", "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLH4"],
+    "descriptionSources": [
+      "https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=BDSZ150KJ",
+      "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLH4"
+    ],
     "pros": [
       "15 kg 洗衣、8 kg 熱泵乾衣",
       "具洗衣膠囊專用行程與實體按鍵",
@@ -4023,11 +4130,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 65228,
-      "converted": 65228,
+      "amount": 70900,
+      "converted": 70900,
       "basis": "retailer_current",
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 PChome 單件 NT$65,228。曜墨灰右開，單件 92 折至 2026-12-31 23:59，含基本安裝。未扣個人券、點數或刷卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome BD-SZ150KJR 品號公開報價 NT$70,900。曜墨灰右開，基本安裝範圍及加價項目請於訂購前確認。未另扣個人券、點數或刷卡回饋。"
     },
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLN2",
     "buyLabel": "PChome 24h購物",
@@ -4048,7 +4155,10 @@
       "電源：110V／60Hz，手冊要求獨立 15A 以上插座。洗衣 230W，手冊 30°C 條件標準乾衣 1,240W"
     ],
     "description": "這台曜墨灰日製滾筒採右開門和實體按鍵，適合習慣按鍵選洗程的人。洗衣 15 公斤、烘衣 8 公斤，另有熱泵風熨斗和自動槽洗淨。",
-    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=BDSZ150KJ", "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLN2"],
+    "descriptionSources": [
+      "https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=BDSZ150KJ",
+      "https://24h.pchome.com.tw/prod/DPAI1K-A900JWLN2"
+    ],
     "pros": [
       "可配合需要右開的洗衣空間",
       "15 kg 洗衣及 8 kg 烘衣",

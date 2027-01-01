@@ -247,11 +247,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMAW25A900G453U/000001_1781668075.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 8590,
-      "converted": 8590,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 8333,
+      "converted": 8333,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同PURVIVE-H300NXT公開價NT$8,590，未另扣個人券、點數與信用卡回饋。"
+      "note": "Yahoo 購物中心 PURVIVE-H300NXT 單件 NT$8,333。單件 97折，活動至 2027/01/04 07:59:59（台灣時間）。本商品刊登較早截止，至 2027/01/03 23:59:59。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -264,7 +264,9 @@
       "比價以完整主機為準，排除替換濾芯及配件。"
     ],
     "description": "想在廚房另外設一支飲用水龍頭，可把單道淨水器裝在水槽下方。這組搭配升級的不鏽鋼龍頭，日常裝水壺和接水煮湯都方便。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/EVERPURE-%E6%84%9B%E6%83%A0%E6%B5%A6-%E6%AB%A5%E4%B8%8B%E5%9E%8B-H300NXT-%E7%94%9F%E9%A3%B2%E6%B7%A8%E6%B0%B4%E5%99%A8-%E5%8D%87%E7%B4%9A%E4%B8%8D%E9%8F%BD%E9%8B%BC%E9%BE%8D%E9%A0%AD-12063907.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/EVERPURE-%E6%84%9B%E6%83%A0%E6%B5%A6-%E6%AB%A5%E4%B8%8B%E5%9E%8B-H300NXT-%E7%94%9F%E9%A3%B2%E6%B7%A8%E6%B0%B4%E5%99%A8-%E5%8D%87%E7%B4%9A%E4%B8%8D%E9%8F%BD%E9%8B%BC%E9%BE%8D%E9%A0%AD-12063907.html"
+    ],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -341,6 +343,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "原廠技師到府標準安裝，額外配管、開孔及拆舊費用請另詢。"
     }
   },
   {
@@ -469,28 +475,30 @@
     "image": "https://cs-a.ecimg.tw/items/DMCI0PA900HEQ1J/000001_1756977419.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 12255,
-      "converted": 12255,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 12900,
+      "converted": 12900,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同TK-CB30公開價NT$12,255，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome TK-CB30 品號公開報價 NT$12,900。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMCI0P-A900HEQ1J",
     "specs": [
-      "櫥下飲水機：【Panasonic 國際牌】櫥下型淨水器 TK-CB30",
-      "☆贈統一超商禮券500元【Panasonic 國際牌】櫥下型淨水器 TK-CB30",
-      "櫥下/廚下安裝型",
-      "淨水/RO/冷熱功能依商品頁",
-      "PChome 24h 可信通路低價"
+      "櫥下型淨水器 TK-CB30",
+      "濾芯壽命顯示及換芯燈號提醒",
+      "斷電後可保留濾芯使用紀錄",
+      "濾芯參考壽命約 2 年，依地區水質和用量而異",
+      "適用合格台灣自來水，需定期清洗住宅儲水設備"
     ],
     "description": "經常忘記上次何時換濾芯，可以從這台櫥下型淨水器查看剩餘壽命，並依燈號安排更換。即使家中停電，濾芯使用紀錄也會保留。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/health/water/water-purifier/tk-cb30.html", "https://24h.pchome.com.tw/prod/DMCI0P-A900HEQ1J"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/health/water/water-purifier/tk-cb30.html",
+      "https://24h.pchome.com.tw/prod/DMCI0P-A900HEQ1J"
+    ],
     "pros": [
-      "品牌濾材與售後據點較穩定",
-      "涵蓋單純淨水、RO 與加熱/冷熱整合",
-      "特別留意濾心與安裝條件"
+      "可直接查看濾芯剩餘壽命",
+      "斷電後可沿用先前的換芯紀錄"
     ],
     "cons": [
       "需確認櫥下空間與龍頭孔位",
@@ -498,7 +506,7 @@
       "部分 RO/加熱機需插座與排水條件"
     ],
     "bestFor": "想把廚房飲水、淨水與加熱功能收進櫥下，並重視耗材取得與售後服務的人。",
-    "recommendation": "櫥下飲水機第 5 推薦：Panasonic TK-CB30 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
+    "recommendation": "想掌握換芯時間，可比較這款的壽命指示和燈號提醒。先確認家中水源、櫥下換芯空間、安裝費和濾芯價格。",
     "voltage": "多為 110V 或免插電；需依商品頁確認插座、龍頭孔、進排水與櫥下空間",
     "warranty": "依 PChome 24h 與品牌/供應商頁面標示；耗材另計",
     "score": 90,
@@ -506,10 +514,8 @@
     "tags": [
       "櫥下淨水",
       "國際牌",
-      "櫥下",
-      "廚下",
-      "淨水",
-      "RO"
+      "濾芯更換提醒",
+      "斷電記憶"
     ],
     "category": "waterdispenser",
     "releaseDate": "找不到",
@@ -575,11 +581,11 @@
     "image": "https://cs-a.ecimg.tw/items/QFAX6BA9009Y2C3/000001_1760596937.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 19500,
-      "converted": 19500,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 17550,
+      "converted": 17550,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome 同Slim 3公開價NT$19,500，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome Slim 3 品號公開折扣價 NT$17,550。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -592,7 +598,9 @@
       "PChome 24h 可信通路低價"
     ],
     "description": "老廚房不方便增設插座，這款三道式淨水器免插電，可安裝在水槽下方。想在洗菜備料的同時接一壺過濾水，也能保留檯面空間。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/QFAX6B-A9009Y2C3"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/QFAX6B-A9009Y2C3"
+    ],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -900,10 +908,10 @@
     "image": "https://cs-a.ecimg.tw/items/DMCI01A900JV0NP/000001_1774843160.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 17800,
-      "converted": 17800,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome mypure GR1000 單件 NT$17,800。未另扣個人券、點數或信用卡回饋。",
+      "amount": 16020,
+      "converted": 16020,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome mypure GR1000 品號公開折扣價 NT$16,020。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -917,7 +925,10 @@
       "PChome 24h 可信通路低價"
     ],
     "description": "一次要裝滿煮湯的鍋子和家人的水壺，大水量 RO 直輸系統可直接取水。這款以兩支濾芯做五重過濾，搭配杜邦逆滲透膜。",
-    "descriptionSources": ["https://store.brita.tw/products/mypure-gr1000-dark-grey", "https://24h.pchome.com.tw/prod/DMCI24-A900K16I2"],
+    "descriptionSources": [
+      "https://store.brita.tw/products/mypure-gr1000-dark-grey",
+      "https://24h.pchome.com.tw/prod/DMCI24-A900K16I2"
+    ],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -1011,11 +1022,11 @@
     "image": "https://cs-a.ecimg.tw/items/QFAX6BA9009Y2E9/000001_1760596811.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 26800,
-      "converted": 26800,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 24120,
+      "converted": 24120,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome 同Slim RO DF公開價NT$26,800，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome Slim RO DF 品號公開折扣價 NT$24,120。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -1028,7 +1039,9 @@
       "PChome 24h 可信通路低價"
     ],
     "description": "水槽下被排水管占去不少空間，想裝逆滲透淨水器可考慮這款兩道式設計。採無桶直出供水，免替儲水桶另外留位置。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/QFAX6B-A9009Y2E9"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/QFAX6B-A9009Y2E9"
+    ],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -1115,11 +1128,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/03D6EF3268-SP-22324071.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 19990,
-      "converted": 19990,
-      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
-      "note": "2026-12-29 Yahoo 自營雙溫櫥下型 HS188 熱飲機搭配 4H2 淨水器，單組 NT$19,990，由出貨廠商聯絡約配。",
-      "basis": "retailer_current"
+      "amount": 19391,
+      "converted": 19391,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 HS188 + 4H2 單組 NT$19,391。單件 97折，活動至 2027/01/04 07:59:59（台灣時間）。本商品刊登較早截止，至 2027/01/03 23:59:59。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo 購物中心｜HS188＋4H2",
@@ -1132,7 +1145,9 @@
       "原廠到府標準安裝"
     ],
     "description": "既要淨水也要隨手泡熱茶，這組將 HS188 熱飲機接上 4H2 單道淨水器。雙溫防燙龍頭能在同一個位置取用兩種水溫。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/%E6%84%9B%E6%83%A0%E6%B5%A6-HS188-%E7%86%B1%E9%A3%B2%E6%A9%9F-4H2-%E7%94%9F%E9%A3%B2%E6%B7%A8%E6%B0%B4%E5%99%A8-12029795.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/%E6%84%9B%E6%83%A0%E6%B5%A6-HS188-%E7%86%B1%E9%A3%B2%E6%A9%9F-4H2-%E7%94%9F%E9%A3%B2%E6%B7%A8%E6%B0%B4%E5%99%A8-12029795.html"
+    ],
     "pros": [
       "整組含淨水器和熱飲機",
       "雙溫防燙龍頭",
@@ -1438,10 +1453,10 @@
     "image": "https://cs-a.ecimg.tw/items/DMBM2HA900GH7MW/000001_1770018742.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 27800,
-      "converted": 27800,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome P0563 單件 NT$27,800。未另扣個人券、點數或信用卡回饋。",
+      "amount": 25020,
+      "converted": 25020,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome P0563 品號公開折扣價 NT$25,020。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1458,7 +1473,9 @@
       "節能：內建8小時保溫不加熱；24小時標準化備用損失0.680kWh"
     ],
     "description": "家人早餐接連沖咖啡和燕麥飲，4.2 公升儲熱槽可預先備好熱水。這款觸控式廚下熱飲機需要接入已經過濾的水源。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAWFM-A900H55UK"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAWFM-A900H55UK"
+    ],
     "pros": [
       "品牌濾材與售後據點較穩定",
       "涵蓋單純淨水、RO 與加熱/冷熱整合",
@@ -1656,10 +1673,10 @@
     "name": "櫥下型雙溫 UV 觸控飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 34000,
-      "converted": 34000,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome EVB-298-E 單件 NT$34,000。未另扣個人券、點數或信用卡回饋。",
+      "amount": 30600,
+      "converted": 30600,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome EVB-298-E 品號公開折扣價 NT$30,600。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1FA900GSOLN/000001_1698896380.jpg",
@@ -1672,7 +1689,9 @@
       "觸控"
     ],
     "description": "早上泡茶、運動後裝水，希望都能在同一支龍頭操作，這款櫥下飲水機可用觸控切換兩種水溫，機內另有紫外線處理功能。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMCI17-A900I6OFW"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMCI17-A900I6OFW"
+    ],
     "pros": [
       "櫥下節省檯面",
       "UV 與雙溫適合家庭"
@@ -1963,10 +1982,10 @@
     "name": "廚下 RO 雙溫觸控飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 36810,
-      "converted": 36810,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome P0531 單件 NT$36,810。未另扣個人券、點數或信用卡回饋。",
+      "amount": 33129,
+      "converted": 33129,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome P0531 單件折扣價 NT$33,129。含到府基本安裝，單件 9 折，活動至 2027/01/04 07:59:59（台灣時間）。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMCI0OA900JT66N/000001_1773306819.png",
@@ -1979,7 +1998,10 @@
       "節能"
     ],
     "description": "日常泡茶和裝水壺都能從雙溫觸控龍頭取水。這款整合 RO 淨水與加熱功能，第一道採雙效複合式濾芯，原廠不建議串接冰箱製冰。",
-    "descriptionSources": ["https://shop.sakura.com.tw/products/p0531", "https://24h.pchome.com.tw/prod/DMCI0O-A900JI1JA"],
+    "descriptionSources": [
+      "https://shop.sakura.com.tw/products/p0531",
+      "https://24h.pchome.com.tw/prod/DMCI0O-A900JI1JA"
+    ],
     "pros": [
       "櫻花售後與安裝網較成熟",
       "RO 與熱水雙機合一"
@@ -2274,8 +2296,8 @@
     "price": {
       "currency": "USD",
       "amount": 314.99,
-      "converted": 10430,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 10448,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Circle Reverse Osmosis 同規格原購買頁公開價 USD 314.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2316,14 +2338,14 @@
       "status": "found",
       "amount": 289.99,
       "currency": "USD",
-      "converted": 9602,
+      "converted": 9619,
       "sourceUrl": "https://www.costco.com/CategoryDisplay?catalogId=10701&identifier=water-dispensers-filtration-water-filtration&storeId=10301",
       "sourceTitle": "Costco US：Brondell Circle Reverse Osmosis Water Filtration System",
       "evidenceSnippet": "Costco US exact-model 分類頁於 2026-08-28 顯示 Brondell Circle 折後 US$289.99，原價 US$369.99，優惠 US$80。",
       "sourceKind": "retailer_promo",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2026-12-31 USD/TWD 匯率換算。"
+      "note": "採 Costco US 公開 exact-model 折價作為本次可重現最低觀測價；未含國際運費、進口稅、耗材與台灣安裝／保固風險；依 2027-01-01 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -2679,10 +2701,10 @@
     "name": "極熱 廚下五段溫控瞬熱飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 28800,
-      "converted": 28800,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome USB10B 單件 NT$28,800。未另扣個人券、點數或信用卡回饋。",
+      "amount": 25920,
+      "converted": 25920,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome USB10B 品號公開折扣價 NT$25,920。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAWHTA900JVB6I/000001_1775031754.jpg",
@@ -2696,7 +2718,9 @@
       "註冊 App 並上傳購買證明後主機 2 年；水路板與加壓馬達 5 年"
     ],
     "description": "只有窄縫能放熱飲機時，這款主機寬 10.5 公分，採無熱缸瞬熱設計。泡不同茶葉可切換五段水溫，需規劃 220V 高功率專用迴路。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAWHT-A900JVB6I"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAWHT-A900JVB6I"
+    ],
     "pros": [
       "無熱缸與高功率瞬熱",
       "10.5 公分窄機身節省櫥下寬度",
@@ -2999,13 +3023,13 @@
       "currency": "TWD",
       "amount": 38500,
       "converted": 38500,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對原廠完整組合優惠與安裝範圍",
       "basis": "retailer_current",
-      "note": "2026-12-13 Rewatt × BRITA YO-50 同規格原購買頁公開價 TWD 38,500，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "note": "Rewatt 原廠 YO-50 搭配 BRITA mypure P1 組合優惠 NT$38,500，含觸控龍頭及標準安裝。額外配管、配電及鑽孔另計。"
     },
     "image": "https://www.rewatt.com.tw/wp-content/uploads/elementor/thumbs/BRITA-P1%E7%B5%84%E5%90%88-e1681435669237-q54roko68rk7f2dummzduob2l9dplaam21edwmtjnc.png",
-    "buyUrl": "https://www.rewatt.com.tw/yo50/",
-    "buyLabel": "Rewatt 台灣官方",
+    "buyUrl": "https://www.rewatt.com.tw/rewatt-x-brita-mypure-p1/",
+    "buyLabel": "Rewatt 台灣官方（含 BRITA mypure P1）",
     "specs": [
       "YO-50 無熱缸瞬熱＋BRITA mypure P1 櫥下淨水組",
       "常溫／45／65／85／100°C；四段定量出水",
@@ -3014,7 +3038,10 @@
       "冷水箱定時 UV；全機 2 年保固、含標準安裝"
     ],
     "description": "想把濾水和泡茶設備一起收進廚下，這套將無熱缸瞬熱主機搭配 BRITA mypure P1 淨水器。常溫到 100°C 有五種水溫可選。",
-    "descriptionSources": ["https://www.rewatt.com.tw/yo50/"],
+    "descriptionSources": [
+      "https://www.rewatt.com.tw/rewatt-x-brita-mypure-p1/",
+      "https://www.rewatt.com.tw/yo50/"
+    ],
     "pros": [
       "無熱缸瞬熱與五段溫控",
       "10.6 公分窄機身",
@@ -3664,7 +3691,9 @@
       "冰水單次建議不超過 3L，之後約等 10 分鐘"
     ],
     "description": "想取冰水又不想放儲水缸，這款以活性碳和中空絲膜兩道過濾，提供瞬冰、常溫與瞬熱水。主機寬 11.5 公分，適合狹窄廚下空間。",
-    "descriptionSources": ["https://www.myclar.com/clarws2-c"],
+    "descriptionSources": [
+      "https://www.myclar.com/clarws2-c"
+    ],
     "pros": [
       "11.5 cm 窄機身、無儲水缸，同時提供瞬冰與瞬熱",
       "110–120V／50–60Hz 規格適合台灣一般家用電力評估",
@@ -3676,7 +3705,7 @@
       "智慧龍頭、特殊配色與非標準安裝另計，部分地區目前不提供官方安裝"
     ],
     "bestFor": "想在窄櫥下空間同時取得冰水、常溫與熱水，接受非 RO 濾水並重視定溫定量操作的家庭。",
-    "recommendation": "CLAR 品牌補充推薦：台灣官方現售、110V exact model 與規格證據完整；下單前先比較實際出水量、原水硬度、年濾芯成本與所在地安裝條件。",
+    "recommendation": "廚下空間窄且需要瞬冰、瞬熱，可比較這款無儲水缸機型。購前先查出水量、原水硬度、耗材成本及安裝交期。",
     "score": 88,
     "voltage": "WS2-C1：AC 110–120V／50–60Hz，冰 700W、加熱 1600W；需依官方條件確認插座、迴路與進水壓力",
     "warranty": "EVO 最長 3 年（需加入官方 LINE@ 並完成登錄，實際依官方保固與安裝條件）；濾芯耗材另計",
@@ -3880,11 +3909,14 @@
       "工作水壓 0.7–3.5 kg/cm²、進水低於 40°C；TK-9000 另需冷卻水進排水與排水管"
     ],
     "description": "全家泡茶、接冰水或裝大水壺，可用十五段溫控搭配定量出水。這組三溫機搭配 PF-207 濾芯，安裝時需另外安排冷卻水進排水管線。",
-    "descriptionSources": ["https://www.cswater.com.tw/HeatPureIce", "https://www.cswater.com.tw/product-pf207"],
+    "descriptionSources": [
+      "https://www.cswater.com.tw/HeatPureIce",
+      "https://www.cswater.com.tw/product-pf207"
+    ],
     "pros": [
       "冰、常溫、熱水三溫整合，5–96°C 與 50–3000 ml 可調",
       "零降溫熱水、最高每分鐘 2.5L，並有節能排程與安全偵測",
-      "110V／60Hz 台灣官方現售，門市、安裝與手冊證據完整"
+      "110V／60Hz，附有安裝與管線規劃資料"
     ],
     "cons": [
       "主機含儲熱與冰水槽，16 kg 且深 42.5 cm；不是無儲水桶瞬熱機",
@@ -3892,7 +3924,7 @@
       "需冷卻水進排水、排水管與 15A 專用插座；官網和手冊的熱水槽容量分別為 3.2L、3.5L，應於下單前確認"
     ],
     "bestFor": "想在台灣廚下整合冰水、常溫與穩定熱水，重視定溫定量、官方安裝與門市服務，且可預留主機及進排水空間的家庭。",
-    "recommendation": "千山淨水品牌補充推薦：選現售功能完整的 TK-9000，並以預設 PF-207 組合建立單一 exact-model 資料；下單前應請官方確認櫥下尺寸、水壓、鑽孔、排水、專用插座及所需濾水配套。",
+    "recommendation": "需要三溫和定量取水，可參考 TK-9000 搭配 PF-207 的配置。先確認同組合報價、換芯費用和冷卻水進排水管線。",
     "score": 90,
     "voltage": "AC 110V／60Hz、總功率 860W；至少 15A 專用接地插座，插座距離 1m 內且不可使用延長線",
     "warranty": "正常使用下自購買日或發票日起 1 年免費維修；官方手冊另載產品零件保修 4 年，實際依安裝與非保固條款",
@@ -4082,11 +4114,11 @@
     "name": "冰冷熱三溫櫥下飲水機",
     "price": {
       "currency": "TWD",
-      "amount": 37200,
-      "converted": 37200,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 35340,
+      "converted": 35340,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome RWP-H300 單件 NT$37,200。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome RWP-H300 品號公開折扣價 NT$35,340。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAW2CA900BV90K/000001_1700085707.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAW2C-A900BV90K",
@@ -4103,7 +4135,9 @@
       "AC 110V / 60Hz；適用水壓 0.7–5 kgf/cm²"
     ],
     "description": "夏天想喝冰水，晚上又習慣泡熱茶，可透過三溫電子龍頭切換。機內分設 1.3 公升冰水槽與 3.5 公升熱水槽，熱水另有安全鎖。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAW2C-A900BV90K"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAW2C-A900BV90K"
+    ],
     "pros": [
       "冰、冷、熱三溫一體，熱水槽 3.5L",
       "110V 規格、SUS304 內膽與安全鎖",
@@ -4701,11 +4735,11 @@
   "name": "櫻花P0533 廚下RO雙溫淨熱飲",
   "price": {
     "currency": "TWD",
-    "amount": 36810,
-    "converted": 36810,
+    "amount": 35706,
+    "converted": 35706,
+    "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-28 Yahoo購物中心同P0533公開價NT$36,810，未另扣個人券、點數與信用卡回饋。"
+    "note": "Yahoo 購物中心 P0533 單件 NT$35,706。單件 97折，活動至 2027/01/04 07:59:59（台灣時間）。此報價為 P0533 雙溫機，不適用於 P0531。未扣個人券、點數或信用卡回饋。"
   },
   "image": "https://buy.sakura.com.tw/media/16920/P0533+黑龍頭.png",
   "buyUrl": "https://tw.buy.yahoo.com/gdsale/SAKURA-櫻花-新品上市-AI機型-全台安裝-廚下雙溫RO淨熱飲機淨水器P0531升級版-P05-12223771.html",
@@ -4725,7 +4759,9 @@
     "維護：定期換濾心及管路，超過一週不用關水關電；勿搭配外部計時器斷電使用"
   ],
   "description": "每天固定早晚沖熱飲，這款會學習家人的熱水使用時段來調節加熱。600G 直輸 RO 搭配 4 公升熱水槽，霧黑觸控龍頭可查看換芯提示。",
-  "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/SAKURA-櫻花-新品上市-AI機型-全台安裝-廚下雙溫RO淨熱飲機淨水器P0531升級版-P05-12223771.html"],
+  "descriptionSources": [
+    "https://tw.buy.yahoo.com/gdsale/SAKURA-櫻花-新品上市-AI機型-全台安裝-廚下雙溫RO淨熱飲機淨水器P0531升級版-P05-12223771.html"
+  ],
   "pros": [
     "600G RO與4L熱飲整合，無需另放兩台主機",
     "110V60Hz750W，明示濾心料號及週期",
@@ -4899,11 +4935,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 18810,
-    "converted": 18810,
+    "amount": 16929,
+    "converted": 16929,
     "basis": "retailer_current",
-    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-    "note": "2026-12-29 PChome P0265 單件 NT$18,810。未另扣個人券、點數或信用卡回饋。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome P0265 品號公開折扣價 NT$16,929。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -4921,7 +4957,10 @@
     "電力：110V／60Hz 轉 24V DC，75W"
   ],
   "description": "洗菜和煮飯時可分別取用過濾水與 RO 純水。600G 無桶機型的過濾水每分鐘約 2 公升，切到純水則約 1.5 公升。",
-  "descriptionSources": ["https://shop.sakura.com.tw/zh-TW/products/p0265", "https://24h.pchome.com.tw/prod/DMCI0O-A900KIEKX"],
+  "descriptionSources": [
+    "https://shop.sakura.com.tw/zh-TW/products/p0265",
+    "https://24h.pchome.com.tw/prod/DMCI0O-A900KIEKX"
+  ],
   "pros": [
     "可在同一龍頭選擇 RO 純水或過濾水。",
     "13 cm 寬主機便於安排櫥下空間，含電子顯屏龍頭。"
@@ -5002,11 +5041,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 21510,
-    "converted": 21510,
+    "amount": 19359,
+    "converted": 19359,
     "basis": "retailer_current",
-    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-    "note": "2026-12-29 PChome P0266 單件 NT$21,510。未另扣個人券、點數或信用卡回饋。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome P0266 品號公開折扣價 NT$19,359。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "installation": {
     "status": "included_basic",
@@ -5024,7 +5063,10 @@
     "電力：110V／60Hz 轉 24V DC，85W"
   ],
   "description": "想在裝飲用水和接水洗蔬果時都維持相近流量，這款 800G 雙出水機的 RO 純水與過濾水每分鐘各約 2 公升，機身寬 13 公分。",
-  "descriptionSources": ["https://shop.sakura.com.tw/zh-TW/products/p0266", "https://24h.pchome.com.tw/prod/DMCI0O-A900KIEP3"],
+  "descriptionSources": [
+    "https://shop.sakura.com.tw/zh-TW/products/p0266",
+    "https://24h.pchome.com.tw/prod/DMCI0O-A900KIEP3"
+  ],
   "pros": [
     "可在同一龍頭選擇 RO 純水或過濾水。",
     "13 cm 寬主機便於安排櫥下空間，含電子顯屏龍頭。"

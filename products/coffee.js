@@ -463,11 +463,11 @@
     "name": "Philips 飛利浦 EP3347/84 LatteGo 雙溫萃取全自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 26556,
-      "converted": 26556,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "amount": 28452,
+      "converted": 28452,
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
       "basis": "retailer_current",
-      "note": "2026-12-13 Philips EP3347/84 同規格原購買頁公開價 TWD 26,556，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。"
+      "note": "全國電子金色款單台 NT$28,452，標示三個工作日出貨，不含登記抽獎、加購或支付回饋。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_635dc934_7995_4bd3_9be963f05e9b68b4?$pnglarge$",
     "buyUrl": "https://www.elifemall.com.tw/product/2149579",
@@ -688,9 +688,9 @@
       "currency": "TWD",
       "amount": 23900,
       "converted": 23900,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 欣格家居主商品價格及供貨核對",
       "basis": "retailer_current",
-      "note": "欣格家居 ECAM 290.43.SB，商品編號 ECAM29043SB，單機公開價 23,900 元。12/1 至 12/31 現折不重複扣除，配件另計。"
+      "note": "欣格家居 ECAM29043SB 單機 NT$23,900，不含另售配件，未另扣點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900GX8R8/000007_1700470715.jpg",
     "buyUrl": "https://www.stilusa.com.tw/products/ecam29043",
@@ -710,7 +710,10 @@
       "耗材／配件相容性：咖啡豆；De'Longhi 除垢劑；水質軟化濾芯；沖泡器保養用品；購買前依台灣代理型號確認供應"
     ],
     "description": "常喝大杯黑咖啡，可從五款一鍵飲品中選長萃，天熱時換成冰咖啡模式。內建十三段錐形磨豆機，也保留手動蒸氣奶泡功能。",
-    "descriptionSources": ["https://www.idelonghi.com.tw/ja/products/ecam29043", "https://www.stilusa.com.tw/products/ecam29043"],
+    "descriptionSources": [
+      "https://www.idelonghi.com.tw/ja/products/ecam29043",
+      "https://www.stilusa.com.tw/products/ecam29043"
+    ],
     "pros": [
       "Doppio+、冰咖啡與手動奶泡在價格與濃縮調整間取得平衡",
       "台灣新品通路提供 TWD 公開價與本地保固",
@@ -2141,10 +2144,13 @@
       "耗材／配件相容性：單杯／雙杯濾網；其餘相容耗材型號查不到；購買前依台灣代理型號確認供應"
     ],
     "description": "找到喜歡的濃縮配方後，可以讓磨豆機記住每次的出粉量。爵士灰機款採十五段研磨與 58 毫米沖煮系統，刀盤可拆下清理。",
-    "descriptionSources": ["https://www.giaretti.com.tw/products/%E3%80%90%E7%BE%A9%E5%A4%A7%E5%88%A9giaretti-%E7%8F%88%E6%A8%82%E5%A0%A4%E3%80%91%E7%BE%A9%E5%BC%8F%E7%A3%A8%E8%B1%86%E5%92%96%E5%95%A1%E6%A9%9Fgl-5700-1", "https://24h.pchome.com.tw/prod/DMAT09-A900IXUVD"],
+    "descriptionSources": [
+      "https://www.giaretti.com.tw/products/%E3%80%90%E7%BE%A9%E5%A4%A7%E5%88%A9giaretti-%E7%8F%88%E6%A8%82%E5%A0%A4%E3%80%91%E7%BE%A9%E5%BC%8F%E7%A3%A8%E8%B1%86%E5%92%96%E5%95%A1%E6%A9%9Fgl-5700-1",
+      "https://24h.pchome.com.tw/prod/DMAT09-A900IXUVD"
+    ],
     "pros": [
-      "58 mm 把手、15 段磨豆與 2.7 L 水箱提供較低價的一體式配置",
-      "台灣新品通路提供 TWD 公開價與本地保固",
+      "58 mm 把手、15 段磨豆與 2.7 L 水箱整合在同一台機器",
+      "可記憶出粉量，刀盤可拆下清潔",
       "寬 30.1 x 深 33.1 x 高 41.2 cm、9.34 kg 已納入檯面與搬運評估"
     ],
     "cons": [
@@ -2153,7 +2159,7 @@
       "須依水質與原廠週期除垢並計入耗材成本"
     ],
     "bestFor": "預算有限但想要內建磨豆、58 mm 把手與壓力錶的人",
-    "recommendation": "分型建議：58 mm 把手、15 段磨豆與 2.7 L 水箱提供較低價的一體式配置。",
+    "recommendation": "想把磨豆與萃取集中在同一台機器，可比較 15 段研磨和出粉記憶功能。先確認台灣供貨、保固與刀盤耗材。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
@@ -2227,11 +2233,11 @@
     "name": "La Specialista Arte Evo 半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 27900,
-      "converted": 27900,
-      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "amount": 26900,
+      "converted": 26900,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "PChome EC9255M 單件 NT$27,900。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome EC9255M 品號公開報價 NT$26,900。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",
@@ -2787,11 +2793,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 21755,
-    "converted": 21755,
+    "amount": 22900,
+    "converted": 22900,
+    "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
     "basis": "retailer_current",
-    "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-15 Yahoo購物中心同NC-EA802公開價NT$21,755，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T02:59:59+08:00。"
+    "note": "Yahoo 購物中心 NC-EA802 單件 NT$22,900。未扣個人券、點數或信用卡回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -2815,7 +2821,10 @@
     "耗材／配件相容性：隨附清潔刷；其他奶泡盒、沖泡器與除垢用品須向Panasonic台灣服務中心確認NC-EA802相容料號，不借EA801配件規格"
   ],
   "description": "冰拿鐵想要薄薄的冷奶泡，熱卡布奇諾則喜歡厚一些，奶泡溫度與厚薄都能調整。全自動機可儲存四組個人配方，方便家人輪流用。",
-  "descriptionSources": ["https://pstw.panasonic.com.tw/Shop/Product/Detail/ENN3W1K077K5BE3XARSU", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368036"],
+  "descriptionSources": [
+    "https://pstw.panasonic.com.tw/Shop/Product/Detail/ENN3W1K077K5BE3XARSU",
+    "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12368036"
+  ],
   "pros": [
     "台灣官方110V／60Hz本型規格與本地供貨可核對",
     "雙鍋爐、可調冷熱奶泡與4組個人配方，偏向奶咖便利使用",
@@ -2824,7 +2833,7 @@
   "cons": [
     "官方未列泵浦壓力、磨盤材質與完整耗材相容料號，不借其他版本推定",
     "1.5L水箱與150g豆槽需依每日杯數補充，奶系統仍要清潔",
-    "台灣長期使用與集中問題樣本有限；公開95折有期限，購前重核"
+    "台灣長期使用評價仍少，購前請確認保固及耗材供應。"
   ],
   "bestFor": "希望一鍵製作奶咖、重視可拆清潔與台灣原廠服務，且可接受中階預算的家庭。",
   "recommendation": "全自動補充推薦：先比較同預算Philips／DeLonghi的清潔方式、奶咖需求與耗材取得，再確認44.5cm深度及水箱上方取放空間。",

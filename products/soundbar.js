@@ -217,9 +217,9 @@
       "currency": "TWD",
       "amount": 11305,
       "converted": 11305,
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心 HT-B600 單件 NT$11,305。單件 95 折，活動至 2026/12/31 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。由廠商聯繫確認配送時間。"
+      "note": "Yahoo 購物中心 HT-B600 單件 NT$11,305。單件 95折，活動至 2027/01/04 19:59:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAAODA900JMC1Q/000001_1781726516.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12163613",
@@ -321,9 +321,9 @@
       "currency": "TWD",
       "amount": 19314,
       "converted": 19314,
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心 HT-A7100 單件 NT$19,314。單件 95 折，活動至 2026/12/31 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "Yahoo 購物中心 HT-A7100 單件 NT$19,314。單件 95折，活動至 2027/01/04 19:59:59（台灣時間）。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAAN8A900K0Y8L/000001_1779181877.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12097565",
@@ -1144,9 +1144,9 @@
       "currency": "TWD",
       "amount": 9491,
       "converted": 9491,
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
-      "note": "Yahoo 購物中心 HT-S40R 單件 NT$9,491。單件 95 折，活動至 2026/12/31 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
-      "basis": "retailer_current"
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 HT-S40R 單件 NT$9,491。單件 95折，活動至 2027/01/04 19:59:59（台灣時間）。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900GHTFE/000001_1776774078.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12241542",
@@ -1668,9 +1668,9 @@
       "currency": "TWD",
       "amount": 25180,
       "converted": 25180,
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心 HT-A8000 單件 NT$25,180。單件 95 折，活動至 2026/12/31 19:58:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "Yahoo 購物中心 HT-A8000 單件 NT$25,180。單件 95折，活動至 2027/01/04 19:59:59（台灣時間）。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM1DA900HTC64/000001_1781747501.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11163165",
@@ -1884,13 +1884,13 @@
       "currency": "TWD",
       "amount": 39900,
       "converted": 39900,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "PChome 新商品編號 DMAAHG-A900J5HT3 原頁明示「BAR 1000 MK2 聲霸 7.1.4聲道家庭劇院」，網路價 39900元，可加入購物車，API 庫存 2。金額未扣會員券、點數或信用卡回饋。",
+      "confidence": "2027-01-01 核對myfone 網路門市同款商品及購買選項",
+      "note": "myfone 網路門市 BAR 1000 MK2 單件 NT$39,900。英大公司貨，含可拆式環繞喇叭與重低音。無須搭門號，未扣額外折價券，安裝與配線費另詢。",
       "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAAHGA900J5777/000001_1755253698.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAAHG-A900J5HT3",
-    "buyLabel": "PChome 24h 購物",
+    "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_1736/037/215/ECP0173603721509_1_20800212.jpg",
+    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203721527",
+    "buyLabel": "myfone 網路門市",
     "specs": [
       "7.1.4 聲道",
       "可拆式無線喇叭",
@@ -1900,7 +1900,10 @@
       "重量：主機 5.5 kg；後環繞喇叭每只 0.9 kg；重低音 9.1 kg"
     ],
     "description": "電影夜把可拆式無線喇叭放到沙發後方，平日再收回主機兩端。這組 7.1.4 聲道聲霸還有 10 吋重低音，適合客餐廳共用的空間。",
-    "descriptionSources": ["https://www.jbl.com/BAR-1000MK2.html?dwvar_BAR-1000MK2_color=Black-AM-Current", "https://24h.pchome.com.tw/prod/DMAAHG-A900J5HT3"],
+    "descriptionSources": [
+      "https://www.smilesound.com.tw/index.php/product/detail/JBL%20BAR%201000MK2",
+      "https://www.myfone.com.tw/mfo/buy/prod/P0000203721527"
+    ],
     "pros": [
       "實體後環繞彈性高",
       "低頻與環繞感完整"
@@ -1913,7 +1916,7 @@
     "recommendation": "補充推薦：7.1.4 聲道家庭劇院聲霸 的優勢在實體後環繞彈性高，但仍建議把價格與空間需求較高納入取捨。",
     "score": 83,
     "voltage": "110V 台灣通路",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "英大公司貨保固 1 年，外力損壞及其他除外情形依原廠條款。",
     "tags": [
       "7.1.4",
       "可拆環繞",
@@ -2085,8 +2088,8 @@
     "price": {
       "currency": "USD",
       "amount": 1299.99,
-      "converted": 43045,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 43119,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
       "note": "Marshall 美國 Heston 120，官網兩次顯示 USD 1299.99，可加入購物袋。未含國際運費、進口稅，電壓、插頭、台灣保固及配送地區需另確認。"
     },
@@ -2131,14 +2134,14 @@
       "status": "found",
       "amount": 999.99,
       "currency": "USD",
-      "converted": 33112,
+      "converted": 33169,
       "sourceUrl": "https://www.marshall.com/us/en/product/heston-120",
       "sourceTitle": "Marshall 美國官網｜Heston 120 黑色聲霸（1006887）",
       "evidenceSnippet": "2026-12-13、12-15、12-21 與 12-27（台灣時間），Marshall 美國官網 Heston 120 黑色單機（1006887）由 USD 1,299.99 特價至 USD 999.99，可加入購物袋，預估 2 個工作天送達美國境內。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
       "checkedAt": "2026-12-28",
-      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-31 USD/TWD 匯率換算。"
+      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2027-01-01 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2191,8 +2194,8 @@
     "price": {
       "currency": "USD",
       "amount": 699.99,
-      "converted": 23178,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 23218,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
       "note": "Marshall 美國 Heston 60，官網兩次顯示 USD 699.99，可加入購物袋。未含國際運費、進口稅，電壓、插頭、台灣保固及配送地區需另確認。"
     },
@@ -2237,14 +2240,14 @@
       "status": "found",
       "amount": 499.99,
       "currency": "USD",
-      "converted": 16556,
+      "converted": 16584,
       "sourceUrl": "https://www.marshall.com/us/en/product/heston-60?pid=1008949",
       "sourceTitle": "Marshall 美國官網｜Heston 60 黑色聲霸（1008949）",
       "evidenceSnippet": "2026-12-13、12-15、12-21 與 12-27（台灣時間），Marshall 美國官網 Heston 60 黑色單機（1008949）由 USD 699.99 特價至 USD 499.99，可加入購物袋，預估 2 個工作天送達美國境內。",
       "sourceKind": "retailer_page",
       "confidence": "medium",
       "checkedAt": "2026-12-28",
-      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2026-12-31 USD/TWD 匯率換算。"
+      "note": "僅計美國官網黑色單機公開價，未扣個人券、信用卡回饋或點數。未含國際運費、進口稅，電壓、插頭與台灣保固須另確認；依 2027-01-01 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2650,14 +2653,14 @@
       "status": "found",
       "amount": 176091,
       "currency": "JPY",
-      "converted": 35890,
+      "converted": 35891,
       "sourceUrl": "https://kakaku.com/item/K0001712395/pricehistory/",
       "sourceTitle": "価格.com：JBL BAR 1300MK2 [ブラック] 価格推移",
       "evidenceSnippet": "価格.com 日別價格歷史顯示 exact-model「JBL BAR 1300MK2 [ブラック]」於 2026-06-17 的新品最低價為 ¥176,091；2025-10 初始價格為 ¥205,306。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採日本市場 exact-model 公開價格歷史並依 2026-12-31 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
+      "note": "採日本市場 exact-model 公開價格歷史並依 2027-01-01 JPY/TWD 匯率換算；未含國際運費、進口稅、插頭／電壓確認與台灣保固風險。官方規格雖為 100-240V，海外購入仍非台灣公司貨。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3762,9 +3765,9 @@
     "price": {
       "currency": "USD",
       "amount": 699,
-      "converted": 23145,
+      "converted": 23185,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2027-01-01 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 699，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
     },

@@ -230,17 +230,18 @@
     "brand": "THERMOS",
     "model": "KFM-030D-R 30cm",
     "name": "THERMOS KFM-030D-R 30cm",
-    "image": "https://cs-a.ecimg.tw/items/DEAWMWA900JMZB6/000001_1768290450.jpg",
+    "image": "https://www.shopthermos.jp/img/goods/L/500067000000_l.jpg",
     "price": {
       "currency": "TWD",
       "amount": 1189,
       "converted": 1189,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 供貨或版本未確認，保留原報價",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同KFM-030D-R 30cm公開價NT$1,189，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-04T23:59:59+08:00。"
+      "note": "目前 PChome 主標 KFH-030D-R，別名 KFM-030D-R。THERMOS KFM 官方頁確認紅色 30 公分型號，但目前同品號送貨版本無法核實。保留先前 NT$1,189 參考價，購前請確認型號、供貨與售價。",
+      "retained": true
     },
     "channel": "tw",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（版本與供貨待確認）",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWMW-A900JMZB6",
     "specs": [
       "口徑 30 公分，鍋身高 8.5 公分",
@@ -252,19 +253,18 @@
       "https://www.shopthermos.jp/shop/g/g500067000000/"
     ],
     "pros": [
-      "品牌知名度與通路穩定",
-      "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
-      "同類低價以可信通路查核"
+      "30 公分口徑搭配 8.5 公分深鍋身",
+      "三層不沾塗層方便日常煎炒"
     ],
     "cons": [
       "需確認自家爐具是否支援 IH",
       "不沾鍋需避免高溫空燒與金屬鏟",
       "鑄鐵/不鏽鋼款重量與保養門檻較高"
     ],
-    "bestFor": "想一次比較日常不沾鍋、湯鍋、不鏽鋼鍋與鑄鐵鍋的家庭。",
-    "recommendation": "鍋具第 3 推薦：THERMOS KFM-030D-R 30cm 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
+    "bestFor": "想用單柄深鍋煎炒，爐台能放下 30 公分鍋具的家庭。",
+    "recommendation": "想用同一只鍋炒青菜和少油煎魚，可以比較這款 30 公分深煎鍋。賣場同時出現 KFH、KFM 兩種型號，訂購前請確認紅色 KFM-030D-R 的實際售價與供貨。",
     "voltage": "無電壓需求；IH/電磁爐相容性依商品頁與鍋底標示",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示",
+    "warranty": "台灣供貨版本未確認。購前請核對型號、台灣保固年限與維修範圍。",
     "score": 92,
     "budget": "value",
     "tags": [
@@ -659,15 +659,14 @@
     "image": "https://cs-a.ecimg.tw/items/DEAWTGA900FCFJC/000001_1692859840.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 3580,
-      "converted": 3580,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 賣場標示預購，預計出貨日 2026/12/31 至 2027/01/04。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "amount": 4490,
+      "converted": 4490,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome TNS 28cm 單件折扣價 NT$4,490。單柄單耳煎鍋，單件 5 折，活動至 2027/01/31 23:59:59（台灣時間）。未另扣個人券、點數或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "channel": "tw",
-    "buyLabel": "PChome 24h｜同型號新品（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWTG-A900FCFJC",
     "specs": [
       "28 公分單柄單耳煎鍋",
@@ -1079,11 +1078,11 @@
     "image": "https://cs-a.ecimg.tw/items/DEDG3BA900GQDVZ/000001_1776769920.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1099,
-      "converted": 1099,
+      "amount": 968,
+      "converted": 968,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
-      "note": "Yahoo 購物中心 饗樂系列不沾鍋具4件組 單組 NT$1,099。未另扣個人券、點數或信用卡回饋。"
+      "note": "Yahoo 購物中心 饗樂系列不沾鍋具4件組 單組 NT$968。單件 88折，活動至 2027/01/04 08:00:59（台灣時間）。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -1535,9 +1534,8 @@
       "https://www.lecreuset.com.br/panela-redonda-signature-rhone-16cm/21177169494441.html"
     ],
     "pros": [
-      "品牌知名度與通路穩定",
-      "涵蓋入門不沾到高階不鏽鋼/鑄鐵",
-      "同類低價以可信通路查核"
+      "16 公分、1.3 公升，適合少量燉煮",
+      "白色琺瑯內壁方便觀察食材上色"
     ],
     "cons": [
       "需確認自家爐具是否支援 IH",
@@ -1545,7 +1543,7 @@
       "鑄鐵/不鏽鋼款重量與保養門檻較高"
     ],
     "bestFor": "想一次比較日常不沾鍋、湯鍋、不鏽鋼鍋與鑄鐵鍋的家庭。",
-    "recommendation": "鍋具第 15 推薦：Le Creuset 琺瑯鑄鐵圓鍋 16cm 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
+    "recommendation": "小份燉湯可選這個尺寸，購前比對醇酒紅鍋身與金色鍋鈕，另詢同色到貨時間。",
     "voltage": "無電壓需求；IH/電磁爐相容性依商品頁與鍋底標示",
     "warranty": "依 PChome 24h 與品牌/供應商頁面標示",
     "score": 80,
@@ -1833,14 +1831,13 @@
       "currency": "TWD",
       "amount": 6850,
       "converted": 6850,
-      "confidence": "2026-12-24 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-24 賣場標示預購，預計出貨日 2026/12/31 至 2027/01/04。保留先前參考價，實際售價及交期請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome TNS 雙耳醬汁鍋 28cm 單件折扣價 NT$6,850。雙耳湯鍋附蓋，單件 5 折，活動至 2027/01/31 23:59:59（台灣時間）。未另扣個人券、點數或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEAWTGA900FCHLZ/000001_1745980849.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAWTG-A900FCHLZ",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h",
     "specs": [
       "28cm",
       "不沾鍋",
@@ -1848,7 +1845,9 @@
       "附蓋"
     ],
     "description": "做一鍋番茄燉肉丸，先蓋上鍋蓋慢煮，再揭蓋收汁。28 公分雙耳醬汁鍋的鍋面寬，肉丸容易排開，不沾內層也方便拌醬。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAWTG-A900FCHLZ"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEAWTG-A900FCHLZ"
+    ],
     "pros": [
       "不沾塗層與設計感佳",
       "適合煎炒燉混用"
@@ -1931,10 +1930,10 @@
     "name": "醇火系列不沾炒鍋",
     "price": {
       "currency": "TWD",
-      "amount": 1599,
-      "converted": 1599,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 PChome 同Espresso 34cm公開價NT$1,599，未另扣個人券、點數與信用卡回饋。",
+      "amount": 1439,
+      "converted": 1439,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Espresso 34cm 品號公開折扣價 NT$1,439。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEES01A900IQ6X3/000001_1764832269.jpg",
@@ -1947,7 +1946,9 @@
       "大尺寸"
     ],
     "description": "逢年過節要炒一大盤米粉，34 公分不沾炒鍋有空間把配料翻拌均勻。蓋上隨附的玻璃蓋燜煮，還能看見湯汁吸收的情形。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEES01-A900IQ6X3"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEES01-A900IQ6X3"
+    ],
     "pros": [
       "價格實惠",
       "34cm 適合家庭快炒"
@@ -2036,24 +2037,24 @@
     "name": "瓷安系列不沾單柄牛奶鍋",
     "price": {
       "currency": "TWD",
-      "amount": 1946,
-      "converted": 1946,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "amount": 2061,
+      "converted": 2061,
+      "confidence": "2027-01-01 核對東森購物網同款商品及購買選項",
+      "note": "東森購物網 Cianmic 單件 NT$2,061。瓷安系列 18 公分單柄鍋附玻璃蓋，限台灣本島配送。未扣東森幣或信用卡回饋。",
+      "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DEAWMLA900JSTI6/000001_1773108785.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DEAWML-A900JSTI6",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://media.etmall.com.tw/nximg/007912/7912146/7912146-1_xxl.jpg?t=22820392697",
+    "buyUrl": "https://www.etmall.com.tw/i/7912146",
+    "buyLabel": "東森購物網",
     "specs": [
-      "不沾塗層",
-      "單柄",
-      "牛奶鍋",
-      "小鍋"
+      "直徑 18 公分，附玻璃蓋",
+      "單柄牛奶鍋，陶瓷不沾內層",
+      "可用於 IH 電磁爐、瓦斯爐與電陶爐"
     ],
     "description": "清晨只煮一碗牛奶燕麥粥，用瓷安系列的單柄牛奶鍋就足夠。陶瓷不沾內層方便攪拌，起鍋時也好把粥倒進碗裡。",
-    "descriptionSources": ["https://www.etmall.com.tw/i/7912146"],
+    "descriptionSources": [
+      "https://www.etmall.com.tw/i/7912146"
+    ],
     "pros": [
       "適合少量加熱與副食品",
       "Fissler 品牌質感佳"
@@ -2066,7 +2067,7 @@
     "recommendation": "補充推薦：瓷安系列不沾單柄牛奶鍋 的優勢在適合少量加熱與副食品，但仍建議把容量偏小納入取捨。",
     "score": 82,
     "voltage": "無需用電",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "東森購物網未列保固年限，塗層與鍋蓋受理範圍請向供應商確認。",
     "tags": [
       "小鍋",
       "不沾",
@@ -2354,7 +2355,9 @@
       "Costco 評價 5 / 6 則"
     ],
     "description": "櫥櫃深度有限，可把手柄拆下再收鍋。奶茶粉六件組含 28 公分平底鍋、26 公分炒鍋與 18 公分湯鍋，煎蛋、炒菜和煮麵都有合適尺寸。",
-    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Tefal-Ingenio-Non-Stick-Cookware-with-Lid-6-Piece-Set-Milk-Tea-Pink/p/141472"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Tefal-Ingenio-Non-Stick-Cookware-with-Lid-6-Piece-Set-Milk-Tea-Pink/p/141472"
+    ],
     "pros": [
       "用途明確",
       "價格與評價具參考性"
@@ -2377,17 +2380,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 2799,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Tefal Ingenio 6-Piece Set: Costco好市多 【Costco好市多】Tefal 法國特福 巧變精靈系列鍋具 含蓋6件組 奶茶粉 Tefal Ingenio Non-Stick Cookware with Lid 6-Piece Set Milk Tea Pink 型號/規格不相符；LBJ Tefal Ingenio 6-Piece Set: Costco好市多 【Costco好市多】Tefal 法國特福 巧變精靈系列鍋具 6件組 Tefal Ingenio Non-Stick Cookware 6-Piece Set 型號/規格不相符；LBJ Ingenio 6-Piece Set: Costco好市多 【Costco好市多】Tefal 法國特福 巧變精靈系列鍋具 6件組 Tefal Ingenio Non-Stick Cookware 6-Piece Set 型號/規格不相符。"
+      "converted": 2799,
+      "sourceUrl": "https://www.daybuy.tw/costco/283765/",
+      "sourceTitle": "今購百科｜好市多 2026 黑色購物節 11 月 27 日賣場優惠紀錄",
+      "evidenceSnippet": "2026 年 11 月 27、29 日兩份賣場紀錄均列好市多 #141472 特福巧變精靈奶茶粉含蓋六件組，原價 NT$3,899，減 1,100 元後 NT$2,799。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2027-01-01",
+      "note": "限當時實體賣場優惠，與含運網購價的配送條件不同，未確認各分店庫存。好市多購買須會員資格，未扣聯名卡、黑鑽或個人化回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2885,18 +2888,21 @@
       "note": "鍋具不需到府安裝；初次開鍋、養鍋、清潔與熱源使用需依 de Buyer 官方說明。"
     },
     "specs": [
-      "28cm BLUE CARBON 藍碳鋼深型鄉村煎鍋；可用容量 4L",
-      "鍋高 7cm；總長 51.5cm、直徑 28cm",
-      "重量 1.96kg；IH 接觸底徑 20cm",
-      "適用瓦斯、電爐、電陶爐、IH 與烤箱",
+      "28cm BLUE CARBON 藍碳鋼深型鄉村煎鍋，容量 4L",
+      "原廠 2025 型錄標示直徑 28cm、長 54.5cm、高 9cm",
+      "厚度 2mm，重量 1.96kg",
+      "適用瓦斯、電爐、電陶爐與烤箱，IH 建議使用中等功率",
       "法國製、無化學不沾塗層；需開鍋養鍋"
     ],
-    "description": "想自己開鍋養鍋，可選無不沾塗層的法國藍碳鋼鄉村煎鍋。直徑 28 公分、鍋壁高 7 公分，炒整份馬鈴薯塊時有翻動空間。",
-    "descriptionSources": ["https://media1.debuyer.com/img/cms/Catalogues/2024/CATALOGUE%20DEBUYER%202024-ENGLISH_24-07.pdf#page=24", "https://www.tw.coupang.com/products/de-Buyer-%E7%95%A2%E8%80%B6-%E8%BC%95%E7%A4%A6%E8%97%8D%E9%90%B5%E7%B3%BB%E5%88%97-%E5%96%AE%E6%9F%84%E6%B7%B1%E7%85%8E%E7%82%92%E9%8D%8B-5214.28-1960g%2C-28cm%2C-1%E5%80%8B-466833169661956?itemId=466833169694727&vendorItemId=466833169678337"],
+    "description": "炒馬鈴薯或煎肉時，這款 28 公分藍碳鋼深煎鍋的高鍋邊能減少油脂飛濺。鍋身厚 2 毫米，空鍋重 1.96 公斤，用電磁爐時建議選中等功率。",
+    "descriptionSources": [
+      "https://media1.debuyer.com/img/cms/Catalogues/2025/25-07%20CATALOGUE%20DE%20BUYER%202025%20ENGLISH.pdf#page=24",
+      "https://www.rakuten.com.tw/shop/eliving/product/0178o73s8/"
+    ],
     "pros": [
-      "28cm、4L 深型鍋身可煎、炒、燉與烤箱料理",
-      "無化學塗層且適用包含 IH 的多種熱源",
-      "台灣官方 exact-model 頁可核對尺寸、1.96kg 重量與法國製"
+      "28cm、4L 深型鍋身，煎炒時較能減少油脂飛濺",
+      "可用於多種熱源，也能放進烤箱",
+      "法國製，2mm 藍碳鋼鍋身搭配焊接鋼柄"
     ],
     "cons": [
       "必須開鍋與持續養鍋，洗後需立即擦乾防鏽",

@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2026-12-31T07:44:20.961+08:00",
-    "total": 1383,
-    "researchedThisRun": 3,
-    "found": 402,
-    "missing": 981,
+    "checkedAt": "2027-01-01T01:26:32.696Z",
+    "total": 1388,
+    "researchedThisRun": 5,
+    "found": 404,
+    "missing": 984,
     "byConfidence": {
       "official": 196,
-      "not_found": 978,
-      "retailer_explicit": 27,
-      "credible_article": 57,
+      "not_found": 981,
+      "retailer_explicit": 28,
+      "credible_article": 58,
       "high": 92,
       "medium": 30,
       "unknown": 3
     },
     "sourcePolicy": "只採明示該型號上市或發表時間的來源，日期精度依據原文。既有逐筆日期與來源維持不變。",
-    "scopeNote": "本批查核 TCF23461GTW、PG27UCWM 與 G-SR 4。保留既有商品的上市資料及來源日期。"
+    "scopeNote": "本批查核 EFR82224、NR-E509XT-W1、OKD08-M22、PV2750U、UDP-G25 的上市日期。既有商品保留原始證據日期。"
   },
   "results": [
     {
@@ -43197,6 +43197,135 @@
         "https://www.inpad.com.tw/product.php?act=view&id=14780",
         "https://zowie.benq.com/en-us/mouse-pad/g-sr-4.html",
         "https://www.reddit.com/r/Zowie/comments/1ykhmju/introducing_the_new_gsr_4_mousepad_with_dynamic/"
+      ]
+    },
+    {
+      "id": "robot-electrolux-efr82224",
+      "category": "robot",
+      "brand": "Electrolux",
+      "model": "EFR82224",
+      "name": "伊萊克斯安心管家 800 SLIM 全能掃拖機器人（水箱版）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026",
+      "sourceUrl": "https://www.momoshop.com.tw/product/15753789",
+      "sourceTitle": "【Electrolux 伊萊克斯】2026全新上市 安心管家 800 Slim全能掃拖機器人(EFR82224) - momo購物網 - 好評推薦 -2027年1月",
+      "evidenceSnippet": "momo 15753789 的原始商品名稱將 EFR82224 標為「2026全新上市」。",
+      "confidence": "retailer_explicit",
+      "sourceKind": "retailer_exact_model_explicit_launch",
+      "checkedAt": "2027-01-01",
+      "reason": "台灣原廠稱新品並明列前代 EFR81223。momo 清楚列出上市年，只採年份，未以活動、手冊或上架日推估月日。",
+      "auditQueries": [
+        "\"EFR82224\" 伊萊克斯 800 SLIM  台灣 發表 上市 新聞稿",
+        "site:electrolux.com.tw \"EFR82224\" 推出 新品發表 2026 空間 800 超薄 電壓",
+        "\"安心管家\" \"800 SLIM\" \"上市\" 2026 伊萊克斯 台灣 發表會 即日起"
+      ],
+      "checkedSources": [
+        "https://www.electrolux.com.tw/appliances/robot-vacuums/efr82224/",
+        "https://www.electrolux.com.tw/blog/robot-vacuum-recommendation-small-home/",
+        "https://www.momoshop.com.tw/product/15753789"
+      ]
+    },
+    {
+      "id": "refrigerator-panasonic-nr-e509xt-w1",
+      "category": "refrigerator",
+      "brand": "Panasonic",
+      "model": "NR-E509XT-W1",
+      "name": "日製 502L 日系上質五門變頻冰箱（月霜白）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.panasonic.com/tw/consumer/refrigerator/five-door/nr-e509xt.html",
+      "sourceTitle": "五門電冰箱 日系上質系列 無邊框霧面鋼板 NR-E509XT - Panasonic 台灣",
+      "evidenceSnippet": "Panasonic 台灣列 NR-E509XT 月霜白 W1 的規格及促銷活動，未見明確上市日期。",
+      "confidence": "not_found",
+      "checkedAt": "2027-01-01",
+      "reason": "myfone 預購頁只寫預計 11 月底上市，缺實際發售確認。節能標章起日、促銷、供貨及價格追蹤日期皆不作發售日。",
+      "query": "\"NR-E509XT-W1\" 台灣 上市 日期 Panasonic",
+      "checkedSources": [
+        "https://www.panasonic.com/tw/consumer/refrigerator/five-door/nr-e509xt.html",
+        "https://pmst.panasonic.com.tw/Shop/Product/Detail/3SVB3G499JYFAJ3D22G2",
+        "https://ea03.moeaea.gov.tw/e0410/01/purchasing/product/fprint.aspx?itemp0=76409",
+        "https://www.myfone.com.tw/mfo/buy/prod/P0000203788799",
+        "https://www.etmall.com.tw/i/8019632"
+      ]
+    },
+    {
+      "id": "dishwasher-only-okd08-m22",
+      "category": "dishwasher",
+      "brand": "only",
+      "model": "OKD08-M22",
+      "name": "8–9 人份雙層桌上型智慧洗碗機（美型白，不含安裝）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.relonintl.com.tw/pages/only-new-user-campaign-202502-0622-0822",
+      "sourceTitle": "onlyNEW 登錄活動（2/14-3/31洗碗機）- RELON 美第",
+      "evidenceSnippet": "美第 2025 年新品登錄活動包含 OKD08-M22 與 OKD06-M22，只列活動購買與登錄日期。",
+      "confidence": "not_found",
+      "checkedAt": "2027-01-01",
+      "reason": "登錄活動期間、手冊更新日及開箱文章日期均無法證明 OKD08-M22 的實際上市時間。",
+      "query": "\"OKD08-M22\" only 2025 台灣 正式上市 發售 月",
+      "checkedSources": [
+        "https://www.relonintl.com.tw/products/okd08-m22",
+        "https://www.relonintl.com.tw/pages/only-new-user-campaign-202502-0622-0822",
+        "https://www.relonintl.com.tw/pages/kitchen-appliances-manual",
+        "https://www.momoshop.com.tw/product/14074744"
+      ]
+    },
+    {
+      "id": "monitor-benq-pv2750u",
+      "category": "monitor",
+      "brand": "BenQ",
+      "model": "PV2750U",
+      "name": "Creative Pro 27 吋 4K 120Hz 硬體校色剪輯螢幕",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-12-23",
+      "sourceUrl": "https://n.yam.com/Article/20261224125726",
+      "sourceTitle": "影像調色怕色偏、暗部細節失真？BenQ PV2750U 整合校色工具 | 蕃新聞",
+      "evidenceSnippet": "報導的售後支援段明載 BenQ PV2750U 於 2026 年 12 月 23 日在台上市，並列出台灣建議售價。",
+      "confidence": "credible_article",
+      "sourceKind": "media_launch_report",
+      "checkedAt": "2027-01-01",
+      "reason": "台灣上市日期由報導末段與 ZEEK「產品規格與上市資訊」交叉確認。未採 12 月 24 日刊文日、美日發表日或登錄贈品期間。",
+      "auditQueries": [
+        "\"PV2750U\" (在台上市 OR 正式上市 OR 即日起 OR 上市日期) 12 月 BenQ 台灣",
+        "\"PV2750U\" site:benq.com/zh-tw/ 上市 保固 12月"
+      ],
+      "checkedSources": [
+        {
+          "title": "影像調色怕色偏、暗部細節失真？BenQ PV2750U 整合校色工具 | 蕃新聞",
+          "url": "https://n.yam.com/Article/20261224125726"
+        },
+        {
+          "title": "BenQ推出影像剪輯專業螢幕PV2750U新一代AQCOLOR色彩管理工程 - ZEEK玩家誌",
+          "url": "https://zeekmagazine.com/archives/271826"
+        },
+        {
+          "title": "《科技》BenQ推出影像剪輯專業螢幕 新一代AQCOLOR色彩管理工程_富聯網",
+          "url": "https://www.moneylink.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=6400932001"
+        }
+      ]
+    },
+    {
+      "id": "purifier-hitachi-udp-g25",
+      "category": "purifier",
+      "brand": "HITACHI",
+      "model": "UDP-G25",
+      "name": "日製薄型 HEPA 空氣清淨機（白色，三段風量）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.qkshopping.com.tw/product/udp-g25/",
+      "sourceTitle": "HITACHI日立 UDP-G25 日本製造 輕薄美型空氣清淨機 HEPA濾網 PM2.5 全新公司貨 - QKShopping",
+      "evidenceSnippet": "日立 UDP-G25 的台灣通路列出規格與保固，未明示發售時間。",
+      "confidence": "not_found",
+      "checkedAt": "2027-01-01",
+      "reason": "日立舊目錄轉址，台灣通路未提供明確上市日期。贈品開箱、轉售或促銷活動日期均未採用。",
+      "query": "HITACHI \"UDP-G25\" 台灣 \"上市\" 空氣清淨機 日立 發表 新上市",
+      "checkedSources": [
+        "https://www.jci-hitachi.tw/products/products_level2.aspx?pid=11",
+        "https://www.jci-hitachi.tw/service/download/RoHS.aspx/1000",
+        "https://www.qkshopping.com.tw/product/udp-g25/",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10536210",
+        "https://www.ye888.com.tw/product/udpg25",
+        "https://www.myfone.com.tw/mbuy/main.php?action=product_notice&key=detail&pid=3606177"
       ]
     }
   ]

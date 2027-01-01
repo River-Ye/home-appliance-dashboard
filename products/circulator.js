@@ -1644,10 +1644,10 @@
     "name": "9吋 DC 直流馬達空氣循環扇",
     "price": {
       "currency": "TWD",
-      "amount": 3799,
-      "converted": 3799,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-11 Costco好市多同FB2393DR公開單品價NT$3,799（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。",
+      "amount": 3699,
+      "converted": 3699,
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "好市多品號 149328 單台含運 NT$3,699，須有好市多會員資格。未扣聯名卡或黑鑽會員回饋。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h4c/h76/333377583546398.jpg",
@@ -1660,7 +1660,9 @@
       "Costco 評價 4.4 / 118 則"
     ],
     "description": "房間裡想加一台能遠端操作的小風扇，這款 9 吋 DC 循環扇附遙控器。放在床尾附近帶動空氣流動，躺下後也能調整風量。",
-    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-9-inch-DC-Inverter-Air-Circulator-FB2393DR/p/149328"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-9-inch-DC-Inverter-Air-Circulator-FB2393DR/p/149328"
+    ],
     "pros": [
       "評論數 118 則，評價基礎較厚",
       "DC 馬達適合長時間使用"

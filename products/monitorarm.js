@@ -442,9 +442,12 @@
       "氣壓式"
     ],
     "description": "用超寬螢幕玩賽車遊戲，想配合方向盤位置調整視角，可選 NEON 系列氣壓臂。支援至 57 吋，可調高度、俯仰與旋轉角度。",
-    "descriptionSources": ["https://store.raymii.com.tw/products/raymii-ls-129-m1-neon-heavy-duty-gaming-monitor-arm", "https://24h.pchome.com.tw/prod/DCAGRJ-A900JZFGW"],
+    "descriptionSources": [
+      "https://store.raymii.com.tw/products/raymii-ls-129-m1-neon-heavy-duty-gaming-monitor-arm",
+      "https://24h.pchome.com.tw/prod/DCAGRJ-A900JZFGW"
+    ],
     "pros": [
-      "27kg 承重且價格低",
+      "承重上限 27 公斤",
       "強調大型曲面螢幕",
       "調整角度完整"
     ],
@@ -453,7 +456,7 @@
       "需確認螢幕與桌板實際安裝條件"
     ],
     "bestFor": "49/57 吋電競寬螢幕，且希望支架價格壓低的人。",
-    "recommendation": "低價高承重候選：規格漂亮，但如果預算可上 LS-116-M1，30kg 餘裕更安心。",
+    "recommendation": "49 或 57 吋曲面螢幕請先核對不含底座的重量、重心、VESA 孔位及桌板強度。接近 27 公斤上限時可另比較承重 30 公斤的 LS-116-M1。",
     "score": 87,
     "voltage": "無需用電；台灣通路",
     "warranty": "依 PChome/供應商頁面；安裝前確認桌板厚度與 VESA 規格",
@@ -843,22 +846,24 @@
       "currency": "TWD",
       "amount": 1424,
       "converted": 1424,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-20 PChome 同TC92-10公開價NT$1,424，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome TC92-10 品號公開折扣價 NT$1,424。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB69A900IHPC0/000001_1742812418.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB69-A900IHPC0",
     "buyLabel": "PChome",
     "specs": [
-      "支援 17-49 吋",
-      "承重 20kg",
-      "夾桌/鎖桌兩用",
+      "支援 17 至 49 吋，賣場列 G9，57 吋不適用",
+      "承重 20 kg",
+      "夾桌或鎖桌固定",
       "中柱款",
       "線材收納"
     ],
     "description": "49 吋以內的大螢幕想改用中柱式支架，可選擇夾桌或鎖桌安裝。承重上限 20 公斤，附線材收納設計，方便整理桌後的影音線。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCBB69-A900IHPC0"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DCBB69-A900IHPC0"
+    ],
     "pros": [
       "20kg 承重",
       "夾桌/鎖桌兩用",
@@ -866,10 +871,10 @@
     ],
     "cons": [
       "調整自由度通常不如長臂氣壓款",
-      "49 吋以上不適合"
+      "超過 49 吋不適用，大型曲面螢幕須確認重心和實際承重"
     ],
     "bestFor": "想支撐 34-49 吋螢幕，但不需要頻繁拉伸調角度的人。",
-    "recommendation": "穩定中柱候選：如果你不常移動螢幕，中柱款比長懸臂更單純。",
+    "recommendation": "中柱款適用 17 至 49 吋，賣場列 G9，購前仍須比對實際曲面型號、VESA 孔距和不含腳架重量，承重上限 20 公斤。依桌板厚度核對夾桌或穿桌鎖固條件，49 吋請兩人安裝，57 吋超出規格。",
     "score": 83,
     "voltage": "無需用電；台灣通路",
     "warranty": "依 PChome/供應商頁面；安裝前確認桌板厚度與 VESA 規格",
@@ -1155,11 +1160,11 @@
     "name": "LX Pro 桌上型單螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 4750,
-      "converted": 4750,
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "amount": 5199,
+      "converted": 5199,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "PChome LX Pro 單件 NT$4,750。單件達活動門檻，已折 NT$240，活動至 2027/01/03 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome LX Pro 品號公開報價 NT$5,199。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DCAGUSA900K7CD8/000001_1789035732.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAGUS-A900K7CD8",
@@ -1265,11 +1270,11 @@
     "name": "17-32 吋 8KG 氣壓式舒適螢幕懸臂支架",
     "price": {
       "currency": "TWD",
-      "amount": 1791,
-      "converted": 1791,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 1930,
+      "converted": 1930,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "PChome 24h JTSA101 17–32 吋、8 kg 版本，單件滿 1,212 元享九折，折後 NT$1,791，優惠至 2026-12-31。未扣會員券或回饋。"
+      "note": "PChome JTSA101 品號公開折扣價 NT$1,930。17 至 32 吋、承重 8 公斤款。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAX3NA900HNTHZ/000001_1724123200.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCAX3N-A900HNTHZ",
@@ -1282,7 +1287,9 @@
       "不建議用於大寬螢幕"
     ],
     "description": "一般書桌想騰出原廠底座下的空間放鍵盤，可用這款氣壓式單臂架。適用 17 至 32 吋、重量不超過 8 公斤的螢幕。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCAX3N-A900HNTHZ"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DCAX3N-A900HNTHZ"
+    ],
     "pros": [
       "j5create 通路與品牌辨識度高",
       "安裝方式清楚",
@@ -1293,7 +1300,7 @@
       "32 吋以上需重新確認重量與 VESA"
     ],
     "bestFor": "24-32 吋一般辦公螢幕，想要乾淨桌面與基本調整的人。",
-    "recommendation": "一般螢幕推薦：標準螢幕可買，但若你買 34/49/57 吋寬螢幕請直接跳過。",
+    "recommendation": "17 至 32 吋螢幕先核對 VESA 孔距及不含底座重量，承重上限 8 公斤。依桌板厚度和後方空間選夾桌或穿桌，安裝時請另一人協助扶穩。34、49 或 57 吋請另選明確支援該尺寸的支架。",
     "score": 79,
     "voltage": "無需用電；台灣通路",
     "warranty": "依 PChome/供應商頁面；安裝前確認桌板厚度與 VESA 規格",
@@ -1585,8 +1592,8 @@
       "currency": "TWD",
       "amount": 2901,
       "converted": 2901,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome BSH01 單件 NT$2,901。單件 9 折後再折 NT$240，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome BSH01 品號公開折扣價 NT$2,901。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGU1A900I6WCY/000001_1754374453.jpg",
@@ -1599,7 +1606,10 @@
       "VESA"
     ],
     "description": "使用較重的單台螢幕，又常在坐姿和站姿之間切換，氣壓式支架方便跟著改變畫面高度。承重範圍為 2 至 20 公斤，需核對背板孔距。",
-    "descriptionSources": ["https://www.benq.com/zh-tw/desk-tech/monitorarm/bsh01/spec.html", "https://24h.pchome.com.tw/prod/DCAGU1-A900I6WCY"],
+    "descriptionSources": [
+      "https://www.benq.com/zh-tw/desk-tech/monitorarm/bsh01/spec.html",
+      "https://24h.pchome.com.tw/prod/DCAGU1-A900I6WCY"
+    ],
     "pros": [
       "品牌售後比雜牌安心",
       "20kg 可支援多數 34/45 吋螢幕"
@@ -1609,7 +1619,7 @@
       "價格高於一般支架"
     ],
     "bestFor": "想依螢幕尺寸、重量、桌板厚度與 VESA 規格挑支架的人。",
-    "recommendation": "補充推薦：45吋 20KG 氣壓式螢幕支架 的優勢在品牌售後比雜牌安心，但仍建議把不適合 57 吋超重螢幕納入取捨。",
+    "recommendation": "氣壓臂支援至 45 吋，49 吋或 57 吋請另選。先核對 VESA 孔距及螢幕不含腳架重量是否在 2 至 20 公斤內，再依桌板厚度確認夾桌或穿桌安裝條件。大型螢幕建議兩人安裝。",
     "score": 86,
     "voltage": "無需用電",
     "warranty": "依台灣通路/品牌保固",
@@ -1688,10 +1698,10 @@
     "name": "35吋 20KG 雙臂氣壓式螢幕支架",
     "price": {
       "currency": "TWD",
-      "amount": 4791,
-      "converted": 4791,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome BDH01 單件 NT$4,791。單件 9 折後再折 NT$600，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
+      "amount": 5290,
+      "converted": 5290,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome BDH01 品號公開報價 NT$5,290。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAGU1A900IX2MD/000001_1749518938.jpg",
@@ -1704,7 +1714,10 @@
       "氣壓式"
     ],
     "description": "兩台螢幕大小和重量不同，可分別調整左右氣壓臂。每臂承重 2 至 20 公斤，隨附底座加固板，使用時須對照相應的桌板厚度。",
-    "descriptionSources": ["https://www.benq.com/zh-tw/desk-tech/monitorarm/bdh01/buy.html", "https://24h.pchome.com.tw/prod/DCAGU1-A900IX2MD"],
+    "descriptionSources": [
+      "https://www.benq.com/zh-tw/desk-tech/monitorarm/bdh01/buy.html",
+      "https://24h.pchome.com.tw/prod/DCAGU1-A900IX2MD"
+    ],
     "pros": [
       "雙螢幕桌面整線方便",
       "單臂承重規格高"
@@ -1714,7 +1727,7 @@
       "雙臂需要較深桌面"
     ],
     "bestFor": "想依螢幕尺寸、重量、桌板厚度與 VESA 規格挑支架的人。",
-    "recommendation": "補充推薦：35吋 20KG 雙臂氣壓式螢幕支架 的優勢在雙螢幕桌面整線方便，但仍建議把35 吋以上寬螢幕要保守評估納入取捨。",
+    "recommendation": "每臂適用至 35 吋，49、57 吋請另選。兩台螢幕分別核對 VESA 孔距及不含腳架重量，每臂限 2 至 20 公斤。先量桌板厚度，確認夾桌或穿桌固定及加固板空間，大型螢幕請兩人安裝。",
     "score": 85,
     "voltage": "無需用電",
     "warranty": "依台灣通路/品牌保固",
@@ -2243,14 +2256,14 @@
       "status": "found",
       "amount": 282,
       "currency": "GBP",
-      "converted": 11867,
+      "converted": 11874,
       "sourceUrl": "https://pricespy.co.uk/product.php?p=16273588",
       "sourceTitle": "PriceSpy UK：Dell HDA26 Single Monitor Arm",
       "evidenceSnippet": "PriceSpy exact-model 頁的 Price History 明示新品最低價 £282，且商品名稱、品牌與 GTIN 對應 Dell HDA26。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-08-25",
-      "note": "採英國市場 exact-model 公開價格歷史並依 2026-12-31 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
+      "note": "採英國市場 exact-model 公開價格歷史並依 2027-01-01 GBP/TWD 匯率換算；未含國際運費、進口稅、退換貨與台灣保固風險，不能直接視為台灣到手價。"
     },
     "issueResearch": {
       "status": "no_common_issue",

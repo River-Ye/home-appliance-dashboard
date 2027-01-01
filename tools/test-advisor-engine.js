@@ -152,12 +152,41 @@ test("preferences and relevance affect ordering without manufacturing evidence",
 
 test("negative and unknown specification lines cannot satisfy a required keyword", () => {
   for (const [term, raw] of [["自動投入", "自動投入：依商品頁標示"], ["自動投入", "未確認有洗劑自動投入"],
-    ["Wi-Fi", "無內建 Wi-Fi"], ["Wi-Fi", "Wi-Fi 遠端控制需另購"], ["USB-C", "未提供 USB-C"]]) {
+    ["Wi-Fi", "無內建 Wi-Fi"], ["Wi-Fi", "Wi-Fi 遠端控制需另購"], ["USB-C", "未提供 USB-C"],
+    ["獨立烘乾", "以餘熱蒸發水氣，無獨立烘乾功能"], ["6GHz", "雙頻 Wi-Fi 7，無 6 GHz 頻段"],
+    ["腿托", "標準款無腿托"], ["感應卡", "賣場標題與規格的感應卡資訊不一致，購前須確認"]]) {
     assert.equal(recommend([{ ...xiaomi, specs: [raw] }], { terms: [term] }).matches.length, 0);
   }
   assert.ok(recommend([{ ...xiaomi, specs: ["WiFi 6", "MiniLED"] }], { terms: ["Wi-Fi", "Mini LED"] }).matches.length);
+  const excluded = { ...xiaomi, name: "雙層洗碗機（美型白，不含安裝）", specs: [] };
+  assert.equal(recommend([excluded], { terms: ["含安裝"] }).matches.length, 0);
+  assert.equal(recommend([excluded], { terms: ["美型白"] }).matches.length, 1);
   const air = query({ category: "purifier", roomPing: 18 }).matches.find(m => m.product.model === "F-P75MH");
   if (air) assert.ok(air.reasons.some(s => s.includes("9–19")));
-  const legacy = products.find(p => p.category === "washerdryer" && p.specs.includes("自動投入：依商品頁標示"));
-  assert.ok(!models(query({ category: "washerdryer", terms: ["自動投入"] })).includes(legacy.model));
+});
+
+test("automatic dosing requires positive evidence, even when the field label names it", () => {
+  const state = { category: "washerdryer", terms: ["自動投入"] };
+  const cases = [
+    "自動投入：依商品頁標示",
+    "自動投入：無 ezDispense 自動洗劑投入",
+    "自動投入：原廠規格列無智慧洗劑添加功能",
+    "自動投入：所查規格未明列洗劑自動投入",
+    "自動投入：按洗劑量顯示添加洗劑，未確認自動計量投放",
+    "自動投入：說明書指示將洗劑放入洗劑盒，未明列自動計量",
+  ];
+  const unknown = cases.map((line, i) => ({ ...xiaomi, id: "unknown-" + i, model: "unknown-" + i, specs: [line] }));
+  const confirmed = { ...xiaomi, specs: ["自動投入：Load & Go 洗劑智慧投放，使用 HE 高效能洗劑"] };
+  assert.deepEqual(models(recommend([...unknown, confirmed], state)), [confirmed.model]);
+});
+
+test("washer headings do not imply steam and uncertain drying types stay out of filters", () => {
+  const row = { ...xiaomi, specs: ["蒸氣/除菌：有溫水洗，未確認蒸氣洗功能",
+    "烘乾方式：循環溫風，未見熱泵或冷凝方式說明", "原廠未在所查規格頁明列熱泵或冷凝方式"] };
+  for (const term of ["蒸氣", "除菌", "熱泵", "冷凝"]) {
+    assert.equal(recommend([row], { terms: [term] }).matches.length, 0, term);
+  }
+  assert.equal(recommend([row], { terms: ["溫水洗", "循環溫風"] }).matches.length, 1);
+  const confirmed = { ...xiaomi, specs: ["蒸氣/除菌：支援蒸氣洗", "烘乾方式：熱泵"] };
+  assert.equal(recommend([confirmed], { terms: ["蒸氣", "熱泵"] }).matches.length, 1);
 });

@@ -1707,17 +1707,16 @@
       "amount": 990,
       "converted": 990,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
-      "retained": true
+      "confidence": "2027-01-01 核對硬派精璽同款商品及購買選項",
+      "note": "硬派精璽 ROG Scabbard II Arctic Gray XXL 單件 NT$990。灰白布面 XXL 版，尺寸 900 × 400 × 3 mm，配送費用另依訂單確認。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊不需到府安裝；桌面空間、平整度及滑鼠相容性自行確認。"
     },
-    "image": "https://img.pchome.com.tw/cs/items/DSBC0XA900IOI5R/000001_1784019311.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSBC0X-A900IOI5R",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://www.inpad.com.tw/data/goods/gallery/202504/1745808480072866096.jpg",
+    "buyUrl": "https://www.inpad.com.tw/product.php?act=view&id=12476",
+    "buyLabel": "硬派精璽",
     "specs": [
       "類型：布面長桌墊；ROG Scabbard II Arctic Gray XXL 灰白版",
       "表面材質：具特殊塗層的織布",
@@ -1732,7 +1731,10 @@
       "隨附配件：滑鼠墊、ROG標誌貼紙"
     ],
     "description": "桌上常放飲料和點心，這張灰白色長桌墊有防潑水、防油和防塵塗層，方便擦拭。90 × 40 公分的布面可放鍵盤和滑鼠，邊緣採耐磨平縫。",
-    "descriptionSources": ["https://rog.asus.com/tw/mice-mouse-pads/mouse-pads/rog-scabbard-ii-arctic-gray-xxl/"],
+    "descriptionSources": [
+      "https://rog.asus.com/tw/mice-mouse-pads/mouse-pads/rog-scabbard-ii-arctic-gray-xxl/",
+      "https://www.inpad.com.tw/product.php?act=view&id=12476"
+    ],
     "pros": [
       "官方同灰白版明示L/W/H尺寸",
       "表面塗層兼顧辦公飲料潑濺風險",
@@ -1781,7 +1783,7 @@
     },
     "score": 89,
     "voltage": "不需供電；無市電或USB接電需求。",
-    "warranty": "台灣PChome新品通路，所查販售頁明示原廠保固但未核實保固年限；正常磨耗、塗層及人為損傷的受理範圍購前確認。",
+    "warranty": "硬派精璽未列此滑鼠墊的獨立保固年限。磨耗、塗層與人為損傷的受理範圍請先確認。",
     "tags": [
       "辦公推薦",
       "電競推薦",
@@ -2125,10 +2127,13 @@
       "隨附配件：滑鼠墊；其他配件所查頁未標示"
     ],
     "description": "小辦公桌想配一張低調的純黑滑鼠墊，這款約 23.5 × 20.5 公分。聚酯纖維布面做了抗菌和防潑水處理，背面用天然橡膠防滑。",
-    "descriptionSources": ["https://www.elecom.co.jp/products/MP-LMWBK.html", "https://24h.pchome.com.tw/prod/DCAN3C-A900JLLIO"],
+    "descriptionSources": [
+      "https://www.elecom.co.jp/products/MP-LMWBK.html",
+      "https://24h.pchome.com.tw/prod/DCAN3C-A900JLLIO"
+    ],
     "pros": [
-      "單張純黑台灣現售價格較低",
-      "官方本體尺寸与約65g可核",
+      "純黑單張，約 23.5 × 20.5 公分，適合小桌面",
+      "本體約 65 公克，背面天然橡膠防滑",
       "包邊與可擦拭防潑水布面"
     ],
     "cons": [

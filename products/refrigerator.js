@@ -706,15 +706,15 @@
       "尺寸：寬 59.5 x 深 65 x 高 190 cm",
       "門型：雙門",
       "變頻：有標示",
-      "節能：一級能效有標示",
-      "PChome 可信通路低價；排除福利品、展示機與配件頁"
+      "節能：一級能效有標示"
     ],
     "description": "習慣把魚片和肉片分裝冷凍，可以用鋁盤加速冷凍，再收進下層冷凍室。這款琉璃白雙門機寬 59.5 公分，另有可調溫的保鮮室收納近期食材。",
-    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_03.php?pid=HRBN5366DF"],
+    "descriptionSources": [
+      "https://hitachi-homeappliances.com.tw/products/products_03.php?pid=HRBN5366DF"
+    ],
     "pros": [
-      "台灣主流品牌售後與零件取得性較清楚",
-      "同型號以可信通路低價查核",
-      "容量、門型與節能等級便於橫向比較"
+      "機身寬 59.5 公分",
+      "下層冷凍搭配鋁盤，另有可調溫保鮮室"
     ],
     "cons": [
       "需確認配送樓層、門寬與舊機回收費",
@@ -722,7 +722,7 @@
       "部分特殊門型需要較大開門迴旋空間"
     ],
     "bestFor": "想依家中人口、料理頻率與廚房空間挑選電冰箱的人。",
-    "recommendation": "冰箱第 7 推薦：HITACHI HRBN5366DF 以可信通路新品價格、品牌維修能見度與容量規格綜合評估，值得納入同類比較。",
+    "recommendation": "常分裝魚肉、需要下冷凍室可參考這款 313 公升雙門機。先確認琉璃白供貨，再量玄關和開門空間。",
     "voltage": "110V 台灣通路；大型家電需確認樓層、搬運動線、舊機回收與門寬",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝、搬運與回收費依通路方案",
     "score": 90,
@@ -797,10 +797,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/E1024B61CD-SP-22132101.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 33488,
-      "converted": 33488,
-      "confidence": "2026-12-27 核對原商品主區公開價與供貨條件",
-      "note": "PChome 星燦灰 BBK 版 RV41C 單台 NT$33,488，單件 92 折至 2026-12-31。搬運及定位條件另詢。",
+      "amount": 36400,
+      "converted": 36400,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome RV41C 品號公開報價 NT$36,400。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -816,7 +816,10 @@
       "排除福利品、展示機與配件頁"
     ],
     "description": "想在小廚房分開收納蔬果和冷凍食品，這台寬 60 公分的星燦灰三門冰箱，蔬果室與冷凍室各有 79 公升。夏天常喝冰飲也能用自動製冰。",
-    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=04&prod=RV41C", "https://24h.pchome.com.tw/prod/DPACGV-A900BFMAY"],
+    "descriptionSources": [
+      "https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=04&prod=RV41C",
+      "https://24h.pchome.com.tw/prod/DPACGV-A900BFMAY"
+    ],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -909,10 +912,10 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/3F8C495537-SP-22128108.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 20148,
-      "converted": 20148,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "特力屋 HRBN5303MF-BBKTW 星燦灰右開款 NT$20,148，含基本安裝、舊機回收及運送，偏遠地區另計。",
+      "amount": 21900,
+      "converted": 21900,
+      "confidence": "2027-01-01 核對同版本單件或套裝售價與供貨條件",
+      "note": "特力屋線上商品 016800064 為 275 公升右開款 HRBN5303MF-BBKTW，單台 NT$21,900，含基本安裝、舊機回收及運送。偏遠地區另計，配送與安裝時間由廠商約定。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -928,7 +931,10 @@
       "排除福利品、展示機與配件頁"
     ],
     "description": "合租公寓常把熟食、水果和醬料放在同一台冰箱，奈米鈦濾網有助減少異味。這款星燦灰雙門冰箱容量 275 公升，寬 56 公分，採右開門。",
-    "descriptionSources": ["https://www.trplus.com.tw/p/016800064", "https://hitachi-homeappliances.com.tw/upload/products/pgroup24192510022329.jpg"],
+    "descriptionSources": [
+      "https://www.trplus.com.tw/p/016800064",
+      "https://hitachi-homeappliances.com.tw/upload/products/pgroup24192510022329.jpg"
+    ],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -1021,13 +1027,13 @@
       "currency": "TWD",
       "amount": 11900,
       "converted": 11900,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場目前缺貨或僅提供到貨通知。保留先前參考價，購買前請向通路確認。",
+      "confidence": "2027-01-01 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Yahoo 同款兩個刊登均已停售。尚未確認同款新品可購，保留先前參考價，實際售價與交期待確認。",
       "basis": "retailer_current",
       "retained": true
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo 購物中心（原刊登已停售）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SAMSUNG%E4%B8%89%E6%98%9F-237%E5%85%AC%E5%8D%87-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1-RT22M4015S8-TW-11647216.html",
     "specs": [
       "冰箱：SAMSUNG三星 237公升 1級變頻雙門電冰箱 RT22M4015S8/TW",
@@ -1035,15 +1041,15 @@
       "尺寸：寬 55.5 x 深 63.7 x 高 154.5 cm",
       "門型：雙門",
       "變頻：有標示",
-      "節能：一級能效有標示",
-      "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
+      "節能：一級能效有標示"
     ],
     "description": "一人住也會自己下廚，237 公升雙門冰箱可分開存放生鮮、便當與冷凍食品。機身寬 55.5 公分，環繞式冷流能把冷空氣送往不同層架。",
-    "descriptionSources": ["https://www.samsung.com/tw/support/home-appliances/-minimalist-series-double-door-refrigerator-rt22m4015s8tw-product-specifications/"],
+    "descriptionSources": [
+      "https://www.samsung.com/tw/support/home-appliances/-minimalist-series-double-door-refrigerator-rt22m4015s8tw-product-specifications/"
+    ],
     "pros": [
-      "台灣主流品牌售後與零件取得性較清楚",
-      "同型號以可信通路低價查核",
-      "容量、門型與節能等級便於橫向比較"
+      "237 公升雙門設計",
+      "一級能效變頻設計"
     ],
     "cons": [
       "需確認配送樓層、門寬與舊機回收費",
@@ -1051,7 +1057,7 @@
       "部分特殊門型需要較大開門迴旋空間"
     ],
     "bestFor": "想依家中人口、料理頻率與廚房空間挑選電冰箱的人。",
-    "recommendation": "冰箱第 10 推薦：Samsung RT22M4015S8TW 以可信通路新品價格、品牌維修能見度與容量規格綜合評估，值得納入同類比較。",
+    "recommendation": "寬 55.5 公分，適合先比對小廚房的可用寬度。原刊登已停售，選購其他 237 公升機型時，還要另計門片開啟與散熱空間。",
     "voltage": "110V 台灣通路；大型家電需確認樓層、搬運動線、舊機回收與門寬",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝、搬運與回收費依通路方案",
     "score": 87,
@@ -1249,13 +1255,13 @@
       "currency": "TWD",
       "amount": 16500,
       "converted": 16500,
-      "confidence": "2026-12-18 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-18 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "confidence": "2027-01-01 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Yahoo 此刊登已售完。尚未確認同款新品可購，保留先前參考價，實際售價與交期待確認。",
       "basis": "retailer_current",
       "retained": true
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心自營（當日價格／供貨待確認）",
+    "buyLabel": "Yahoo 購物中心（原刊登已售完）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E9%A0%90%E8%B3%BC%E5%95%86%E5%93%81-%E9%A0%90%E8%A8%884-1%E5%BE%8C%E4%BE%9D%E5%BA%8F%E7%99%BC%E8%B2%A8-SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-430%E5%85%AC%E5%8D%87%E4%B8%80%E7%B4%9A%E8%83%BD%E6%95%88%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-SR-V430-10961354.html",
     "specs": [
       "冰箱：【SANLUX 台灣三洋】430L 一級變頻大蔬果室雙門冰箱 SR-V430B",
@@ -1263,15 +1269,16 @@
       "尺寸：寬 70 x 深 70 x 高 168.5 cm",
       "門型：雙門",
       "變頻：有標示",
-      "節能：一級能效有標示",
-      "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
+      "節能：一級能效有標示"
     ],
     "description": "每週上菜市場買一大袋青菜，加大的蔬果保鮮室方便把整把葉菜和水果集中收好。這款 430 公升雙門冰箱寬、深各約 70 公分，採一級能效變頻設計。",
-    "descriptionSources": ["https://www.sanyo.com.tw/storage/app/uploads/public/664/17b/c67/66417bc6780f8675205134.pdf#page=10", "https://tw.buy.yahoo.com/gdsale/%E9%A0%90%E8%B3%BC%E5%95%86%E5%93%81-%E9%A0%90%E8%A8%884-1%E5%BE%8C%E4%BE%9D%E5%BA%8F%E7%99%BC%E8%B2%A8-SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-430%E5%85%AC%E5%8D%87%E4%B8%80%E7%B4%9A%E8%83%BD%E6%95%88%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-SR-V430-10961354.html"],
+    "descriptionSources": [
+      "https://www.sanyo.com.tw/storage/app/uploads/public/664/17b/c67/66417bc6780f8675205134.pdf#page=10",
+      "https://tw.buy.yahoo.com/gdsale/%E9%A0%90%E8%B3%BC%E5%95%86%E5%93%81-%E9%A0%90%E8%A8%884-1%E5%BE%8C%E4%BE%9D%E5%BA%8F%E7%99%BC%E8%B2%A8-SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-430%E5%85%AC%E5%8D%87%E4%B8%80%E7%B4%9A%E8%83%BD%E6%95%88%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E5%86%B0%E7%AE%B1-SR-V430-10961354.html"
+    ],
     "pros": [
-      "台灣主流品牌售後與零件取得性較清楚",
-      "同型號以可信通路低價查核",
-      "容量、門型與節能等級便於橫向比較"
+      "430 公升容量，設有加大蔬果室",
+      "一級能效變頻設計"
     ],
     "cons": [
       "需確認配送樓層、門寬與舊機回收費",
@@ -1279,7 +1286,7 @@
       "部分特殊門型需要較大開門迴旋空間"
     ],
     "bestFor": "想依家中人口、料理頻率與廚房空間挑選電冰箱的人。",
-    "recommendation": "冰箱第 12 推薦：SANLUX SR-V430B 以可信通路新品價格、品牌維修能見度與容量規格綜合評估，值得納入同類比較。",
+    "recommendation": "有大量蔬果冷藏需求，可用這台 430 公升機型的蔬果室和 70 公分機身深度作比較。賣場已售完，需先確認補貨日期。",
     "voltage": "110V 台灣通路；大型家電需確認樓層、搬運動線、舊機回收與門寬",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝、搬運與回收費依通路方案",
     "score": 85,
@@ -1357,19 +1364,18 @@
     "brand": "SANLUX",
     "model": "SR-C238BV",
     "name": "SANLUX SR-C238BV",
-    "image": "https://img.yec.tw/zp/MerchandiseImages/58E65612D5-SP-11664526.jpg",
+    "image": "https://online.uni-prosperity.com.tw/on/demandware.static/-/Sites-uniprosperity-tw-m-inner/default/dw1d189ffd/images/scm/large/89218516/262854/00.png",
     "price": {
       "currency": "TWD",
-      "amount": 11900,
-      "converted": 11900,
-      "confidence": "2026-12-25 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-25 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "amount": 12900,
+      "converted": 12900,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "retained": true
+      "note": "萬家福線上商城 SR-C238BV 珍珠白單台 NT$12,900，限信用卡付款，未扣點數或折價券。廠商出貨，請先確認庫存及可配送樓層。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心自營（當日價格／供貨待確認）",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-250L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C238BV-10096667.html",
+    "buyLabel": "萬家福線上購物（元元生活家電館）",
+    "buyUrl": "https://online.uni-prosperity.com.tw/zh/sanlux-%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B/A000022080801.html",
     "specs": [
       "冰箱：【SANLUX 台灣三洋】250L 一級變頻雙門電冰箱 SR-C238BV",
       "容量：250L",
@@ -1377,10 +1383,13 @@
       "門型：雙門",
       "變頻：有標示",
       "節能：一級能效有標示",
-      "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
+      "110V，珍珠白鋼板門，開門方向由左至右",
+      "下單前確認門寬、樓層搬運及舊機回收"
     ],
-    "description": "廚房走道窄，機身深約 59 公分的雙門冰箱方便靠著櫥櫃安排。250 公升容量內設有大型蔬果室和冰溫室，可以把葉菜和鮮魚分開收納。",
-    "descriptionSources": ["https://www.sanyo.com.tw/product-detail/515"],
+    "description": "小廚房靠牆擺冰箱，可先用寬 54.5、深 59 公分估算這台 250 公升雙門機的位置。冷藏室能分七段調溫，右側要留出開門空間。",
+    "descriptionSources": [
+      "https://online.uni-prosperity.com.tw/zh/sanlux-%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B/A000022080801.html"
+    ],
     "pros": [
       "台灣主流品牌售後與零件取得性較清楚",
       "同型號以可信通路低價查核",
@@ -1392,9 +1401,9 @@
       "部分特殊門型需要較大開門迴旋空間"
     ],
     "bestFor": "想依家中人口、料理頻率與廚房空間挑選電冰箱的人。",
-    "recommendation": "冰箱第 13 推薦：SANLUX SR-C238BV 以可信通路新品價格、品牌維修能見度與容量規格綜合評估，值得納入同類比較。",
+    "recommendation": "機身寬 54.5 公分，適合要在小廚房安排 250 公升雙門冰箱的家庭。下單前量好門寬和搬運轉角，先與廠商確認送達樓層及舊機回收。",
     "voltage": "110V 台灣通路；大型家電需確認樓層、搬運動線、舊機回收與門寬",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝、搬運與回收費依通路方案",
+    "warranty": "萬家福賣場列台灣公司貨，保固 1 年，依保證書及購買憑證辦理。",
     "score": 84,
     "budget": "value",
     "tags": [
@@ -1456,11 +1465,9 @@
         }
       ]
     },
-    "retailerRating": {
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-250L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C238BV-10096667.html",
-      "value": 4.9,
-      "count": 28,
-      "checkedAt": "2026-12-26"
+    "installation": {
+      "status": "included_basic",
+      "note": "含配送與拆箱定位，商城標示無搬運上樓服務。請先確認門寬、配送地區、樓層和追加費用，舊機回收須在下單時備註。"
     }
   },
   {
@@ -1581,13 +1588,13 @@
       "currency": "TWD",
       "amount": 9499,
       "converted": 9499,
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Yahoo 此刊登已停售，尚未確認同版本替代賣場。保留先前參考價，購買前請確認供貨及實際售價。",
+      "confidence": "2027-01-01 核對原刊登供貨條件，金額保留為先前參考價",
+      "note": "Yahoo 此刊登已停售。尚未確認同款新品可購，保留先前參考價，實際售價與交期待確認。",
       "basis": "retailer_current",
       "retained": true
     },
     "channel": "tw",
-    "buyLabel": "Yahoo購物中心（原刊登已停售）",
+    "buyLabel": "Yahoo 購物中心（原刊登已停售）",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-192L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C192BV1-10126857.html",
     "specs": [
       "冰箱：【SANLUX 台灣三洋】192L 一級變頻雙門電冰箱 SR-C192BV1",
@@ -1595,15 +1602,15 @@
       "尺寸：寬 54.5 x 深 62.3 x 高 134.5 cm",
       "門型：雙門",
       "變頻：有標示",
-      "節能：一級能效有標示",
-      "Yahoo購物 可信通路低價；排除福利品、展示機與配件頁"
+      "節能：一級能效有標示"
     ],
     "description": "想替工作室添一台冰箱放便當、牛奶和冰塊，這台 192 公升雙門機高度約 134.5 公分，冷藏室能分六段調溫，方便按食材需求調整。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-192L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C192BV1-10126857.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/SANLUX%E5%8F%B0%E7%81%A3%E4%B8%89%E6%B4%8B-192L-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1SR-C192BV1-10126857.html"
+    ],
     "pros": [
-      "台灣主流品牌售後與零件取得性較清楚",
-      "同型號以可信通路低價查核",
-      "容量、門型與節能等級便於橫向比較"
+      "192 公升雙門，機身高 134.5 公分",
+      "一級能效變頻設計"
     ],
     "cons": [
       "需確認配送樓層、門寬與舊機回收費",
@@ -1611,7 +1618,7 @@
       "部分特殊門型需要較大開門迴旋空間"
     ],
     "bestFor": "想依家中人口、料理頻率與廚房空間挑選電冰箱的人。",
-    "recommendation": "冰箱第 15 推薦：SANLUX SR-C192BV1 以可信通路新品價格、品牌維修能見度與容量規格綜合評估，值得納入同類比較。",
+    "recommendation": "可用這台 192 公升雙門機的高度和冷藏室調溫範圍，與工作室能放的其他小冰箱比較。原刊登已停售。",
     "voltage": "110V 台灣通路；大型家電需確認樓層、搬運動線、舊機回收與門寬",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝、搬運與回收費依通路方案",
     "score": 82,
@@ -1708,15 +1715,15 @@
       "尺寸：寬 71.5 x 深 74 x 高 183.5 cm",
       "門型：雙門",
       "變頻：有標示",
-      "節能：一級能效有標示",
-      "PChome 24h 可信通路低價；排除福利品、展示機與配件頁"
+      "節能：一級能效有標示"
     ],
     "description": "每天要替家人準備便當，460 公升雙門冰箱的強化玻璃層架方便分層擺放餐盒。蔬果室設在冷藏室內，拿配菜和雞蛋時開同一扇門即可。",
-    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=RV469"],
+    "descriptionSources": [
+      "https://hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=RV469"
+    ],
     "pros": [
-      "台灣主流品牌售後與零件取得性較清楚",
-      "同型號以可信通路低價查核",
-      "容量、門型與節能等級便於橫向比較"
+      "460 公升容量搭配強化玻璃層架",
+      "冷藏室內設蔬果室，配菜和蛋可一起取用"
     ],
     "cons": [
       "需確認配送樓層、門寬與舊機回收費",
@@ -1724,7 +1731,7 @@
       "部分特殊門型需要較大開門迴旋空間"
     ],
     "bestFor": "想依家中人口、料理頻率與廚房空間挑選電冰箱的人。",
-    "recommendation": "冰箱第 16 推薦：HITACHI RV469 以可信通路新品價格、品牌維修能見度與容量規格綜合評估，值得納入同類比較。",
+    "recommendation": "每天準備多份便當，可比較層架空間和蔬果室位置。購前確認星燦銀版本、搬運路線及樓層加價。",
     "voltage": "110V 台灣通路；大型家電需確認樓層、搬運動線、舊機回收與門寬",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝、搬運與回收費依通路方案",
     "score": 81,
@@ -5378,11 +5385,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 89608,
-      "converted": 89608,
+      "amount": 97400,
+      "converted": 97400,
       "basis": "retailer_current",
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 PChome 24h 購物 NT$89,608。日立 662 公升 R-GG670YJ 紫霧琉璃鏡 XM，單件 92 折至 12 月 31 日。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome R-GG670YJ 品號公開報價 NT$97,400。未另扣個人券、點數或刷卡回饋。"
     },
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAC46-A900KKFEA",
     "buyLabel": "PChome 24h 購物",
@@ -5400,7 +5407,10 @@
       "110 V／60 Hz，原廠手冊淨重 144 kg"
     ],
     "description": "廚房牆面夠寬但走道較淺，這款日製六門冰箱寬 88 公分、深 65 公分，提供 662 公升容量。上下兩層冷凍室可分開收納常拿的冰品和大包肉品。",
-    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/manual/Instruction_Manual_R-GG670YJ_M.pdf", "https://24h.pchome.com.tw/prod/DPAC46-A900KKFEA"],
+    "descriptionSources": [
+      "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/manual/Instruction_Manual_R-GG670YJ_M.pdf",
+      "https://24h.pchome.com.tw/prod/DPAC46-A900KKFEA"
+    ],
     "pros": [
       "65 cm 機身深度兼顧 662 L 容量",
       "獨立雙循環冷卻及真空冰溫室",
@@ -5605,7 +5615,9 @@
     "散熱空間需預留上方至少 30 cm、兩側各 5 cm、背後 10 cm"
   ],
   "description": "常備高瓶飲料和大罐醬料，可以調整門邊層架的高度。這台 570 公升右開雙門冰箱有 421 公升冷藏空間，保鮮室還能依魚肉或蔬果切換溫度。",
-  "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=HRTN8601DF1"],
+  "descriptionSources": [
+    "https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=HRTN8601DF1"
+  ],
   "pros": [
     "冷凍室有 149 公升，方便分裝一週的肉品與冷凍食材",
     "門邊層架能調整高度，製冰盒也可以移開",
@@ -5635,11 +5647,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 32108,
-    "converted": 32108,
+    "amount": 34900,
+    "converted": 34900,
     "basis": "retailer_current",
-    "confidence": "2026-12-19 核對 PChome 商品原頁、同型號商品編號與庫存",
-    "note": "PChome 12 月單件 92 折，已扣折扣，不扣補助與點數。廠商出貨，請另約配送日。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome HRTN8601DF1 品號公開報價 NT$34,900。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DPAC95A900KRL51/000001_1796032000.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DPAC95-A900KRL51",
@@ -5831,7 +5843,7 @@
     "note": "愛買標示含配送與安裝。請先確認搬運門寬、樓梯或電梯限制、散熱與開門空間。跨區、拆門及特殊吊運費用另洽，舊機回收須事先約定。"
   },
   "buyLabel": "Yahoo 購物中心／愛買（付款後 30 個工作天出貨）",
-  "voltage": "110V（台灣 Yahoo 同款規格未明示頻率，安裝前核對機身銘牌）",
+  "voltage": "110V／60Hz，原廠說明書要求獨立 15A 以上插座。",
   "warranty": "愛買列保固 1 年，台灣售後範圍依原廠保證書。",
   "image": "https://img.yec.tw/cl/api/res/1.2/Ss4cWchYarVHa5F5XpaQUg--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/a99b/item/p0830266676682-item-5f50xf4x0500x0500-m.jpg",
   "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0830266676682",
@@ -5849,7 +5861,7 @@
     "重量：85 kg",
     "保鮮：-3°C 微凍結、新鮮凍結、智慧保濕蔬果室與自動製冰。",
     "節能：AI ECONAVI，能源效率第 1 級，年耗電量 252 度。",
-    "電壓：110V，通路未列頻率。",
+    "電壓：110V／60Hz，使用獨立 15A 以上牆上插座，依原廠指引確認接地。",
     "安裝：須確認門寬、散熱、門片與抽屜展開淨距，大型家電搬運和同址舊機回收應先預約。"
   ],
   "description": "小廚房想把肉品和蔬果分開收納，可用微凍結與保濕蔬果室。這款五門冰箱寬 60 公分，還要留出開門和散熱空間。",
@@ -5919,6 +5931,126 @@
     "checkedAt": "2026-12-30",
     "note": "未取得 NR-E419XT-W1 月霜白版的可驗證歷日價格。不同尾碼的紀錄、個人拍賣、單次比價及現價均未作史低。"
   }
+},
+{
+  "id": "refrigerator-panasonic-nr-e509xt-w1",
+  "category": "refrigerator",
+  "brand": "Panasonic",
+  "model": "NR-E509XT-W1",
+  "name": "日製 502L 日系上質五門變頻冰箱（月霜白）",
+  "rank": 58,
+  "topPick": false,
+  "budget": "premium",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 48580,
+    "converted": 48580,
+    "basis": "retailer_current",
+    "confidence": "2027-01-01 東森購物核對月霜白單機報價與供貨",
+    "note": "東森品號 908019632 公開優惠價，未扣登記回饋、點數、刷卡或汰舊補助。通常在 3 至 7 個工作天內聯絡約配，實際到貨日另約。"
+  },
+  "image": "https://media.etmall.com.tw/nximg/008019/8019632/8019632-1_xxl.jpg?t=23017908420",
+  "buyUrl": "https://www.etmall.com.tw/i/8019632",
+  "buyLabel": "東森購物（月霜白，含基本安裝）",
+  "installation": {
+    "status": "included_basic",
+    "note": "含基本運送、拆箱與定位。請先預約同址舊機回收，偏遠地區、特殊吊運及額外施工另詢費用。"
+  },
+  "specs": [
+    "容量：502L 日本製五門變頻冰箱，月霜白 W1 霧面鋼板。",
+    "分區：冷藏室含微凍結區共 260L，製冰室 17L、新鮮凍結室 28L、冷凍室 92L、蔬果室 105L。",
+    "尺寸：寬 65 x 深 69.9 x 高 182.8 cm",
+    "重量：95 kg",
+    "保鮮：-3°C 微凍結、智慧保濕蔬果室、新鮮凍結與自動製冰。",
+    "節能：上置式變頻壓縮機，AI ECONAVI，能源效率第1級，年耗電 276 度。",
+    "電壓：110V／60Hz，使用獨立 15A 以上牆上插座，依原廠指引確認接地。",
+    "配件：製冰用儲水器、淨水過濾器及冰鏟。替換濾材與調整墊板另售。",
+    "安裝：上方至少留 5 公分，左右各至少 0.5 公分，靠牆側至少 1.5 公分以便開門。先量門寬和搬運轉角，舊機回收請預約。"
+  ],
+  "description": "週末採買可把魚肉放進微凍結室，葉菜另放 105 公升保濕蔬果室。自動製冰需手動補水，冰箱靠牆側要留開門空間。",
+  "descriptionSources": [
+    "https://pmst.panasonic.com.tw/PSMIOUT/DL/DLFiles/3356/0_H_27551.pdf",
+    "https://ea03.moeaea.gov.tw/e0410/01/purchasing/product/fprint.aspx?itemp0=76409",
+    "https://www.etmall.com.tw/i/8019632",
+    "https://www.panasonic.com/tw/consumer/refrigerator/five-door/nr-e509xt.html"
+  ],
+  "pros": [
+    "蔬果室和冷凍室可分開拉取，另有 28 公升新鮮凍結室，便於分批備餐。",
+    "寬 65 公分可放入 502 公升容量，適合需要大容量、但廚房寬度有限的家庭。"
+  ],
+  "cons": [
+    "機身高 182.8 公分，還要加上方散熱空間，須先量上櫃高度。",
+    "自動製冰需要補充飲用水，並定期清洗儲水器和製冰盒。",
+    "淨重 95 公斤，樓梯轉角或電梯太小時可能需要特殊搬運。"
+  ],
+  "bestFor": "常分批冷凍食材，想把肉品、蔬果和冰塊分開管理的家庭。",
+  "recommendation": "若經常買整週蔬果，105 公升蔬果室值得優先比較。下單前量好大門淨寬、電梯與走道，確認單扇冷藏門和抽屜能完全展開。約配時一併確認特殊搬運費、同址舊機回收與壓縮機保固條件。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "found",
+    "amount": 47546,
+    "currency": "TWD",
+    "converted": 47546,
+    "sourceUrl": "https://bibiprice.com.tw/compare/166449277",
+    "sourceTitle": "比比價｜Panasonic NR-E509XT-W1 月霜白 502L 五門冰箱價格歷史",
+    "evidenceSnippet": "比比價列 NR-E509XT-W1 月霜白 502L 在 2026-10-01 至 2026-12-23 的期間最低價為 NT$47,546。東森分站同額，時間 2026-11-10 16:00 UTC 對應台灣 11 月 11 日。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2027-01-01",
+    "note": "採東森同款新品的歷史報價，範圍限比價頁所列期間。未計刷卡、點數、登錄回饋或汰舊補助。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2027-01-01",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"NR-E509XT-W1\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E509XT-W1%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"NR-E509XT-W1\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E509XT-W1%22"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"NR-E509XT-W1\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E509XT-W1%22"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"NR-E509XT-W1\" Panasonic (異音 OR 滴水 OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E509XT-W1%22%20Panasonic%20(%E7%95%B0%E9%9F%B3%20OR%20%E6%BB%B4%E6%B0%B4%20OR%20%E6%95%85%E9%9A%9C)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"NR-E509XT-W1\" Panasonic (維修 OR 災情 OR 噪音)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E509XT-W1%22%20Panasonic%20(%E7%B6%AD%E4%BF%AE%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%99%AA%E9%9F%B3)"
+      }
+    ]
+  },
+  "score": 85,
+  "voltage": "110V／60Hz，原廠說明書要求獨立 15A 以上插座。",
+  "warranty": "台灣公司貨，東森列全機保固 1 年。壓縮機年限各通路標示不同，請以台灣松下保證書及登錄條件為準。",
+  "tags": [
+    "502L",
+    "日本製",
+    "五門",
+    "月霜白",
+    "變頻",
+    "微凍結",
+    "自動製冰",
+    "台灣保固"
+  ]
 }
 ]);
 })();

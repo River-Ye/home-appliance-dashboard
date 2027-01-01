@@ -17,11 +17,11 @@
     "name": "5-10 坪綠淨力玩美雙禦空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 5900,
-      "converted": 5900,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 5041,
+      "converted": 5041,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同AP-1019C公開價NT$5,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome AP-1019C 品號公開折扣價 NT$5,041。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3EA900AU9PA/000001_1782107657.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900AU9PA",
@@ -33,7 +33,9 @@
       "小中坪數"
     ],
     "description": "約 5 到 10 坪的臥室或書房，除了灰塵也在意生活中的異味，可以選這款雙禦濾網清淨機。HEPA 負責攔截微粒，活性碳則用來吸附氣味。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAU3E-A900AU9PA"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAU3E-A900AU9PA"
+    ],
     "pros": [
       "耗材好找",
       "價格合理"
@@ -326,11 +328,11 @@
     "name": "17 坪 360 度高效過濾空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 7899,
-      "converted": 7899,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 7199,
+      "converted": 7199,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同AC2936公開價NT$7,899，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome AC2936 品號公開折扣價 NT$7,199。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900GH5RL/000001_1781800112.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900GH5RL",
@@ -345,7 +347,9 @@
       "原通路能源標籤：AC2936/86，CADR 360 m³/h"
     ],
     "description": "客廳中央有空位，這台可從四周 360 度進風，能直接查看空氣品質變化。適用約 17 坪，潔淨空氣輸出率每小時 360 立方公尺。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAC2O-A900GH5RL"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAC2O-A900GH5RL"
+    ],
     "pros": [
       "價格與覆蓋坪數平衡",
       "操作直覺"
@@ -434,11 +438,11 @@
     "name": "Noble 4D 美學空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 26820,
-      "converted": 26820,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營 AP-2023K 單件 NT$26,820。未扣贈品價值。活動至2027-01-01T00:00:59+08:00。未扣個人券、點數及信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 29800,
+      "converted": 29800,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 AP-2023K 單件 NT$29,800。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3EA900I6ITM/000001_1782876939.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12038391",
@@ -450,7 +454,9 @@
       "高階濾網"
     ],
     "description": "開放式客餐廳不方便靠牆放清淨機，這款 Noble 4D 能從四面吸入空氣，適合放在家具之間、四周留有空間的位置，建議使用面積約 15 到 25 坪。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12038391"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12038391"
+    ],
     "pros": [
       "外型高級",
       "大坪數與偵測能力強"
@@ -533,11 +539,11 @@
     "name": "ClassicPro CP9i 空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 26990,
-      "converted": 26990,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
+      "amount": 24830,
+      "converted": 24830,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-19 PChome 同ClassicPro CP9i公開價NT$26,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome ClassicPro CP9i 品號公開折扣價 NT$24,830。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900IJCAP/000001_1780654528.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900IJCAP",
@@ -549,7 +555,9 @@
       "大坪數"
     ],
     "description": "開放式客廳想找大坪數清淨機，這款標示最大適用 41 坪。能自動調整風量，也能自己選 3 段風速，購買替換濾網可找 6900i 三入組。",
-    "descriptionSources": ["https://www.elifemall.com.tw/product/2154975"],
+    "descriptionSources": [
+      "https://www.elifemall.com.tw/product/2154975"
+    ],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -638,11 +646,11 @@
     "name": "Blue Signature SP4i 極夜藍空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 19990,
-      "converted": 19990,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 18390,
+      "converted": 18390,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同Blue Signature SP4i公開價NT$19,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome Blue Signature SP4i 品號公開折扣價 NT$18,390。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAUE4A900J9KNK/000001_1780654611.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J9KNK",
@@ -654,7 +662,9 @@
       "極夜藍"
     ],
     "description": "喜歡深色家電，這款極夜藍清淨機能監測 PM1、PM2.5 和 PM10。白天可用自動模式，晚上切換夜間模式，到了該換濾網的時候也會提醒。",
-    "descriptionSources": ["https://www.elifemall.com.tw/product/2160232"],
+    "descriptionSources": [
+      "https://www.elifemall.com.tw/product/2160232"
+    ],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -745,35 +755,35 @@
       "currency": "TWD",
       "amount": 4990,
       "converted": 4990,
-      "confidence": "2026-12-26 預購，保留先前參考價",
+      "confidence": "2027-01-01 核對全國電子同款商品及購買選項",
       "basis": "retailer_current",
-      "note": "2026-12-26 PChome 預購報價 NT$4,990，預計出貨 2027/01/07。保留先前參考價，交期請向賣場確認。",
-      "retained": true
+      "note": "全國電子 BlueMax 3250i 單件 NT$4,990。宅配或門市店取，通路標示 3 個工作日出貨。未計加購或贈品。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAUE4A900I7DJ1/000001_1780654701.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DJ1",
-    "buyLabel": "PChome（預購）",
+    "image": "https://ecimg.elifemall.com.tw/App_Images/753/ERPItem/2026/0421/2153948_56405.webp",
+    "buyUrl": "https://www.elifemall.com.tw/product/2153948",
+    "buyLabel": "全國電子",
     "specs": [
-      "8-12 坪",
-      "WiFi",
-      "輕巧",
-      "除異味"
+      "全國電子標示最大適用 10 坪",
+      "Wi-Fi 連網與自動模式",
+      "3 段手動風速，採 Blue 3250 PAC 濾網"
     ],
     "description": "在臥室想一眼看出空氣品質，這台用 5 種顏色顯示 PM2.5 感測結果。可選自動或 3 段手動風速，換濾網時可找 Blue 3250 PAC。",
-    "descriptionSources": ["https://www.elifemall.com.tw/product/2153948"],
+    "descriptionSources": [
+      "https://www.elifemall.com.tw/product/2153948"
+    ],
     "pros": [
-      "坪數帶涵蓋更完整",
-      "HEPA/活性碳濾網資訊易比較"
+      "可用五色燈號辨識 PM2.5 濃度變化",
+      "可切換自動與手動風速"
     ],
     "cons": [
       "耗材價格差異大",
       "標示適用坪數需和實際空間打折看待"
     ],
     "bestFor": "過敏、寵物、開放式客廳或想補強臥室空氣品質的人。",
-    "recommendation": "同類推薦：補入不同坪數、涼暖合一與抑菌機種，方便比濾網與適用面積。",
+    "recommendation": "小房間可先依使用面積和濾網預算評估，開放空間則要把相連區域一起算入。",
     "score": 85,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "全國電子列全機保固 2 年，濾網等耗材範圍依保證書。",
     "tags": [
       "小坪數",
       "WiFi",
@@ -830,12 +840,6 @@
           "targetHost": "youtube.com"
         }
       ]
-    },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900I7DJ1",
-      "value": 5,
-      "count": 30,
-      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -948,37 +952,37 @@
     "name": "ComfortPure 智能三合一涼暖空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 16490,
-      "converted": 16490,
-      "confidence": "2026-12-26 預購，保留先前參考價",
+      "amount": 17990,
+      "converted": 17990,
+      "confidence": "2027-01-01 核對全國電子同款商品及購買選項",
       "basis": "retailer_current",
-      "note": "2026-12-26 PChome 預購報價 NT$17,990，預計出貨 2027/01/07。保留先前參考價，交期請向賣場確認。",
-      "retained": true
+      "note": "全國電子 ComfortPure T20i 單件 NT$17,990。宅配或門市店取，通路標示 3 個工作日出貨。未計加購或贈品。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAUE4A900J40NE/000001_1780654570.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J40NE",
-    "buyLabel": "PChome（預購）",
+    "image": "https://ecimg.elifemall.com.tw/App_Images/753/ERPItem/2026/0421/2157665_8134.webp",
+    "buyUrl": "https://www.elifemall.com.tw/product/2157665",
+    "buyLabel": "全國電子",
     "specs": [
-      "15-19 坪",
-      "涼暖三合一",
-      "智慧控制",
-      "空氣清淨"
+      "涼風、暖風與空氣清淨三合一",
+      "TRIPLEFLOW 送風",
+      "通路標示 60 秒快速升溫，最低噪音 24 分貝"
     ],
-    "description": "換季不想在客廳輪流搬電風扇和暖氣機，可以用這台三合一清淨機。夏天送涼風，冬天吹暖風，平時能過濾空氣，適用約 15 到 19 坪。",
-    "descriptionSources": ["https://www.elifemall.com.tw/product/2157665"],
+    "description": "換季不想在客廳輪流搬電風扇和暖氣機，可以用這台三合一清淨機。平時過濾空氣，天冷能吹暖風，夏天則以送風增加涼感。",
+    "descriptionSources": [
+      "https://www.elifemall.com.tw/product/2157665"
+    ],
     "pros": [
-      "坪數帶涵蓋更完整",
-      "HEPA/活性碳濾網資訊易比較"
+      "涼暖風和清淨功能集中在一台機器",
+      "換季可減少收納其他機器的空間"
     ],
     "cons": [
-      "耗材價格差異大",
-      "標示適用坪數需和實際空間打折看待"
+      "送風無法取代冷氣降低室溫",
+      "暖風耗電與濾網更換費用須另行評估"
     ],
     "bestFor": "過敏、寵物、開放式客廳或想補強臥室空氣品質的人。",
-    "recommendation": "同類推薦：補入不同坪數、涼暖合一與抑菌機種，方便比濾網與適用面積。",
+    "recommendation": "客廳想減少機器數量可考慮這款，選購前先評估清淨範圍和暖風使用時間。",
     "score": 83,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "全國電子標示全機保固 1 年，官網註冊可再延長 1 年，馬達保固 3 年。",
     "tags": [
       "涼暖",
       "三合一",
@@ -1035,12 +1039,6 @@
           "targetHost": "youtube.com"
         }
       ]
-    },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAUE4-A900J40NE",
-      "value": 5,
-      "count": 1,
-      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1054,10 +1052,10 @@
     "name": "ClassicPro CP7i 空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 22990,
-      "converted": 22990,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-24 PChome 單件 NT$22,990。Blueair ClassicPro CP7i 主機，排除替換濾網。未扣個人券、點數或刷卡回饋。",
+      "amount": 22070,
+      "converted": 22070,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome ClassicPro CP7i 品號公開折扣價 NT$22,070。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU1FA900IJCA6/000001_1780654549.jpg",
@@ -1070,7 +1068,9 @@
       "智慧清淨"
     ],
     "description": "客廳和餐廳打通後想共用一台清淨機，這款標示最大適用 31 坪，風速可手動選 3 段或交給自動模式。更換耗材時可找 6700i 雙入組。",
-    "descriptionSources": ["https://www.elifemall.com.tw/product/2154977"],
+    "descriptionSources": [
+      "https://www.elifemall.com.tw/product/2154977"
+    ],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -1260,14 +1260,13 @@
       "currency": "TWD",
       "amount": 14900,
       "converted": 14900,
-      "confidence": "2026-12-28 核對 PChome 預購交期",
-      "note": "PChome 預購報價，預計 2027/01/04 出貨，實際交期依賣場通知。",
-      "basis": "retailer_current",
-      "preorder": true
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome HP11 單件報價 NT$14,900。白色款已取消預購，交期請依收件地區確認。未另扣個人券、點數或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU3CA900J2MV6/000001_1767758338.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3C-A900J2MV6",
-    "buyLabel": "PChome 24h（預購）",
+    "buyLabel": "PChome 24h",
     "specs": [
       "涼暖三合一",
       "空氣清淨",
@@ -1275,7 +1274,9 @@
       "白色"
     ],
     "description": "書房冬天偏冷、夏天又悶，這款白色清淨機能在涼風和暖風之間切換，同時偵測室內空氣品質，省下另外擺一台暖風機的位置。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Dyson%E6%88%B4%E6%A3%AE-Purifier-Hot-Cool-%E4%B8%89%E5%90%88%E4%B8%80%E6%B6%BC%E6%9A%96%E6%99%BA%E8%83%BD%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9F-HP11-%E7%99%BD%E8%89%B2-%E8%B4%88%E7%BE%8E%E9%AB%AE-11937837.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Dyson%E6%88%B4%E6%A3%AE-Purifier-Hot-Cool-%E4%B8%89%E5%90%88%E4%B8%80%E6%B6%BC%E6%9A%96%E6%99%BA%E8%83%BD%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9F-HP11-%E7%99%BD%E8%89%B2-%E8%B4%88%E7%BE%8E%E9%AB%AE-11937837.html"
+    ],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -1463,11 +1464,11 @@
     "name": "奈米級空氣清淨機 MUJI AC0650",
     "price": {
       "currency": "TWD",
-      "amount": 4890,
-      "converted": 4890,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 4491,
+      "converted": 4491,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同MUJI AC0650公開價NT$4,890，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome MUJI AC0650 品號公開折扣價 NT$4,491。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900GD1ZV/000001_1781800174.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900GD1ZV",
@@ -1479,7 +1480,10 @@
       "入門價位"
     ],
     "description": "小臥室想放外型簡單的清淨機，這款迷你奈適用約 7 坪。睡前切換舒眠模式，原廠標示最低運轉聲約 19 分貝，適合在意夜間噪音的人。",
-    "descriptionSources": ["https://www.philips-da.com.tw/products/ac065080", "https://24h.pchome.com.tw/prod/DMAC2O-A900GD1ZV"],
+    "descriptionSources": [
+      "https://www.philips-da.com.tw/products/ac065080",
+      "https://24h.pchome.com.tw/prod/DMAC2O-A900GD1ZV"
+    ],
     "pros": [
       "坪數帶涵蓋更完整",
       "HEPA/活性碳濾網資訊易比較"
@@ -1773,11 +1777,11 @@
     "name": "10坪圓嘟嘟空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 5056,
-      "converted": 5056,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-19 Yahoo購物中心同FU-J41T-W公開價NT$5,056，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
-      "basis": "retailer_current"
+      "amount": 5811,
+      "converted": 5811,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 FU-J41T-W 單件 NT$5,811。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU6TA900IVWE0/000001_1748922662.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12292952",
@@ -1789,7 +1793,9 @@
       "SHARP"
     ],
     "description": "約 10 坪的房間裡，這款圓嘟嘟能偵測灰塵和異味，用 HEPA、活性碳分別過濾。晚上切到舒眠模式，風量仍會隨空氣狀況調整。",
-    "descriptionSources": ["https://tw.sharp/products/fu-j41t-w"],
+    "descriptionSources": [
+      "https://tw.sharp/products/fu-j41t-w"
+    ],
     "pros": [
       "價格與坪數平衡",
       "品牌售後成熟"
@@ -1872,11 +1878,11 @@
     "name": "寵物抗敏空氣清淨機輕量版",
     "price": {
       "currency": "TWD",
-      "amount": 10890,
-      "converted": 10890,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 9891,
+      "converted": 9891,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同AC3360/80公開價NT$10,890，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome AC3360/80 品號公開折扣價 NT$9,891。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAC2OA900J7SBO/000001_1781799851.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAC2O-A900J7SBO",
@@ -1888,7 +1894,9 @@
       "Philips"
     ],
     "description": "幫貓狗梳完毛，空中常飄著細毛，這款寵物清淨機用渦旋氣流收集浮毛，還配有寵物專用活性碳濾網，幫忙處理貓砂盆附近的氣味。",
-    "descriptionSources": ["https://www.philips.com.tw/c-p/AC3360_80/3000-series-ac3360-80-pet-air-purifier"],
+    "descriptionSources": [
+      "https://www.philips.com.tw/c-p/AC3360_80/3000-series-ac3360-80-pet-air-purifier"
+    ],
     "pros": [
       "寵物家庭定位明確",
       "Philips 濾材取得較安心"
@@ -2288,11 +2296,11 @@
     "name": "迷你奈抗敏奈米級空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 7890,
-      "converted": 7890,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 6291,
+      "converted": 6291,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-15 PChome 同AC0921/84公開價NT$7,890，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome AC0921/84 品號公開折扣價 NT$6,291。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMAUFVA900JZR3M/000001_1785203322.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAUFV-A900JZR3M",
@@ -2306,7 +2314,9 @@
       "最大耗電 22W；待機 0.50W；一級能效；FY0900 濾網約 12 個月"
     ],
     "description": "床邊想放一台小清淨機，這款高約 36 公分、重 2.5 公斤。睡眠模式最低約 18 分貝，打掃後想加強過濾，可以切到 Turbo 強風模式。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAUFV-A900JZR3M"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAUFV-A900JZR3M"
+    ],
     "pros": [
       "PChome exact-model 現貨、公開價格與台灣售後證據完整",
       "18 dB 睡眠模式與小體積適合床邊或工作桌旁",
@@ -2610,11 +2620,11 @@
     "name": "4–8 坪抗敏系列空氣清淨機",
     "price": {
       "currency": "TWD",
-      "amount": 3990,
-      "converted": 3990,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 3670,
+      "converted": 3670,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome HPA-100APTW 單件 NT$3,990。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome HPA-100APTW 品號公開折扣價 NT$3,670。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2632,7 +2642,9 @@
       "相容濾網：HRF-R1；前置濾網 HRF-APP1"
     ],
     "description": "約 4 到 8 坪的小書房，這台用活性碳前置濾網搭配 True HEPA 集塵，風速有 4 段。日後補充耗材可分別找 HRF-APP1 和 HRF-R1。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAU00-A77331975"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAU00-A77331975"
+    ],
     "pros": [
       "4–8 坪定位清楚，100 cfm CADR 適合小臥室",
       "機身僅約 3.51 kg，房間間移動容易",
@@ -3148,7 +3160,9 @@
     "淨重 4.1 kg，原廠建議濾網最長使用三年，實際視空氣品質與使用時間而定"
   ],
   "description": "睡覺怕吵又需要一點燈光，這台清淨機有夜燈，睡眠模式下距離 1.5 公尺測得最低約 13 分貝。還能透過 Air+ App 設定每天的運轉時間。",
-  "descriptionSources": ["https://www.philips.com.tw/c-p/AC2220_80/cobra-pureprotect-quiet-2200-series"],
+  "descriptionSources": [
+    "https://www.philips.com.tw/c-p/AC2220_80/cobra-pureprotect-quiet-2200-series"
+  ],
   "pros": [
     "支援手機排程，日常可依 PM2.5 數值自動調整風量",
     "機身重 4.1 公斤，臥室與書房之間移動較方便"
@@ -3169,11 +3183,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 10890,
-    "converted": 10890,
+    "amount": 9441,
+    "converted": 9441,
     "basis": "retailer_current",
-    "confidence": "2026-12-23 核對 PChome 商品原頁、同型號商品編號與庫存",
-    "note": "PChome 單機滿額折扣價，商品頁列 12 月 14 日至 31 日滿 1,500 元折 100 元。未扣贈品價值、點數或個人折價券。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome AC2220/80 品號公開折扣價 NT$9,441。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMAUFVA900JSCPQ/000001_1797388260.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAUFV-A900JSCPQ",
@@ -3278,7 +3292,9 @@
     "重量：約 9.2 kg"
   ],
   "description": "約 15 坪的客廳有貓狗一起生活，可以開啟寵物模式。這款圓筒濾網結合 HEPA 和活性碳，能在面板查看甲醛、PM2.5 數值和異味燈號。",
-  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAU05-A900H3O9Q"],
+  "descriptionSources": [
+    "https://24h.pchome.com.tw/prod/DMAU05-A900H3O9Q"
+  ],
   "pros": [
     "甲醛與 PM2.5 均有偵測顯示",
     "可針對寵物活動時段開啟寵物模式"
@@ -3299,11 +3315,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 13111,
-    "converted": 13111,
+    "amount": 13900,
+    "converted": 13900,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-    "note": "PChome 原廠公司貨 F-P75MH，單件 NT$13,111 活動至 2026 年 12 月 31 日，未計個人折價券。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome F-P75MH 品號公開折扣價 NT$13,900。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DCBE35A900H9M73/000001_1797473646.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAU05-A900H3O9Q",
@@ -4012,7 +4028,9 @@
     "尺寸：寬 23.5 × 深 23.5 × 高 37.2 cm，約 3.9 kg"
   ],
   "description": "約 9 坪的套房空間有限，這台小岩灰迷你方寬深各 23.5 公分。能偵測 PM2.5、異味和室內溫濕度，還能用手機安排定時開關機。",
-  "descriptionSources": ["https://tw.sharp/products/fu-s42t"],
+  "descriptionSources": [
+    "https://tw.sharp/products/fu-s42t"
+  ],
   "pros": [
     "小型機身便於跨房移動",
     "可在 App 設定開關機時間並查看環境數據"
@@ -4039,11 +4057,11 @@
   },
   "price": {
     "currency": "TWD",
-    "amount": 6990,
-    "converted": 6990,
+    "amount": 6666,
+    "converted": 6666,
     "basis": "retailer_current",
-    "confidence": "2026-12-26 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "PChome 小岩灰 Wi-Fi 版，12 月 13 至 31 日單件活動價。未扣個人券。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome FU-S42T-L 品號公開折扣價 NT$6,666。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMAU6TA900J2FZE/000001_1760580908.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAU6T-A900J2FZE",
@@ -4141,7 +4159,9 @@
     "尺寸：高 70 × 寬 31.5 × 深 31.5 cm，約 9.9 kg"
   ],
   "description": "家裡的貓狗常掉毛，這台石墨黑清淨機能開寵物模式，外層濾網可以拆洗。原廠以 18 坪為基準，面板能顯示甲醛和 PM2.5 數值。",
-  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAU05-A900H3OAE"],
+  "descriptionSources": [
+    "https://24h.pchome.com.tw/prod/DMAU05-A900H3OAE"
+  ],
   "pros": [
     "圓筒濾網搭配可清潔外層",
     "面板顯示偵測資訊，手機也能查看運轉狀態"
@@ -4168,11 +4188,11 @@
   },
   "price": {
     "currency": "TWD",
-    "amount": 14512,
-    "converted": 14512,
+    "amount": 14550,
+    "converted": 14550,
     "basis": "retailer_current",
-    "confidence": "2026-12-26 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "PChome 石墨黑公司貨 12 月 3 至 31 日單件優惠，未扣回饋、折價券與贈品。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome F-P90MH 品號公開折扣價 NT$14,550。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMAU05A900H3OAE/000001_1788243969.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAU05-A900H3OAE",
@@ -4271,7 +4291,9 @@
     "尺寸：寬 25 × 深 25 × 高 38 cm，淨重 2.6 kg"
   ],
   "description": "在 6 到 12 坪的房間跟寵物一起住，這款毛管家用寵物前置濾網、HEPA 和活性碳處理浮毛與異味。睡前可以切換睡眠模式，濾網型號是 APF571。",
-  "descriptionSources": ["https://store.acerpure.com.tw/products/acerpure-pro-p5-ap535"],
+  "descriptionSources": [
+    "https://store.acerpure.com.tw/products/acerpure-pro-p5-ap535"
+  ],
   "pros": [
     "機身輕巧，方便換房使用",
     "前置濾網可先攔住浮毛，減少主濾網積毛"
@@ -4298,11 +4320,11 @@
   },
   "price": {
     "currency": "TWD",
-    "amount": 7990,
-    "converted": 7990,
+    "amount": 7350,
+    "converted": 7350,
     "basis": "retailer_current",
-    "confidence": "2026-12-27 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "台灣棉花白 AP535-30W 單機價，未扣折價券或另贈濾網的價值。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome AP535-30W 品號公開折扣價 NT$7,350。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMAU9GA900JZ33W/000001_1782106965.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAU9G-A900JZ33W",
@@ -4395,7 +4417,9 @@
     "尺寸：寬 31 × 深 31 × 高 47 cm，淨重 4.5 kg"
   ],
   "description": "貓狗活動範圍涵蓋整個客餐廳，可考慮這款適用約 12 到 18 坪的毛管家 MAX。它能感測懸浮微粒和揮發性有機物，替換濾網要選 APF581。",
-  "descriptionSources": ["https://store.acerpure.com.tw/products/acerpure-pro-p5-ap755"],
+  "descriptionSources": [
+    "https://store.acerpure.com.tw/products/acerpure-pro-p5-ap755"
+  ],
   "pros": [
     "配有 HEPA 13 與寵物前置濾網",
     "可用 App 控制，並有兒童鎖與定時功能"
@@ -4422,11 +4446,11 @@
   },
   "price": {
     "currency": "TWD",
-    "amount": 9990,
-    "converted": 9990,
+    "amount": 9190,
+    "converted": 9190,
     "basis": "retailer_current",
-    "confidence": "2026-12-27 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "PChome AP755-30W 單機公開價，贈品及個人折價券未折抵。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome AP755-30W 品號公開折扣價 NT$9,190。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMAU9GA900JZPH7/000001_1778208627.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAU9G-A900JZPH7",
@@ -4518,7 +4542,9 @@
     "尺寸：寬 17 × 高 32 × 深 17 cm，通路詳細規格列淨重 1.6 kg"
   ],
   "description": "書桌上想放小型空氣清淨機，這款寬深各 17 公分，從四周進風。平時可依空氣品質自動調速，也能自己選 3 段風速，濾網結合 H13 和除臭功能。",
-  "descriptionSources": ["https://shop.gewei-tw.com/SalePage/Index/11985177"],
+  "descriptionSources": [
+    "https://shop.gewei-tw.com/SalePage/Index/11985177"
+  ],
   "pros": [
     "占用桌面空間小",
     "風量能隨空氣品質自動調整，也可手動選擇"
@@ -4545,11 +4571,11 @@
   },
   "price": {
     "currency": "TWD",
-    "amount": 3880,
-    "converted": 3880,
+    "amount": 3017,
+    "converted": 3017,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "PChome 白色 AP-0425C 單機公開價，未折抵贈品或折價券。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome AP-0425C 品號公開折扣價 NT$3,017。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://cs-a.ecimg.tw/items/DMAU3EA900K39EY/000007_1780913409.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAU3E-A900K39EY",
@@ -4647,7 +4673,9 @@
     "尺寸：寬 42.6 × 高 60.3 × 深 42.6 cm，產品重量 9.9 kg"
   ],
   "description": "約 4 坪的小房間裡，床邊這台小蘑菇除了過濾空氣，還能當藍牙音響和氣氛燈。手機支援 Qi 的話，放在上方就能無線充電。",
-  "descriptionSources": ["https://www.lg.com/tw/air-care/air-purifiers/as201shu0/"],
+  "descriptionSources": [
+    "https://www.lg.com/tw/air-care/air-purifiers/as201shu0/"
+  ],
   "pros": [
     "單機整合多項床邊功能，減少額外設備",
     "原廠標示低風量時為 21 dB"
@@ -4677,8 +4705,8 @@
     "amount": 13410,
     "converted": 13410,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "PChome 極淨白 AS201SHU0 單件折扣價，活動至 2026-12-31，未扣個人折價券。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome AS201SHU0 品號公開折扣價 NT$13,410。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://cs-a.ecimg.tw/items/DMAUBSA900JVHDR/000007_1775147520.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAUBS-A900JVHDR",
@@ -4776,7 +4804,9 @@
     "尺寸：寬 71 × 高 80 × 深 42.2 cm，產品重量 11.6 kg"
   ],
   "description": "家裡想添貓跳台又需要空氣清淨機，喵太座把分段跳台和溫控貓窩做在一起。前置濾網能拆下清理，還可以透過手機查看貓咪體重和休息狀況。",
-  "descriptionSources": ["https://www.lg.com/tw/air-care/air-purifiers/as251cbz0/"],
+  "descriptionSources": [
+    "https://www.lg.com/tw/air-care/air-purifiers/as251cbz0/"
+  ],
   "pros": [
     "前置濾網可拆卸，方便清理毛髮",
     "跳台與貓窩整合，可觀察貓咪使用時間"
@@ -4806,8 +4836,8 @@
     "amount": 16826,
     "converted": 16826,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "PChome 奶茶棕 AS251CBZ0 單件折扣價，活動至 2026-12-31，未扣信用卡或會員回饋。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome AS251CBZ0 品號公開折扣價 NT$16,826。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://cs-a.ecimg.tw/items/DMAUBSA900JEPW2/000007_1762018392.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAUBS-A900JEPW2",
@@ -4905,7 +4935,9 @@
     "尺寸：高 60 × 寬 28 × 深 30.5 cm，約 7.2 kg"
   ],
   "description": "約 10 坪的臥室想知道灰塵和異味何時變多，可直接看面板上的 PM2.5 數值和異味燈號。機內採圓筒式 HEPA 與活性碳複合濾網，也支援手機連線。",
-  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAU05-A900FLVKC"],
+  "descriptionSources": [
+    "https://24h.pchome.com.tw/prod/DMAU05-A900FLVKC"
+  ],
   "pros": [
     "基準 10 坪，機身寬度不到 30 公分",
     "低速運轉音標示為 23 dBA，適合睡前使用"
@@ -4915,7 +4947,7 @@
     "有個別使用者回報 App 註冊失敗或異味燈無故轉紅",
     "更換圓筒濾網須另計費用"
   ],
-  "bestFor": "希望用一萬元以內預算替中小型臥室添購可連網清淨機的家庭。",
+  "bestFor": "希望替中小型臥室添購可連網清淨機，且需要節省地面空間的家庭。",
   "recommendation": "依原廠 10 坪基準評估房間，別緊貼櫃壁擺放。空間更大時可比較基準 12 坪的 F-P60PH，並先查兩款濾網費用。",
   "voltage": "台灣版 AC 110V／60Hz，三段消耗功率為 22、13、6 W。",
   "warranty": "PChome 原廠公司貨商品頁標示保固 1 年，濾網耗材依原廠條款辦理。",
@@ -4932,11 +4964,11 @@
   },
   "price": {
     "currency": "TWD",
-    "amount": 8310,
-    "converted": 8310,
+    "amount": 10990,
+    "converted": 10990,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對 PChome 商品頁、API 同品號、庫存及配送欄",
-    "note": "PChome 原廠公司貨 12 月 3 至 31 日單件折扣價。未另扣會員券、點數或信用卡回饋。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome F-P50LH 品號公開報價 NT$10,990。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMAU05A900FLVKC/000001_1788245100.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAU05-A900FLVKC",
@@ -4992,6 +5024,115 @@
     "value": 4.8,
     "count": 76
   }
+},
+{
+  "id": "purifier-hitachi-udp-g25",
+  "category": "purifier",
+  "brand": "HITACHI",
+  "model": "UDP-G25",
+  "name": "日製薄型 HEPA 空氣清淨機（白色，三段風量）",
+  "rank": 47,
+  "topPick": false,
+  "budget": "value",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 1280,
+    "converted": 1280,
+    "confidence": "2027-01-01 Yahoo 自營 10536210 主商品 SKU 32182005，單台可訂購",
+    "basis": "retailer_current",
+    "note": "Yahoo 自營新品單台，宅配免運，未列預購或確切到貨日。未扣點數、登記贈品及信用卡回饋。"
+  },
+  "image": "https://img.yec.tw/zp/MerchandiseImages/62E638804E-SP-13668180.jpg",
+  "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10536210",
+  "buyLabel": "Yahoo 購物中心（自營）",
+  "installation": {
+    "status": "not_stated",
+    "note": "賣場列宅配，未列到府安裝。自行在平穩位置擺放，保留進出風空間，若需額外配線須另詢費用。"
+  },
+  "specs": [
+    "空間：元昌與 myfone 列約 2 至 4 坪，Yahoo 列約 5 坪。小房間可先按 2 至 4 坪評估。",
+    "過濾：HEPA 濾網，平整式面板。",
+    "潔淨空氣提供率：2.16 m³/min。急速模式風量 2.5 m³/min，兩者測量項目不同。",
+    "風量與功率：急速、中速、靜音三段，分別為 27、23、16 W。",
+    "機身尺寸：42.6 × 40.7 × 13.3 cm（依元昌列示順序），重量 3.8 kg。",
+    "版本：白色，日本製，110V／60Hz，BSMI R41010。",
+    "配件：Yahoo 列保證卡，未列額外備用濾網。"
+  ],
+  "description": "小書房或臥室想放薄型清淨機，可用 HEPA 濾網搭配三段風量，睡前切到靜音。通路建議坪數不一，先按 2 至 4 坪評估。",
+  "descriptionSources": [
+    "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10536210",
+    "https://www.ye888.com.tw/product/udpg25",
+    "https://pantron.tw/product/product%26product_id%3D9",
+    "https://www.qkshopping.com.tw/product/udp-g25/"
+  ],
+  "pros": [
+    "三段風量可直接切換，平整面板方便清潔。",
+    "機身 3.8 公斤，偶爾移到另一個小房間較方便。"
+  ],
+  "cons": [
+    "沒有可核實的自動偵測模式或各檔噪音數值，靜音檔仍會運轉。",
+    "備用濾網的型號、價格及供貨需另查，長期費用要一起算。"
+  ],
+  "bestFor": "使用小坪數臥室或書房，偏好自己調風速、希望降低購機預算的人。",
+  "recommendation": "先用房間面積和潔淨空氣提供率篩選，再核對替換濾網能否長期買到。若要放在開放式客餐廳，建議另外比較潔淨風量更大的機型。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "found",
+    "amount": 1250,
+    "currency": "TWD",
+    "converted": 1250,
+    "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1300116771&cgp=1250",
+    "sourceTitle": "比價撿便宜｜momo 日立 UDP-G25 空氣清淨機（追蹤編號 1300116771）",
+    "evidenceSnippet": "比價撿便宜的 UDP-G25 主機對應 momo 品號 12165564，2026 年 12 月 1 日及 24 日均記錄 1,250 元。另以飛比同款品號核對。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2027-01-01",
+    "note": "只採可核對主機的歷日公開價格。原賣場現況不明，未計入濾網、拆封轉售品、未確認版本的拍賣及個人折抵。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2027-01-01",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"UDP-G25\" 日立",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22UDP-G25%22%20%E6%97%A5%E7%AB%8B"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"UDP-G25\" 日立 空氣清淨機",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22UDP-G25%22%20%E6%97%A5%E7%AB%8B%20%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9F"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"UDP-G25\" 日立",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22UDP-G25%22%20%E6%97%A5%E7%AB%8B"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"UDP-G25\" Hitachi air purifier",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22UDP-G25%22%20Hitachi%20air%20purifier"
+      }
+    ]
+  },
+  "score": 77,
+  "voltage": "台灣版單相 110V／60Hz，最高消耗電功率 27 W。",
+  "warranty": "台灣 Yahoo 自營新品，原廠保固 1 年，範圍為產品故障。請留存保證卡與購買憑證，濾網等耗材另詢。",
+  "tags": [
+    "小坪數",
+    "薄型",
+    "HEPA",
+    "三段風量",
+    "靜音檔",
+    "日本製"
+  ]
 }
 ]);
 })();

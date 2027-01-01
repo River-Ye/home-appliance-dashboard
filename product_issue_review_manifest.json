@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -117521,6 +117521,600 @@
         }
       ],
       "reviewerNote": "核讀 G-SR 4 原始討論。沒有足以歸給同一量產版本的親身異常紀錄，未達兩個原始網站合計六名獨立使用者的門檻。公開討論時間短，無法評斷長期耐用性。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "robot-electrolux-efr82224",
+      "category": "robot",
+      "brand": "Electrolux",
+      "model": "EFR82224",
+      "name": "伊萊克斯安心管家 800 SLIM 全能掃拖機器人（水箱版）",
+      "reviewBatch": "robot",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-01",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"EFR82224\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFR82224%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"EFR82224\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFR82224%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"EFR82224\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFR82224%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"EFR82224\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFR82224%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"EFR82224\" (WiFi OR 配對 OR 連線 OR App OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFR82224%22%20(WiFi%20OR%20%E9%85%8D%E5%B0%8D%20OR%20%E9%80%A3%E7%B7%9A%20OR%20App%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"EFR82224\" (WiFi OR 配對 OR 連線 OR App OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFR82224%22%20(WiFi%20OR%20%E9%85%8D%E5%B0%8D%20OR%20%E9%80%A3%E7%B7%9A%20OR%20App%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"EFR82224\" (WiFi OR 配對 OR 連線 OR App OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFR82224%22%20(WiFi%20OR%20%E9%85%8D%E5%B0%8D%20OR%20%E9%80%A3%E7%B7%9A%20OR%20App%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"EFR82224\" (WiFi OR pairing OR issue OR failure)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFR82224%22%20(WiFi%20OR%20pairing%20OR%20issue%20OR%20failure)"
+        }
+      ],
+      "candidateDisposition": "EFR82224 在 PTT 的結果是交車贈品轉售。另讀 PChome 同品號全部 11 頁評價，配對、操作提示與介面偏好分別判讀。Mobile01、Dcard、Reddit 未找到完整型號的使用回報。",
+      "representativeSources": [
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1696163977.A.E9D.html",
+          "title": "[公告]置底交易區 - 看板 Kaohsiung - 批踢踢實業坊"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBL5X-A900KINMB",
+          "title": "Electrolux 伊萊克斯 安心管家 800 SLIM 全能掃拖機器人(EFR82224) - PChome 24h購物"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1696163977.A.E9D.html",
+          "title": "[公告]置底交易區 - 看板 Kaohsiung - 批踢踢實業坊",
+          "locator": "高雄板置底交易串，RenLy 於 12 月 25 日 14:48 的兩則留言",
+          "reviewedAuthors": [
+            "RenLy"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "RenLy 出售一台全新 EFR82224，說明是交車贈品，請買家私訊約時間。",
+          "specificReason": "原文只有贈品轉售、價格與面交資訊，沒有實際操作過該機器人的敘述。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DMBL5X-A900KINMB",
+          "title": "Electrolux 伊萊克斯 安心管家 800 SLIM 全能掃拖機器人(EFR82224) - PChome 24h購物",
+          "locator": "DMBL5X-A900KINMB 商品評價，最相關排序第 1、2 及 11 頁，2026 年 11 月 19 日至 12 月 20 日。",
+          "reviewedAuthors": [
+            "張**",
+            "戴**",
+            "蔣**",
+            "許**",
+            "何**"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "EFR82224 的張姓及蔣姓買家談介面使用不順，戴姓買家覺得加機提示不清。許姓買家反映無法連接 Wi-Fi 及客服回覆慢，何姓買家反映 App 配對失敗。",
+          "specificReason": "11 頁共 33 則評價，只有兩則直接說連不上。配對失敗、提示不清與介面偏好分開看，遮蔽帳號無法可靠核對作者身分，且未見第二站同款問題的足量實例。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        }
+      ],
+      "reviewerNote": "兩則賣場留言明確提到 EFR82224 連線或配對失敗。作者名稱經遮蔽，無法核實跨站身分，另三則談設定提示或介面。沒有足夠證據確認跨兩站六名獨立使用者遇到同一問題，未納入 EFR81223 的討論。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "refrigerator-panasonic-nr-e509xt-w1",
+      "category": "refrigerator",
+      "brand": "Panasonic",
+      "model": "NR-E509XT-W1",
+      "name": "日製 502L 日系上質五門變頻冰箱（月霜白）",
+      "reviewBatch": "refrigerator",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-01",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"NR-E509XT-W1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E509XT-W1%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"NR-E509XT-W1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E509XT-W1%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"NR-E509XT-W1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22NR-E509XT-W1%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"NR-E509XT-W1\" Panasonic (異音 OR 滴水 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22NR-E509XT-W1%22%20Panasonic%20(%E7%95%B0%E9%9F%B3%20OR%20%E6%BB%B4%E6%B0%B4%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"NR-E509XT-W1\" Panasonic (維修 OR 災情 OR 噪音)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22NR-E509XT-W1%22%20Panasonic%20(%E7%B6%AD%E4%BF%AE%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%99%AA%E9%9F%B3)"
+        }
+      ],
+      "candidateDisposition": "Mobile01、PTT、Dcard 搜尋 NR-E509XT-W1 未見月霜白 502L 的使用回報。另查 NR-E509XT 系列及噪音、滴水、故障、維修，也未找到能對到 W1 的文章。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "NR-E509XT-W1 是五門月霜白款，排除六門 NR-F509XT 和 406L 的 NR-E419XT。三站未見可核對作者和使用情境的同款候選，Yahoo 自營及愛買同款也尚無評價。現有公開資料不足以評估長期可靠性。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "dishwasher-only-okd08-m22",
+      "category": "dishwasher",
+      "brand": "only",
+      "model": "OKD08-M22",
+      "name": "8–9 人份雙層桌上型智慧洗碗機（美型白，不含安裝）",
+      "reviewBatch": "dishwasher",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-01",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit",
+        "sultt",
+        "博客來",
+        "愛省錢"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"OKD08-M22\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22OKD08-M22%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"OKD08-M22\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22OKD08-M22%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"OKD08-M22\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22OKD08-M22%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"OKD08-M22\" only (災情 OR 送修 OR 心得)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22OKD08-M22%22%20only%20(%E7%81%BD%E6%83%85%20OR%20%E9%80%81%E4%BF%AE%20OR%20%E5%BF%83%E5%BE%97)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"OKD08-M22\" only (洗碗機 OR 故障 OR 缺點)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22OKD08-M22%22%20only%20(%E6%B4%97%E7%A2%97%E6%A9%9F%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%BC%BA%E9%BB%9E)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"OKD08-M22\" (洗碗 OR 維修)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22OKD08-M22%22%20(%E6%B4%97%E7%A2%97%20OR%20%E7%B6%AD%E4%BF%AE)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"OKD08-M22\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22OKD08-M22%22"
+        }
+      ],
+      "candidateDisposition": "四個討論站未找到 OKD08-M22 的同款回報。另查故障及漏水，逐頁核對一篇開箱、一個賣場和一個排行榜，未找到同款的第一手故障案例。",
+      "representativeSources": [
+        {
+          "platform": "sultt",
+          "url": "https://sultt.tw/onlyokd08m22/",
+          "title": "only高CP款8-9人份桌上型智慧洗碗機OKD08-M22開箱心得報告 – sultt。旅行的意義"
+        },
+        {
+          "platform": "博客來",
+          "url": "https://www.books.com.tw/products/N014119454?loc=P_0017_014",
+          "title": "博客來 only OKD08-M22 美型白（不含安裝）"
+        },
+        {
+          "platform": "愛省錢",
+          "url": "https://icoco.tw/%E8%90%BD%E5%9C%B0%E5%BC%8F%E7%83%98%E7%A2%97%E6%A9%9F%E6%8E%A8%E8%96%A6/",
+          "title": "落地式烘碗機推薦TOP 10【2027最新版】必買落地式烘碗機排行榜 – 愛省錢"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "sultt",
+          "url": "https://sultt.tw/onlyokd08m22/",
+          "title": "only高CP款8-9人份桌上型智慧洗碗機OKD08-M22開箱心得報告 – sultt。旅行的意義",
+          "locator": "2025-03-07 文章的換機緣由、可調式的碗盤支撐架及乾燥段落",
+          "reviewedAuthors": [
+            "sultt"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "作者改用雙層機，洗後自行留門縫散水氣，實測可調碗架能放入鍋蓋。先前需要分兩次洗的是家中六人份舊機。",
+          "specificReason": "文中明列 OKD08-M22，舊機空間困擾沒有發生在此款。以餘熱乾燥為說明書既定操作，作者未表示有烘乾故障。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "博客來",
+          "url": "https://www.books.com.tw/products/N014119454?loc=P_0017_014",
+          "title": "博客來 only OKD08-M22 美型白（不含安裝）",
+          "locator": "N014119454 商品規格與注意事項第 3 點",
+          "reviewedAuthors": [],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "賣場提到機內可能留少量出廠試水的水滴，並列空間確認與退換貨規定。",
+          "specificReason": "此為賣場的出廠檢查與安裝須知，沒有消費者就 OKD08-M22 漏水提出實際使用回報。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "愛省錢",
+          "url": "https://icoco.tw/%E8%90%BD%E5%9C%B0%E5%BC%8F%E7%83%98%E7%A2%97%E6%A9%9F%E6%8E%A8%E8%96%A6/",
+          "title": "落地式烘碗機推薦TOP 10【2027最新版】必買落地式烘碗機排行榜 – 愛省錢",
+          "locator": "落地式烘碗機推薦頁的商品清單與內文",
+          "reviewedAuthors": [],
+          "exactModel": false,
+          "independentAuthors": 0,
+          "sourceExcerpt": "原頁是落地式烘碗機清單，回查全文及可取得的頁面版本都沒有 OKD08-M22。",
+          "specificReason": "查詢片段出現型號，原始頁找不到對應的洗碗機條目，沒有可辨識的同型號使用者或故障紀錄。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        }
+      ],
+      "reviewerNote": "OKD08-M22 採餘熱乾燥，實測者自行開門與原廠步驟一致。沒有將舊機容量問題、出廠試水或烘碗機資訊算成同款故障，也沒有跨用 OKD06-M22 資料。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "monitor-benq-pv2750u",
+      "category": "monitor",
+      "brand": "BenQ",
+      "model": "PV2750U",
+      "name": "Creative Pro 27 吋 4K 120Hz 硬體校色剪輯螢幕",
+      "reviewBatch": "monitor",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-01",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PV2750U\" BenQ (開箱 OR 漏光 OR 故障 OR 問題)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PV2750U%22%20BenQ%20(%E9%96%8B%E7%AE%B1%20OR%20%E6%BC%8F%E5%85%89%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%95%8F%E9%A1%8C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PV2750U\" BenQ (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PV2750U%22%20BenQ%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"PV2750U\" BenQ 螢幕 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22PV2750U%22%20BenQ%20%E8%9E%A2%E5%B9%95%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"PV2750U\" BenQ flickering OR issue OR defect",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22PV2750U%22%20BenQ%20flickering%20OR%20issue%20OR%20defect"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PV2750U\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PV2750U%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PV2750U\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PV2750U%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"PV2750U\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22PV2750U%22"
+        }
+      ],
+      "candidateDisposition": "PV2750U 在 Mobile01、PTT 與 Dcard 的查詢均未列出完整型號討論。已開啟 Reddit 唯一命中的 r/BenQ 年度回顧，核對後排除品牌內容。",
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1ysjy47/news_benq_2026_wrapped_a_year_of_better_setups/",
+          "title": "【News】🎄 BenQ 2026 Wrapped | A Year of Better Setups, Bigger Screens & Brighter Desks"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1ysjy47/news_benq_2026_wrapped_a_year_of_better_setups/",
+          "title": "【News】🎄 BenQ 2026 Wrapped | A Year of Better Setups, Bigger Screens & Brighter Desks",
+          "locator": "r/BenQ 貼文 1ysjy47，For the Creators Behind the Scenes 段落",
+          "reviewedAuthors": [
+            "BenQ_Guide"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "品牌帳號的年度回顧把 PD2732U 的設計、攝影用途和 PV2750U 的影片剪輯與調色用途分開介紹。",
+          "specificReason": "PV2750U 出現在品牌回顧的產品推薦段落。該段未記載實際使用者遭遇的故障，也沒有同款作者可計入。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        }
+      ],
+      "reviewerNote": "PV2750U 唯一候選為品牌年度回顧，沒有可計入的第一人稱故障回報。上市至今時間短，公開討論仍少，未達相同問題跨兩站六人的門檻。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "purifier-hitachi-udp-g25",
+      "category": "purifier",
+      "brand": "HITACHI",
+      "model": "UDP-G25",
+      "name": "日製薄型 HEPA 空氣清淨機（白色，三段風量）",
+      "reviewBatch": "purifier",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-01",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Dcard",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"UDP-G25\" 日立",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22UDP-G25%22%20%E6%97%A5%E7%AB%8B"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"UDP-G25\" 日立 空氣清淨機",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22UDP-G25%22%20%E6%97%A5%E7%AB%8B%20%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E6%A9%9F"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"UDP-G25\" 日立",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22UDP-G25%22%20%E6%97%A5%E7%AB%8B"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"UDP-G25\" Hitachi air purifier",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22UDP-G25%22%20Hitachi%20air%20purifier"
+        }
+      ],
+      "candidateDisposition": "UDP-G25 查得五篇 PTT 及兩篇 Mobile01，另讀一篇由 PTT 連至的開箱文。已逐頁排除轉售、抽獎、無同款依據或未達人數的個別意見。",
+      "representativeSources": [
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1708138881.A.50C.html",
+          "title": "[冷氣] 好奇好禮大贈送大家都挑什麼？ - 看板 E-appliance - 批踢踢實業坊"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Keelung/M.1709310127.A.65F.html",
+          "title": "[交易] 巧摩枕/冷暖扇/空氣清靜機/烘被機 - 看板 Keelung - 批踢踢實業坊"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/BigSanchung/M.1685371138.A.28A.html",
+          "title": "[販賣] HITACHI日立空氣清淨機UDP-G25 - 看板 BigSanchung - 批踢踢實業坊"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/BigSanchung/M.1773404678.A.FB7.html",
+          "title": "[販賣] HITACHI日立日本製空氣清淨機 UDP-G25 - 看板 BigSanchung - 批踢踢實業坊"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Tainan/M.1711414829.A.7DF.html",
+          "title": "[交易] 全新 日立空氣清淨機/聲寶微波爐 - 看板 Tainan - 批踢踢實業坊"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6924063",
+          "title": "日立贈品送空氣清淨機 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6982241",
+          "title": "【蓋大樓】日立冷氣連續15年銷售第一．省電第一！回文抽空氣清淨機！ - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6755751",
+          "title": "開箱 日立冷氣好禮大贈送的空氣清淨機 - Mobile01"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/E-appliance/M.1708138881.A.50C.html",
+          "title": "[冷氣] 好奇好禮大贈送大家都挑什麼？ - 看板 E-appliance - 批踢踢實業坊",
+          "locator": "E-appliance 板 2024/02/20 21:12 回覆",
+          "reviewedAuthors": [
+            "graceelinn"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "回覆確認冷氣贈品型號為 UDP-G25，家中也有同款，覺得小巧好用。",
+          "specificReason": "留言有實際使用經驗，但內容是正面評價，未描述同款的故障或負面經驗。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Keelung/M.1709310127.A.65F.html",
+          "title": "[交易] 巧摩枕/冷暖扇/空氣清靜機/烘被機 - 看板 Keelung - 批踢踢實業坊",
+          "locator": "Keelung 板交易清單第 4 項",
+          "reviewedAuthors": [
+            "powersonice"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "日立 UDP-G25 列為四項交易物品的最後一項，該項狀態標示全新。",
+          "specificReason": "作者列示面交地點與售價，沒有實際運轉或使用故障的描述。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/BigSanchung/M.1685371138.A.28A.html",
+          "title": "[販賣] HITACHI日立空氣清淨機UDP-G25 - 看板 BigSanchung - 批踢踢實業坊",
+          "locator": "BigSanchung 板 2023/05/29 物品狀況及附註",
+          "reviewedAuthors": [
+            "Danielgau"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "冷氣贈品拆封試運轉約五分鐘，因家中已有 Honeywell 而決定出售。",
+          "specificReason": "出售原因是已有清淨機，未報告試用時發生異常。另讀附上的開箱文，不把連結當成另一人反映同樣問題。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/BigSanchung/M.1773404678.A.FB7.html",
+          "title": "[販賣] HITACHI日立日本製空氣清淨機 UDP-G25 - 看板 BigSanchung - 批踢踢實業坊",
+          "locator": "BigSanchung 板 2026/03/13 標的、物品狀況",
+          "reviewedAuthors": [
+            "xmythx"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "標題與內文皆為 UDP-G25，註明未拆封且已售出。",
+          "specificReason": "此為個人未開封轉售文，無從確認該使用者遇到任何機器問題。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Tainan/M.1711414829.A.7DF.html",
+          "title": "[交易] 全新 日立空氣清淨機/聲寶微波爐 - 看板 Tainan - 批踢踢實業坊",
+          "locator": "Tainan 板 2024/03/26 交易物品第 1 項",
+          "reviewedAuthors": [
+            "Xman1035"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "賣家同時刊登日立清淨機與聲寶微波爐，兩項均稱全新未使用。",
+          "specificReason": "型號相符但文章僅為交易條件，兩項都未使用，沒有故障回報可計入。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6924063",
+          "title": "日立贈品送空氣清淨機 - Mobile01",
+          "locator": "主題 6924063，文章 89238320 樓主開箱與 4 樓留言",
+          "reviewedAuthors": [
+            "偉大的老闆",
+            "teamlab178"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "樓主使用一週後認為風速以外的選項少。另一位留言者提醒留心耗材費用。",
+          "specificReason": "僅樓主明確指出本款選項不足。其他留言者對濾網成本的疑慮及另牌案例無法併計為相同問題。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6982241",
+          "title": "【蓋大樓】日立冷氣連續15年銷售第一．省電第一！回文抽空氣清淨機！ - Mobile01",
+          "locator": "主題 6982241，文章 89923999 的活動獎品與名單",
+          "reviewedAuthors": [
+            "Mobile01活動小組"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "活動頁將 UDP-G25 列為冷氣留言抽獎的首獎，後段另列中獎者。",
+          "specificReason": "獎品與名單重複出現同一型號，未提供得獎者實際使用後遇到問題的敘述。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=6755751",
+          "title": "開箱 日立冷氣好禮大贈送的空氣清淨機 - Mobile01",
+          "locator": "PTT 轉售文連結之主題 6755751，文章 87057323 與 4 樓留言",
+          "reviewedAuthors": [
+            "不萊的彼特",
+            "郝年冬"
+          ],
+          "exactModel": false,
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者描述冷氣贈品的風量切換與夜間使用，留言提及濾網花費。",
+          "specificReason": "原文未明列贈品完整型號，不能由其他賣家的連結或相似功能判為同款。",
+          "reviewedAt": "2027-01-01",
+          "outcome": "excluded"
+        }
+      ],
+      "reviewerNote": "UDP-G25 只有一名能核實同款的使用者提到僅能切換風量，其他品牌耗材成本與轉售價格無法併入。未見同一問題達兩個網站、六名獨立使用者的門檻。",
       "attestation": "manual_original_pages_reviewed"
     }
   ]

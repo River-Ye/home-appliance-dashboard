@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "sourcePolicy": "本站共 21 類尺寸、13 類重量研究，尺寸涵蓋 電視、Soundbar、冷氣、洗衣機、烘衣機、洗烘衣機(多功能型)、電子衣櫥（衣物護理機）、床包、棉被、枕頭、冰箱、咖啡機、多功能氣炸烤箱／微波爐、洗碗機、熱水器、免治馬桶、網路交換器、螢幕燈、滑鼠、鍵盤、滑鼠墊。優先採 exact-model／相同版本的官方產品頁、官方規格表或官方 PDF，其次為可信新品通路。只採本體／機身／明確組件的尺寸與淨重，排除包裝、外箱尺寸與毛重；來源沒有明示軸序時不自行推定。既有家電與床包、棉被、枕頭維持 cm／kg，滑鼠、鍵盤與滑鼠墊使用 mm／g 並保留來源軸序。滑鼠墊厚度、床包可包覆高度另列；棉被的填充重量與整件淨重分開記錄。冷氣分列室內機與室外機，熱泵複合熱水器分列主機與儲槽。generatedAt 為最新證據批次日期，既有逐筆 checkedAt 與 weightCheckedAt 保留原查核日期，不表示重新查核。",
   "results": [
     {
@@ -12097,6 +12097,58 @@
         "https://www.inpad.com.tw/product.php?act=view&id=14780",
         "https://www.pcparty.com.tw/products/zowie-g-sr-4",
         "https://zowie.benq.com/en-ap/mouse-pad/g-sr-4.html"
+      ]
+    },
+    {
+      "id": "refrigerator-panasonic-nr-e509xt-w1",
+      "category": "refrigerator",
+      "brand": "Panasonic",
+      "model": "NR-E509XT-W1",
+      "name": "日製 502L 日系上質五門變頻冰箱（月霜白）",
+      "dimension": "尺寸：寬 65 x 深 69.9 x 高 182.8 cm",
+      "sourceUrl": "https://pmst.panasonic.com.tw/PSMIOUT/DL/DLFiles/3356/0_H_27551.pdf",
+      "sourceTitle": "Panasonic 台灣電冰箱使用說明書（NR-F601XT、F509XT、E509XT、E419XT）",
+      "evidenceSnippet": "使用說明書第 27 頁 NR-E509XT-W1 月霜白欄列本體寬度 650、深度 699、高度 1828 mm。節能標章 1150723 的同款三軸值一致。",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "checkedAt": "2027-01-01",
+      "weight": "重量：95 kg",
+      "weightSourceUrl": "https://pmst.panasonic.com.tw/PSMIOUT/DL/DLFiles/3356/0_H_27551.pdf",
+      "weightSourceTitle": "Panasonic 台灣電冰箱使用說明書（NR-F601XT、F509XT、E509XT、E419XT）",
+      "weightEvidenceSnippet": "原廠說明書第 27 頁 NR-E509XT-W1 淨重 95 公斤，與 Panasonic 台灣商品頁一致。",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true,
+      "weightCheckedAt": "2027-01-01",
+      "corroboratingSources": [
+        "https://ea03.moeaea.gov.tw/e0410/01/purchasing/product/fprint.aspx?itemp0=76409",
+        "https://www.panasonic.com/tw/consumer/refrigerator/five-door/nr-e509xt.html",
+        "https://www.etmall.com.tw/i/8019632"
+      ]
+    },
+    {
+      "id": "dishwasher-only-okd08-m22",
+      "category": "dishwasher",
+      "brand": "only",
+      "model": "OKD08-M22",
+      "name": "8–9 人份雙層桌上型智慧洗碗機（美型白，不含安裝）",
+      "dimension": "尺寸：寬 55 x 深 50 x 高 59.5 cm",
+      "sourceUrl": "https://www.relonintl.com.tw/products/okd08-m22",
+      "sourceTitle": "only高CP款8-9人份桌上型智慧洗碗機OKD08-M22美型白(獨立式/可嵌入/雙層更好用)",
+      "evidenceSnippet": "only 台灣 OKD08-M22 商品規格明列機身高、寬、深 595 × 550 × 500 mm，即寬 55 x 深 50 x 高 59.5 cm。momo 白色單機品號 14074744 尺寸一致。",
+      "confidence": "high",
+      "isOfficialSource": true,
+      "checkedAt": "2027-01-01",
+      "weight": "重量：25.5 kg",
+      "weightSourceUrl": "https://www.relonintl.com.tw/products/okd08-m22",
+      "weightSourceTitle": "only高CP款8-9人份桌上型智慧洗碗機OKD08-M22美型白(獨立式/可嵌入/雙層更好用)",
+      "weightEvidenceSnippet": "only 美第與 momo 14074744 均標示 OKD08-M22 商品重量 25.5 kg。未採博客來標示的 21.5 kg。",
+      "weightConfidence": "high",
+      "weightIsOfficialSource": true,
+      "weightCheckedAt": "2027-01-01",
+      "checkedSources": [
+        "https://www.relonintl.com.tw/products/okd08-m22",
+        "https://www.momoshop.com.tw/product/14074744",
+        "https://www.relonintl.com.tw/pages/kitchen-appliances-manual"
       ]
     }
   ]

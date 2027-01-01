@@ -120,9 +120,9 @@
       "currency": "TWD",
       "amount": 17111,
       "converted": 17111,
-      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
+      "confidence": "2027-01-01 仍標示預購，保留原報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome A9X-AUTO 永夜灰 預購報價 NT$18,900，預計出貨 2027/01/15。保留先前參考價，交期請向賣場確認。",
+      "note": "PChome 永夜灰 A9X-AUTO 預計 2027/01/15 出貨。保留先前 NT$17,111 參考價，實際交期和售價請向通路確認。",
       "retained": true
     },
     "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLX9W/000001_1744871467.jpg",
@@ -135,7 +135,9 @@
       "除蟎吸頭"
     ],
     "description": "從客廳一路吸到臥室，換上除蟎吸頭就能順手清理床墊。機身螢幕方便查看運作狀態，吸完放回座上會自動集塵，少一次手動倒灰。",
-    "descriptionSources": ["https://www.lg.com/tw/vacuum-cleaners/cordless-vacuums/a9x-auto/"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/vacuum-cleaners/cordless-vacuums/a9x-auto/"
+    ],
     "pros": [
       "自動集塵方便",
       "配件收納完整"
@@ -434,11 +436,11 @@
     "name": "乾濕全能洗地吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 22900,
-      "converted": 22900,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 22700,
+      "converted": 22700,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同V12s Detect Slim Submarine公開價NT$22,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "Yahoo 購物中心 V12s Detect Slim Submarine 單件 NT$22,700。單件折 NT$200，活動至 2027/01/04 07:59:59（台灣時間）。SV46，贈品不折抵價格。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBF05A900GCL8W/000001_1780460543.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12162271",
@@ -450,7 +452,9 @@
       "雙主吸頭"
     ],
     "description": "想把看不見的細灰和廚房裡的黏腳油點分開處理，這組配有兩種主吸頭。光學顯塵吸頭用來乾吸，換上洗地滾筒就能擦洗硬地板。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12162271"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12162271"
+    ],
     "pros": [
       "乾吸能力強",
       "一套配件完整"
@@ -943,16 +947,15 @@
     "name": "CordZero A9X 蒸氣濕拖自動集塵無線吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 25111,
-      "converted": 25111,
-      "confidence": "2026-12-26 預購，保留先前參考價",
+      "amount": 30900,
+      "converted": 30900,
+      "confidence": "2027-01-01 核對Yahoo 購物中心同款商品及購買選項",
       "basis": "retailer_current",
-      "note": "2026-12-26 PChome 預購報價 NT$25,111，預計出貨 2027/01/15。保留先前參考價，交期請向賣場確認。",
-      "retained": true
+      "note": "Yahoo 購物中心 CordZero A9X-STEAM 單件 NT$30,900。翠亨家電雪霧白款，含蒸氣濕拖吸頭與自動集塵座，未扣回饋或優惠碼。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAX8KA900HLXAQ/000001_1744871444.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLXAQ",
-    "buyLabel": "PChome（預購）",
+    "image": "https://img.yec.tw/cl/api/res/1.2/sOTC7L4Hk.bDVyUvIhRUCA--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/99b4/item/p0713264596669-item-3910xf4x1000x1000-m.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0713264596669",
+    "buyLabel": "Yahoo 購物中心",
     "specs": [
       "280W 吸力",
       "蒸氣濕拖",
@@ -960,7 +963,10 @@
       "LCD 螢幕"
     ],
     "description": "廚房地板常有乾掉的油漬，先吸走乾燥碎屑，再換蒸氣濕拖吸頭擦洗適用的硬地板。用完放回集塵座就能清空塵盒，省去手動倒灰。",
-    "descriptionSources": ["https://www.lg.com/tw/vacuum-cleaners/cordless-vacuums/a9x-steam/lgsubscribe-buy/"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/vacuum-cleaners/cordless-vacuums/a9x-steam/lgsubscribe-buy/",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0713264596669"
+    ],
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -973,7 +979,7 @@
     "recommendation": "同類推薦：補齊旗艦、洗地、除螨與入門無線吸塵器價格帶。",
     "score": 83,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 購物中心翠亨家電標示保固 1 年，範圍依購買憑證與供應商條款。",
     "tags": [
       "自動集塵",
       "蒸氣",
@@ -1030,12 +1036,6 @@
           "targetHost": "youtube.com"
         }
       ]
-    },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAX8K-A900HLXAQ",
-      "value": 5,
-      "count": 47,
-      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -1345,10 +1345,10 @@
     "name": "正負零 XJC-Y011 無線手持吸塵器",
     "price": {
       "currency": "TWD",
-      "amount": 3280,
-      "converted": 3280,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 正負零官網 XJC-Y011 白色單機 3,280 元，活動期間為 12 月 14 日至 31 日，粉色缺貨。",
+      "amount": 4990,
+      "converted": 4990,
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "正負零官網白色 XJC-Y011 單機 NT$4,990，可選數量。粉色款缺貨，先前 12 月優惠已結束。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBE1AA900J8H81/000001_1757576197.jpg",
@@ -1361,7 +1361,9 @@
       "入門價格"
     ],
     "description": "喜歡把清潔工具放在伸手可及的地方，這台線條簡潔的無線吸塵器可單手操作。兩種充電方式讓書房或玄關都能按插座位置安排收納。",
-    "descriptionSources": ["https://plusminuszero.com.tw/shop-d.php?Key=1&W=Index"],
+    "descriptionSources": [
+      "https://plusminuszero.com.tw/shop-d.php?Key=1&W=Index"
+    ],
     "pros": [
       "從手持到洗地機價差清楚",
       "可依重量與吸頭配置挑選"
@@ -1374,7 +1376,7 @@
     "recommendation": "同類推薦：補齊旗艦、洗地、除螨與入門無線吸塵器價格帶。",
     "score": 79,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "請向正負零台灣確認主機、電池的保固年限及耗材除外條款。",
     "tags": [
       "低價",
       "手持",
@@ -1544,11 +1546,11 @@
     "name": "蒸氣旗艦洗地機",
     "price": {
       "currency": "TWD",
-      "amount": 14999,
-      "converted": 14999,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 13999,
+      "converted": 13999,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-25 PChome 24h 購物 NT$14,999。Tineco S7 Stretch Steam 蒸氣版。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome S7 Stretch Steam 品號公開報價 NT$13,999。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAXB5A900JP6TZ/000001_1770084365.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAXB5-A900JP6TZ",
@@ -1560,7 +1562,9 @@
       "洗地機"
     ],
     "description": "餐廳磁磚上的醬汁已經乾硬，可以用蒸氣協助軟化，再推動滾刷洗掉痕跡。清完地板還能啟動五分鐘速烘，讓滾刷少一些潮濕時間。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAXB5-A900JP6TZ"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAXB5-A900JP6TZ"
+    ],
     "pros": [
       "硬污與地板清潔能力強",
       "自清潔與速烘完整"
@@ -1754,11 +1758,11 @@
     "name": "AI 美型長續航平躺速乾洗地機",
     "price": {
       "currency": "TWD",
-      "amount": 13999,
-      "converted": 13999,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 11999,
+      "converted": 11999,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-25 PChome 24h 購物 NT$13,999。Tineco S9 Artist Pro 單機。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome S9 Artist Pro 品號公開報價 NT$11,999。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAXB5A900JCN6G/000001_1760586651.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAXB5-A900JCN6G",
@@ -1770,7 +1774,9 @@
       "5分鐘速乾"
     ],
     "description": "餐椅多、轉彎頻繁的空間，全向助力能協助推拉洗地機。遇到低矮家具還能把機身放平伸入底下，清完後可用熱水洗刷並快速烘乾。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAXB5-A900JCN6G"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAXB5-A900JCN6G"
+    ],
     "pros": [
       "規格高、平躺清潔方便",
       "外型與自清潔完整"
@@ -2354,8 +2360,8 @@
     "price": {
       "currency": "USD",
       "amount": 799.99,
-      "converted": 26489,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 26535,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2027-01-01 匯率換算",
       "note": "2026-12-15 美國官網僅提供外部購買連結，Aero Ultra Steam 規格資料顯示無貨。 保留先前參考價 USD 799.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -2400,14 +2406,14 @@
       "status": "found",
       "amount": 679.99,
       "currency": "USD",
-      "converted": 22516,
+      "converted": 22555,
       "sourceUrl": "https://vacuummop.dreametech.com/products/aero-ultra-steam-wet-dry-vacuum",
       "sourceTitle": "Dreame Aero Ultra Steam Wet Dry Vacuum – Dreame Vacuum Mop",
       "evidenceSnippet": "Dreame 原廠美國商品頁於 2026-07-16 公開顯示特價 US$679.99、原價 US$799.99，且可 Add to Cart / Buy It Now。",
       "sourceKind": "official_sale",
       "confidence": "high",
       "checkedAt": "2026-07-16",
-      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2026-12-31 USD/TWD 匯率換算。"
+      "note": "新上市商品目前可公開驗證的最低售價；未套用會員碼、信用卡、點數或個人化折扣，且未含國際運費、進口稅、插頭／供電與台灣保固風險；依 2027-01-01 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3460,8 +3466,8 @@
       "amount": 5216,
       "converted": 5216,
       "basis": "retailer_current",
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 Yahoo 購物中心自營 NT$5,216。正負零 XJC-G040 白色，Yahoo 自營單件 95 折。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "note": "Yahoo 購物中心自營 XJC-G040 白色款單件 95 折，NT$5,216，活動至 2027/03/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3483,7 +3489,9 @@
       "售後：台灣總代理群光電子，所選通路1年保固；官方維修客服0800-066-006，耗材及備品可向官方客服查詢"
     ],
     "description": "清理茶几下方時，地板吸頭可以水平伸進去再轉向，繞開桌腳吸走棉絮。拆成手持機還能清理坐墊縫，標準模式充飽電約能用 57 分鐘。",
-    "descriptionSources": ["https://plusminuszero.com.tw/shop-d.php?Key=11&W=Shop"],
+    "descriptionSources": [
+      "https://plusminuszero.com.tw/shop-d.php?Key=11&W=Shop"
+    ],
     "pros": [
       "長管與地板吸頭組約1.2kg，手提組件約0.8kg，重量邊界明確",
       "約2.5小時充電，標準57／強力16／超強力11分鐘可按用途比較",
@@ -3554,10 +3562,10 @@
     "price": {
       "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 7999,
-      "converted": 7999,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome F204 單件 NT$7,999。未另扣個人券、點數或信用卡回饋。"
+      "amount": 6999,
+      "converted": 6999,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome F204 品號公開報價 NT$6,999。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -3575,7 +3583,9 @@
       "重量：原廠同型號 FAQ 主機含電池 2.15 kg，裝延長桿與主地刷約 3.2 kg"
     ],
     "description": "家裡有貓狗，這組附寵物浮毛刷和沙發刷，可以分頭處理毛孩身上的浮毛與家具表面。換上藍光地刷，還能從螢幕查看地面塵量。",
-    "descriptionSources": ["https://www.mi.com/tw/product/mijia-vacuum-cleaner-4-pro/specs/"],
+    "descriptionSources": [
+      "https://www.mi.com/tw/product/mijia-vacuum-cleaner-4-pro/specs/"
+    ],
     "pros": [
       "藍光顯塵、智慧吸力與右側貼邊清掃",
       "電池可自行拆換，台灣官方商城有電池與濾芯",
@@ -3863,7 +3873,9 @@
     "收納尺寸：寬 26 x 深 36 x 高 97.8 cm（含集塵塔）"
   ],
   "description": "週末想一次清床墊、吸地板再濕拖，這組有床墊吸頭、旋轉濕拖吸頭和兩顆可替換電池。收回集塵塔後，灰塵會自動集中到袋內。",
-  "descriptionSources": ["https://www.electrolux.com.tw/appliances/cordless-vacuums/efp81835s/"],
+  "descriptionSources": [
+    "https://www.electrolux.com.tw/appliances/cordless-vacuums/efp81835s/"
+  ],
   "pros": [
     "雙電池可輪替，吸完客廳後能接著清理其他房間",
     "附床墊吸頭與毛髮截斷吸頭，能分開清潔寢具和地面"
@@ -3883,11 +3895,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 14900,
-    "converted": 14900,
+    "amount": 11111,
+    "converted": 11111,
     "basis": "retailer_current",
-    "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-25 PChome 同EFP81835S公開價NT$14,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome EFP81835S 品號公開折扣價 NT$11,111。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://www.electrolux.com.tw/globalassets/appliances/vacuum-cleaner/efp81835s/2406178xgb.png?width=375",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAXBD-A900JXCLO",
@@ -4025,8 +4037,8 @@
     "amount": 7111,
     "converted": 7111,
     "basis": "retailer_current",
-    "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
-    "note": "PChome EFW81713 單件 NT$7,111。單件活動價，活動至 2026/12/31 10:00:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome EFW81713 單件折扣價 NT$7,111。冷峽灰單件優惠，活動至 2027/01/31 23:59:59（台灣時間）。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://www.electrolux.com.tw/globalassets/appliances/vacuum-cleaner/efw81713/efw81713-fr-1500.png?width=375",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMAXBD-A900KCKBU",

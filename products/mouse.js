@@ -1196,11 +1196,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 2099,
-      "converted": 2099,
+      "amount": 1488,
+      "converted": 1488,
       "basis": "retailer_current",
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
-      "note": "硬派精璽 RZ01-04000100-R3M1 公開單件價 NT$2,099，不含加購品或個人優惠。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "硬派精璽有線 Basilisk V3 單件促銷價 NT$1,488，不含加購商品及個人回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1223,7 +1223,10 @@
       "隨附配件：有線滑鼠本體與連接線；所查官方／通路頁未完整列出其他隨附配件"
     ],
     "description": "習慣右手拇指靠在托座上操作，可用這款 26K 有線滑鼠把遊戲技能分配到 10＋1 個可程式化按鍵。四向滾輪也方便左右瀏覽寬表格。",
-    "descriptionSources": ["https://www.razer.com/newsroom/product-news/the-new-razer-basilisk-v3-everything-a-gamer-wants-in-a-customizable-gaming-mouse", "https://www.inpad.com.tw/product.php?act=view&id=6575"],
+    "descriptionSources": [
+      "https://www.razer.com/newsroom/product-news/the-new-razer-basilisk-v3-everything-a-gamer-wants-in-a-customizable-gaming-mouse",
+      "https://www.inpad.com.tw/product.php?act=view&id=6575"
+    ],
     "pros": [
       "四向HyperScroll可切分段與自由滾動",
       "10+1自訂輸入與內建設定檔",
@@ -1518,11 +1521,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 519,
-      "converted": 519,
+      "amount": 649,
+      "converted": 649,
       "basis": "retailer_current",
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-14 燦坤 M185 黑灰色 910-002258 單件公開促銷價 519 元，未扣登記禮或信用卡回饋。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "燦坤 117872 黑灰色 910-002258 單件 NT$649。市價與會員價相同，未扣登記禮。"
     },
     "installation": {
       "status": "not_stated",
@@ -3126,7 +3129,7 @@
     "pros": [
       "48.4 g 本體重量，來源明確排除線材及接收器",
       "附接收器即可選 500–8000 Hz",
-      "Sony 台灣原廠一年保固，註冊可再延長一年"
+      "店家標示一年保固，附 USB-C 線、無線接收器及替換鼠腳。"
     ],
     "cons": [
       "有用戶反映滾輪較滑、偏輕而容易誤按；本批未達跨兩站六人同一問題門檻",
@@ -3144,19 +3147,19 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 1990,
-      "converted": 1990,
+      "amount": 4990,
+      "converted": 4990,
       "basis": "retailer_current",
-      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
-      "note": "Sony 台灣商城黑色 MSE-G500/B 可加入購物車，單支限時優惠 NT$1,990，未折算贈品。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "Good Goods by Bad Buddy 黑色 MSE-G500/B 單支 NT$4,990，店家建議下單前再確認供貨。Sony 商城較低的報價僅供到貨通知。"
     },
     "installation": {
       "status": "not_stated",
       "note": "USB／接收器即插即用，不涉及到府施工；購買頁未列到府安裝。"
     },
     "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/GG25_MSE-G500_Primary_image?$primaryshotPreset$&fmt=png-alpha",
-    "buyUrl": "https://store.sony.com.tw/product/MSE-G500/B",
-    "buyLabel": "Sony 台灣官方商店（黑色）",
+    "buyUrl": "https://www.ggbb.com.tw/products/mse-g500b",
+    "buyLabel": "Good Goods by Bad Buddy（黑色）",
     "specs": [
       "類型：標準型無線電競滑鼠，MSE-G500/B 黑色成品",
       "握型／慣用手：官方明示對稱型右手專用；抓握適應仍取決於手型，建議先試握",
@@ -3171,7 +3174,7 @@
       "隨附配件：USB-A 對 USB-C 充電線、無線接收器、滑鼠腳貼、文件"
     ],
     "voltage": "內建鋰離子電池；USB Type-C 充電，官方說明要求 USB 變壓器輸出至少 0.5A（500mA）；所查頁未明示額定 V，不由接口外形推定市電相容。",
-    "warranty": "Sony 台灣官方購物網站保固 12 個月，完成產品註冊可再延長 12 個月；依台灣官方條款與購買憑證辦理。",
+    "warranty": "通路列一年保固。Sony 台灣另有註冊延長保固，須另行確認本通路及序號是否適用。",
     "releaseDate": "2025-09-17",
     "historicalLow": {
       "status": "found",
@@ -3626,8 +3629,8 @@
     "amount": 2230,
     "converted": 2230,
     "basis": "retailer_current",
-    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-    "note": "2026-12-29 PChome RZ01-05230100-R3M1 單件 NT$2,230。單件已達滿額門檻，所列金額已折 NT$60，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome RZ01-05230100-R3M1 品號公開折扣價 NT$2,230。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -3651,7 +3654,10 @@
     "尺寸／重量備註：官方為約值，101g不含線材；Support寬75.4mm與台灣通路75.1mm不同，採官方，不混用。"
   ],
   "description": "瀏覽長文件時想自己設定滾輪何時加速，可用 Synapse 調整 Smart-Reel。這款黑色 35K 有線滑鼠保留右手拇指托，提供 11 顆可程式化按鍵。",
-  "descriptionSources": ["https://mysupport.razer.com/app/answers/detail/a_id/14663/~/razer-basilisk-v3-35k-%7C-rz01-0523-support-%26-faqs", "https://24h.pchome.com.tw/prod/DCBF01-A900HWOG2"],
+  "descriptionSources": [
+    "https://mysupport.razer.com/app/answers/detail/a_id/14663/~/razer-basilisk-v3-35k-%7C-rz01-0523-support-%26-faqs",
+    "https://24h.pchome.com.tw/prod/DCBF01-A900HWOG2"
+  ],
   "pros": [
     "右手拇指托、多鍵及四向自由／段落滾輪適合遊戲和長文件",
     "35K Gen2感測器、光學微動，約101g不含線材",
@@ -3723,11 +3729,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 4990,
-    "converted": 4990,
+    "amount": 3990,
+    "converted": 3990,
     "basis": "retailer_current",
-    "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-    "note": "2026-12-29 三井 3C 商品編號 MAAS051，ROG Harpe II Ace 黑色單件 NT$4,990，可線上選購。未扣須另行選用的折價券或贈品。"
+    "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+    "note": "三井 3C 品號 MAAS051 黑色款 1 月 1 日至 31 日單件優惠 NT$3,990，未扣折價券與贈品。門市客訂與宅配庫存分開確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -3750,7 +3756,10 @@
     "隨附配件：無線接收器、接收器延長座、2 m ROG Paracord 線、防滑貼、替換鼠腳、保固卡及文件"
   ],
   "description": "中大手玩家頻繁抬鼠時，可用內縮側腰抓住這款 48 公克的右手半對稱滑鼠。隨附 8K 接收器，插線也能達到 8000 Hz，外出時可用藍牙。",
-  "descriptionSources": ["https://shop.asus.com/tw/90mp0490-bmua00-rog-harpe-ii-ace.html", "https://www.sanjing3c.com.tw/prod-MAAS051.html"],
+  "descriptionSources": [
+    "https://shop.asus.com/tw/90mp0490-bmua00-rog-harpe-ii-ace.html",
+    "https://www.sanjing3c.com.tw/prod-MAAS051.html"
+  ],
   "pros": [
     "48 g 本體與收腰外形適合快速抬鼠",
     "無線與有線都有最高 8000 Hz，接收器隨附",
@@ -4248,11 +4257,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 4890,
-    "converted": 4890,
+    "amount": 5690,
+    "converted": 5690,
     "basis": "retailer_current",
-    "confidence": "2026-12-31 核對 PChome 主商品、庫存與單件折抵門檻",
-    "note": "PChome DCAN33-A900KS492 黑色單件 5,490 元，符合滿 5,000 元折 600 元的活動門檻，折後 4,890 元。活動至 2027-01-03 23:59，未扣個人折價券、刷卡或點數回饋。實際到貨日依配送區域而定。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome FK2-EW 品號公開報價 NT$5,690。未另扣個人券、點數或刷卡回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -4294,17 +4303,17 @@
   "recommendation": "試握時留意掌心支撐和指尖移動空間。想比較兩側內縮的握感，可一起試用 U2-EW。開啟 8K 回報率前，先評估電腦負載和充電頻率。",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 4890,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-12-27",
-    "note": "2026-12-27 硬派精璽 FK2-EW 黑色 8K 版可直接下單，PC PARTY 同型號仍標示預購，兩站均為 NT$5,490。先前的預購報價與本次現價均不足以確認同版本的歷史最低價。"
+    "converted": 4890,
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900KS492",
+    "sourceTitle": "PChome｜ZOWIE FK2-EW 黑色 8K 無線電競滑鼠",
+    "evidenceSnippet": "2026-12-31 的 DCAN33-A900KS492 主商品為黑色 FK2-EW（低背），單支 NT$5,490 符合滿 5,000 折 600 元，折後 NT$4,890。當日庫存 7 支，未標預購。",
+    "sourceKind": "retailer_promo",
+    "confidence": "medium",
+    "checkedAt": "2027-01-01",
+    "note": "原頁單件滿額活動和同品號折後價相符，未計個人券與刷卡回饋。這是 12 月 31 日紀錄，活動期間仍可能改價。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -4349,11 +4358,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 4890,
-    "converted": 4890,
+    "amount": 5690,
+    "converted": 5690,
     "basis": "retailer_current",
-    "confidence": "2026-12-31 核對 PChome 主商品、庫存與單件折抵門檻",
-    "note": "PChome DCAN33-A900KS4GC 黑色單件 5,490 元，符合滿 5,000 元折 600 元的活動門檻，折後 4,890 元。活動至 2027-01-03 23:59，未扣個人折價券、刷卡或點數回饋。實際到貨日依配送區域而定。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome U2-EW 品號公開報價 NT$5,690。未另扣個人券、點數或刷卡回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -4395,17 +4404,17 @@
   "recommendation": "試握時留意拇指和無名指能否自然貼合兩側。偏好低背手感可一起試用 FK2-EW。開啟 8K 回報率前，先評估電腦負載和充電頻率。",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 4890,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-12-27",
-    "note": "2026-12-27 硬派精璽 U2-EW 黑色 8K 版可直接下單，PC PARTY 同型號仍標示預購，兩站均為 NT$5,490。先前的預購報價與本次現價均不足以確認同版本的歷史最低價。"
+    "converted": 4890,
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900KS4GC",
+    "sourceTitle": "PChome｜ZOWIE U2-EW 黑色 8K 無線電競滑鼠",
+    "evidenceSnippet": "2026-12-31 的 DCAN33-A900KS4GC 主商品為黑色 U2-EW（內凹握型），單支 NT$5,490 符合滿 5,000 折 600 元，折後 NT$4,890。當日庫存 9 支，未標預購。",
+    "sourceKind": "retailer_promo",
+    "confidence": "medium",
+    "checkedAt": "2027-01-01",
+    "note": "原頁單件滿額活動和同品號折後價相符，未計個人券與刷卡回饋。這是 12 月 31 日紀錄，活動期間仍可能改價。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -4777,11 +4786,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 4890,
-    "converted": 4890,
+    "amount": 5690,
+    "converted": 5690,
     "basis": "retailer_current",
-    "confidence": "2026-12-31 核對 PChome 主商品、庫存與單件折抵門檻",
-    "note": "PChome DCAN33-A900KS4DU 黑色單件 5,490 元，符合滿 5,000 元折 600 元的活動門檻，折後 4,890 元。活動至 2027-01-03 23:59，未扣個人折價券、刷卡或點數回饋。實際到貨日依配送區域而定。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome ZA13-EW 品號公開報價 NT$5,690。未另扣個人券、點數或刷卡回饋。"
   },
   "installation": {
     "status": "not_stated",
@@ -4819,21 +4828,21 @@
     "8K Performance on官方續航約22小時，遠短於1K關閉效能模式",
     "新EW長期第一人稱資料稀少；額定V/A與最終鼠貼型號仍需到貨核對"
   ],
-  "bestFor": "可等待預購、偏好小型高鼠背與窄腰抓握的FPS右手玩家，購前先試握。",
+  "bestFor": "偏好小型高鼠背與窄腰抓握的右手 FPS 玩家，購前建議先試握。",
   "recommendation": "試握時先確認掌心支撐與側鍵位置，再和 ZA13-DW、ZA12-DW 比較尺寸與價差。使用 8K 回報率前，請考慮電腦負載和充電頻率。",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 4890,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-12-02",
-    "note": "ZA13-EW已查BigGo、FindPrice、Feebee及PCPARTY／硬派兩台灣通路；BigGo僅5490且已下架的當期刊登，Feebee兩筆5490現時報價，FindPrice請求未取得內容。未有同型帶過往日期與條件的可靠低價，預購價不推史低。"
+    "converted": 4890,
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DCAN33-A900KS4DU",
+    "sourceTitle": "PChome｜ZOWIE ZA13-EW 黑色 8K 無線電競滑鼠",
+    "evidenceSnippet": "2026-12-31 的 DCAN33-A900KS4DU 主商品為黑色 ZA13-EW（高背），單支 NT$5,490 符合滿 5,000 折 600 元，折後 NT$4,890。當日庫存 9 支，未標預購。",
+    "sourceKind": "retailer_promo",
+    "confidence": "medium",
+    "checkedAt": "2027-01-01",
+    "note": "原頁單件滿額活動和同品號折後價相符，未計個人券與刷卡回饋。這是 12 月 31 日紀錄，活動期間仍可能改價。"
   },
   "issueResearch": {
     "status": "no_common_issue",

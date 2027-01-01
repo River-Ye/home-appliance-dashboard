@@ -20,17 +20,17 @@
       "currency": "TWD",
       "amount": 2199,
       "converted": 2199,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 Yahoo 自營單台售價",
       "basis": "retailer_current",
-      "note": "PChome DMS-108 單台 NT$2,199，兩件優惠、個人券及信用卡回饋另計。"
+      "note": "Yahoo 自營 DMS-108 單台 2,199 元，可選快速宅配或超商取貨，未扣登記贈點與信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
       "note": "通路價格只含交換器本體，不含弱電箱施工、機架固定、網路配線、插座增設或通風改造。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DSBC0ZA900I86JK/000001_1781783508.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFIP-A900HG70D",
-    "buyLabel": "PChome 24h",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/2DB3316FAE-SP-16781103.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11047057",
+    "buyLabel": "Yahoo 購物中心",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "2_5g",
@@ -75,7 +75,10 @@
       "弱電箱提醒：優先維持箱體對流並避開電源供應器疊放；無風扇不等於可在完全密閉箱體中長期運作。"
     ],
     "description": "書房的電腦和 NAS 都升級到 2.5G 時，八個多速率網路埠可讓新舊設備混接。無風扇金屬機身可以壁掛，也支援 MOD 多播流量管理。",
-    "descriptionSources": ["https://www.dlink.com/tw/zh/products/dms-108", "https://24h.pchome.com.tw/prod/DRAFIP-A900HG70D"],
+    "descriptionSources": [
+      "https://www.dlink.com/tw/zh/products/dms-108",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11047057"
+    ],
     "pros": [
       "八個主要 RJ45 全部支援 2.5G",
       "金屬外殼、無風扇（0 dBA），官方最大功耗 8.586 W",
@@ -124,7 +127,7 @@
     },
     "score": 96,
     "voltage": "台灣通路版本；原廠電源輸入支援 100–240 V AC、50/60Hz，實際插頭與電源線以台灣出貨為準",
-    "warranty": "台灣通路現售；原廠 3 年保固；保固範圍與送修方式依品牌台灣公告及購買憑證。",
+    "warranty": "台灣原廠保固 3 年，適用於產品故障。請保留 Yahoo 購買憑證並向原廠確認送修方式。",
     "tags": [
       "綜合推薦",
       "2.5G 8 埠",
@@ -133,13 +136,7 @@
       "金屬外殼",
       "無風扇（0 dBA）",
       "3 年保固"
-    ],
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFIP-A900HG70D",
-      "value": 5,
-      "count": 51,
-      "checkedAt": "2026-12-27"
-    }
+    ]
   },
   {
     "id": "network-switch-netgear-gs308",
@@ -1239,9 +1236,9 @@
       "currency": "TWD",
       "amount": 6900,
       "converted": 6900,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同QSW-L2110-2S8T公開價NT$6,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome QSW-L2110-2S8T 品號公開折扣價 NT$6,900。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -1302,7 +1299,10 @@
       "弱電箱提醒：無風扇不等於可在完全密閉箱體中長期運作；使用 10G SFP+ 時應改善箱體進排風。"
     ],
     "description": "桌邊八台設備可各接一個 2.5G 網路埠，再用兩個獨立的 10G SFP+ 連接儲存設備與骨幹網路，並透過 QSS Lite 管理流量。",
-    "descriptionSources": ["https://www.qnap.com/zh-tw/product/qsw-l2110-2s8t/specs/hardware", "https://24h.pchome.com.tw/prod/DRAF9S-A900K8WTX"],
+    "descriptionSources": [
+      "https://www.qnap.com/zh-tw/product/qsw-l2110-2s8t/specs/hardware",
+      "https://24h.pchome.com.tw/prod/DRAF9S-A900K8WTX"
+    ],
     "pros": [
       "八個主要 RJ45 全部支援 2.5G，另有雙 10G SFP+ uplink",
       "全金屬無風扇機身，官方最高功耗 12 W",
@@ -2466,9 +2466,9 @@
       "currency": "TWD",
       "amount": 24990,
       "converted": 24990,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-20 PChome 同QSW-3216R-8S8T公開價NT$24,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome QSW-3216R-8S8T 品號公開折扣價 NT$24,990。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -2532,7 +2532,10 @@
       "弱電箱提醒：10G 機種為高熱源，必須改善進排風並監看箱內溫度，不可放入完全密閉、無主動散熱的箱體。"
     ],
     "description": "既有伺服器使用 SFP+，新工作站採 RJ45，這款半機架寬的無網管交換器兩種介面各有八埠，可同時建立 16 條 10G 連線。",
-    "descriptionSources": ["https://www.qnap.com/zh-tw/product/qsw-3216r-8s8t/specs/hardware/QSW-3216R-8S8T.pdf", "https://24h.pchome.com.tw/prod/DQBS4V-A900J952I"],
+    "descriptionSources": [
+      "https://www.qnap.com/zh-tw/product/qsw-3216r-8s8t/specs/hardware/QSW-3216R-8S8T.pdf",
+      "https://24h.pchome.com.tw/prod/DQBS4V-A900J952I"
+    ],
     "pros": [
       "八個主要 RJ45 全部支援 100M／1G／2.5G／5G／10G",
       "另有八個 1G／10G SFP+，銅纜與光纖可彈性混接",
@@ -2606,9 +2609,10 @@
       "currency": "TWD",
       "amount": 26800,
       "converted": 26800,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對同版本預購報價及交期",
       "basis": "retailer_current",
-      "note": "2026-12-15 QNAP 台灣商城 QSW-M3216R-8S8T 公開價 26,800 元，該規格有庫存，可加入購物車。未扣會員折價券，實際交期請向原廠確認。"
+      "note": "QNAP 台灣原廠商城標示本款缺貨，開放單台 NT$26,800 預購，預計 2 至 4 週內出貨。實際交期請先向原廠確認。",
+      "preorder": true
     },
     "installation": {
       "status": "excluded",
@@ -2616,7 +2620,7 @@
     },
     "image": "https://store.qnap.com.tw/cdn/shop/files/748_1686280311_E794A2E59381E59C96_QSW-M3216R-8S8T_Front_38db5254-ddcd-463e-9a96-765d68ad07f2_grande.png?v=1756372663",
     "buyUrl": "https://store.qnap.com.tw/products/qsw-m3216r-8s8t?variant=43377099931785",
-    "buyLabel": "QNAP 台灣官方商店",
+    "buyLabel": "QNAP 台灣官方商店（預購）",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "10g",
@@ -2672,7 +2676,10 @@
       "弱電箱提醒：10G 機種為高熱源，必須改善進排風並監看箱內溫度，不可放入完全密閉、無主動散熱的箱體。"
     ],
     "description": "影音團隊想讓素材庫和辦公網路分流，可透過 QSS 網頁介面規劃 VLAN 與鏈路聚合。16 個 10G 埠由 RJ45 和 SFP+ 各占一半。",
-    "descriptionSources": ["https://www.qnap.com/zh-tw/product/qsw-m3216r-8s8t", "https://store.qnap.com.tw/products/qsw-m3216r-8s8t?variant=43377099931785"],
+    "descriptionSources": [
+      "https://www.qnap.com/zh-tw/product/qsw-m3216r-8s8t",
+      "https://store.qnap.com.tw/products/qsw-m3216r-8s8t?variant=43377099931785"
+    ],
     "pros": [
       "八個主要 RJ45 全部支援 10G",
       "金屬外殼、2 個 PWM VAPO 智慧風扇，官方最大功耗 48.632 W",
@@ -2721,7 +2728,7 @@
     },
     "score": 77,
     "voltage": "台灣通路版本；原廠電源輸入支援 100–240 V AC、50/60Hz，實際插頭與電源線以台灣出貨為準",
-    "warranty": "台灣通路現售；原廠 2 年保固；保固範圍與送修方式依品牌台灣公告及購買憑證。",
+    "warranty": "台灣原廠 2 年保固，保固範圍與送修方式依品牌台灣公告及購買憑證。",
     "tags": [
       "10G 8 埠",
       "QSS L2 Web Managed",

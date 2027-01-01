@@ -17,11 +17,11 @@
     "name": "16 公升高效型變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 15840,
-      "converted": 15840,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 14608,
+      "converted": 14608,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同F-YV32NN公開價NT$15,840，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome F-YV32NN 品號公開折扣價 NT$14,608。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J0L88/000001_1776323540.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J0L88",
@@ -33,7 +33,9 @@
       "連續排水"
     ],
     "description": "雨天鞋子和衣服都晾不乾，可以搭配專用配件集中送風，定時 1 至 12 小時。這台每天可除濕 16 公升，若要加強空氣過濾，HEPA 濾網需另購。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv32nn.html"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv32nn.html"
+    ],
     "pros": [
       "變頻節能",
       "品牌維修方便"
@@ -117,10 +119,10 @@
     "name": "22 公升 PuriCare 雙變頻除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 22900,
-      "converted": 22900,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同DE221MWE0公開價NT$22,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 23900,
+      "converted": 23900,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome DE221MWE0 品號公開報價 NT$23,900。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4NA900JMY77/000001_1783337653.jpg",
@@ -519,11 +521,11 @@
     "name": "16 公升變頻高效型除濕機磁石黑",
     "price": {
       "currency": "TWD",
-      "amount": 15606,
-      "converted": 15606,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 Yahoo購物中心同F-YV32NXK公開價NT$15,606，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
-      "basis": "retailer_current"
+      "amount": 17340,
+      "converted": 17340,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 F-YV32NXK 單件 NT$17,340。選磁石黑。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ4YA900IKOCC/000001_1744795213.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-16L-nanoe%E8%AE%8A%E9%A0%BB%E5%BE%AE%E9%9B%BB%E8%85%A6%E9%99%A4%E6%BF%95%E6%A9%9F-F-YV32NX-11427351.html",
@@ -535,7 +537,9 @@
       "磁石黑"
     ],
     "description": "衣服晾在房間、鞋子擺在玄關，可用底部萬向輪推著走，再搭配烘衣或烘鞋配件。這款磁石黑變頻除濕機每天可除濕 16 公升，水箱從側面抽出。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv32nx-k.html"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv32nx-k.html"
+    ],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -548,7 +552,7 @@
     "recommendation": "同類推薦：補入不同公升數與清淨除濕款，方便依坪數和耗能取捨。",
     "score": 87,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 購物中心列原廠保固 3 年，範圍為新品瑕疵。其他故障是否涵蓋請核對保固書。",
     "tags": [
       "16L",
       "變頻",
@@ -624,11 +628,11 @@
     "name": "16 公升變頻高效型清淨除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 20647,
-      "converted": 20647,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 Yahoo購物中心同F-YV32MH公開價NT$20,647，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
-      "basis": "retailer_current"
+      "amount": 24290,
+      "converted": 24290,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 F-YV32MH 單件 NT$24,290。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900GTPHC/000001_1699597155.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-16L-W-HEXS%E9%AB%98%E6%95%88%E5%BE%AE%E9%9B%BB%E8%85%A6%E9%99%A4%E6%BF%95%E6%A9%9F-F-YV32MH-10762034.html",
@@ -640,7 +644,9 @@
       "高效型"
     ],
     "description": "家裡養寵物，回南天除了潮濕也在意毛屑和氣味，這台每日 16 公升的變頻清淨除濕機用 HEPA 濾網集塵，另有活性碳濾網處理異味。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv32mh.html"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv32mh.html"
+    ],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -653,7 +659,7 @@
     "recommendation": "同類推薦：補入不同公升數與清淨除濕款，方便依坪數和耗能取捨。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 購物中心本型規格及保固欄列原廠保固 3 年，範圍為產品故障。通用說明另列小家電 1 年，購前請向原廠核對本型條款。",
     "tags": [
       "清淨",
       "16L",
@@ -729,11 +735,11 @@
     "name": "8 公升清淨除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 10583,
-      "converted": 10583,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-25 Yahoo購物中心同F-Y16FH公開價NT$10,583，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
-      "basis": "retailer_current"
+      "amount": 12450,
+      "converted": 12450,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 F-Y16FH 單件 NT$12,450。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAU0FA900B1HPU/000001_1782813379.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-8L-HEPA%E6%B8%85%E6%B7%A8%E9%99%A4%E6%BF%95-7996517.html",
@@ -745,7 +751,9 @@
       "省空間"
     ],
     "description": "小套房放不下兩台機器，可以用這台每天除濕 8 公升的清淨除濕機。面板會顯示 PM2.5 數值，關窗除濕時也能留意室內空氣變化。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-8L-HEPA%E6%B8%85%E6%B7%A8%E9%99%A4%E6%BF%95-7996517.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Panasonic-%E5%9C%8B%E9%9A%9B%E7%89%8C-8L-HEPA%E6%B8%85%E6%B7%A8%E9%99%A4%E6%BF%95-7996517.html"
+    ],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -758,7 +766,7 @@
     "recommendation": "同類推薦：補入不同公升數與清淨除濕款，方便依坪數和耗能取捨。",
     "score": 85,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 購物中心列原廠保固 3 年，但保固範圍欄為「無」。購前請先向原廠確認實際保障。",
     "tags": [
       "8L",
       "小坪數",
@@ -834,11 +842,11 @@
     "name": "9 公升除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 8811,
-      "converted": 8811,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 8125,
+      "converted": 8125,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同F-Y18PN公開價NT$8,811，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome F-Y18PN 品號公開折扣價 NT$8,125。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ00A900JB38A/000001_1776329911.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ00-A900JB38A",
@@ -850,7 +858,9 @@
       "多項安全保護"
     ],
     "description": "房裡晾衣服不想一直摸看看乾了沒，可用衣乾自動停止功能。這台每日 9 公升的除濕機採提拉式水箱，符合運轉條件時，關機後還會送風乾燥機內。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-y18pn.html"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-y18pn.html"
+    ],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -939,11 +949,11 @@
     "name": "PuriCare WiFi 變頻除濕機粉紅 16 公升",
     "price": {
       "currency": "TWD",
-      "amount": 14900,
-      "converted": 14900,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
+      "amount": 15900,
+      "converted": 15900,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-16 PChome 同MD161QPK3公開價NT$14,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome MD161QPK3 品號公開折扣價 NT$15,900。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ07A900HQ3L5/000001_1761827365.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ07-A900HQ3L5",
@@ -955,7 +965,9 @@
       "PuriCare"
     ],
     "description": "除濕機放在採光不好的走道，水箱燈能幫你看清楚還能裝多少水。這款粉紅色變頻機每天可除濕 16 公升，也能連上 Wi-Fi 用手機遙控。",
-    "descriptionSources": ["https://www.lg.com/tw/air-care/dehumidifiers/md161qpk3/"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/air-care/dehumidifiers/md161qpk3/"
+    ],
     "pros": [
       "容量選擇更完整",
       "多數台灣通路售後明確"
@@ -1446,10 +1458,10 @@
     "name": "6公升節能除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 3712,
-      "converted": 3712,
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "PChome 單台活動價 NT$3,712，至 2026-12-31 23:59 止。未另扣折價券或信用卡回饋。",
+      "amount": 4480,
+      "converted": 4480,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome WDEE06TW 品號公開報價 NT$4,480。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3SA900I7NSN/000001_1767929673.jpg",
@@ -1462,7 +1474,9 @@
       "濕度設定：30% 至 80%"
     ],
     "description": "小臥室想自己設定濕度，這台可調範圍是 30% 到 80%。每天額定除濕量為 6 公升，水箱一次能裝 2.5 公升，潮濕時可能得倒好幾次水。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ3S-A900KBUJ9"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMBQ3S-A900KBUJ9"
+    ],
     "pros": [
       "價格低、適合小房間",
       "品牌通路穩"
@@ -1551,11 +1565,11 @@
     "name": "6公升高效除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 3990,
-      "converted": 3990,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "amount": 4390,
+      "converted": 4390,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-25 PChome 同DW-WL6NT-W公開價NT$3,990，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome DW-WL6NT-W 品號公開折扣價 NT$4,390。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ08A900IXL3K/000001_1753349026.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900IXL3K",
@@ -1567,7 +1581,9 @@
       "衣物乾燥"
     ],
     "description": "套房睡前只想除濕幾小時，可選 2、4 或 6 小時後自動關機。這台日除濕量 6 公升，水箱容量 2 公升，也能接上水管連續排水。",
-    "descriptionSources": ["https://www.tw.sharp/products/dw-wl6nt-w?v=1810"],
+    "descriptionSources": [
+      "https://www.tw.sharp/products/dw-wl6nt-w?v=1810"
+    ],
     "pros": [
       "體積小、好擺放",
       "SHARP 品牌能見度高"
@@ -1656,11 +1672,11 @@
     "name": "6L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 5571,
-      "converted": 5571,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 5137,
+      "converted": 5137,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同F-Y12PS公開價NT$5,571，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome F-Y12PS 品號公開折扣價 NT$5,137。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ3PA900J9FH9/000001_1776325410.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ3P-A900J9FH9",
@@ -1672,7 +1688,9 @@
       "基本除濕"
     ],
     "description": "只要幫一間房間除濕，這款每天可除濕 6 公升，原廠建議約 8 坪。水箱從正面取出，放在家具旁邊時，記得在前方留出抽取水箱的空間。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-y12ps.html"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-y12ps.html"
+    ],
     "pros": [
       "品牌售後穩",
       "入門房間用夠用"
@@ -1761,11 +1779,11 @@
     "name": "12公升 PCI 自動除菌離子除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 8999,
-      "converted": 8999,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
+      "amount": 8990,
+      "converted": 8990,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-18 PChome 同DW-PT12HT-W公開價NT$8,999，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome DW-PT12HT-W 品號公開折扣價 NT$8,990。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ08A900JPCL1/000001_1770962000.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900JPCL1",
@@ -1777,7 +1795,9 @@
       "中坪數"
     ],
     "description": "室內晾衣時容易有一股悶味，這台日除濕量 12 公升的機型能搭配 PCI 離子和衣物乾燥功能，平常也可切換智慧清淨模式。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ08-A900JPCL1"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMBQ08-A900JPCL1"
+    ],
     "pros": [
       "除濕量比 6L 款實用",
       "附加除菌離子功能"
@@ -1866,11 +1886,11 @@
     "name": "11公升清淨型除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 9341,
-      "converted": 9341,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 Yahoo 購物中心自營 RD-22FC 單件 NT$9,341，未扣點數或信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。",
-      "basis": "retailer_current"
+      "amount": 10989,
+      "converted": 10989,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 RD-22FC 單件 NT$10,989。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBQ01A900GSFGX/000001_1767322095.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10812852",
@@ -1882,7 +1902,9 @@
       "節電"
     ],
     "description": "放晴後房間已經夠乾，仍想過濾空氣，可以單獨開啟清淨功能。這台每天可除濕 11 公升，連續下雨時也能用來幫忙乾衣。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10812852"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10812852"
+    ],
     "pros": [
       "日系品牌與穩定性佳",
       "除濕兼清淨概念"
@@ -1971,11 +1993,11 @@
     "name": "19公升 超變頻清淨除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 20478,
-      "converted": 20478,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "amount": 21555,
+      "converted": 21555,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-20 Yahoo 購物中心自營 RD-380VC 單件 NT$20,478，未扣點數或信用卡回饋。公開活動至2027-01-01T06:59:59+08:00。"
+      "note": "Yahoo 購物中心 RD-380VC 單件 NT$21,555。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h5d/ha9/421140861976606.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11437298",
@@ -1986,7 +2008,9 @@
       "清淨除濕"
     ],
     "description": "覺得水箱裝滿後太重，可以把水位調低一些再倒。這款變頻清淨除濕機的水箱容量最大約 5.3 公升，額定日除濕量為 19 公升。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11437298"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11437298"
+    ],
     "pros": [
       "清淨除濕二合一",
       "可依室內濕度調節運轉"
@@ -2607,11 +2631,11 @@
     "name": "乾淨方 Pro 雙氣流變頻美學 25L 除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 20805,
-      "converted": 20805,
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營，DW-UW25HT-W 單件公開價 NT$20,805。滿 1 件享 95 折，活動至 2027-01-01T06:59:59+08:00。未另扣個人券、點數或信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 21900,
+      "converted": 21900,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 DW-UW25HT-W 單件 NT$21,900。未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2630,7 +2654,9 @@
       "電源：110V／60Hz"
     ],
     "description": "大客廳每天都要除濕，不想經常倒水，可以接管連續排水。這台雙變頻機每天可除濕 25 公升，配有 5.8 公升水箱和四個萬向輪。",
-    "descriptionSources": ["https://www.hotaigo.com.tw/productdetail/hotai1785980593-4550556198233.html"],
+    "descriptionSources": [
+      "https://www.hotaigo.com.tw/productdetail/hotai1785980593-4550556198233.html"
+    ],
     "pros": [
       "25L、約 31 坪與 5.8L 大水箱適合大客廳或連續梅雨",
       "雙變頻、一級能效與 38dB 弱運轉兼顧效率和低速噪音",
@@ -2699,11 +2725,11 @@
     "name": "Puri-Pro 12L 第六感智能清淨除濕機",
     "price": {
       "currency": "TWD",
-      "amount": 11610,
-      "converted": 11610,
+      "amount": 12900,
+      "converted": 12900,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 Yahoo 購物中心自營 WDEE123HTW 單件 NT$11,610，未扣點數或信用卡回饋。公開活動至2027-01-01T00:00:59+08:00。"
+      "note": "Yahoo 購物中心 WDEE123HTW 單件 NT$12,900。未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2723,7 +2749,9 @@
       "維護：濾網建議約一年更換，依環境調整；耗材費另計，向惠而浦台灣客服確認相容濾網"
     ],
     "description": "想用同一台照顧客廳和小書房，要注意兩種功能適合的空間不同。每天除濕 12 公升，原廠建議除濕約 15 坪，單獨使用 HEPA 空氣清淨時約 3 坪。",
-    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Whirlpool-12-L-Air-Purifier-Dehumidifier-WDEE123HTW/p/158446"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Whirlpool-12-L-Air-Purifier-Dehumidifier-WDEE123HTW/p/158446"
+    ],
     "pros": [
       "原廠明示110V／60Hz、一級能效及12L日除濕能力",
       "19cm深機身搭配6L水箱，並可獨立使用HEPA清淨功能",
@@ -2735,7 +2763,7 @@
       "查無明確上市日期，選購前請確認替換濾網供應。"
     ],
     "bestFor": "空間有限、想用一台兼顧12L除濕與小房間清淨，且願意確認噪音接受度的人。",
-    "recommendation": "功能比較補充：WDEE123HTW具獨立HEPA清淨、薄型機身與大水箱，但現價高於既有WDEE1200TW，且原始評價已有噪音與外觀疑慮；優先衡量清淨需求及實際擺放空間。",
+    "recommendation": "同一台機器要兼顧除濕和清淨時，請分開看適用坪數。原廠建議除濕約 15 坪，單用 HEPA 清淨約 3 坪。有人反映運轉聲和外觀瑕疵，收到後先檢查機身並試聽。",
     "score": 82,
     "voltage": "110V／60Hz；台灣官方exact-model規格與說明書明示，使用接地插座",
     "warranty": "台灣惠而浦正常品：全機／主機板1年、壓縮機5年、冷凍系統／冷凝器／蒸發器3年；Yahoo 自營頁列原廠保固一年。範圍依隨貨保固卡，濾網等耗材除外；台灣客服0800-258-558。",
@@ -2800,11 +2828,11 @@
     "name": "乾淨方PRO+ 19L 雙氣流AIoT雙變頻除濕機（奶茶棕）",
     "price": {
       "currency": "TWD",
-      "amount": 19900,
-      "converted": 19900,
+      "amount": 18900,
+      "converted": 18900,
       "basis": "retailer_current",
-      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
-      "note": "PChome DW-UX19HT-C 單件 NT$19,900。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome DW-UX19HT-C 品號公開報價 NT$18,900。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
     },
     "installation": {
       "status": "not_stated",
@@ -3010,11 +3038,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 10440,
-      "converted": 10440,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 9628,
+      "converted": 9628,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同F-YV20QBH公開價NT$10,440，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome F-YV20QBH 品號公開折扣價 NT$9,628。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
     },
     "installation": {
       "status": "not_stated",
@@ -3033,7 +3061,9 @@
       "重量：14 kg"
     ],
     "description": "書房想把濕度維持在自己習慣的範圍，可從 40% 到 70% 設定。這台每天除濕 10 公升，4 公升水箱從側邊取出，HEPA 濾網要另外買。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ00-A900KIWQG"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMBQ00-A900KIWQG"
+    ],
     "pros": [
       "10 L 級搭載雙轉子變頻壓縮機，能效一級",
       "4 L 側拉水箱與萬向輪，方便倒水與搬移"
@@ -3116,12 +3146,12 @@
     "budget": "mid",
     "channel": "tw",
     "price": {
-      "basis": "retailer_current",
       "currency": "TWD",
-      "amount": 12665,
-      "converted": 12665,
-      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
-      "note": "2026-12-29 Yahoo 自營 SDH-V160N 單件 NT$12,665，已按85折計算，活動至 2027-01-01 00:00:59（台灣時間）。宅配免運，未扣個人優惠。"
+      "amount": 14900,
+      "converted": 14900,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 SDH-V160N 單件 NT$14,900。未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3323,8 +3353,8 @@
       "currency": "TWD",
       "amount": 13900,
       "converted": 13900,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-01 PChome 同WDEV150MTW公開價NT$13,900，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome WDEV150MTW 品號公開折扣價 NT$13,900。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
     },
     "installation": {
       "status": "not_stated",
@@ -3343,7 +3373,9 @@
       "重量：15.7 kg"
     ],
     "description": "家裡養貓狗，白天可選寵物模式，晚上換成夜間模式。這台雲霧白雙變頻除濕機每天可除濕 15 公升，衣服改晾室內時也有乾衣模式。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ05-A900KLTP7"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMBQ05-A900KLTP7"
+    ],
     "pros": [
       "15 L／日與雙變頻，新制一級能效",
       "水滿容量 6.5 L，也可外接排水",
@@ -3418,19 +3450,19 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 25900,
-    "converted": 25900,
+    "amount": 23900,
+    "converted": 23900,
     "basis": "retailer_current",
-    "confidence": "2026-12-12 核對PChome原商品公開價、正庫存與可用購買動作",
-    "note": "2026-12-12 PChome同型大地棕完整新品公開價NT$25,900，倉庫出貨24小時到貨；未另扣貨物稅退稅、個人券、點數、信用卡或登記回饋。原廠建議售價NT$28,900另供比較。"
+    "confidence": "2027-01-01 核對金亞家電主商品、棕色機身主圖、價格及購買按鈕",
+    "note": "金亞家電 WDEV280STW 大地棕單台 NT$23,900。可選宅配、門市取貨或金亞物流，運費依配送地點確認，未扣個人券、回饋或退稅。"
   },
   "installation": {
     "status": "not_stated",
-    "note": "移動式完整除濕機，售價未明示到府設定；請依原廠說明安排進排風及排水空間，水箱需自行傾倒。"
+    "note": "金亞提供一般宅配、門市取貨或物流配送，未明示含到府設定。請確認配送費及排水安排。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMBQ05A900KQVOJ/000001_1795597306.jpg",
-  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ05-A900KQVOJ",
-  "buyLabel": "PChome｜28L大地棕新品",
+  "buyUrl": "https://www.okonline.com.tw/product/detail/2741370",
+  "buyLabel": "金亞家電｜28L 大地棕",
   "specs": [
     "除濕：雙變頻，28L／日（27°C、60%RH）；官方標示適用35坪，實際依濕度與空間條件",
     "能效：台灣1級能源效率，能源因數2.99 L／kWh；額定消耗功率390W",
@@ -3442,7 +3474,9 @@
     "供電：台灣110V／60Hz，390W"
   ],
   "description": "大坪數住家要輪流替不同房間除濕，這台大地棕機型有隱藏把手和萬向輪，方便推著走。每天可除濕 28 公升，能設定 1 至 24 小時定時運轉。",
-  "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBQ05-A900KQVOJ"],
+  "descriptionSources": [
+    "https://24h.pchome.com.tw/prod/DMBQ05-A900KQVOJ"
+  ],
   "pros": [
     "28L／日與6.5L水箱提供比15L、20L更大的容量選項",
     "台灣1級能效與110V／60Hz規格明確",
@@ -3451,23 +3485,23 @@
   "cons": [
     "本體17kg、寬39cm，搬運與收納前需量空間",
     "公開價較既有15L、20L機種高，小房間需比較容量與預算",
-    "可信上市日期與可驗證歷史最低價尚未確認，集中負評查詢亦有搜尋存取限制"
+    "上市日期仍待確認，部分討論來源無法讀取。"
   ],
   "bestFor": "有較大除濕容量或室內乾衣需求，接受17kg機身與較高預算的台灣家庭。",
   "recommendation": "大容量參考：比較28L與既有20L價差、6.5L水箱傾倒頻率及實際擺放空間；官方35坪為參考，不取代現場濕度與通風評估。",
   "releaseDate": "找不到",
   "historicalLow": {
-    "status": "not_found",
-    "amount": null,
+    "status": "found",
+    "amount": 20000,
     "currency": "TWD",
-    "converted": null,
-    "sourceUrl": "",
-    "sourceTitle": "",
-    "evidenceSnippet": "",
-    "sourceKind": "not_found",
-    "confidence": "not_found",
-    "checkedAt": "2026-12-15",
-    "note": "2026-12-15 PChome 三天記錄與 12/13 原頁均為 NT$25,900。金亞同型號另列 NT$20,000，未核實原日成交條件及大地棕版本，暫不採較高價為史低。"
+    "converted": 20000,
+    "sourceUrl": "https://www.okonline.com.tw/product/detail/2741370",
+    "sourceTitle": "金亞家電｜Whirlpool 惠而浦 WDEV280STW 28 公升除濕機",
+    "evidenceSnippet": "金亞 2741370 於 2026 年 12 月 14、15 日皆列 WDEV280STW 單機 NT$20,000，當時可加入購物車並直接購買。同頁目前標價已不同。",
+    "sourceKind": "retailer_promo",
+    "confidence": "medium",
+    "checkedAt": "2027-01-01",
+    "note": "依完整型號、金亞主圖及通路品號核對棕色 28 公升款。當時可宅配或門市取貨，接受當面付款或匯款，未扣回饋。"
   },
   "issueResearch": {
     "status": "no_common_issue",
@@ -3503,7 +3537,7 @@
   },
   "score": 83,
   "voltage": "台灣110V／60Hz，額定390W",
-  "warranty": "PChome本SKU標示3年保固；保固範圍依原廠條款與購買憑證。台灣惠而浦客服0800-258-558／02-66211686。",
+  "warranty": "金亞商品頁未列保固年限，購前請確認台灣原廠保固範圍、年限及所需購買憑證。",
   "tags": [
     "28L大容量",
     "雙變頻",
@@ -3855,7 +3889,7 @@
   "bestFor": "想在臥室或室內曬衣區控制濕度，也希望減少空氣中灰塵的家庭。",
   "recommendation": "可與同為 11 公升的 RD-22FC 比較價差及濾網費用。若主要困擾是異味，購前先確認相容的除臭濾網與供貨。",
   "voltage": "台灣單相 110V／60Hz，額定消耗功率 153W。",
-  "warranty": "台灣 PChome 與全聯全電商均標示三年保固，送修範圍及運費依原廠保證書。",
+  "warranty": "全聯全電商標示 3 年保固，送修運費另計，範圍依保證書。",
   "tags": [
     "11L",
     "熱管除濕",
@@ -3871,15 +3905,15 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 10616,
-    "converted": 10616,
+    "amount": 10991,
+    "converted": 10991,
     "basis": "retailer_current",
-    "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
-    "note": "PChome RD-220HC 單件 NT$10,616。已按單件 85 折計算，活動至 2027/01/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。未扣貨物稅。賣場篩選欄誤列 7 至 10 公升，原廠規格與賣場主標均為每日 11 公升。"
+    "confidence": "2027-01-01 核對全聯全電商同款商品及購買選項",
+    "note": "全聯全電商 RD-220HC 單件 NT$10,991。金韻綠款由廠商宅配，預計 3 個工作天出貨。未扣折價券、福利點或貨物稅退稅。"
   },
-  "image": "https://img.pchome.com.tw/cs/items/DMBQ4KA900KEOFP/000001_1788402224.jpg",
-  "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KEOFP",
-  "buyLabel": "PChome 24h購物",
+  "image": "https://b2eimg.pxec.com.tw/00459636/20f7c0385f06403b98b9f1c7e0428128.jpg",
+  "buyUrl": "https://pxbox.es.pxmart.com.tw/product/715877",
+  "buyLabel": "全聯全電商",
   "historicalLow": {
     "status": "found",
     "amount": 9891,
@@ -3948,12 +3982,6 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD-220HC%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
-  },
-  "retailerRating": {
-    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBQ4K-A900KEOFP",
-    "value": 5,
-    "count": 3,
-    "checkedAt": "2026-12-26"
   }
 },
 {
@@ -4371,7 +4399,9 @@
     "空氣清淨：四重防護濾網，CASR 0.54 m³/min，原廠建議 1.1 坪，清淨能效五級"
   ],
   "description": "大空間以除濕和乾衣為主，可用這台每天除濕 28 公升的變頻機，接上水管就能連續排水。雖然有四重防護濾網，清淨建議面積只有 1.1 坪。",
-  "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/MITSUBISHI%E4%B8%89%E8%8F%B1-%E6%97%A5%E8%A3%BD28-0L-%E5%A4%A7%E5%AE%B9%E9%87%8F%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-MJ-EV280KX-TW-12013979.html"],
+  "descriptionSources": [
+    "https://tw.buy.yahoo.com/gdsale/MITSUBISHI%E4%B8%89%E8%8F%B1-%E6%97%A5%E8%A3%BD28-0L-%E5%A4%A7%E5%AE%B9%E9%87%8F%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-MJ-EV280KX-TW-12013979.html"
+  ],
   "pros": [
     "同樣的額定除濕量，購機預算低於同系列 HEPA 款",
     "有底部滑輪和水箱提把，能接管連續排水"
@@ -4399,11 +4429,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 27965,
-    "converted": 27965,
+    "amount": 32900,
+    "converted": 32900,
+    "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
     "basis": "retailer_current",
-    "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-    "note": "Yahoo 購物中心自營 MJ-EV280KX-TW 單件 NT$27,965。不含退稅或贈品折價。單件 85 折至 2027-01-01T00:00:59+08:00。未扣個人券、點數及信用卡回饋。"
+    "note": "Yahoo 購物中心 MJ-EV280KX-TW 單件 NT$32,900。未扣個人券、點數或信用卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMBQ02A900JSZLH/000001_1773199421.jpg",
   "buyUrl": "https://tw.buy.yahoo.com/gdsale/MITSUBISHI%E4%B8%89%E8%8F%B1-%E6%97%A5%E8%A3%BD28-0L-%E5%A4%A7%E5%AE%B9%E9%87%8F%E7%A9%BA%E6%B0%A3%E6%B8%85%E6%B7%A8%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F-MJ-EV280KX-TW-12013979.html",
@@ -5127,11 +5157,11 @@
   "image": "https://img.pchome.com.tw/cs/items/DMBQ30A900KNIUV/000001_1797933779.jpg",
   "price": {
     "currency": "TWD",
-    "amount": 22900,
-    "converted": 22900,
+    "amount": 21900,
+    "converted": 21900,
     "basis": "retailer_current",
-    "confidence": "2026-12-30 核對同型號主商品單件售價與供貨條件",
-    "note": "PChome DMBQ30-A900KNIUV 單台售價，廠商出貨。未扣折價券、登記贈品或信用卡回饋。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome HN16LN 品號公開報價 NT$21,900。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
   }
 },
 {
@@ -5662,7 +5692,9 @@
     "尺寸：寬 37.4 × 高 69.3 × 深 31.5 cm，重 18 kg"
   ],
   "description": "同一間房有高掛的外套和放在地上的鞋子，可用雙層導風板切換上吹、廣角或下烘。這款白色變頻機日除濕量 19 公升，弱風運轉聲約 35 分貝。",
-  "descriptionSources": ["https://tw.sharp/products/dw-uw19ht-w"],
+  "descriptionSources": [
+    "https://tw.sharp/products/dw-uw19ht-w"
+  ],
   "pros": [
     "水箱附提把，另有側面排水口",
     "萬向輪方便在不同房間移動"
@@ -5689,11 +5721,11 @@
   },
   "price": {
     "currency": "TWD",
-    "amount": 18900,
-    "converted": 18900,
+    "amount": 17900,
+    "converted": 17900,
     "basis": "retailer_current",
-    "confidence": "2026-12-26 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "PChome 19 公升雪霧白單機價，未扣登記贈品與節能補助。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome DW-UW19HT-W 品號公開報價 NT$17,900。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMBQ08A900K0ER8/000001_1778728951.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900K0ER8",
@@ -5787,11 +5819,11 @@
     "releaseDate": "找不到",
     "price": {
       "currency": "TWD",
-      "amount": 10000,
-      "converted": 10000,
+      "amount": 11111,
+      "converted": 11111,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
-      "note": "2026-12-29 Yahoo 自營 WDEE103HTW 單件 NT$10,000，已按9折計算，活動至 2027-01-01 00:00:59（台灣時間）。森林綠款宅配免運，未扣支付回饋或補助。"
+      "note": "Yahoo 購物中心 WDEE103HTW 單件 NT$11,111。森林綠款。未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -5810,7 +5842,9 @@
       "供電：110V／60Hz，適用環境溫度 5 至 35°C"
     ],
     "description": "房間裡想放一台薄型清淨除濕機，這款森林綠機身深度只有 19 公分。每天可除濕 10 公升，能單獨開空氣清淨，晚上也有夜間模式。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12340014"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12340014"
+    ],
     "pros": [
       "機身深度僅 19 公分，適合走道旁或牆邊的狹長空間",
       "濕度合適時仍可單獨啟用空氣清淨"
@@ -5893,7 +5927,9 @@
     "尺寸：寬 26 × 深 24 × 高 46.4 cm，重 9.4 kg"
   ],
   "description": "只剩一小塊空地能放除濕機，這款奶油白機身寬 26、深 24 公分。每天可除濕 6 公升，有衣物乾燥和自動擺風功能，還能開啟兒童鎖。",
-  "descriptionSources": ["https://tw.sharp/products/dw-x6nt-w?v=1830"],
+  "descriptionSources": [
+    "https://tw.sharp/products/dw-x6nt-w?v=1830"
+  ],
   "pros": [
     "水箱附提把，也支援連續排水",
     "可分四段設定濕度並預約開關機"
@@ -5923,8 +5959,8 @@
     "amount": 6311,
     "converted": 6311,
     "basis": "retailer_current",
-    "confidence": "2026-12-27 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "PChome 奶油白單機 12 月 14–31 日單件折扣價，未扣節能退稅、滿額贈品或個人折價券。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome DW-X6NT-W 品號公開折扣價 NT$6,311。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。未扣貨物稅退稅。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DMBQ08A900J29QI/000001_1753344400.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DMBQ08-A900J29QI",

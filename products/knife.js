@@ -132,16 +132,16 @@
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBE0M-A900JDX8H",
     "specs": [
       "刀具：Global 具良治 G-4 劍型 三德刀 180mm 文化型",
-      "刀型/刃長依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除刮鬍刀/刀架/配件"
+      "刃長 18 公分，劍型弧刃",
+      "不鏽鋼刀身，適合搖切"
     ],
     "description": "切香草碎時，18 公分劍型刀身的弧刃可順著砧板前後搖切。寬刀面也適合切高麗菜絲，刀身採用不鏽鋼製成。",
-    "descriptionSources": ["https://www.globalknives.co.uk/products/global-g-g-4-oriental-cooks-knife-18cm-blade-p54"],
+    "descriptionSources": [
+      "https://www.globalknives.co.uk/products/global-g-g-4-oriental-cooks-knife-18cm-blade-p54"
+    ],
     "pros": [
-      "涵蓋日系、德系、瑞士與陶瓷刀品牌",
-      "多數為廚房主力刀型",
-      "同型號以可信通路低價查核"
+      "18 公分劍型刀身",
+      "弧刃適合搖切，寬刀面方便切菜"
     ],
     "cons": [
       "鋼刀需定期磨刀與擦乾",
@@ -149,7 +149,7 @@
       "握把手感仍建議實際確認"
     ],
     "bestFor": "想從一把主力刀或一組入門刀具開始升級備餐效率的人。",
-    "recommendation": "刀具第 2 推薦：GLOBAL G-4 180mm 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
+    "recommendation": "常切香草和菜絲，可比較這款弧刃與平直刀刃的手感。確認 G-4 180mm 的供貨和磨刀服務再決定。",
     "voltage": "無電壓需求；需注意刀刃材質、磨刀方式與收納安全",
     "warranty": "依 PChome 24h 與品牌/供應商頁面標示",
     "score": 93,
@@ -237,16 +237,16 @@
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAGRW-A900K5G3N",
     "specs": [
       "刀具：VICTORINOX 瑞士維氏 Swiss Classic 三德刀/寬版刀身 黑 6.8503.17B",
-      "刀型/刃長依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除刮鬍刀/刀架/配件"
+      "刃長 17 公分，不鏽鋼直刃",
+      "黑色刀柄，寬版刀身"
     ],
     "description": "想找一把能切肉、切菜也能處理魚片的家用刀，這款黑柄三德刀採 17 公分不鏽鋼直刃，寬刀身方便接起切好的蔬菜丁。",
-    "descriptionSources": ["https://www.victorinox.com/en-GB/Products/Cutlery/Chef%E2%80%99s-Knives/Swiss-Classic-Santoku-Knife/p/6.8503.17B"],
+    "descriptionSources": [
+      "https://www.victorinox.com/en-GB/Products/Cutlery/Chef%E2%80%99s-Knives/Swiss-Classic-Santoku-Knife/p/6.8503.17B"
+    ],
     "pros": [
-      "涵蓋日系、德系、瑞士與陶瓷刀品牌",
-      "多數為廚房主力刀型",
-      "同型號以可信通路低價查核"
+      "17 公分不鏽鋼直刃",
+      "寬刀身方便移取切好的蔬菜"
     ],
     "cons": [
       "鋼刀需定期磨刀與擦乾",
@@ -254,7 +254,7 @@
       "握把手感仍建議實際確認"
     ],
     "bestFor": "想從一把主力刀或一組入門刀具開始升級備餐效率的人。",
-    "recommendation": "刀具第 3 推薦：Victorinox Swiss Classic 三德刀 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
+    "recommendation": "日常切菜和處理魚片可參考這款三德刀。訂購前核對黑柄、直刃和刀長，避免選到其他版本。",
     "voltage": "無電壓需求；需注意刀刃材質、磨刀方式與收納安全",
     "warranty": "依 PChome 24h 與品牌/供應商頁面標示",
     "score": 92,
@@ -327,28 +327,27 @@
     "brand": "Kai",
     "model": "關孫六若竹 16.5cm",
     "name": "Kai 關孫六若竹 16.5cm",
-    "image": "https://cs-a.ecimg.tw/items/DEAGRWA900JUUQL/000001_1774596210.jpg",
+    "image": "https://img.gogoshop.cloud/98e06d26/Md6AYW1Crma.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 729,
-      "converted": 729,
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
+      "amount": 650,
+      "converted": 650,
+      "confidence": "2027-01-01 核對起家厝雜貨舖同款商品及購買選項",
       "basis": "retailer_current",
-      "note": "2026-12-23 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
-      "retained": true
+      "note": "起家厝雜貨舖 關孫六若竹 16.5cm 單件 NT$650。須選一般三德刀 16.5 公分（AB-5420），運費另計。可購數量不代表實體庫存，交期請先確認。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DEAGRW-A900JUUQL",
+    "buyLabel": "起家厝雜貨舖",
+    "buyUrl": "https://www.cjt-store.com.tw/products/%E6%97%A5%E6%9C%AC%E8%B2%9D%E5%8D%B0KAI%EF%BC%8D%E9%97%9C%E5%AD%AB%E5%85%AD%E8%8B%A5%E7%AB%B9%E5%88%80%E5%85%B7-630dc25a44095f47.html?path=%2Fcategories%2F%25E4%25B8%25BB%25E5%25BB%259A%25E5%2588%2580%25EF%25BC%258F%25E4%25B8%2589%25E5%25BE%25B7%25E5%2588%2580%25EF%25BC%258F%25E4%25B8%25AD%25E5%25BC%258F%25E8%258F%259C%25E5%2588%2580",
     "specs": [
-      "刀具：【日本貝印KAI】日本製 若竹名刀 關孫六 料理刀 廚房刀 不鏽鋼刀-16.5cm(三德刀)",
-      "●日本製 日本家庭用廚刀",
-      "刀型/刃長依商品頁標示",
-      "PChome 24h 可信通路低價",
-      "排除刮鬍刀/刀架/配件"
+      "日本製若竹系列 AB-5420 三德刀",
+      "刃長 16.5 公分，全長約 29.3 公分",
+      "單層不鏽鋼刀刃，耐熱樹脂手柄"
     ],
     "description": "若竹系列的日製不鏽鋼三德刀刃長 16.5 公分，在小砧板上也容易轉向。做便當時切紅蘿蔔片、分切去骨雞肉都順手。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAGRW-A900JUUQL"],
+    "descriptionSources": [
+      "https://www.cjt-store.com.tw/products/%E6%97%A5%E6%9C%AC%E8%B2%9D%E5%8D%B0KAI%EF%BC%8D%E9%97%9C%E5%AD%AB%E5%85%AD%E8%8B%A5%E7%AB%B9%E5%88%80%E5%85%B7-630dc25a44095f47.html?path=%2Fcategories%2F%25E4%25B8%25BB%25E5%25BB%259A%25E5%2588%2580%25EF%25BC%258F%25E4%25B8%2589%25E5%25BE%25B7%25E5%2588%2580%25EF%25BC%258F%25E4%25B8%25AD%25E5%25BC%258F%25E8%258F%259C%25E5%2588%2580"
+    ],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -362,7 +361,7 @@
     "bestFor": "想從一把主力刀或一組入門刀具開始升級備餐效率的人。",
     "recommendation": "刀具第 4 推薦：Kai 關孫六若竹 16.5cm 在價格、評價、品牌通路與售後取得性之間表現均衡，適合納入同類比較。",
     "voltage": "無電壓需求；需注意刀刃材質、磨刀方式與收納安全",
-    "warranty": "依 PChome 24h 與品牌/供應商頁面標示",
+    "warranty": "起家厝雜貨舖未明列保固年限，刀刃損傷與維修受理範圍請先向賣場確認。",
     "score": 91,
     "budget": "value",
     "tags": [
@@ -424,12 +423,6 @@
           "targetHost": "youtube.com"
         }
       ]
-    },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DEAGRW-A900JUUQL",
-      "value": 5,
-      "count": 2,
-      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -444,22 +437,23 @@
       "currency": "TWD",
       "amount": 2280,
       "converted": 2280,
-      "confidence": "原賣場供貨或版本待確認",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome 列預購，預計 2026/12/31 至 2027/01/04 出貨。保留先前參考價，購前請向通路確認售價與交期。",
-      "retained": true
+      "note": "PChome 陶瓷刀具廚房三件組 單件報價 NT$2,280。原廠台灣代理商三件組，未計其他加購品。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "buyLabel": "PChome 24h",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEAGY1-A900JBVOD",
     "specs": [
       "刀具：KYOCERA 陶瓷刀具廚房三件組",
-      "刀型/刃長依商品頁標示",
-      "PChome 列預購，僅保留先前參考價",
-      "排除刮鬍刀/刀架/配件"
+      "14 公分陶瓷刀",
+      "11 公分小刀",
+      "陶瓷削皮器"
     ],
     "description": "準備綜合水果盒，可以先用陶瓷削皮器削去蘋果皮，再用 11 公分小刀去芯、14 公分陶瓷刀切塊，三件工具各有用途。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEAGY1-A900JBVOD"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEAGY1-A900JBVOD"
+    ],
     "pros": [
       "三件組可一次添購備餐刀具",
       "陶瓷刀適合日常蔬果切片"
@@ -470,7 +464,7 @@
       "握把手感仍建議實際確認"
     ],
     "bestFor": "想從一把主力刀或一組入門刀具開始升級備餐效率的人。",
-    "recommendation": "刀具第 5 推薦：想添購蔬果備餐刀具且能等候出貨，可考慮京瓷三件組。下單前請先確認當期價格與交期，另備合適的刀具處理硬食材。",
+    "recommendation": "常準備水果盒或蔬菜沙拉，可用這套刀具分工削皮、去芯和切片。砍骨或切硬食材請另備適用的刀具。",
     "voltage": "無電壓需求；需注意刀刃材質、磨刀方式與收納安全",
     "warranty": "依 PChome 24h 與品牌/供應商頁面標示",
     "score": 90,
@@ -759,10 +753,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900HK440/000001_1718174769.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 690,
-      "converted": 690,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 PChome 同Ice Force 15cm公開價NT$690，未另扣個人券、點數與信用卡回饋。",
+      "amount": 621,
+      "converted": 621,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Ice Force 15cm 品號公開折扣價 NT$621。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -775,7 +769,9 @@
       "排除刮鬍刀/刀架/配件"
     ],
     "description": "只有一小塊流理台可備料，15 公分的冰鑄不鏽鋼主廚刀容易在小砧板上移動，從蒜頭切末到青椒切條都用得上。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEES09-A900HK440"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEES09-A900HK440"
+    ],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -1288,10 +1284,10 @@
     "image": "https://cs-a.ecimg.tw/items/DEES09A900IWZUQ/000001_1749456278.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 1599,
-      "converted": 1599,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 PChome 同Ice Force 三件組公開價NT$1,599，未另扣個人券、點數與信用卡回饋。",
+      "amount": 1439,
+      "converted": 1439,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Ice Force 三件組 品號公開折扣價 NT$1,439。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1304,7 +1300,9 @@
       "排除刮鬍刀/刀架/配件"
     ],
     "description": "這套冰鑄不鏽鋼刀具能依食材大小換刀。用 11 公分萬用刀修水果、18 公分日式主廚刀切菜，再用 20 公分主廚刀分切大塊肉。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEES09-A900IWZUQ"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEES09-A900IWZUQ"
+    ],
     "pros": [
       "涵蓋日系、德系、瑞士與陶瓷刀品牌",
       "多數為廚房主力刀型",
@@ -1803,11 +1801,11 @@
     "name": "切肉刀 19cm",
     "price": {
       "currency": "TWD",
-      "amount": 1037,
-      "converted": 1037,
-      "confidence": "2026-12-28 核對主商品版本、單件報價及供貨狀態",
-      "note": "2026-12-28 Yahoo 購物中心 6.8003.19B 單件 NT$1,037，滿 NT$499 享 82 折，活動至 2026/12/31 09:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 1012,
+      "converted": 1012,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 6.8003.19B 單件 NT$1,012。滿 NT$599 享 8折，活動至 2027/01/04 09:59:59（台灣時間）。黑色款，超商取貨除外。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://i1.momoshop.com.tw/1726895174/goodsimg/0007/379/268/7379268_R_m.webp",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11937637",
@@ -1819,7 +1817,9 @@
       "黑柄"
     ],
     "description": "分切整條豬里肌做炸豬排時，19 公分直刃能順著切面拉過肉塊。這款黑柄切肉刀也能當作日常備料的主廚刀。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11937637"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11937637"
+    ],
     "pros": [
       "商用餐廚常見品牌",
       "切肉用途明確"
@@ -2019,17 +2019,19 @@
       "Costco 評價 5.0 / 9 則"
     ],
     "description": "做馬鈴薯沙拉常遇到食材黏在刀面上，這組三件式廚刀採鈦金不沾塗層，方便切片時讓食材脫離刀面，也能分刀處理不同配料。",
-    "descriptionSources": ["https://www.costco.com.tw/p/665347"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/p/665347"
+    ],
     "pros": [
-      "價格低、入門友善",
-      "Costco 目前評價 5.0"
+      "三件組方便依食材分刀",
+      "刀面有鈦金不沾塗層"
     ],
     "cons": [
       "評論數仍少",
       "塗層刀需避免硬物與不當磨刀"
     ],
-    "bestFor": "租屋、小家庭或需要低價補齊基本廚刀的人。",
-    "recommendation": "好市多補充推薦：這筆是 Costco 分類中少數明確的廚房刀具新品，不是砧板、剪刀或磨刀器。",
+    "bestFor": "想一次備妥不同用途廚刀的小家庭。",
+    "recommendation": "要分刀處理生熟食，可先確認三件組的刀型與長度，再查同套裝補貨和售價。",
     "score": 82,
     "voltage": "刀具無電壓需求",
     "warranty": "依 Costco 好市多商品頁、品牌保固與退貨政策",

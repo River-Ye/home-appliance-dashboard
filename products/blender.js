@@ -422,8 +422,8 @@
     "price": {
       "currency": "USD",
       "amount": 109.99,
-      "converted": 3642,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 3648,
+      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
       "note": "Abt 美國 BN701 灰色單機報價 USD 109.99。未含國際運費與進口稅，配送限制、電壓、插頭及台灣保固須另確認。"
     },
@@ -463,14 +463,14 @@
       "status": "found",
       "amount": 79.99,
       "currency": "USD",
-      "converted": 2649,
+      "converted": 2653,
       "sourceUrl": "https://deal.ai/p/ninja-bn701-professional-plus-blender-6aef3cebb87d9ffb97235f94",
       "sourceTitle": "Deal.ai – Ninja BN701 Professional Plus Blender price history (Abt Electronics)",
       "evidenceSnippet": "Deal.ai 的 BN701 72 oz 逐店紀錄於 2026-11-15 20:34 UTC 擷取 Abt Electronics 新品有貨 US$79.99。Abt 美國原商品頁同型 BN701、UPC 622356561884，11/18 仍為公開售價 US$79.99（原廠即時折讓至 11/21）。",
       "sourceKind": "price_history",
       "confidence": "medium",
       "checkedAt": "2026-11-18",
-      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2026-12-31 USD/TWD 匯率換算。"
+      "note": "採同型同規格新品通路公開價，中介歷史紀錄已與同一原通路 SKU、金額及可購狀態核對。未含國際運費與進口稅；須確認 120V 電壓、插頭或轉運條件及台灣保固；依 2027-01-01 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -513,11 +513,11 @@
     "name": "VITA PREP 2.3 匹馬力生機調理機",
     "price": {
       "currency": "TWD",
-      "amount": 22300,
-      "converted": 22300,
-      "confidence": "2026-12-07 核對原商品主區公開價與供貨條件",
+      "amount": 23980,
+      "converted": 23980,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-07 PChome 同VITA PREP公開價NT$22,300，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome VITA PREP 品號公開報價 NT$23,980。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/QBAO0FA9008QMG3/000001_1782719707.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/QBAO0F-A9008QMG3",
@@ -529,7 +529,9 @@
       "商家用"
     ],
     "description": "小餐館開店前要備好整批青醬和沙拉醬，這款商用調理機用 2.3 匹馬力馬達帶動刀片，搭配 2 公升容杯，方便依出餐量備料。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/QBAO0F-A9008QMG3"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/QBAO0F-A9008QMG3"
+    ],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -612,11 +614,11 @@
     "name": "VITA PREP3 多功能營養調理機",
     "price": {
       "currency": "TWD",
-      "amount": 24750,
-      "converted": 24750,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 27500,
+      "converted": 27500,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 單件 NT$24,750。VITA PREP 3 台灣公司貨，含 2 L 容杯，廠商預計 12 月 28 日出貨。未扣個人券、點數或刷卡回饋。"
+      "note": "PChome VITA PREP 3 品號公開報價 NT$27,500。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY9TA900G068X/000001_1782790517.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAY9T-A900G068X",
@@ -628,7 +630,9 @@
       "商家用"
     ],
     "description": "餐廳廚房要把烤過的南瓜和高湯打成滑順湯底，或把堅果打成濃醬，可用這台採三匹馬力高速馬達的商用調理機分批製作。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAY9T-A900G068X"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAY9T-A900G068X"
+    ],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -928,11 +932,11 @@
     "name": "Professional 800 高效能食物調理機尊爵黑",
     "price": {
       "currency": "TWD",
-      "amount": 49500,
-      "converted": 49500,
-      "confidence": "2026-12-29 核對同型號主商品、單件報價及可購狀態",
-      "note": "2026-12-29 Yahoo 自營 Professional 800 尊爵黑單件 NT$49,500，未扣個人折價券、點數或信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 52800,
+      "converted": 52800,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 Professional 800 單件 NT$52,800。尊爵黑款。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/b90592cf6b-Gd-11744999.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Blendtec-%E7%BE%8E%E5%9C%8B%E9%AB%98%E6%95%88%E8%83%BD%E9%A3%9F%E7%89%A9%E8%AA%BF%E7%90%86%E6%A9%9F-%E5%B0%88%E6%A5%AD800-%E5%B0%8A%E7%88%B5%E9%BB%91-11744999.html",
@@ -944,7 +948,9 @@
       "尊爵黑"
     ],
     "description": "開放式廚房和客廳相連，早上打冰沙時可以闔上一體成形隔音罩，減少攪打聲傳到客廳。這款黑色調理機也能處理冷凍水果。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Blendtec-%E7%BE%8E%E5%9C%8B%E9%AB%98%E6%95%88%E8%83%BD%E9%A3%9F%E7%89%A9%E8%AA%BF%E7%90%86%E6%A9%9F-%E5%B0%88%E6%A5%AD800-%E5%B0%8A%E7%88%B5%E9%BB%91-11744999.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Blendtec-%E7%BE%8E%E5%9C%8B%E9%AB%98%E6%95%88%E8%83%BD%E9%A3%9F%E7%89%A9%E8%AA%BF%E7%90%86%E6%A9%9F-%E5%B0%88%E6%A5%AD800-%E5%B0%8A%E7%88%B5%E9%BB%91-11744999.html"
+    ],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -1131,11 +1137,11 @@
     "name": "Designer 650 高效能食物調理機寶石紅",
     "price": {
       "currency": "TWD",
-      "amount": 23584,
-      "converted": 23584,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 26800,
+      "converted": 26800,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同Designer 650公開價NT$23,584，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome Designer 650 品號公開報價 NT$26,800。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYBBA900K6VSY/000001_1783390508.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYBB-A900K6VSY",
@@ -1147,7 +1153,9 @@
       "寶石紅"
     ],
     "description": "每天固定做一杯莓果優格飲，寶石紅的設計師系列調理機有預設攪打行程，放好食材就能開始，不用每次重新估算時間。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAYBB-A900K6VSY"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAYBB-A900K6VSY"
+    ],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -1429,24 +1437,24 @@
     "name": "豆漿機 XD-A08",
     "price": {
       "currency": "TWD",
-      "amount": 3793,
-      "converted": 3793,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原賣場無法確認完整型號或指定版本。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "amount": 3420,
+      "converted": 3420,
+      "confidence": "2027-01-01 核對東森購物網同款商品及購買選項",
+      "note": "東森購物網 XD-A08 單件 NT$3,420。米色款，未扣東森幣、折價券與刷卡回饋。",
+      "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAY4YA900J7NYF/000001_1757141350.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAY4Y-A900J7NYF",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://media.etmall.com.tw/nximg/007703/7703817/7703817-1_xxl.jpg?t=22053599034",
+    "buyUrl": "https://www.etmall.com.tw/i/7703817",
+    "buyLabel": "東森購物網",
     "specs": [
-      "加熱豆漿",
-      "破壁料理",
-      "多功能料理",
-      "家用"
+      "家用破壁料理機",
+      "高硼矽玻璃內膽，容量 1,650 mL",
+      "豆漿、冰沙及副食品料理"
     ],
-    "description": "喜歡調整自製豆漿的濃淡，可以自己決定豆子與水的比例。這台家用破壁豆漿機把研磨和加熱放在一起，省去另起鍋煮的步驟。",
-    "descriptionSources": ["https://www.etmall.com.tw/i/7703817", "https://24h.pchome.com.tw/prod/DMAY4Y-A900J7NYF"],
+    "description": "早餐想自己打豆漿，下午又想做冰沙，這台破壁料理機能兼顧兩種用途。高硼矽玻璃杯容量 1,650 毫升，打熱飲前要先確認杯身的水位上限。",
+    "descriptionSources": [
+      "https://www.etmall.com.tw/i/7703817"
+    ],
     "pros": [
       "高階馬力與杯體選擇多",
       "可依加熱/冷打需求分流"
@@ -1458,8 +1466,8 @@
     "bestFor": "常做豆漿、堅果飲、濃湯、冰沙或全食物料理的人。",
     "recommendation": "同類推薦：補入 Vitamix、Blendtec 與加熱破壁機，方便比較馬力、容量與保固。",
     "score": 78,
-    "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "voltage": "東森購物網規格列 110V／60Hz，未列可核實的消耗功率。",
+    "warranty": "東森購物網列保固 1 年，玻璃杯與刀組的受理範圍請先向供應商確認。",
     "tags": [
       "加熱",
       "豆漿",
@@ -1529,11 +1537,11 @@
     "name": "免清洗多功能破壁豆漿機",
     "price": {
       "currency": "TWD",
-      "amount": 7971,
-      "converted": 7971,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 9480,
+      "converted": 9480,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 單件 NT$7,971。九陽遠航灰單機，排除外箱瑕疵及加贈點心機的刊登。未扣個人券、點數或刷卡回饋。"
+      "note": "PChome DJ10M-K96G 品號公開報價 NT$9,480。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY01A900GFJCO/000001_1780310319.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYGB-A900H26GE",
@@ -1545,7 +1553,9 @@
       "預約"
     ],
     "description": "趕著出門也想喝到熱飲，可以先預約早餐時間，讓遠航灰破壁豆漿機完成製漿。倒出豆漿後再用自動清洗功能處理殘渣。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMAYGB-A900H26GE"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMAYGB-A900H26GE"
+    ],
     "pros": [
       "自動清洗省事",
       "豆漿與濃湯流程完整"
@@ -1838,11 +1848,11 @@
     "name": "多功能變頻輕音冷熱調理機",
     "price": {
       "currency": "TWD",
-      "amount": 8091,
-      "converted": 8091,
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營 L18M-Y6G 單件 NT$8,091，未另扣點數、個人券或信用卡回饋。公開活動至 2027-01-01 02:59（台灣時間）。",
-      "basis": "retailer_current"
+      "amount": 8990,
+      "converted": 8990,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 L18M-Y6G 單件 NT$8,990。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAY4YA900I3ILD/000001_1783328441.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E4%B9%9D%E9%99%BD-L18M-Y6G-%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%AE%8A%E9%A0%BB%E8%BC%95%E9%9F%B3%E5%86%B7%E7%86%B1%E8%AA%BF%E7%90%86%E6%A9%9F-11812394.html",
@@ -1854,7 +1864,9 @@
       "豆漿機"
     ],
     "description": "家人作息不同，早餐打豆漿時會在意機器聲響。這台冷熱調理機搭配變頻無刷馬達和雙層隔音杯，也能一鍵切換不同料理模式。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/%E4%B9%9D%E9%99%BD-L18M-Y6G-%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%AE%8A%E9%A0%BB%E8%BC%95%E9%9F%B3%E5%86%B7%E7%86%B1%E8%AA%BF%E7%90%86%E6%A9%9F-11812394.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/%E4%B9%9D%E9%99%BD-L18M-Y6G-%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%AE%8A%E9%A0%BB%E8%BC%95%E9%9F%B3%E5%86%B7%E7%86%B1%E8%AA%BF%E7%90%86%E6%A9%9F-11812394.html"
+    ],
     "pros": [
       "噪音控制比傳統破壁機友善",
       "功能完整"
@@ -1943,11 +1955,11 @@
     "name": "多功能營養調理機",
     "price": {
       "currency": "TWD",
-      "amount": 2959,
-      "converted": 2959,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "amount": 3380,
+      "converted": 3380,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-11 PChome 同SMM55公開價NT$2,959，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome SMM55 品號公開報價 NT$3,380。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYGBA900IW311/000001_1767836506.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYGB-A900IW311",
@@ -1959,7 +1971,10 @@
       "家用"
     ],
     "description": "忘了前一晚泡黃豆，早上仍可用乾豆快速製漿，行程約 22 分鐘。六葉刀片也能研磨香濃米糊，或把玉米打成飲品。",
-    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Joyoung-Multifunctional-Soymilk-Machine-SMM55/p/147018", "https://24h.pchome.com.tw/prod/DMAYGB-A900IW311"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Joyoung-Multifunctional-Soymilk-Machine-SMM55/p/147018",
+      "https://24h.pchome.com.tw/prod/DMAYGB-A900IW311"
+    ],
     "pros": [
       "價格較親民",
       "基本調理需求足夠"
@@ -2258,7 +2273,10 @@
       "重量：約6.5公斤"
     ],
     "description": "週末用 1.9 公升調理碗切碎配料、2.1 公升調理壺打全家份冰沙。上班日只想做一杯果昔，就換上 700 毫升隨行杯。",
-    "descriptionSources": ["https://sharkninja.tw/products/ninja-blender-tb401tw", "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Ninja-Detect-Food-Processor-TB401TW/p/156889"],
+    "descriptionSources": [
+      "https://sharkninja.tw/products/ninja-blender-tb401tw",
+      "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Ninja-Detect-Food-Processor-TB401TW/p/156889"
+    ],
     "pros": [
       "1200W 與多容器配置用途彈性高",
       "台灣總代理官網提供同TB401TW新品與一年保固"
@@ -2280,17 +2298,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 7999,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ Ninja TB401TW: Momo富邦購物 【NINJA】TB401TW Detect 忍者三層快刀調理機(調理機/果汁機/攪拌機/烘焙) 型號/規格不相符；LBJ Ninja TB401TW: 樂天市場 - 及時雨 高壓恢復選品 及時雨 高壓恢復選品 Ninja Detect 多功能調理機 TB401TW 型號/規格不相符；LBJ Ninja TB401TW: Yahoo購物中心 【NINJA】Detect TB401TW忍者三層快刀智能調理機(調理機、果汁機、攪拌機、烘焙) 型號/規格不相符。"
+      "converted": 7999,
+      "sourceUrl": "https://radar.8890.tw/p/156889",
+      "sourceTitle": "好市價雷達｜Ninja Detect 多功能調理機 TB401TW #156889",
+      "evidenceSnippet": "好市價雷達的好市多 #156889 專頁列示 TB401TW 官網 2026-09-24 最低 NT$7,999，10 月 5 日為 NT$9,999。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2027-01-01",
+      "note": "比對 2.1 公升調理壺、1.9 公升調理碗與 700 毫升隨行杯組。當日庫存無法追溯。好市多購買須會員資格，未扣聯名卡、黑鑽或個人化回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

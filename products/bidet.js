@@ -545,16 +545,15 @@
     "name": "C5 藏線式 WASHLET 溫水洗淨便座",
     "price": {
       "currency": "TWD",
-      "amount": 14300,
-      "converted": 14300,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "amount": 25500,
+      "converted": 25500,
+      "confidence": "2027-01-01 核對高雄永興照明同款商品及購買選項",
+      "note": "高雄永興照明 TCF24460ATW C5 單件 NT$25,500。藏線式便座單件，須搭配指定馬桶。安裝、配送地區與加價項目請先確認。",
+      "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAL6IA900JEWPS/000001_1765348841.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6I-A900JEWPS",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjI1MzYzL3Byb2R1Y3RzLzY2NjYwMjUwLzE3NzM2NTA0ODhfN2QyYmZhZTVlYjFmODExZTkyMTguanBlZyJdLFsicCIsInRodW1iIiwiNjAweDYwMCJdXQ.jpeg?sha=b305660cbe3a9895",
+    "buyUrl": "https://www.168-lighting.com/products/toto-tcf24460atw-%E6%BA%AB%E6%B0%B4%E6%B4%97%E6%B7%A8%E4%BE%BF%E5%BA%A7-%E9%9B%BB%E8%85%A6%E5%85%8D%E6%B2%BB%E9%A6%AC%E6%A1%B6%E5%BA%A7%E9%AB%98%E9%9B%84%E6%B0%B8%E8%88%88%E7%85%A7%E6%98%8E",
+    "buyLabel": "高雄永興照明",
     "specs": [
       "WASHLET",
       "噴嘴自潔",
@@ -563,7 +562,9 @@
       "尺寸：寬 38.3 x 深 53 x 高 14.7 cm"
     ],
     "description": "浴室翻修想把便座線路藏起來，這款 C5 需搭配指定馬桶才能藏線。便座深 53 公分，選購時可先對照原廠搭配表與現場孔位。",
-    "descriptionSources": ["https://www.twtoto.com.tw/upload/TO_ProductUpload/PU_File/20211125_2221_TCF24460ATW.pdf", "https://www.twtoto.com.tw/upload/TO_ProductCatalog/PC_PDF/2025_01%E5%A4%A7%E6%9C%AC%E5%9E%8B%E9%8C%84.pdf#page=53"],
+    "descriptionSources": [
+      "https://www.168-lighting.com/products/toto-tcf24460atw-%E6%BA%AB%E6%B0%B4%E6%B4%97%E6%B7%A8%E4%BE%BF%E5%BA%A7-%E9%9B%BB%E8%85%A6%E5%85%8D%E6%B2%BB%E9%A6%AC%E6%A1%B6%E5%BA%A7%E9%AB%98%E9%9B%84%E6%B0%B8%E8%88%88%E7%85%A7%E6%98%8E"
+    ],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -576,7 +577,7 @@
     "recommendation": "同類推薦：補入 TOTO、Panasonic、KOHLER 不同功能帶，方便看安裝與保固。",
     "score": 86,
     "voltage": "110V 台灣通路，浴廁需有安全插座",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "高雄永興照明標示保固依原廠公告，先核對適配馬桶、安裝區域及台灣保固條件。",
     "tags": [
       "TOTO",
       "藏線",
@@ -633,6 +634,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "購買頁未明示安裝費是否包含在售價內。須先核對馬桶型號、插座與供水條件，偏遠地區、部分宜花東及離島不在配送安裝範圍內。"
     }
   },
   {
@@ -875,7 +880,10 @@
       "尺寸：寬 38.3 x 深 53 x 高 10.3 cm"
     ],
     "description": "希望進出浴室少彎腰掀蓋，S7 旗艦款能自動開閉便蓋。沖洗用水採瞬間加熱，洗後可用暖風烘乾，便座和便蓋也能拆下清潔。",
-    "descriptionSources": ["https://www.twtoto.com.tw/product-detail.aspx?id=2930&mid=2", "https://24h.pchome.com.tw/prod/DMAL6I-A900JEKAD"],
+    "descriptionSources": [
+      "https://www.twtoto.com.tw/product-detail.aspx?id=2930&mid=2",
+      "https://24h.pchome.com.tw/prod/DMAL6I-A900JEKAD"
+    ],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -896,17 +904,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 33611,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：LBJ TOTO TCF47360GTW S7: Momo富邦購物 【TOTO】S7 旗艦款 除菌溫水洗淨便座 TCF47360GTW(電解除菌水/智慧洗淨/自動掀蓋/WASHLET/免治馬桶座) 型號/規格不相符；LBJ TOTO TCF47360GTW S7: PCHome購物 TOTO TCF47360GTW S7旗艦款 WASHLET 溫水洗淨便座(噴嘴自潔/智慧洗淨/溫熱便座/S7) 型號/規格不相符；LBJ TOTO TCF47360GTW S7: 蝦皮購物 - 簡單賣生活館 〈原廠保固〉TOTO TCF47360GTW S7系列 旗艦款 附發票 除菌溫水洗淨便座 免治馬桶 溫熱便座 無線遙控 型號/規格不相符。"
+      "converted": 33611,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAL6I-A900JEKAD",
+      "sourceTitle": "PChome｜TOTO TCF47360GTW S7 旗艦款溫水洗淨便座",
+      "evidenceSnippet": "2026 年 12 月 9 至 11 日，DMAL6I-A900JEKAD 的 TCF47360GTW S7 單件折扣價 NT$33,611，網路價 NT$34,900。三日均可下單，通路庫存各 19 件。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2027-01-01",
+      "note": "僅計 S7 旗艦款便座，不含馬桶。確認付款後廠商出貨，未折算垃圾桶贈品或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1984,8 +1992,8 @@
     "price": {
       "currency": "USD",
       "amount": 479.99,
-      "converted": 15893,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 15921,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Brondell Swash CL1700 同規格原購買頁公開價 USD 479.99，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -2027,14 +2035,14 @@
       "status": "found",
       "amount": 383.99,
       "currency": "USD",
-      "converted": 12715,
+      "converted": 12737,
       "sourceUrl": "https://www.brondell.com/swash-cl1700-advanced-bidet-seat/",
       "sourceTitle": "Brondell US：Swash CL1700 Advanced Bidet Seat",
       "evidenceSnippet": "Brondell US 官方 exact-model 頁於 2026-08-28 顯示 Swash CL1700 sale price US$383.99。",
       "sourceKind": "official_sale",
       "confidence": "medium",
       "checkedAt": "2026-08-28",
-      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2026-12-31 USD/TWD 匯率換算。"
+      "note": "採品牌官方公開特價作為本次可重現最低觀測價；同頁 US$299.99 為 Open-Box 開箱品，依規則排除。未含國際運費、進口稅、美規 elongated 尺寸、120V 插座與台灣保固風險；依 2027-01-01 USD/TWD 匯率換算。"
     },
     "issueResearch": {
       "status": "no_common_issue",

@@ -641,11 +641,11 @@
     "name": "BE5000 Wi-Fi 7 Mesh 延伸系統路由器+2衛星",
     "price": {
       "currency": "TWD",
-      "amount": 9900,
-      "converted": 9900,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 11900,
+      "converted": 11900,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-14 PChome 同Orbi RBE373公開價NT$9,900，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome Orbi RBE373 品號公開報價 NT$11,900。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJAA900JG5AK/000001_1763014538.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJA-A900JG5AK",
@@ -657,7 +657,9 @@
       "Gigabit 有線埠"
     ],
     "description": "大坪數住宅可把主路由器放在網路入口，兩顆衛星分別照顧客房和臥室區。整套採雙頻 Wi-Fi 7，衛星位置要選在仍能接到上游訊號的地方。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFJA-A900JG5AK"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DRAFJA-A900JG5AK"
+    ],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -849,8 +851,8 @@
     "price": {
       "currency": "USD",
       "amount": 208,
-      "converted": 6887,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 6899,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -934,8 +936,8 @@
     "price": {
       "currency": "USD",
       "amount": 175,
-      "converted": 5795,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 5805,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1056,8 +1058,8 @@
     "price": {
       "currency": "USD",
       "amount": 109,
-      "converted": 3609,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 3615,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1247,8 +1249,8 @@
       "currency": "TWD",
       "amount": 21112,
       "converted": 21112,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 PChome 同Instant On AP25公開價NT$21,112，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Instant On AP25 品號公開折扣價 NT$21,112。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJRA900JB5QX/000001_1759459286.jpg",
@@ -1261,7 +1263,9 @@
       "需 PoE 或相容電源方案"
     ],
     "description": "會議室裡多台筆電同時連線，可在現有路由器後加裝這款 4×4 Wi-Fi 6 室內基地台。多間會議室能透過 Instant On 集中管理各台設備。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFJR-A900JB5QX"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DRAFJR-A900JB5QX"
+    ],
     "pros": [
       "國際商用網路品牌，適合多 AP 漫遊與集中管理",
       "台灣 PChome 可信通路新品，價格與圖片可查核"
@@ -1348,8 +1352,8 @@
       "currency": "TWD",
       "amount": 19111,
       "converted": 19111,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-20 PChome 同Instant On AP32公開價NT$19,111，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Instant On AP32 品號公開折扣價 NT$19,111。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJRA900JB5RW/000001_1759459789.jpg",
@@ -1362,7 +1366,10 @@
       "6GHz 使用需終端與地區規範支援"
     ],
     "description": "辦公室想替新筆電開放 6 GHz，可評估這款 Wi-Fi 6E 基地台。三個頻段中能同時使用兩個，規劃時要核對終端支援與所在地規範。",
-    "descriptionSources": ["https://instant-on.hpe.com/files/HPE-NW-IO_WI-FI-6_data_sheet_A4_0825.pdf#page=5", "https://24h.pchome.com.tw/prod/DRAFJR-A900JB5RW"],
+    "descriptionSources": [
+      "https://instant-on.hpe.com/files/HPE-NW-IO_WI-FI-6_data_sheet_A4_0825.pdf#page=5",
+      "https://24h.pchome.com.tw/prod/DRAFJR-A900JB5RW"
+    ],
     "pros": [
       "國際商用網路品牌，適合多 AP 漫遊與集中管理",
       "台灣 PChome 可信通路新品，價格與圖片可查核"
@@ -1449,8 +1456,8 @@
       "currency": "TWD",
       "amount": 9912,
       "converted": 9912,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同Instant On AP21公開價NT$9,912，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Instant On AP21 品號公開折扣價 NT$9,912。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJRA900JB6BU/000001_1759470005.jpg",
@@ -1463,7 +1470,9 @@
       "需 PoE 或相容電源方案"
     ],
     "description": "小型店面已有路由器，只想替櫃檯增加 Wi-Fi 6 覆蓋，可加裝 AP21 室內基地台。以 Instant On 管理，另需 PoE 或相容電源。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFJR-A900JB6BU"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DRAFJR-A900JB6BU"
+    ],
     "pros": [
       "國際商用網路品牌，適合多 AP 漫遊與集中管理",
       "台灣 PChome 可信通路新品，價格與圖片可查核"
@@ -1549,8 +1558,8 @@
     "price": {
       "currency": "USD",
       "amount": 142,
-      "converted": 4702,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 4710,
+      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
       "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -1658,8 +1667,8 @@
     "price": {
       "currency": "USD",
       "amount": 307,
-      "converted": 10165,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 10183,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
@@ -1960,11 +1969,11 @@
     "name": "BE9500 Wi-Fi 7 三頻 2.5G Mesh 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 5599,
-      "converted": 5599,
-      "confidence": "2026-12-20 核對原商品主區公開價與供貨條件",
+      "amount": 5699,
+      "converted": 5699,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-20 PChome 同R95公開價NT$5,599，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome R95 品號公開報價 NT$5,699。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJ6A900IZ71A/000001_1755490950.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAF09-A900IXX1D",
@@ -1976,7 +1985,9 @@
       "2.5G + Gigabit"
     ],
     "description": "家中已有 AQUILA PRO AI 網狀設備，計畫添購三頻 Wi-Fi 7 路由器時，可先核對相容清單。這款為 BE9500 等級，另提供 2.5G 有線連線。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAF09-A900IXX1D"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DRAF09-A900IXX1D"
+    ],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2785,11 +2796,11 @@
     "name": "BE3600 雙頻 Wi-Fi 7 路由器",
     "price": {
       "currency": "TWD",
-      "amount": 3499,
-      "converted": 3499,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 3888,
+      "converted": 3888,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-14 PChome 同Nighthawk RS100公開價NT$3,499，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome Nighthawk RS100 品號公開報價 NT$3,888。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DRAFJAA900JUQYP/000001_1774520642.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJA-A900JUQYP",
@@ -2801,7 +2812,9 @@
       "Gigabit 有線埠"
     ],
     "description": "書桌旁放一台分享器就能涵蓋的套房，可選夜鷹系列這款雙頻 Wi-Fi 7 路由器。適合主要使用 2.4 GHz 智慧家電和 5 GHz 筆電的住戶。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DRAFJA-A900JUQYP"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DRAFJA-A900JUQYP"
+    ],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
       "台灣可信通路新品，價格與圖片可查核"
@@ -2983,15 +2996,15 @@
     "name": "BE7200 Wi-Fi 7 AiMesh 雙頻電競路由器",
     "price": {
       "currency": "TWD",
-      "amount": 8999,
-      "converted": 8999,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 9999,
+      "converted": 9999,
+      "confidence": "2027-01-01 核對Yahoo 購物中心同款商品及購買選項",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome 同RT-BE88U公開價NT$8,999，未另扣個人券、點數與信用卡回饋。"
+      "note": "Yahoo 購物中心 RT-BE88U 單件 NT$9,999。薪創數位單台雙頻版本，未計點數或信用卡優惠。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DRAFJ5A900HRBD9/000001_1760580708.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900HRBD9",
-    "buyLabel": "PChome",
+    "image": "https://img.yec.tw/cl/api/res/1.2/ZJ0daOEssjWV9uScT5QitQ--/YXBwaWQ9eXR3bWFsbDtoPTYwMDtxPTEwMDt3PTYwMA--/https://img.yec.tw/fy/2064/item/p0128264835375-item-1017xf4x1000x1000-m.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0128264835375",
+    "buyLabel": "Yahoo 購物中心",
     "specs": [
       "Wi-Fi 7",
       "BE7200 雙頻",
@@ -2999,7 +3012,10 @@
       "多 Gigabit / 10G 依商品頁"
     ],
     "description": "電腦常在家中傳送大型影音檔案，可用 10G 介面銜接相容的有線設備。這台 BE7200 路由器提供雙頻 Wi-Fi 7，也能整合既有 AiMesh 節點。",
-    "descriptionSources": ["https://www.asus.com/tw/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be88u/techspec/", "https://24h.pchome.com.tw/prod/DRAFJ5-A900HRBD9"],
+    "descriptionSources": [
+      "https://www.asus.com/tw/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be88u/techspec/",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0128264835375"
+    ],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -3012,7 +3028,7 @@
     "recommendation": "高階 ASUS 推薦：有線擴充與韌體功能強，但一般家庭可先看 ZenWiFi/RT-BE58U。",
     "score": 77,
     "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "Yahoo 購物中心薪創數位標示保固 3 年，範圍依台灣原廠及購買憑證。",
     "tags": [
       "AiMesh",
       "高階",
@@ -3070,12 +3086,6 @@
           "targetHost": "youtube.com"
         }
       ]
-    },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900HRBD9",
-      "value": 4.9,
-      "count": 69,
-      "checkedAt": "2026-12-26"
     }
   },
   {
@@ -3301,34 +3311,37 @@
       "amount": 7777,
       "converted": 7777,
       "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-17 原賣場缺貨或僅提供到貨通知。保留先前參考價，實際售價及交期請向通路確認。",
+      "note": "原購買頁已無法核對品號，保留先前 NT$7,777 作參考。台灣旗艦店已售完，可登記到貨通知，補貨時間與實售價待確認。",
       "basis": "retailer_current",
       "retained": true
     },
-    "image": "https://cs-a.ecimg.tw/items/DRAFJAA900IFBVA/000001_1780997121.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJA-A900IFBVA",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://assets.netgear.com/transform/c30d4bfd-2366-4ed1-ba0f-f47f6fc678f1/rs300_v1?io=transform:trim&io=transform:fit,width:768,height:768,gravity:center&quality=95",
+    "buyUrl": "https://www.netgearstore.com.tw/products/rs300",
+    "buyLabel": "NETGEAR 台灣旗艦店（售完，可登記到貨）",
     "specs": [
       "Wi-Fi 7",
-      "BE9300 三頻",
-      "Mesh：未特別標示 Mesh",
-      "2.5G/Gigabit 依商品頁"
+      "BE9300 六串流三頻（2.4／5／6 GHz）",
+      "Mesh：台灣旗艦店未標示相容的多機組網方式",
+      "1 個 2.5G WAN、2 個 2.5G LAN 及 2 個 1G LAN"
     ],
     "description": "桌機在下載遊戲，筆電同時開視訊會議，可讓相容的新裝置改用 6 GHz。這款夜鷹路由器為六串流三頻 Wi-Fi 7，仍保留舊設備常用的頻段。",
-    "descriptionSources": ["https://docs.home.netgear.com/en/user-manuals/nighthawk-routers/rs280rs300be9300/introduction", "https://24h.pchome.com.tw/prod/DRAFJA-A900IFBVA"],
+    "descriptionSources": [
+      "https://www.netgearstore.com.tw/products/rs300",
+      "https://www.netgear.com/home/wifi/routers/rs300/"
+    ],
     "pros": [
       "單機路由規格清楚、適合集中式擺放",
-      "台灣可信通路新品，價格與圖片可查核"
+      "兩個 2.5G LAN 可分接高速桌機和 NAS"
     ],
     "cons": [
       "未特別標示 Mesh，不建議作為 2-3 台串接首選",
       "多 Gigabit 或 Wi-Fi 7 效益需終端裝置與網路速率配合"
     ],
     "bestFor": "偏好 NETGEAR Nighthawk，想要三頻 Wi-Fi 7 單台主路由的人。",
-    "recommendation": "NETGEAR 高階單機：品牌與硬體口碑不錯，但 Mesh 串接應選 Orbi。",
+    "recommendation": "想把高速桌機和 NAS 直接接上主路由器，可利用兩個 2.5G LAN。需多台串接時，先確認 Mesh 相容性，並留意使用者回報的斷線問題。",
     "score": 76,
     "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "台灣旗艦店商品頁未列本款保固年限，購買前請向店家確認台灣保固與送修方式。",
     "tags": [
       "NETGEAR",
       "三頻",
@@ -4310,9 +4323,11 @@
     "name": "BE3600 Wi-Fi 7 真 Mesh 無線路由器一入組",
     "price": {
       "currency": "TWD",
-      "amount": 2850,
-      "converted": 2850,
-      "confidence": "PChome 2026-10-19 exact-model 公開價；有正值 Price.Low 時優先於 Price.P"
+      "amount": 2999,
+      "converted": 2999,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Deco BE22 品號公開報價 NT$2,999。未另扣個人券、點數或刷卡回饋。",
+      "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSBC5UA900J0QSL/000001_1779184048.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSBC5U-A900J0QSL",
@@ -4324,7 +4339,9 @@
       "Gigabit 有線埠"
     ],
     "description": "已有 Deco 網路，想在走廊多設一個漫遊節點，可選這款單入的雙頻 Wi-Fi 7 機型。固定設備仍能透過 Gigabit 網路埠連線。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DSBC5U-A900J0QSL"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DSBC5U-A900J0QSL"
+    ],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -5245,11 +5262,11 @@
     "name": "UniFi 三頻 Wi-Fi 7 10GbE 管理型 AP（黑色 U7-Pro-XG-B）",
     "price": {
       "currency": "TWD",
-      "amount": 8484,
-      "converted": 8484,
+      "amount": 8899,
+      "converted": 8899,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 U7 Pro XG 同規格官網公開價 TWD 8,484，已含原頁列出的附加費，可加入購物車。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "Ubiquiti 台灣直營店黑色 U7-Pro-XG-B 單台含稅 NT$8,899，不含 UI Care、供電器與施工。"
     },
     "image": "https://cdn.ecomm.ui.com/products/a433b9e5-4dd1-4784-adf8-9d12bcba4c87/45a6a9f0-1596-46f3-bebd-9f98c0dfde21.png",
     "buyUrl": "https://tw.store.ui.com/tw/zh-tw/products/u7-pro-xg?variant=u7-pro-xg-b",
@@ -5271,7 +5288,10 @@
       "連線注意：已達跨站門檻的 2.5GbE 丟包／不穩回報；部署時須測試所用交換器、線材與韌體組合"
     ],
     "description": "辦公室天花板已拉好高速網路線，可用這台六串流 Wi-Fi 7 基地台接上 10GbE 交換器。需搭配既有路由器和 PoE+，供電器另備。",
-    "descriptionSources": ["https://techspecs.ui.com/unifi/wifi/u7-pro-xg", "https://tw.store.ui.com/tw/zh-tw/products/u7-pro-xg?variant=u7-pro-xg-b"],
+    "descriptionSources": [
+      "https://techspecs.ui.com/unifi/wifi/u7-pro-xg",
+      "https://tw.store.ui.com/tw/zh-tw/products/u7-pro-xg?variant=u7-pro-xg-b"
+    ],
     "pros": [
       "10GbE 上行與三頻 Wi-Fi 7",
       "可統一管理多 AP 並支援無線 Mesh",
@@ -5392,11 +5412,14 @@
       "操作溫度：0–40°C；每台需插電並保持散熱空間"
     ],
     "description": "客廳與工作室之間已有高速網路線，這套兩入的三頻 Deco 可結合有線和無線回程。台灣版每台提供兩個 5Gbps 與一個 2.5Gbps 網路埠。",
-    "descriptionSources": ["https://www.tp-link.com/tw/home-networking/deco/deco-be65-pro/", "https://www.quickly.com.tw/network/router.php"],
+    "descriptionSources": [
+      "https://www.tp-link.com/tw/home-networking/deco/deco-be65-pro/",
+      "https://www.quickly.com.tw/network/router.php"
+    ],
     "pros": [
       "每台兩個 5G 埠，可同時安排高速 WAN 與有線回程",
       "三頻 Wi-Fi 7、6 GHz 與有線／無線混合回程，支援其他 Deco 擴充",
-      "台灣公司貨二入現售，具在地本體三年保固"
+      "台灣版兩入組，本體保固三年，購前確認通路與購買憑證"
     ],
     "cons": [
       "同名海外版本可能為 BE9300；採購與韌體須確認台灣 BE11000 型號及硬體版本",
@@ -5474,14 +5497,14 @@
     "name": "UniFi 三頻 Wi-Fi 7 10GbE 管理型 AP（白色 U7-Pro-XGS）",
     "price": {
       "currency": "TWD",
-      "amount": 12782,
-      "converted": 12782,
+      "amount": 13099,
+      "converted": 13099,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 U7 Pro XGS 同規格官網公開價 TWD 12,782，已含原頁列出的附加費，可加入購物車。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "Ubiquiti 台灣直營店白色 U7-Pro-XGS 單台含稅 NT$13,099，不含 UI Care、PoE++ 供電器及安裝。"
     },
     "image": "https://cdn.ecomm.ui.com/products/1604d78c-6e51-4fe8-a8e5-0110cc332ba0/9ab19ab5-f76f-4d66-b91f-b31062fae149.png",
-    "buyUrl": "https://tw.store.ui.com/tw/en/category/wifi-flagship/products/u7-pro-xgs",
+    "buyUrl": "https://tw.store.ui.com/tw/en/category/wifi-flagship/products/u7-pro-xgs?variant=u7-pro-xgs",
     "buyLabel": "Ubiquiti 台灣官方商店",
     "installation": {
       "status": "excluded",
@@ -5499,7 +5522,9 @@
       "軟體：白色 U7-Pro-XGS 需 UniFi Network 9.0.114 或更新版本；6 GHz 頻道與頻寬須按台灣可用範圍設定"
     ],
     "description": "辦公室附近無線網路密集，這款八串流 Wi-Fi 7 基地台可獨立掃描頻譜，協助規劃頻道。支援 10GbE 上行，須搭配路由器與 PoE++ 供電。",
-    "descriptionSources": ["https://tw.store.ui.com/tw/en/category/wifi-flagship/products/u7-pro-xgs"],
+    "descriptionSources": [
+      "https://tw.store.ui.com/tw/en/category/wifi-flagship/products/u7-pro-xgs?variant=u7-pro-xgs"
+    ],
     "pros": [
       "10GbE 上行、5 GHz 4×4 與八空間串流，擴充多終端容量",
       "獨立頻譜掃描與 UniFi 多 AP 管理，可協助調整干擾環境",
@@ -5590,11 +5615,11 @@
     "name": "AQUILA PRO AI BE9500 三頻 Wi-Fi 7 2.5G Mesh 路由器（單台）",
     "price": {
       "currency": "TWD",
-      "amount": 4999,
-      "converted": 4999,
+      "amount": 5599,
+      "converted": 5599,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 Yahoo 購物中心 M95 單件 NT$4,999。未另扣個人券、點數或信用卡回饋。"
+      "note": "Yahoo 購物中心 M95 單件 NT$5,599。未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -5612,7 +5637,10 @@
       "機身：194.8×218.9×105.7mm（官方原序，未自行命名軸序）；淨重876g"
     ],
     "description": "家長想用手機管理孩子的上網時間，可透過 AQUILA PRO AI App 設定。三頻 Wi-Fi 7 路由器有三個 2.5G 內網埠，方便房間分別接線。",
-    "descriptionSources": ["https://www.dlink.com/tw/zh/products/m95-be9500-wi-fi-7-smart-mesh-router", "https://tw.buy.yahoo.com/gdsale/D-Link%E5%8F%8B%E8%A8%8A-M95-BE9500-Wi-Fi-7-MESH%E7%84%A1%E7%B7%9A%E8%B7%AF%E7%94%B1%E5%99%A8-12093613.html"],
+    "descriptionSources": [
+      "https://www.dlink.com/tw/zh/products/m95-be9500-wi-fi-7-smart-mesh-router",
+      "https://tw.buy.yahoo.com/gdsale/D-Link%E5%8F%8B%E8%A8%8A-M95-BE9500-Wi-Fi-7-MESH%E7%84%A1%E7%B7%9A%E8%B7%AF%E7%94%B1%E5%99%A8-12093613.html"
+    ],
     "pros": [
       "2.5G WAN與三個2.5G LAN，適合多台有線裝置與NAS",
       "具6GHz、320MHz與AQUILA PRO AI Mesh，可逐步擴充",
@@ -6083,7 +6111,7 @@
   "budget": "value",
   "releaseDate": "找不到",
   "warranty": "TP-Link 台灣公司貨主機保固三年，隨附電源供應器保固三個月。購買後請留存發票。",
-  "voltage": "機身輸入 DC 12V／2A，使用台灣版原廠變壓器。PChome 同型號列 BSMI R38330，變壓器交流輸入範圍請核對銘牌。",
+  "voltage": "機身輸入 DC 12V／2A，請使用台灣版原廠變壓器，交流輸入範圍依銘牌。",
   "rank": 61,
   "score": 83,
   "installation": {
@@ -6098,7 +6126,10 @@
     "支援路由器、基地台模式，可用 Tether App 或網頁管理"
   ],
   "description": "家裡寬頻超過 1Gbps，但電視盒和桌機仍用千兆網路，可選配有 2.5G 外網埠與四個 1G 內網埠的雙頻 Wi-Fi 7 路由器。",
-  "descriptionSources": ["https://www.tp-link.com/tw/home-networking/wifi-router/archer-be225/", "https://24h.pchome.com.tw/prod/DRAN5X-A900KMK99"],
+  "descriptionSources": [
+    "https://www.tp-link.com/tw/home-networking/wifi-router/archer-be225/",
+    "https://www.myfone.com.tw/mfo/buy/prod/P0000203792800"
+  ],
   "pros": [
     "四個 LAN 埠可分別接電視、電腦和遊戲機等裝置",
     "可先買一台，再依房間收訊補 EasyMesh 節點"
@@ -6119,15 +6150,15 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 2799,
-    "converted": 2799,
+    "amount": 2599,
+    "converted": 2599,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-24 PChome 同Archer BE225公開價NT$2,799，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2027-01-01 核對台灣原廠型號、通路主商品與可購狀態",
+    "note": "myfone 網路門市 Archer BE225 單台 NT$2,599。台灣大哥大網路限定價，限時特賣為 1 月 1 日至 6 日。未扣回饋或額外優惠券。"
   },
-  "image": "https://img.pchome.com.tw/cs/items/DRAN5XA900KMK99/000001_1793089636.jpg",
-  "buyUrl": "https://24h.pchome.com.tw/prod/DRAN5X-A900KMK99",
-  "buyLabel": "PChome 24h購物",
+  "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_654/037/000/ECP0065403700022_1_20663208.jpg",
+  "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203792800",
+  "buyLabel": "myfone 網路門市",
   "historicalLow": {
     "status": "found",
     "amount": 2587,
@@ -6196,12 +6227,6 @@
         "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Archer%20BE225%22%20(problem%20OR%20issue%20OR%20defect%20OR%20failure)"
       }
     ]
-  },
-  "retailerRating": {
-    "sourceUrl": "https://24h.pchome.com.tw/prod/DRAN5X-A900KMK99",
-    "value": 5,
-    "count": 1,
-    "checkedAt": "2026-12-27"
   }
 },
 {
@@ -6347,9 +6372,9 @@
   "price": {
     "currency": "HKD",
     "amount": 899,
-    "converted": 3796,
+    "converted": 3802,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2026-12-31 匯率換算",
+    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2027-01-01 匯率換算",
     "note": "香港單入版原廠行貨，未含國際運費及進口稅。購買前請確認跨境配送、變壓器電壓、插頭與台灣保固。"
   },
   "installation": {
@@ -6453,7 +6478,10 @@
     "隨附電源供應器，輸出 DC 12V／2A"
   ],
   "description": "租屋處還沒裝固網，可插入 Nano SIM 用 4G LTE 上網，再以雙頻 Wi-Fi 7 分享給家人。日後接上有線寬頻，還能加購 AiMesh 節點。",
-  "descriptionSources": ["https://www.asus.com/tw/networking-iot-servers/modem-routers/all-series/4g-be58/", "https://24h.pchome.com.tw/prod/DRAFJ5-A900K4ITI"],
+  "descriptionSources": [
+    "https://www.asus.com/tw/networking-iot-servers/modem-routers/all-series/4g-be58/",
+    "https://24h.pchome.com.tw/prod/DRAFJ5-A900K4ITI"
+  ],
   "pros": [
     "同一台可搭配行動網路與有線寬頻",
     "可另配相容的 AiMesh 節點延伸至其他房間"
@@ -6480,11 +6508,11 @@
   },
   "price": {
     "currency": "TWD",
-    "amount": 4999,
-    "converted": 4999,
+    "amount": 6499,
+    "converted": 6499,
     "basis": "retailer_current",
-    "confidence": "2026-12-26 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "PChome 路由器一台，未扣 P 幣，不含 SIM 卡資費及其他 AiMesh 節點。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome 4G-BE58 品號公開報價 NT$6,499。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DRAFJ5A900K4ITI/000001_1782462168.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DRAFJ5-A900K4ITI",
@@ -6835,7 +6863,10 @@
     "六支天線及一個 USB 3.0 埠，可分享儲存裝置"
   ],
   "description": "遊戲主機和家人追劇共用網路，可把主機接到遊戲專用埠，再用遊戲面板調整優先順序。雙頻 Wi-Fi 7 搭配 2.5G 內外網連線。",
-  "descriptionSources": ["https://www.tp-link.com/tw/home-networking/wifi-router/archer-ge400/", "https://24h.pchome.com.tw/prod/DRAN09-A900J9F6M"],
+  "descriptionSources": [
+    "https://www.tp-link.com/tw/home-networking/wifi-router/archer-ge400/",
+    "https://24h.pchome.com.tw/prod/DRAN09-A900J9F6M"
+  ],
   "pros": [
     "雙頻 Wi-Fi 7 可搭配 EasyMesh 擴充",
     "有獨立 2.5G 寬頻入口和一個同速內網埠"
@@ -6862,11 +6893,11 @@
   },
   "price": {
     "currency": "TWD",
-    "amount": 4699,
-    "converted": 4699,
+    "amount": 5999,
+    "converted": 5999,
     "basis": "retailer_current",
-    "confidence": "2026-12-27 核對 PChome 同編號商品頁、單件價與庫存",
-    "note": "PChome BE6500 單機公開售價，未扣折價券、限期登錄或遊戲贈品。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome Archer GE400 品號公開報價 NT$5,999。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DRAN09A900J9F6M/000001_1782098928.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DRAN09-A900J9F6M",

@@ -124,9 +124,9 @@
       "currency": "TWD",
       "amount": 15190,
       "converted": 15190,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同D01-SL-DX 120x80公開價NT$15,190，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome D01-SL-DX 120x80 品號公開折扣價 NT$15,190。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900I9XVY/000001_1773043590.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900I9XVY",
@@ -139,7 +139,9 @@
       "桌板厚度：2.5cm"
     ],
     "description": "牆面只留出 120 公分寬，仍想把螢幕往後放，可選深 80 公分的菸草橡木紋電動升降桌，鍵盤前也有空間攤開筆記本。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ4C-A900I9XVY"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBJ4C-A900I9XVY"
+    ],
     "pros": [
       "台灣品牌售後較好溝通",
       "80cm 深度好用",
@@ -231,9 +233,9 @@
       "currency": "TWD",
       "amount": 15950,
       "converted": 15950,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同D01-SL-DX 150x80公開價NT$15,950，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome D01-SL-DX 150x80 品號公開折扣價 NT$15,950。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900HUG3C/000001_1773043903.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900HUG3C",
@@ -246,7 +248,9 @@
       "桌板厚度：2.5cm"
     ],
     "description": "左邊放筆電、右邊擺大螢幕，150 × 80 公分的菸草橡木紋桌面還能留出滑鼠活動區。這款台製電動升降桌需自行組裝。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ4C-A900HUG3C"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBJ4C-A900HUG3C"
+    ],
     "pros": [
       "桌面寬裕",
       "保留 iRocks 售後優勢",
@@ -338,9 +342,9 @@
       "currency": "TWD",
       "amount": 16425,
       "converted": 16425,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同D01-SL-DX 160x80公開價NT$16,425，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome D01-SL-DX 160x80 品號公開折扣價 NT$16,425。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900ITV12/000001_1773043461.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900ITV12",
@@ -353,7 +357,9 @@
       "桌板厚度：2.5cm"
     ],
     "description": "淺色書房想安排雙螢幕工作區，北歐雲杉款提供 160 公分桌寬與 80 公分縱深，電動升降時可讓螢幕跟鍵盤一起移動。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ4C-A900ITV12"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBJ4C-A900ITV12"
+    ],
     "pros": [
       "桌寬非常夠用",
       "桌深 80cm 對姿勢友善",
@@ -445,9 +451,9 @@
       "currency": "TWD",
       "amount": 17090,
       "converted": 17090,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同D01-SL-DX 180x80公開價NT$17,090，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome D01-SL-DX 180x80 品號公開折扣價 NT$17,090。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900HUGSO/000001_1773043706.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900HUGSO",
@@ -460,7 +466,9 @@
       "桌板厚度：2.5cm"
     ],
     "description": "常在電腦旁攤開大張圖稿，180 × 80 公分的菸草橡木紋桌板方便分出繪圖區與鍵鼠區。切換站姿時整張桌面可電動升高。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ4C-A900HUGSO"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBJ4C-A900HUGSO"
+    ],
     "pros": [
       "桌面最大",
       "多人/多設備也夠用",
@@ -552,8 +560,8 @@
       "currency": "TWD",
       "amount": 7486,
       "converted": 7486,
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "Yahoo 原 SKU 主商品公開價 NT$7,486，主購買按鈕可用。公開活動截至 2027-01-02T09:59:59+08:00。",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "note": "Yahoo 購物中心自營 KG11-1165 單件 95 折，NT$7,486，活動至 2027/02/02 09:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBAGMA900FN1YH/000001_1665647044.jpg",
@@ -567,7 +575,9 @@
       "桌板厚度：未標示"
     ],
     "description": "電腦桌上有好幾條螢幕線和充電線，可從碳纖桌面的出線孔集中往下整理，坐著打字或站著開會時再用電動控制調整桌高。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/%E9%82%8F%E7%88%B5LOGIS-i%E6%99%BA%E6%85%A7%E7%A2%B3%E7%BA%96%E9%9B%BB%E5%8B%95%E5%8D%87%E9%99%8D%E6%A1%8C-%E7%AB%99%E7%AB%8B%E6%A1%8C-%E9%9B%BB%E8%85%A6%E6%A1%8C%E9%BB%9E%E8%85%A6%E6%A1%8C-KG11-1165-10257781.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/%E9%82%8F%E7%88%B5LOGIS-i%E6%99%BA%E6%85%A7%E7%A2%B3%E7%BA%96%E9%9B%BB%E5%8B%95%E5%8D%87%E9%99%8D%E6%A1%8C-%E7%AB%99%E7%AB%8B%E6%A1%8C-%E9%9B%BB%E8%85%A6%E6%A1%8C%E9%BB%9E%E8%85%A6%E6%A1%8C-KG11-1165-10257781.html"
+    ],
     "pros": [
       "價格親民",
       "通路庫存明確",
@@ -753,10 +763,10 @@
     "name": "電動升降桌 UP006 1260WH/WH",
     "price": {
       "currency": "TWD",
-      "amount": 8490,
-      "converted": 8490,
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
-      "note": "宜得利 白色 120 × 60 公分，原廠編號 2190700008043。PChome 已開放單件購買，未再列預購，實際交期依配送地區確認。",
+      "amount": 8065,
+      "converted": 8065,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome UP006 1260 品號公開折扣價 NT$8,065。白色 120 × 60 公分。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15SP/000001_1779286467.jpg",
@@ -794,17 +804,17 @@
     ],
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 6840,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-09",
-      "note": "已逐筆查 BigGo 730 天價格歷史、FindPrice僅作現價/比價查核、LBJ 有查詢並嘗試讀取歷史價格但未取得可採用同型號可信新品史低；未找到同型號/同尺寸/同規格且屬可信新品通路的可公開驗證歷史最低價；排除候選：BigGo DQCI0A-A900K15SP: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/DQCI0A-A900K15SP/product?p=1；BigGo NITORI UP006 1260: 查詢失敗 429 https://biggo.com.tw/api/v1/spa/search/NITORI%20UP006%201260/product?p=1。"
+      "converted": 6840,
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DQCI0A-A900K15SP",
+      "sourceTitle": "PChome｜NITORI 宜得利 UP006 1260WH/WH 白色電動升降桌",
+      "evidenceSnippet": "2026 年 12 月 16、17、21 日，DQCI0A-A900K15SP 的 UP006 1260WH/WH（原廠 2190700008043，120 × 60 公分）單件 9 折，NT$7,600 降至 NT$6,840，庫存各 4 件。",
+      "sourceKind": "retailer_promo",
+      "confidence": "medium",
+      "checkedAt": "2027-01-01",
+      "note": "採可立即下單、廠商宅配且無預購標示的紀錄。12 月 22 日起的同額預購及 140 公分款均排除。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -856,10 +866,10 @@
     "name": "電動升降桌 UP006 1460WH/WH",
     "price": {
       "currency": "TWD",
-      "amount": 9490,
-      "converted": 9490,
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
-      "note": "宜得利 白色 140 × 60 公分，原廠編號 2190700008128。PChome 已開放單件購買，未再列預購，實際交期依配送地區確認。",
+      "amount": 9015,
+      "converted": 9015,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome UP006 1460 品號公開折扣價 NT$9,015。白色 140 × 60 公分。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQCI0AA900K15T1/000001_1779269416.jpg",
@@ -961,9 +971,9 @@
       "currency": "TWD",
       "amount": 10440,
       "converted": 10440,
-      "confidence": "2026-12-28 核對 PChome 預購交期",
+      "confidence": "2027-01-01 核對白色款單件活動與預購交期",
       "basis": "retailer_current",
-      "note": "PChome 預購報價，預計 2027/01/04 至 2027/01/06 出貨，實際交期依賣場通知。標價含 12 月 31 日截止的單件 95 折。",
+      "note": "PChome 白色款預購報價 NT$10,440，單件 95 折至 2027/01/31 23:59:59（台灣時間）。預計 2027/01/04 至 2027/01/06 出貨，請先確認配送和組裝費。",
       "preorder": true
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900HZWA5/000001_1783085629.jpg",
@@ -977,15 +987,18 @@
       "桌板厚度：1.8cm"
     ],
     "description": "白色系工作區想同時擺放喇叭和寬螢幕，150 公分寬的電動升降桌有較多橫向空間，開線上會議時也能站著講解。",
-    "descriptionSources": ["https://cougargaming.com/products/work-ergonomics/royal-mossa-150/", "https://24h.pchome.com.tw/prod/DCBB6O-A900HZWA5"],
+    "descriptionSources": [
+      "https://cougargaming.com/products/work-ergonomics/royal-mossa-150/",
+      "https://24h.pchome.com.tw/prod/DCBB6O-A900HZWA5"
+    ],
     "pros": [
       "150cm 大桌面",
       "外型較有設計感",
       "價格中段"
     ],
     "cons": [
-      "品牌長期桌類口碑少於椅/周邊",
-      "庫存較少"
+      "品牌長期桌類口碑少於椅款與周邊",
+      "白色款須確認出貨時間及組裝安排"
     ],
     "bestFor": "想搭白色或電競風工作桌的人。",
     "recommendation": "外型取向推薦：兼顧大桌面與視覺風格，適合遊戲工作混用。",
@@ -1069,8 +1082,8 @@
       "currency": "TWD",
       "amount": 12340,
       "converted": 12340,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 PChome 同E-Ares 120 RGB公開價NT$12,340，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome E-Ares 120 RGB 品號公開折扣價 NT$12,340。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900JPZTQ/000001_1774958562.jpg",
@@ -1084,7 +1097,10 @@
       "桌板厚度：1.8cm"
     ],
     "description": "小房間也想布置 RGB 電競桌，120 × 60 公分桌面配有可旋轉杯架和 USB-C 充電孔，電動調整高度後可站著整理裝備。",
-    "descriptionSources": ["https://cougargaming.com/tw/products/desks/e-ares-120/", "https://24h.pchome.com.tw/prod/DCBB6O-A900KKHI5"],
+    "descriptionSources": [
+      "https://cougargaming.com/tw/products/desks/e-ares-120/",
+      "https://24h.pchome.com.tw/prod/DCBB6O-A900KKHI5"
+    ],
     "pros": [
       "電競風格完整",
       "120cm 較好擺放",
@@ -1168,11 +1184,11 @@
     "name": "E-GRAV 160 雙馬達電動升降桌",
     "price": {
       "currency": "TWD",
-      "amount": 14240,
-      "converted": 14240,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "amount": 12990,
+      "converted": 12990,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同E-GRAV 160公開價NT$14,240，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome E-GRAV 160 品號公開報價 NT$12,990。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900JHYFV/000001_1764230649.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYFV",
@@ -1185,7 +1201,10 @@
       "桌板厚度：1.5cm"
     ],
     "description": "習慣低靈敏度、大幅度移動滑鼠，160 × 75 公分桌面配有整面滑鼠墊。雙馬達升降可記住兩組高度，方便在遊戲與辦公間切換。",
-    "descriptionSources": ["https://cougargaming.com/tw/products/desks/e-grav-160-180/", "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYFV"],
+    "descriptionSources": [
+      "https://cougargaming.com/tw/products/desks/e-grav-160-180/",
+      "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYFV"
+    ],
     "pros": [
       "雙馬達規格",
       "160cm 大桌面",
@@ -1374,8 +1393,8 @@
       "amount": 12816,
       "converted": 12816,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 核對原刊登型號、選定版本、售價與供貨",
-      "note": "2026-12-26 PChome 深色 LUMI 的規格圖明示黑色。網路價 14,990 元，單件 95 折後再享滿額 9 折，頁面折扣價 12,816 元，活動至 12/31。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome LUMI 深色 品號公開折扣價 NT$12,816。深色款。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DEDD8CA900FK2JV/000001_1663900736.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DEDD8C-A900FK2JV",
@@ -1387,7 +1406,9 @@
       "桌板厚度：未標示"
     ],
     "description": "黑色鋼化玻璃桌面適合搭配深色主機與周邊。120 × 60 公分的桌面可在 76 至 121 公分間無段升降，方便微調打字高度。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEDD8C-A900FK2JV"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEDD8C-A900FK2JV"
+    ],
     "pros": [
       "視覺辨識度高",
       "適合桌機展示",
@@ -1477,9 +1498,9 @@
       "currency": "TWD",
       "amount": 15190,
       "converted": 15190,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-04 PChome 同E-GRAV 180公開價NT$15,190，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome E-GRAV 180 品號公開折扣價 NT$15,190。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBB6OA900JHYGC/000001_1764230983.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYGC",
@@ -1492,7 +1513,10 @@
       "桌板厚度：1.5cm"
     ],
     "description": "直播時要並排遊戲畫面和聊天室，180 × 80 公分桌面能分開配置多個螢幕。雙馬達帶動桌面升降，耳機用完可掛在桌邊。",
-    "descriptionSources": ["https://cougargaming.com/tw/products/desks/e-grav-160-180/", "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYGC"],
+    "descriptionSources": [
+      "https://cougargaming.com/tw/products/desks/e-grav-160-180/",
+      "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYGC"
+    ],
     "pros": [
       "180cm 大桌面",
       "雙馬達規格",
@@ -1682,8 +1706,8 @@
       "currency": "TWD",
       "amount": 5890,
       "converted": 5890,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 PChome 同人體工學電動升降桌公開價NT$5,890，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome 人體工學電動升降桌 品號公開折扣價 NT$5,890。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DEBHCTA900BW2X6/000001_1634603420.jpg",
@@ -1697,7 +1721,9 @@
       "桌板厚度：未標示"
     ],
     "description": "客廳角落兼作辦公區，柚木色桌面容易和木質櫃子搭配。平時坐著處理郵件，接到長時間的會議電話就能電動升桌改站姿。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DEBHCT-A900BW2X6"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DEBHCT-A900BW2X6"
+    ],
     "pros": [
       "價格親民",
       "桌面風格適合居家"
@@ -1782,23 +1808,25 @@
       "currency": "TWD",
       "amount": 10990,
       "converted": 10990,
-      "confidence": "2026-12-28 核對 PChome 預購交期",
       "basis": "retailer_current",
-      "note": "PChome 預購報價，預計 2027/01/04 至 2027/01/06 出貨，實際交期依賣場通知。",
-      "preorder": true
+      "confidence": "2027-01-01 核對COUGAR 台灣購物網主商品、單件報價與訂購條件",
+      "note": "E-STAR 140 黑色單桌 NT$10,990，可下單。商城說明有貨時訂單確認後 1 至 3 天出貨，缺貨追加約 7 至 30 個工作天。請先確認黑色交期。"
     },
-    "image": "https://img.pchome.com.tw/cs/items/DCBB6OA900HSVVV/000001_1797306175.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900HSVVV",
-    "buyLabel": "PChome 24h（預購）",
+    "image": "https://www.cougar.com.tw/up/product/A172647742836.jpg",
+    "buyUrl": "https://www.cougar.com.tw/product-details.php?id=367",
+    "buyLabel": "COUGAR 台灣購物網",
     "specs": [
-      "140cm",
-      "電競桌",
-      "電動升降",
-      "寬桌面",
-      "桌板厚度：1.5cm"
+      "黑色電動升降電競桌，桌面 140 × 60 cm",
+      "桌板厚度：1.5cm",
+      "桌高 72 至 117 cm，可記憶兩組高度",
+      "桌面總承重 60 kg，已含可拆式螢幕架的 15 kg 上限",
+      "隨附全桌滑鼠墊、理線槽及耳機掛架"
     ],
     "description": "想把螢幕墊高又保留鍵盤空間，這款 140 公分電動電競桌附可拆卸螢幕架，桌下理線器能收整線材，並可記憶兩組高度。",
-    "descriptionSources": ["https://cougargaming.com/products/desks/e-star120-140/", "https://24h.pchome.com.tw/prod/DCBB6O-A900HSVVV"],
+    "descriptionSources": [
+      "https://cougargaming.com/products/desks/e-star120-140/",
+      "https://www.cougar.com.tw/product-details.php?id=367"
+    ],
     "pros": [
       "桌寬適合多螢幕",
       "品牌電競定位明確"
@@ -1808,10 +1836,10 @@
       "不一定適合極簡辦公室"
     ],
     "bestFor": "居家辦公、雙螢幕或想久坐久站切換的人。",
-    "recommendation": "補充推薦：電競電動升降桌 的優勢在桌寬適合多螢幕，但仍建議把造型較電競納入取捨。",
+    "recommendation": "桌面深 60 公分，適合把螢幕放在架上、下方保留鍵盤空間。雙螢幕先量底座寬度和總重，搬上樓也要另作安排。",
     "score": 83,
     "voltage": "110V 台灣通路",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "COUGAR 台灣電動升降桌電子零件保固 2 年，電動桌腳 5 年。保留購買證明，組裝不當造成的損壞另計。",
     "tags": [
       "140cm",
       "電競",
@@ -1868,6 +1896,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "附說明書，須自行組裝。貨運只送至一樓，偏遠地區及離島大型貨件另計運費。"
     }
   },
   {
@@ -2827,8 +2859,8 @@
       "amount": 22790,
       "converted": 22790,
       "basis": "retailer_current",
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome CGR-E-ODYSSEY150 單件 NT$22,790。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome CGR-E-ODYSSEY150 品號公開折扣價 NT$22,790。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -2851,7 +2883,10 @@
       "保固：電動桌腳5年、電子零件2年；保留購買憑證"
     ],
     "description": "想把控制器和耳機從鍵盤旁移開，可掛到桌後洞洞板，兩側平台另放喇叭。150 × 70 公分主桌面採雙馬達升降，扶手還能當抽屜。",
-    "descriptionSources": ["https://cougargaming.com/tw/products/desks/e-odyssey/", "https://24h.pchome.com.tw/prod/DCBB6O-A900I85QU"],
+    "descriptionSources": [
+      "https://cougargaming.com/tw/products/desks/e-odyssey/",
+      "https://24h.pchome.com.tw/prod/DCBB6O-A900I85QU"
+    ],
     "pros": [
       "桌厚2.5cm、雙馬達與100kg桌面承重",
       "附洞洞板及多種收納配件，不需另購基本配件",

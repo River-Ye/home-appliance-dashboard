@@ -15,11 +15,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/480af7b355-Gd-11679958.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 16900,
-      "converted": 16900,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 15900,
+      "converted": 15900,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome WT-VDN12HM 單件 NT$16,900。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome WT-VDN12HM 品號公開報價 NT$15,900。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h",
@@ -35,7 +35,10 @@
       "PChome同型號新品刊登；排除洗脫烘、福利品、展示機與配件頁"
     ],
     "description": "陽台窄又想一次洗完一家人的換洗衣物，這台曜石黑直立洗衣機寬 54 公分、深 56 公分，採直驅變頻馬達，洗衣容量有 12 公斤。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/LG樂金-WT-VDN12HM-12KG-直驅變頻直立洗衣機-曜石黑-贈基本安裝-獨家贈好禮-11679958.html", "https://24h.pchome.com.tw/prod/DPAI1L-A900KAQPU"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/LG樂金-WT-VDN12HM-12KG-直驅變頻直立洗衣機-曜石黑-贈基本安裝-獨家贈好禮-11679958.html",
+      "https://24h.pchome.com.tw/prod/DPAI1L-A900KAQPU"
+    ],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -249,11 +252,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/7A7EBA14D6-SP-22052251.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 20812,
-      "converted": 20812,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 19772,
+      "converted": 19772,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-28 Yahoo購物中心同WT-TD18OB公開價NT$20,812，未另扣個人券、點數與信用卡回饋。"
+      "note": "Yahoo 購物中心 WT-TD18OB 單件 NT$19,772。單件 95折，活動至 2027/01/04 07:00:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心｜同型號新品",
@@ -262,28 +265,31 @@
       "洗衣機：LG 樂金 18公斤 AI DD 直驅變頻洗衣機-瑪瑙黑(WT-TD18OB)",
       "容量：18kg",
       "尺寸：寬 65.1 x 深 68 x 高 106 cm",
-      "形式：依商品頁標示",
-      "變頻：有標示",
-      "溫水洗：依商品頁標示",
-      "需確認進排水、插座、門向與安裝空間",
-      "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
+      "形式：直立式單槽",
+      "變頻：AI DD 直驅變頻",
+      "溫水洗：選定賣場未明列",
+      "預留上蓋開啟空間，檢查地面水平、進排水及專用插座",
+      "含基本安裝，額外施工及樓層搬運另詢。"
     ],
     "description": "全家衣物多，常常得分好幾批洗，這台瑪瑙黑直立洗衣機可洗 18 公斤。AI DD 會感應衣物重量和柔軟度，再調整洗滌動作。",
-    "descriptionSources": ["https://www.lg.com/tw/washer-dryers/top-loading-washing-machine/wt-td18ob/", "https://tw.buy.yahoo.com/gdsale/LG-%E6%A8%82%E9%87%91-18%E5%85%AC%E6%96%A4-AI-DD-%E7%9B%B4%E9%A9%85%E8%AE%8A%E9%A0%BB%E6%B4%97%E8%A1%A3%E6%A9%9F-%E7%91%AA%E7%91%99%E9%BB%91-WT-TD18OB-11981706.html"],
+    "descriptionSources": [
+      "https://www.lg.com/tw/washer-dryers/top-loading-washing-machine/wt-td18ob/",
+      "https://tw.buy.yahoo.com/gdsale/LG-%E6%A8%82%E9%87%91-18%E5%85%AC%E6%96%A4-AI-DD-%E7%9B%B4%E9%A9%85%E8%AE%8A%E9%A0%BB%E6%B4%97%E8%A1%A3%E6%A9%9F-%E7%91%AA%E7%91%99%E9%BB%91-WT-TD18OB-11981706.html"
+    ],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
       "同型號以可信通路低價查核"
     ],
     "cons": [
-      "需確認進排水與門片開啟方向",
-      "滾筒式通常洗程較長且維修成本較高",
-      "容量標示需對照棉被與家庭人口需求"
+      "上掀式機蓋須預留高度，機身須調平",
+      "額外管線與樓層搬運可能加價",
+      "棉被等大件衣物須核對洗程容量上限"
     ],
     "bestFor": "想依家庭人口、衣物量與空間限制挑選單洗功能的人。",
     "recommendation": "洗衣機第 3 推薦：LG WT-TD18OB 以容量、可信通路價格與台灣售後風險綜合評估，適合納入比較。",
     "voltage": "110V 台灣通路；需確認進排水、專用插座、地面水平與安裝空間",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
+    "warranty": "Yahoo 賣場列全機 1 年、馬達 10 年，範圍依原廠保固條款。",
     "score": 94,
     "budget": "mid",
     "tags": [
@@ -350,6 +356,10 @@
       "value": 5,
       "count": 3,
       "checkedAt": "2026-12-26"
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝。樓層搬運、管線延長和舊機回收範圍須先確認。"
     }
   },
   {
@@ -584,11 +594,11 @@
     "image": "https://cs-a.ecimg.tw/items/DPAI1HA900BRSFN/000001_1761009178.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 17910,
-      "converted": 17910,
-      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
+      "amount": 17512,
+      "converted": 17512,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "PChome NA-V130LB-L 單件 NT$17,910。已按單件 9 折計算，活動至 2027/02/28 23:59:59（台灣時間）。未扣個人券、點數或信用卡回饋。"
+      "note": "PChome NA-V130LB-L 品號公開折扣價 NT$17,512。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome 24h｜同型號新品",
@@ -604,7 +614,10 @@
       "PChome 可信通路公開單件優惠價；排除洗脫烘、福利品、展示機與配件頁"
     ],
     "description": "想在小陽台擺一台能洗 13 公斤的洗衣機，這款直立變頻機身寬 55.4 公分。泡洗淨搭配雙渦輪水流，適合處理全家的日常衣物。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Panasonic-國際牌-13公斤變頻直立式洗衣機-NA-V130LB-L-炫銀灰-9722518.html", "https://24h.pchome.com.tw/prod/DPAI1H-A900BRSFN"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Panasonic-國際牌-13公斤變頻直立式洗衣機-NA-V130LB-L-炫銀灰-9722518.html",
+      "https://24h.pchome.com.tw/prod/DPAI1H-A900BRSFN"
+    ],
     "pros": [
       "窄機身提供 13 公斤洗衣容量",
       "含基本運送、安裝與舊機回收"
@@ -1038,8 +1051,8 @@
       "currency": "TWD",
       "amount": 6590,
       "converted": 6590,
-      "confidence": "2026-12-04 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-04 PChome 同WM10KW公開價NT$6,590，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome WM10KW 品號公開折扣價 NT$6,590。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "channel": "tw",
@@ -1056,7 +1069,10 @@
       "排除洗脫烘、福利品、展示機與配件頁"
     ],
     "description": "想在洗衣槽旁擺一台 10 公斤直立洗衣機，這款寬 54 公分、高 93 公分。除了平常洗衣，還能用槽洗淨行程定期清潔洗衣槽。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DPAI1P-A900G9MWZ", "https://tw.buy.yahoo.com/gdsale/Whirlpool惠而浦-10公斤-直立洗衣機-WM10KW-10609233.html"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DPAI1P-A900G9MWZ",
+      "https://tw.buy.yahoo.com/gdsale/Whirlpool惠而浦-10公斤-直立洗衣機-WM10KW-10609233.html"
+    ],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
@@ -1149,11 +1165,11 @@
     "image": "https://img.yec.tw/zp/MerchandiseImages/ce2bc90225-Gd-9291102.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 5590,
-      "converted": 5590,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 4990,
+      "converted": 4990,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-02 Yahoo購物中心同WM07PW公開價NT$5,590，未另扣個人券、點數與信用卡回饋。"
+      "note": "Yahoo 購物中心 WM07PW 單件 NT$4,990。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "Yahoo購物中心",
@@ -1162,28 +1178,30 @@
       "洗衣機：Whirlpool惠而浦 7公斤 直立洗衣機 WM07PW",
       "容量：7kg",
       "尺寸：寬 50 x 深 53.5 x 高 89.5 cm",
-      "形式：直立式",
-      "變頻：通路頁未標示",
-      "溫水洗：依商品頁標示",
-      "需確認進排水、插座、門向與安裝空間",
-      "Yahoo購物 可信通路低價；排除洗脫烘、福利品、展示機與配件頁"
+      "形式：直立式單槽",
+      "變頻：定頻馬達",
+      "溫水洗：選定賣場未明列",
+      "預留上蓋開啟空間，檢查地面水平、進排水及專用插座",
+      "含基本安裝，額外施工及樓層搬運另詢。"
     ],
     "description": "一個人租屋、幾乎每天洗衣，7 公斤直立式洗衣機就能處理日常換洗衣物。這款寬 50 公分、深 53.5 公分，適合陽台空間有限的套房。",
-    "descriptionSources": ["https://tw.buy.yahoo.com/gdsale/Whirlpool-%E6%83%A0%E8%80%8C%E6%B5%A6-7%E5%85%AC%E6%96%A4-%E7%9B%B4%E7%AB%8B%E6%B4%97%E8%A1%A3%E6%A9%9F-WM07PW-9291102.html"],
+    "descriptionSources": [
+      "https://tw.buy.yahoo.com/gdsale/Whirlpool-%E6%83%A0%E8%80%8C%E6%B5%A6-7%E5%85%AC%E6%96%A4-%E7%9B%B4%E7%AB%8B%E6%B4%97%E8%A1%A3%E6%A9%9F-WM07PW-9291102.html"
+    ],
     "pros": [
       "直立與滾筒都有覆蓋，容易按空間挑選",
       "品牌售後與安裝服務透明度納入評估",
       "同型號以可信通路低價查核"
     ],
     "cons": [
-      "需確認進排水與門片開啟方向",
-      "滾筒式通常洗程較長且維修成本較高",
-      "容量標示需對照棉被與家庭人口需求"
+      "上掀式機蓋須預留高度，機身須調平",
+      "額外管線與樓層搬運可能加價",
+      "棉被等大件衣物須核對洗程容量上限"
     ],
     "bestFor": "想依家庭人口、衣物量與空間限制挑選單洗功能的人。",
     "recommendation": "洗衣機第 11 推薦：Whirlpool WM07PW 以容量、可信通路價格與台灣售後風險綜合評估，適合納入比較。",
     "voltage": "110V 台灣通路；需確認進排水、專用插座、地面水平與安裝空間",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
+    "warranty": "Yahoo 賣場列全機 1 年、馬達 5 年，範圍依原廠保固條款。",
     "score": 86,
     "budget": "value",
     "tags": [
@@ -1250,6 +1268,10 @@
       "value": 4.7,
       "count": 19,
       "checkedAt": "2026-12-26"
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝，樓層搬運與額外施工由安裝人員另行報價。"
     }
   },
   {
@@ -1259,44 +1281,46 @@
     "brand": "HERAN",
     "model": "HWM-1061V",
     "name": "HERAN HWM-1061V",
-    "image": "https://cs-a.ecimg.tw/items/DPAIB6A900IM3H3/000001_1750206335.jpg",
+    "image": "https://media.etmall.com.tw/nximg/007835/7835167/7835167_xxl.jpg?t=22430803908",
     "price": {
       "currency": "TWD",
       "amount": 8490,
       "converted": 8490,
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營，HWM-1061V 單件公開價 NT$8,490。任選1件8490，活動至 2026-12-31T23:59:59+08:00。未另扣個人券、點數或信用卡回饋。",
-      "basis": "retailer_current"
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "東森禾聯官方直營 HWM-1061V 灰色單台 NT$8,490。由出貨商聯絡約配，未扣登記回饋、東森幣或折價券。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo 購物中心（自營）",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11587728",
+    "buyLabel": "東森購物（禾聯官方直營）",
+    "buyUrl": "https://www.etmall.com.tw/i/7835167",
     "specs": [
       "洗衣機：【HERAN 禾聯】10KG變頻 銀離子抗菌直立式洗衣機HWM-1061V",
       "容量：10kg",
       "尺寸：寬 55 x 深 58.2 x 高 94 cm",
-      "形式：依商品頁標示",
-      "變頻：有標示",
-      "溫水洗：依商品頁標示",
-      "需確認進排水、插座、門向與安裝空間",
-      "Yahoo 自營同型號新品，配送、安裝與舊機回收請先確認"
+      "形式：直立式單槽，緩降玻璃上蓋",
+      "變頻：DD 直驅變頻",
+      "溫水洗：選定賣場未明列",
+      "確認進排水、專用插座、上蓋空間與地面水平",
+      "含基本安裝、拆箱定位及舊機回收"
     ],
     "description": "運動服和日常衣物常分開洗，可以考慮這台 10 公斤直立式變頻洗衣機。機身寬 55 公分、深 58.2 公分，可一鍵啟動智慧洗，還有銀離子抗菌洗程。",
-    "descriptionSources": ["https://www.heran.com.tw/product/hwm-1061v/", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11587728"],
+    "descriptionSources": [
+      "https://www.etmall.com.tw/i/7835167"
+    ],
     "pros": [
-      "直立與滾筒都有覆蓋，容易按空間挑選",
-      "品牌售後與安裝服務透明度納入評估",
-      "同型號以可信通路低價查核"
+      "10 公斤直立式，寬 55 公分",
+      "一鍵智慧洗與銀離子抗菌洗",
+      "緩降玻璃上蓋與兒童安全鎖"
     ],
     "cons": [
-      "需確認進排水與門片開啟方向",
-      "滾筒式通常洗程較長且維修成本較高",
-      "容量標示需對照棉被與家庭人口需求"
+      "需為上蓋預留開啟空間",
+      "未明列溫水洗程",
+      "樓層搬運與延長管線費用須另詢"
     ],
     "bestFor": "想依家庭人口、衣物量與空間限制挑選單洗功能的人。",
-    "recommendation": "洗衣機第 12 推薦：HERAN HWM-1061V 以 10kg 直立變頻、Yahoo 自營售價與台灣售後風險綜合評估，適合納入比較。",
+    "recommendation": "適合想在窄陽台放一台 10 公斤直立洗衣機的家庭。先量上蓋打開的高度，再確認進排水、專用插座與地面水平。",
     "voltage": "110V 台灣通路；需確認進排水、專用插座、地面水平與安裝空間",
-    "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。",
+    "warranty": "賣場列全機 1 年、馬達 3 年，請依指示至禾聯官網登錄保固。",
     "score": 85,
     "budget": "value",
     "tags": [
@@ -1358,11 +1382,9 @@
         }
       ]
     },
-    "retailerRating": {
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11587728",
-      "value": 5,
-      "count": 1,
-      "checkedAt": "2026-12-26"
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝、拆箱定位和舊機回收。偏遠地區、無電梯搬運及延長管線費用請另詢。"
     }
   },
   {
@@ -2058,11 +2080,12 @@
       "排除洗脫烘、福利品、展示機與配件頁"
     ],
     "description": "想用蒸氣洗床單、浴巾，這款 BESPOKE AI 滾筒洗衣機能洗脫 12 公斤衣物。機身寬 60 公分、深 69.5 公分，適合已有獨立乾衣機的家庭。",
-    "descriptionSources": ["https://www.samsung.com/tw/washers-and-dryers/washing-machines/ww7400b-front-loading-ecobubble-ai-wash-bespoke-design-with-spacemax-12kg-black-ww12bb744dgbtw/"],
+    "descriptionSources": [
+      "https://www.samsung.com/tw/washers-and-dryers/washing-machines/ww7400b-front-loading-ecobubble-ai-wash-bespoke-design-with-spacemax-12kg-black-ww12bb744dgbtw/"
+    ],
     "pros": [
-      "直立與滾筒都有覆蓋，容易按空間挑選",
-      "品牌售後與安裝服務透明度納入評估",
-      "同型號以可信通路低價查核"
+      "12 公斤洗脫容量適合處理床單和浴巾",
+      "機身寬 60 公分，具蒸氣洗功能"
     ],
     "cons": [
       "需確認進排水與門片開啟方向",
@@ -2070,7 +2093,7 @@
       "容量標示需對照棉被與家庭人口需求"
     ],
     "bestFor": "想依家庭人口、衣物量與空間限制挑選單洗功能的人。",
-    "recommendation": "洗衣機第 19 推薦：Samsung WW12BB744DGBTW 以容量、可信通路價格與台灣售後風險綜合評估，適合納入比較。",
+    "recommendation": "已有乾衣設備的家庭可比較這款洗脫滾筒。機身深 69.5 公分，另需預留進排水管和開門空間。先詢問同款交期與安裝費。",
     "voltage": "110V 台灣通路；需確認進排水、專用插座、地面水平與安裝空間",
     "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
     "score": 78,
@@ -2682,9 +2705,9 @@
       "currency": "TWD",
       "amount": 20690,
       "converted": 20690,
-      "confidence": "2026-12-01 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-01 PChome 同SF-170ZHV公開價NT$20,690，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome SF-170ZHV 品號公開報價 NT$20,690。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBM1PA900IE3KH/000001_1775150195.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBM1P-A900IE3KH",
@@ -2702,7 +2725,10 @@
       "110V / 60Hz；泰國製"
     ],
     "description": "下班晚才有空洗衣服，可用這台 17 公斤直立變頻洗衣機的夜間靜音模式。洗毛巾或床單時，也能依洗標選擇 30、40 或 60°C 溫水洗。",
-    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_03.php?pid=SF170ZHV", "https://24h.pchome.com.tw/prod/DMBM1P-A900IE3KH"],
+    "descriptionSources": [
+      "https://hitachi-homeappliances.com.tw/products/products_03.php?pid=SF170ZHV",
+      "https://24h.pchome.com.tw/prod/DMBM1P-A900IE3KH"
+    ],
     "pros": [
       "17kg 容量適合大家庭與大量床單",
       "三段溫水、夜間靜音與自動槽洗功能完整",
@@ -3093,11 +3119,11 @@
     "releaseDate": "找不到",
     "price": {
       "currency": "TWD",
-      "amount": 20340,
-      "converted": 20340,
+      "amount": 19888,
+      "converted": 19888,
       "basis": "retailer_current",
-      "confidence": "2026-12-29 核對同款單件公開價與供貨條件",
-      "note": "PChome NA-V170TT-LW 晨霧米 單件 NT$20,340。已按單件 9 折計算，活動至 2027/02/28 23:59:59（台灣時間）。未扣個人券、點數或信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome NA-V170TT 品號公開折扣價 NT$19,888。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -3115,7 +3141,10 @@
       "台灣版 110V／60Hz，BSMI R31017"
     ],
     "description": "想多洗幾件床單，又怕大容量機身太寬，這台 17 公斤直立洗衣機寬 60 公分。搭配泡洗淨、雙絲屑過濾和自動槽洗淨，從上方開蓋取衣。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/inverter/na-v170tts.html", "https://24h.pchome.com.tw/prod/DPAI1H-A900KGQWD"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/inverter/na-v170tts.html",
+      "https://24h.pchome.com.tw/prod/DPAI1H-A900KGQWD"
+    ],
     "pros": [
       "60 公分寬的機身提供 17 公斤洗衣容量",
       "上掀式開門，前方不需預留滾筒門的迴轉空間"

@@ -19,21 +19,24 @@
       "currency": "TWD",
       "amount": 13500,
       "converted": 13500,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同T07 Plus公開價NT$13,500，未另扣個人券、點數與信用卡回饋。",
-      "basis": "retailer_current"
+      "basis": "retailer_current",
+      "confidence": "2027-01-01 核對Yahoo 購物中心主商品、單件報價與訂購條件",
+      "note": "星空藍單椅 NT$13,500，Yahoo 自營宅配。未指定出貨日，請先確認樓層搬運和交期。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DQBJ4CA900JM0HG/000001_1783562693.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4C-A900JM0HG",
-    "buyLabel": "PChome 24h｜同型號新品",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/5e54a83180-Gd-11844629.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11844629",
+    "buyLabel": "Yahoo 購物中心",
     "specs": [
-      "人體工學",
-      "BIFMA X5.1",
-      "透氣椅面",
-      "可調支撐"
+      "星空藍辦公網椅，高彈力網布、5D 可後收扶手",
+      "椅背前傾 6°、後仰 21°，座深可前後調整",
+      "尺寸：XFastest 引用尺寸表列座高 47.5 至 56.5 cm、扶手外寬 66.5 至 70.5 cm，購買前宜試坐",
+      "承重：原廠限重 125 kg，賣場規格欄另列 25，依原廠規格為準"
     ],
     "description": "伏案畫圖時想把椅子拉近桌邊，可收起 5D 扶手並讓椅背微微前傾。星空藍款採高彈力網布，座深能前後滑動調整。",
-    "descriptionSources": ["https://www.i-rocks.com.tw/web/product/product_in.jsp?lang=tw&pd_no=PD1658815288091", "https://24h.pchome.com.tw/prod/DQBJ4C-A900JM0HG"],
+    "descriptionSources": [
+      "https://www.i-rocks.com.tw/web/product/product_in.jsp?lang=tw&pd_no=PD1658815288091",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11844629"
+    ],
     "pros": [
       "台灣品牌售後好溝通",
       "規格與價格均衡",
@@ -44,10 +47,10 @@
       "顏色與庫存可能變動"
     ],
     "bestFor": "每天久坐、重視售後與 CP 值的工作者。",
-    "recommendation": "本類 Top Pick：價格未到高奢椅，但人體工學、售後與口碑最均衡。",
+    "recommendation": "本類 Top Pick：需要長時間伏案或畫圖時，前傾椅背與可收扶手方便靠近桌緣。選購前先量桌下淨寬和最低座高。",
     "score": 93,
-    "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "voltage": "無需供電，座椅以機械方式手動調整",
+    "warranty": "台灣製造，原廠正常使用下全椅保固 2 年。",
     "tags": [
       "人體工學",
       "台灣品牌",
@@ -104,6 +107,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "需自行組裝，附組裝說明書、螺絲包和 T 字扳手。上樓搬運及代組裝另詢。"
     }
   },
   {
@@ -117,10 +124,10 @@
     "name": "特仕版 2.0 人體工學椅",
     "price": {
       "currency": "TWD",
-      "amount": 9999,
-      "converted": 9999,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同特仕版 2.0公開價NT$9,999，未另扣個人券、點數與信用卡回饋。",
+      "amount": 10490,
+      "converted": 10490,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome 特仕版 2.0 品號公開報價 NT$10,490。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DCAKHPA900HEQ4H/000001_1760581993.jpg",
@@ -133,7 +140,9 @@
       "辦公椅"
     ],
     "description": "習慣把前臂靠在扶手上打字，可用 3D 扶手調整手肘位置。特仕版 2.0 採美製黑色網布，適合偏好通風坐感的辦公空間。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCAKHP-A900HEQ4H"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DCAKHP-A900HEQ4H"
+    ],
     "pros": [
       "人體工學口碑佳",
       "網椅透氣",
@@ -536,37 +545,40 @@
     "name": "T27 雲岩網人體工學電腦椅",
     "price": {
       "currency": "TWD",
-      "amount": 15500,
-      "converted": 15500,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同T27公開價NT$15,500，未另扣個人券、點數與信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 14800,
+      "converted": 14800,
+      "basis": "retailer_current",
+      "confidence": "2027-01-01 核對捷大電腦主商品、單件報價與訂購條件",
+      "note": "T27 黑色標準款單椅 NT$14,800。通路列人體工學椅約 2 至 3 個工作天出貨，若由廠商直送，依原廠安排。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DCBE2LA900HA2WP/000001_1783563647.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCBE2L-A900HA2WP",
-    "buyLabel": "PChome 24h｜同型號新品",
+    "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjM0ODYyL3Byb2R1Y3RzLzY1NDgyNzQ0LzE3NzAyODI1MTVfMzZiZGNlNzA1MzUxYzdlMTI5NjQuanBlZyJdLFsicCIsInRodW1iIiwiMjA0OHgyMDQ4Il1d.jpeg?sha=1de0cb034d9c82d2",
+    "buyUrl": "https://www.jda-pc.com/zh-TW/products/irocks-t27",
+    "buyLabel": "捷大電腦",
     "specs": [
-      "人體工學",
-      "雲岩網",
-      "台灣製造",
-      "透氣"
+      "黑色雲岩網人體工學辦公椅，標準款無腿托",
+      "四段升降椅背、三段腰靠、4D 扶手，可調座深",
+      "尺寸：五星椅腳半徑 36 cm，椅輪直徑 6.5 cm，整椅高未確認",
+      "承重：125 kg"
     ],
     "description": "喜歡有彈性的網面，又在意腰靠凸出程度，可選雲岩網椅。椅背能上下調整，腰靠可改變深淺，適合常在桌前閱讀與打字的人。",
-    "descriptionSources": ["https://www.i-rocks.com.tw/web/product/product_in.jsp?pd_no=PD1705454198752", "https://24h.pchome.com.tw/prod/DCBE2L-A900HA2WP"],
+    "descriptionSources": [
+      "https://www.i-rocks.com.tw/web/product/product_in.jsp?pd_no=PD1705454198752",
+      "https://www.jda-pc.com/zh-TW/products/irocks-t27"
+    ],
     "pros": [
       "透氣支撐較完整",
       "台灣品牌",
       "外型比傳統辦公椅新"
     ],
     "cons": [
-      "價格接近高階 iRocks",
-      "庫存較少"
+      "不含 T27S 的摺疊腿托",
+      "腰靠有三段，需試坐確認支撐位置"
     ],
     "bestFor": "想要透氣網椅，但又要較完整支撐的人。",
     "recommendation": "透氣長坐推薦：若不想買皮革或電競椅，T27 很值得比較。",
     "score": 87,
-    "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "voltage": "無需供電，座椅以機械方式手動調整",
+    "warranty": "台灣製造，正常使用下全椅保固 2 年。",
     "tags": [
       "網椅",
       "人體工學",
@@ -624,11 +636,9 @@
         }
       ]
     },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBE2L-A900HA2WP",
-      "value": 5,
-      "count": 2,
-      "checkedAt": "2026-12-27"
+    "installation": {
+      "status": "excluded",
+      "note": "需自行組裝，未含到府安裝。大件宅配請先確認上樓服務及費用。"
     }
   },
   {
@@ -644,9 +654,9 @@
       "currency": "TWD",
       "amount": 11691,
       "converted": 11691,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-14 PChome 同Fujin公開價NT$11,691，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome Fujin 品號公開折扣價 NT$11,691。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DCBT0KA900GSDTK/000001_1762771347.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DCBT0K-A900GSDTK",
@@ -658,7 +668,10 @@
       "自行組裝"
     ],
     "description": "打完一局往後靠著看回放，椅背與座墊會同步調整。這款網布電競椅搭配 3D 扶手，適合遊戲時希望背部通風的玩家。",
-    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-chairs/razer-fujin", "https://24h.pchome.com.tw/prod/DCBT0K-A900GSDTK"],
+    "descriptionSources": [
+      "https://www.razer.com/tw-zh/gaming-chairs/razer-fujin",
+      "https://24h.pchome.com.tw/prod/DCBT0K-A900GSDTK"
+    ],
     "pros": [
       "網椅透氣",
       "Razer 品牌辨識高",
@@ -750,21 +763,24 @@
       "currency": "TWD",
       "amount": 17990,
       "converted": 17990,
-      "confidence": "2026-11-03 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
       "basis": "retailer_current",
-      "note": "2026-11-03 人工核對原始SKU API名稱、商品ID、正庫存與公開價17990元。同型原頁可加車且金額一致。"
+      "confidence": "2027-01-01 核對AUTOBUY 購物中心主商品、單件報價與訂購條件",
+      "note": "黑綠 RZ38-04900100-R3U1 單椅 NT$17,990，含稅免運。未標明出貨日，先確認交期及樓層配送。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DCBE2LA900HBXCK/000001_1783562976.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCBE2L-A900HBXCK",
-    "buyLabel": "PChome",
+    "image": "https://products.autobuy.tw/IA1305300072821_6667ed08.jpg",
+    "buyUrl": "https://www.autobuy.tw/3c/prod_382001",
+    "buyLabel": "AUTOBUY 購物中心",
     "specs": [
-      "電競椅",
-      "腰部支撐",
-      "高背",
-      "黑綠配色"
+      "黑綠 EPU 皮革電競椅，RZ38-04900100-R3U1",
+      "6D 自適應腰靠、4D 扶手、記憶泡綿頭枕，最大後傾 152°",
+      "尺寸：輪座直徑 69 cm、座高 43.5 至 53.5 cm、座深 45 cm、靠背高 85.5 cm",
+      "承重：原廠 FAQ 列上限 136 kg"
     ],
     "description": "玩遊戲時常左右側身或向前靠，黑綠配色的高背電競椅搭載 6D 自適應腰部支撐，能依身形調整腰靠位置與凸出程度。",
-    "descriptionSources": ["https://www.razer.com/tw-zh/gaming-chairs/razer-iskur-v2", "https://24h.pchome.com.tw/prod/DCBE2L-A900HBXCK"],
+    "descriptionSources": [
+      "https://www.razer.com/tw-zh/gaming-chairs/razer-iskur-v2",
+      "https://www.autobuy.tw/3c/prod_382001"
+    ],
     "pros": [
       "品牌與外觀強",
       "腰部支撐取向",
@@ -777,8 +793,8 @@
     "bestFor": "Razer 生態系、電競房或偏好包覆坐感的人。",
     "recommendation": "電競椅代表款：品牌、造型、支撐都到位，但純辦公久坐可先看網椅。",
     "score": 82,
-    "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "voltage": "無需供電，座椅以機械方式手動調整",
+    "warranty": "台灣通路及原廠均列 Iskur V2 保固 3 年，正常磨損不在保固內。",
     "tags": [
       "Razer",
       "電競",
@@ -827,11 +843,9 @@
         }
       ]
     },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBE2L-A900HBXCK",
-      "value": 5,
-      "count": 1,
-      "checkedAt": "2026-12-26"
+    "installation": {
+      "status": "excluded",
+      "note": "售價不含安裝，需自行組裝。上樓搬運與代組裝費用另詢。"
     }
   },
   {
@@ -1149,39 +1163,35 @@
       "currency": "TWD",
       "amount": 7990,
       "converted": 7990,
-      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
-      "note": "PChome Kangaroo Pro 泡棉座單張 NT$7,990，預計 2027/01/11 至 2027/01/13 出貨，與內文列下單後 1 至 3 個工作天寄出不一致。保留先前參考價，請先確認交期。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2027-01-01 核對Backbone 官方商城同款商品及購買選項",
+      "note": "Backbone 官方商城 Kangaroo Pro 單件 NT$7,990。須選 Pro、泡棉座、文墨黑搭炭晶黑，排除 Basic 版起價與預購配件。約 3 至 5 個工作天出貨，配送至一樓，組裝另計。",
+      "basis": "retailer_current"
     },
-    "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900IGLW6/000001_1759990112.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ0A-A900IGLW6",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjExNTM0L3Byb2R1Y3RzLzI2NDUxMDM2LzE3ODkxMTA1NDJfZDg4YjA3ODIyZWNiNTM4OTI0NDYucG5nIl0sWyJwIiwidGh1bWIiLCI2MDB4NjAwIl1d.png?sha=858f156bd7fc5f79",
+    "buyUrl": "https://www.backbone.tw/products/kangaroo",
+    "buyLabel": "Backbone 官方商城",
     "specs": [
-      "人體工學",
-      "透氣網椅",
-      "升級款",
-      "辦公椅"
+      "袋鼠椅 Pro 泡棉座，文墨黑椅背配炭晶黑座墊",
+      "三段椅背傾仰鎖定，升降扶手",
+      "頭枕高度和角度可調，PP 耐磨椅輪"
     ],
     "description": "希望網布椅背透氣，又喜歡柔軟坐感，這款袋鼠椅採泡棉座墊與子母雙框設計。椅背可分三段鎖定，方便在辦公和休息間切換。",
     "descriptionSources": [
-      "https://www.backbone.tw/products/kangaroo",
-      "https://24h.pchome.com.tw/prod/DQBJ0A-A900IGLW6"
+      "https://www.backbone.tw/products/kangaroo"
     ],
     "pros": [
-      "價格不到萬元",
-      "網椅取向",
-      "品牌在工學椅市場有辨識度"
+      "泡棉座搭配透氣椅背",
+      "三段椅背傾仰鎖定"
     ],
     "cons": [
-      "售後需看供應商",
-      "實際坐感建議試坐"
+      "扶手僅能升降",
+      "須自行組裝或另付組裝費，坐感建議先試坐"
     ],
     "bestFor": "想找萬元內網椅、但不只看 iRocks 的人。",
     "recommendation": "中價位備選：適合和 T03 NEO、T08 Plus 放在同一組比較。",
     "score": 80,
-    "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "voltage": "手動調整，不需插電。",
+    "warranty": "台灣官網列主體保固 3 年，扶手墊、氣壓棒和椅輪 2 年，人工組裝與上樓搬運費另計。",
     "tags": [
       "網椅",
       "萬元內",
@@ -1369,9 +1379,11 @@
       "入門價位"
     ],
     "description": "白天當電腦椅、午休想直接往後躺，這款坐躺兩用椅的椅背可後仰至 150 度，靠牆擺放時記得預留向後伸展的空間。",
-    "descriptionSources": ["https://www.momoshop.com.tw/product/8998552"],
+    "descriptionSources": [
+      "https://www.momoshop.com.tw/product/8998552"
+    ],
     "pros": [
-      "價格低",
+      "椅背可後仰至 150 度",
       "坐躺兩用",
       "遊戲用途友善"
     ],
@@ -1380,7 +1392,7 @@
       "長期耐用性需觀察"
     ],
     "bestFor": "偶爾遊戲、預算三四千的入門需求。",
-    "recommendation": "入門電競推薦：比無名椅可靠一些，但長時間工作仍建議升級網椅。",
+    "recommendation": "午休想後躺，先量靠牆空間，另核對椅身尺寸、承重、交期及台灣保固。",
     "score": 74,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -1453,11 +1465,11 @@
     "name": "TITAN PRO V2 電競椅",
     "price": {
       "currency": "TWD",
-      "amount": 13990,
-      "converted": 13990,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
+      "amount": 15990,
+      "converted": 15990,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-23 PChome 同TITAN PRO V2公開價NT$13,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome TITAN PRO V2 品號公開報價 NT$15,990。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ6ZA900JIKKR/000001_1782824760.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ6Z-A900JIKKR",
@@ -1469,7 +1481,10 @@
       "大型椅身"
     ],
     "description": "肩背寬厚的玩家可試坐這款大型高背電競椅。內建 LiftBack 腰靠能依坐姿調整支撐角度與壓力，另有磁吸式記憶泡棉頸枕。",
-    "descriptionSources": ["https://cougargaming.com/tw/products/chairs/titan-pro-v2/", "https://24h.pchome.com.tw/prod/DQBJ6Z-A900JIKKR"],
+    "descriptionSources": [
+      "https://cougargaming.com/tw/products/chairs/titan-pro-v2/",
+      "https://24h.pchome.com.tw/prod/DQBJ6Z-A900JIKKR"
+    ],
     "pros": [
       "電競品牌成熟",
       "椅身大",
@@ -1559,11 +1574,11 @@
     "name": "高彈力人體工學網椅",
     "price": {
       "currency": "TWD",
-      "amount": 5890,
-      "converted": 5890,
-      "confidence": "PChome 2026-11-12 exact-model 公開價；有正值 Price.Low 時優先於 Price.P",
+      "amount": 6800,
+      "converted": 6800,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-11-12 PChome 原 SKU 公開價 NT$5890，API Qty 20；個人券、點數、信用卡回饋及配送安裝費另計。"
+      "note": "PChome CORSA 品號公開報價 NT$6,800。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBJ0AA900JSBYX/000001_1780972580.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ0A-A900JSBYX",
@@ -1575,7 +1590,9 @@
       "網椅"
     ],
     "description": "一邊看教學影片、一邊照著打字，可分別用 2D 頭枕與 3D 扶手調整支撐位置。高彈力網布椅背能順著背部動作伸展。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ0A-A900JSBYX"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBJ0A-A900JSBYX"
+    ],
     "pros": [
       "規格完整",
       "價格低於進口人體工學椅"
@@ -3109,27 +3126,30 @@
       "amount": 11990,
       "converted": 11990,
       "basis": "retailer_current",
-      "confidence": "PChome DQBJ6Z-A900K1MUE 原頁主標黑綠、主價 NT$11,990、API Qty 1；PC PARTY 獨立標示黑綠完整料號。",
-      "note": "台灣黑綠新品，廠商出貨。單一通路庫存與配送日期按下單頁再次確認。沒有扣除贈品、個人折扣或信用卡回饋。"
+      "confidence": "2027-01-01 核對PC PARTY主商品、單件報價與訂購條件",
+      "note": "選「綠色(自行安裝)」黑綠 RZ38-05310700-R3CA，單椅 NT$11,990。宅配週末和國定假日不配送，下單前確認到貨日。"
     },
     "installation": {
       "status": "excluded",
-      "note": "同型台灣通路說明需自行組裝，PChome 本商品區為廠商配送。下單前確認樓梯運送與組裝服務是否另購。"
+      "note": "售價不含組裝，台中與高雄部分區域可加購組裝後配送，依區域另加 NT$600 或 NT$800。"
     },
-    "image": "https://img.pchome.com.tw/cs/items/DQBJ6ZA900K1MUE/000001_1793240583.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ6Z-A900K1MUE",
-    "buyLabel": "PChome 24h購物",
+    "image": "https://assets2.razerzone.com/images/pnx.assets/85adb4156fe1e644ec95dc01cae918f6/iskur-v2-x-newgen-features-at-a-glance.webp",
+    "buyUrl": "https://www.pcparty.com.tw/products/razer-iskur-v2-x-newgen-gaming-chair",
+    "buyLabel": "PC PARTY",
     "specs": [
       "類型：完整電競椅，黑綠 RZ38-05310700-R3CA，Iskur V2 X NewGen",
       "椅面：第二代 EPU 皮革，CoolTouch 表面，高密度冷固化泡棉坐墊",
       "腰靠：固定內置支撐，2D 扶手，坐背最多後仰 152°，沒有獨立頭枕",
       "承重：最多 136 kg。台灣原廠 FAQ 建議身高 160–200 cm，海外支援表列 160–190 cm，接近上限建議先試坐",
-      "尺寸：台灣 PChome 主商品規格圖底座寬／深各約 70 cm、整椅高 126–136 cm，坐高 41–51 cm，椅背寬 54 × 高 85 cm；PC PARTY 同料號文字整體高度另列 130–140 cm，低桌面宜量實物確認",
+      "尺寸：PC PARTY 列整椅寬約 70 cm、長約 70 cm、高約 130 至 140 cm，椅背寬 54 × 高 85 cm。與先前通路總高 126 至 136 cm 有落差，購前宜量實物",
       "重量：PC PARTY 同料號規格列成品約 27.6 kg",
-      "保固：台灣購買頁列 3 年機構零件保固，不含正常磨損"
+      "保固：台灣原廠機械結構和活動零件保固 3 年，不含正常磨損"
     ],
     "description": "喜歡固定式腰部支撐、不常調整腰枕，可選黑綠色 X NewGen 電競椅。配有 2D 扶手與 CoolTouch 表層，未附獨立頭枕。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBJ6Z-A900K1MUE"],
+    "descriptionSources": [
+      "https://www.razer.com/tw-zh/gaming-chairs/razer-iskur-v2-x-newgen",
+      "https://www.pcparty.com.tw/products/razer-iskur-v2-x-newgen-gaming-chair"
+    ],
     "pros": [
       "固定腰部支撐與 152° 椅背角度",
       "黑綠版同型台灣供貨及三年機構保固可查",
@@ -3190,7 +3210,7 @@
     },
     "score": 84,
     "voltage": "無需供電，座椅以機械方式手動調整",
-    "warranty": "PChome 同型台灣商品頁列 3 年機構零件保固（不含正常磨損）。保留發票並經原購買通路核對送修流程。",
+    "warranty": "台灣原廠機械結構與活動零件保固 3 年，不含正常磨損。保留發票並經原購買通路核對送修。",
     "tags": [
       "電競椅",
       "內置腰靠",
@@ -3215,8 +3235,8 @@
       "amount": 16461,
       "converted": 16461,
       "basis": "retailer_current",
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-18 PChome 同Soma Chroma公開價NT$16,461，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。已計入同頁單件下單折扣。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Soma Chroma 品號公開折扣價 NT$16,461。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -3236,7 +3256,9 @@
       "保固：台灣通路標示機構三年，電子零件兩年，除外項目依保固條款"
     ],
     "description": "想讓直播背景也有彩色燈效，這款黑色布面電競椅可從電腦或手機控制 Chroma RGB。雙密度泡棉座墊搭配可後仰的椅背。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCBT0K-A900KA99K"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DCBT0K-A900KA99K"
+    ],
     "pros": [
       "固定弧形腰靠與最大 155° 後仰",
       "台灣官網明示 150 kg 最大承重與座面尺寸",

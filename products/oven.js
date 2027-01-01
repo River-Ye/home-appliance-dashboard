@@ -19,9 +19,9 @@
       "currency": "TWD",
       "amount": 13290,
       "converted": 13290,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-12 PChome 同NN-BS607公開價NT$13,290，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome NN-BS607 品號公開折扣價 NT$13,290。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900G62BM/000001_1756899692.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900IXECX",
@@ -127,11 +127,11 @@
     "name": "26L 8 合 1 變頻氣炸蒸烤微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 17955,
-      "converted": 17955,
+      "amount": 18900,
+      "converted": 18900,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Yahoo購物中心同MWP269TMT公開價NT$17,955，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T02:59:59+08:00。"
+      "note": "Yahoo 購物中心 MWP269TMT 單件 NT$18,900。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900J1WEX/000001_1753093870.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-Coloris%E7%B3%BB%E5%88%97-26%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E9%9B%B2%E9%9C%A7%E7%99%BD-MWP2-11705976.html",
@@ -145,7 +145,10 @@
       "變頻"
     ],
     "description": "想在寬度有限的流理台兼顧便當復熱和氣炸點心，這台雲霧白八合一機身寬 45 公分，26 公升爐腔還能蒸菜和烘烤。",
-    "descriptionSources": ["https://www.keshop.com.tw/products/whirlpool-mwp269tmt", "https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-Coloris%E7%B3%BB%E5%88%97-26%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E9%9B%B2%E9%9C%A7%E7%99%BD-MWP2-11705976.html"],
+    "descriptionSources": [
+      "https://www.keshop.com.tw/products/whirlpool-mwp269tmt",
+      "https://tw.buy.yahoo.com/gdsale/Whirlpool%E6%83%A0%E8%80%8C%E6%B5%A6-Coloris%E7%B3%BB%E5%88%97-26%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E9%9B%B2%E9%9C%A7%E7%99%BD-MWP2-11705976.html"
+    ],
     "pros": [
       "氣炸整合",
       "容量與價格均衡"
@@ -155,7 +158,7 @@
       "氣炸大量食材不如專用機"
     ],
     "bestFor": "想省掉微波爐、烤箱、氣炸鍋三台設備。",
-    "recommendation": "若你最在意多合一功能，Whirlpool 比純蒸烘烤機更貼近需求。",
+    "recommendation": "常用微波復熱，也想蒸菜和氣炸，可先比較 26 公升爐腔與常用餐盤的大小。機身雖然只有 45 公分寬，深度仍有 49.8 公分，放進家電櫃前要另留散熱和開門空間。",
     "score": 90,
     "voltage": "110V 台灣公司貨",
     "warranty": "台灣保固",
@@ -436,8 +439,8 @@
     "price": {
       "currency": "USD",
       "amount": 499.95,
-      "converted": 16554,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 16583,
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-13 Breville Joule Oven Air Fryer Pro 同規格原購買頁公開價 USD 499.95，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
@@ -538,11 +541,11 @@
     "name": "微波大師 27L 氣炸烤箱微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 8990,
-      "converted": 8990,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 8630,
+      "converted": 8630,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome OM27-M54 單件 NT$8,990。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome OM27-M54 品號公開折扣價 NT$8,630。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ02A900I9LQ2/000001_1782379010.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ02-A900I9LQ2",
@@ -556,7 +559,9 @@
       "質感黑"
     ],
     "description": "喜歡自己做優格和烘水果乾的人，平日也能拿這台 27 公升黑色微波爐來加熱便當。除了烘烤及氣炸，還提供舒肥模式。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBJ02-A900I9LQ2"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMBJ02-A900I9LQ2"
+    ],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -852,11 +857,11 @@
     "name": "Coloris 系列 32L 8 合 1 變頻氣炸蒸烤微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 21111,
-      "converted": 21111,
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
+      "amount": 22222,
+      "converted": 22222,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-15 Yahoo購物中心同MWP329TST公開價NT$21,111，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T02:59:59+08:00。"
+      "note": "Yahoo 購物中心 MWP329TST 單件 NT$22,222。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ03A900IYX0L/000001_1750758530.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Whirlpool-%E6%83%A0%E8%80%8C%E6%B5%A6Coloris%E7%B3%BB%E5%88%97-32%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E5%A4%A7%E5%9C%B0%E6%A3%95-MWP3-12006007.html",
@@ -870,7 +875,10 @@
       "氣炸蒸烤微波"
     ],
     "description": "全家晚餐常要輪流蒸魚、氣炸雞翅和微波熱飯，這台大地棕八合一機型提供 32 公升空間。機身深 53.3 公分，擺放前可先量檯面。",
-    "descriptionSources": ["https://www.keshop.com.tw/products/whirlpool-mwp329tst", "https://tw.buy.yahoo.com/gdsale/Whirlpool-%E6%83%A0%E8%80%8C%E6%B5%A6Coloris%E7%B3%BB%E5%88%97-32%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E5%A4%A7%E5%9C%B0%E6%A3%95-MWP3-12006007.html"],
+    "descriptionSources": [
+      "https://www.keshop.com.tw/products/whirlpool-mwp329tst",
+      "https://tw.buy.yahoo.com/gdsale/Whirlpool-%E6%83%A0%E8%80%8C%E6%B5%A6Coloris%E7%B3%BB%E5%88%97-32%E5%85%AC%E5%8D%878%E5%90%88%E4%B8%80%E5%85%A8%E8%83%BD%E8%AE%8A%E9%A0%BB%E6%B0%A3%E7%82%B8%E8%92%B8%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E5%A4%A7%E5%9C%B0%E6%A3%95-MWP3-12006007.html"
+    ],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -1064,11 +1072,11 @@
     "name": "25 公升獨立式蒸烤爐",
     "price": {
       "currency": "TWD",
-      "amount": 10800,
-      "converted": 10800,
+      "amount": 9699,
+      "converted": 9699,
       "basis": "retailer_current",
-      "confidence": "2026-12-16 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-16 PChome 同WSO2500B公開價NT$10,800，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome WSO2500B 品號公開報價 NT$9,699。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ6QA900EO5DH/000001_1704094465.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO5DH",
@@ -1082,7 +1090,9 @@
       "低溫發酵"
     ],
     "description": "冬天做餐包可以先用低溫發酵功能，麵糰膨起後再切換烘烤。這款 25 公升獨立式蒸烤爐也能舒肥，適合在家準備肉類主菜。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO5DH"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DMBJ6Q-A900EO5DH"
+    ],
     "pros": [
       "一機多用節省檯面",
       "高階款蒸烤與微波整合度高"
@@ -1474,10 +1484,10 @@
     "name": "32 公升獨立式萬用蒸烤爐",
     "price": {
       "currency": "TWD",
-      "amount": 15484,
-      "converted": 15484,
-      "confidence": "2026-12-30 核對 PChome 主商品、單件折扣及供貨",
-      "note": "2026-12-30 PChome WSO322EB 單件 98 折 NT$15,484，網路價 NT$15,800。商品頁列直降活動至 2026/12/31 23:59:59，未另扣優惠券、P 幣或刷卡回饋。",
+      "amount": 12800,
+      "converted": 12800,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome WSO322EB 品號公開報價 NT$12,800。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://img.pchome.com.tw/cs/items/DMBJ6QA900EO9M8/000001_1716271473.jpg",
@@ -1787,11 +1797,11 @@
     "name": "過熱水蒸氣烘烤微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 21763,
-      "converted": 21763,
+      "amount": 22908,
+      "converted": 22908,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 Yahoo購物中心同MROS800AT公開價NT$21,763，未另扣個人券、點數與信用卡回饋。公開活動至2027-01-01T02:59:59+08:00。"
+      "note": "Yahoo 購物中心 MROS800AT 單件 NT$22,908。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBJ031900I80DM/000001_1778655849.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/HITACHI-%E6%97%A5%E7%AB%8B-%E9%81%8E%E7%86%B1%E6%B0%B4%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E7%88%B5%E8%89%B2%E9%BB%91-MROS800AT-11995105.html",
@@ -1805,7 +1815,10 @@
       "多功能"
     ],
     "description": "加熱分量不同的飯菜時，重量和溫度感測器能協助判斷加熱條件。爵色黑機款採 31 公升平面爐腔，也能用過熱水蒸氣烘烤。",
-    "descriptionSources": ["https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=C01&prod=MRO-S800AT", "https://tw.buy.yahoo.com/gdsale/HITACHI-%E6%97%A5%E7%AB%8B-%E9%81%8E%E7%86%B1%E6%B0%B4%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E7%88%B5%E8%89%B2%E9%BB%91-MROS800AT-11995105.html"],
+    "descriptionSources": [
+      "https://www.hitachi-homeappliances.com.tw/products/products_compare.php?gid=C01&prod=MRO-S800AT",
+      "https://tw.buy.yahoo.com/gdsale/HITACHI-%E6%97%A5%E7%AB%8B-%E9%81%8E%E7%86%B1%E6%B0%B4%E8%92%B8%E6%B0%A3%E7%83%98%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-%E7%88%B5%E8%89%B2%E9%BB%91-MROS800AT-11995105.html"
+    ],
     "pros": [
       "功能比入門水波爐完整",
       "適合常做烤蒸料理"
@@ -1995,11 +2008,11 @@
     "name": "蒸烘烤變頻微波爐",
     "price": {
       "currency": "TWD",
-      "amount": 41724,
-      "converted": 41724,
-      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
+      "amount": 42163,
+      "converted": 42163,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-30 PChome VE8966 單件 NT$41,724。單件享 95 折，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome VE8966 品號公開折扣價 NT$42,163。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBM0GA900H5125/000001_1783054719.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBJ7E-A900GKOOI",
@@ -2026,7 +2039,7 @@
       "售後需確認通路"
     ],
     "bestFor": "家電櫃空間有限，希望一台整合微波、蒸、烤、氣炸的人。",
-    "recommendation": "補充推薦：蒸烘烤變頻微波爐 的優勢在多合一且外型較整合，但仍建議把安裝尺寸要精準納入取捨。",
+    "recommendation": "想把蒸、烤和微波集中在一格廚櫃時，先向廠商確認爐腔容量能否放入常用烤盤。機身深 49.5 公分，櫃體開孔和散熱間距另依安裝圖核對。",
     "score": 82,
     "voltage": "110V 台灣通路",
     "warranty": "依台灣通路/品牌保固",
@@ -2414,8 +2427,8 @@
     "price": {
       "currency": "USD",
       "amount": 449.99,
-      "converted": 14900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 14926,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 449.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -2835,11 +2848,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 33210,
-      "converted": 33210,
+      "amount": 36900,
+      "converted": 36900,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營 NN-BS10EK 單件 NT$33,210，未另扣點數、個人券或信用卡回饋。公開活動至 2027-01-01 02:59（台灣時間）。"
+      "note": "Yahoo 購物中心 NN-BS10EK 單件 NT$36,900。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -2862,7 +2875,11 @@
       "售後：Yahoo 自營頁列保固 1 年；保留購買憑證與隨機保證書，Panasonic台灣客服0800-098-800可洽維修與部品"
     ],
     "description": "想用低溫蒸氣做布丁，偶爾又想氣炸雞翅，這款台灣五合一機型兩種都能做。30 公升爐腔另有 64 眼紅外線感測，方便微波復熱。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/kitchen/microwave/nn-bs10ek.html", "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-30L-%E8%92%B8%E7%83%98%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-NN-BS10EK-12352243.html", "https://www.elifemall.com.tw/product/2166309"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/kitchen/microwave/nn-bs10ek.html",
+      "https://tw.buy.yahoo.com/gdsale/Panasonic%E5%9C%8B%E9%9A%9B%E7%89%8C-30L-%E8%92%B8%E7%83%98%E7%83%A4%E5%BE%AE%E6%B3%A2%E7%88%90-NN-BS10EK-12352243.html",
+      "https://www.elifemall.com.tw/product/2166309"
+    ],
     "pros": [
       "蒸烘烤氣炸微波五合一，兼顧回溫與多種料理",
       "64眼紅外線感測、全彩觸控與308道自動料理，較方便多步驟料理",

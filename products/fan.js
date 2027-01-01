@@ -842,11 +842,11 @@
     "name": "16 吋 DC 變頻高級型溫感遙控電風扇",
     "price": {
       "currency": "TWD",
-      "amount": 3231,
-      "converted": 3231,
-      "confidence": "2026-12-02 核對原商品主區公開價與供貨條件",
+      "amount": 3590,
+      "converted": 3590,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-02 PChome 同F-L16GMD公開價NT$3,231，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+      "note": "PChome F-L16GMD 品號公開報價 NT$3,590。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAB30A900EOQ5X/000001_1693793932.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAB30-A900EOQ5X",
@@ -858,7 +858,9 @@
       "遙控"
     ],
     "description": "客廳開冷氣後慢慢降溫，這台 16 吋七葉立扇能用 ECO 溫度感知調整風量。想自己控制，也能拿遙控器切換自然風或定時關機。",
-    "descriptionSources": ["https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-l16gmd.html"],
+    "descriptionSources": [
+      "https://www.panasonic.com/tw/consumer/air-conditioner/electric-fan/f-l16gmd.html"
+    ],
     "pros": [
       "DC 機種普遍省電",
       "台灣夏季替代冷氣循環很實用"
@@ -1652,11 +1654,11 @@
     "name": "DC 遙控大廈扇",
     "price": {
       "currency": "TWD",
-      "amount": 2999,
-      "converted": 2999,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "amount": 3199,
+      "converted": 3199,
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 Costco好市多同FT89R公開單品價NT$2,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "好市多品號 150625 單台含運 NT$3,199，須有好市多會員資格。未扣聯名卡或黑鑽會員回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/ha1/h9a/361109992439838.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-DC-Remote-Control-Tower-Fan-FT89R/p/150625",
@@ -1668,7 +1670,9 @@
       "Costco 評價 4.6 / 93 則"
     ],
     "description": "沙發和櫃子之間只有一小段空位，直立窄身的大廈扇比較好安排。這台塔扇採用 DC 馬達，坐著看電視就能用遙控器操作。",
-    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-DC-Remote-Control-Tower-Fan-FT89R/p/150625"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-DC-Remote-Control-Tower-Fan-FT89R/p/150625"
+    ],
     "pros": [
       "塔扇形式省空間",
       "Costco 93 則評論、4.6 分"
@@ -1854,11 +1858,11 @@
     "name": "14 吋 DC 直流遙控立扇",
     "price": {
       "currency": "TWD",
-      "amount": 2099,
-      "converted": 2099,
-      "confidence": "2026-12-12 核對原商品主區公開價與供貨條件",
+      "amount": 2259,
+      "converted": 2259,
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
       "basis": "retailer_current",
-      "note": "2026-12-12 Costco好市多同FS35150R公開單品價NT$2,099（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "好市多品號 149335 單台含運 NT$2,259，須有好市多會員資格。未扣聯名卡或黑鑽會員回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h33/h32/333377590099998.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-14-inch-DC-Inverter-Stand-Fan-FS35150R/p/149335",
@@ -1871,7 +1875,9 @@
       "Costco 評價 4.6 / 43 則"
     ],
     "description": "臥室想找有遙控器的傳統立扇，這款是 14 吋 DC 直流馬達，額定功率 32 瓦。機身約 5.3 公斤，偶爾搬到客廳也能共用。",
-    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-14-inch-DC-Inverter-Stand-Fan-FS35150R/p/149335"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-14-inch-DC-Inverter-Stand-Fan-FS35150R/p/149335"
+    ],
     "pros": [
       "好市多正常新品頁",
       "價格與評價具參考性"

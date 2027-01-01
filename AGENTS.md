@@ -78,7 +78,7 @@
 
 ## GEO / AI 搜尋規則
 
-- 網站由現有 37 類資料產生 37 個 `/categories/<id>/` 靜態分類指南頁；不建立 1383 個重複商品事實的薄內容頁。
+- 網站由現有 37 類資料產生 37 個 `/categories/<id>/` 靜態分類指南頁；不建立 1388 個重複商品事實的薄內容頁。
 - 每個分類指南的初始 HTML 必須含該類全部商品的品牌、完整型號、名稱、參考價、價格基準、上市／發售日期與摘要；前 5 名繼續顯示完整評估卡。
 - `tools/category-guides.js` 只維護分類層級的繁中導讀、3 項選購條件與 3 組 FAQ；商品名稱、價格、排名、規格、史低與負評仍從既有商品資料產生，避免第二套事實來源。
 - 站名、首頁 title、description、H1 與 AI 揭露集中在 `tools/geo-config.js`；首頁 metadata、JSON-LD、分類頁與 `llms.txt` 必須共用此契約。首頁與分類頁首屏皆需可見 AI 協作、資料日期、查核方法與 GitHub 原始碼。
@@ -94,28 +94,28 @@
 
 ## 目前資料規模
 
-- 共 37 類、1383 筆商品。
+- 共 37 類、1388 筆商品。
 - 所有分類每類至少 20 筆；新增分類或補資料時不可讓任何分類低於 20 筆。
 - 原初固定款數與配額可因使用者明確要求補入合格新版而擴充；保留合格現售舊款，並同步 `tools/dashboard-contract.js`、config、證據與文件。精確總數及各類分型／預算配額仍須通過 contract 驗證，不改為寬鬆最低數，也不放寬電力、版本、史低或跨站人工負評門檻。
 - 特殊分類目前數量：
   - `電視`：49 筆，其中 5 筆為 exact 70 吋，需涵蓋主流顯示技術與可信台灣新品通路。
   - `Soundbar`：39 筆，需涵蓋不同聲道、擴充方式與空間需求。
   - `吸塵器`：41 筆，乾式吸塵、洗地與輕量用途需明確區分；新世代不得只看型號或年份，需核對實際規格取捨。
-  - `掃拖機器人`：58 筆，需涵蓋知名品牌旗艦與次旗艦。
+  - `掃拖機器人`：59 筆，需涵蓋知名品牌旗艦與次旗艦。
   - `無線路由器`：67 筆，只收 Wi-Fi 6 以上，Mesh/多 AP/商用管理支援要寫清楚。
   - `網路交換器`：20 筆，固定 8 個主要 RJ45 埠，1G／2.5G／10G 各至少 4 款；只收台灣公司貨、金屬外殼與非 PoE 型號。
-  - `電腦螢幕`：81 筆，需涵蓋主流品牌、不同用途帶與 34/40/45/49/57 吋寬螢幕。
+  - `電腦螢幕`：82 筆，需涵蓋主流品牌、不同用途帶與 34/40/45/49/57 吋寬螢幕。
   - `螢幕燈`：20 筆，只收桌機螢幕掛燈，台灣通路優先、可信海外通路補充；需核對夾具厚度、曲面限制、配光、供電、燈體尺寸與淨重。
   - `電腦椅`：32 筆，需區分人體工學辦公與電競用途，確認尺寸、承重與台灣保固。
   - `懸臂支架`：27 筆，含 COFO Eda 上下雙臂；需標示支援尺寸、承重重量與是否適合 49/57 吋大寬螢幕。Eda 為預購／交期待確認參考，不作現貨或 Top Pick。
   - `滑鼠`：47 筆、`鍵盤`：39 筆、`滑鼠墊`：34 筆，選購定位依序為 6／17／24、6／14／19、6／12／16，辦公與電競並重，型態與版本規則見下方特別分類規則。
   - `床包`：30 筆、`棉被`：32 筆、`枕頭`：33 筆，床包選購定位 6／12／12，棉被6／12／14、枕頭6／12／15，材質、填充、尺寸與版本規則見下方特別分類規則。
   - `電子鎖`：57 筆，需涵蓋知名品牌且注意安裝條件。
-  - `鍋具`：29 筆、`刀具`：23 筆、`櫥下飲水機`：48 筆、`洗碗機`：40 筆，需排除配件、耗材、桌上/直立誤判、福利品與展示機。
-  - `冰箱`：57 筆、`洗衣機`：29 筆、`烘衣機`：29 筆、`洗烘衣機(多功能型)`：41 筆，需排除配件、耗材、福利品、展示機、箱損品、組合包誤判與單功能錯類，且每筆需標示機身尺寸。
+  - `鍋具`：29 筆、`刀具`：23 筆、`櫥下飲水機`：48 筆、`洗碗機`：41 筆，需排除配件、耗材、桌上/直立誤判、福利品與展示機。
+  - `冰箱`：58 筆、`洗衣機`：29 筆、`烘衣機`：29 筆、`洗烘衣機(多功能型)`：41 筆，需排除配件、耗材、福利品、展示機、箱損品、組合包誤判與單功能錯類，且每筆需標示機身尺寸。
   - `電子衣櫥（衣物護理機）`：20 筆，只收以吊掛衣物為核心、具除味／除皺／抑菌／柔護乾燥功能的封閉式櫃體設備；排除烘衣機、洗脫烘、除濕機、手持掛燙機、布罩烘衣櫃、配件與停產機種。
   - `除濕機`：56 筆，須分清通路標稱容量與原廠額定除濕量。
-  - `空氣清淨機`：45 筆，含 Panasonic F-P50LH、Coway AP-0425C、LG AS201SHU0、AS251CBZ0、Acerpure AP535-30W、AP755-30W、SHARP FU-S42T-L、Panasonic F-P90MH、LG WallFit AS601LSG0、AS101LSG0、SHARP FP-S70T-W、Dyson BP10、MP01、LG AeroMini AS301GW10、POIEMA 新氣几系列、Philips AC0921/84、AC2220/80、AC3681/81、Panasonic F-P75MH 與 Xiaomi AC-M25-SC；後續若替換資料，除非無可信新品通路，需保留 POIEMA 候選。
+  - `空氣清淨機`：46 筆，含 Panasonic F-P50LH、Coway AP-0425C、LG AS201SHU0、AS251CBZ0、Acerpure AP535-30W、AP755-30W、SHARP FU-S42T-L、Panasonic F-P90MH、LG WallFit AS601LSG0、AS101LSG0、SHARP FP-S70T-W、Dyson BP10、MP01、LG AeroMini AS301GW10、POIEMA 新氣几系列、Philips AC0921/84、AC2220/80、AC3681/81、Panasonic F-P75MH 與 Xiaomi AC-M25-SC；後續若替換資料，除非無可信新品通路，需保留 POIEMA 候選。
   - `電風扇`：23 筆，已補入 Philips 風扇/循環扇/塔扇/無葉片款；後續若替換資料，除非無可信新品通路，需保留 Philips 候選。
   - `循環扇`：25 筆，含 Xiaomi BPLDS10DM 桌上型與 BPLDS11DM 座地式，另含已確認台灣官方現貨、上市年份及完整型號的 IRIS PCF-CDP18TEC、IRIS KSF-SDC151TEC 與 SHARP PK-18S03T。
   - `咖啡機`：26 筆，只收台灣現售義式機：全自動 13 筆、半自動 13 筆；入門／均衡／旗艦依序為全自動 4／5／4、半自動 4／4／5，半自動含內建磨豆 6 筆與需外接磨豆 7 筆。
@@ -320,7 +320,7 @@
 
 ### 電腦螢幕
 
-- 至少 30 筆以上，現有 81 筆。
+- 至少 30 筆以上，現有 82 筆。
 - 需涵蓋 ASUS、Acer、BenQ、LG、Dell、Samsung、MSI、GIGABYTE、ViewSonic、AOC、Philips、EIZO、Xiaomi 等主流品牌。
 - 要混合入門 FHD、2K 高刷新、4K/USB-C、生產力、OLED、Mini LED、專業色彩等用途。
 - 必須涵蓋寬螢幕/超寬螢幕，例如 34 吋 21:9、45 吋 OLED、49 吋 32:9、57 吋 Dual UHD 等；描述要提醒桌深、顯卡與支架承重。
@@ -434,10 +434,10 @@
 ## 價格與匯率
 
 <!-- catalog-maintenance-summary:start -->
-- 2026-12-31 08:11（台灣時間）完成 1383 筆商品、37 類價格與來源全量查核；571 筆 PChome SKU API 已完成（361 筆 exact model、138 筆人工 SKU 綁定可寫入，2 筆型號未自動確認），更新 19 筆公開價格（11 筆下修、8 筆上修），27 筆缺貨／預購保留狀態提醒。
-- 本次增量新增 bidet-toto-tcf23461gtw、monitor-asus-rog-swift-pg27ucwm、mousepad-zowie-g-sr-4；本次增量沒有移除停產產品。逐類人工新品覆核已完成，所有分類至少 20 筆；停產只採品牌官方明確證據，缺貨、反爬或單次連線錯誤不作為刪除依據。
-- 圖片查核覆蓋 1383 筆；1172 筆來源可由 exact model 或人工 SKU 綁定確認，211 筆來源例外與 0 筆圖片例外保留原資料。史低為 1031 筆 `found`、352 筆 `not_found`，本輪首次查得 8 筆、下修 1 筆、其他更新 11 筆；498 筆來源可重現，其餘保留原逐筆證據且未臆測失效。
-- ExchangeRate-API 最新批次為 2026-12-31 00:02 UTC，USD/TWD 33.111979；40 筆外幣商品已重算。完整摘要與例外保存在 `catalog_maintenance_latest.json`。
+- 2027-01-01 09:41（台灣時間）完成 1388 筆商品、37 類價格與來源全量查核；544 筆 PChome SKU API 已完成（350 筆 exact model、137 筆人工 SKU 綁定可寫入，3 筆型號未自動確認），更新 242 筆公開價格（137 筆下修、105 筆上修），13 筆缺貨／預購保留狀態提醒。
+- 本次增量新增 dishwasher-only-okd08-m22、monitor-benq-pv2750u、purifier-hitachi-udp-g25、refrigerator-panasonic-nr-e509xt-w1、robot-electrolux-efr82224；本次增量沒有移除停產產品。逐類人工新品覆核已完成，所有分類至少 20 筆；停產只採品牌官方明確證據，缺貨、反爬或單次連線錯誤不作為刪除依據。
+- 圖片查核覆蓋 1388 筆；1191 筆來源可由 exact model 或人工 SKU 綁定確認，197 筆來源例外與 0 筆圖片例外保留原資料。史低為 1045 筆 `found`、343 筆 `not_found`，本輪首次查得 10 筆、其他更新 14 筆；489 筆來源可重現，其餘保留原逐筆證據且未臆測失效。
+- ExchangeRate-API 最新批次為 2027-01-01 00:02 UTC，USD/TWD 33.169023；40 筆外幣商品已重算。完整摘要與例外保存在 `catalog_maintenance_latest.json`。
 <!-- catalog-maintenance-summary:end -->
 
 ## 驗證清單
@@ -448,7 +448,7 @@
 - `npm run check:logic`：純邏輯回歸，涵蓋排序、品牌依分類限制、史低／負評文案、問題摘要搜尋、來源 URL 安全、HTML escape 與 product-loader URL/錯誤。
 - `npm run check:data`：商品總數、分類數、必要欄位、日期格式、負評逐型號人工覆核、逐位反映者與研究檔對齊、重複 URL 與重複型號檢查通過。
 - `npm run check:docs`：README、AGENTS、index/config 的商品數、分類數、日期與 cache version 不漂移。
-- `npm run check:geo`：37 個分類頁、1383 款靜態型號索引、metadata、結構化資料、首頁分類入口、sitemap、llms、六份公開證據檔、Pages artifact、38 個 canonical URL 的 IndexNow contract 與產生結果均無漂移。
+- `npm run check:geo`：37 個分類頁、1388 款靜態型號索引、metadata、結構化資料、首頁分類入口、sitemap、llms、六份公開證據檔、Pages artifact、38 個 canonical URL 的 IndexNow contract 與產生結果均無漂移。
 - `npm run check:ui`：桌機與手機版主要互動流程通過。
 - `npm run check:quality`：Lighthouse 的 Performance、LCP、CLS、Accessibility 與 SEO 採瀏覽器行動 throttling，TBT 採 Lantern 標準化模擬；首頁 Performance ≥ 90、LCP ≤ 2.5s、CLS ≤ 0.1、TBT ≤ 200ms、Accessibility = 100、SEO ≥ 95；代表分類頁 Performance、Accessibility、SEO 均 ≥ 95。
 - 商品總數仍符合 README 與分類 tab 顯示。

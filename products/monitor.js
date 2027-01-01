@@ -108,9 +108,9 @@
       "currency": "TWD",
       "amount": 3888,
       "converted": 3888,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "2026-12-25 Yahoo 購物中心自營 NT$3,888。Acer 27 吋 QHD 144Hz 同型號，公開活動價。未另扣個人券、點數或信用卡回饋。"
+      "note": "Yahoo 購物中心自營 VG270U P6 27 吋 QHD 144Hz，單件折 NT$111，折後 NT$3,888，活動至 2027/01/10 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTCA900K0ABK/000001_1781756574.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Acer-%E5%AE%8F%E7%A2%81-Nitro-VG270U-P6-27%E5%90%8B144Hz-IPS-2K%E9%9B%BB%E7%AB%B6%E8%9E%A2%E5%B9%95-12261413.html",
@@ -124,7 +124,9 @@
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "想讓家裡的 27 吋螢幕兼顧線上課程與遊戲，這台 IPS 有 144Hz 更新率，接相容顯示卡可用 FreeSync 減少畫面撕裂。",
-    "descriptionSources": ["https://store.acer.com/zh-tw/vg270u-p6"],
+    "descriptionSources": [
+      "https://store.acer.com/zh-tw/vg270u-p6"
+    ],
     "pros": [
       "2K 價格很低",
       "IPS 視角好",
@@ -214,11 +216,11 @@
     "name": "27 型 2K 200Hz IPS Odyssey G5",
     "price": {
       "currency": "TWD",
-      "amount": 4990,
-      "converted": 4990,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 4740,
+      "converted": 4740,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome 同S27FG532EC Odyssey G5公開價NT$4,990，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome S27FG532EC Odyssey G5 品號公開折扣價 NT$4,740。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABONA900JZ7RG/000001_1777952241.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900JB1QF",
@@ -232,18 +234,20 @@
       "重量：不含底座 3.5 kg，含底座 3.9 kg"
     ],
     "description": "打射擊遊戲時想看清楚遠處的目標，也要跟得上快速轉身，這台 27 吋 Odyssey G5 用 QHD 解析度搭配 200Hz 更新率。",
-    "descriptionSources": ["https://www.samsung.com/tw/monitors/gaming/odyssey-g5-g53f-27-inch-200hz-qhd-ls27fg532ecxzw/"],
+    "descriptionSources": [
+      "https://www.samsung.com/tw/monitors/gaming/odyssey-g5-g53f-27-inch-200hz-qhd-ls27fg532ecxzw/"
+    ],
     "pros": [
       "刷新率高",
       "2K 價格漂亮",
       "Samsung 品牌"
     ],
     "cons": [
-      "庫存不多",
+      "改掛懸臂前需確認 VESA 孔距",
       "支架與色彩專業功能非重點"
     ],
     "bestFor": "預算有限但想要高刷新 2K 遊戲螢幕。",
-    "recommendation": "電競 CP 推薦：規格比價格漂亮，適合 FPS/MOBA 玩家。",
+    "recommendation": "希望兼顧 QHD 畫質與 200Hz 更新率，可先查顯卡在常玩遊戲中的表現。購前量好桌深，若要懸臂安裝，按不含底座 3.5 公斤核對支架承重。",
     "score": 88,
     "voltage": "110V 台灣通路",
     "warranty": "PChome 賣場列原廠三年保固，適用範圍與亮暗點條款依三星台灣規定。",
@@ -322,10 +326,10 @@
     "name": "27 型 FHD 144Hz IPS 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 2990,
-      "converted": 2990,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同G275L E14公開價NT$2,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 2840,
+      "converted": 2840,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome G275L E14 品號公開折扣價 NT$2,840。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPDA900JTLEG/000001_1773715062.jpg",
@@ -340,7 +344,9 @@
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "電腦玩遊戲以 Full HD 為主，想換大一點的畫面，這台 27 吋 IPS 用 HDMI 或 DisplayPort 都能跑到 144Hz。",
-    "descriptionSources": ["https://tw.msi.com/Monitor/G275L-E14/Specification"],
+    "descriptionSources": [
+      "https://tw.msi.com/Monitor/G275L-E14/Specification"
+    ],
     "pros": [
       "價格低",
       "27 吋大畫面",
@@ -351,7 +357,7 @@
       "不適合精細文字工作"
     ],
     "bestFor": "入門遊戲、副螢幕或預算三千左右的人。",
-    "recommendation": "低價大螢幕推薦：不追求 2K 時，它的價格很有吸引力。",
+    "recommendation": "以休閒遊戲為主，可先按實際桌深試看 27 吋 FHD 的字體細緻度。請確認顯卡支援 144Hz，另購支架前查清面板重量及承重範圍。",
     "score": 80,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -534,13 +540,14 @@
       "currency": "TWD",
       "amount": 2988,
       "converted": 2988,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同VX2479A-HD-PRO公開價NT$2,988，未另扣個人券、點數與信用卡回饋。",
-      "basis": "retailer_current"
+      "confidence": "2027-01-01 供貨或版本未確認，保留原報價",
+      "note": "主標 VX2479A-HD-PRO 240Hz，別名 VX2479-HD-PRO 165Hz，兩者為不同版本。保留先前 NT$2,988 參考價，購前請確認型號、供貨與售價。",
+      "basis": "retailer_current",
+      "retained": true
     },
-    "image": "https://cs-a.ecimg.tw/items/DSABOIA900IC2G2/000001_1738836667.jpg",
+    "image": "https://www.viewsonic.com/vsAssetFile/tw/img/resize/slides/_lcd_display_%28new%29/VX2479A-HD-PRO/scaled/GPG-24-MON-VX2479A-HD-PRO-Product%20Photo_F02_pc_l.webp",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABOI-A900IC2G2",
-    "buyLabel": "PChome 24h 購物",
+    "buyLabel": "PChome（版本與供貨待確認）",
     "specs": [
       "24 吋",
       "FHD",
@@ -550,9 +557,11 @@
       "重量：不含底座 2.8 kg，淨重 3.2 kg"
     ],
     "description": "書桌不深又習慣近距離打射擊遊戲，24 吋畫面方便同時看準星和角落的小地圖。這台 IPS 螢幕支援 Full HD 240Hz。",
-    "descriptionSources": ["https://www.viewsonic.com/tw/education/products/lcd/VX2479A-HD-PRO"],
+    "descriptionSources": [
+      "https://www.viewsonic.com/tw/education/products/lcd/VX2479A-HD-PRO"
+    ],
     "pros": [
-      "240Hz 低價",
+      "FHD 模式支援 240Hz",
       "24 吋適合 FPS",
       "IPS 視角佳"
     ],
@@ -561,10 +570,10 @@
       "工作區域較小"
     ],
     "bestFor": "FPS、競技遊戲與小桌面玩家。",
-    "recommendation": "競技入門推薦：想要 240Hz 又不想花大錢，可列入清單。",
+    "recommendation": "選購 240Hz 版本時，確認完整型號含有 A，並核對顯卡的 FHD 輸出能力。小桌面先量桌深，若要改掛，請確認支架最低承重能適用 2.8 公斤的機身。",
     "score": 83,
     "voltage": "110V 台灣通路",
-    "warranty": "PChome 台灣賣場列三年保固，適用範圍依 ViewSonic 台灣保固條款。",
+    "warranty": "台灣供貨版本未確認。購前請核對型號、台灣保固年限與維修範圍。",
     "tags": [
       "240Hz",
       "FPS",
@@ -621,12 +630,6 @@
           "targetHost": "youtube.com"
         }
       ]
-    },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABOI-A900IC2G2",
-      "value": 5,
-      "count": 25,
-      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -640,10 +643,10 @@
     "name": "27 型 QHD 260Hz IPS 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 4388,
-      "converted": 4388,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同Q27G42ZE公開價NT$4,388，未另扣個人券、點數與信用卡回饋。",
+      "amount": 4688,
+      "converted": 4688,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Q27G42ZE 品號公開報價 NT$4,688。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900JJPCW/000001_1765505711.jpg",
@@ -658,7 +661,9 @@
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "配備能跑高幀率的電腦，又想保留 2K 畫質，這台 27 吋 Fast IPS 可達 260Hz，搭配 Adaptive Sync 讓更新率跟著遊戲幀率變化。",
-    "descriptionSources": ["https://www.aoc.com/tw/gaming/monitors/q27g42ze_96"],
+    "descriptionSources": [
+      "https://www.aoc.com/tw/gaming/monitors/q27g42ze_96"
+    ],
     "pros": [
       "刷新率很高",
       "2K 價格低",
@@ -669,7 +674,7 @@
       "色彩與支架需看實測"
     ],
     "bestFor": "重視高刷新規格、預算有限的玩家。",
-    "recommendation": "規格怪物推薦：若看重 Hz 與價格，AOC 這台很有競爭力。",
+    "recommendation": "主玩競技遊戲時，先看顯卡在 QHD 下的實際幀率，再決定是否需要 260Hz。購前請量桌深，打算換支架時另查不含底座重量能否落在承重範圍內。",
     "score": 86,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -748,10 +753,10 @@
     "name": "27 型 2K 144Hz IPS 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 3888,
-      "converted": 3888,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同27M2N2500NF公開價NT$3,888，未另扣個人券、點數與信用卡回饋。",
+      "amount": 3788,
+      "converted": 3788,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome 27M2N2500NF 品號公開報價 NT$3,788。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQQA900K2OE1/000001_1780474188.jpg",
@@ -766,7 +771,9 @@
       "重量：3.04 kg（不含底座）"
     ],
     "description": "筆電只有 HDMI、桌機用 DisplayPort，這台 27 吋 Fast IPS 可讓兩台電腦各接一條線，兩種輸入都支援 QHD 144Hz。",
-    "descriptionSources": ["https://www.philips.com.tw/c-p/27M2N2500NF_96/fast-ips-gaming-monitor-quad-hd-gaming-monitor"],
+    "descriptionSources": [
+      "https://www.philips.com.tw/c-p/27M2N2500NF_96/fast-ips-gaming-monitor-quad-hd-gaming-monitor"
+    ],
     "pros": [
       "價格低",
       "2K 144Hz 基本盤完整",
@@ -777,7 +784,7 @@
       "支架與色準非專業定位"
     ],
     "bestFor": "預算四千上下、想買知名品牌 2K 螢幕。",
-    "recommendation": "平價品牌推薦：比無名款安心，價格接近低價甜蜜點。",
+    "recommendation": "文書與遊戲共用一台螢幕，可先確認顯卡在 QHD 下支援 144Hz。量桌深時預留鍵鼠操作空間，改用支架則按不含底座 3.04 公斤確認承重範圍。",
     "score": 83,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -850,10 +857,10 @@
     "name": "27 型 4K USB-C 70W 商務螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 29900,
-      "converted": 29900,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同FlexScan EV2740S公開價NT$29,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 28405,
+      "converted": 28405,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome FlexScan EV2740S 品號公開折扣價 NT$28,405。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABGVA900JG58D/000001_1763013340.jpg",
@@ -868,7 +875,9 @@
       "重量：8.6 kg（含底座）；5.8 kg（不含底座）"
     ],
     "description": "每天帶筆電進出辦公室，回到座位只要一條 USB-C 線就能把畫面送到 27 吋 4K 螢幕，並為相容筆電提供最高 70W 電力。",
-    "descriptionSources": ["https://www.eizo.com.tw/products/flexscan/ev2740s/index_spec.html"],
+    "descriptionSources": [
+      "https://www.eizo.com.tw/products/flexscan/ev2740s/index_spec.html"
+    ],
     "pros": [
       "4K 文字與表格顯示細緻",
       "USB-C 單線影像與 70W 供電",
@@ -879,7 +888,7 @@
       "台灣規格頁仍標 5 年，購買前須向總代理確認 7 年條款"
     ],
     "bestFor": "重視長時間辦公舒適、USB-C 筆電整線與長保固的工作者。",
-    "recommendation": "4K 商務推薦：用較高預算換取 USB-C 整線、人體工學支架與 EIZO 長保固。",
+    "recommendation": "想用一條線連接工作筆電，先確認顯卡支援 4K 影像輸出及 70W 供電是否足夠。量好桌深後，若要使用懸臂，請依不含底座 5.8 公斤核對支架承重。",
     "score": 86,
     "voltage": "AC 100–240V、50/60Hz",
     "warranty": "EIZO Global 自 2026-06-23 將 EV2740S 追溯納入購買日起 7 年／30,000 小時保固；台灣規格頁仍標全機、面板 5 年，台灣實際適用條款購買前向總代理確認",
@@ -958,11 +967,11 @@
     "name": "27 型 2K 120Hz 電腦螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 3699,
-      "converted": 3699,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 3488,
+      "converted": 3488,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome A27Qi 2026 單件 NT$3,699。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome A27Qi 2026 品號公開報價 NT$3,488。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABVOA900JMD8B/000001_1768285501.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABVO-A900JMD8B",
@@ -976,7 +985,9 @@
       "重量：含底座 3.9 kg，不含底座未標示"
     ],
     "description": "想在同一個畫面對照網頁和筆記，這台 27 吋 2K 螢幕方便並排兩個視窗。最高 120Hz，快速捲動長文件時也能保持連貫。",
-    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-2k-monitor-a27qi-2026/"],
+    "descriptionSources": [
+      "https://www.mi.com/tw/product/xiaomi-2k-monitor-a27qi-2026/"
+    ],
     "pros": [
       "價格低",
       "2K 120Hz",
@@ -987,7 +998,7 @@
       "遊戲規格不如 180Hz 以上款"
     ],
     "bestFor": "一般工作、學生與預算導向外接螢幕。",
-    "recommendation": "平價 2K 推薦：不追電競，想把解析度拉高就很划算。",
+    "recommendation": "想用較低預算升級 QHD 120Hz，先核對 2026 款型號、顯卡輸出和桌深。3.9 公斤含底座，若要選支架，需另查不含底座重量再比對承重範圍。",
     "score": 82,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -1577,10 +1588,10 @@
     "name": "27 型雙模 4K 160Hz / FHD 320Hz 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 8990,
-      "converted": 8990,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同M27UP公開價NT$8,990，未另扣個人券、點數與信用卡回饋。",
+      "amount": 8540,
+      "converted": 8540,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome M27UP 品號公開折扣價 NT$8,540。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABHUA900J98GT/000001_1758009805.jpg",
@@ -1595,7 +1606,9 @@
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "上班筆電和遊戲桌機共用鍵盤滑鼠，可透過內建 KVM 切換。這台 27 吋螢幕工作時能用 4K 160Hz，打競技遊戲可改用 FHD 320Hz。",
-    "descriptionSources": ["https://www.gigabyte.com/tw/Monitor/M27UP/sp"],
+    "descriptionSources": [
+      "https://www.gigabyte.com/tw/Monitor/M27UP/sp"
+    ],
     "pros": [
       "雙模很實用",
       "KVM 對筆電/桌機友善",
@@ -1606,7 +1619,7 @@
       "色彩專業用途仍要校色"
     ],
     "bestFor": "同時接桌機與筆電、遊戲與工作切換的人。",
-    "recommendation": "多設備推薦：KVM 與雙模規格讓它很適合複合工作桌。",
+    "recommendation": "兩台電腦共用鍵鼠可用 KVM，玩遊戲時再依顯卡效能選 4K 160Hz 或 FHD 320Hz。購前請量桌深，改用懸臂要先確認不含底座重量與支架承重。",
     "score": 88,
     "voltage": "110V 台灣通路",
     "warranty": "原欣亞頁曾列三年保固，改由 PChome 購買時請向台灣技嘉與通路確認保固及送修條件。",
@@ -1901,10 +1914,10 @@
     "name": "27 型 2K IPS USB-C UltraSharp 螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 12588,
-      "converted": 12588,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同U2724D-4Y公開價NT$12,588，未另扣個人券、點數與信用卡回饋。",
+      "amount": 11958,
+      "converted": 11958,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome U2724D-4Y 品號公開折扣價 NT$11,958。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOMA900GS1DN/000001_1699955230.jpg",
@@ -1919,7 +1932,9 @@
       "重量：4.49 kg（僅面板/VESA 掛載）"
     ],
     "description": "常讀長篇文件或寫程式，可以把這台 27 吋 IPS Black 轉成直向，配合坐姿調整高度。QHD 解析度下支援 120Hz，方便快速捲頁。",
-    "descriptionSources": ["https://www.dell.com/zh-tw/shop/dell-ultrasharp-27--u2724d/apd/210-bkmk/"],
+    "descriptionSources": [
+      "https://www.dell.com/zh-tw/shop/dell-ultrasharp-27--u2724d/apd/210-bkmk/"
+    ],
     "pros": [
       "UltraSharp 系列",
       "四年保固",
@@ -1930,7 +1945,7 @@
       "遊戲規格普通"
     ],
     "bestFor": "公司採購、文字工作、設計入門與多螢幕辦公。",
-    "recommendation": "商務主力推薦：長期穩定與保固，比規格表更重要時選它。",
+    "recommendation": "長時間看試算表，可先用常坐的距離試看 27 吋 QHD 的字級。確認桌深及顯卡輸出後，若想騰出桌面，請按 4.49 公斤面板重量核對支架承重。",
     "score": 86,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -2009,10 +2024,10 @@
     "name": "27 型 4K Thunderbolt USB-C UltraSharp 螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 24888,
-      "converted": 24888,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同U2725QE-4Y公開價NT$24,888，未另扣個人券、點數與信用卡回饋。",
+      "amount": 23643,
+      "converted": 23643,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome U2725QE-4Y 品號公開折扣價 NT$23,643。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOLA900IIFQG/000001_1744702043.jpg",
@@ -2027,7 +2042,9 @@
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "常把工作筆電帶回家，這台 27 吋 4K 螢幕整合 Thunderbolt 集線器，方便連接桌上周邊。120Hz 更新率也適合剪片時拖曳時間軸。",
-    "descriptionSources": ["https://www.dell.com/en-us/shop/monitors/apd/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe/u2725qe_monitor/-"],
+    "descriptionSources": [
+      "https://www.dell.com/en-us/shop/monitors/apd/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe/u2725qe_monitor/-"
+    ],
     "pros": [
       "端口擴充完整",
       "4K 細緻",
@@ -2038,7 +2055,7 @@
       "非遊戲取向"
     ],
     "bestFor": "Mac/Windows 筆電工作站、擴充座需求與商務環境。",
-    "recommendation": "高階生產力推薦：把螢幕當 Dock 與長期工作中樞時才值得。",
+    "recommendation": "常帶筆電往返辦公室，可先確認 Thunderbolt 相容性及顯卡的 4K 輸出能力。桌深要容得下鍵盤和底座，改掛懸臂前另查不含底座重量及支架承重。",
     "score": 86,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -2516,13 +2533,14 @@
       "currency": "TWD",
       "amount": 7799,
       "converted": 7799,
-      "confidence": "2026-12-30 核對商品編號、主圖、單件售價及供貨條件",
-      "note": "PChome 單台 NT$7,799，倉庫出貨，配送時間依地區與結帳頁為準。未另扣點數或刷卡回饋。通路別名另寫 VG2708U-2K，請核對訂單與外箱均為 VG2719U-4K。",
-      "basis": "retailer_current"
+      "confidence": "2027-01-01 供貨或版本未確認，保留原報價",
+      "note": "主標 VG2719U-4K，別名 VG2708U-2K，無法確認出貨版本。保留先前 NT$7,799 參考價，購前請確認型號、供貨與售價。",
+      "basis": "retailer_current",
+      "retained": true
     },
-    "image": "https://img.pchome.com.tw/cs/items/DSABEZA900K0W5Y/000001_1779162858.jpg",
+    "image": "https://www.viewsonic.com/vsAssetFile/tw/img/slides/_lcd_display_%28new%29/VG2719U-4K/26-MON-VG2719U-4K-Product%20Photo_F01_pc.png",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABEZ-A900K0W5Y",
-    "buyLabel": "PChome",
+    "buyLabel": "PChome（版本與供貨待確認）",
     "specs": [
       "27 吋",
       "4K/UHD",
@@ -2536,7 +2554,7 @@
       "https://www.viewsonic.com/tw/products/sheet/VG2719U-4K"
     ],
     "pros": [
-      "4K 價格低",
+      "27 吋 4K，適合檢視小字和試算表",
       "USB-C",
       "支架功能較完整"
     ],
@@ -2545,7 +2563,7 @@
       "品牌調校需看實測"
     ],
     "bestFor": "文書、程式、多視窗與筆電外接。",
-    "recommendation": "4K CP 推薦：想要便宜 4K USB-C 工作螢幕，可以優先看它。",
+    "recommendation": "文書工作重視細字清晰度，請核對完整型號 VG2719U-4K 及顯卡的 4K 輸出能力。量桌深時留意底座空間，另購支架以不含底座 4.2 公斤核對承重。",
     "score": 86,
     "voltage": "110V 台灣通路",
     "warranty": "ViewSonic 台灣液晶螢幕全機保固 3 年，VG 系列另有 1 年無亮點保固，判定依原廠條款，請保留購買憑證。",
@@ -2622,10 +2640,10 @@
     "name": "27 型 4K 160Hz IPS 雙模電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 8999,
-      "converted": 8999,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同VX2740D-4K公開價NT$8,999，未另扣個人券、點數與信用卡回饋。",
+      "amount": 8549,
+      "converted": 8549,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome VX2740D-4K 品號公開折扣價 NT$8,549。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOIA900K129O/000001_1779250013.jpg",
@@ -2640,7 +2658,9 @@
       "重量：不含底座 4.5 kg，淨重 5 kg"
     ],
     "description": "玩開放世界遊戲可以選 4K 160Hz，切到多人對戰則能用 Full HD 320Hz。這台 27 吋雙模螢幕也支援 G-SYNC 相容模式。",
-    "descriptionSources": ["https://www.viewsonic.com/tw/products/sheet/VX2740D-4K"],
+    "descriptionSources": [
+      "https://www.viewsonic.com/tw/products/sheet/VX2740D-4K"
+    ],
     "pros": [
       "4K 160Hz 價格低",
       "ViewSonic 通路常見",
@@ -2651,7 +2671,7 @@
       "支架與色彩需看頁面"
     ],
     "bestFor": "PS5/PC 雙用與入門 4K 高刷新玩家。",
-    "recommendation": "4K 遊戲 CP 推薦：價格接近中階 2K，但解析度升一級。",
+    "recommendation": "白天看細字、晚上打遊戲，可先核對顯卡是否支援 4K 160Hz，再決定是否需要雙模。請量好桌深，選懸臂時按不含底座 4.5 公斤核對支架承重。",
     "score": 85,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -2730,10 +2750,10 @@
     "name": "27 型 QHD 260Hz IPS 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 5388,
-      "converted": 5388,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同27M2N3500PF公開價NT$5,388，未另扣個人券、點數與信用卡回饋。",
+      "amount": 5118,
+      "converted": 5118,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome 27M2N3500PF 品號公開折扣價 NT$5,118。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQIA900J82S0/000001_1757486726.jpg",
@@ -2748,7 +2768,9 @@
       "重量：3.69 kg（不含底座）"
     ],
     "description": "想讓這台 27 吋 QHD 螢幕跑到 260Hz，需用 DisplayPort、選擇 8 位元色彩並開啟超頻。若電腦只接 HDMI，最高為 144Hz。",
-    "descriptionSources": ["https://www.philips.com.tw/c-p/27M2N3500PF_96/fast-ips-gaming-monitor-quad-hd-gaming-monitor"],
+    "descriptionSources": [
+      "https://www.philips.com.tw/c-p/27M2N3500PF_96/fast-ips-gaming-monitor-quad-hd-gaming-monitor"
+    ],
     "pros": [
       "260Hz 價格好",
       "2K 規格完整",
@@ -2759,7 +2781,7 @@
       "與 AOC 同規格要比保固"
     ],
     "bestFor": "FPS/MOBA、預算五千上下的玩家。",
-    "recommendation": "高刷新平價推薦：品牌與規格都不錯，適合和 AOC/技嘉一起比。",
+    "recommendation": "常玩射擊遊戲時，先比對顯卡在 QHD 下的幀率，再評估是否需要 260Hz。桌深有限想改用懸臂，請按不含底座 3.69 公斤核對支架承重。",
     "score": 84,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -2838,10 +2860,10 @@
     "name": "27 型 2K 180Hz Mini LED 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 7388,
-      "converted": 7388,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同Q27G40XMN公開價NT$7,388，未另扣個人券、點數與信用卡回饋。",
+      "amount": 7999,
+      "converted": 7999,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Q27G40XMN 品號公開報價 NT$7,999。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTAA900JBMD6/000001_1759809326.jpg",
@@ -2856,7 +2878,9 @@
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "喜歡暗處有火光或陽光穿透樹林的遊戲場景，這台 27 吋 Mini LED 有 1,152 區背光和 180Hz 更新率，通過 DisplayHDR 1000 認證。",
-    "descriptionSources": ["https://www.aoc.com/tw/gaming/monitors/q27g40xmn_96"],
+    "descriptionSources": [
+      "https://www.aoc.com/tw/gaming/monitors/q27g40xmn_96"
+    ],
     "pros": [
       "Mini LED 價格低",
       "2K 180Hz",
@@ -2867,7 +2891,7 @@
       "不是 OLED 黑位"
     ],
     "bestFor": "想要亮度與 HDR，但不想買 OLED 的玩家。",
-    "recommendation": "Mini LED 入門推薦：比 OLED 便宜且少烙印顧慮。",
+    "recommendation": "在意暗場表現，可先看 Mini LED 分區控光的實測。再確認顯卡能輸出 QHD 180Hz、桌深足夠，若用懸臂請先查不含底座重量及支架承重。",
     "score": 83,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -3034,10 +3058,10 @@
     "name": "32 型 4K 240Hz OLED Alienware 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 33888,
-      "converted": 33888,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同Alienware AW3225QF公開價NT$33,888，未另扣個人券、點數與信用卡回饋。",
+      "amount": 32193,
+      "converted": 32193,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Alienware AW3225QF 品號公開折扣價 NT$32,193。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOKA900HB1B5/000001_1710325731.jpg",
@@ -3052,7 +3076,9 @@
       "重量：6 kg（僅面板，VESA 掛載）"
     ],
     "description": "想在桌上用曲面螢幕看杜比視界電影，也要玩高畫質遊戲，這台 32 吋 QD-OLED 支援 4K 240Hz，使用最高更新率需相容的 DSC 設備。",
-    "descriptionSources": ["https://www.dell.com/zh-tw/shop/alienware-32-4k-qd-oled--aw3225qf/apd/210-blnz/"],
+    "descriptionSources": [
+      "https://www.dell.com/zh-tw/shop/alienware-32-4k-qd-oled--aw3225qf/apd/210-blnz/"
+    ],
     "pros": [
       "4K OLED 畫質頂級",
       "240Hz",
@@ -3063,7 +3089,7 @@
       "需要大桌深與高階顯卡"
     ],
     "bestFor": "高階遊戲、影音與想一次到位的玩家。",
-    "recommendation": "4K OLED 旗艦推薦：預算足夠且顯卡夠強時，這台很有代表性。",
+    "recommendation": "想用 32 吋曲面 OLED 玩 4K 240Hz 遊戲，先確認顯卡和 DSC 支援。桌深要留出足夠觀看距離，改掛懸臂前請按 6 公斤面板重量核對支架承重。",
     "score": 91,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -3130,14 +3156,13 @@
       "currency": "TWD",
       "amount": 5999,
       "converted": 5999,
-      "confidence": "2026-12-15 核對原刊登供貨條件，金額保留為先前參考價",
+      "confidence": "2027-01-01 核對AUTOBUY 購物中心同款商品及購買選項",
       "basis": "retailer_current",
-      "note": "2026-12-15 原頁未顯示本款可購買的商品資訊。保留先前參考價，購買前請向通路確認。",
-      "retained": true
+      "note": "AUTOBUY 購物中心 ED343CUR J0 單件 NT$5,999。單台含稅免運，不含其他加購或套組。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DSABTEA900JE4G6/000001_1761734629.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABTE-A900JE4G6",
-    "buyLabel": "PChome（當日價格／供貨待確認）",
+    "image": "https://products.autobuy.tw/IA1309300017821_670cdf3e.jpg",
+    "buyUrl": "https://www.autobuy.tw/3c/prod_389122_5318",
+    "buyLabel": "AUTOBUY 購物中心",
     "specs": [
       "34 吋",
       "3440x1440 / 21:9",
@@ -3147,7 +3172,10 @@
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "做試算表常要來回拖動橫向捲軸，這台 34 吋曲面螢幕有 3440 × 1440 的寬畫面，可同時看到更多欄位，更新率最高 120Hz。",
-    "descriptionSources": ["https://www.acer.com/ae-en/monitors/gaming/nitro-ed3/pdp/UM.CE3EE.003", "https://store.acer.com/zh-tw/ref-ed343cur-j0"],
+    "descriptionSources": [
+      "https://shop.accord-tec.com.tw/product/acer-%E5%AE%8F%E7%A2%81-ed343cur-j0-%E6%9B%B2%E9%9D%A2%E8%9E%A2%E5%B9%9534%E5%9E%8B-2k-120hz-1ms-va/",
+      "https://www.autobuy.tw/3c/prod_389122_5318"
+    ],
     "pros": [
       "34 吋 UWQHD 價格低",
       "120Hz 比一般辦公螢幕順",
@@ -3158,10 +3186,10 @@
       "支架與色彩功能偏基本"
     ],
     "bestFor": "預算有限、想先試 21:9 寬螢幕做文書、程式與一般遊戲的人。",
-    "recommendation": "入門寬螢幕推薦：價格非常甜，但若很在意動態殘影可往 AOC 180Hz 或 OLED 款升級。",
+    "recommendation": "想用 21:9 並排檢視文件，先量桌寬和桌深，確認顯卡支援 3440 × 1440、120Hz。選購懸臂前另查不含底座重量，並核對支架能否承受 34 吋曲面螢幕。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "AUTOBUY 標示原廠保固 3 年，須保留購買憑證，以台灣原廠受理範圍為準。",
     "tags": [
       "寬螢幕",
       "21:9",
@@ -3232,10 +3260,10 @@
     "name": "34 型 21:9 WQHD 120Hz 1500R 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 7490,
-      "converted": 7490,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同GS34WQCA公開價NT$7,490，未另扣個人券、點數與信用卡回饋。",
+      "amount": 7115,
+      "converted": 7115,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome GS34WQCA 品號公開折扣價 NT$7,115。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABSZA900JOMA1/000001_1769572714.jpg",
@@ -3250,7 +3278,9 @@
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "剪輯旅遊影片時，這台 34 吋超寬螢幕能把時間軸拉得更長。1500R 曲面讓畫面兩側向座位靠攏，最高支援 120Hz。",
-    "descriptionSources": ["https://www.gigabyte.com/tw/Monitor/GS34WQCA/sp"],
+    "descriptionSources": [
+      "https://www.gigabyte.com/tw/Monitor/GS34WQCA/sp"
+    ],
     "pros": [
       "34 吋寬螢幕入門價位",
       "1500R 曲率適合近距離寬螢幕",
@@ -3261,7 +3291,7 @@
       "VA 面板需接受暗部拖影風險"
     ],
     "bestFor": "想要平價 34 吋曲面、偶爾玩遊戲、桌深不大的使用者。",
-    "recommendation": "平價曲面候選：和 Acer 接近，但技嘉品牌與色域標示較完整，適合比較售後與庫存後選。",
+    "recommendation": "想用 21:9 玩遊戲，先核對顯卡輸出及遊戲的寬螢幕支援。1500R 曲面需留意桌深和兩側空間，選支架前請先查面板重量與曲面螢幕承重上限。",
     "score": 85,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -3863,10 +3893,10 @@
     "name": "34 型 Porsche Design 240Hz QD-OLED 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 23800,
-      "converted": 23800,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 PChome 同PD34公開價NT$23,800，未另扣個人券、點數與信用卡回饋。",
+      "amount": 22610,
+      "converted": 22610,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome PD34 品號公開折扣價 NT$22,610。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900K5BI4/000001_1782298311.jpg",
@@ -3881,7 +3911,9 @@
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "喜歡保時捷設計風格，也常用方向盤玩賽車，PD34 將 34 吋 QD-OLED 做成 1800R 曲面，最高 240Hz，適合支援超寬視野的遊戲。",
-    "descriptionSources": ["https://aoc.com/vn/products/770/leaflet?language=en-US#page=2"],
+    "descriptionSources": [
+      "https://aoc.com/vn/products/770/leaflet?language=en-US#page=2"
+    ],
     "pros": [
       "QD-OLED 240Hz",
       "設計感強",
@@ -3892,7 +3924,7 @@
       "設計溢價不是每個人都需要"
     ],
     "bestFor": "想要高階 OLED，又在意螢幕外觀和桌面質感的人。",
-    "recommendation": "設計型 OLED 候選：規格很完整，但若只看 CP 值，ASUS/AOC 平價 34 吋會更理性。",
+    "recommendation": "喜歡沉浸式賽車畫面，可先確認遊戲支援 21:9，顯卡能否在寬螢幕解析度下跑到高幀率。桌深需留出觀看距離，改掛支架前另查不含底座重量及曲面螢幕承重限制。",
     "score": 87,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -4495,11 +4527,11 @@
     "name": "34 型 21:9 IPS Black 120Hz USB-C 商務曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 39888,
-      "converted": 39888,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 37893,
+      "converted": 37893,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-28 PChome 同U3425WE-5Y公開價NT$39,888，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome U3425WE-5Y 品號公開折扣價 NT$37,893。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABOMA900HIJN3/000001_1716881117.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABOM-A900HIJN3",
@@ -4513,7 +4545,9 @@
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "公司筆電和家用桌機輪流用，這台 34 吋曲面螢幕整合 Thunderbolt 集線器和 KVM，能共用一套鍵盤滑鼠，也有足夠寬度並排兩份報表。",
-    "descriptionSources": ["https://www.dell.com/en-us/shop/p/APD/210-BMDS/"],
+    "descriptionSources": [
+      "https://www.dell.com/en-us/shop/p/APD/210-BMDS/"
+    ],
     "pros": [
       "Dell UltraSharp 商務口碑佳",
       "USB-C 與辦公連接性完整",
@@ -4524,7 +4558,7 @@
       "不是高階電競取向"
     ],
     "bestFor": "MacBook/筆電外接、長時間文書、程式與會議使用者。",
-    "recommendation": "商務寬螢幕推薦：如果你把穩定、保固、Type-C 擺在遊戲規格前面，這台很合理。",
+    "recommendation": "想在同一畫面並排文件和試算表，先量 34 吋曲面螢幕所需的桌寬與桌深，再確認顯卡支援 3440 × 1440、120Hz。支架需核對適用尺寸及承重，購前另查不含底座重量。",
     "score": 86,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -4604,10 +4638,10 @@
     "name": "49 型 DQHD QD-OLED 144Hz Type-C 曲面螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 32900,
-      "converted": 32900,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-28 PChome 同MPG 491CQP公開價NT$32,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 31255,
+      "converted": 31255,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome MPG 491CQP 品號公開折扣價 NT$31,255。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABPDA900H9PEB/000001_1709257135.jpg",
@@ -4622,7 +4656,9 @@
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "用筆電剪長影片，這台 49 吋 QD-OLED 能攤開 5120 像素寬的時間軸。USB-C 可傳影像並為相容筆電提供最高 90W 電力。",
-    "descriptionSources": ["https://tw.msi.com/Monitor/MPG-491CQP-QD-OLED/Specification"],
+    "descriptionSources": [
+      "https://tw.msi.com/Monitor/MPG-491CQP-QD-OLED/Specification"
+    ],
     "pros": [
       "49 吋 QD-OLED 價格具競爭力",
       "Type-C 90W 與 KVM 對筆電族方便",
@@ -4633,7 +4669,7 @@
       "仍需高承重支架或穩固大桌"
     ],
     "bestFor": "同時接桌機與筆電、需要 32:9 大工作區與 OLED 畫質的人。",
-    "recommendation": "49 吋生產力 OLED 推薦：比 Samsung OLED G9 多了明確 Type-C/KVM 賣點，辦公整合更方便。",
+    "recommendation": "想用一台螢幕取代雙螢幕，先量桌寬、桌深並核對顯卡能否輸出 5120 × 1440、144Hz。掛載前需確認不含底座重量，選明示適用 49 吋曲面且承重足夠的支架，請兩人一起安裝。",
     "score": 88,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -5474,10 +5510,10 @@
     "name": "32 型 Odyssey G8 G80HS 6K 165Hz／3K 330Hz 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 27900,
-      "converted": 27900,
-      "confidence": "2026-12-23 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-23 PChome 同LS32HG806ESXZW公開價NT$27,900，未另扣個人券、點數與信用卡回饋。",
+      "amount": 26505,
+      "converted": 26505,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome LS32HG806ESXZW 品號公開折扣價 NT$26,505。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABSKA900K0G32/000001_1778746645.jpg",
@@ -5493,7 +5529,9 @@
       "VESA 100 x 100 mm / 高度、傾斜、旋轉與垂直旋轉底座"
     ],
     "description": "編修高解析照片時可用 32 吋 6K 畫面檢查細節，更新率最高 165Hz。晚上換成射擊遊戲，切到 3K 模式就能開到 330Hz。",
-    "descriptionSources": ["https://www.samsung.com/tw/monitors/gaming/odyssey-g8-g80hs-32-inch-dual-mode-6k-165hz-3k-330hz-ls32hg806esxzw/"],
+    "descriptionSources": [
+      "https://www.samsung.com/tw/monitors/gaming/odyssey-g8-g80hs-32-inch-dual-mode-6k-165hz-3k-330hz-ls32hg806esxzw/"
+    ],
     "pros": [
       "6K 165Hz 與 3K 330Hz 雙模式可在畫質及速度間切換",
       "DP 2.1、雙 HDMI 2.1、G-Sync 相容與 FreeSync Premium 完整",
@@ -5505,7 +5543,7 @@
       "價格高於一般 32 吋 4K 高刷新螢幕"
     ],
     "bestFor": "同時需要高像素密度創作空間與 330Hz 競技模式，且具備高階顯示卡的玩家或創作者。",
-    "recommendation": "6K／高刷新雙模式推薦：規格在現有清單中獨立，但購買前應確認 GPU、連接埠與遊戲是否能實際輸出目標解析度及刷新率。",
+    "recommendation": "要在 6K 165Hz 和 3K 330Hz 間切換，請先確認顯卡、DP 2.1 輸出與線材頻寬。含底座深 26.39 公分，桌深不足想改掛時，請按機身 4.9 公斤核對支架承重及 VESA 孔距。",
     "score": 93,
     "voltage": "AC 100-240V / 50-60Hz；台灣公司貨",
     "warranty": "Samsung 台灣顯示器 3 年保固；延長保固活動依登錄資格與期限",
@@ -5994,11 +6032,11 @@
     "name": "27 吋 5K 180Hz／QHD 360Hz 雙模式電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 13900,
-      "converted": 13900,
-      "confidence": "2026-12-28 核對同型號主商品公開價與供貨條件",
+      "amount": 13205,
+      "converted": 13205,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "三星台灣型號 LS27HG806EFXZW，PChome 刊登 S27HG806EF 27 吋 5K 雙模單機。未扣個人券、點數或刷卡回饋。"
+      "note": "PChome Odyssey G8 G80HF LS27HG806EFXZW 品號公開折扣價 NT$13,205。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://images.samsung.com/is/image/samsung/p6pim/tw/ls27hg806efxzw/gallery/tw-odyssey-g8-g80hf-ls27hg806efxzw-551950593?$1164_776_PNG$",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABON-A900K2NJE",
@@ -6015,7 +6053,9 @@
       "重量：不含底座 3.7 kg；含底座 6.2 kg"
     ],
     "description": "想在 27 吋桌面上看清 5K 圖像細節，這台 Odyssey G8 可用 180Hz 顯示。重視競技反應時，切到 QHD 可把更新率提高到 360Hz。",
-    "descriptionSources": ["https://www.samsung.com/tw/monitors/gaming/odyssey-g8-g80hf-27-inch-dual-mode-5k-180hz-qhd-360hz-ls27hg806efxzw/"],
+    "descriptionSources": [
+      "https://www.samsung.com/tw/monitors/gaming/odyssey-g8-g80hf-27-inch-dual-mode-5k-180hz-qhd-360hz-ls27hg806efxzw/"
+    ],
     "pros": [
       "5K 180Hz 與 QHD 360Hz 雙模式涵蓋高畫質和競技需求",
       "HDR10+ Gaming、FreeSync Premium 與完整人體工學底座",
@@ -6027,7 +6067,7 @@
       "切換 QHD 會犧牲原生 5K 的文字細緻度"
     ],
     "bestFor": "同一台螢幕要兼顧 5K 工作桌面與 360Hz 競技遊戲，且願意搭配高階顯示卡的人。",
-    "recommendation": "5K／360Hz 雙模式推薦：用 NT$2 萬級補進少見的 5K 高刷新選擇；先確認顯示卡、線材和接口能否輸出 5K 180Hz。",
+    "recommendation": "需要 5K 180Hz 或 QHD 360Hz，先確認顯卡、連接埠與線材頻寬。含底座深 26.39 公分，請預留桌深，另購支架時以不含底座 3.7 公斤核對承重。",
     "score": 92,
     "voltage": "AC 100-240V、50/60Hz 外接變壓器；台灣官方型號",
     "warranty": "Samsung 台灣顯示器主機與變壓器 36 個月保固",
@@ -6088,13 +6128,13 @@
       "currency": "TWD",
       "amount": 16888,
       "converted": 16888,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-01 核對台灣原廠型號、通路主商品與可購狀態",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同ROG Strix 5K XG27JCG公開價NT$16,888，未另扣個人券、點數與信用卡回饋。"
+      "note": "Yahoo 購物中心 ROG Strix 5K XG27JCG 單台 NT$16,888。Yahoo 自營主商品，27 吋 5K 雙模式款，未扣點數或信用卡回饋。"
     },
-    "image": "https://dlcdnwebimgs.asus.com/gain/8A87687D-B574-4D77-A9E2-D14D960EBE84",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900JO7QP",
-    "buyLabel": "PChome 24h購物",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/BD7937F916-SP-23509153.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/ROG-Strix-XG27JCG-%E9%9B%BB%E7%AB%B6%E8%9E%A2%E5%B9%95-%E9%9B%BB%E8%85%A6%E8%9E%A2%E5%B9%95-27%E5%90%8B-180Hz-%E9%81%8A%E6%88%B2%E8%9E%A2%E5%B9%95-5K-%E5%8F%AF%E6%97%8B%E8%BD%89--12283306.html",
+    "buyLabel": "Yahoo 購物中心",
     "installation": {
       "status": "not_stated",
       "note": "通路售價為螢幕與原廠底座；桌面組裝、VESA 壁掛或懸臂支架施工未列入售價。"
@@ -6107,11 +6147,14 @@
       "重量：不含底座 4.8 kg；含底座 6.9 kg"
     ],
     "description": "筆電想用 USB-C 接螢幕做設計，桌機又要拿來比賽，這台 27 吋 Fast IPS 有 5K 180Hz 和 QHD 330Hz 兩種顯示模式。",
-    "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-5k-xg27jcg/spec/?config=90LM0CE0-B01371"],
+    "descriptionSources": [
+      "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-5k-xg27jcg/spec/?config=90LM0CE0-B01371",
+      "https://tw.buy.yahoo.com/gdsale/ROG-Strix-XG27JCG-%E9%9B%BB%E7%AB%B6%E8%9E%A2%E5%B9%95-%E9%9B%BB%E8%85%A6%E8%9E%A2%E5%B9%95-27%E5%90%8B-180Hz-%E9%81%8A%E6%88%B2%E8%9E%A2%E5%B9%95-5K-%E5%8F%AF%E6%97%8B%E8%BD%89--12283306.html"
+    ],
     "pros": [
       "5K 180Hz／QHD 330Hz 雙模式兼顧工作與競技遊戲",
       "DisplayHDR 600、ELMB 2 與 USB-C 規格完整",
-      "台灣通路現貨與 ASUS 三年螢幕保固"
+      "ASUS 螢幕三年保固，依台灣原廠條款辦理"
     ],
     "cons": [
       "5K 180Hz 需要高階顯示卡與正確介面／線材",
@@ -6119,10 +6162,10 @@
       "部分新機個案回報 DOA 或 ELMB 拖影，仍未形成跨站集中問題"
     ],
     "bestFor": "希望一台螢幕同時提供 5K 生產力、300Hz 以上競技模式與 USB-C 的 PC 使用者。",
-    "recommendation": "5K 雙模式補強：與 Samsung G80HF 同價位但更新率、USB-C 與電競功能取向不同；收到後應在退換期內測試 5K 高刷新、ELMB 與休眠喚醒。",
+    "recommendation": "工作用 5K 180Hz，玩遊戲可切至 QHD 330Hz，購前先核對顯卡輸出和線材。量桌深時預留含底座 21.9 公分，另購支架請按不含底座 4.8 公斤核對承重。收貨後宜試用 ELMB 和休眠喚醒。",
     "score": 91,
     "voltage": "AC 100-240V、50/60Hz；台灣公司貨",
-    "warranty": "ASUS 台灣 LCD 顯示器 36 個月保固；PChome exact-model 頁標示原廠三年保固",
+    "warranty": "Yahoo 自營標示原廠保固 3 年。適用範圍依 ASUS 台灣公告與購買憑證。",
     "tags": [
       "27吋",
       "5K",
@@ -6164,12 +6207,6 @@
           "targetHost": "mobile01.com"
         }
       ]
-    },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900JO7QP",
-      "value": 4.9,
-      "count": 9,
-      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -7393,11 +7430,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 14888,
-    "converted": 14888,
+    "amount": 12888,
+    "converted": 12888,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-28 PChome 同XG27UCMG公開價NT$14,888，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome XG27UCMG 品號公開報價 NT$12,888。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DSABKBA900KGP0K/000001_1790136338.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KGP0K",
@@ -7419,7 +7456,9 @@
     "配件：DisplayPort 線、電源線、USB Type-B 轉 Type-A 線、快速手冊、ROG 收納袋、貼紙、保固卡"
   ],
   "description": "同時玩單機大作與競技遊戲，這款 27 吋 Fast IPS 支援 4K 240Hz，開啟超頻還能選擇 QHD 400Hz 或 Full HD 488Hz。",
-  "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-xg27ucmg/spec/"],
+  "descriptionSources": [
+    "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-strix-xg27ucmg/spec/"
+  ],
   "pros": [
     "4K 240Hz、QHD 400Hz 與 FHD 488Hz 可依遊戲切換",
     "原廠底座可升降與轉直，亦支援 100 × 100mm VESA",
@@ -7431,7 +7470,7 @@
     "HDR 400 和典型對比 1300:1，適合以刷新率和桌面清晰度為主的選擇"
   ],
   "bestFor": "想保留 4K 的桌面細緻度，又會在競技遊戲切換到極高刷新的玩家。",
-  "recommendation": "與 XG27UCGR 雙模相比，此款適合會使用 4K 240Hz 或 QHD 400Hz 的人。只需一個高刷競技模式時，也可比較雙模式的價格。",
+  "recommendation": "想在 4K 畫質與競技高幀率間切換，可先核對顯卡輸出。QHD 400Hz 和 FHD 488Hz 均需超頻。量桌深時預留含底座的 18.8 公分，若用懸臂，按 4.3 公斤機身重量核對支架承重。",
   "releaseDate": "找不到",
   "historicalLow": {
     "status": "found",
@@ -7714,7 +7753,9 @@
     "配件：DisplayPort 線、電源線、VESA 壁掛套件、保固卡"
   ],
   "description": "房間裡有燈光容易映在螢幕上，這台 31.5 吋 QD-OLED 採防眩光表面。兩組 HDMI 2.1 方便接主機，電腦遊戲最高支援 4K 180Hz。",
-  "descriptionSources": ["https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-oled-xg32uqds/spec/?config=90LM0DY0-B01971"],
+  "descriptionSources": [
+    "https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-oled-xg32uqds/spec/?config=90LM0DY0-B01971"
+  ],
   "pros": [
     "兩個 HDMI 2.1 和一個 DisplayPort，能減少換線次數",
     "支援高度與角度調整，台灣原廠保固涵蓋面板烙印"
@@ -7742,11 +7783,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 19888,
-    "converted": 19888,
+    "amount": 18893,
+    "converted": 18893,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-28 PChome 同XG32UQDS公開價NT$19,888，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome XG32UQDS 品號公開折扣價 NT$18,893。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DSABKBA900KOTZQ/000001_1795072440.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KOTZQ",
@@ -7937,11 +7978,11 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 29888,
-    "converted": 29888,
+    "amount": 28393,
+    "converted": 28393,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-    "note": "2026-12-28 PChome 同PG32UCDM3公開價NT$29,888，未另扣個人券、點數與信用卡回饋。"
+    "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+    "note": "PChome PG32UCDM3 品號公開折扣價 NT$28,393。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
   },
   "image": "https://img.pchome.com.tw/cs/items/DSABKBA900KQGBH/000001_1795406841.jpg",
   "buyUrl": "https://24h.pchome.com.tw/prod/DSABKB-A900KQGBH",
@@ -7962,7 +8003,9 @@
     "重量：不含底座 6.0 kg，含底座 8.7 kg"
   ],
   "description": "看杜比視界電影和玩 4K 240Hz 遊戲都用同一台螢幕，這款 31.5 吋 QD-OLED 可用 DisplayPort 2.1 接桌機，另有兩組 HDMI 2.1。",
-  "descriptionSources": ["https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm-gen3-pg32ucdm3/spec/"],
+  "descriptionSources": [
+    "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm-gen3-pg32ucdm3/spec/"
+  ],
   "pros": [
     "支援 DisplayPort 2.1，隨附 DP80 連接線",
     "可調高低、俯仰與左右角度，另附 VESA 壁掛套件"
@@ -8520,6 +8563,136 @@
       "雙模式",
       "KVM",
       "USB-C 90W"
+    ]
+  },
+  {
+    "id": "monitor-benq-pv2750u",
+    "category": "monitor",
+    "brand": "BenQ",
+    "model": "PV2750U",
+    "name": "Creative Pro 27 吋 4K 120Hz 硬體校色剪輯螢幕",
+    "rank": 87,
+    "topPick": false,
+    "budget": "premium",
+    "channel": "tw",
+    "price": {
+      "currency": "TWD",
+      "amount": 39888,
+      "converted": 39888,
+      "confidence": "2027-01-01 Yahoo 自營主商品、可購狀態與單台價格核對",
+      "basis": "retailer_current",
+      "note": "Yahoo 自營單台報價，快速到貨宅配，實際交期依配送地址確認。未折抵銀行回饋、登錄贈品或點數。"
+    },
+    "image": "https://img.yec.tw/zp/MerchandiseImages/1B1470B31C-SP-24081383.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12394751",
+    "buyLabel": "Yahoo 購物中心（自營）",
+    "installation": {
+      "status": "not_stated",
+      "note": "通路列宅配，未標示到府安裝。壁掛、懸臂及施工費用請另詢。"
+    },
+    "specs": [
+      "27 吋 16:9 IPS Black 面板，3840 × 2160，120Hz，反應時間 5 ms。",
+      "色域涵蓋 100% Rec.709、100% sRGB、99% P3，原生對比 3000:1，典型亮度 450 尼特，支援 DisplayHDR 600。",
+      "16-bit 3D LUT 硬體校色，支援暗部檢視、安全框、局部放大、KVM 與 PIP／PBP。",
+      "HDMI 2.1、DisplayPort 1.4 各一，Thunderbolt 4 輸入最高 96W、串接輸出 15W，另有僅供資料傳輸的 USB-C 上行埠。",
+      "尺寸：平擺含座寬 61.38 x 深 24.198 x 高 43.483–54.983 cm，裝上遮光罩後深 35.23 cm",
+      "重量：不含底座 5.8 kg，含底座 8.5 kg，含遮光罩 9.3 kg",
+      "支架可升降 11.5 cm，支援直向旋轉，VESA 100 × 100 mm。",
+      "配件包含水平遮光罩、Hotkey Puck G4 控制器、校色報告、快速指南與安全說明。原廠列 DP 1.4、Thunderbolt 4（1 公尺）及 USB 3.0 線，實際線材依地區而異。"
+    ],
+    "description": "剪輯夜景影片時，可用暗部檢視找雜訊，再用安全框確認字幕位置。螢幕的 Thunderbolt 4 埠能傳送影像，並為相容筆電提供最高 96W 電力。",
+    "descriptionSources": [
+      "https://www.benq.com/zh-tw/monitor/creative-pro/pv2750u/spec.html",
+      "https://www.benq.com/zh-tw/monitor/creative-pro/pv2750u.html",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12394751"
+    ],
+    "pros": [
+      "可把校色結果存在螢幕裡，適合輪流接不同工作站。",
+      "局部放大方便交片前確認對焦，安全框可比對不同畫面比例。",
+      "KVM 可讓兩台電腦共用鍵盤與滑鼠。"
+    ],
+    "cons": [
+      "附的是橫向遮光罩，直向工作時需另規劃遮光。",
+      "獨立 USB-C 上行埠只傳資料，接錯埠無法顯示筆電影像。",
+      "原廠附件清單未列校色器，打算自行定期校色須另確認相容機型與費用。"
+    ],
+    "bestFor": "經常剪輯、調色與審片，想在 27 吋桌面螢幕檢查暗部和字幕裁切的影像工作者。",
+    "recommendation": "先確認顯卡、輸出埠和線材可支援 4K 120Hz。含遮光罩時機身深 35.23 公分，桌深還要預留走線及觀看距離。改用懸臂請按去座面板 5.8 公斤加上實際配件重量核對支架承重。",
+    "releaseDate": "2026-12-23",
+    "historicalLow": {
+      "status": "found",
+      "amount": 39888,
+      "currency": "TWD",
+      "converted": 39888,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DSABNN-A900KV7C0",
+      "sourceTitle": "BenQ 明基 PV2750U 4K 專業影像剪輯螢 最低價・價格走勢｜PChome比價",
+      "evidenceSnippet": "Lowcast 的 BenQ PV2750U 27 吋 4K 螢幕品號 DSABNN-A900KV7C0 有 2026 年 12 月 29 日至 31 日三天紀錄，最低 NT$39,888。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2027-01-01",
+      "note": "僅涵蓋上市初期可追溯的三天價格。另核對比價撿便宜的 Yahoo 及 PChome 同型號歷史資料，未折抵登錄贈品、點數或信用卡回饋。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2027-01-01",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PV2750U\" BenQ (開箱 OR 漏光 OR 故障 OR 問題)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PV2750U%22%20BenQ%20(%E9%96%8B%E7%AE%B1%20OR%20%E6%BC%8F%E5%85%89%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E5%95%8F%E9%A1%8C)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PV2750U\" BenQ (心得 OR 問題 OR 災情 OR 故障)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PV2750U%22%20BenQ%20(%E5%BF%83%E5%BE%97%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"PV2750U\" BenQ 螢幕 問題",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22PV2750U%22%20BenQ%20%E8%9E%A2%E5%B9%95%20%E5%95%8F%E9%A1%8C"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"PV2750U\" BenQ flickering OR issue OR defect",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22PV2750U%22%20BenQ%20flickering%20OR%20issue%20OR%20defect"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"PV2750U\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22PV2750U%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"PV2750U\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22PV2750U%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"PV2750U\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22PV2750U%22"
+        }
+      ]
+    },
+    "score": 89,
+    "voltage": "內建電源，額定 100–240V，台灣規格頁未列輸入頻率。標準耗電 40W，最大 230W。",
+    "warranty": "台灣合法通路的 IPS 面板與機身保固 3 年，保固內符合條件者台灣本島到府收送。備機適用範圍請先向明基確認。",
+    "tags": [
+      "27吋",
+      "4K 120Hz",
+      "影片剪輯",
+      "硬體校色",
+      "Thunderbolt 4",
+      "KVM",
+      "遮光罩"
     ]
   }
 ]);

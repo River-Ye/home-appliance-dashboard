@@ -217,19 +217,19 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 349,
-      "converted": 349,
+      "amount": 329,
+      "converted": 329,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-15 羅技台灣旗艦店同K120／SKU 920-002584（既有單一版本）主商品區公開NT$349與主加入購物車可用；未扣會員券、信用卡、點數或套組折算。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "光華商場網路商城 46984，黑色中文注音鍵盤單件 NT$329。頁面標示運費 NT$100，單筆滿 NT$1,000 免運，實付依配送地區為準。"
     },
     "installation": {
       "status": "not_stated",
       "note": "USB有線鍵盤不需到府施工；確認電腦有可用USB埠及作業系統基本鍵盤相容性。"
     },
     "image": "https://store.logitech.tw/cdn/shop/products/k120-675611.jpg?v=1729179335&width=1220",
-    "buyUrl": "https://store.logitech.tw/products/k120",
-    "buyLabel": "羅技台灣旗艦店（920-002584）",
+    "buyUrl": "https://www.gh3c.com.tw/index.php?app=goods&id=46984",
+    "buyLabel": "光華商場網路商城（920-002584）",
     "specs": [
       "類型：薄膜式有線鍵盤",
       "配列：全尺寸，含獨立數字鍵區",
@@ -245,11 +245,13 @@
       "隨附配件：含固定USB線鍵盤；其他文件／配件未標示"
     ],
     "description": "固定座位每天要打中文、填報表，這把全尺寸注音薄膜鍵盤有獨立數字區和深凹鍵面。1.5 公尺 USB 線插上就能用，省去配對與更換電池的步驟。",
-    "descriptionSources": ["https://store.logitech.tw/products/k120"],
+    "descriptionSources": [
+      "https://store.logitech.tw/products/k120"
+    ],
     "pros": [
       "公開售價低、原生中文注音與完整數字鍵區",
       "USB即插即用，無需更換電池或配對接收器",
-      "台灣官方旗艦通路，尺寸與550g重量可由同SKU通路核對"
+      "台灣料號 920-002584 可核對中文注音配置與 550 g 重量。"
     ],
     "cons": [
       "全尺寸約450mm寬，桌面空間與滑鼠位置要預留",
@@ -257,7 +259,7 @@
       "鍵帽材料與額定USB供電未標示；防潑水不能當作整機可水洗"
     ],
     "bestFor": "預算有限、需要中文注音和數字區的文書電腦、公共工作站或備用鍵盤。",
-    "recommendation": "入門辦公選擇：NT$349即可取得完整中文有線鍵盤；先確認桌面可容納450mm寬。查無可對應台灣SKU的可靠史低，不把其他市場低價或個人購買回憶視為全網最低。",
+    "recommendation": "固定座位常輸入數字，可考慮這款全尺寸注音鍵盤。先留出約 450 mm 寬的桌面空間，單件網購記得加計運費。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "not_found",
@@ -293,7 +295,7 @@
       ]
     },
     "voltage": "USB有線供電，額定電壓／電流未標示；不要直接接市電，不因USB外型自行假定功率。",
-    "warranty": "台灣同SKU可信通路列1年有限硬體保固；保存官方旗艦店購買憑證，進液或人為損壞依原廠條件。",
+    "warranty": "光華商場店家標示原廠公司貨、一年保固。請保留發票，進液或人為損壞適用原廠除外條款。",
     "tags": [
       "台灣公司貨",
       "入門推薦",
@@ -717,8 +719,8 @@
       "amount": 4840,
       "converted": 4840,
       "basis": "retailer_current",
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome RZ03-04981500-R3T1 單件 NT$4,840。單件已達滿額門檻，所列金額已折 NT$150，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome RZ03-04981500-R3T1 品號公開折扣價 NT$4,840。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -742,7 +744,10 @@
       "隨附配件：磁吸式硬質人造皮革護腕墊、USB-A對USB-C線"
     ],
     "description": "遊戲裡想用輕按與深按執行不同動作，可設定第二代類比光軸的雙階觸發。黑色中文 TKL 有線款配備旋鈕與媒體鍵，回報率為 1000 Hz。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DCBF02-A900GQNOQ", "https://mysupport.razer.com/app/answers/detail/a_id/13672"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DCBF02-A900GQNOQ",
+      "https://mysupport.razer.com/app/answers/detail/a_id/13672"
+    ],
     "pros": [
       "第二代類比光軸可調0.1–4.0mm觸發並支援快速觸發",
       "中文TKL搭配PBT鍵帽、旋鈕及磁吸護腕墊",
@@ -1212,11 +1217,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 16290,
-      "converted": 16290,
+      "amount": 16340,
+      "converted": 16340,
       "basis": "retailer_current",
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome 90MP03MA-BKTA01 單件 NT$16,290。單件已達滿額門檻，下單折 NT$200，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome 90MP03MA-BKTA01 品號公開折扣價 NT$16,340。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -1240,7 +1245,10 @@
       "隨附配件：腕托、2組磁吸腳、Polling Rate Booster、Omni接收器及延長器、2mUSB線、拔鍵／拔軸器、替換Ctrl鍵帽與2顆NX軸、清潔布／固定墊與文件"
     ],
     "description": "想在鍵盤上直接操作彩色觸控螢幕和三向旋鈕，可選這把 75% 三模鍵盤。中文 PBT 鍵帽下配預潤 NX 雪軸，保留方向鍵與功能列。",
-    "descriptionSources": ["https://rog.asus.com/keyboards/keyboards/pbt-keycaps/rog-azoth-extreme/spec/", "https://24h.pchome.com.tw/prod/DCAHH2-A900HOOKK"],
+    "descriptionSources": [
+      "https://rog.asus.com/keyboards/keyboards/pbt-keycaps/rog-azoth-extreme/spec/",
+      "https://24h.pchome.com.tw/prod/DCAHH2-A900HOOKK"
+    ],
     "pros": [
       "鋁合金、碳纖維板、三層減震及可調Gasket，適合重視打字手感",
       "三模連線、附8K回報轉接器與大型矽膠腕托",
@@ -1972,17 +1980,16 @@
       "currency": "TWD",
       "converted": 4290,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "2026-12-22 原頁已無此商品的購買按鈕。保留先前參考價，實際售價及交期請向通路確認。",
-      "retained": true
+      "confidence": "2027-01-01 核對NuPhy 台灣官網同款商品及購買選項",
+      "note": "NuPhy 台灣官網 Air75 V3 單件 NT$4,290。新星白英文鍵帽、矮茶軸，現貨約 1 至 2 個工作天寄出。注音貼紙、手托均另購。"
     },
     "installation": {
       "status": "not_stated",
       "note": "完整成品鍵盤，無到府安裝；確認桌面空間、USB連接埠及作業系統。"
     },
-    "image": "https://img.pchome.com.tw/cs/items/DCAHGYA900K64PQ/000001_1787190471.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DCAHGY-A900K64PQ",
-    "buyLabel": "PChome 24h購物（當日價格／供貨待確認）",
+    "image": "https://nuphy.com.tw/cdn/shop/files/Air75_v3_white_1.webp?v=1772699496&width=1946",
+    "buyUrl": "https://nuphy.com.tw/products/nuphy-air75-v3-wireless-low-profile-mechanical-keyboard?variant=51147075354788",
+    "buyLabel": "NuPhy 台灣官網",
     "specs": [
       "類型：75% 矮軸機械鍵盤，Gasket 完整成品",
       "配列：ANSI 75%、84 鍵，保留功能列與方向鍵，無獨立數字區",
@@ -1998,7 +2005,10 @@
       "隨附配件：USB-C 對 C 線、2.4 GHz 接收器、高／低旋鈕模組、螺絲起子、拔鍵／拔軸器、8 顆額外鍵帽；NuFolio 另購"
     ],
     "description": "喜歡薄鍵盤又想感受按下時的段落感，白色英文 75% 款採 Brown Nano 矮茶軸。84 鍵保留方向鍵和功能列，能用藍牙、2.4 GHz 或 USB-C 連線。",
-    "descriptionSources": ["https://nuphy.com.tw/products/nuphy-air75-v3-wireless-low-profile-mechanical-keyboard"],
+    "descriptionSources": [
+      "https://nuphy.com.tw/products/nuphy-air75-v3-wireless-low-profile-mechanical-keyboard",
+      "https://nuphy.com.tw/products/nuphy-air75-v3-wireless-low-profile-mechanical-keyboard?variant=51147075354788"
+    ],
     "pros": [
       "英文 ANSI 75% 保留功能列，節省滑鼠側空間",
       "有線與 2.4 GHz 1000 Hz，可連多種系統",
@@ -2047,7 +2057,7 @@
     },
     "score": 87,
     "voltage": "USB-C 充電／有線供電與內建電池；官方可讀頁未核實額定充電電流",
-    "warranty": "台灣 PChome 正式新品頁明示 1 年保固；海外 NuPhy 購買不等同本通路售後",
+    "warranty": "NuPhy 台灣官網提供 1 年原廠保固，適用範圍依台灣購買憑證。",
     "tags": [
       "辦公推薦",
       "英文鍵帽",
@@ -3290,11 +3300,12 @@
     "score": 89,
     "price": {
       "currency": "TWD",
-      "amount": 6708,
-      "converted": 6708,
+      "amount": 6725,
+      "converted": 6725,
       "basis": "retailer_current",
-      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
-      "note": "Wooting 台灣地區官網 80HE+ 完整成品，ANSI、Tikken Medium、深色塑膠外殼、無旋鈕，合計 NT$6,708。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "confidence": "2027-01-01 核對同版本預購報價及交期",
+      "note": "Wooting 台灣地區官網 80HE+ 預購 NT$6,725，預計 2027 年 2 月上旬起出貨。完整成品為美式 ANSI、Tikken Medium、深色塑膠外殼、無旋鈕。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "preorder": true
     },
     "installation": {
       "status": "not_stated",
@@ -3302,7 +3313,7 @@
     },
     "image": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/80HE-plus/prebuilt-images/80he-plus-prebuilt-ANSI-plastic-dark.webp",
     "buyUrl": "https://wooting.io/configurator/wooting-80he-plus?path=prebuilt&model=53821627760923&knob=none",
-    "buyLabel": "Wooting 官方海外商店（台灣地區）",
+    "buyLabel": "Wooting 官方海外商店（台灣地區預購）",
     "specs": [
       "類型：完整成品霍爾磁軸鍵盤，WK5B-US1-TIK-BK2B；不是Module／裸殼",
       "配列：80% ANSI US、功能列與方向鍵、一般空白鍵，無旋鈕；分裂空白鍵僅Module另案",
@@ -3319,7 +3330,10 @@
       "機身數據補充：官方列346.34×142.8×35mm但未標明軸序，不自行分配長寬高；另明示前緣不含鍵帽高28.6mm；ABS Dark半透明深色上殼／不透明黑下殼、FR4板及Gasket結構"
     ],
     "description": "喜歡傳統長空白鍵的玩家，可選無旋鈕的深色美式英文 80% 成品。預裝 Lekker Tikken Medium 線性磁軸及透光 PBT 鍵帽，有線支援 8K 回報率。",
-    "descriptionSources": ["https://wooting.io/wooting-80he-plus", "https://wooting.io/configurator/wooting-80he-plus?path=prebuilt&model=53821627760923&knob=none"],
+    "descriptionSources": [
+      "https://wooting.io/wooting-80he-plus",
+      "https://wooting.io/configurator/wooting-80he-plus?path=prebuilt&model=53821627760923&knob=none"
+    ],
     "pros": [
       "新Tikken Medium、FR4與內部吸音調整",
       "網頁設定、4組板載與同步8K掃描",
@@ -3391,11 +3405,11 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 3990,
-      "converted": 3990,
+      "amount": 4290,
+      "converted": 4290,
       "basis": "retailer_current",
-      "confidence": "2026-11-03 人工核對同型號、同版本原商品頁或官方SKU API公開報價；供貨、優惠與交期見註記。",
-      "note": "2026-11-03 Keychron台灣所選完整成品/軸體版本3990元，可加車；不採其他軸體、顏色或配件價。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "Keychron 台灣官網 V6 Ultra 8K 黑色注音、Silk POM 紅軸完整成品 NT$4,290，不含加購配件。"
     },
     "installation": {
       "status": "not_stated",
@@ -3599,11 +3613,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 3590,
-      "converted": 3590,
+      "amount": 3790,
+      "converted": 3790,
       "basis": "retailer_current",
-      "confidence": "2026-12-22 核對原商品主區公開價與供貨條件",
-      "note": "Keychron 台灣官網黑色注音靜音紅軸 KBKCK3UH6，單件特價 NT$3,590。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "Keychron 台灣官網 K3 Ultra 黑色注音、Milk POM 靜音紅軸完整成品 NT$3,790。"
     },
     "installation": {
       "status": "not_stated",
@@ -3627,7 +3641,9 @@
       "隨附配件：USB-C線、USB-A對USB-C轉接器、接收器延長座、USB-A2.4GHz接收器、拔鍵／拔軸器、Mac／Windows替換鍵帽、手冊與快速指南；未列市電變壓器"
     ],
     "description": "共用空間偏好輕聲打字，黑色注音 75% 三模鍵盤採 Milk POM 靜音矮紅軸。84 鍵保留功能列，有線或 2.4 GHz 連線可設定至 8000 Hz。",
-    "descriptionSources": ["https://www.keychron.com.tw/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard?variant=48471088234755"],
+    "descriptionSources": [
+      "https://www.keychron.com.tw/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard?variant=48471088234755"
+    ],
     "pros": [
       "台灣官方注音靜音紅完整成品與一年有限保固",
       "有線及2.4GHz最高8K，藍牙可切三裝置",
@@ -3922,8 +3938,8 @@
       "currency": "TWD",
       "converted": 5490,
       "basis": "retailer_current",
-      "confidence": "2026-12-30 三井 KEYAS054A，同料號 3CTown 交叉核對",
-      "note": "三井單把 NT$5,490，頁面標示優惠至 2026 年 12 月 31 日，未扣領券、會員回饋或贈品。可選宅配或門市取貨，取貨請等通知。"
+      "confidence": "2027-01-01 複核同款單件網路價與活動條件",
+      "note": "三井 KEYAS054A 風暴軸單把 NT$5,490，可選宅配或門市取貨。未扣個人券、回饋或贈品。"
     },
     "installation": {
       "status": "not_stated",

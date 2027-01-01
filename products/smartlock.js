@@ -19,18 +19,18 @@
       "currency": "TWD",
       "amount": 17460,
       "converted": 17460,
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心 YMF-40A 單件 NT$17,460。單件 97 折，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。由廠商聯繫確認配送時間。"
+      "note": "Yahoo 購物中心 YMF-40A 單件 NT$17,460。單件 97折，活動至 2027/03/31 23:59:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IAG1Z/000001_1754276294.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YMF-40A-%E5%9B%9B%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480544.html",
     "buyLabel": "Yahoo購物中心",
     "specs": [
-      "指紋/密碼/藍牙/Wi-Fi",
-      "機械鑰匙",
-      "含基本安裝",
-      "Yale 台灣通路"
+      "指紋、密碼與機械鑰匙",
+      "賣場標題與規格的感應卡資訊不一致，購前須確認",
+      "藍牙模組與 Wi-Fi 橋接器為選配",
+      "適用門厚 40–80 mm，含基本安裝"
     ],
     "description": "玄關外就是共用走廊，輸入密碼時可在前後加上其他數字。這款把手鎖保留機械鑰匙，室內安全按鈕也能減少小孩誤開門的機會。",
     "descriptionSources": [
@@ -46,10 +46,10 @@
       "需確認門厚與天地栓"
     ],
     "bestFor": "多數家庭第一次裝主門電子鎖，想要品牌、功能、售後都穩。",
-    "recommendation": "綜合推薦：Yale 品牌口碑與台灣售後較安心，四合一功能加含基本安裝，價格落點比高階人臉款更有 CP。",
+    "recommendation": "綜合推薦：平常用指紋進門，也可用密碼或備用鑰匙。含基本安裝，若要手機開鎖，須把選配模組和門體施工費納入預算。",
     "score": 94,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
-    "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
+    "warranty": "Yahoo 購物中心列原廠保固 3 年，產品故障依原廠條款處理。",
     "tags": [
       "綜合推薦",
       "指紋",
@@ -106,6 +106,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "台灣本島基本安裝。先確認門厚、門向、鎖體及天地栓，改孔、特殊門型與偏遠出勤費另詢。"
     }
   },
   {
@@ -121,26 +125,26 @@
       "currency": "TWD",
       "amount": 16490,
       "converted": 16490,
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心 YMF-30A 單件 NT$16,490。單件 97 折，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。由廠商聯繫確認配送時間。"
+      "note": "Yahoo 購物中心 YMF-30A 單件 NT$16,490。單件 97折，活動至 2027/03/31 23:59:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I5HGS/000001_1733814561.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YMF-30A-%E5%9B%9B%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480538.html",
     "buyLabel": "Yahoo購物中心",
     "specs": [
-      "密碼/卡片",
-      "機械鑰匙",
-      "含基本安裝",
-      "手把式"
+      "密碼、感應卡與機械鑰匙",
+      "把手式主鎖，不支援指紋",
+      "藍牙模組與 Wi-Fi 橋接器為選配",
+      "適用門厚 40–80 mm，含基本安裝"
     ],
     "description": "家人習慣用感應卡進門，運動時想少帶東西，也能改用密碼。這款保留傳統下壓把手和機械鑰匙，若要手機連線需先確認選配模組。",
     "descriptionSources": [
       "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YMF-30A-%E5%9B%9B%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480538.html"
     ],
     "pros": [
-      "Yale 通路能見度高",
-      "PChome 正常新品頁，價格與圖片可查核"
+      "可用密碼或感應卡開門",
+      "附機械鑰匙，賣場列原廠保固 3 年"
     ],
     "cons": [
       "安裝前需確認門型與加價項目",
@@ -150,7 +154,7 @@
     "recommendation": "Yale 入門主鎖：品牌與安裝支援清楚，適合不追求人臉辨識的使用者。",
     "score": 90,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
-    "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
+    "warranty": "Yahoo 購物中心列原廠保固 3 年，產品故障依原廠條款處理。",
     "tags": [
       "Yale",
       "中階",
@@ -207,6 +211,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "台灣本島基本安裝。先確認門厚、門向、鎖體及天地栓，改孔、特殊門型與偏遠出勤費另詢。"
     }
   },
   {
@@ -220,11 +228,11 @@
     "name": "ByYou Pro Apple 認證智能電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 25399,
-      "converted": 25399,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 24129,
+      "converted": 24129,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome ByYou Pro Apple 單件 NT$25,399。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome ByYou Pro Apple 品號公開折扣價 NT$24,129。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS40A900ITUBT/000001_1747374050.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS40-A900ITUBT",
@@ -236,7 +244,10 @@
       "含安裝"
     ],
     "description": "家裡已用 Apple 家庭控制燈光，可把這款通過 Apple 認證的智慧門鎖納入同一套系統。沒帶手機的家人仍能用指紋、卡片或密碼解鎖。",
-    "descriptionSources": ["https://www.jd-lock.com.tw/product/electronic-lock/no.yale-byyoupro/yale-byyou-pro-%E4%B8%89%E8%89%B2%E6%8A%8A%E6%89%8B%E6%99%BA%E6%85%A7%E9%9B%BB%E5%AD%90%E9%8E%96", "https://24h.pchome.com.tw/prod/DQBS40-A900ITUBT"],
+    "descriptionSources": [
+      "https://www.jd-lock.com.tw/product/electronic-lock/no.yale-byyoupro/yale-byyou-pro-%E4%B8%89%E8%89%B2%E6%8A%8A%E6%89%8B%E6%99%BA%E6%85%A7%E9%9B%BB%E5%AD%90%E9%8E%96",
+      "https://24h.pchome.com.tw/prod/DQBS40-A900ITUBT"
+    ],
     "pros": [
       "Apple 生態整合是少見亮點",
       "Yale 售後與品牌信任感高"
@@ -246,7 +257,7 @@
       "Apple 功能需求不高者 CP 較低"
     ],
     "bestFor": "iPhone/Apple Watch 使用者，想把門鎖整合進 Apple 生態。",
-    "recommendation": "Apple 生態推薦：預算較高但使用體驗完整，適合全家都用 Apple 裝置。",
+    "recommendation": "已使用 Apple 家庭且家人也會用卡片或指紋開門，可優先比較這款。賣場標含安裝，仍要先核對門厚、門向、鎖體和天地栓，確認基本安裝以外的改孔加價。",
     "score": 91,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -427,26 +438,26 @@
       "currency": "TWD",
       "amount": 18430,
       "converted": 18430,
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心 YDM-7216A 單件 NT$18,430。單件 97 折，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。由廠商聯繫確認配送時間。"
+      "note": "Yahoo 購物中心 YDM-7216A 單件 NT$18,430。單件 97折，活動至 2027/03/31 23:59:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I5H7X/000001_1733811821.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YDM-7216A-%E4%BA%94%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480545.html",
     "buyLabel": "Yahoo購物中心",
     "specs": [
-      "指紋/密碼/卡片",
-      "藍牙/Wi-Fi",
-      "機械鑰匙",
-      "含基本安裝"
+      "指紋、密碼、感應卡與機械鑰匙",
+      "藍牙模組與 Wi-Fi 橋接器為選配",
+      "指紋與卡片各可登錄 100 組",
+      "適用門厚 40–80 mm，含基本安裝"
     ],
     "description": "玄關想沿用轉動把手的開門習慣，這款可登錄指紋，也能用卡片、密碼或機械鑰匙。若計畫在外操作門鎖，須先確認網路配件。",
     "descriptionSources": [
       "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YDM-7216A-%E4%BA%94%E5%90%88%E4%B8%80%E9%9B%BB%E5%AD%90%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480545.html"
     ],
     "pros": [
-      "Yale 通路能見度高",
-      "PChome 正常新品頁，價格與圖片可查核"
+      "可用密碼或感應卡開門",
+      "附機械鑰匙，賣場列原廠保固 3 年"
     ],
     "cons": [
       "安裝前需確認門型與加價項目",
@@ -456,7 +467,7 @@
     "recommendation": "Yale 均衡款：規格比入門款完整，價格仍低於高階人臉款。",
     "score": 88,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
-    "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
+    "warranty": "Yahoo 購物中心列原廠保固 3 年，產品故障依原廠條款處理。",
     "tags": [
       "五合一",
       "Yale",
@@ -513,6 +524,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "台灣本島基本安裝。先確認門厚、門向、鎖體及天地栓，改孔、特殊門型與偏遠出勤費另詢。"
     }
   },
   {
@@ -528,18 +543,18 @@
       "currency": "TWD",
       "amount": 7760,
       "converted": 7760,
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "note": "Yahoo 購物中心 YDR-343A 單件 NT$7,760。單件 97 折，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。由廠商聯繫確認配送時間。"
+      "note": "Yahoo 購物中心 YDR-343A 單件 NT$7,760。單件 97折，活動至 2027/03/31 23:59:59（台灣時間）。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IAG3B/000001_1754286009.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/Yale%E8%80%B6%E9%AD%AF-YDR-343A-%E9%9B%BB%E5%AD%90%E8%BC%94%E5%8A%A9%E9%8E%96-%E9%99%84%E5%9F%BA%E6%9C%AC%E5%AE%89%E8%A3%9D-11480546.html",
     "buyLabel": "Yahoo購物中心",
     "specs": [
-      "密碼/卡片",
-      "藍牙/Wi-Fi",
-      "輔助鎖",
-      "含基本安裝"
+      "密碼、感應卡",
+      "電子輔助鎖，須搭配原有主鎖",
+      "賣場未列藍牙或 Wi-Fi",
+      "適用門厚 35–90 mm，含基本安裝"
     ],
     "description": "家裡的大門主鎖還很好用，可在門上另裝這款電子輔助鎖。日常能刷卡或輸入密碼，也有入侵警報，安裝前先看原把手上方是否有空間。",
     "descriptionSources": [
@@ -557,7 +572,7 @@
     "recommendation": "Yale 低預算推薦：價格漂亮，但定位是輔助鎖，安全與便利性不能和主鎖直接比較。",
     "score": 82,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
-    "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
+    "warranty": "Yahoo 購物中心列原廠保固 3 年，產品故障依原廠條款處理。",
     "tags": [
       "輔助鎖",
       "低預算",
@@ -614,6 +629,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "台灣本島基本安裝。先確認門厚、門向、鎖體及天地栓，改孔、特殊門型與偏遠出勤費另詢。"
     }
   },
   {
@@ -1757,11 +1776,11 @@
     "name": "X9 指紋把手電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 11400,
-      "converted": 11400,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 10200,
+      "converted": 10200,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome X9 單件 NT$11,400。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome X9 品號公開折扣價 NT$10,200。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JJ8LG/000001_1765347346.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JJ8LG",
@@ -1773,7 +1792,9 @@
       "中價位"
     ],
     "description": "一手提公事包，另一手握上門把就能按指紋解鎖。這款把指紋辨識整合進把手，平時也能刷卡或按密碼，另保留機械鑰匙。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JJ8LG"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900JJ8LG"
+    ],
     "pros": [
       "Lockin 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -1783,7 +1804,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "想要鹿客品牌、但預算不想上人臉旗艦的人。",
-    "recommendation": "Lockin 入門推薦：功能務實、價格合理，適合一般公寓主門。",
+    "recommendation": "想握住把手就能用指紋開門，可先拍門側鎖體和天地栓給師傅看。報價時一併提供門厚與門向，確認基本安裝範圍及改孔、拆舊鎖加價。",
     "score": 86,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -1858,9 +1879,9 @@
       "currency": "TWD",
       "amount": 25175,
       "converted": 25175,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome Halo 單件 NT$25,175。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome Halo 品號公開折扣價 NT$25,175。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JUBVW/000001_1774253039.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JUBVW",
@@ -1872,7 +1893,9 @@
       "高階辨識"
     ],
     "description": "指紋紋路較淺的家人，可改用指靜脈辨識進門。這款推拉式門鎖也能辨識人臉，雙手拿滿物品時便能少一道掏卡片的動作。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JUBVW"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900JUBVW"
+    ],
     "pros": [
       "Lockin 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -1882,7 +1905,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "追求不用手指接觸、辨識方式多元的家庭。",
-    "recommendation": "Lockin 高階款：指靜脈與人臉辨識方便，價格已進旗艦區。",
+    "recommendation": "偏好人臉或指靜脈辨識，請先確認推拉把手與外門間距。提供門厚、門向、鎖體及天地栓照片給師傅，確認基本安裝工項與擴孔加價。",
     "score": 86,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -2132,9 +2155,9 @@
     "price": {
       "currency": "HKD",
       "amount": 9638,
-      "converted": 40700,
+      "converted": 40761,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
+      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
       "note": "2026-12-13 Lockin V7 Max 同規格原購買頁公開價 HKD 9,638，主商品可下單。未扣個人券、點數、刷卡回饋或贈品折價。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "installation": {
@@ -2219,11 +2242,11 @@
     "name": "SHP-P52 推拉式電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 23275,
-      "converted": 23275,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 20825,
+      "converted": 20825,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome SHP-P52 單件 NT$23,275。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome SHP-P52 品號公開折扣價 NT$20,825。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JXYBS/000001_1776909348.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JXYBS",
@@ -2235,7 +2258,9 @@
       "Samsung SHP 系列延伸"
     ],
     "description": "家人習慣不同，有人用手機 App 開鎖，有人出門只帶一張卡，這款推拉鎖兩者都支援。還能使用指紋或密碼，並保留機械鑰匙孔。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JXYBS"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900JXYBS"
+    ],
     "pros": [
       "SHP 系列在電子鎖市場能見度高",
       "推拉式與 APP 功能完整"
@@ -2245,7 +2270,7 @@
       "售後需看台灣代理頁面"
     ],
     "bestFor": "熟悉 Samsung SHP 系列，想買推拉式電子鎖的人。",
-    "recommendation": "SHP 系列代表：品牌脈絡熟悉，功能完整，但要確認代理與保固。",
+    "recommendation": "習慣推拉開門時，先確認門向及把手與外門的間距。請台灣代理商依門厚、鎖體和天地栓評估能否安裝，列明基本安裝、改孔加價和保固範圍。",
     "score": 84,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -2417,9 +2442,9 @@
       "currency": "TWD",
       "amount": 23750,
       "converted": 23750,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome ML660 單件 NT$23,750。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome ML660 品號公開折扣價 NT$23,750。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE4EA900DXNUC/000001_1643338134.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE4E-A900DXNUC",
@@ -2431,7 +2456,9 @@
       "主鎖"
     ],
     "description": "打算把舊大門主鎖換成電子鎖，可讓家人各自使用指紋、卡片或密碼，另留實體鑰匙備用。請師傅先比對原鎖匣和門框扣板位置。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DECE4E-A900DXNUC"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DECE4E-A900DXNUC"
+    ],
     "pros": [
       "dormakaba 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -2441,7 +2468,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "重視鎖具本業品牌、想要四合一主鎖的人。",
-    "recommendation": "專業鎖具品牌推薦：比智慧功能堆料更重視品牌與機構穩定。",
+    "recommendation": "換主鎖前請量門厚、確認門向，對照原鎖體和門框扣板位置。賣場列含基本安裝，天地栓調整、補孔和修改門框是否加價要先問清楚。",
     "score": 86,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -2616,9 +2643,9 @@
       "currency": "TWD",
       "amount": 27540,
       "converted": 27540,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome FA9000 單件 NT$27,540。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome FA9000 品號公開折扣價 NT$27,540。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IAVXZ/000001_1740465068.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IAVXZ",
@@ -2630,7 +2657,9 @@
       "含基本安裝"
     ],
     "description": "下班抱著筆電和文件時，可先用臉部辨識解鎖，再推拉開門。家人也能選密碼、指紋或感應卡，換裝時要確認把手與外門之間的間距。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900IAVXZ"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900IAVXZ"
+    ],
     "pros": [
       "dormakaba 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -2640,7 +2669,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "想要 dormakaba 品牌加人臉辨識的高階主門。",
-    "recommendation": "dormakaba 旗艦推薦：人臉功能到位，但價格高於四合一款。",
+    "recommendation": "想用人臉辨識搭配推拉開門，請先量門厚與把手間距。再依門向、鎖體和天地栓確認能否直接換裝，並詢問基本安裝以外的施工加價。",
     "score": 86,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -2824,9 +2853,9 @@
       "currency": "TWD",
       "amount": 14250,
       "converted": 14250,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome MI-6450 單件 NT$14,250。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome MI-6450 品號公開折扣價 NT$14,250。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900ILR3T/000001_1767087495.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900ILR3T",
@@ -2838,7 +2867,9 @@
       "三合一"
     ],
     "description": "不想登錄指紋也能把大門換成電子主鎖。平常刷卡進門，臨時下樓拿包裹沒帶卡時可輸入密碼，另有機械鑰匙可供備用。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900ILR3T"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900ILR3T"
+    ],
     "pros": [
       "Milre 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -2848,7 +2879,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "偏好簡單穩定開鎖方式，不需要指紋的人。",
-    "recommendation": "Milre 主鎖入門：功能單純、價格中等，適合不想要太多智慧功能的人。",
+    "recommendation": "家人用卡片或密碼即可進門時，可先比較這款主鎖。賣場列含基本安裝，請先核對門厚、門向、鎖體和天地栓，另確認拆舊鎖及改孔加價。",
     "score": 79,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -3024,10 +3055,10 @@
     "name": "FB63M 精簡電子智慧門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 14500,
-      "converted": 14500,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome FB63M 單件 NT$14,500。未另扣個人券、點數或信用卡回饋。",
+      "amount": 13775,
+      "converted": 13775,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome FB63M 品號公開折扣價 NT$13,775。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900I8ITU/000001_1753416985.jpg",
@@ -3040,7 +3071,10 @@
       "含安裝依頁面"
     ],
     "description": "三合一通風門或橫拉門的門框太窄，可先比對寬 3.7 公分的窄面板。這款把手鎖支援指紋開門，仍需確認門扇結構和鎖匣能否配合。",
-    "descriptionSources": ["https://www.fibrekey.com/tw/ProductDetail/1014/FB63M", "https://24h.pchome.com.tw/prod/DQBS4N-A900I8ITU"],
+    "descriptionSources": [
+      "https://www.fibrekey.com/tw/ProductDetail/1014/FB63M",
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900I8ITU"
+    ],
     "pros": [
       "FIBRE 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -3050,7 +3084,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "門框較窄或一般電子鎖不好裝的門型。",
-    "recommendation": "窄框門推薦：FIBRE 精簡系列對特殊門型更友善，安裝前仍要丈量。",
+    "recommendation": "窄框門先量可用寬度和門厚，將門向、鎖體和天地栓資料交給師傅確認。通風門或橫拉門還要先問清基本安裝範圍與特殊門型加價。",
     "score": 84,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -3229,11 +3263,11 @@
     "name": "FB90 築韻掌靜脈貓眼電子門鎖",
     "price": {
       "currency": "TWD",
-      "amount": 42000,
-      "converted": 42000,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 39900,
+      "converted": 39900,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome FB90 單件 NT$42,000。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome FB90 品號公開折扣價 NT$39,900。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J43AP/000001_1764829802.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900J43AP",
@@ -3245,7 +3279,9 @@
       "防水/抗菌"
     ],
     "description": "有人按門鈴時想先看再回應，可透過電子貓眼查看訪客，連線後還能遠距通話。回到家可選擇掌靜脈或人臉辨識，減少摸索鑰匙的時間。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900J43AP"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900J43AP"
+    ],
     "pros": [
       "規格完整，適合追求旗艦功能",
       "辨識方式多元"
@@ -3255,7 +3291,7 @@
       "功能多，安裝與設定品質更重要"
     ],
     "bestFor": "願意為掌靜脈、貓眼與遠端通話一次到位付費的人。",
-    "recommendation": "FIBRE 旗艦款：功能很滿，但 CP 不如 FB70X 或 Yale YMF-40A。",
+    "recommendation": "常需遠距應門，可把電子貓眼和掌靜脈辨識列入預算。請師傅先量門厚，核對門向、鎖體及天地栓，問清基本安裝含哪些工項和擴孔加價。",
     "score": 82,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -3641,9 +3677,9 @@
       "currency": "TWD",
       "amount": 11400,
       "converted": 11400,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome Latch Plus 單件 NT$11,400。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome Latch Plus 品號公開折扣價 NT$11,400。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DECE2SA900B5V4Y/000001_1614234907.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DECE2S-A900B5V4Y",
@@ -3655,7 +3691,9 @@
       "美國品牌"
     ],
     "description": "偏好握住把手再開門，又想把鑰匙留在家裡，可選 Latch Plus 指紋款。除了指紋還能用密碼或手機操作，需先比對門上的舊鎖孔位。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DECE2S-A900B5V4Y"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DECE2S-A900B5V4Y"
+    ],
     "pros": [
       "Lockly 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -3665,7 +3703,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "偏好美系品牌與把手款外型的人。",
-    "recommendation": "美系品牌補位：價格合理，但台灣安裝與售後要比日韓大牌多確認。",
+    "recommendation": "想在原把手位置換裝指紋鎖，先拍舊孔位並提供門厚、門向、鎖體及天地栓資料。確認台灣維修窗口、基本安裝費和補孔加價後再下單。",
     "score": 80,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -4146,10 +4184,10 @@
     "name": "3E 小島快鎖 Z 電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 6490,
-      "converted": 6490,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome Z 單件 NT$6,490。未另扣個人券、點數或信用卡回饋。",
+      "amount": 6165,
+      "converted": 6165,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Z 品號公開折扣價 NT$6,165。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS3CA900HOV94/000001_1722063380.jpg",
@@ -4162,7 +4200,10 @@
       "台灣通路"
     ],
     "description": "比起記住一長串數字，更習慣在螢幕上畫圖形，可用滑動圖形解鎖。小島快鎖 Z 屬於輔助鎖，保留原主鎖時需先確認門上能否加裝。",
-    "descriptionSources": ["https://www.3elock.com/products/t1", "https://24h.pchome.com.tw/prod/DQBS3C-A900HOV94"],
+    "descriptionSources": [
+      "https://www.3elock.com/products/t1",
+      "https://24h.pchome.com.tw/prod/DQBS3C-A900HOV94"
+    ],
     "pros": [
       "3E 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4172,7 +4213,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "預算很低、需要基本電子鎖功能的人。",
-    "recommendation": "低價補位：價格最低之一，但售後與安裝細節要先問清楚。",
+    "recommendation": "想保留主鎖並加裝圖形解鎖功能，先確認原鎖體附近有無足夠空間。量好門厚、核對門向及天地栓位置，再詢問基本安裝和另開孔的加價。",
     "score": 76,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -4247,9 +4288,9 @@
       "currency": "TWD",
       "amount": 23750,
       "converted": 23750,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome T9 Plus+ 單件 NT$23,750。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome T9 Plus+ 品號公開折扣價 NT$23,750。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K03FM/000001_1778558520.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K03FM",
@@ -4261,7 +4302,9 @@
       "含基本安裝"
     ],
     "description": "手指紋路不易辨識，又想直接用手開門，可選掌靜脈辨識。這款 T9 Plus+ 為 Wi-Fi 版，規劃連網功能前可先確認玄關的無線訊號。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900K03FM"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900K03FM"
+    ],
     "pros": [
       "3E 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4271,7 +4314,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "想要掌靜脈等高階功能、但不想買國際大牌的人。",
-    "recommendation": "功能型高階款：規格很多，品牌售後與安裝口碑需自行再確認。",
+    "recommendation": "想用掌靜脈和 Wi-Fi 功能，可在門口先試無線訊號。賣場列含基本安裝，仍須核對門厚、門向、鎖體和天地栓，確認特殊門型加價。",
     "score": 80,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -4346,9 +4389,9 @@
       "currency": "TWD",
       "amount": 30248,
       "converted": 30248,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome TK 單件 NT$30,248。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome TK 品號公開折扣價 NT$30,248。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JG66I/000001_1771990337.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JG66I",
@@ -4360,7 +4403,10 @@
       "九合一"
     ],
     "description": "全家共用一扇大門，有人習慣刷臉，有人偏好伸出手掌。這款 Wi-Fi 電子鎖支援人臉、掌靜脈與指紋辨識，另有實體鑰匙可備用。",
-    "descriptionSources": ["https://www.jsddl.com.tw/product-213.html", "https://24h.pchome.com.tw/prod/DQBS4N-A900JG66I"],
+    "descriptionSources": [
+      "https://www.jsddl.com.tw/product-213.html",
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900JG66I"
+    ],
     "pros": [
       "3E 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4370,7 +4416,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "想用一台電子鎖一次取得多種生物辨識的人。",
-    "recommendation": "規格堆料款：功能完整但價格高，建議重視安裝服務者再選。",
+    "recommendation": "全家需要多種辨識方式時，可比較人臉及掌靜脈操作。請師傅依門厚、門向、鎖體和天地栓評估施工，基本安裝、改孔和到府設定是否加價宜分開詢問。",
     "score": 79,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -4445,9 +4491,9 @@
       "currency": "TWD",
       "amount": 14155,
       "converted": 14155,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome T12 單件 NT$14,155。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome T12 品號公開折扣價 NT$14,155。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900IDEPI/000001_1748323634.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900IDEPI",
@@ -4459,7 +4505,10 @@
       "含基本安裝，門向、天地栓與特殊施工費用請事先確認"
     ],
     "description": "家事服務人員臨時到訪，可透過手機安排臨時密碼，平時則能握住大把手以指紋進門。此款適用門厚 40 至 120 毫米，天地栓需另行評估。",
-    "descriptionSources": ["https://moorgentaiwan.com/product/moorgen-t12", "https://24h.pchome.com.tw/prod/DQBS4N-A900IDEPI"],
+    "descriptionSources": [
+      "https://moorgentaiwan.com/product/moorgen-t12",
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900IDEPI"
+    ],
     "pros": [
       "moorgen 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4552,10 +4601,10 @@
     "name": "DJS-SK07 全自動智慧電子鎖",
     "price": {
       "currency": "TWD",
-      "amount": 22230,
-      "converted": 22230,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome DJS-SK07 單件 NT$22,230。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
+      "amount": 19890,
+      "converted": 19890,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome DJS-SK07 品號公開折扣價 NT$19,890。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900J5GYW/000001_1755762130.jpg",
@@ -4568,7 +4617,10 @@
       "台灣通路"
     ],
     "description": "常在出門後想起自己有沒有鎖門，這款關門後會自動上鎖，未能順利上鎖時會發出提示音。若要透過手機遠端操作，須加購網路閘道器。",
-    "descriptionSources": ["https://www.djs.com.tw/product_view_199.html", "https://24h.pchome.com.tw/prod/DQBS4N-A900J5GYW"],
+    "descriptionSources": [
+      "https://www.djs.com.tw/product_view_199.html",
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900J5GYW"
+    ],
     "pros": [
       "KingNet 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4578,7 +4630,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "偏好監控/門禁通路品牌，想一起規劃門口安全的人。",
-    "recommendation": "門禁通路備選：適合已使用 KingNet/帝網系統的人。",
+    "recommendation": "重視關門後自動上鎖時，先確認門框扣板能否對準鎖體。提供門厚、門向及天地栓位置，請店家分列基本安裝、調整門框加價及選配閘道器費用。",
     "score": 78,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -4653,9 +4705,9 @@
       "currency": "TWD",
       "amount": 32138,
       "converted": 32138,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome Z2 單件 NT$32,138。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome Z2 品號公開折扣價 NT$32,138。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900JISCM/000001_1780306235.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900JISCM",
@@ -4667,7 +4719,9 @@
       "高階款"
     ],
     "description": "家人作息錯開，深夜回家時會在意鎖體聲響，可考慮有靜音設計的指靜脈門鎖。內建電子貓眼，白天也能在屋內查看來訪的人。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900JISCM"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900JISCM"
+    ],
     "pros": [
       "arpha 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4677,7 +4731,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "想要指靜脈、貓眼與靜音設計的人。",
-    "recommendation": "高階特色款：規格亮眼，但品牌與售後要先確認。",
+    "recommendation": "在意夜間開門聲響，可先試聽實際運轉聲。請師傅確認電子貓眼的安裝高度、門厚、門向、鎖體與天地栓，再核對基本安裝範圍及改孔加價。",
     "score": 78,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -4752,9 +4806,9 @@
       "currency": "TWD",
       "amount": 31160,
       "converted": 31160,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome A50 單件 NT$31,160。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome A50 品號公開折扣價 NT$31,160。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2WIC/000001_1783308785.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBS4N-A900K2WIC",
@@ -4766,7 +4820,9 @@
       "高階款"
     ],
     "description": "暖色系玄關想搭配摩卡棕門鎖，這款提供人臉、指紋及掌靜脈辨識。手上抱著大包裹時可刷臉，不想登錄人臉的家人則能選手掌。",
-    "descriptionSources": ["https://24h.pchome.com.tw/prod/DQBS4N-A900K2WIC"],
+    "descriptionSources": [
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900K2WIC"
+    ],
     "pros": [
       "Chatlock 通路能見度高",
       "PChome 正常新品頁，價格與圖片可查核"
@@ -4776,7 +4832,7 @@
       "實際保固與基本安裝範圍以購買頁為準"
     ],
     "bestFor": "預算高、想要日本製與多重辨識功能的人。",
-    "recommendation": "日本製高階參考：規格與價格都很高，適合有特殊偏好者。",
+    "recommendation": "想配合玄關色調並使用多種辨識方式，可先看摩卡棕實品。提供門厚、門向、鎖體及天地栓照片，確認基本安裝費、特殊門型加價和保固窗口。",
     "score": 77,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",
@@ -4851,8 +4907,8 @@
       "currency": "TWD",
       "amount": 30210,
       "converted": 30210,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 PChome A90 單件 NT$30,210。所列金額已按 95 折計算，活動至 2026/12/31 23:59:59（台灣時間）。未另扣個人券、點數或信用卡回饋。",
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome A90 品號公開折扣價 NT$30,210。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DQBS4NA900K2STR/000001_1783309040.jpg",
@@ -4865,7 +4921,10 @@
       "旗艦款"
     ],
     "description": "木紋大門想保留一致的質感，可搭配 A90 木紋款。家人可依習慣使用掌靜脈、指紋或人臉辨識，安裝前要確認面板能否遮住舊鎖孔。",
-    "descriptionSources": ["https://home-key.com.tw/product-details.php?id=912", "https://24h.pchome.com.tw/prod/DQBS4N-A900K2STR"],
+    "descriptionSources": [
+      "https://home-key.com.tw/product-details.php?id=912",
+      "https://24h.pchome.com.tw/prod/DQBS4N-A900K2STR"
+    ],
     "pros": [
       "功能規格最滿",
       "日本製與外觀用料有特色"
@@ -4875,7 +4934,7 @@
       "CP 值不如中階品牌款"
     ],
     "bestFor": "想買頂級規格、預算不是主要限制的人。",
-    "recommendation": "頂級規格參考：適合看天花板，不是本類 CP 首選。",
+    "recommendation": "更換木紋門上的舊鎖，先比對新面板能否遮住原孔。請師傅核對門厚、門向、鎖體及天地栓，確認基本安裝是否含拆舊鎖和修孔加價。",
     "score": 76,
     "voltage": "多為電池供電；需確認門厚、門向、鎖體與是否有天地栓",
     "warranty": "依 PChome 商品頁、原廠或台灣代理保固與安裝條款",

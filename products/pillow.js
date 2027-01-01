@@ -1190,6 +1190,11 @@
   {
     const product = products.find(({ id }) => id === "pillow-ikea-rosenskarm");
     Object.assign(product, {
+      "recommendation": "側睡和仰睡可分別試兩側高度。枕面 33 × 50 公分，翻身幅度大的人宜先確認空間和試用條款。",
+      "pros": [
+        "雙密度記憶泡棉",
+        "兩側分別高 11 和 9 公分，可調換方向試躺"
+      ],
       "price": {
         "currency": "TWD",
         "amount": 499,

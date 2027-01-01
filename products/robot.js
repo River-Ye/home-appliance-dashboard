@@ -16,10 +16,10 @@
     "name": "全能機械手臂旗艦掃拖王者",
     "price": {
       "currency": "TWD",
-      "amount": 33112,
-      "converted": 33112,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同Saros Z70公開價NT$33,112，未另扣個人券、點數與信用卡回饋。",
+      "amount": 33111,
+      "converted": 33111,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Saros Z70 品號公開報價 NT$33,111。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900IGHHM/000001_1782870336.jpg",
@@ -44,7 +44,7 @@
       "大型基站需要確認家中擺放空間"
     ],
     "bestFor": "想一次買到品牌最高階掃拖體驗、家中面積較大或有毛髮與拖地需求的人。",
-    "recommendation": "旗艦展示型：機械手臂與超薄設計很吸睛，但價格高，綜合 CP 不如 Qrevo Curv 2 Flow。",
+    "recommendation": "地上常有襪子擋住吸塵路線時，可先看買家實測手臂移物後的補掃效果。若只需要清掃低矮家具下方，建議比較其他薄型機種，再決定是否負擔手臂的價差和維修費。",
     "score": 94,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -314,11 +314,11 @@
     "name": "跨越奇兵旗艦越障掃拖王者",
     "price": {
       "currency": "TWD",
-      "amount": 32980,
-      "converted": 32980,
-      "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
+      "amount": 29980,
+      "converted": 29980,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-24 PChome 同Saros 20公開價NT$32,980，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome Saros 20 品號公開報價 NT$29,980。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL1CA900JMMCO/000001_1769061975.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL1C-A900JMMCO",
@@ -330,7 +330,9 @@
       "雙重防纏繞"
     ],
     "description": "房間入口有兩道門檻時，機身可分段抬升，在測試條件下能依序跨過 4.5 和 4.3 公分。家有長髮成員，也能利用雙重防纏繞設計減少清理刷頭的次數。",
-    "descriptionSources": ["https://taiwan.roborock.com/pages/roborock-saros-20"],
+    "descriptionSources": [
+      "https://taiwan.roborock.com/pages/roborock-saros-20"
+    ],
     "pros": [
       "規格完整、清潔自動化程度高",
       "避障、拖地或基站通常是品牌當代主力"
@@ -340,7 +342,7 @@
       "大型基站需要確認家中擺放空間"
     ],
     "bestFor": "想一次買到品牌最高階掃拖體驗、家中面積較大或有毛髮與拖地需求的人。",
-    "recommendation": "Roborock 當代旗艦代表：比 Z70 更聚焦吸力、越障與日常穩定性，適合家中門檻多的人。",
+    "recommendation": "家中有雙門檻又常清理長髮，可為分段越障和防纏繞設計多留預算。先量兩階高度，再比對相似格局的使用評價，並向代理商詢問耗材費及基站保固。",
     "score": 94,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -729,11 +731,11 @@
     "name": "無限續航滾筒洗地機器人",
     "price": {
       "currency": "TWD",
-      "amount": 14999,
-      "converted": 14999,
+      "amount": 17999,
+      "converted": 17999,
       "basis": "retailer_current",
-      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
-      "note": "PChome DEEBOT X11 PRO 單件 NT$14,999。已折 NT$3,000，活動至 2026/12/31 10:00:59（台灣時間）。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome DEEBOT X11 PRO 單件報價 NT$17,999。水箱版，排除上下水版。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0LA900J5HJ0/000001_1766715791.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900JU2MC",
@@ -1441,10 +1443,10 @@
     "name": "滾筒洗地旗艦掃拖機器人",
     "price": {
       "currency": "EUR",
-      "amount": 899,
-      "converted": 31563,
-      "confidence": "2026-12-25 核對原商品主區公開價與供貨條件；ExchangeRate-API 2026-12-31 匯率換算",
-      "note": "2026-12-25 Narwal 德國官網 Flow 2 黑色標準基站套裝 EUR 899。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "amount": 949,
+      "converted": 33278,
+      "confidence": "2027-01-01 核對同版本單件或套裝售價與供貨條件，依 ExchangeRate-API 2027-01-01 匯率換算",
+      "note": "Narwal 德國官網黑色標準基站套裝含當地稅 EUR 949。精簡基站款另有預購交期。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
     "image": "https://de.narwal.com/cdn/shop/files/narwal-flow-2-saugroboter-mit-selbstreinigung-9224922_1200x1200.png?v=1781597108",
@@ -1469,7 +1471,7 @@
       "需確認電壓、插頭、耗材與台灣保固"
     ],
     "bestFor": "想追新款、可接受海外購買與保固風險，並願意自行確認電壓與耗材的人。",
-    "recommendation": "海外參考：用來對照 Narwal 台灣上市機種與同級旗艦功能差異。",
+    "recommendation": "常清理廚房油漬，可參考德國版滾筒洗地的使用評價。比較台灣機種時要加計運費和進口稅，並先查清基站電壓、插頭、耗材和海外送修成本。",
     "score": 90,
     "voltage": "海外版本，需確認 100-240V、插頭與變壓器需求",
     "warranty": "可能無台灣保固，購買前需向通路確認",
@@ -1543,8 +1545,8 @@
     "price": {
       "currency": "USD",
       "amount": 551.69,
-      "converted": 18268,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 18299,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2027-01-01 匯率換算",
       "note": "2026-12-15 Geekbuying 灰色 528438 缺貨，外連其他通路的金額不適用。 保留先前參考價 USD 551.69，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -2040,11 +2042,11 @@
     "name": "12 合 1 自清潔 AI 掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 27912,
-      "converted": 27912,
-      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
+      "amount": 27990,
+      "converted": 27990,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "PChome Omni S2 單件 NT$27,912。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome Omni S2 品號公開報價 NT$27,990。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900JOEN3/000001_1782120334.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900JOEN3",
@@ -2147,11 +2149,11 @@
     "name": "自清潔掃拖一體全能機器人",
     "price": {
       "currency": "TWD",
-      "amount": 11112,
-      "converted": 11112,
-      "confidence": "2026-12-30 核對主商品單件售價及供貨條件",
+      "amount": 11111,
+      "converted": 11111,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "PChome Omni E25 單件 NT$11,112。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome Omni E25 品號公開報價 NT$11,111。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900IUBA2/000001_1782120226.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMBL2D-A900IUBA2",
@@ -2254,11 +2256,11 @@
     "name": "自清潔掃拖一體全能機器人",
     "price": {
       "currency": "TWD",
-      "amount": 13217,
-      "converted": 13217,
-      "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
-      "note": "Yahoo 購物中心黑色 Omni C28，單件 95折 NT$13,217。本商品刊登至 2027/02/12 16:18:59，早於活動截止時間 2027/03/31 23:59:59（台灣時間）。未扣點數或個人回饋。",
-      "basis": "retailer_current"
+      "amount": 12341,
+      "converted": 12341,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 Omni C28 單件 NT$12,341。單件 95折，活動至 2027/03/31 23:59:59（台灣時間）。本商品刊登較早截止，至 2027/02/12 16:18:59。黑色款。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL2DA900K13C9/000001_1782120164.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/eufy-Omni-C28-%E8%87%AA%E6%B8%85%E6%BD%94%E6%8E%83%E6%8B%96%E4%B8%80%E9%AB%94%E5%85%A8%E8%83%BD%E6%A9%9F%E5%99%A8%E4%BA%BA-%E9%BB%91-11990604.html",
@@ -2266,8 +2268,8 @@
     "specs": [
       "自清潔基站",
       "掃拖一體",
-      "白色機身",
-      "全能入門定位"
+      "活水洗地",
+      "伸縮滾刷"
     ],
     "description": "每天遛狗回來都得擦玄關，活水洗地能帶走鞋印和爪印，伸縮滾刷也有助於處理散落的毛髮。清掃後可交給基站自動清潔。",
     "descriptionSources": [
@@ -2282,10 +2284,10 @@
       "部分新功能會留給旗艦款"
     ],
     "bestFor": "想要全能基站與高階清潔體驗，但不想把預算推到最高的人。",
-    "recommendation": "eufy 高 CP 補位：價格低於 E25/S2，適合先上自清潔基站但不追最高規格的人。",
+    "recommendation": "家裡常有寵物腳印和落毛，可把 C28 與 E25 的活水洗地、伸縮滾刷和耗材費一起比較。購前先看同款買家的貼邊清掃評價，並確認基站送修方式。",
     "score": 85,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "請向 Yahoo 購物中心的供應商確認台灣保固及基站送修方式",
     "tags": [
       "次旗艦",
       "CP 值",
@@ -2454,11 +2456,11 @@
     "name": "極薄滾筒掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 16990,
-      "converted": 16990,
+      "amount": 14990,
+      "converted": 14990,
       "basis": "retailer_current",
-      "confidence": "2026-11-13 人工核對原商品主區公開報價及供貨條件。",
-      "note": "MOVA 台灣同型 S70 Roller 白色主購買區 NT$16,990、原價 NT$38,990，加入購物車可用；其他款和耗材、贈品不計入。"
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "note": "MOVA 台灣商城白色 S70 Roller 單組 NT$14,990，包含全能基站。未計入吹風機加購或其他套裝。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL5WA900K13VT/000001_1779264098.jpg",
     "buyUrl": "https://tw.mova.tech/collections/mova-robot-vacuums/products/mova-s70-roller",
@@ -2470,20 +2472,22 @@
       "貼邊清潔"
     ],
     "description": "餐邊櫃底的餅乾碎屑和牆邊的醬汁痕跡，能用薄型機身搭配貼邊滾筒一次處理。櫃腳附近空間夠寬，機器人就能沿著櫃身掃拖。",
-    "descriptionSources": ["https://tw.mova.tech/collections/mova-robot-vacuums/products/mova-s70-roller"],
+    "descriptionSources": [
+      "https://tw.mova.tech/collections/mova-robot-vacuums/products/mova-s70-roller"
+    ],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
     ],
     "cons": [
-      "避障、越障或拖地細節可能少一階",
-      "部分新功能會留給旗艦款"
+      "清理櫃腳的效果和櫃底淨空有關，購前宜比對家具高度相近的使用評價",
+      "滾筒和污水箱仍需定期清理"
     ],
     "bestFor": "想要全能基站與高階清潔體驗，但不想把預算推到最高的人。",
-    "recommendation": "MOVA 次旗艦補位：想要 S70 系列滾筒拖地，但預算不想上 Ultra 時更有 CP 值。",
+    "recommendation": "想處理櫃底灰塵與餐桌旁的液體髒污，可比較這款 9 公分機身與滾筒清洗基站。購前先量櫃底淨高，參考同款買家的貼邊清掃評價，並把耗材、污水箱清理與過保維修列入預算。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "MOVA 台灣商城標示恆隆行售後服務及兩年保固，耗材與維修範圍依保證書。",
     "tags": [
       "次旗艦",
       "極薄",
@@ -2751,8 +2755,8 @@
     "price": {
       "currency": "USD",
       "amount": 549.99,
-      "converted": 18211,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 18243,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
       "note": "2026-12-15 原購買頁回傳 HTTP 403，無法核實同版本價格及庫存。 保留先前參考價 USD 549.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "retained": true
@@ -2954,8 +2958,8 @@
     "price": {
       "currency": "USD",
       "amount": 399.99,
-      "converted": 13244,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2026-12-31 匯率換算",
+      "converted": 13267,
+      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價；ExchangeRate-API 2027-01-01 匯率換算",
       "note": "2026-12-15 原購買頁回傳 HTTP 429，無法核實同版本價格及庫存。 保留先前參考價 USD 399.99，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current",
       "retained": true
@@ -3043,11 +3047,11 @@
     "name": "Xiaomi 掃拖機器人 6 Max",
     "price": {
       "currency": "TWD",
-      "amount": 23999,
-      "converted": 23999,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 Yahoo 購物中心 6 Max 單件 NT$23,999。未另扣個人券、點數或信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 21999,
+      "converted": 21999,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 6 Max 單件 NT$21,999。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/5A801ABE6A-SP-22823743.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/%E5%B0%8F%E7%B1%B3-Xiaomi-%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-6-Max-%E5%AE%98%E6%96%B9%E6%97%97%E8%89%A6%E9%A4%A8-12134974.html",
@@ -3061,7 +3065,10 @@
       "6400mAh 電池；全方位工作站"
     ],
     "description": "廚房門口有較高的單層門檻，這款在測試條件下最高可跨約 6 公分。進到廚房後，邊刷、滾筒與小圓拖布還能向外延伸，清理櫥櫃邊緣。",
-    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-robot-vacuum-6-max/specs/", "https://tw.buy.yahoo.com/gdsale/%E5%B0%8F%E7%B1%B3-Xiaomi-%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-6-Max-%E5%AE%98%E6%96%B9%E6%97%97%E8%89%A6%E9%A4%A8-12134974.html"],
+    "descriptionSources": [
+      "https://www.mi.com/tw/product/xiaomi-robot-vacuum-6-max/specs/",
+      "https://tw.buy.yahoo.com/gdsale/%E5%B0%8F%E7%B1%B3-Xiaomi-%E6%8E%83%E6%8B%96%E6%A9%9F%E5%99%A8%E4%BA%BA-6-Max-%E5%AE%98%E6%96%B9%E6%97%97%E8%89%A6%E9%A4%A8-12134974.html"
+    ],
     "pros": [
       "台灣官方規格與可信通路新品頁完整",
       "吸力、貼邊覆蓋、越障與低矮空間清潔規格突出",
@@ -3073,10 +3080,10 @@
       "工作站體積大，購買前需確認進排水箱操作與擺放空間"
     ],
     "bestFor": "想比較台灣可購買新一代滾刷掃拖旗艦，重視越障、貼邊與基站自清潔的人。",
-    "recommendation": "新品補充：6 Max 規格完整且台灣通路已可購買，但上市時間短，先列入旗艦比較池並持續追蹤實際口碑與價格。",
+    "recommendation": "門檻高且廚房常有污漬，可評估越障和活水滾刷是否值得加價。單階最高 6 公分是測試結果，長期使用評價仍少，購前要確認耗材費和基站送修方式。",
     "score": 92,
     "voltage": "工作站 100-120V、50/60Hz；台灣規格頁標示",
-    "warranty": "依小米台灣與 PChome/供應商頁面",
+    "warranty": "Yahoo 購物中心列原廠保固 1 年，範圍為新品瑕疵。基站與耗材的保固條件請向小米台灣確認。",
     "tags": [
       "Xiaomi",
       "滾刷洗地",
@@ -3371,11 +3378,11 @@
     "name": "Xiaomi 掃拖機器人 H50 Pro",
     "price": {
       "currency": "TWD",
-      "amount": 10999,
-      "converted": 10999,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
-      "note": "2026-12-29 Yahoo 購物中心 H50 Pro 單件 NT$10,999。未另扣個人券、點數或信用卡回饋。",
-      "basis": "retailer_current"
+      "amount": 9799,
+      "converted": 9799,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "basis": "retailer_current",
+      "note": "Yahoo 購物中心 H50 Pro 單件 NT$9,799。未扣個人券、點數或信用卡回饋。"
     },
     "image": "https://img.yec.tw/zp/MerchandiseImages/DBA14833A1-SP-22450109.jpg",
     "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12003487",
@@ -3389,7 +3396,9 @@
       "全能基站：洗烘、集塵與底盤清潔"
     ],
     "description": "櫃腳邊常有頭髮和棉絮，掃地和拖地各有一支機械臂能往外伸。主刷與邊刷都採防纏繞設計，適合常得用剪刀清理刷毛的家庭。",
-    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-robot-vacuum-h50-pro/"],
+    "descriptionSources": [
+      "https://www.mi.com/tw/product/xiaomi-robot-vacuum-h50-pro/"
+    ],
     "pros": [
       "台灣官方型號與可信自營通路可買",
       "萬元級具全能基站、結構光與雙機械臂",
@@ -3401,7 +3410,7 @@
       "水箱與底盤仍需定期人工清潔"
     ],
     "bestFor": "預算約一萬元、想要台灣公司貨全能基站與基本避障的人。",
-    "recommendation": "新品補充：H50 Pro 不是 6 Max 後繼，而是更平價的中階全能基站選擇；CP 值突出，但建議保留退換貨期實測基站感測與邊角清潔。",
+    "recommendation": "預算有限又常清理牆角落髮，可先比較雙臂外伸和防纏繞效果。已有零星污水箱偵測回報，收貨後宜及早試用基站，並向通路確認退換貨與維修方式。",
     "score": 89,
     "voltage": "工作站 100–120V、50/60Hz；台灣官方規格",
     "warranty": "Yahoo 自營賣場標示 1 年保固，範圍依原廠及通路條款，請保留購買證明。",
@@ -3742,9 +3751,11 @@
       "支援 Tapo App、多樓層地圖、禁區、房間與排程清掃"
     ],
     "description": "透天住家可以在手機上分樓層存地圖，平日排程清掃客廳，週末再把機器搬上樓清臥室。這款附自動集塵座，可將灰塵收進 3 公升集塵袋。",
-    "descriptionSources": ["https://www.tp-link.com/tw/smart-home/robot-vacuum/tapo-rv30-max-plus/v1%20%28black%29/"],
+    "descriptionSources": [
+      "https://www.tp-link.com/tw/smart-home/robot-vacuum/tapo-rv30-max-plus/v1%20%28black%29/"
+    ],
     "pros": [
-      "5300Pa、LiDAR 與自動集塵在價格帶內規格突出",
+      "5300 Pa 吸力搭配 LiDAR 導航與自動集塵",
       "3L 集塵袋減少日常倒塵頻率",
       "可與既有 Tapo 智慧家庭 App 共用，台灣官方保固政策明確"
     ],
@@ -3754,7 +3765,7 @@
       "Reddit exact-model 曾出現少數地圖、拖地導航或回座候選，但同症狀未達 6 人且只集中單一網站；建議到貨後完整測試地圖與回座"
     ],
     "bestFor": "想用入門預算取得 LiDAR 與自動集塵，家中已有 Tapo 裝置且願意自行整理線材、定期清洗拖布的使用者。",
-    "recommendation": "自動集塵 CP 推薦：用低價補上 5300Pa、LiDAR 與 3L 集塵，適合和高階全能基座清楚比較功能取捨。",
+    "recommendation": "透天住家可比較分層地圖和 3 公升集塵袋的便利性。先確認 Plus 版含集塵座的供貨、集塵袋成本及台灣維修，再參考同款使用評價。",
     "releaseDate": "2024-11-14",
     "historicalLow": {
       "status": "found",
@@ -3853,9 +3864,11 @@
       "機器人集塵盒 0.3L、水箱 0.1L；110V / 60Hz、CNS 690 接地插頭"
     ],
     "description": "想在晚餐後一口氣清完廚房和餐廳，雙旋轉拖布能伸向櫥櫃底邊。基座可自動添加清潔劑、補水和回收污水，再用熱水洗布與熱風烘乾。",
-    "descriptionSources": ["https://www.electrolux.com.tw/appliances/robot-vacuums/efr81223/"],
+    "descriptionSources": [
+      "https://www.electrolux.com.tw/appliances/robot-vacuums/efr81223/"
+    ],
     "pros": [
-      "官方現貨、110V / 60Hz 與掃地機器人 2 年保固均有明確台灣證據",
+      "台灣規格 110V／60Hz，掃地機器人原廠保固兩年",
       "自動集塵、補水、加清潔劑、洗布與烘乾整合完整",
       "LiDAR、雙線雷射、AI 攝影鏡頭與 20mm 越障兼顧導航和避障"
     ],
@@ -3941,11 +3954,11 @@
     "name": "Xiaomi 掃拖機器人 6",
     "price": {
       "currency": "TWD",
-      "amount": 15999,
-      "converted": 15999,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 14999,
+      "converted": 14999,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome PV32GL 單件 NT$15,999。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome PV32GL 品號公開報價 NT$14,999。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -3964,7 +3977,9 @@
       "基座輸入 100–120V／50–60Hz；集塵 600W、熱水洗布 1,250W、烘乾充電 145W"
     ],
     "description": "家中有孩子常在地上玩，鏡頭能協助辨識散落的小物，活水滾筒則持續擦洗地面。機身高約 9 公分，挑選時也能一起量沙發底下的淨空。",
-    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-robot-vacuum-6/specs/"],
+    "descriptionSources": [
+      "https://www.mi.com/tw/product/xiaomi-robot-vacuum-6/specs/"
+    ],
     "pros": [
       "活水滾筒持續刮洗，比傳統旋轉拖布更強調污水即時分離",
       "9cm 薄型機身與 4cm 雙段越障兼顧低矮家具和門檻",
@@ -3976,7 +3991,7 @@
       "一位買家反映地圖需重畫，通過木地板接縫也有遲滯。家中有溝槽或高低差時，建議先確認實際通行條件"
     ],
     "bestFor": "想取得活水滾筒、熱水洗烘與超薄越障機身，但不需要遠端看家鏡頭的家庭。",
-    "recommendation": "活水滾筒均衡推薦：相較同系列 Pro 保留主要清潔與越障能力，以較低價格提供清楚的功能分層。",
+    "recommendation": "想以較少預算使用活水滾筒，可先比較標準版和 Pro 的污漬辨識需求。買家曾提到地圖重畫及地板接縫通行問題，建議收貨後先試走，並核對耗材費和售後窗口。",
     "releaseDate": "2026",
     "historicalLow": {
       "status": "found",
@@ -4046,11 +4061,11 @@
     "name": "Xiaomi 掃拖機器人 6 Pro",
     "price": {
       "currency": "TWD",
-      "amount": 20999,
-      "converted": 20999,
-      "confidence": "2026-12-29 核對主商品版本、單件報價與供貨條件",
+      "amount": 18999,
+      "converted": 18999,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome PV21GL 單件 NT$20,999。未另扣個人券、點數或信用卡回饋。"
+      "note": "PChome PV21GL 品號公開報價 NT$18,999。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -4069,7 +4084,9 @@
       "基座輸入 100–120V／50–60Hz；集塵 650W、熱水洗布 1,200W、烘乾充電 120W"
     ],
     "description": "沿著餐桌找出滴落的飲料漬後，機器人能針對髒污再拖一次。升降式雷達收起後機身約高 9 公分，方便接著清潔低矮家具下方。",
-    "descriptionSources": ["https://www.mi.com/tw/product/xiaomi-robot-vacuum-6-pro/specs/"],
+    "descriptionSources": [
+      "https://www.mi.com/tw/product/xiaomi-robot-vacuum-6-pro/specs/"
+    ],
     "pros": [
       "可辨識污漬並決定複拖，讓滾筒洗地不只依固定路徑運作",
       "升降雷達維持 9cm 薄型機身，並保留 4cm 雙段越障",
@@ -4081,7 +4098,7 @@
       "新上市型號的長期維修、耗材成本與可靠度仍待累積"
     ],
     "bestFor": "有寵物、餐桌污漬或複雜低矮家具，重視主動污漬處理、遠端查看與完整熱水洗烘的家庭。",
-    "recommendation": "污漬辨識進階推薦：用約兩萬元補上主動複拖、鏡頭與升降雷達，和標準版及 6 Max 形成清楚的三級比較。",
+    "recommendation": "餐桌旁常有飲料漬，才值得為辨識污漬後自動複拖多留預算。長期維修評價仍少，購前先查滾筒更換費和基站保固，使用遠端鏡頭前也要檢查隱私設定。",
     "releaseDate": "2026",
     "historicalLow": {
       "status": "found",
@@ -4581,11 +4598,11 @@
     "name": "旗艦滾筒活水掃拖機器人（台灣R5765U）",
     "price": {
       "currency": "TWD",
-      "amount": 32980,
-      "converted": 32980,
+      "amount": 30980,
+      "converted": 30980,
       "basis": "retailer_current",
-      "confidence": "2026-12-31 核對主商品、供貨及單件價格",
-      "note": "PChome Z70 Ultra Roller Complete 單件 NT$32,980。未另扣個人券、點數或信用卡回饋。"
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Z70 Ultra Roller Complete 品號公開報價 NT$30,980。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -4890,10 +4907,10 @@
     "name": "Roomba 115 Combo 自動集塵纖薄延邊掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 10480,
-      "converted": 10480,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-17 PChome 同Roomba 115 Combo公開價NT$10,480，未另扣個人券、點數與信用卡回饋。",
+      "amount": 10431,
+      "converted": 10431,
+      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Roomba 115 Combo 品號公開折扣價 NT$10,431。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DMBL0JA900KG6A1/000001_1792650840.jpg",
@@ -4910,7 +4927,10 @@
       "隨附主機、AutoEmpty基座、集塵袋、電池、側刷、主刷、濾網、電線及纖維拖布"
     ],
     "description": "沙發底下容易積毛絮，約 7.89 公分高的機身可搭配延伸側刷深入清掃。這款附自動集塵座，震動拖布仍要手洗晾乾，也不適用深色地板。",
-    "descriptionSources": ["https://irobot.tw/products/roomba/roomba-115-combo/", "https://24h.pchome.com.tw/prod/DMBL0J-A900KG6A1"],
+    "descriptionSources": [
+      "https://irobot.tw/products/roomba/roomba-115-combo/",
+      "https://24h.pchome.com.tw/prod/DMBL0J-A900KG6A1"
+    ],
     "pros": [
       "纖薄主機與小型集塵座較容易安排在小空間",
       "15,000Pa、延伸側刷及LiDAR建圖提供清楚的入門功能組合",
@@ -4923,7 +4943,7 @@
       "額定輸入電壓/頻率未見已讀文字規格，購前核對台灣集塵座銘牌"
     ],
     "bestFor": "以平整硬地、小中型空間為主、預算萬元且可接受手洗拖布，希望有自動集塵的小家庭或租屋族。",
-    "recommendation": "入門新品補充：115自動集塵版與205機身壓縮集塵各有空間取捨，不能只按數字大小判代際優劣；需要自動洗烘仍應選Plus或Max。",
+    "recommendation": "沙發底下常積灰，又願意自己洗拖布，選自動集塵版可省下全能基站的預算。賣場評價仍少，先核對地板適用性、集塵袋售價及維修據點。",
     "score": 85,
     "voltage": "機身內建可充電電池；PChome台灣exact AutoEmpty版規格列2600mAh電池與自動回充。台灣公司貨隨附AutoEmpty集塵座與原廠電線；本輪已讀台灣官方/PChome文字未列額定輸入電壓與頻率，購前依基座銘牌確認。",
     "tags": [
@@ -4988,16 +5008,16 @@
       "amount": 14999,
       "converted": 14999,
       "basis": "retailer_current",
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-      "note": "2026-12-13 PChome 同T80S PLUS公開價NT$14,999，未另扣個人券、點數與信用卡回饋。"
+      "confidence": "2027-01-01 核對ECOVACS 台灣官方商城同款商品及購買選項",
+      "note": "ECOVACS 台灣官方商城 T80S PLUS 單件 NT$14,999。水箱版限信用卡付款，台灣本島免運。未扣新會員優惠，不含上下水工程。"
     },
     "installation": {
       "status": "not_stated",
       "note": "水箱版需自行放置基站、補清水與倒污水，預留水箱抽取/散熱及前方回充通道；本頁未列到府安裝，不含客製上下水。"
     },
-    "image": "https://img.pchome.com.tw/cs/items/DMBL0LA900KL31S/000007_1792142984.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900KL31S",
-    "buyLabel": "PChome 24h｜台灣水箱版",
+    "image": "https://storetw.ecovacs.com/cdn/shop/files/T80S_PLUS__01.jpg?v=1792114980&width=3840",
+    "buyUrl": "https://storetw.ecovacs.com/zh-tw/products/t80s-plus",
+    "buyLabel": "ECOVACS 台灣官方商城",
     "specs": [
       "類型：台灣完整掃拖機器人＋水箱版多功能基站，非配件或上下水套件",
       "40,000Pa吸力、32路增壓滾筒活洗；測試條件與實際地面效果有差異",
@@ -5005,13 +5025,15 @@
       "ZeroTangle 4.0防纏繞、TruEdge 3.0滾筒外擴貼邊、15mm滾筒抬升與地毯模式",
       "mini-dToF導航、TrueDetect 3D結構光避障；ECOVACS HOME App",
       "尺寸：機身寬35.3 x 深35.1 x 高9.5cm；基站寬33.8 x 含底板深45.9 x 高47cm（塔身深28cm）",
-      "重量：本輪台灣原頁未列可核實主機／基站淨重；PChome的5.1kg以上是篩選級距，不當精確淨重",
-      "電力：已讀台灣官方／通路未列基站額定輸入電壓／頻率，購前核對台灣銘牌，不借用海外近名機種"
+      "重量：台灣官方資料未列可核實的主機與基站淨重",
+      "電力：台灣官網未列基站額定輸入電壓與頻率，請核對機身銘牌"
     ],
     "description": "租屋處不方便接水管，這款水箱版以多路出水沖洗滾筒，邊拖邊帶走髒污。回到基站後可用最高 100°C 熱水洗滾筒，再以熱風烘乾。",
-    "descriptionSources": ["https://storetw.ecovacs.com/zh-tw/products/t80s-plus"],
+    "descriptionSources": [
+      "https://storetw.ecovacs.com/zh-tw/products/t80s-plus"
+    ],
     "pros": [
-      "台灣完整新品通路可購，公開價14999元且有1年保固",
+      "台灣官方商城購機享 2 年原廠保固",
       "滾筒活洗、外擴貼邊和100°C基站洗布集中在較低預算帶",
       "官方台灣圖分列本體與基站尺寸，可先評估9.5cm機身及基座占地"
     ],
@@ -5022,11 +5044,11 @@
       "新品實際長期回報仍有限；Dcard主要是購前討論，不能當耐用度證明"
     ],
     "bestFor": "預算約1.5萬元、主要清潔硬地、希望滾筒邊拖邊洗且能定期補水倒污水的家庭。",
-    "recommendation": "新版滾筒均衡參考：相對T80 OMNI加入32路增壓、40,000Pa與100°C基站洗布，適合以約1.5萬元比較完整水箱基站；仍應確認台灣銘牌、櫃內空間與長期耗材成本。",
+    "recommendation": "租屋處想用活水滾筒又不方便接水管，可先比較水箱版的清潔效果與耗材費。長期使用評價仍少，購前請核對台灣銘牌、櫃內空間與基站維修條件。",
     "releaseDate": "找不到",
     "score": 87,
-    "voltage": "機身使用可充電電池；本型台灣基站規格圖明列谷點充電，電池容量未標示。台灣公司貨水箱版；已讀台灣官方及PChome文字與規格圖未列基站額定輸入電壓/頻率，須向台灣官方核對銘牌，未套用海外或上下水近名版本。",
-    "warranty": "此exact-model PChome水箱版頁明列保固1年；ECOVACS台灣官方售後頁明示保固期台灣本島免費到府收送、7天新品不良換新，非聯強貨及不當使用等依條款排除。",
+    "voltage": "主機使用充電電池。台灣官方商城未列水箱版基站輸入電壓與頻率，請在下單前向原廠核對銘牌。",
+    "warranty": "ECOVACS 台灣官方商城購機享 2 年原廠保固，除外情形與送修方式依官方條款。",
     "tags": [
       "台灣公司貨",
       "水箱版",
@@ -5072,12 +5094,6 @@
       "confidence": "medium",
       "checkedAt": "2026-12-28",
       "note": "以原商品主標、品名與 40,000 Pa、32 路滾筒及 100°C 熱水洗規格確認水箱版。通路簡稱另列 T80 OMNI，未採該款價格。未扣個人券、點數或信用卡回饋。未回溯確認低價當日庫存。"
-    },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL0L-A900KL31S",
-      "value": 5,
-      "count": 7,
-      "checkedAt": "2026-12-27"
     }
   },
   {
@@ -5200,11 +5216,11 @@
   "topPick": false,
   "price": {
     "currency": "TWD",
-    "amount": 12999,
-    "converted": 12999,
+    "amount": 11999,
+    "converted": 11999,
     "basis": "retailer_current",
-    "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-    "note": "光華商店 Tapo RV50 Pro Omni 公司貨含洗烘基座，單套 NT$12,999，查核時庫存 2 件。運費與到府設定請在下單前確認。"
+    "confidence": "2027-01-01 核對同版本單件或套裝售價與供貨條件",
+    "note": "光華商店原廠公司貨含自動洗烘基座，單套 NT$11,999，查核時頁面顯示庫存 2 套。離島配送及運費請先向店家確認。"
   },
   "installation": {
     "status": "not_stated",
@@ -5225,7 +5241,9 @@
     "耗材：專用拖布、袋、濾網、清潔劑與除臭模組需定期更換；實際庫存另確認"
   ],
   "description": "臥室鋪地毯、客廳鋪磁磚，可以讓機器人在基座卸下拖布再去吸地毯。回到硬地清潔時，伸縮拖臂能往外探，擦到牆邊和桌腳周圍。",
-  "descriptionSources": ["https://www.tp-link.com/tw/smart-home/robot-vacuum/tapo-rv50-pro-omni/"],
+  "descriptionSources": [
+    "https://www.tp-link.com/tw/smart-home/robot-vacuum/tapo-rv50-pro-omni/"
+  ],
   "pros": [
     "台灣版 110V，品牌提供一年保固",
     "支援拖布拆卸、熱洗熱烘及伸縮拖臂",
@@ -5983,7 +6001,7 @@
     "水箱版"
   ],
   "voltage": "台灣基座 110V／50–60Hz，集塵 650W、熱水清洗 390W，主機 14.4V／75W。",
-  "warranty": "PChome 商品頁標示保固 1 年。延長保固資格請以購買憑證向台灣原廠確認。",
+  "warranty": "追覓台灣官網此商品標示原廠保固一年，限時加贈一年，延長資格與期限依結帳及購買憑證。",
   "installation": {
     "status": "not_stated",
     "note": "水箱版放置在平整耐水地面，基座上方預留至少 30 cm 取放水箱。自動加注清潔液模組需另購，施工與安裝費用另詢。"
@@ -5992,15 +6010,15 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 14999,
-    "converted": 14999,
+    "amount": 16911,
+    "converted": 16911,
     "basis": "retailer_current",
-    "confidence": "2026-12-30 核對主商品編號、規格圖、水箱容量、單件售價及供貨條件",
-    "note": "PChome 單台網路價 NT$17,980，至 2026/12/31 23:59:59 單件折扣價 NT$14,999。主標及規格圖為 Aqua 10 Roller 水箱版，通路別名另寫 Pro，結帳前請確認為一般水箱版。"
+    "confidence": "2027-01-01 核對追覓台灣官網同款商品及購買選項",
+    "note": "追覓台灣官網 Aqua 10 Roller 單件 NT$16,911。水箱版，免運，未扣額外折價券或加購折扣。官網感謝祭標示 1 月 1 日截止，請確認結帳價格。"
   },
-  "image": "https://img.pchome.com.tw/cs/items/DMBL3EA900KGAQJ/000001_1794448195.jpg",
-  "buyUrl": "https://24h.pchome.com.tw/prod/DMBL3E-A900KGAQJ",
-  "buyLabel": "PChome（水箱版）",
+  "image": "https://shoplineimg.com/61dbf2e6069266001658ea21/6b2a098253910137b0088b09/800x.webp?source_format=jpg",
+  "buyUrl": "https://www.dreametech.com.tw/products/aqua-10-roller",
+  "buyLabel": "追覓台灣官網",
   "historicalLow": {
     "status": "found",
     "amount": 14999,
@@ -6076,6 +6094,151 @@
       }
     ]
   }
+},
+{
+  "id": "robot-electrolux-efr82224",
+  "category": "robot",
+  "brand": "Electrolux",
+  "model": "EFR82224",
+  "name": "伊萊克斯安心管家 800 SLIM 全能掃拖機器人（水箱版）",
+  "rank": 60,
+  "topPick": false,
+  "budget": "mid",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 16900,
+    "converted": 16900,
+    "confidence": "2027-01-01 核對 PChome 主商品頁及同品號可購數量",
+    "basis": "retailer_current",
+    "note": "水箱版單台價格，含全能基座。由廠商宅配，無 24 小時到貨承諾。未扣刷卡、點數及登錄回饋。"
+  },
+  "image": "https://www.electrolux.com.tw/globalassets/appliances/vacuum-cleaner/efr82224/2605191yma.png?width=464",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DMBL5X-A900KINMB",
+  "buyLabel": "PChome 24h 購物（廠商出貨）",
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DMBL5X-A900KINMB",
+    "value": 4.8,
+    "count": 33,
+    "checkedAt": "2027-01-01"
+  },
+  "installation": {
+    "status": "not_stated",
+    "note": "賣場僅列宅配，未承諾到府安裝。基座放在靠牆平地，兩側各留 0.5 公尺，正前方留 1.5 公尺。若需另設插座，施工費另詢。"
+  },
+  "specs": [
+    "機身尺寸：寬 29.8 x 深 30.3 x 高 7.89 cm。手冊以家具底下淨高 8.2 cm 示範通行。",
+    "基座尺寸：原廠規格列寬 30 x 深 34 x 高 49 cm，尺寸圖標高 49.3 cm，另留開蓋取水箱空間。",
+    "導航：LiDAR 雷射導航、ToF 感測與 AI 相機避障。原廠在乾燥硬地測得最高可跨 3 cm 門檻。",
+    "掃拖：四段吸力、三段水量，雙旋轉拖布每分鐘 180 轉，可向外延伸 31 mm，偵測到地毯時抬升 10.5 mm。",
+    "基座：自動集塵及補水，清水箱 3.8 L、汙水箱 3.3 L。最高 70°C 洗拖布、55°C 熱風烘乾，可自動添加另購的清潔劑。",
+    "連線：使用 2.4 GHz Wi-Fi，Electrolux App 可排程及儲存最多五組地圖。",
+    "電池：14.4V 鋰電池，標稱容量 5200mAh，額定容量 4800mAh。",
+    "隨附配件：全能基座、濾網兩片、拖布四片、集塵袋兩個與邊刷兩支。"
+  ],
+  "description": "沙發底容易積灰時，可先量淨高。手冊以 8.2 公分示範通行。雙旋轉拖布能伸出清牆邊，遇到易誤判的短毛地毯可在 App 設禁拖區。",
+  "descriptionSources": [
+    "https://www.electrolux.com.tw/appliances/robot-vacuums/efr82224/",
+    "https://www.electrolux.com.tw/blog/robot-vacuum-recommendation-small-home/",
+    "https://electrolux.bynder.com/asset/f761b761-4c96-4a08-9c54-370d1ea63534/Silenus_Online-IFU_APAC_ELUX_EN_A32436809_20260906-pdf.pdf",
+    "https://www.electrolux.com.tw/globalassets/appliances/vacuum-cleaner/efr82224/2608281evd.pdf",
+    "https://24h.pchome.com.tw/prod/DMBL5X-A900KINMB"
+  ],
+  "pros": [
+    "機身高 7.89 公分，適合清掃床架與沙發下方。",
+    "邊刷和拖布都能向外延伸，方便處理牆邊灰塵。",
+    "基座能用熱水洗拖布並烘乾，減少手洗次數。"
+  ],
+  "cons": [
+    "短毛硬毯可能被判成硬地板，首次清掃要觀察拖布是否抬升。",
+    "仍要補清水、倒汙水，並定期更換集塵袋。",
+    "配對需要 2.4 GHz Wi-Fi，初次使用要預留設定時間。"
+  ],
+  "bestFor": "家中有低矮家具、想同時清掃硬地板和小面積地毯，且有足夠回站空間的家庭。",
+  "recommendation": "若沙發底和牆邊最難打掃，薄機身、伸縮拖布與自動洗烘值得一起比價。賣場有買家肯定清潔效果，也有人反映配對不順。購買前先確認家中網路，並把耗材和保固外的基座維修費算進長期預算。",
+  "releaseDate": "2026",
+  "historicalLow": {
+    "status": "found",
+    "amount": 16010,
+    "currency": "TWD",
+    "converted": 16010,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBL5X-A900KINMB",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome 伊萊克斯 EFR82224（DMBL5X-A900KINMB）",
+    "evidenceSnippet": "PChome DMBL5X-A900KINMB 的安心管家 800 SLIM EFR82224 於 2026 年 11 月 12 日降至 16,010 元，11 月 13 日回升至 17,789 元。91 天記錄以 16,010 元最低。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2027-01-01",
+    "note": "採同款新品的公開價格走勢，不扣個人折價券、贈品、點數與信用卡回饋。未能回溯低價當日庫存。momo 同型號另有 70 天紀錄，最低 16,900 元。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2027-01-01",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"EFR82224\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFR82224%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"EFR82224\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFR82224%22"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"EFR82224\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFR82224%22"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"EFR82224\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFR82224%22"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"EFR82224\" (WiFi OR 配對 OR 連線 OR App OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22EFR82224%22%20(WiFi%20OR%20%E9%85%8D%E5%B0%8D%20OR%20%E9%80%A3%E7%B7%9A%20OR%20App%20OR%20%E6%95%85%E9%9A%9C)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"EFR82224\" (WiFi OR 配對 OR 連線 OR App OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22EFR82224%22%20(WiFi%20OR%20%E9%85%8D%E5%B0%8D%20OR%20%E9%80%A3%E7%B7%9A%20OR%20App%20OR%20%E6%95%85%E9%9A%9C)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"EFR82224\" (WiFi OR 配對 OR 連線 OR App OR 故障)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22EFR82224%22%20(WiFi%20OR%20%E9%85%8D%E5%B0%8D%20OR%20%E9%80%A3%E7%B7%9A%20OR%20App%20OR%20%E6%95%85%E9%9A%9C)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"EFR82224\" (WiFi OR pairing OR issue OR failure)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22EFR82224%22%20(WiFi%20OR%20pairing%20OR%20issue%20OR%20failure)"
+      }
+    ]
+  },
+  "score": 88,
+  "voltage": "主機使用 14.4V 鋰電池。台灣商品頁及手冊未列基座額定輸入電壓與頻率，購前請向原廠核對台灣版基座銘牌。",
+  "warranty": "台灣通路列 2 年保固，限台灣購買使用。賣場保固圖將充電電池、充電座、濾網及拖布等列為除外項目，請向原廠確認全能基座各零件的保固範圍。",
+  "tags": [
+    "低矮家具",
+    "雙旋轉拖布",
+    "延伸邊刷",
+    "地毯抬升",
+    "熱水洗拖布",
+    "熱風烘乾",
+    "水箱版",
+    "多樓層地圖"
+  ]
 }
 ]);
 })();

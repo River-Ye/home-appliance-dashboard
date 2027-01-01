@@ -366,12 +366,11 @@
     "name": "SAKURA DH1693F 瓦斯瞬熱式（FE 強制排氣）",
     "price": {
       "currency": "TWD",
-      "amount": 24552,
-      "converted": 24552,
-      "confidence": "2026-12-21 核對原商品主區公開價與供貨條件",
+      "amount": 27900,
+      "converted": 27900,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "scope": "single_unit",
-      "note": "Yahoo 自營 DH1693F 公開單件價 NT$24,552，未計入贈品、個人優惠或信用卡回饋。活動至 2027-01-01T02:59:59+08:00。下單時請依家中氣源選擇天然或桶裝瓦斯版本。"
+      "note": "Yahoo 購物中心 DH1693F 單件 NT$27,900。天然或桶裝瓦斯須按家中氣源選購。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "included_basic",
@@ -395,7 +394,10 @@
       "安裝／加價：含基本安裝，部分偏遠地區不配送，管材與額外施工依場勘報價。"
     ],
     "description": "洗頭時偏好強勁水流，可留意這款搭載渦輪增壓的 16 公升強制排氣熱水器。四季溫提供三種自動調溫模式，方便依季節變換。",
-    "descriptionSources": ["https://www.sakura.com.tw/Uploads/Catalog/6516c7d9-7c55-4723-8027-f224d2e65dd8/%E7%B6%B2%E8%B7%AF%E7%94%A8_SAKURA_%E5%85%A8%E7%94%A2%E5%93%81%E5%9E%8B%E9%8C%84_%E7%94%9F%E6%B4%BB%E9%A4%A8_240418.pdf#search=DH1693F", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10901858"],
+    "descriptionSources": [
+      "https://www.sakura.com.tw/Uploads/Catalog/6516c7d9-7c55-4723-8027-f224d2e65dd8/%E7%B6%B2%E8%B7%AF%E7%94%A8_SAKURA_%E5%85%A8%E7%94%A2%E5%93%81%E5%9E%8B%E9%8C%84_%E7%94%9F%E6%B4%BB%E9%A4%A8_240418.pdf#search=DH1693F",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10901858"
+    ],
     "pros": [
       "即開即熱，連續供水能力適合日常淋浴",
       "具台灣公開售價、電力規格與在地保固資訊",
@@ -598,12 +600,11 @@
     "name": "SAKURA DH1628 瓦斯瞬熱式（FE 強制排氣）",
     "price": {
       "currency": "TWD",
-      "amount": 20025,
-      "converted": 20025,
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
+      "amount": 18824,
+      "converted": 18824,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "scope": "single_unit",
-      "note": "2026-12-28 Yahoo購物中心同DH1628公開價NT$20,025，未另扣個人券、點數與信用卡回饋。"
+      "note": "Yahoo 購物中心 DH1628 單件 NT$18,824。單件 94折，活動至 2027/01/03 23:59:59（台灣時間）。依氣源選天然或桶裝瓦斯，安裝費另詢。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -627,7 +628,10 @@
       "安裝／加價：原廠安排安裝，基本施工、耗材及運送費用是否包含請先確認。"
     ],
     "description": "浴室離熱水器較遠，標配的無線溫控器讓家人就近設定洗澡水溫。這款 16 公升強制排氣機提供天然氣與桶裝瓦斯兩種版本。",
-    "descriptionSources": ["https://shop.sakura.com.tw/zh-TW/products/dh1628", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11324074"],
+    "descriptionSources": [
+      "https://shop.sakura.com.tw/zh-TW/products/dh1628",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11324074"
+    ],
     "pros": [
       "即開即熱，連續供水能力適合日常淋浴",
       "具台灣公開售價、電力規格與在地保固資訊",
@@ -4546,11 +4550,10 @@
       "currency": "TWD",
       "amount": 151800,
       "converted": 151800,
-      "confidence": "2026-12-26 原頁存取受限，未確認當日售價及供貨",
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "保留先前參考價。原頁存取受限，未確認當日售價及供貨，購買前請向通路確認。先前紀錄：A.O. Smith 台灣官網 CAHP-1.5DT-80 熱泵整機售價 151,800 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。",
-      "retained": true
+      "note": "A.O. Smith 台灣官網 300 公升整機 NT$151,800。基本安裝另加 NT$8,300，吊運、樓層及超出範圍的材料另計。請確認電壓版本與施工日期。"
     },
     "installation": {
       "status": "excluded",
@@ -4574,7 +4577,9 @@
       "安裝／加價：公開價未含基本安裝；官網列基本安裝費 NT$8,300，吊運、基礎、配管配電另計"
     ],
     "description": "小型民宿在住客回房前需要先備好淋浴熱水，可評估這款 80 加侖一體式熱泵，以微通道換熱系統加熱約 300 公升儲水。",
-    "descriptionSources": ["https://www.aosmith.com.tw/product/?id=8&mode=detail&top=1&type_id=3"],
+    "descriptionSources": [
+      "https://www.aosmith.com.tw/product/?id=8&mode=detail&top=1&type_id=3"
+    ],
     "pros": [
       "以熱泵搬運熱能，長期用電效率通常優於純電熱",
       "具台灣公開售價、電力規格與在地保固資訊",
@@ -4663,11 +4668,10 @@
       "currency": "TWD",
       "amount": 162800,
       "converted": 162800,
-      "confidence": "2026-12-26 原頁存取受限，未確認當日售價及供貨",
+      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
       "basis": "retailer_current",
       "scope": "single_unit",
-      "note": "保留先前參考價。原頁存取受限，未確認當日售價及供貨，購買前請向通路確認。先前紀錄：A.O. Smith 台灣官網 CAHP-1.5DT-120 熱泵整機售價 162,800 元。基本安裝另加 8,300 元，吊運、樓層搬運與額外材料另計。",
-      "retained": true
+      "note": "A.O. Smith 台灣官網 455 公升整機 NT$162,800。基本安裝另加 NT$8,300，吊運、樓層及超出範圍的材料另計。請確認電壓版本與施工日期。"
     },
     "installation": {
       "status": "excluded",
@@ -4691,7 +4695,9 @@
       "安裝／加價：公開價未含基本安裝；官網列基本安裝費 NT$8,300，吊運、基礎、配管配電另計"
     ],
     "description": "宿舍規劃共用淋浴間，這款 120 加侖空氣源熱泵可集中儲存約 455 公升熱水。評估尖峰供應量時，還要計入每批用水間的回熱時間。",
-    "descriptionSources": ["https://www.aosmith.com.tw/product/?id=54&mode=detail&top=12&type_id=3"],
+    "descriptionSources": [
+      "https://www.aosmith.com.tw/product/?id=54&mode=detail&top=12&type_id=3"
+    ],
     "pros": [
       "以熱泵搬運熱能，長期用電效率通常優於純電熱",
       "具台灣公開售價、電力規格與在地保固資訊",
@@ -5251,12 +5257,11 @@
     "type": "gas",
     "price": {
       "currency": "TWD",
-      "amount": 18146,
-      "converted": 18146,
+      "amount": 21100,
+      "converted": 21100,
+      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
       "basis": "retailer_current",
-      "scope": "single_unit",
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "Yahoo 購物中心自營 DH1670H 單件 NT$18,146。僅限 LPG 桶裝瓦斯機型。基本安裝是否含在售價內，請先向通路確認。活動至2027-01-01T02:59:59+08:00。未扣個人券、點數及信用卡回饋。"
+      "note": "Yahoo 購物中心 DH1670H 單件 NT$21,100。此賣場僅有桶裝瓦斯版，基本安裝費另詢。由廠商聯繫約配。未扣個人券、點數或信用卡回饋。"
     },
     "installation": {
       "status": "not_stated",
@@ -5280,7 +5285,10 @@
       "安裝／加價：通路未載明基本安裝是否包含在內，排氣管、配管、鑽孔、偏遠配送及其他追加施工須另行估價。"
     ],
     "description": "桶裝瓦斯家庭在夏天想沖微溫的水，可留意這款具智控微火與水量伺服器的 16 公升熱水器。此為 LPG 強制排氣版。",
-    "descriptionSources": ["https://shop.sakura.com.tw/zh-TW/products/dh1670h", "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11919419"],
+    "descriptionSources": [
+      "https://shop.sakura.com.tw/zh-TW/products/dh1670h",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11919419"
+    ],
     "pros": [
       "POWER四季溫、雙核感測、智控微火、水量伺服器與下置DC變頻風機",
       "官方exact型號核實110V60Hz、16L/min與83%熱效率",

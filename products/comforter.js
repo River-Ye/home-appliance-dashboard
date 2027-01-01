@@ -2567,14 +2567,13 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 5787,
-        "converted": 5787,
+        "amount": 5788,
+        "converted": 5788,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-        "note": "PChome 雙人 0.8 公斤填充款已無庫存，僅開放到貨通知。保留先前 NT$5,787 參考價，請先確認尺寸、補貨日與售價。",
-        "retained": true
+        "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+        "note": "PChome DEBCLL-A900JCC6A 品號公開報價 NT$5,788。雙人可水洗四季被，填充量 0.8 公斤。未另扣個人券、點數或刷卡回饋。"
       },
-      "buyLabel": "PChome（到貨通知）",
+      "buyLabel": "PChome 24h",
       "historicalLow": {
         "status": "found",
         "amount": 5787,
@@ -2669,11 +2668,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1436,
-        "converted": 1436,
+        "amount": 1510,
+        "converted": 1510,
         "basis": "retailer_current",
-        "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-24 PChome 同DEATIB-A900C15XV公開價NT$1,436，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+        "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+        "note": "PChome DEATIB-A900C15XV 品號公開折扣價 NT$1,510。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
       },
       "buyLabel": "PChome",
       "historicalLow": {
@@ -2695,13 +2694,25 @@
   {
     const product = products.find(({ id }) => id === "comforter-best-tencel-qfav6za9009hy1d");
     Object.assign(product, {
+      "tags": [
+        "雙人保暖被",
+        "台灣製",
+        "天絲混填"
+      ],
+      "recommendation": "偏好有分量的保暖被，可先評估約 2.5 公斤的重量與乾洗費用。下單前應向賣場確認實際出貨規格。",
+      "pros": [
+        "台灣製造，雙人尺寸 180 × 210 公分",
+        "天絲／超細纖維比例明示",
+        "雙人標準尺寸"
+      ],
       "price": {
         "currency": "TWD",
         "amount": 1112,
         "converted": 1112,
         "basis": "retailer_current",
-        "confidence": "2026-12-30 核對主商品版本、單件售價與供貨條件",
-        "note": "PChome QFAV6Z-A9009HY1D 單件 NT$1,112。未另扣個人券、點數或信用卡回饋。"
+        "confidence": "2027-01-01 查得主標與別名不一致，保留先前參考價",
+        "note": "雙人保暖被主標 3 kg、別名 2.5 kg，無法確認同重量交貨。保留先前 NT$1,112 參考價，購前請向賣場確認版本、供貨與報價。",
+        "retained": true
       },
       "buyLabel": "PChome 24h",
       "historicalLow": {
@@ -2757,8 +2768,8 @@
         "amount": 4428,
         "converted": 4428,
         "basis": "retailer_current",
-        "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-24 PChome 同DEATIW-A900AYFMU公開價NT$4,428，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+        "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+        "note": "PChome DEATIW-A900AYFMU 品號公開折扣價 NT$4,428。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
       },
       "buyLabel": "PChome 24h",
       "historicalLow": {
@@ -2803,11 +2814,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 1341,
-        "converted": 1341,
+        "amount": 1415,
+        "converted": 1415,
         "basis": "retailer_current",
-        "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-24 PChome 同DEATIB-A900C15JX公開價NT$1,341，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+        "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+        "note": "PChome DEATIB-A900C15JX 品號公開折扣價 NT$1,415。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
       },
       "buyLabel": "PChome",
       "retailerRating": {
@@ -2837,11 +2848,11 @@
     Object.assign(product, {
       "price": {
         "currency": "TWD",
-        "amount": 2576,
-        "converted": 2576,
+        "amount": 2650,
+        "converted": 2650,
         "basis": "retailer_current",
-        "confidence": "2026-12-24 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-24 PChome 同DEATIB-A900AYTRQ公開價NT$2,576，未另扣個人券、點數與信用卡回饋。公開活動至2026-12-31T23:59:59+08:00。"
+        "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+        "note": "PChome DEATIB-A900AYTRQ 品號公開折扣價 NT$2,650。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
       },
       "buyLabel": "PChome",
       "retailerRating": {
