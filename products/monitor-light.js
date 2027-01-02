@@ -210,7 +210,9 @@
     "score": 89,
     "budget": "mid",
     "description": "窗邊工作區的日照變化大，可讓掛燈自動調整亮度和色溫。無線旋鈕能切換前光、後光或雙光，前後燈共用亮度設定。",
-    "descriptionSources": ["https://www.witsper.com/products/elesense-gemini-light-ultra-e1133"],
+    "descriptionSources": [
+      "https://www.witsper.com/products/elesense-gemini-light-ultra-e1133"
+    ],
     "pros": [
       "自動亮度、色溫及全自適應三模式",
       "無線旋鈕搭配前後補光",
@@ -235,9 +237,9 @@
       "amount": 3490,
       "converted": 3490,
       "basis": "retailer_current",
-      "confidence": "2026-12-29 供貨或交期仍待確認，沿用先前參考價",
-      "note": "2026-12-29 智選家 E1133 掛燈單品仍為預購，報價 NT$3,490，預計 1 月中旬到貨後依序出貨。保留先前參考價，購前請確認交期。",
-      "retained": true
+      "confidence": "2027-01-02 核對同款預購報價及交期",
+      "note": "智選家掛燈單品預購 NT$3,490，預計 1 月中旬到貨後依訂單順序出貨。未計入控制器充電底座或其他加購品。",
+      "preorder": true
     },
     "installation": {
       "status": "not_stated",
@@ -906,7 +908,9 @@
     "score": 82,
     "budget": "mid",
     "description": "雙螢幕桌面想少放一個控制器，這款 45 公分掛燈的無線旋鈕最多可配對兩盞燈。本組為單燈，擴充時需另購第二盞。",
-    "descriptionSources": ["https://www.witsper.com/products/elesense-uni-light-e1129"],
+    "descriptionSources": [
+      "https://www.witsper.com/products/elesense-uni-light-e1129"
+    ],
     "pros": [
       "單燈即有無線旋鈕",
       "可自動補光，支援同控制器配兩燈",
@@ -931,9 +935,9 @@
       "amount": 2490,
       "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 已選單掛燈含無線控制器與線材，2,199 元為預購價，預計 1 月中旬到貨。 保留先前參考價 TWD 2,490，購前請先確認供貨與實際金額。",
-      "retained": true
+      "confidence": "2027-01-02 核對同款預購報價及交期",
+      "note": "智選家單掛燈預購 NT$2,490，含一支掛燈、一組無線控制器及一條線材。預計 1 月中旬到貨後依序出貨。",
+      "preorder": true
     },
     "installation": {
       "status": "not_stated",

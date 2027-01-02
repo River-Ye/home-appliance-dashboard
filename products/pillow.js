@@ -1328,7 +1328,9 @@
         "amount": 6240,
         "converted": 6240,
         "basis": "retailer_current",
-        "confidence": "2026-09-01 Chrome 已查核 0000348682 確切新品頁與所選版本，頁面現價為 NT$6,240；不把其他尺寸、包數或贈品價套用。"
+        "confidence": "2026-09-01 丹普台灣商城上次核對的同款參考價",
+        "retained": true,
+        "note": "丹普台灣商城的原創感溫枕 Extra Small（0000348682）本次查詢受限。保留 2026-09-01 的 NT$6,240 參考價，售價、庫存及交期待確認。"
       },
       "buyLabel": "TEMPUR 台灣官方商城（EXTRA SMALL）",
       "specs": [
@@ -1530,6 +1532,221 @@
       }
     });
   }
+
+  products.push({
+    "id": "pillow-ikea-storspirea-80639717",
+    "category": "pillow",
+    "brand": "IKEA",
+    "model": "806.397.17",
+    "name": "IKEA STORSPIREA 側睡仰睡涼感乳膠枕 40×60 cm 806.397.17",
+    "variantFamily": "ikea-storspirea",
+    "type": "latex",
+    "rank": 34,
+    "topPick": false,
+    "budget": "mid",
+    "channel": "tw",
+    "price": {
+      "currency": "TWD",
+      "amount": 1899,
+      "converted": 1899,
+      "basis": "retailer_current",
+      "confidence": "2027-01-02 IKEA 台灣 806.397.17 商品頁標示現價 1,899 元，線上有庫存。",
+      "note": "單顆含可拆洗布套。下單時請另確認配送費與到貨日。"
+    },
+    "image": "https://www.ikea.com/us/en/images/products/storspirea__1536910_pe1017025_s5.jpg?f=s",
+    "buyUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/storspirea-art-80639717",
+    "buyLabel": "IKEA 台灣（STORSPIREA 806.397.17）",
+    "installation": {
+      "status": "not_stated",
+      "note": "成品枕無需安裝。選購前先試躺，並核對家中枕套尺寸。"
+    },
+    "specs": [
+      "類型：成人乳膠人體工學枕",
+      "枕型／睡姿：側睡、仰睡用，附可拆式布套",
+      "表布材質：頂層為 55% 聚酯纖維、45% 聚乙烯纖維，背面與滾邊為 100% 聚酯纖維",
+      "填充／核心材質：乳膠，單面附涼感凝膠層",
+      "高度／軟硬度：高 13 cm，軟硬度未標示",
+      "尺寸：長 40 x 寬 60 x 高 13 cm",
+      "重量：查不到",
+      "透氣／溫控：枕芯有透氣孔，涼感凝膠位於單面",
+      "認證／產地：商品頁未標示認證與製造地",
+      "清潔保養：枕芯不可水洗、烘乾或乾洗。拆下布套可用最高 60°C 水溫機洗，烘乾溫度不得超過 60°C。"
+    ],
+    "description": "側睡和仰睡交替時，13 公分高的乳膠枕有透氣孔，怕熱可睡涼感凝膠面。布套可拆下機洗，枕芯不能水洗。",
+    "descriptionSources": [
+      "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/storspirea-art-80639717"
+    ],
+    "pros": [
+      "乳膠枕芯有透氣孔，單面設有涼感凝膠。",
+      "可拆布套能以最高 60°C 水溫機洗。"
+    ],
+    "cons": [
+      "枕高 13 公分，習慣低枕的人宜先試躺。",
+      "乳膠枕芯不能水洗，清潔時得先拆下布套。",
+      "台灣官網的 100 天試睡適用名單尚未列入 STORSPIREA。"
+    ],
+    "bestFor": "側睡或仰睡時容易覺得後腦悶熱，偏好乳膠彈性並能接受 13 公分枕高的成人。",
+    "recommendation": "先在軟硬度接近家中床墊的床上試躺，側睡時確認肩膀與枕頭的高度是否合適，翻成仰睡時再確認下巴不會被推向胸口。常洗寢具的家庭可單獨洗布套。",
+    "releaseDate": "找不到",
+    "historicalLow": {
+      "status": "not_found",
+      "amount": null,
+      "currency": "TWD",
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2027-01-02",
+      "note": "查閱 IKEA 台灣 806.397.17 商品頁及飛比、FindPrice、BigGo 等完整貨號查詢，未取得同款在台新品可追溯的歷史報價。當日官網價格只作現價。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2027-01-02",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"806.397.17\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22806.397.17%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"806.397.17\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22806.397.17%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"806.397.17\" STORSPIREA pillow review",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22806.397.17%22%20STORSPIREA%20pillow%20review"
+        }
+      ]
+    },
+    "score": 82,
+    "voltage": "非電器，無須供電。",
+    "warranty": "IKEA 台灣提供退換貨服務，商品頁未列獨立保固年限。拆封前請向門市確認這款是否適用 100 天試睡。",
+    "tags": [
+      "乳膠枕",
+      "側睡",
+      "仰睡",
+      "涼感凝膠",
+      "13 公分",
+      "可拆洗布套",
+      "台灣官方"
+    ]
+  });
+
+  products.push({
+    "id": "pillow-ikea-dvarglonn-10643567",
+    "category": "pillow",
+    "brand": "IKEA",
+    "model": "106.435.67",
+    "name": "IKEA DVÄRGLÖNN 側睡仰睡記憶泡棉枕 39×69 cm 106.435.67",
+    "variantFamily": "ikea-dvarglonn",
+    "type": "memory_foam",
+    "rank": 35,
+    "topPick": false,
+    "budget": "mid",
+    "channel": "tw",
+    "price": {
+      "currency": "TWD",
+      "amount": 999,
+      "converted": 999,
+      "basis": "retailer_current",
+      "confidence": "2027-01-02 IKEA 台灣貨號 106.435.67 公開售價 999 元，線上可購。",
+      "note": "單顆附針織布套，運費和交期依配送地址確認。"
+    },
+    "image": "https://www.ikea.com/us/en/images/products/dvaergloenn__1545558_pe1019783_s5.jpg?f=s",
+    "buyUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/dvarglonn-art-10643567",
+    "buyLabel": "IKEA 台灣（DVÄRGLÖNN 106.435.67）",
+    "installation": {
+      "status": "not_stated",
+      "note": "完整睡枕不需安裝。先試躺確認枕高，拆封前查詢退換貨條件。"
+    },
+    "specs": [
+      "類型：成人記憶泡棉人體工學枕",
+      "枕型／睡姿：仰睡或側睡，附針織布套",
+      "表布材質：表布、裡布和滾邊均為 100% 再生聚酯纖維",
+      "填充／核心材質：PU 記憶泡棉，密度 35 公斤／立方公尺",
+      "高度／軟硬度：高 13 cm，原廠形容泡棉柔軟，未標示硬度數值",
+      "尺寸：長 39 x 寬 69 x 高 13 cm",
+      "重量：查不到",
+      "透氣／溫控：泡棉內有小孔，幫助空氣流通及排濕",
+      "認證／產地：原廠列出 EN ISO 12952-1 與 CAN/CGSB 4.2 No27.5 燃燒測試，產地未標示",
+      "清潔保養：布套可用最高 60°C 水溫機洗與最高 60°C 烘乾。枕芯不可水洗、烘乾或乾洗。"
+    ],
+    "description": "偏好柔軟包覆感的仰睡或側睡者，可試躺這款 13 公分高的記憶泡棉枕。枕芯有透氣孔，只有針織布套能水洗。",
+    "descriptionSources": [
+      "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/dvarglonn-art-10643567"
+    ],
+    "pros": [
+      "記憶泡棉有透氣孔，側睡和仰睡都可試躺。",
+      "針織布套可單獨機洗、低溫烘乾。"
+    ],
+    "cons": [
+      "習慣低枕的人需先確認 13 公分枕高是否合適。",
+      "泡棉長期接觸空氣會逐漸變黃，枕芯不能水洗。"
+    ],
+    "bestFor": "希望千元內選到一款包覆感柔軟、布套可拆洗的記憶枕，且主要仰睡或側睡的人。",
+    "recommendation": "這顆枕頭寬 69 公分，夜間常翻身的人可先確認床上還有足夠空間。試躺時等頭部稍微下沉，再判斷枕高合不合適。若需要整顆機洗，可優先比較纖維枕。",
+    "releaseDate": "找不到",
+    "historicalLow": {
+      "status": "not_found",
+      "amount": null,
+      "currency": "TWD",
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2027-01-02",
+      "note": "以 106.435.67 查詢飛比、FindPrice、BigGo 及歷史價，僅查到台灣與其他市場商品原頁。未核實可追溯的同款台灣售價紀錄。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2027-01-02",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"106.435.67\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22106.435.67%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"106.435.67\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22106.435.67%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"106.435.67\" DVÄRGLÖNN pillow",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22106.435.67%22%20DV%C3%84RGL%C3%96NN%20pillow"
+        }
+      ]
+    },
+    "score": 81,
+    "voltage": "非電器，無須供電。",
+    "warranty": "IKEA 台灣提供退換貨服務，商品頁未列保固年限。官網 100 天試睡名單尚未列入 DVÄRGLÖNN，請先向門市確認。",
+    "tags": [
+      "記憶泡棉",
+      "側睡",
+      "仰睡",
+      "13 公分",
+      "千元內",
+      "針織布套",
+      "台灣官方"
+    ]
+  });
 
   dashboard.registerProducts("pillow", products);
 })();

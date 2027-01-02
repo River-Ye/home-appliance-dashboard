@@ -405,12 +405,12 @@
     "name": "Panasonic CS-VX40FA2 / CU-UX40FHA2 一對一分離式變頻冷暖",
     "price": {
       "currency": "TWD",
-      "amount": 53700,
-      "converted": 53700,
-      "confidence": "2026-12-14 核對原商品主區公開價與供貨條件",
+      "amount": 44200,
+      "converted": 44200,
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件",
       "basis": "retailer_current",
       "scope": "complete_system",
-      "note": "2026-12-14 玉明電器 CS-VX40FA2 / CU-UX40FHA2 完整機組公開售價 53,700 元，含基本安裝與 5 公尺內銅管及控制線，其他施工另計。下單前須確認供貨。"
+      "note": "玉明電器室內機 CS-VX40FA2 搭配室外機 CU-UX40FHA2，整組 NT$44,200。含基本安裝及 5 公尺內銅管、控制線。其他施工另計，實際交期請洽店家。"
     },
     "installation": {
       "status": "included_basic",
@@ -436,7 +436,10 @@
       "安裝／配管：液管 2 分／氣管 3 分；玉明公開完整組價含室內外機安裝與銅管、控制線 5 公尺內；鑽孔、室外機架、遮雨棚、排水器、超長配管、樓層與危險施工另計，且僅承作公告服務區。"
     ],
     "description": "在家工作時想直接用說的調整冷氣，這組支援語音控制，也有 ECONAVI 節能功能。冷房能力 4.1 kW，適合 7 坪內需要冷暖氣的房間。",
-    "descriptionSources": ["https://panasonic.scene7.com/is/image/Panasonic/ast-3216937?fmt=jpeg&wid=1600&hei=1600", "https://www.3uo.tw/ecommerce/CS-VX40FA2/"],
+    "descriptionSources": [
+      "https://panasonic.scene7.com/is/image/Panasonic/ast-3216937?fmt=jpeg&wid=1600&hei=1600",
+      "https://www.3uo.tw/ecommerce/CS-VX40FA2/"
+    ],
     "pros": [
       "exact indoor／outdoor model pair 與完整組價可公開核對",
       "CSPF 8.00、能源效率第 1 級",

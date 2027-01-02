@@ -321,16 +321,16 @@
       "amount": 799,
       "converted": 799,
       "basis": "retailer_current",
-      "confidence": "2026-12-19 核對原商品主區公開價與供貨條件",
-      "note": "羅技台灣旗艦店 920-013497 單件 NT$799，未扣個人優惠、點數與信用卡回饋。"
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件",
+      "note": "iOPEN Mall 羅技官方旗艦館 P3405311709338，920-013497 單件 NT$799，預計 3 天出貨。未折抵登入領券或滿額優惠。"
     },
     "installation": {
       "status": "not_stated",
       "note": "藍牙周邊不需施工；主機必須具備Bluetooth Low Energy，沒有附USB接收器，舊藍牙硬體先確認相容性。"
     },
-    "image": "https://store.logitech.tw/cdn/shop/files/K250.jpg?v=1761497811",
-    "buyUrl": "https://store.logitech.tw/products/k250",
-    "buyLabel": "羅技台灣旗艦店（920-013497）",
+    "image": "https://mall.iopenmall.tw/website/uploads_product/website_34053/P3405311709338_1_109089366.jpeg?hash=68735",
+    "buyUrl": "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405311709338",
+    "buyLabel": "iOPEN Mall 羅技官方旗艦館（920-013497）",
     "specs": [
       "類型：薄膜式藍牙鍵盤",
       "配列：精簡配列含數字鍵區；7度傾斜腳架",
@@ -346,7 +346,10 @@
       "隨附配件：鍵盤、預裝2顆AAA電池、使用者文件；包裝印有快速入門指南"
     ],
     "description": "小書桌需要數字鍵區又想空出 USB 孔，這把精簡注音薄膜鍵盤能直接用藍牙連線，盒內沒有接收器。撐起腳架後，鍵面可傾斜 7 度。",
-    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/k250.920-013497", "https://store.logitech.tw/products/k250"],
+    "descriptionSources": [
+      "https://www.logitech.com/zh-tw/shop/p/k250.920-013497",
+      "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405311709338"
+    ],
     "pros": [
       "台灣原生中文注音，精簡機身仍有數字區",
       "純藍牙不占USB埠，電池與使用者文件隨附",
@@ -394,7 +397,7 @@
       ]
     },
     "voltage": "2顆AAA鹼性電池供電；非市電設備、非充電式USB鍵盤，依電池極性裝入。",
-    "warranty": "Logitech台灣官方規格列1年有限硬體保固；保存台灣旗艦店購買憑證，進液或人為損壞依保固條件。",
+    "warranty": "Logitech 台灣列 1 年有限硬體保固，請留存 iOPEN Mall 羅技官方旗艦館的購買憑證，實際範圍依原廠條款。",
     "tags": [
       "台灣公司貨",
       "入門推薦",
@@ -2067,114 +2070,6 @@
     ]
   },
   {
-    "id": "keyboard-wooting-80he-l60-v2",
-    "category": "keyboard",
-    "brand": "Wooting",
-    "model": "80HE",
-    "name": "80HE ANSI US 黑色 PCR ABS／Lekker L60 v2／預裝黑色 PBT 完整鍵盤",
-    "rank": 21,
-    "budget": "premium",
-    "channel": "global",
-    "type": "magnetic",
-    "variantFamily": "Wooting 80HE",
-    "topPick": false,
-    "price": {
-      "amount": 6437,
-      "currency": "TWD",
-      "converted": 6437,
-      "basis": "retailer_current",
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 原配置尚未選定外殼及配列，無法由起售價認定黑色 ANSI 完整成品價格。 保留先前參考價 TWD 6,437，購前請先確認供貨與實際金額。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
-      "retained": true
-    },
-    "installation": {
-      "status": "not_stated",
-      "note": "完整預裝成品，非Module；鍵帽選項none指不加購額外鍵帽，已包含ANSI US黑色PBT。海外下單前確認運送台灣、國際運費、進口稅與退回維修安排。"
-    },
-    "image": "https://wooting.io/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F1008%2F0269%2F1355%2Ffiles%2FW80HE-PCR-Black-ANSI-US-PBT-Black.png%3Fv%3D1772142866&w=3840&q=75",
-    "buyUrl": "https://wooting.io/configurator/wooting-80he?keycaps=none",
-    "buyLabel": "Wooting 官方海外商店（規格待確認）",
-    "specs": [
-      "類型：霍爾效應磁軸有線鍵盤",
-      "配列：80% ANSI US，具F列與方向鍵、無數字區",
-      "鍵帽語言／材質：英文 Just Black 雙色射出 PBT 已預裝；keycaps=none 僅代表不另加購键帽",
-      "軸體：原廠預裝 Lekker L60 v2；可調觸發、Rapid Trigger、0.1 mm 設定精度",
-      "熱插拔：官方快速指南支援免焊拔換磁軸；相容軸依原廠規格，不等同一般 MX 軸通用",
-      "連線：USB-C 有線，附 USB-C 至 USB-C 線及 USB-A 轉接頭",
-      "回報率：最高 8000 Hz，Tachyon 模式配合 8K 掃描；主機與應用需負荷得起",
-      "供電／續航：USB 主機供電、無無線電池續航；所查官方頁未列額定電壓／電流",
-      "系統／軟體：Wootility 提供 Windows 10／11、macOS、Linux；網頁版需 Chrome 類瀏覽器，4組板載設定，配置完成不必常駐",
-      "尺寸：查不到",
-      "重量：790 g",
-      "隨附配件：已裝鍵帽／軸體鍵盤、2m USB-C線、USB-A轉接頭、拔鍵／拔軸器、L60 v2／L45 v2備用軸與矽膠腳墊；PCR版不含鋅殼版攜行包"
-    ],
-    "description": "遊戲裡頻繁急停變向，可用 Wootility 微調觸發點並開啟快速觸發。美式英文 80% 有線款預裝 Lekker L60 v2 磁軸與黑色 PBT 鍵帽。",
-    "descriptionSources": ["https://wooting.io/wooting-80he", "https://wooting.io/configurator/wooting-80he?keycaps=none"],
-    "pros": [
-      "8000 Hz回報／掃描、可調觸發與Rapid Trigger，設定範圍偏競技用途",
-      "保留F列與方向鍵，英文PBT與軸體均已預裝",
-      "Wootility可網頁設定、保存在板載，原廠提供四年有限保固"
-    ],
-    "cons": [
-      "海外購買需另核國際運費、進口稅與退回維修成本，無已確認台灣保固",
-      "只有有線英文配列；高回報率、極低觸發與SOCD需依電腦負荷及遊戲規則設定",
-      "原廠有斷線／JST接點排查指南；初到貨宜測按鍵與連線，異常先找售後。LED不在四年保固範圍"
-    ],
-    "bestFor": "接受海外售後與英文配列，主要玩競技遊戲並願意自行調整觸發設定的人",
-    "recommendation": "作海外高階磁軸參考而非台灣Top Pick。下单確認Summary仍為ANSI US、Black PCR ABS、Just Black PBT Pre-installed與L60 v2；一般打字可提高觸發門檻，競賽前確認SOCD規則，不將8K或0.1mm宣稱成所有人的必然優勢。",
-    "releaseDate": "找不到",
-    "historicalLow": {
-      "status": "not_found",
-      "amount": null,
-      "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-09-01",
-      "note": "實查官方所選Black PCR ABS／ANSI US／L60 v2新品及兩個價格歷史網站。RiverPrice B0DMPKS8NF列CA$43.41／2025-09-24，但不提供當年seller、新品及完整機殼配置，不能採異常低點；Prisjagt丹麥原頁列1699DKK且說曲線使用當時最便宜變體，不能確定是所選黑色PCR成品。找不到可驗證同版新品歷史低價；未用6437現價代替。海外歷史價格若日後確認，仍須另計國際運費、進口稅、電壓／插頭與台灣保固風險。"
-    },
-    "issueResearch": {
-      "status": "no_common_issue",
-      "checkedAt": "2026-09-01",
-      "summary": "截至查核日，查無達門檻的集中負評／災情",
-      "issues": [],
-      "checkedSources": [
-        {
-          "platform": "PTT",
-          "query": "site:ptt.cc \"80HE\" \"問題\"",
-          "targetHost": "ptt.cc",
-          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2280HE%22%20%22%E5%95%8F%E9%A1%8C%22"
-        },
-        {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"80HE\" \"L60\" problem",
-          "targetHost": "reddit.com",
-          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%2280HE%22%20%22L60%22%20problem"
-        },
-        {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Wooting 80HE\" problem",
-          "targetHost": "reddit.com",
-          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Wooting%2080HE%22%20problem"
-        }
-      ]
-    },
-    "score": 89,
-    "voltage": "USB 主機供電，原頁未標額定電壓／電流；附USB-C線與USB-A轉接，不附市電插頭／充電器。確認主機USB供電，不把接口外形當台灣市電規格。",
-    "warranty": "官方海外四年有限保固，明示不含LED；未確認台灣保固，需依原廠跨境維修流程及往返運費條款。",
-    "tags": [
-      "電競推薦",
-      "海外參考",
-      "磁軸",
-      "英文鍵帽",
-      "80%",
-      "8K回報率"
-    ]
-  },
-  {
     "id": "keyboard-logitech-wave-keys",
     "category": "keyboard",
     "brand": "Logitech",
@@ -2992,19 +2887,19 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 3990,
-      "converted": 3990,
+      "amount": 4990,
+      "converted": 4990,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 核對原刊登型號、選定版本、售價與供貨",
-      "note": "2026-12-26 Keychron 台灣官方商店 KBKCK2HF1 黑色木飾特仕版有現貨，原價 4,990 元，特價 3,990 元。"
+      "confidence": "2027-01-02 核對同版本單件報價與購買條件",
+      "note": "FIN SHOP 黑色木框特仕英文版整把 NT$4,990，可加入購物車，交期請洽店家。以一次付清金額計，不採分期月付或其他軸體價格。"
     },
     "installation": {
       "status": "not_stated",
       "note": "完整成品無須到府施工；使用相容USB主機或無線接收器／藍牙，Launcher設定須以USB線連接。"
     },
     "image": "https://www.keychron.com.tw/cdn/shop/files/Keychron-K2-HE-75-Percent-Layout-Wireless-Magnetic-Switch-Custom-Keyboard-Special-Edition-Wooden-Black-RGB-Backlight-Double-Shot-PBT-Keycaps.jpg?v=1760595199&width=1214",
-    "buyUrl": "https://www.keychron.com.tw/products/keychron-k2-he-wireless-magnetic-switch-keyboard?variant=46813890674947",
-    "buyLabel": "Keychron 台灣官方商店",
+    "buyUrl": "https://finshop.com.tw/products/keychron-k2-he-%E7%84%A1%E7%B7%9A%E7%A3%81%E8%BB%B8%E9%8D%B5%E7%9B%A4?variant=51936477511964",
+    "buyLabel": "FIN SHOP（KBKCK2HF1）",
     "specs": [
       "類型：75%三模磁軸鍵盤，黑木飾邊特仕完整成品，非全木TMR新版",
       "配列：ANSI 75%，保留F列與方向鍵，無數字鍵區",
@@ -3019,9 +2914,9 @@
       "重量：965 g（約）",
       "隨附配件：已核USB-A轉USB-C線與額外Mac／Windows鍵帽；其餘包裝清單圖片未逐件確認，購前洽台灣官方"
     ],
-    "description": "日常打字和遊戲想用不同觸發深度，黑木特仕版可在 0.2 至 3.8 公釐間調整星雲磁軸。75% 英文鍵盤支援三模連線，鍵帽沒有注音印字。",
+    "description": "想為遊戲調整按鍵觸發點，可選這款黑木框 K2 HE 英文鍵盤。更換時限用相容的 Gateron 雙軌磁軸，打注音可另索取轉印貼紙。",
     "descriptionSources": [
-      "https://www.keychron.com.tw/products/keychron-k2-he-wireless-magnetic-switch-keyboard?variant=46813890674947"
+      "https://finshop.com.tw/products/keychron-k2-he-%E7%84%A1%E7%B7%9A%E7%A3%81%E8%BB%B8%E9%8D%B5%E7%9B%A4?variant=51936477511964"
     ],
     "pros": [
       "三模連線、USB與2.4GHz均1000Hz",
@@ -3044,7 +2939,7 @@
       "英文鍵帽"
     ],
     "voltage": "內建4000 mAh鋰電池與USB-C充電；所查官方頁未標額定輸入電壓／電流，不由接口自行推算。",
-    "warranty": "Keychron台灣官網一般產品12個月保固，鍵帽3個月；製造瑕疵可能以零件更換處理，特仕版換貨不保證相同外觀。需留購買證明、圖片／影片，洽support@keychron.com.tw。",
+    "warranty": "FIN SHOP 列鍵盤、鍵帽及相關配件自出貨日起保固 1 年，未經授權拆修改裝不保。請留存購買證明，保固及送修由通路或台灣代理商確認。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
@@ -3405,19 +3300,19 @@
     "channel": "tw",
     "price": {
       "currency": "TWD",
-      "amount": 4290,
-      "converted": 4290,
+      "amount": 3990,
+      "converted": 3990,
       "basis": "retailer_current",
-      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
-      "note": "Keychron 台灣官網 V6 Ultra 8K 黑色注音、Silk POM 紅軸完整成品 NT$4,290，不含加購配件。"
+      "confidence": "2027-01-02 核對同版本單件報價與購買條件",
+      "note": "FIN SHOP 黑色注音紅軸版整把 NT$3,990，可加入購物車，交期請洽店家。以一次付清金額計，不採分期月付或其他軸體價格。"
     },
     "installation": {
       "status": "not_stated",
       "note": "桌面USB/無線鍵盤無到府施工；長447.9mm，預留全尺寸與線材空間，客製拆改前確認台灣保固。 官方腳撐高3mm，可調角度4／9／11度。"
     },
-    "image": "https://www.keychron.com.tw/cdn/shop/files/V6U-D1-TW.png?v=1776844064&width=1000",
-    "buyUrl": "https://www.keychron.com.tw/products/keychron-v6-ultra-8k-wireless-custom-mechanical-keyboard?variant=47941623480579",
-    "buyLabel": "Keychron Taiwan 官方商城",
+    "image": "https://finshop.com.tw/cdn/shop/files/keychron-v6-ultra-8k-7856878_1200x1200.jpg?v=1778691131",
+    "buyUrl": "https://finshop.com.tw/products/keychron-v6-ultra-8k-%E4%B8%89%E6%A8%A1%E6%A9%9F%E6%A2%B0%E9%8D%B5%E7%9B%A4%E5%90%AB%E6%97%8B%E9%88%95-%E6%B3%A8%E9%9F%B3%E7%89%88%E6%9C%AC?variant=54108939616540",
+    "buyLabel": "FIN SHOP（KBKCV6UD1）",
     "specs": [
       "類型：ZMK全尺寸三模機械鍵盤，Gasket結構；台灣完整組裝成品非裸套",
       "配列：100%全尺寸，含獨立數字區與旋鈕",
@@ -3434,7 +3329,8 @@
     ],
     "description": "平日用數字區輸入報表，遊戲時可把有線或 2.4 GHz 回報率調到 8000 Hz。黑色全尺寸注音鍵盤配旋鈕和 Silk POM 紅軸，也能連藍牙。",
     "descriptionSources": [
-      "https://www.keychron.com.tw/products/keychron-v6-ultra-8k-wireless-custom-mechanical-keyboard?variant=47941623480579"
+      "https://finshop.com.tw/products/keychron-v6-ultra-8k-%E4%B8%89%E6%A8%A1%E6%A9%9F%E6%A2%B0%E9%8D%B5%E7%9B%A4%E5%90%AB%E6%97%8B%E9%88%95-%E6%B3%A8%E9%9F%B3%E7%89%88%E6%9C%AC?variant=54108939616540",
+      "https://www.pcparty.com.tw/zh-hant/products/keychron-v6-ultra-8k-mechanical-keyboard?variation=6a041cd0aaa741000f05e9bd"
     ],
     "pros": [
       "原生注音、全尺寸數字區與旋鈕，兼顧文書與遊戲",
@@ -3459,7 +3355,7 @@
       "熱插拔"
     ],
     "voltage": "USB 5V充電/有線供電，官方手冊只支援5V；建議5V3A變壓器或USB3.0埠，變壓器未列隨附，不可直接接市電。",
-    "warranty": "Keychron Taiwan一年／12個月有限保固；V系列製造瑕疵以更換故障零件為主，拆卸/不當改裝可能不保，保存台灣購買證明並依台灣官方support@keychron.com.tw條款申請。",
+    "warranty": "FIN SHOP 列鍵盤、鍵帽及相關配件自出貨日起保固 1 年，未經授權拆修改裝不保。請留存購買證明，保固及送修由通路或台灣代理商確認。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
@@ -3616,16 +3512,16 @@
       "amount": 3790,
       "converted": 3790,
       "basis": "retailer_current",
-      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
-      "note": "Keychron 台灣官網 K3 Ultra 黑色注音、Milk POM 靜音紅軸完整成品 NT$3,790。"
+      "confidence": "2027-01-02 核對同版本單件報價與購買條件",
+      "note": "PC PARTY K3 Ultra 黑色注音靜音紅軸版整把 NT$3,790。可加入購物車，交期請向店家確認，未計入其他軸體或會員折扣。"
     },
     "installation": {
       "status": "not_stated",
       "note": "桌面鍵盤無到府施工；需自行連接接收器/藍牙並使用USB5V1A充電，市電變壓器未列隨附。"
     },
-    "image": "https://cdn.shopify.com/s/files/1/0679/9127/3731/files/k3U-h6-1.jpg?v=1782963662",
-    "buyUrl": "https://www.keychron.com.tw/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard?variant=48471088234755",
-    "buyLabel": "Keychron Taiwan 官方商城",
+    "image": "https://shoplineimg.com/58463ef36170691735790100/6aab943c7568274ef1fe412e/800x.webp?source_format=png",
+    "buyUrl": "https://www.pcparty.com.tw/products/pc-party-keychron-k3-ultra-75-8k?variation=6aab99aa7bc5ab0008b01b95",
+    "buyLabel": "PC PARTY（KBKCK3UH6）",
     "specs": [
       "類型：75%矮軸三模機械鍵盤；完整組裝成品，非裸套",
       "配列：75%緊湊84鍵；無獨立數字區",
@@ -3642,7 +3538,7 @@
     ],
     "description": "共用空間偏好輕聲打字，黑色注音 75% 三模鍵盤採 Milk POM 靜音矮紅軸。84 鍵保留功能列，有線或 2.4 GHz 連線可設定至 8000 Hz。",
     "descriptionSources": [
-      "https://www.keychron.com.tw/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard?variant=48471088234755"
+      "https://www.pcparty.com.tw/products/pc-party-keychron-k3-ultra-75-8k?variation=6aab99aa7bc5ab0008b01b95"
     ],
     "pros": [
       "台灣官方注音靜音紅完整成品與一年有限保固",
@@ -3691,7 +3587,7 @@
       ]
     },
     "voltage": "USB5V／1A充電或有線供電；K3Ultra官方手冊建議5V1A變壓器或USB3.0埠，支持最高5V/1A，不可直接接市電。",
-    "warranty": "Keychron Taiwan一年／12個月有限保固；鍵帽等磨耗品3個月，不當拆卸改裝不保，可能以更換故障零件履行。保存台灣購買證明並依官方support@keychron.com.tw條款申請。",
+    "warranty": "PC PARTY 列保固 1 年，請留存台灣購買證明。鍵帽等耗材保固及換件方式另洽通路確認，不當拆改可能不保。",
     "tags": [
       "台灣公司貨",
       "原生注音",

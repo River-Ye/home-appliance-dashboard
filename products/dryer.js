@@ -1869,43 +1869,45 @@
     "brand": "SANLUX",
     "model": "ASD-80UA",
     "name": "SANLUX ASD-80UA",
-    "image": "https://img.yec.tw/zp/MerchandiseImages/14DC623476-SP-22670878.jpg",
+    "image": "https://img.shoplineapp.com/media/image_clips/6a17f99eb65eda3aa62376bb/original.jpg?1779956125=&owner_id=578ca8496170691113540800",
     "price": {
       "currency": "TWD",
-      "amount": 9170,
-      "converted": 9170,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,170，購前請先確認供貨與實際金額。",
+      "amount": 9320,
+      "converted": 9320,
+      "confidence": "2027-01-02 核對同型號單件報價、可購狀態及配送條件",
       "basis": "retailer_current",
-      "retained": true
+      "note": "白色 8 公斤單機，訂購後由專人聯繫約配。樓層、偏遠地區及舊機回收費另計。"
     },
     "channel": "tw",
-    "buyLabel": "momo購物（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940002822",
+    "buyLabel": "欣家電（含基本安裝）",
+    "buyUrl": "https://www.keshop.com.tw/products/sanlux-asd80ua",
     "specs": [
-      "烘衣機：SANLUX台灣三洋8公斤乾衣機ASD-80UA",
+      "台灣三洋 ASD-80UA 白色電子式乾衣機",
       "容量：8kg",
-      "尺寸：未標示",
-      "乾衣方式：依商品頁標示",
-      "需確認排風/排水、瓦斯或專用迴路；疊放需另查同品牌疊架",
-      "排除洗脫烘、福利品、展示機、底座與配件頁"
+      "尺寸：寬 60 x 深 58.5 x 高 85 cm",
+      "乾衣方式：PTC 電熱，四段溫控與八種乾衣行程",
+      "電力：110V，消費電力 1360W",
+      "內建儲水盒，安裝前請確認散熱、排水方式及插座位置，原廠標示地面安裝，不預設可疊放。"
     ],
     "description": "烘好衣服沒辦法馬上收，這台 8 公斤電子式乾衣機有防皺功能。採 PTC 自動溫控，內建儲水盒，機身深 58.5 公分，適合小家庭日常烘衣。",
-    "descriptionSources": ["https://www.koiishop.com/product/asd80ua", "https://www.panashop.com.tw/prod/ASD-80UA"],
+    "descriptionSources": [
+      "https://www.koiishop.com/product/asd80ua",
+      "https://www.panashop.com.tw/prod/ASD-80UA"
+    ],
     "pros": [
-      "獨立烘乾效率通常優於洗脫烘二合一",
-      "熱泵、瓦斯與電熱不同需求可比較",
-      "安裝條件與售後風險納入排序"
+      "8 公斤容量，提供四段溫控",
+      "有襯衫、羽絨、冷風等行程",
+      "有防皺與定時乾衣功能"
     ],
     "cons": [
-      "需確認排風、排水、瓦斯或專用迴路",
-      "疊放時需另查同品牌疊架與重量限制",
-      "高階熱泵機價格明顯較高"
+      "樓層、偏遠地區配送及舊機回收另計",
+      "機身深 58.5 公分，後方仍需預留空間",
+      "原廠指定地面安裝，需預留地面空間"
     ],
     "bestFor": "希望縮短曬衣等待時間，或沒有陽台、常洗寢具與大量衣物的家庭。",
-    "recommendation": "烘衣機第 18 推薦：SANLUX ASD-80UA 以容量、乾衣方式、價格與售後服務綜合評估，適合依空間與管線條件比較。",
-    "voltage": "電壓依機型不同，瓦斯/電熱/熱泵需分開確認；需注意排風、排水、疊放與專用迴路",
-    "warranty": "依可信通路與品牌/供應商頁面標示；安裝、瓦斯管線、疊放架與搬運費依通路方案",
+    "recommendation": "小家庭已有洗衣機，可用這台 8 公斤電熱乾衣機分開洗和烘。若常在睡前烘衣，可利用防皺和靜音功能。下單前確認 110V 插座位置、迴路負載和地面放置空間。",
+    "voltage": "110V，1360W。安裝前確認插座與迴路負載、排水及散熱空間。",
+    "warranty": "台灣原廠全機保固 1 年，馬達、基板及軸心 3 年，依原廠保固條款辦理。",
     "score": 79,
     "budget": "value",
     "tags": [
@@ -1965,6 +1967,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝。無電梯搬運、偏遠地區及舊機回收另計，原廠指定地面安裝，別自行疊放。"
     }
   },
   {
@@ -2204,20 +2210,20 @@
       "currency": "TWD",
       "amount": 27999,
       "converted": 27999,
-      "confidence": "2027-01-01 供貨與價格資訊相互矛盾，保留先前參考價",
-      "note": "好市多品號 144425 的頁面價格與商品資料不一致，且開啟後轉至錯誤頁。保留先前參考價，購買前請向賣場確認庫存與報價。",
+      "confidence": "2027-01-02 好市多缺貨，保留先前參考價",
+      "note": "好市多 #144425 僅提供到貨通知，保留先前參考價。補貨後請重新確認實際報價及交期。",
       "basis": "retailer_current",
       "retained": true
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h6d/h02/208447528140830.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Samsung-16-kg-Smart-Dial-Gas-Dryer-DVG16CG8600WTW/p/144425",
-    "buyLabel": "Costco 好市多（供貨及售價待確認）",
+    "buyLabel": "Costco 好市多（缺貨，保留先前參考價）",
     "specs": [
       "16 公斤乾衣容量",
-      "瓦斯型",
+      "瓦斯型，僅適用天然氣",
       "尺寸：寬 68.6 x 深 79.4 x 高 98.4 cm",
       "蒸氣功能",
-      "Costco 評價 4.4 / 14 則"
+      "Costco 評價 4.4 / 15 則（2027-01-02）"
     ],
     "description": "大家庭想用瓦斯烘衣，也常需要蒸氣整理衣物，這台滾筒乾衣機能烘 16 公斤。深度 79.4 公分，陽台除了放機器還得留出排風管和開門空間。",
     "descriptionSources": [
@@ -2233,10 +2239,10 @@
       "安裝與疊放條件需先確認"
     ],
     "bestFor": "有瓦斯與排風條件、衣物量大的家庭。",
-    "recommendation": "16 公斤瓦斯乾衣機適合大批衣物，先請專業人員確認瓦斯種類、排風管路、安裝與疊放空間。賣場報價有落差，請先詢問實際庫存及安裝費。",
+    "recommendation": "16 公斤滾筒適合一次烘大量衣物，僅適用天然氣。請先確認排風管路與安裝空間，疊放需核對相容機種及 SKK-8K 配件。好市多目前缺貨。",
     "score": 84,
-    "voltage": "台灣通路；瓦斯型需確認瓦斯、排風、插座與安裝空間",
-    "warranty": "依 Costco 好市多商品頁、品牌保固與退貨政策",
+    "voltage": "110V，僅適用天然氣。須由專業人員確認管路、排風、插座及安裝空間。",
+    "warranty": "好市多商品頁標示全機、主機板及主要零件 1 年，馬達 10 年。",
     "tags": [
       "Costco",
       "瓦斯",
@@ -2293,6 +2299,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "原頁列含配送與原箱配件安裝定位。管線施工、拆門、樓層及部分偏遠地區費用另確認。"
     }
   },
   {
@@ -2758,7 +2768,10 @@
       "需定期清潔棉絮濾網，預留開門、通風及水箱抽取空間；堆疊需核對專用層架與承重"
     ],
     "description": "下班後才收衣服，這台 10 公斤熱泵烘衣機有防皺和衣物清新行程，內桶照明方便找小件衣物。水箱滿了或濾網該清理時，面板也會提醒。",
-    "descriptionSources": ["https://www.sampo.com.tw/spec.aspx?pd=1706", "https://www.sampostore.com.tw/SalePage/Index/11231834"],
+    "descriptionSources": [
+      "https://www.sampo.com.tw/spec.aspx?pd=1706",
+      "https://www.sampostore.com.tw/SalePage/Index/11231834"
+    ],
     "pros": [
       "10kg熱泵除濕烘乾，容量高於既有7kg電熱款",
       "110V／60Hz，官方明列800W，無需套用海外電力規格",
@@ -2774,17 +2787,17 @@
     "recommendation": "熱泵新版支線參考：補足聲寶既有7kg電熱款之外的容量和烘乾方式選擇；舊款未見官方停產文字，仍保留比較。",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 25900,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-10-23",
-      "note": "實讀FindPrice SD-10DH與LBJ聲寶免曬衣查詢；534元為48期月繳、2990元為堆疊層架，現價23310/24087/25900及會員券/商品卡沒有可重現日期的歷史最低點，故不以現價或折價標示當史低。"
+      "converted": 25900,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAI1O-A900JCTFV",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome 聲寶 SAMPO SD-10DH 10 公斤熱泵除濕式乾衣機",
+      "evidenceSnippet": "聲寶 SD-10DH 單機在 PChome DPAI1O-A900JCTFV 的 102 天及 momo 14561366 的 106 天記錄均為 NT$25,900。2026-12-13 至 12-28 聲寶官方商城逐日列單機 NT$25,900，含基本安裝，均可加入購物車。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2027-01-02",
+      "note": "限可查期間 10 公斤乾衣機單台。未採無法還原日期與供貨條件的更低比價、會員折價券、商品卡、分期月付或洗乾堆疊組。"
     },
     "score": 85,
     "voltage": "官方exact-model規格圖及說明書：110V／60Hz、800W、7.3A；15A以上專用插座並接地，不可接220V。",

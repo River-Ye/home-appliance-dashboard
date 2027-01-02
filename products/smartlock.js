@@ -5815,6 +5815,114 @@
       "含 M100",
       "安裝另計"
     ]
-  }
+  },
+{
+  "id": "smartlock-hitachi-fp30t",
+  "category": "smartlock",
+  "brand": "HITACHI",
+  "model": "HIT-FP30-T",
+  "name": "誠系列全自動推拉式指紋電子鎖（紅古銅）",
+  "rank": 58,
+  "topPick": false,
+  "budget": "mid",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 17512,
+    "converted": 17512,
+    "confidence": "2027-01-02 核對特力屋紅古銅品號 026031085 的單件優惠價及宅配庫存",
+    "basis": "retailer_current",
+    "note": "含基本安裝，廠商宅配，安裝日期另約。未列優惠截止時間，未另扣會員券、點數或刷卡回饋。"
+  },
+  "image": "https://pcm2.trplus.com.tw/1000x1000/sys-master/productImages/h45/hc1/12726678749214/000000000026031085-gallery-01-20260513160519854.jpg",
+  "buyUrl": "https://www.trplus.com.tw/p/026031085",
+  "buyLabel": "特力屋",
+  "installation": {
+    "status": "included_basic",
+    "note": "含門扇免鑽孔的基本安裝。先確認門厚、門向、鎖體與天地栓，改孔、特殊門片及偏遠地區須另詢加價。"
+  },
+  "specs": [
+    "解鎖方式包含指紋、密碼、感應卡、App 及機械鑰匙。",
+    "推拉式把手搭配第二代靜音全自動鎖體，關門自動上鎖。",
+    "內建 Wi-Fi，遠端開鎖須先按門鈴。可設定臨時與週期性密碼。",
+    "內外機各約高 37.7 × 寬 7.9 × 厚 6.85 cm。通路參考門厚 40 至 120 mm，施工前須丈量。",
+    "IP55，總代理仍建議避開戶外與西曬環境。",
+    "通路同型號列感應卡 2 張、機械鑰匙 2 把。實際配件以特力屋出貨清單為準。"
+  ],
+  "description": "家人進出時間不同，握住把手就能用指紋開門，關門後自動上鎖。定期到訪的清潔人員可用週期密碼，若要用手機遠端開門，訪客得先按門鈴。",
+  "descriptionSources": [
+    "https://www.instant.com.tw/products/a2ebed92-9cf2-4b12-9c85-f26f3623acc6",
+    "https://www.mrsmartlock.com/collections/fingerprint/products/hit-fp30-t",
+    "https://ilocklife.com/products-detail/hit-fp30-t/",
+    "https://www.trplus.com.tw/p/026031085"
+  ],
+  "pros": [
+    "指紋感應區在把手上，可在握門把時完成辨識。",
+    "可分別設定單次訪客與固定時段的進出權限。"
+  ],
+  "cons": [
+    "門片下沉或門框變形會影響自動上鎖，安裝前可能要先調整門片。",
+    "須替鋰電池充電，備用機械鑰匙宜另存於可取用處。"
+  ],
+  "bestFor": "家人習慣指紋或刷卡進門，也需要為固定到訪者安排通行時段的家庭。",
+  "recommendation": "先拍下大門兩面、門側鎖體和天地栓，附上門厚與門向請師傅評估。確認基本安裝涵蓋哪些工項，再比較改孔、加飾板和偏遠地區加價後的總額。",
+  "releaseDate": "2026",
+  "historicalLow": {
+    "status": "found",
+    "amount": 16500,
+    "currency": "TWD",
+    "converted": 16500,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DQBS4N-A900JZKG6",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome 日立誠系列 HIT-FP30-T（含基本安裝）",
+    "evidenceSnippet": "PChome DQBS4N-A900JZKG6 含基本安裝的 HIT-FP30-T，60 天記錄最低為 16,500 元，見 2026 年 10 月 29 日至 11 月 12 日價格區間。momo 15174145 也在 11 月初記錄同款同價。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2027-01-02",
+    "note": "採同型號含基本安裝的公開報價記錄。歷價未分色，無法回溯當日各色庫存，未計個人券、刷卡或點數。特殊門型及偏遠費另計。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2027-01-02",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"HIT-FP30-T\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HIT-FP30-T%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"HIT-FP30-T\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HIT-FP30-T%22"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"HIT-FP30-T\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22HIT-FP30-T%22"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"HIT-FP30-T\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22HIT-FP30-T%22"
+      }
+    ]
+  },
+  "score": 85,
+  "voltage": "7.4V 5000mAh 充電鋰電池，支援 5V Type-C 應急供電。",
+  "warranty": "台灣經銷商列快譯通原廠保固 2 年，特力屋此品號的承保範圍與到府費用請在施工前確認。",
+  "tags": [
+    "指紋",
+    "推拉式",
+    "全自動",
+    "週期密碼",
+    "Wi-Fi",
+    "紅古銅"
+  ]
+}
 ]);
 })();

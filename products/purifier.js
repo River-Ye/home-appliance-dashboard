@@ -2343,16 +2343,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 6471,
+      "amount": 6291,
       "currency": "TWD",
-      "converted": 6471,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMAUFV-A900JZR3M",
-      "sourceTitle": "Philips AC0921/84 原商品頁",
-      "evidenceSnippet": "2026-12-13 原商品主標題：抗敏奈米級空氣清淨機－迷你奈(AC0921/84)；PChome DMAUFV-A900JZR3M 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 9；採公開價 NT$6,471。 低於原有同款紀錄。",
-      "sourceKind": "retailer_page",
+      "converted": 6291,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAUFV-A900JZR3M",
+      "sourceTitle": "Lowcast｜PChome 飛利浦迷你奈抗敏奈米級空氣清淨機 AC0921/84",
+      "evidenceSnippet": "Lowcast 記錄 102 天，AC0921/84 於 2027-01-01 的低點為 NT$6,291。同日 PChome DMAUFV-A900JZR3M 也報此價，庫存 9 件，無預購日期。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-13",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+      "checkedAt": "2027-01-02",
+      "note": "限 AC0921/84 單機，原網路價 6,990 元。未扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

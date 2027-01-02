@@ -2481,24 +2481,27 @@
     "name": "12 公斤洗脫變頻滾筒洗衣機",
     "price": {
       "currency": "TWD",
-      "amount": 18810,
-      "converted": 18810,
-      "confidence": "2026-12-03 核對原商品主區公開價與供貨條件",
+      "amount": 19900,
+      "converted": 19900,
+      "confidence": "2027-01-02 核對老王電器 NA-V120HW-G 型號、單台價格及交期",
       "basis": "retailer_current",
-      "note": "2026-12-03 PChome 同NA-V120HW公開價NT$18,810，未另扣個人券、點數與信用卡回饋。"
+      "note": "老王電器 NA-V120HW-G 晶漾銀單台 NT$19,900，標示可訂購，交期約 3 至 7 天。未含加購的乾衣機或清洗服務。"
     },
-    "image": "https://www.costco.com.tw/medias/sys_master/images/he0/h00/103644752314398.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/QBAR29-A900A63AZ",
-    "buyLabel": "PChome 24h｜同型號新品",
+    "image": "https://www.unbox.tw/wp-content/uploads/title-10520.jpg",
+    "buyUrl": "https://www.unbox.tw/product/nav120hw",
+    "buyLabel": "老王電器",
     "specs": [
-      "12 公斤",
-      "滾筒式",
+      "洗衣容量 12 公斤，晶漾銀",
+      "變頻滾筒式洗脫，支援溫水泡洗，不含烘衣",
       "尺寸：寬 59.5 x 深 59.5 x 高 85 cm",
       "110V / 60Hz",
       "金級省水標章"
     ],
     "description": "這台變頻滾筒洗衣機寬、深都是 59.5 公分，有金級省水標章。12 公斤洗脫容量，適合家裡有地方晾衣、又想把洗衣機放進櫃下的家庭。",
-    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Panasonic-12-kg-Inverter-Front-Load-Washer-NA-V120HW/p/136412", "https://24h.pchome.com.tw/prod/QBAR29-A900A63AZ"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Panasonic-12-kg-Inverter-Front-Load-Washer-NA-V120HW/p/136412",
+      "https://www.unbox.tw/product/nav120hw"
+    ],
     "pros": [
       "12 公斤洗衣容量",
       "具金級省水標章"
@@ -2508,10 +2511,10 @@
       "不含烘衣功能"
     ],
     "bestFor": "需要單洗洗衣機並重視安裝保固的人",
-    "recommendation": "適合另有曬衣或烘衣空間的家庭。機身深 59.5 cm，安裝時還要預留進排水管線與前門開啟空間。",
+    "recommendation": "適合另有晾曬或乾衣空間的家庭。放進櫃下前，先確認前門開啟方向與淨空、地面水平、插座位置和進排水管線空間。",
     "score": 86,
     "voltage": "110V / 60Hz",
-    "warranty": "PChome 標示原廠保固，全機及馬達年限請按 NA-V120HW-G 台灣保固書核對。",
+    "warranty": "老王電器保固說明列為原廠公司貨，全機與馬達的保固範圍和年限依 Panasonic 台灣保證書。",
     "tags": [
       "12kg",
       "滾筒式",
@@ -2571,13 +2574,7 @@
     },
     "installation": {
       "status": "included_basic",
-      "note": "原頁明示含基本運送、安裝及舊機回收，特殊搬運及超出標準工項另確認。"
-    },
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/QBAR29-A900A63AZ",
-      "value": 5,
-      "count": 6,
-      "checkedAt": "2026-12-27"
+      "note": "含一般樓層搬運定位與標準安裝，同類舊機回收須在下單時告知。無電梯搬樓另計，偏遠地區加價 NT$500 起，特殊施工另詢。"
     }
   },
   {

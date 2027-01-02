@@ -2959,10 +2959,12 @@
       "HDMI eARC、光纖、USB-C、Bluetooth、RCA Sub Out；沒有額外 HDMI 輸入",
       "尺寸：主機 寬 111.8 x 深 12.6 x 高 7.8 cm",
       "重量：主機 8.5 kg",
-      "可加購 Flexus SUB 100／200 與 SURR 100／200；目前價格不含重低音或後環繞"
+      "可加購 Flexus SUB 100／200 與 SURR 100／200；原參考價不含重低音或後環繞"
     ],
     "description": "想聽清楚電影人物對話，又想保留雨聲從上方落下的感覺，Core 200 配置號角中置高音和兩組天空聲道，重低音箱可日後加購。",
-    "descriptionSources": ["https://assets.klipsch.com/product-specsheets/Flexus-Core-200-Spec-Sheet-v08.pdf"],
+    "descriptionSources": [
+      "https://assets.klipsch.com/product-specsheets/Flexus-Core-200-Spec-Sheet-v08.pdf"
+    ],
     "pros": [
       "實體中置與號角高音有利於電影對白清晰度",
       "主機內建雙 4 吋低音，未加購重低音也能先使用",
@@ -2970,24 +2972,24 @@
     ],
     "cons": [
       "沒有額外 HDMI 輸入，訊源需接電視再由 eARC 回傳",
-      "Costco 現價不含重低音與後環繞，完整環繞系統總價會提高",
+      "先前通路參考價僅含聲霸，重低音與後環繞需另購",
       "有線 RCA 重低音爆音候選在 Reddit 可辨識多位 exact-model 使用者，但未跨第二個原始網站，未達集中災情門檻；建議在退換期測試"
     ],
     "bestFor": "中型客廳、重視電影對白與 Atmos 高度感，並希望先買主機、日後再加重低音或後環繞的使用者。",
-    "recommendation": "Klipsch 模組化推薦：Core 200 是三款中價格、實體天空聲道與擴充性最均衡的起點。",
+    "recommendation": "想先用實體天空聲道，再分階段加裝重低音和後環繞，可比較 Core 200。好市多原連結已轉往音響分類，請先確認單售供貨與報價。",
     "releaseDate": "2024-04-08",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 11999,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-29",
-      "note": "已查 Costco、PChome 與台灣 exact-model 比價入口；目前 NT$14,399 為可購現價，未找到帶日期、可公開重現且排除會員個人化優惠的可信新品史低，故不把現價冒充史低。"
+      "converted": 11999,
+      "sourceUrl": "https://www.daybuy.tw/costco/158040/",
+      "sourceTitle": "今購百科｜好市多 2024 黑色購物節 11 月 27 日實體賣場優惠",
+      "evidenceSnippet": "2024-11-27 好市多貨號 148021 的 Klipsch Flexus Core 200 一件式 3.1.2 聲霸由 NT$15,899 折 3,900 元，單台 NT$11,999。當日活動報導亦列同款價格。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2027-01-02",
+      "note": "限當時會員實體賣場優惠，不含另購的外接重低音或後環繞。未計個人回饋，無法回溯各店庫存，現時供貨另查。"
     },
     "issueResearch": {
       "status": "common_issue",
@@ -3014,8 +3016,8 @@
       ]
     },
     "score": 90,
-    "voltage": "AC 100–240V／50–60Hz；Costco 台灣現售規格可直接使用台灣 110V／60Hz",
-    "warranty": "Costco 台灣頁標示 1 年保固；代理商與送修流程以賣場資訊為準",
+    "voltage": "AC 100–240V／50–60Hz，先前台灣版規格涵蓋 110V／60Hz。",
+    "warranty": "好市多原頁曾列一年保固，重新購買前請向實際賣場確認代理商及送修方式。",
     "tags": [
       "3.1.2聲道",
       "Dolby Atmos",

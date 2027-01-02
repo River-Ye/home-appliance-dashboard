@@ -22,16 +22,16 @@
       "amount": 499,
       "converted": 499,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 核對品牌台灣商店商品主區與庫存",
-      "note": "2026-12-26 羅技台灣旗艦店 DESK MAT 玫瑰粉（956-000045）售 NT$499，有現貨。未扣個人優惠或點數。"
+      "confidence": "2027-01-02 核對同版本單件報價與購買條件",
+      "note": "iOPEN Mall 羅技官方旗艦館 玫瑰粉 DESK MAT（956-000045）單件 NT$499，預計 3 天出貨。未扣登入領券或滿額優惠。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊，無固定配線或到府安裝；桌面空間與滑鼠感測相容性需自行確認。"
     },
-    "image": "https://store.logitech.tw/cdn/shop/products/desk-mat-709232.jpg?v=1752142078&width=1220",
-    "buyUrl": "https://store.logitech.tw/collections/%E6%BB%91%E9%BC%A0%E5%A2%8A%E5%92%8C%E6%A1%8C%E5%A2%8A/products/deskmat",
-    "buyLabel": "羅技台灣旗艦店（956-000045）",
+    "image": "https://mall.iopenmall.tw/website/uploads_product/website_34053/P3405304870744_1_152198994.jpg?hash=13902",
+    "buyUrl": "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870744",
+    "buyLabel": "iOPEN Mall 羅技官方旗艦館（956-000045）",
     "specs": [
       "類型：布面滑鼠墊；DESK MAT - Studio Series 956-000045",
       "表面材質：100% 回收聚酯纖維表面與內層（占整品重量16%）",
@@ -46,7 +46,10 @@
       "隨附配件：桌墊、使用者文件"
     ],
     "description": "辦公桌上常放咖啡，這張玫瑰粉長桌墊有防潑濺塗層和防磨損縫邊。70 × 30 公分的柔軟布面可同時放鍵盤和滑鼠，底部用天然橡膠防滑。",
-    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/desk-mat-studio-series", "https://store.logitech.tw/collections/%E6%BB%91%E9%BC%A0%E5%A2%8A%E5%92%8C%E6%A1%8C%E5%A2%8A/products/deskmat"],
+    "descriptionSources": [
+      "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870744",
+      "https://www.logitech.com/zh-tw/shop/p/desk-mat-studio-series"
+    ],
     "pros": [
       "499元台灣官方新品，適合一般辦公預算",
       "700 mm 寬長桌墊，布面與縫邊",
@@ -95,7 +98,7 @@
     },
     "score": 92,
     "voltage": "非電器，不需供電；被動式滑鼠墊",
-    "warranty": "台灣羅技官方商城新品，一年有限硬體保固；正常磨耗、污損等受保範圍依原廠條款確認。",
+    "warranty": "羅技台灣列 1 年有限硬體保固，請留存 iOPEN Mall 羅技官方旗艦館購買憑證，實際受理依原廠條款。",
     "tags": [
       "辦公推薦",
       "長桌墊",
@@ -511,16 +514,16 @@
       "amount": 199,
       "converted": 199,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
-      "note": "2026-12-26 羅技台灣旗艦店 956-000031 現貨 NT$199，未扣會員折抵、贈品或點數。"
+      "confidence": "2027-01-02 核對同版本單件報價與購買條件",
+      "note": "iOPEN Mall 羅技官方旗艦館 石墨黑 MOUSE PAD（956-000031）單件 NT$199，預計 3 天出貨。未扣登入領券或滿額優惠。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊，無固定配線或到府安裝；桌面空間與滑鼠感測相容性需自行確認。"
     },
-    "image": "https://store.logitech.tw/cdn/shop/products/mouse-pad-988065.jpg?v=1729179550&width=1220",
-    "buyUrl": "https://store.logitech.tw/collections/%E6%BB%91%E9%BC%A0%E5%A2%8A%E5%92%8C%E6%A1%8C%E5%A2%8A/products/mousepad?variant=40018416697367",
-    "buyLabel": "羅技台灣旗艦店（956-000031）",
+    "image": "https://mall.iopenmall.tw/website/uploads_product/website_34053/P3405304870747_1_51899622.jpg?hash=80561",
+    "buyUrl": "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870749",
+    "buyLabel": "iOPEN Mall 羅技官方旗艦館（956-000031）",
     "specs": [
       "類型：布面滑鼠墊；MOUSE PAD - Studio Series 956-000031",
       "表面材質：100% 回收聚酯纖維表面與內層（占整品重量13%）",
@@ -535,7 +538,10 @@
       "隨附配件：滑鼠墊、使用者文件"
     ],
     "description": "筆電旁只剩一點桌面，這張石墨黑滑鼠墊寬 23 公分、深 20 公分。表層是柔軟的再生聚酯纖維，帶防潑濺塗層，底部用天然橡膠止滑。",
-    "descriptionSources": ["https://www.thebest.com.tw/product_d.php?id=3974&lang=tw&tb=1", "https://store.logitech.tw/collections/%E6%BB%91%E9%BC%A0%E5%A2%8A%E5%92%8C%E6%A1%8C%E5%A2%8A/products/mousepad?variant=40018416697367"],
+    "descriptionSources": [
+      "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870749",
+      "https://www.thebest.com.tw/product_d.php?id=3974&lang=tw&tb=1"
+    ],
     "pros": [
       "台灣官方石墨黑版本，當前供貨見價格註記",
       "73 g 小尺寸，便於放入工作包",
@@ -584,7 +590,7 @@
     },
     "score": 87,
     "voltage": "不需供電；被動式滑鼠墊。",
-    "warranty": "台灣羅技官方商城新品，一年有限硬體保固；正常磨耗、污損等受保範圍依原廠條款確認。",
+    "warranty": "羅技台灣列 1 年有限硬體保固，請留存 iOPEN Mall 羅技官方旗艦館購買憑證，實際受理依原廠條款。",
     "tags": [
       "辦公推薦",
       "小桌面",
@@ -609,16 +615,16 @@
       "amount": 1190,
       "converted": 1190,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 羅技台灣旗艦店核對完整料號、主售價與該選項供貨狀態",
-      "note": "2026-12-26 羅技台灣旗艦店 943-000735 現貨 NT$1,190，未扣會員折抵、贈品或點數。"
+      "confidence": "2027-01-02 核對同版本單件報價與購買條件",
+      "note": "iOPEN Mall 羅技官方旗艦館 粉色 Aurora 玩色大型滑鼠墊（943-000735）單件 NT$1,190，預計 3 天出貨。未扣登入領券或滿額優惠。"
     },
     "installation": {
       "status": "not_stated",
       "note": "成品滑鼠墊，無固定配線或到府安裝；桌面空間與滑鼠感測相容性需自行確認。"
     },
-    "image": "https://store.logitech.tw/cdn/shop/products/product-233626.jpg?v=1729180193&width=1220",
-    "buyUrl": "https://store.logitech.tw/products/largemousepad",
-    "buyLabel": "羅技台灣旗艦店（943-000735）",
+    "image": "https://mall.iopenmall.tw/website/uploads_product/website_34053/P3405304870741_1_42090345.jpg?hash=50107",
+    "buyUrl": "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870741",
+    "buyLabel": "iOPEN Mall 羅技官方旗艦館（943-000735）",
     "specs": [
       "類型：布面滑鼠墊；943-000735",
       "表面材質：布面",
@@ -633,7 +639,10 @@
       "隨附配件：滑鼠墊；其他配件未標示"
     ],
     "description": "想搭配粉色鍵盤，又習慣大幅移動滑鼠，這張 Aurora 布面鼠墊有 46 × 40 公分的操作空間。3 毫米厚，表面摩擦力適中，底部為防滑橡膠。",
-    "descriptionSources": ["https://www.gh-3c.com/products/logitech-g-aurora-collection-460x400mm-large-gaming-mouse-pad", "https://store.logitech.tw/products/largemousepad"],
+    "descriptionSources": [
+      "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870741",
+      "https://www.gh-3c.com/products/logitech-g-aurora-collection-460x400mm-large-gaming-mouse-pad"
+    ],
     "pros": [
       "大型布面可保留較大滑鼠行程",
       "粉色正式SKU，台灣官方商城可購",
@@ -682,7 +691,7 @@
     },
     "score": 82,
     "voltage": "不需供電；被動式滑鼠墊。",
-    "warranty": "台灣羅技官方商城新品；同SKU嘉核電腦參考頁列二年有限硬體保固，實際受理依官方訂單與原廠條款確認。",
+    "warranty": "嘉核電腦同款規格列 2 年有限硬體保固，請留存 iOPEN Mall 羅技官方旗艦館購買憑證，實際受理依原廠條款。",
     "tags": [
       "辦公",
       "電競",
@@ -1624,23 +1633,26 @@
       "表面材質：具散熱設計的柔軟織布",
       "表面特性：塗層織面偏滑順；散熱屬被動纖維設計，不是冷卻裝置",
       "底材／防滑：防滑橡膠底",
-      "尺寸：查不到",
+      "尺寸：寬 900 x 深 400 mm",
       "厚度：3 mm",
-      "重量：查不到",
+      "重量：600 g",
       "邊緣處理：窄幅平縫抗磨邊緣",
       "清潔保養：所查官方未列可機洗、水洗或指定清潔劑；灰塵需定期清理",
       "供電／功能：不需供電；無RGB或主動製冷",
       "隨附配件：ROG Sheath II XXL滑鼠墊、ROG標誌貼紙"
     ],
     "description": "夏天打遊戲，前臂常貼著桌墊，這張黑色 XXL 長桌墊採散熱纖維織布，表面有滑順塗層。厚度 3 毫米，搭配防滑橡膠底，不需要接電。",
-    "descriptionSources": ["https://rog.asus.com/jp/mice-mouse-pads/mouse-pads/rog-sheath-ii-xxl/spec/", "https://www.pcparty.com.tw/products/asus-rog-sheath-ii-xxl-mouse-pad"],
+    "descriptionSources": [
+      "https://rog.asus.com/jp/mice-mouse-pads/mouse-pads/rog-sheath-ii-xxl/spec/",
+      "https://www.pcparty.com.tw/products/asus-rog-sheath-ii-xxl-mouse-pad"
+    ],
     "pros": [
       "可同放鍵盤與滑鼠的加長設計",
       "官方明示3mm厚度及橡膠防滑底",
       "無供電線材與燈效干擾"
     ],
     "cons": [
-      "正式規格未明示尺寸軸序與淨重",
+      "桌面需留出寬 90、深 40 公分的平整空間，淺桌要先量螢幕底座前方的深度",
       "不是防塵或免清潔表面",
       "一名同款使用者反映積灰後較難清理"
     ],
@@ -1648,17 +1660,17 @@
     "recommendation": "辦公兼電競的大桌墊選項；若工作桌經常有飲料或灰塵，應先比較Scabbard II Arctic Gray的防護塗層取捨。",
     "releaseDate": "2025-07-11",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1290,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "Toppreise原頁目前CHF31.51另加運費，PriceSpy紐西蘭顯示3個月最低55.99NZD但未還原低點日期、當時新品賣家與版本條件；皆不足採為本次黑色XXL史低，1290元只作台灣現價。"
+      "converted": 1290,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCANOI-A900J5G9I",
+      "sourceTitle": "Lowcast｜PChome ROG Sheath II XXL 價格紀錄",
+      "evidenceSnippet": "ROG Sheath II XXL 黑色 90MP04B0-BPUA00在 PC PARTY 於 2026 年 12 月 26 至 28 日 的單件售價為 NT$1,290，當時可購。另核對 Lowcast 追蹤的 DCANOI-A900J5G9I，104 天紀錄均為同價。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2027-01-02",
+      "note": "限定散熱纖維 XXL 黑色版。可購狀態依PC PARTY，未推定另一通路的庫存。未扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1724,7 +1736,7 @@
       "底材／防滑：防滑橡膠底",
       "尺寸：長 900 x 寬 400 x 高 3 mm",
       "厚度：3 mm",
-      "重量：查不到",
+      "重量：640 g",
       "邊緣處理：耐磨窄幅平縫邊緣",
       "清潔保養：防護塗層便於擦拭；未查到可機洗或使用強溶劑的官方授權",
       "供電／功能：不需供電；無RGB與充電",
@@ -1742,24 +1754,24 @@
     ],
     "cons": [
       "900mm長度需要足夠桌面",
-      "淨重未查到",
+      "重 640 g，外出攜帶要預留長桌墊的收納空間",
       "塗層不等於可浸水或使用任何清潔劑"
     ],
     "bestFor": "兼用文書、設計和遊戲，希望大桌墊較容易處理日常潑濺的使用者。",
     "recommendation": "辦公與遊戲雙用途的均衡長桌墊；依本次灰白新版來源評估，不移植舊黑紅Scabbard II的耐用度或價格紀錄。",
     "releaseDate": "2025-06-06",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 990,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "Toppreise灰白XXL90MP03H0-BPUA00與idealo同色XXL原頁只有目前海外報價；後者同時含二手價，價格歷史圖未還原可採低點。未以舊黑紅版、會員Prime價格或現價990元推定史低。"
+      "converted": 990,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCANCA-A900ILXSP",
+      "sourceTitle": "Lowcast｜PChome ROG Scabbard II Arctic Gray XXL 價格紀錄",
+      "evidenceSnippet": "ROG Scabbard II Arctic Gray XXL 灰白款在 硬派精璽 於 2027-01-01 的單件售價為 NT$990，當時可購。另核對 Lowcast 追蹤的 DCANCA-A900ILXSP，103 天紀錄均為同價。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2027-01-02",
+      "note": "限 900 × 400 mm 灰白布面版，排除黑紅款。可購狀態依硬派精璽，未推定另一通路的庫存。未扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1823,16 +1835,19 @@
       "表面材質：高摩擦控制型布面",
       "表面特性：偏停止控制與微調；X／Y方向一致性為官方設計主張",
       "底材／防滑：高密度PU記憶泡棉防滑底",
-      "尺寸：查不到",
+      "尺寸：長 490 x 寬 420 x 高 4 mm",
       "厚度：4 mm",
       "重量：308 g",
       "邊緣處理：無縫線圓弧邊緣",
       "清潔保養：防潑水表面可擦拭；清潔劑與水洗方式所查頁未標示",
       "供電／功能：不需供電；無RGB或充電",
-      "隨附配件：滑鼠墊；其他配件所查頁未標示"
+      "隨附配件：滑鼠墊、攜行袋與 ROG × Team Vitality 聯名貼紙組各一"
     ],
     "description": "瞄準時常要急停、再微調一點點，這張黃色聯名鼠墊採高摩擦控制型布面。4 毫米厚，搭配高密度記憶泡棉和防滑底，表面也有防潑水處理。",
-    "descriptionSources": ["https://rog.asus.com/us/mice-mouse-pads/mouse-pads/rog-hone-control-ace-l-vitality-edition/spec/", "https://www.pcparty.com.tw/products/rog-hone-ace-aiml-vitality-edition-lab-edition"],
+    "descriptionSources": [
+      "https://rog.asus.com/us/mice-mouse-pads/mouse-pads/rog-hone-control-ace-l-vitality-edition/spec/",
+      "https://www.pcparty.com.tw/products/rog-hone-ace-aiml-vitality-edition-lab-edition"
+    ],
     "pros": [
       "官方明示4mm控制型布面",
       "無縫線圓弧邊減少縫線接觸",
@@ -1840,24 +1855,24 @@
     ],
     "cons": [
       "不是偏高速滑行的選擇",
-      "官方尺寸數字未標長寬軸序",
+      "桌面需留出 49 × 42 公分的平整空間",
       "黃色配色與價格需符合使用偏好"
     ],
     "bestFor": "偏好較強停止感、玩CS2或VALORANT等FPS並願意適應新表面的玩家。",
     "recommendation": "控制型電競推薦；不要僅依選手聯名選購，先確認偏慢摩擦與桌面尺寸是否符合自己的操作習慣。",
     "releaseDate": "2026-06-01",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 1790,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-08-31",
-      "note": "完整Vitality Edition史低查詢未取得帶日期的同版歷史價格。Coupang原頁1740元涉及50元折扣、基础1790元且條件未核；官方US59.99USD與PChome1790均是当前價格，不當史低。"
+      "converted": 1790,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCANCA-A900K66LP",
+      "sourceTitle": "Lowcast｜PChome ROG Hone Control Ace L Vitality Edition 價格紀錄",
+      "evidenceSnippet": "ROG Hone Control Ace L Vitality Edition 90MP04Z0-BPUA00在 PC PARTY 於 2026 年 12 月 26 至 28 日 的單件售價為 NT$1,790，當時可購。另核對 Lowcast 追蹤的 DCANCA-A900K66LP，104 天紀錄均為同價。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2027-01-02",
+      "note": "超商取貨需拆外箱。另見 1,740 元折扣線索，適用條件未核實，未計入。可購狀態依PC PARTY，未推定另一通路的庫存。未扣個人券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -3412,6 +3427,145 @@
           "targetHost": "reddit.com",
           "query": "site:reddit.com/r/Zowie \"G-SR 4\" ZOWIE",
           "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%2Fr%2FZowie%20%22G-SR%204%22%20ZOWIE"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mousepad-zowie-h-sr-se-orange",
+    "category": "mousepad",
+    "brand": "ZOWIE",
+    "model": "H-SR-SE Orange",
+    "name": "H-SR-SE Orange 電競滑鼠墊（橘色 XL，500 × 500 mm）",
+    "rank": 35,
+    "budget": "premium",
+    "channel": "tw",
+    "type": "cloth",
+    "variantFamily": "H-SR-SE Orange",
+    "topPick": false,
+    "price": {
+      "currency": "TWD",
+      "amount": 1390,
+      "converted": 1390,
+      "basis": "retailer_current",
+      "confidence": "2027-01-02 核對 Yahoo 購物中心品號 12127752 與主 SKU 40227076 的單件價及供貨",
+      "note": "橘色 XL 單件報價 1,390 元，快速宅配，實際到貨時間依收件地而定。未扣個人券、銀行或點數回饋。"
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "桌面平放，預留滑鼠墊及鍵盤位置，無需固定施工。"
+    },
+    "image": "https://img.yec.tw/zp/MerchandiseImages/2FA56A0E50-SP-22835476.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12127752",
+    "buyLabel": "Yahoo 購物中心（橘色 XL）",
+    "specs": [
+      "類型：布質電競滑鼠墊，H-SR-SE Orange 橘色 XL",
+      "表面材質：彩色印刷布面",
+      "表面特性：防潮布面採緊密編織，兼顧滑動和停點控制",
+      "底材／防滑：高密度平整底材，軟硬適中，底部具防滑設計",
+      "尺寸：長 500 x 寬 500 mm",
+      "厚度：3.5 mm",
+      "重量：查不到",
+      "邊緣處理：無縫邊設計",
+      "清潔保養：用純水或無酒精濕巾輕擦，避免用肥皂和刷子刷洗",
+      "供電／功能：無需供電，無充電或燈光功能",
+      "隨附配件：橘色 XL 滑鼠墊一張，無護腕墊，未另列其他配件"
+    ],
+    "description": "低靈敏度打射擊遊戲時，橘色 XL 防潮布墊讓手臂上下移動更有餘裕。長寬各 500 毫米，淺桌要先量鍵盤旁的可用深度。",
+    "descriptionSources": [
+      "https://zowie.benq.com/zh-tw/mouse-pad/h-sr-se-orange-ii.html",
+      "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12127752",
+      "https://zowie.benq.com/ja-jp/mouse-pad/h-sr-se-orange.html"
+    ],
+    "pros": [
+      "方形大面積方便大幅度上下移動滑鼠",
+      "防滑底部能減少滑鼠墊移位",
+      "防潮布面兼顧滑順與制動"
+    ],
+    "cons": [
+      "標稱長寬各 500 mm，原廠容差 ±10 mm，需預留桌面空間",
+      "邊緣沒有縫線包覆，清潔時避免用力刷洗",
+      "Yahoo 此款無保固"
+    ],
+    "bestFor": "常用低靈敏度瞄準，鍵盤旁能攤開方形大布墊的玩家。",
+    "recommendation": "若慣用整隻前臂帶動滑鼠，先確認桌深足以放下 XL，再試用布面的停點手感。桌面較淺或需要保固時，另比對小尺寸和有保固的款式。",
+    "score": 84,
+    "voltage": "非電器，無需供電。",
+    "warranty": "台灣 Yahoo 購物中心標示本品無保固，收到後請先核對尺寸與布面。",
+    "tags": [
+      "電競推薦",
+      "XL",
+      "防潮布面",
+      "防滑底部",
+      "無縫邊"
+    ],
+    "releaseDate": "找不到",
+    "historicalLow": {
+      "status": "found",
+      "amount": 1390,
+      "currency": "TWD",
+      "converted": 1390,
+      "sourceUrl": "https://bibiprice.com.tw/compare/8924283",
+      "sourceTitle": "【ZOWIE】H-SR-SE Orange 電競滑鼠墊 (橘色/彩色印刷布面/XL) | 比比價",
+      "evidenceSnippet": "比比價對應 Yahoo 品號 12127752 的 ZOWIE H-SR-SE Orange 橘色 XL 滑鼠墊。平台歷史紀錄列 Yahoo 於 2026-10-03 曾報價 1,390 元。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2027-01-02",
+      "note": "採檢索到的橘色 XL 同款歷日公開價，未納入 G-SR-SE 小尺寸、其他配色、個人優惠、刷卡或點數回饋。歷日可購數量未查明。"
+    },
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2027-01-02",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"H-SR-SE Orange\" ZOWIE 滑鼠墊",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22H-SR-SE%20Orange%22%20ZOWIE%20%E6%BB%91%E9%BC%A0%E5%A2%8A"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"H-SR-SE Orange\" ZOWIE 滑鼠墊",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22H-SR-SE%20Orange%22%20ZOWIE%20%E6%BB%91%E9%BC%A0%E5%A2%8A"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"H-SR-SE Orange\" ZOWIE",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22H-SR-SE%20Orange%22%20ZOWIE"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"H-SR-SE Orange\" ZOWIE",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22H-SR-SE%20Orange%22%20ZOWIE"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"H-SR-SE Orange\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22H-SR-SE%20Orange%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"H-SR-SE Orange\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22H-SR-SE%20Orange%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"H-SR-SE Orange\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22H-SR-SE%20Orange%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"H-SR-SE Orange\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22H-SR-SE%20Orange%22"
         }
       ]
     }

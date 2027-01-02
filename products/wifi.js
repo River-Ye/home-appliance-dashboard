@@ -221,24 +221,26 @@
     "name": "BE3600 Wi-Fi 7 無線 Mesh 路由器三入組",
     "price": {
       "currency": "TWD",
-      "amount": 7499,
-      "converted": 7499,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 7,499，購前請先確認供貨與實際金額。",
+      "amount": 7380,
+      "converted": 7380,
       "basis": "retailer_current",
-      "retained": true
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件",
+      "note": "名人 3C 品號 040609817175 為 M36-3W 三入組，整組 NT$7,380。可加入購物車，未標明現貨數量或出貨日。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DRAFJ6A900JL8Q9/000001_1766717579.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/product/14883783",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "image": "https://www.mren.com.tw/product/pic/04/06/040609817175o.jpg",
+    "buyUrl": "https://www.mren.com.tw/product/show.php?id=040609817175",
+    "buyLabel": "名人 3C 量販",
     "specs": [
       "Wi-Fi 7",
       "BE3600 雙頻",
       "Mesh：支援 AQUILA PRO AI Mesh，三入組",
-      "2.5G + Gigabit"
+      "每台 1 個 2.5G WAN 埠及 3 個 2.5G LAN 埠"
     ],
     "description": "透天厝想讓三個樓層都設有無線網路，可用這套三入組分層布建。雙頻 Wi-Fi 7 節點採 AQUILA PRO AI Mesh，擺放時須考慮樓板阻隔。",
-    "descriptionSources": ["https://www.unitech.com.tw/product-detail.aspx?ID=44184", "https://www.mren.com.tw/product/show.php?id=040609817175"],
+    "descriptionSources": [
+      "https://www.unitech.com.tw/product-detail.aspx?ID=44184",
+      "https://www.mren.com.tw/product/show.php?id=040609817175"
+    ],
     "pros": [
       "可作為多台串接/全屋覆蓋候選",
       "台灣可信通路新品，價格與圖片可查核"
@@ -251,7 +253,7 @@
     "recommendation": "三入推薦：台灣通路常見，三入組不用再分次加購，適合你提到的 2-3 台串接情境。",
     "score": 90,
     "voltage": "110V 台灣通路；多數使用外接變壓器",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "名人 3C 標示 M36-3W 保固一年，實際範圍依台灣原廠公告。",
     "tags": [
       "Mesh",
       "三入組",
@@ -309,6 +311,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "未標示到府安裝，需自行配置三個節點，另確認插座與有線回程的布線需求。"
     }
   },
   {
@@ -850,10 +856,10 @@
     "name": "Wi-Fi 7 6GHz Ceiling AP",
     "price": {
       "currency": "USD",
-      "amount": 208,
-      "converted": 6899,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
-      "note": "2026-12-13 U7 Pro 同規格官網公開價 USD 208，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "amount": 219,
+      "converted": 7264,
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件；ExchangeRate-API 2027-01-01 匯率換算",
+      "note": "Ubiquiti 美國官網 U7-Pro 單台 USD 219，不含選配配件、國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
     "image": "https://cdn.ecomm.ui.com/products/fa8dd4e4-36c8-4c79-a928-22c7bff2ce29/ab5bc8a4-6135-402e-a695-e3ea5e16d3e6.png",
@@ -935,11 +941,11 @@
     "name": "Wi-Fi 6 6-stream Ceiling AP",
     "price": {
       "currency": "USD",
-      "amount": 175,
-      "converted": 5805,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
+      "amount": 180,
+      "converted": 5970,
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-13 U6 Pro 同規格官網公開價 USD 175，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "Ubiquiti 美國官網 U6-Pro 單台 USD 180，不含選配配件、國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.ecomm.ui.com/products/8e88b222-7a55-4cf0-8677-ae9b6347fe84/e16aa122-b5e5-4ffb-9f1a-27ee14d9ab3d.png",
     "buyUrl": "https://store.ui.com/us/en/category/all-wifi/products/u6-pro",
@@ -1057,11 +1063,11 @@
     "name": "Compact Wi-Fi 7 AP",
     "price": {
       "currency": "USD",
-      "amount": 109,
-      "converted": 3615,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
+      "amount": 110,
+      "converted": 3649,
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
-      "note": "2026-12-13 U7 Lite 同規格官網公開價 USD 109，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "Ubiquiti 美國官網 U7-Lite 單台 USD 110，不含選配配件、國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.ecomm.ui.com/products/253cc208-4b09-4b2e-9d1a-7aa1e8f93507/49241c96-878f-4e40-8541-c2e89c1c5e6e.png",
     "buyUrl": "https://store.ui.com/us/en/category/all-wifi/products/u7-lite",
@@ -1557,11 +1563,11 @@
     "name": "Compact Wi-Fi 6 AP",
     "price": {
       "currency": "USD",
-      "amount": 142,
-      "converted": 4710,
-      "confidence": "2026-12-17 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
+      "amount": 149,
+      "converted": 4942,
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件；ExchangeRate-API 2027-01-01 匯率換算",
       "basis": "retailer_current",
-      "note": "美國官網 U6+ 已可加入購物車，單台 USD 142，含原頁所列附加費。未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
+      "note": "Ubiquiti 美國官網 U6+ 單台 USD 149，不含選配配件、國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。"
     },
     "image": "https://cdn.ecomm.ui.com/products/6d5c6141-e2e9-416a-b789-53e59416bb1a/853bc73b-f65b-4e59-a171-75c9a4a4615e.png",
     "buyUrl": "https://store.ui.com/us/en/category/all-wifi/products/u6-plus",
@@ -1666,10 +1672,10 @@
     "name": "Wi-Fi 7 8-stream Ceiling AP",
     "price": {
       "currency": "USD",
-      "amount": 307,
-      "converted": 10183,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件；ExchangeRate-API 2027-01-01 匯率換算",
-      "note": "2026-12-13 U7 Pro Max 同規格官網公開價 USD 307，已含原頁列出的附加費，可加入購物車。 未含國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
+      "amount": 319,
+      "converted": 10581,
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件；ExchangeRate-API 2027-01-01 匯率換算",
+      "note": "Ubiquiti 美國官網 U7-Pro-Max 單台 USD 319，不含選配配件、國際運費及進口稅，電壓、插頭、台灣保固與配送條件須另確認。",
       "basis": "retailer_current"
     },
     "image": "https://cdn.ecomm.ui.com/products/350070a0-ae43-431b-b052-8e849c3b0a75/bad94693-bc54-4ab4-b060-9b972401941c.png",
@@ -3310,14 +3316,13 @@
       "currency": "TWD",
       "amount": 7777,
       "converted": 7777,
-      "confidence": "2026-12-17 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "原購買頁已無法核對品號，保留先前 NT$7,777 作參考。台灣旗艦店已售完，可登記到貨通知，補貨時間與實售價待確認。",
-      "basis": "retailer_current",
-      "retained": true
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件",
+      "note": "NETGEAR 台灣旗艦店 BE9300 三頻六串流單台 NT$7,777，可直接購買。未折抵會員點數或計入壁掛配件，實際交期請向店家確認。",
+      "basis": "retailer_current"
     },
     "image": "https://assets.netgear.com/transform/c30d4bfd-2366-4ed1-ba0f-f47f6fc678f1/rs300_v1?io=transform:trim&io=transform:fit,width:768,height:768,gravity:center&quality=95",
     "buyUrl": "https://www.netgearstore.com.tw/products/rs300",
-    "buyLabel": "NETGEAR 台灣旗艦店（售完，可登記到貨）",
+    "buyLabel": "NETGEAR 台灣旗艦店",
     "specs": [
       "Wi-Fi 7",
       "BE9300 六串流三頻（2.4／5／6 GHz）",
@@ -6374,8 +6379,9 @@
     "amount": 899,
     "converted": 3802,
     "basis": "retailer_current",
-    "confidence": "2026-12-24 核對香港 OB Store 的單入料號與庫存，依 ExchangeRate-API 2027-01-01 匯率換算",
-    "note": "香港單入版原廠行貨，未含國際運費及進口稅。購買前請確認跨境配送、變壓器電壓、插頭與台灣保固。"
+    "confidence": "2027-01-02 香港單入版缺貨，保留先前參考價；ExchangeRate-API 2027-01-01 匯率換算",
+    "note": "香港 OB Store 的 LN1601-AH 單入版暫時缺貨。保留先前 HKD 899 參考價，未含國際運費及進口稅，購前確認變壓器電壓、插頭及台灣保固。",
+    "retained": true
   },
   "installation": {
     "status": "not_stated",
@@ -6383,7 +6389,7 @@
   },
   "image": "https://www.obstore.com.hk/cdn/shop/files/LN1601-AH_f4f1ec7d-d985-41d3-a8ef-342edf026e50.jpg?v=1772797196&width=1200",
   "buyUrl": "https://www.obstore.com.hk/products/linksys-velop-micro-7-mesh-be5000-wifi-7-system?variant=45167245066431",
-  "buyLabel": "OB Store 香港（單入）",
+  "buyLabel": "OB Store 香港（單入缺貨）",
   "specs": [
     "Wi-Fi 7 雙頻 BE5000，使用 2.4 GHz 與 5 GHz，支援 MLO 多重連接",
     "Mesh：支援 Linksys Cognitive Mesh，可作主路由器或子節點，單入包裝",

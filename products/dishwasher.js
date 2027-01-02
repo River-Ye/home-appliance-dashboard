@@ -15,11 +15,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR1PA900I386D/000001_1738721735.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 22000,
-      "converted": 22000,
+      "amount": 21500,
+      "converted": 21500,
       "basis": "retailer_current",
-      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
-      "note": "老王電器桌上型洗碗機單台 NT$22,000，含標準安裝及舊機回收，約 3 至 7 天。特殊水龍頭及額外配管另詢。"
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件",
+      "note": "老王電器桌上型洗碗機單台 NT$21,500，含標準安裝與舊機回收，約 3 至 7 天。特殊水龍頭及額外配管另詢。"
     },
     "channel": "tw",
     "buyLabel": "老王電器（含標準安裝）",
@@ -502,16 +502,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 26900,
+      "amount": 25900,
       "currency": "TWD",
-      "converted": 26900,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR0N-A900IH50L",
-      "sourceTitle": "Bosch SMS2ITI06X 原商品頁",
-      "evidenceSnippet": "2026-12-18 原商品主標題：12人份 獨立式洗碗機(SMS2ITI06X)；PChome DMBR0N-A900IH50L 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 9；採公開價 NT$26,900。 低於原有同款紀錄。",
-      "sourceKind": "retailer_page",
+      "converted": 25900,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBR0N-A900IH50L",
+      "sourceTitle": "Lowcast｜PChome Bosch 博世 12 人份獨立式洗碗機 SMS2ITI06X",
+      "evidenceSnippet": "Lowcast 記錄 102 天，SMS2ITI06X 於 2027-01-01 的低點為 NT$25,900。同日 PChome DMBR0N-A900IH50L 也報此價，庫存 6 件，無預購日期。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-18",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+      "checkedAt": "2027-01-02",
+      "note": "限此品號，網路價 26,900 元。其他通路僅配送、不安裝的報價未併入。未扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -880,11 +880,11 @@
     "image": "https://cs-a.ecimg.tw/items/DMBR25A900IUNDB/000001_1747970581.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 24320,
-      "converted": 24320,
-      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "amount": 25600,
+      "converted": 25600,
+      "confidence": "2027-01-02 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "PChome H500 品號公開報價 NT$24,320。未另扣個人券、點數或刷卡回饋。"
+      "note": "PChome H500 品號公開價 NT$25,600。16 人份 HDWE16-48SC5SA，不含安裝。未另扣個人券、點數或刷卡回饋。"
     },
     "channel": "tw",
     "buyLabel": "PChome",
@@ -894,8 +894,7 @@
       "尺寸：寬 59.8 x 深 60 x 高 85 cm",
       "容量：16 人份；獨立／嵌入兩用",
       "電壓：230V；商品不含安裝",
-      "PChome 24h 可信通路低價",
-      "排除福利品與配件"
+      "安裝前確認進排水位置、管路長度及開門空間"
     ],
     "description": "親友聚餐常用上大盤和湯碗，十六人份的 H500 可獨立放置，也可配合櫥櫃安裝。此款採 230V 電源，安裝費需另外估算。",
     "descriptionSources": [
@@ -913,7 +912,7 @@
       "容量標示需對照實際餐具習慣"
     ],
     "bestFor": "想依家庭人數、廚房形式與安裝條件挑選洗碗機的人。",
-    "recommendation": "洗碗機第 9 推薦：Haier H500 在價格、評價、品牌通路與售後取得性之間表現均衡；但它是 230V 且商品不含安裝，應先確認專用迴路與安裝費。",
+    "recommendation": "適合餐具量大、想把 16 人份機型獨立擺放或嵌入廚櫃的家庭。機價不含安裝，要另估 230V 專用迴路、進排水及櫥櫃施工費。",
     "voltage": "230V；需確認專用迴路、進排水與櫃體尺寸，商品不含安裝",
     "warranty": "依 PChome 24h 與品牌/供應商頁面標示；安裝費依通路方案",
     "score": 86,
@@ -977,6 +976,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "H500 的 HDWE16-48SC5SA 報價不含安裝。須確認 230V 專用迴路、進排水、櫥櫃開孔、搬運和額外材料費。"
     }
   },
   {
@@ -2382,10 +2385,10 @@
     "name": "60 公分 15 人份 AirDry 獨立式洗碗機",
     "price": {
       "currency": "TWD",
-      "amount": 26999,
-      "converted": 26999,
-      "confidence": "2026-12-28 核對主商品型號、公開價格及購買條件",
-      "note": "好市多 #155128 規格欄列 EFF3560VXB，15 人份單機含運 NT$26,999。需會員資格，未扣聯名卡或黑鑽會員回饋，安裝與特殊搬運費另確認。",
+      "amount": 21599,
+      "converted": 21599,
+      "confidence": "2027-01-02 核對好市多單台含運小計及供貨",
+      "note": "好市多 #155128 單台原價 NT$26,999，折 NT$5,400，含運 NT$21,599。需有會員資格，未扣信用卡或黑鑽會員回饋。",
       "basis": "retailer_current"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/heb/hf0/379632229416990.webp",
@@ -2400,17 +2403,20 @@
       "Costco 評價 4.3 / 62 則（2026-12-28）"
     ],
     "description": "晚餐後想讓碗盤留在機內慢慢風乾，十五人份獨立機的 AirDry 會自動開門引入空氣。採 110V 電源，適合廚房已留給排水的家庭。",
-    "descriptionSources": ["https://www.electrolux.com.tw/appliances/dishwashers/eff3560vxb/?productid=5112000168", "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/Electrolux-60cm-UltimateCare-300-AirDry-Freestanding-Dishwasher/p/155128"],
+    "descriptionSources": [
+      "https://www.electrolux.com.tw/appliances/dishwashers/eff3560vxb/?productid=5112000168",
+      "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/Electrolux-60cm-UltimateCare-300-AirDry-Freestanding-Dishwasher/p/155128"
+    ],
     "pros": [
       "容量與安裝形式清楚",
       "Costco 評價具參考性"
     ],
     "cons": [
-      "需確認進排水與櫥櫃空間",
-      "安裝與搬運費可能另計"
+      "需確認進排水、接地與開門空間",
+      "管線改裝和特殊搬運可能另計費"
     ],
     "bestFor": "想買標準容量洗碗機並重視售後的人",
-    "recommendation": "適合經常一起清洗鍋具和餐具的家庭。確認廚房有足夠的開門空間，並先查清楚進排水與配送安裝費用。",
+    "recommendation": "適合經常一起清洗鍋具和餐具的家庭。先確認廚房有足夠的開門空間，並向安裝人員核對進排水管線是否需改接、費用如何計算。",
     "score": 87,
     "voltage": "110V / 60Hz；需確認進排水、接地與安裝空間",
     "warranty": "依 Costco 好市多商品頁與品牌 2 年保固標示",
@@ -2472,6 +2478,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含配送和原箱配件安裝定位。管線改裝、拆門、樓層及部分偏遠地區費用另確認。"
     }
   },
   {
@@ -3784,11 +3794,11 @@
     "topPick": false,
     "price": {
       "currency": "TWD",
-      "amount": 22529,
-      "converted": 22529,
+      "amount": 23552,
+      "converted": 23552,
       "basis": "retailer_current",
-      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
-      "note": "PChome HDWE16-46SC6SA 品號公開報價 NT$22,529。未另扣個人券、點數或刷卡回饋。"
+      "confidence": "2027-01-02 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome HDWE16-46SC6SA 品號公開價 NT$23,552。H600 16 人份，不含安裝。未另扣個人券、點數或刷卡回饋。"
     },
     "installation": {
       "status": "excluded",
@@ -3830,16 +3840,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 23040,
+      "amount": 22529,
       "currency": "TWD",
-      "converted": 23040,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DMBR25-A900IUN3O",
-      "sourceTitle": "Haier HDWE16-46SC6SA 原商品頁",
-      "evidenceSnippet": "2026-12-10 原商品主標題：16人份 變頻獨嵌兩用洗碗機H600(HDWE16-46SC6SA 不含安裝)；PChome DMBR25-A900IUN3O 原商品主區、完整型號／選定版本及可用購買動作已與同一 SKU API 互證，API Qty 2；採公開價 NT$23,040。 低於原有同款紀錄。",
-      "sourceKind": "retailer_page",
+      "converted": 22529,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DMBR25-A900IUN3O",
+      "sourceTitle": "Lowcast｜PChome Haier 海爾 H600 16 人份變頻洗碗機 HDWE16-46SC6SA",
+      "evidenceSnippet": "Lowcast 記錄 95 天，HDWE16-46SC6SA 於 2027-01-01 的低點為 NT$22,529。同日 PChome DMBR25-A900IUN3O 也報此價，庫存 2 件，無預購日期。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-10",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+      "checkedAt": "2027-01-02",
+      "note": "此為不含安裝的機器價格。momo 曾另見 19,968 元，未確認低價日的可購狀態，暫未採用。未扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -4291,13 +4301,14 @@
     "currency": "TWD",
     "amount": 17990,
     "converted": 17990,
-    "confidence": "2027-01-01 核對 momo 品號 14074744 白色單機、單件售價與供貨",
+    "confidence": "2027-01-01 核對 momo 品號 14074744，2027-01-02 保留先前參考價",
     "basis": "retailer_current",
-    "note": "白色單機，不含安裝。廠商接單後另約送貨時間，未扣個人折價券或回饋。"
+    "note": "保留 2027 年 1 月 1 日 momo 白色單機不含安裝參考價 NT$17,990。1 月 2 日原頁回應 403，未能確認最新報價、供貨及交期。",
+    "retained": true
   },
   "image": "https://i2.momoshop.com.tw/1792573825/goodsimg/0014/074/744/14074744_R_m.webp",
   "buyUrl": "https://www.momoshop.com.tw/product/14074744",
-  "buyLabel": "momo 購物網（不含安裝）",
+  "buyLabel": "momo 購物網（不含安裝，價格與供貨待確認）",
   "installation": {
     "status": "excluded",
     "note": "須請專業人員安裝，確認接地與漏電保護。可向原廠另購 NT$2,000 安裝服務，花東僅宅配。開孔、延長管路、改櫃及跨區搬運費需先詢價。"

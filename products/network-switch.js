@@ -286,17 +286,17 @@
       "currency": "TWD",
       "amount": 699,
       "converted": 699,
-      "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
+      "confidence": "2027-01-02 核對全國電子 2125293 主商品、供貨及保固",
       "basis": "retailer_current",
-      "note": "2026-12-13 PChome 同TL-SG108公開價NT$699，未另扣個人券、點數與信用卡回饋。"
+      "note": "全國電子 TL-SG108 單台 NT$699，標示 7 個工作日出貨。硬體版本請於訂購前確認。"
     },
     "installation": {
       "status": "excluded",
       "note": "通路價格只含交換器本體，不含弱電箱施工、機架固定、網路配線、插座增設或通風改造。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DRAF2JA75089227/000001_1768994123.jpg",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DRAF2J-A75089227",
-    "buyLabel": "PChome 24h",
+    "image": "https://ecimg.elifemall.com.tw/App_Images/753/ERPItem/2026/0421/m_2125293_2867.webp",
+    "buyUrl": "https://www.elifemall.com.tw/product/2125293",
+    "buyLabel": "全國電子",
     "switchProfile": {
       "rj45PortCount": 8,
       "speedTier": "1g",
@@ -391,8 +391,8 @@
       ]
     },
     "score": 94,
-    "voltage": "PChome 列 BSMI 許可字號 D38330。通路與 V9 規格均列外接變壓器輸出 5V DC／0.6A。市電輸入請看隨附變壓器銘牌，勿混用其他硬體版本的電源。",
-    "warranty": "台灣原廠主機保固 3 年，隨附電源供應器保固 3 個月。請保留購買憑證並確認版本。",
+    "voltage": "全國電子列 BSMI 許可字號 D38330。原廠 V9 外接變壓器輸出為 5V DC／0.6A，市電輸入與實際版本依隨附變壓器銘牌確認。",
+    "warranty": "全國電子標示台灣保固 3 年、首年換新。適用條件與變壓器的保固範圍請核對原廠保證書。",
     "tags": [
       "1G 8 埠",
       "無網管",
@@ -400,13 +400,7 @@
       "金屬外殼",
       "無風扇",
       "3 年保固"
-    ],
-    "retailerRating": {
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DRAF2J-A75089227",
-      "value": 5,
-      "count": 406,
-      "checkedAt": "2026-12-26"
-    }
+    ]
   },
   {
     "id": "network-switch-tplink-ls108g",
@@ -1517,9 +1511,9 @@
       "currency": "TWD",
       "amount": 2999,
       "converted": 2999,
-      "confidence": "原賣場供貨或版本待確認",
+      "confidence": "2027-01-02 預購欄仍有舊日期，保留先前報價",
       "basis": "retailer_current",
-      "note": "2026-12-29 PChome 此品號庫存為零。 保留先前參考價，購前請向通路確認售價與交期。",
+      "note": "PChome 的預購欄仍列 2027/01/01，日期已過，尚未確認實際交期。保留先前 NT$2,999 參考價，下單前請確認版本與供貨。",
       "retained": true
     },
     "installation": {
@@ -1573,7 +1567,10 @@
       "弱電箱提醒：低功耗且無風扇，但雲端／控制器管理仍需定期更新韌體；完全密閉箱體仍應改善對流。"
     ],
     "description": "小店想從手機管理收銀區和辦公區的有線網路，可透過 Omada App 操作這款八埠千兆交換器，也能設定流量優先順序。",
-    "descriptionSources": ["https://static.tp-link.com/upload/product-overview/2024/202412/20241231/Datasheet_ES208G%28UN%291.0.pdf", "https://24h.pchome.com.tw/prod/DRAN3C-A900JMZD8"],
+    "descriptionSources": [
+      "https://static.tp-link.com/upload/product-overview/2024/202412/20241231/Datasheet_ES208G%28UN%291.0.pdf",
+      "https://24h.pchome.com.tw/prod/DRAN3C-A900JMZD8"
+    ],
     "pros": [
       "八個主要 RJ45 全部支援 1G，另有 VLAN、QoS 與自動迴圈預防",
       "金屬外殼、無風扇，官方最大功耗僅 2.7 W",

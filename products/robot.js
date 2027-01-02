@@ -225,18 +225,18 @@
       "currency": "TWD",
       "amount": 31111,
       "converted": 31111,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 31,111，購前請先確認供貨與實際金額。",
-      "retained": true
+      "confidence": "2027-01-02 核對總代理同款預購報價與交期",
+      "note": "總代理品號 R2504130516，預購價 NT$31,111。預計 1 月中到貨後依訂單順序出貨，無法指定到貨日，未扣折價券及紅利。",
+      "preorder": true
     },
     "installation": {
       "status": "excluded",
       "note": "通路價格只含機器人與基站，不含到府網路設定、家具移動、門檻改造、固定給排水或電源施工。"
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/Saros20_Sonic_album_pic1_asia_web.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/product/15103194",
-    "buyLabel": "momo 購買（價格與供貨待確認）",
+    "buyUrl": "https://www.roborocktw.com/products/saros-20-sonic",
+    "buyLabel": "樂視達台灣總代理（預購）",
     "specs": [
       "36000Pa HyperForce 吸力",
       "VibraRise 5.0 聲波拖地：每分鐘 4000 次、14N 下壓力",
@@ -246,11 +246,14 @@
       "基站尺寸：寬 44 x 深 40.9 x 高 47 cm"
     ],
     "description": "餐椅下常有風乾的湯汁，聲波拖布能以每分鐘最高四千次的頻率加壓擦拭。拖完回到基站，再用熱水洗掉拖布上的髒污。",
-    "descriptionSources": ["https://www.roborocktw.com/products/saros-20-sonic", "https://www.momoshop.com.tw/product/15103194"],
+    "descriptionSources": [
+      "https://www.roborocktw.com/products/saros-20-sonic",
+      "https://www.momoshop.com.tw/product/15103194"
+    ],
     "pros": [
       "聲波拖布可升降與伸縮，較適合需要反覆刷洗的硬質地板",
       "最小通過高度 7.95 cm 與 8.8 cm 雙門檻越障兼顧低矮家具與複雜動線",
-      "台灣官方、通路、120V／60Hz 手冊與一年保固資料完整"
+      "台灣總代理列明主機與充電器各 2 年保固，維修可直接向代理商洽詢"
     ],
     "cons": [
       "旗艦價格高，耗材與大型基站空間仍需預留",
@@ -258,10 +261,10 @@
       "Reddit 有少量無回應、錯誤碼與拖地痕跡個案，但尚未達跨站集中災情門檻"
     ],
     "bestFor": "想要高吸力、超薄機身與聲波擦洗，且家中有多層門檻或低矮家具的使用者。",
-    "recommendation": "聲波拖地旗艦候選：與 Saros 20 水立方版形成不同拖地路線；重視硬地刷洗可優先比較此款。",
+    "recommendation": "硬地常有乾掉的污漬，可將這台聲波拖地機與 Saros 20 水立方版一起比較。旗艦價格較高，還要留意基站空間、耗材費及預購交期。",
     "score": 94,
     "voltage": "台灣公司貨；官方 FCC 手冊明載 120V AC、60Hz",
-    "warranty": "台灣公司貨 1 年保固；範圍與送修方式依 Roborock 台灣及 Momo 購買憑證",
+    "warranty": "台灣樂視達總代理標示掃地機器人主機及充電器保固各 2 年。刷具、拖布、濾芯、集塵袋等耗材不保，須保留授權通路購買證明。",
     "tags": [
       "旗艦",
       "聲波拖地",
@@ -838,16 +841,15 @@
     "name": "滾筒活水洗地掃拖機器人",
     "price": {
       "currency": "TWD",
-      "amount": 12999,
-      "converted": 12999,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 12,999，購前請先確認供貨與實際金額。",
+      "amount": 16999,
+      "converted": 16999,
       "basis": "retailer_current",
-      "retained": true
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件",
+      "note": "Yahoo 品號 11812546，白色 T80 OMNI 單台 NT$16,999，宅配免運，未列固定到貨日。未扣信用卡或點數回饋。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMBL0LA900IT3IU/000001_1763087795.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/product/14001201",
-    "buyLabel": "momo 官方旗艦館（價格與供貨待確認）",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/8155EE9BD1-SP-21163291.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=11812546",
+    "buyLabel": "Yahoo 購物中心",
     "specs": [
       "滾筒活水洗地",
       "16 倍壓強",
@@ -855,7 +857,9 @@
       "全能基站"
     ],
     "description": "貓狗從陽台回來常在磁磚上留下一串腳印，活水滾筒會邊擦邊刮去髒水。沿著牆腳走時也能貼邊洗地，減少事後蹲下補擦的地方。",
-    "descriptionSources": ["https://www.ecovacs.com/tw/deebot-robotic-vacuum-cleaner/deebot-t80-omni-white"],
+    "descriptionSources": [
+      "https://www.ecovacs.com/tw/deebot-robotic-vacuum-cleaner/deebot-t80-omni-white"
+    ],
     "pros": [
       "保留多數高階功能",
       "價格通常比旗艦更容易入手"
@@ -868,7 +872,7 @@
     "recommendation": "同類推薦：列入 Ecovacs 次旗艦代表機種，適合和同品牌下一階機型一起比較。",
     "score": 91,
     "voltage": "110V 台灣通路",
-    "warranty": "momo 頁面標示 1 年保固",
+    "warranty": "Yahoo 購物中心標示新品，原廠保固 1 年，範圍為產品故障。保留購買憑證，耗材依保證書條款。",
     "tags": [
       "次旗艦",
       "滾筒洗地",
@@ -926,6 +930,10 @@
           ]
         }
       ]
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "宅配未列到府安裝。請自行安排基站擺放、插座與網路，確認門檻、家具間距及水箱取放空間。"
     }
   },
   {

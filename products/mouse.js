@@ -1327,8 +1327,8 @@
       "status": "not_stated",
       "note": "藍牙連線即用；Logi Bolt接收器需另購，自訂及Flow需相容電腦與軟體。"
     },
-    "buyUrl": "https://store.logitech.tw/products/anywhere3s",
-    "buyLabel": "羅技台灣旗艦店（910-006935）",
+    "buyUrl": "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870457",
+    "buyLabel": "iOPEN Mall 羅技官方旗艦館（910-006935）",
     "specs": [
       "類型：一般平置便攜生產力滑鼠，通用版石墨灰910-006935；不是for Mac或商務接收器套裝",
       "握型／慣用手：小型右手側鍵配置，攜帶便利；手掌支撐與側鍵位置需試握",
@@ -1343,7 +1343,10 @@
       "隨附配件：滑鼠、USB-A轉USB-C充電線、使用者文件；不含Logi Bolt接收器"
     ],
     "description": "帶筆電到不同會議室，石墨灰小型靜音滑鼠在厚度至少 4 公釐的玻璃上也能追蹤。MagSpeed 滾輪可快速翻頁，按住側鍵再滾動便能橫移。",
-    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/mx-anywhere-3s.910-006935", "https://store.logitech.tw/products/anywhere3s"],
+    "descriptionSources": [
+      "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870457",
+      "https://www.logitech.com/zh-tw/shop/p/mx-anywhere-3s.910-006935"
+    ],
     "pros": [
       "小型機身與三裝置切換",
       "MagSpeed快速捲動及側鍵輔助水平捲動",
@@ -1357,7 +1360,7 @@
     "bestFor": "在多台筆電或不同桌面移動、重視靜音及快速捲動的工作者。",
     "recommendation": "先試握小機身及側鍵位置；企業電腦要確認Options+安裝權限，若不想用藍牙需把另購Bolt接收器計入成本。",
     "voltage": "內建500mAh鋰電池、USB-C充電；所查官方頁未列額定V/A，不推定USB供電數值。",
-    "warranty": "台灣官方1年有限硬體保固，依購買憑證與原廠條款。",
+    "warranty": "羅技台灣列 1 年有限硬體保固，請留存 iOPEN Mall 羅技官方旗艦館購買憑證，實際受理依原廠條款。",
     "tags": [
       "辦公",
       "便攜",
@@ -1371,10 +1374,10 @@
       "amount": 2390,
       "converted": 2390,
       "basis": "retailer_current",
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "羅技台灣旗艦店 910-006935 單件 NT$2,390，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
+      "confidence": "2027-01-02 核對同版本單件報價與購買條件",
+      "note": "iOPEN Mall 羅技官方旗艦館 石墨灰 MX Anywhere 3S（910-006935）單件 NT$2,390，預計 3 天出貨。未扣登入領券或滿額優惠。"
     },
-    "image": "https://store.logitech.tw/cdn/shop/products/mx-anywhere-3s-472144.jpg?v=1770130977&width=1220",
+    "image": "https://mall.iopenmall.tw/website/uploads_product/website_34053/P3405304870457_1_94874484.png?hash=1059",
     "releaseDate": "2023-06-28",
     "historicalLow": {
       "status": "found",
@@ -1426,16 +1429,16 @@
       "amount": 1490,
       "converted": 1490,
       "basis": "retailer_current",
-      "confidence": "2026-12-18 核對原商品主區公開價與供貨條件",
-      "note": "羅技台灣旗艦店 G403 HERO（910-005635）單件公開價 NT$1,490，未扣個人優惠或點數。"
+      "confidence": "2027-01-02 核對同版本單件報價與購買條件",
+      "note": "iOPEN Mall 羅技官方旗艦館 黑色 G403 HERO（910-005635）單件 NT$1,490，預計 3 天出貨。未扣登入領券或滿額優惠。"
     },
     "installation": {
       "status": "not_stated",
       "note": "USB有線即用，不涉及到府安裝；燈效與按鍵自訂需G HUB。"
     },
-    "image": "https://store.logitech.tw/cdn/shop/products/g403-hero-488438.jpg?v=1729179172&width=1220",
-    "buyUrl": "https://store.logitech.tw/products/g403",
-    "buyLabel": "羅技台灣旗艦店（910-005635）",
+    "image": "https://mall.iopenmall.tw/website/uploads_product/website_34053/P3405304870705_1_169476446.jpg?hash=51949",
+    "buyUrl": "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870705",
+    "buyLabel": "iOPEN Mall 羅技官方旗艦館（910-005635）",
     "specs": [
       "類型：一般平置有線電競滑鼠，G403 HERO黑色910-005635；不是Prodigy或無線G403",
       "握型／慣用手：右手輪廓、兩側橡膠握把；高背握感需試握",
@@ -1450,7 +1453,10 @@
       "隨附配件：G403 HERO滑鼠、10g可選裝砝碼、使用者文件"
     ],
     "description": "桌機放在桌下，這款有線電競滑鼠的 2.1 公尺 USB 線方便走線。高背右手外型配橡膠握把，六個按鍵可自訂，適合固定座位使用。",
-    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/g403-hero-gaming-mouse.910-005635", "https://store.logitech.tw/products/g403"],
+    "descriptionSources": [
+      "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870705",
+      "https://www.logitech.com/zh-tw/shop/p/g403-hero-gaming-mouse.910-005635"
+    ],
     "pros": [
       "台灣官店型號與單品價格清楚",
       "六鍵自訂與可選10g砝碼",
@@ -1498,7 +1504,7 @@
       ]
     },
     "voltage": "USB有線供電；官方所查頁未列額定V/A，不從USB外形猜測。",
-    "warranty": "台灣官方2年有限硬體保固，依原廠條款及購買憑證。",
+    "warranty": "羅技台灣列 2 年有限硬體保固，請留存 iOPEN Mall 羅技官方旗艦館購買憑證，實際受理依原廠條款。",
     "tags": [
       "電競",
       "有線",
@@ -2313,16 +2319,16 @@
       "amount": 2990,
       "converted": 2990,
       "basis": "retailer_current",
-      "confidence": "2026-12-28 核對原商品主區公開價與供貨條件",
-      "note": "羅技台灣旗艦店 910-005450 單件 NT$2,990，兩次核對所選版本與購買按鈕，未計個人折價券或贈品。"
+      "confidence": "2027-01-02 核對同版本單件報價與購買條件",
+      "note": "iOPEN Mall 羅技官方旗艦館 石墨灰 MX Vertical（910-005450）單件 NT$2,990，預計 3 天出貨。未扣登入領券或滿額優惠。"
     },
     "installation": {
       "status": "not_stated",
       "note": "不涉及到府施工；自行配對與USB充電，垂直握姿須試握適應。"
     },
-    "image": "https://store.logitech.tw/cdn/shop/files/Vertical_01.jpg?v=1770260291&width=1220",
-    "buyUrl": "https://store.logitech.tw/products/vertical",
-    "buyLabel": "羅技台灣旗艦店（910-005450）",
+    "image": "https://mall.iopenmall.tw/website/uploads_product/website_34053/P3405304870665_1_94876337.jpg?hash=97447",
+    "buyUrl": "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870665",
+    "buyLabel": "iOPEN Mall 羅技官方旗艦館（910-005450）",
     "specs": [
       "類型：57°垂直人體工學滑鼠，石墨灰910-005450，非Lift或軌跡球",
       "握型／慣用手：右手握手姿勢；舒適度取決於手型與桌面高度，需試握，不保證改善醫療症狀",
@@ -2337,7 +2343,10 @@
       "隨附配件：滑鼠、Unifying USB接收器、USB-A轉USB-C充電連接線、使用者文件"
     ],
     "description": "想把右手改成接近握手的姿勢，這款石墨灰垂直滑鼠採 57 度傾角。可在三台裝置間切換，平常無線操作，也能接 USB-C 線邊用邊充。",
-    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/mx-vertical-ergonomic-mouse.910-005450", "https://store.logitech.tw/products/vertical"],
+    "descriptionSources": [
+      "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405304870665",
+      "https://www.logitech.com/zh-tw/shop/p/mx-vertical-ergonomic-mouse.910-005450"
+    ],
     "pros": [
       "隨附Unifying接收器與A轉C線，支援無線及有線使用",
       "三裝置切換與Flow辦公工作流程",
@@ -2418,7 +2427,7 @@
       ]
     },
     "voltage": "USB-C充電／內建240 mAh鋰電池；所查官方資料未標明額定V/A，不猜測。",
-    "warranty": "台灣官方列1年有限硬體保固，依台灣購買憑證與原廠條款。",
+    "warranty": "羅技台灣列 1 年有限硬體保固，請留存 iOPEN Mall 羅技官方旗艦館購買憑證，實際受理依原廠條款。",
     "tags": [
       "辦公",
       "垂直滑鼠",
@@ -2830,7 +2839,10 @@
     "score": 88,
     "budget": "premium",
     "description": "桌面擺滿文件時，右手拇指轉動軌跡球就能移動游標。金屬底板可讓機身傾斜 20 度，還能切換兩台裝置，內建電池可充電。",
-    "descriptionSources": ["https://www.logitech.com/zh-tw/shop/p/mx-ergo-s-wireless-trackball-mouse.910-007262", "https://store.logitech.tw/products/ergos?variant=41655899422743"],
+    "descriptionSources": [
+      "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405309151673",
+      "https://www.logitech.com/zh-tw/shop/p/mx-ergo-s-wireless-trackball-mouse.910-007262"
+    ],
     "pros": [
       "20° 可調傾角與精準模式，提供不同右手擺位",
       "Bluetooth／Bolt 並可切換兩台裝置，附 Bolt 接收器",
@@ -2856,16 +2868,16 @@
       "amount": 2490,
       "converted": 2490,
       "basis": "retailer_current",
-      "confidence": "2026-12-26 核對品牌台灣商店商品主區與庫存",
-      "note": "2026-12-26 羅技台灣旗艦店 MX ERGO S（910-007262）售 NT$2,490，有現貨。未扣個人優惠或點數。"
+      "confidence": "2027-01-02 核對同版本單件報價與購買條件",
+      "note": "iOPEN Mall 羅技官方旗艦館 石墨灰 MX Ergo S（910-007262）單件 NT$2,490，預計 3 天出貨。未扣登入領券或滿額優惠。"
     },
     "installation": {
       "status": "not_stated",
       "note": "不涉及到府施工；自行配對接收器／藍牙及按需求安裝軟體。"
     },
-    "image": "https://store.logitech.tw/cdn/shop/files/ERGOs_01.jpg?v=1770260024&width=1220",
-    "buyUrl": "https://store.logitech.tw/products/ergos?variant=41655899422743",
-    "buyLabel": "羅技台灣旗艦店（910-007262）",
+    "image": "https://mall.iopenmall.tw/website/uploads_product/website_34053/P3405309151673_1_133853614.jpeg?hash=51666",
+    "buyUrl": "https://mall.iopenmall.tw/034053/index.php?action=product_detail&prod_no=P3405309151673",
+    "buyLabel": "iOPEN Mall 羅技官方旗艦館（910-007262）",
     "specs": [
       "類型：右手拇指軌跡球，MX Ergo S 910-007262；非舊 MX Ergo／北美 Plus",
       "握型／慣用手：右手拇指控制球體，金屬傾斜底板可調至 20°；不保證所有手型適合",
@@ -2880,7 +2892,7 @@
       "隨附配件：軌跡球滑鼠、Logi Bolt USB 接收器、使用者文件；不附 USB-C 充電線"
     ],
     "voltage": "內建可充電電池；USB-C 充電。所查官方頁未標示額定 V／A，不由端口外形推定充電器或台灣市電相容。",
-    "warranty": "台灣官方規格列 1 年有限硬體保固；依台灣官方條款及購買憑證辦理。",
+    "warranty": "羅技台灣列 1 年有限硬體保固，請留存 iOPEN Mall 羅技官方旗艦館購買憑證，實際受理依原廠條款。",
     "releaseDate": "2024-09-13",
     "historicalLow": {
       "status": "found",
@@ -4462,9 +4474,9 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-30 核對預購交期，保留先前參考價",
-    "note": "PCPARTY 大型黑色 EC1-EW 仍開放預購，預計 2027 年 1 月底交貨。保留先前單支參考價 NT$5,490，下單前請確認交期。",
-    "retained": true
+    "confidence": "2027-01-02 核對同款預購報價及交期",
+    "note": "PC Party 大型黑色 EC1-EW 預購 NT$5,490，預計 2027 年 1 月底交貨。若到貨不足，按下單付款順序安排出貨。",
+    "preorder": true
   },
   "installation": {
     "status": "not_stated",
@@ -4571,9 +4583,9 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-30 核對預購交期，保留先前參考價",
-    "note": "PCPARTY 中型黑色 EC2-EW 為預購，交期改為 2027 年 1 月底。保留先前單支參考價 NT$5,490，交貨日依代理商通知。",
-    "retained": true
+    "confidence": "2027-01-02 核對同款預購報價及交期",
+    "note": "PC Party 中型黑色 EC2-EW 預購 NT$5,490，預計 2027 年 1 月底交貨。若到貨不足，按下單付款順序安排出貨。",
+    "preorder": true
   },
   "installation": {
     "status": "not_stated",
@@ -4680,9 +4692,9 @@
     "amount": 5490,
     "converted": 5490,
     "basis": "retailer_current",
-    "confidence": "2026-12-30 核對預購交期，保留先前參考價",
-    "note": "PCPARTY 小型黑色 EC3-EW 預計 2027 年 1 月底交貨，目前仍為預購。保留先前單支參考價 NT$5,490，請先確認交期。",
-    "retained": true
+    "confidence": "2027-01-02 核對同款預購報價及交期",
+    "note": "PC Party 小型黑色 EC3-EW 預購 NT$5,490，預計 2027 年 1 月底交貨。若到貨不足，按下單付款順序安排出貨。",
+    "preorder": true
   },
   "installation": {
     "status": "not_stated",

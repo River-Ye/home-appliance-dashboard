@@ -1227,16 +1227,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 14240,
+      "amount": 12990,
       "currency": "TWD",
-      "converted": 14240,
-      "sourceUrl": "https://24h.pchome.com.tw/prod/DCBB6O-A900JHYFV",
-      "sourceTitle": "COUGAR E-GRAV 160 原商品頁",
-      "evidenceSnippet": "2026-12-04 原商品主標題：E-GRAV 160 雙馬達電動升降桌 電競桌 電腦桌；PChome DCBB6O-A900JHYFV 原商品主區、完整型號／選定版本及可用購買動作已人工核對，API Qty 3；採公開價 NT$14,240。 低於原有同款紀錄。",
-      "sourceKind": "retailer_page",
+      "converted": 12990,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DCBB6O-A900JHYFV",
+      "sourceTitle": "Lowcast｜PChome COUGAR 美洲獅雙馬達電動升降桌 E-GRAV 160",
+      "evidenceSnippet": "Lowcast 記錄 102 天，E-GRAV 160 於 2027-01-01 的低點為 NT$12,990。同日 PChome DCBB6O-A900JHYFV 也報此價，庫存 3 件，無預購日期。",
+      "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-04",
-      "note": "採同型號同規格可信新品公開價，不含個人券、點數、會員個人化折扣與信用卡回饋。"
+      "checkedAt": "2027-01-02",
+      "note": "只核對 160 公分雙馬達款。未扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2225,24 +2225,26 @@
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015",
     "buyLabel": "Costco 好市多",
     "specs": [
-      "140 x 70 公分",
-      "升降 73.5-117 公分",
-      "承重 50 公斤",
-      "桌板厚度：未標示",
-      "Costco 評價 4.9 / 16 則"
+      "桌面長 140 x 寬 70 cm，鋼製桌架與刨花板桌面。",
+      "兩節立柱，升降範圍 73.5 至 117 cm，可記憶四組高度，遇阻回退。",
+      "承重：最高 50 kg，商品重量 35 kg。",
+      "桌板厚度：1.8cm",
+      "附杯托、耳機掛鉤及理線設計。"
     ],
     "description": "將外接螢幕放在桌後、前方留給鍵盤與手寫板，140 × 70 公分桌面可兼顧兩種工作。電動升降範圍為 73.5 至 117 公分。",
-    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/FlexiSpot-Adjustable-Desk-GET156E-14070/p/156015"
+    ],
     "pros": [
-      "完整桌面方案",
-      "好市多正常新品頁"
+      "四組記憶高度方便家人輪流使用。",
+      "好市多列明含到府配送及基本組裝。"
     ],
     "cons": [
-      "桌板厚度未標示需確認",
-      "夾螢幕支架前要看承重與厚度"
+      "桌板為刨花板，安裝螢幕支架前要確認夾具範圍、受力面及桌緣結構。",
+      "最低桌高 73.5 公分，坐姿時手肘較低的人宜先試量。"
     ],
     "bestFor": "想從好市多買完整電動升降桌的人",
-    "recommendation": "好市多補充推薦：GET156E 140 x 70 公分電動升降桌 評價不錯，補進升降桌分類作為 Costco 候選比較。",
+    "recommendation": "把鍵盤放在 73.5 公分高的桌面試打，確認坐姿時肩膀能放鬆。桌機和多螢幕若都上桌，請連同支架核算 50 公斤承重，升到 117 公分時也要保留線材餘量。",
     "score": 85,
     "voltage": "100-240V / 50-60Hz",
     "warranty": "依 Costco 好市多商品頁與品牌保固標示",
@@ -2251,7 +2253,8 @@
       "好市多",
       "140x70",
       "50kg承重",
-      "桌板厚度未標示"
+      "桌板厚度1.8cm",
+      "四段記憶"
     ],
     "releaseDate": "找不到",
     "historicalLow": {
@@ -2304,6 +2307,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "好市多大型物件直送含基本組裝，限原箱配件安裝定位，不含拆門及離島配送。額外搬運或施工另詢費用。"
     }
   },
   {
@@ -2639,14 +2646,13 @@
       "currency": "TWD",
       "amount": 9980,
       "converted": 9980,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,980，購前請先確認供貨與實際金額。",
       "basis": "retailer_current",
-      "retained": true
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件",
+      "note": "Backbone 官方商城請選「夜霧檀棕」941.0，單桌 NT$9,980，不含加購配件。通常下單後 1–3 個工作天出貨，再約 2–5 個工作天配送。"
     },
     "image": "https://cdn-general.cybassets.com/media/W1siZiIsIjExNTM0L3Byb2R1Y3RzLzQyMjY0ODcyLzE2OTQ3NjcwMzRfYWI3ODRhMzVhZTY3YTNjZjcxOTQucG5nIl0sWyJwIiwidGh1bWIiLCI2MDB4NjAwIl1d.png?sha=2abcf9cc505bac65",
-    "buyUrl": "https://www.momoshop.com.tw/product/12726316",
-    "buyLabel": "momo（價格與供貨待確認）",
+    "buyUrl": "https://www.backbone.tw/products/allrounddesk",
+    "buyLabel": "Backbone 台灣官方",
     "specs": [
       "桌面：130 x 70 cm",
       "桌板厚度：1.8 cm",
@@ -2657,7 +2663,9 @@
       "雙拼低甲醛美耐皿系統板；CARB 認證、CNS F1 等級；MIT 鐵件"
     ],
     "description": "夜霧檀棕色桌面寬 130 公分、深 70 公分。常在手寫、打字與站立簡報間切換，可用四組記憶叫出各自慣用的桌高。",
-    "descriptionSources": ["https://www.backbone.tw/products/allrounddesk"],
+    "descriptionSources": [
+      "https://www.backbone.tw/products/allrounddesk"
+    ],
     "pros": [
       "130x70cm 桌面比既有 Dyback Lite 100x60 更適合單螢幕加筆電配置",
       "1.8cm 桌板、四組記憶、遇阻回彈與 <50dB 規格都有可核對來源",
@@ -2672,7 +2680,7 @@
     "recommendation": "設計取向的萬元內補充選擇；相較 Dyback Lite 提供更實用桌面，相較 iRocks D01 價格更低，但單馬達晃動候選需透明揭露，不列 Top Pick。",
     "score": 85,
     "voltage": "Backbone 官方商品頁與說明書未標示輸入電壓；台灣官方通路販售，安裝前確認變壓器銘牌與插座",
-    "warranty": "桌架 5 年、馬達／電控 2 年；PChome Backbone 官方直營頁標示桌板 1 年功能保固",
+    "warranty": "Backbone 官方非人為故障保固為桌框 5 年、馬達 2 年、桌板功能 1 年。桌板外觀磨損與刮傷不保。",
     "tags": [
       "130x70cm",
       "夜霧檀棕",
@@ -2732,6 +2740,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "新竹物流送至一樓或管理室，須自行組裝。其他配送需求請先洽原廠。"
     }
   },
   {
@@ -2761,14 +2773,17 @@
       "note": "FUNTE 官方頁將 Force 列為自行組裝，到府安裝需另加購，重型桌安裝服務為 NT$2,500 起；上樓費與特殊搬運另計。"
     },
     "specs": [
-      "桌面：寬 200 x 深 90 cm；桌板厚度：2.5 cm",
-      "四柱四馬達；momo 品號 13206513 標示耐重 200 kg",
+      "桌面：寬 200 x 深 90 cm；桌板厚度：原廠現行蜂巢板 4 cm，纖維板 2.5 cm，舊通路版本下單前請確認",
+      "四柱四馬達。原通路記錄耐重 200 kg，原廠現行款標示 260 kg，尚待核對版本及負載條件。",
       "桌架升降範圍：60.5-125.5 cm（不含桌板）",
       "四段高度記憶、上下限設定、按鍵鎖定與安全防夾",
       "附藏線掛布；200 x 90 cm 屬訂製尺寸，官方標示約 35 天"
     ],
     "description": "剪輯台需要同時放下多台螢幕、混音器與監聽喇叭，200 × 90 公分桌面方便分區配置。四柱四馬達帶動升降，能記憶四種高度。",
-    "descriptionSources": ["https://www.momoshop.com.tw/product/13206513", "https://www.funtetw.com/pages/1111"],
+    "descriptionSources": [
+      "https://www.momoshop.com.tw/product/13206513",
+      "https://www.funtetw.com/pages/1111"
+    ],
     "pros": [
       "四柱四馬達與高承重較適合大型桌面及重型設備",
       "60.5-125.5 cm 桌架高度兼顧較低坐姿與站姿",
@@ -2780,15 +2795,14 @@
       "四柱結構可能壓縮腿部活動範圍，購買前最好實際確認常用坐姿高度"
     ],
     "bestFor": "需要 200 cm 大桌面、四柱穩定性與多螢幕／重型設備承載能力的工作室、會議空間或高階桌面配置。",
-    "recommendation": "大型四柱補強推薦：承重與桌面尺寸有明確差異，但一般雙螢幕與筆電使用不必為 200 kg 規格多花空間和預算；先量門寬、桌下腿部淨空與電源位置。",
+    "recommendation": "大型四柱升降桌適合有多台設備的工作室。舊賣場和現行原廠標示的承重不同，請先確認實際桌架版本、板材與厚度，再評估夾具開口、走線和搬運動線。",
     "score": 89,
     "voltage": "AC 110V、50/60Hz；FUNTE 官方 Force 說明書第 18 頁",
     "warranty": "FUNTE 台灣官方標示桌架與馬達五年保固",
     "tags": [
       "200x90cm",
       "四柱四馬達",
-      "200kg",
-      "2.5cm桌板",
+      "蜂巢板",
       "台灣品牌",
       "大型工作站"
     ],

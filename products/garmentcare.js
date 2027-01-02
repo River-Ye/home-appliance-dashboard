@@ -646,17 +646,17 @@
     "recommendation": "適合想在有限空間內用蒸氣照護襯衫、西裝褲，又偏好亞麻紋象牙白門板的人。下單前請量好搬運通道及開門空間。",
     "releaseDate": "2021-02",
     "historicalLow": {
-      "status": "not_found",
-      "amount": null,
+      "status": "found",
+      "amount": 29799,
       "currency": "TWD",
-      "converted": null,
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "sourceKind": "not_found",
-      "confidence": "not_found",
-      "checkedAt": "2026-07-23",
-      "note": "已查核 E523IR 的官方產品頁、可信新品通路與公開比價入口；未找到可重現、符合 exact-model 且排除會員個人化折扣、信用卡回饋、點數、福利品、展示機、拆封品、二手及整新品的歷史最低價，因此不以本輪現價推定史低。"
+      "converted": 29799,
+      "sourceUrl": "https://www.daybuy.tw/costco/282315/",
+      "sourceTitle": "今購百科｜好市多 2026 黑色購物節 11 月 24 日賣場優惠",
+      "evidenceSnippet": "2026 年 11 月 24、26 日好市多實體賣場快報均列 LG E523IR，原價 NT$37,799 折 8,000 元，單台 NT$29,799。賣場貨號 138915 對應網購 133957。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2027-01-02",
+      "note": "限會員購買的實體賣場優惠，個別門市供貨、運送與安裝條件未能回溯。核對象牙白款，未扣信用卡、點數或會員個別回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",

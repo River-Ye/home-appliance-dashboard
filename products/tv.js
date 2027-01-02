@@ -2928,8 +2928,10 @@
       "PChome 評價 4.2 / 9 則（2026-07-26 查核）",
       "不含調諧器"
     ],
-    "description": "家裡用 iPhone 和 Apple 家庭控制設備，這台 70 吋 4K 電視支援 AirPlay 2 和 HomeKit。webOS 遙控器還能一鍵開啟 Netflix。",
-    "descriptionSources": ["https://jvc.tv/pro/pro_70TG2.html"],
+    "description": "用 iPhone 投放影片到 70 吋 4K 螢幕時，可用 AirPlay 2，也支援 Apple HomeKit。這款 webOS 顯示器沒有內建電視調諧器。",
+    "descriptionSources": [
+      "https://www.jvc.tv/pro/pro_70TG2.html"
+    ],
     "pros": [
       "本批評價樣本最多，4.2／9 仍屬正向",
       "AirPlay 2、HomeKit 與常見串流 App 支援完整",
@@ -3574,11 +3576,11 @@
     "name": "65 型 Xtreme Mini LED 144Hz Google TV 顯示器",
     "price": {
       "currency": "TWD",
-      "amount": 47900,
-      "converted": 47900,
-      "confidence": "2027-01-01 核對同款主商品售價及購買條件",
+      "amount": 47000,
+      "converted": 47000,
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件",
       "basis": "retailer_current",
-      "note": "老王電器 65 吋單台 NT$47,900，含標準安裝及舊機回收。約 3 至 7 天，實際交期以門市回覆為準。未計入登入後的個人優惠。"
+      "note": "老王電器 65 吋單台 NT$47,000，含標準安裝及舊機回收。約 3 至 7 天，實際交期以門市回覆為準。未計入登入後的個人優惠。"
     },
     "installation": {
       "status": "included_basic",
@@ -5196,6 +5198,134 @@
     "Google TV",
     "台灣公司貨",
     "3年保固"
+  ]
+},
+{
+  "id": "tv-panasonic-tv-65z95bgt",
+  "category": "tv",
+  "brand": "Panasonic",
+  "model": "TV-65Z95BGT",
+  "name": "65 吋 Z95B 4K 串聯式 OLED 智慧顯示器（無視訊盒）",
+  "rank": 51,
+  "topPick": false,
+  "budget": "premium",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 101112,
+    "converted": 101112,
+    "confidence": "2027-01-02 核對 PChome 品號、供貨及單件折扣",
+    "basis": "retailer_current",
+    "note": "PChome 12/21 至 3/20 任選一件 101,112 元，未折抵點數或登錄回饋。廠商出貨，須獨立結帳，交期另約。"
+  },
+  "image": "https://cs-a.ecimg.tw/items/DPAD09A900J9GKB/000001_1787120952.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DPAD09-A900J9GKB",
+  "buyLabel": "PChome 24h（安裝另計）",
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DPAD09-A900J9GKB",
+    "value": 5,
+    "count": 1,
+    "checkedAt": "2027-01-02"
+  },
+  "installation": {
+    "status": "excluded",
+    "note": "廠商配送台灣本島，桌放基本安裝另加 1,000 元，固定式壁掛施工另加 2,000 元。特殊牆面、偏遠運送和吊運另計，舊機回收可向通路預約。"
+  },
+  "specs": [
+    "65 吋 4K OLED，3840 × 2160，Primary RGB Tandem 四層面板，HCX Pro AI MK II 影像處理器。",
+    "內建 Fire TV、360° Soundscape Pro 音響，支援 Dolby Atmos。Alexa 語音助理限英文。",
+    "4 組 HDMI。HDMI 1 與 2 支援高幀率和 VRR，最高 4K 144Hz 需相容設備，HDMI 2 兼作 eARC。",
+    "手機投影：Apple AirPlay",
+    "不含視訊盒，收看無線電視需另備數位調諧器，原廠列出 TU-L750M。",
+    "尺寸：不含底座 寬 144.8 x 深 5.2 x 高 88.8 cm；含底座 寬 144.8 x 深 34.8 x 高 91.6 cm",
+    "重量：不含底座 24 kg；含底座 29 kg",
+    "底座寬 38.8、深 34.8 公分，壁掛孔距 300 × 300 mm。"
+  ],
+  "description": "用 iPhone 透過 AirPlay 分享照片，也能在 65 吋 OLED 上用 Fire TV 追劇。想接天線看無線台，得另備數位調諧器。",
+  "descriptionSources": [
+    "https://pstw.panasonic.com.tw/catalog/files/1_consumer/TV/202610_Panasonic_VIERA.pdf",
+    "https://24h.pchome.com.tw/prod/DPAD09-A900J9GKB"
+  ],
+  "pros": [
+    "內建前方、側向及向上發聲的揚聲器，電視櫃不必另留外接音響的位置。",
+    "相容電腦可利用 144Hz 與可變更新率玩遊戲。"
+  ],
+  "cons": [
+    "用 HDMI 2 接 eARC 音響時，只剩 HDMI 1 可接需要高幀率及 VRR 的設備。",
+    "單台報價未含安裝與視訊盒，需按收視方式另估總價。"
+  ],
+  "bestFor": "以串流影音和 iPhone 投影為主，又想在客廳用電腦玩遊戲的家庭。",
+  "recommendation": "先確認電視櫃能承受含座 29 公斤的機身，深度除 34.8 公分底座外還要預留走線空間。若同時接電腦、遊戲機和 eARC 音響，先安排兩個高幀率輸入埠的用途。",
+  "releaseDate": "2025-09",
+  "historicalLow": {
+    "status": "found",
+    "amount": 97665,
+    "currency": "TWD",
+    "converted": 97665,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAD09-A900J9GKB",
+    "sourceTitle": "Panasonic 國際牌 65型4K 旗艦OLED 最低價・價格走勢｜PChome比價",
+    "evidenceSnippet": "Lowcast 追蹤 PChome DPAD09-A900J9GKB 的 Panasonic TV-65Z95BGT 65 吋無視訊盒版。100 天記錄至 2027 年 1 月 1 日，最低價是 2026 年 11 月 11 日的 97,665 元。",
+    "sourceKind": "price_history",
+    "confidence": "high",
+    "checkedAt": "2027-01-02",
+    "note": "只比較可查的單台公開報價，未扣登錄贈品、刷卡回饋、點數或會員券。安裝費另計。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2027-01-02",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"TV-65Z95BGT\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22TV-65Z95BGT%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"TV-65Z95BGT\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22TV-65Z95BGT%22"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"TV-65Z95BGT\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22TV-65Z95BGT%22"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"TV-65Z95BGT\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22TV-65Z95BGT%22"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"TV-65Z95BGT\" Panasonic (災情 OR 故障 OR 異常 OR 烙印)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22TV-65Z95BGT%22%20Panasonic%20(%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E5%B8%B8%20OR%20%E7%83%99%E5%8D%B0)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"TV-65Z95BGT\" Panasonic (災情 OR 故障 OR 異常 OR 烙印)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22TV-65Z95BGT%22%20Panasonic%20(%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E5%B8%B8%20OR%20%E7%83%99%E5%8D%B0)"
+      }
+    ]
+  },
+  "score": 88,
+  "voltage": "台灣版 110V，通路規格未列電源頻率。",
+  "warranty": "台灣原廠家用全機保固 3 年，請依保證書完成商品註冊，保留購買憑證。",
+  "tags": [
+    "65吋",
+    "OLED",
+    "4K",
+    "144Hz",
+    "Fire TV",
+    "AirPlay",
+    "VRR",
+    "Dolby Atmos"
   ]
 }
 ]);

@@ -3348,11 +3348,14 @@
       "currency": "TWD",
       "amount": 35800,
       "converted": 35800,
-      "confidence": "天康淨水台灣官方商城 2026-08-08 exact-model 公開價、尚有庫存與直接購買狀態"
+      "confidence": "2027-01-02 同款原頁暫時無法連線，保留先前通路參考價",
+      "basis": "retailer_current",
+      "retained": true,
+      "note": "天康 TCIH220 原頁憑證驗證失敗，保留先前參考價 NT$35,800。請先向原廠確認目前報價、搭配淨水器及安裝條件。"
     },
     "image": "https://cdn.tc-water.com.tw/main/2025/10/TCIH220-02-1024x1024.jpg",
     "buyUrl": "https://tc-water.com.tw/product/tcih220/",
-    "buyLabel": "天康淨水官方商城",
+    "buyLabel": "天康淨水（價格與供貨待查）",
     "specs": [
       "無熱缸、無壓力瞬熱；觸控防燙龍頭",
       "25／45／85／100°C；100°C 熱水約 0.6 L/min",
@@ -3361,7 +3364,9 @@
       "220V；官方購買頁未公開額定頻率與功率"
     ],
     "description": "沖茶時可用防燙觸控龍頭選 85 或 100°C 熱水，平常也能取溫水。這台無熱缸機型使用 220V 電源，須另接可生飲的前端淨水系統。",
-    "descriptionSources": ["https://tc-water.com.tw/product/tcih220/"],
+    "descriptionSources": [
+      "https://tc-water.com.tw/product/tcih220/"
+    ],
     "pros": [
       "12 公分窄身與無熱缸瞬熱",
       "100°C 熱水流量公開",
@@ -5134,6 +5139,114 @@
     "800G",
     "台灣保固"
   ]
+},
+{
+  "id": "waterdispenser-joyoung-wf70",
+  "category": "waterdispenser",
+  "brand": "JOYOUNG",
+  "model": "WF70",
+  "name": "瞬熱 RO 廚下抗菌淨水器",
+  "rank": 49,
+  "topPick": false,
+  "budget": "mid",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 22900,
+    "converted": 22900,
+    "basis": "retailer_current",
+    "confidence": "2027-01-02 核對 momo 商品 15226163 的 WF70 單件報價及購買按鈕。",
+    "note": "單件促銷價，未另扣折價券、刷卡與點數。賣場列宅配，交期及安裝日期須另確認。"
+  },
+  "image": "https://img2.momoshop.com.tw/goodsimg/0015/226/163/15226163_OL.jpg",
+  "buyUrl": "https://www.momoshop.com.tw/product/15226163",
+  "buyLabel": "momo 購物網",
+  "installation": {
+    "status": "not_stated",
+    "note": "momo 主商品區未明列含基本安裝，請先確認施工範圍。櫥下需固定進排水、獨立接地插座及龍頭開孔，特殊檯面或另配管線可能加價。"
+  },
+  "specs": [
+    "類型：廚下型 RO 逆滲透淨水與瞬熱二合一，無儲水桶，配觸控龍頭。",
+    "流量：1000G，常溫水約 2.5 L/min，90°C 以上熱水約 0.24 L/min。",
+    "控溫：40–95°C，每 5°C 一段，支援 300、500、1000、1500 mL 定量出水。",
+    "濾材：PCRC 複合濾芯一支，最長 4 年或 22,000 L，先到者為準，依水質及用量調整。",
+    "主機尺寸：40 x 15 x 43 cm，重量 9 kg。龍頭尺寸 17 x 4.3 x 27.9 cm，依通路所列順序。",
+    "安裝條件：櫥內直立，預留 45 x 15 x 43 cm，進水壓力 0.1–0.4 MPa。龍頭建議開孔直徑 3 cm，檯面厚度不超過 2.5 cm。",
+    "電力：110V／60Hz、額定 1500W，使用獨立接地三孔插座，不可用延長線。"
+  ],
+  "description": "想在廚下用一台機器過濾和加熱，這款無桶式 RO 機可直接從龍頭選水溫。常溫裝水快，90°C 以上熱水每分鐘約 240 毫升，泡整壺茶要多等。",
+  "descriptionSources": [
+    "https://www.xchome.com.tw/product-joyoung-wf70.html",
+    "https://www.momoshop.com.tw/product/15226163"
+  ],
+  "pros": [
+    "以一支複合濾芯整合過濾，龍頭可查看濾芯壽命。",
+    "可依杯子容量定量接水，無須另放熱水瓶。"
+  ],
+  "cons": [
+    "高溫出水比常溫慢，連續沖泡多杯要預留時間。",
+    "須有固定排水與獨立插座，另有專用濾芯更換費用。"
+  ],
+  "bestFor": "櫥下能安排進排水，平常用常溫水裝水壺、偶爾沖泡單杯熱飲的家庭。",
+  "recommendation": "先量櫥內直立空間和檯面厚度，再比較熱水流量。常需一次接大量熱水時，建議一併評估有儲熱槽的機型與耗電差異。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "found",
+    "amount": 19900,
+    "currency": "TWD",
+    "converted": 19900,
+    "sourceUrl": "https://price.shhwa.cc/product/momo/15226163",
+    "sourceTitle": "Lowcast 比價趨勢｜momo 九陽 WF70 瞬熱 RO 廚下抗菌淨水器（15226163）",
+    "evidenceSnippet": "Lowcast 對應 momo 品號 15226163 的 WF70，在 87 天價格紀錄中最低為 NT$19,900。自 2026 年 11 月 3 日起記錄此價，最後紀錄為同年 12 月 19 日。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2027-01-02",
+    "note": "採同品號的歷史公開報價，當時庫存無法回溯。該價格已過期，未按募資早鳥、折扣碼、刷卡或點數回饋換算。"
+  },
+  "score": 84,
+  "voltage": "110V／60Hz，額定 1500W，需接地。",
+  "warranty": "momo 同款標示兩年保固，濾芯耗材與到府維修範圍依台灣保證書確認。",
+  "tags": [
+    "九陽",
+    "廚下型",
+    "RO",
+    "瞬熱",
+    "1000G",
+    "無桶",
+    "台灣保固"
+  ],
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2027-01-02",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"WF70\" 九陽",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22WF70%22%20%E4%B9%9D%E9%99%BD"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"WF70\" 九陽",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22WF70%22%20%E4%B9%9D%E9%99%BD"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"WF70\" 九陽",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22WF70%22%20%E4%B9%9D%E9%99%BD"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"WF70\" JOYOUNG water purifier",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22WF70%22%20JOYOUNG%20water%20purifier"
+      }
+    ]
+  }
 }
 ]);
 })();

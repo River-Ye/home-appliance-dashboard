@@ -1676,16 +1676,15 @@
     "name": "半自動研磨義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 9999,
-      "converted": 9999,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 9,999，購前請先確認供貨與實際金額。",
+      "amount": 11900,
+      "converted": 11900,
       "basis": "retailer_current",
-      "retained": true
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件",
+      "note": "台灣飛利浦家電官網鈦鋼黑單機 NT$11,900，含到府安裝教學。未扣 LINE 導購回饋或紅利折抵，出貨日及教學時間需另確認。"
     },
     "image": "https://images.philips.com/is/image/philipsconsumer/vrs_8fcb89a37f563817f34e4329e9054edf32f33cc3?wid=700&hei=700&$pnglarge$",
-    "buyUrl": "https://www.momoshop.com.tw/product/12830517",
-    "buyLabel": "momo購物網（價格與供貨待確認）",
+    "buyUrl": "https://www.philips-da.com.tw/products/psa3218",
+    "buyLabel": "飛利浦台灣家電官網",
     "specs": [
       "類型：半自動",
       "使用原料：咖啡豆研磨後的咖啡粉",
@@ -1701,7 +1700,9 @@
       "耗材／配件相容性：單層／雙層濾杯、接粉環、拉花缸；除垢耗材型號查不到；購買前依台灣代理型號確認供應"
     ],
     "description": "換新豆想逐步調整風味，機身內建十五段錐形磨豆機與三段 PID 溫控。萃取時能看壓力錶，之後用手動蒸氣棒練習拉花。",
-    "descriptionSources": ["https://www.philips-da.com.tw/products/psa3218"],
+    "descriptionSources": [
+      "https://www.philips-da.com.tw/products/psa3218"
+    ],
     "pros": [
       "內建 15 段磨豆、壓力錶與 2.3 L 水箱把入門工具整合在一機",
       "台灣新品通路提供 TWD 公開價與本地保固",
@@ -1768,13 +1769,17 @@
     },
     "score": 82,
     "voltage": "110V／60Hz 台灣公司貨；使用前確認獨立接地插座與迴路負載",
-    "warranty": "台灣飛利浦公司貨；官方與 momo 頁標示 2 年保固並提供到府安裝",
+    "warranty": "台灣飛利浦家電官網購買免登錄，享原廠全球 2 年保固及維修服務，實際範圍依保證書。",
     "tags": [
       "半自動",
       "CP 值",
       "內建磨豆",
       "台灣公司貨"
-    ]
+    ],
+    "installation": {
+      "status": "included_basic",
+      "note": "官網購買提供免費到府安裝、測試及操作教學。預約地區、時段及額外施工費用應先向原廠確認。"
+    }
   },
   {
     "id": "coffee-breville-bes450xl",
@@ -2233,11 +2238,11 @@
     "name": "La Specialista Arte Evo 半自動義式咖啡機",
     "price": {
       "currency": "TWD",
-      "amount": 26900,
-      "converted": 26900,
-      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
+      "amount": 27900,
+      "converted": 27900,
+      "confidence": "2027-01-02 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "PChome EC9255M 品號公開報價 NT$26,900。未另扣個人券、點數或刷卡回饋。"
+      "note": "PChome EC9255M 品號公開價 NT$27,900。官方直營半自動款。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAT03A900K4F0K/000007_1781601666.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAT03-A900K4F0K",

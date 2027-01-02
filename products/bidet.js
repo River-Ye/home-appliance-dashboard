@@ -974,14 +974,13 @@
       "currency": "TWD",
       "amount": 14900,
       "converted": 14900,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 14,900，購前請先確認供貨與實際金額。",
+      "confidence": "2027-01-02 核對同型號單件報價、可購狀態及配送條件",
       "basis": "retailer_current",
-      "retained": true
+      "note": "台灣東陶公司貨，單件公開價，未扣折價券或點數。廠商出貨，不保證 24 小時到貨。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMAL6WA900JVWI8/000001_1775634174.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/product/14834662",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "image": "https://img.pchome.com.tw/cs/items/DMAL6WA900JVWI8/000001_1794453323.jpg",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DMAL6W-A900JVWI8",
+    "buyLabel": "PChome（不含安裝）",
     "specs": [
       "電解除菌水",
       "強力除臭",
@@ -990,7 +989,9 @@
       "尺寸：寬 46.9 x 深 53.3 x 高 13.9 cm"
     ],
     "description": "如廁後習慣先溫水沖洗再用暖風乾燥，可選這款帶除臭功能的 S2。想讓浴室看起來更整齊，搭配相容馬桶還可隱藏線路。",
-    "descriptionSources": ["https://www.twtoto.com.tw/product-detail.aspx?device=desktop&id=2977&mid=2"],
+    "descriptionSources": [
+      "https://www.twtoto.com.tw/product-detail.aspx?device=desktop&id=2977&mid=2"
+    ],
     "pros": [
       "舒適度升級明顯",
       "高階款除菌、除臭與遙控功能完整"
@@ -1003,7 +1004,7 @@
     "recommendation": "同類推薦：補入 TOTO、Panasonic、KOHLER 不同功能帶，方便看安裝與保固。",
     "score": 82,
     "voltage": "110V 台灣通路，浴廁需有安全插座",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "台灣東陶公司貨，商品頁列原廠保固 1 年。",
     "tags": [
       "TOTO",
       "暖風",
@@ -1060,6 +1061,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "需自行安裝或另洽師傅，施工費另計。購前確認馬桶尺寸、固定孔距、進水位置與 110V 插座。"
     }
   },
   {
@@ -1694,25 +1699,27 @@
     "name": "儲熱式免治沖洗馬桶座",
     "price": {
       "currency": "TWD",
-      "amount": 8145,
-      "converted": 8145,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 8,145，購前請先確認供貨與實際金額。",
+      "amount": 9729,
+      "converted": 9729,
+      "confidence": "2027-01-02 核對同型號單件報價、可購狀態及配送條件",
       "basis": "retailer_current",
-      "retained": true
+      "note": "AW 白色 110V 單件價，不含安裝。未折抵個人折價券或點數，廠商另行聯繫約配。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DMALCCA900J0YBZ/000001_1752215704.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0009253/goodsDetail/TP00092530000302",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "image": "https://img.yec.tw/zp/MerchandiseImages/245E73FB7D-SP-9900585.jpg",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=9529982",
+    "buyLabel": "Yahoo 購物中心（不含安裝）",
     "specs": [
-      "通路另標 47cm，但未註明方向／用途，不作機身尺寸",
-      "儲熱式",
-      "沖洗馬桶座",
+      "適用便座：47cm 方形，購前核對孔距與馬桶外形",
+      "儲熱式，AW 白色",
+      "不鏽鋼雙噴嘴，前後洗淨與暖座",
+      "110V，電源線 1.5 或 2 公尺隨機出貨",
       "不含安裝",
       "尺寸：查不到"
     ],
     "description": "習慣先儲備溫水再沖洗，可考慮和成這款儲熱式免治座。若沿用舊馬桶，先請安裝人員對照原廠尺寸圖確認座型、孔距及進水位置。",
-    "descriptionSources": ["https://www.hcg.com.tw/tw/product/detail/AF830AW"],
+    "descriptionSources": [
+      "https://www.hcg.com.tw/tw/product/detail/AF830AW"
+    ],
     "pros": [
       "台灣衛浴品牌維修相對好找",
       "台灣新品通路與品牌售後可查"
@@ -1725,7 +1732,7 @@
     "recommendation": "補充推薦：儲熱式免治沖洗馬桶座 的優勢在台灣衛浴品牌維修相對好找，但仍建議把儲熱式較占電納入取捨。",
     "score": 84,
     "voltage": "110V 台灣通路",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "Yahoo 台灣賣場列新品瑕疵原廠保固 1 年，細節依機器保證書與原廠公告。",
     "tags": [
       "台灣售後",
       "儲熱式",
@@ -1782,6 +1789,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "未含安裝，需自行洽水電師傅。購前確認方形馬桶尺寸、孔距、進水位置與 110V 插座距離。"
     }
   },
   {

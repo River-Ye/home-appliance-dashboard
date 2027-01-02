@@ -1841,19 +1841,18 @@
     "brand": "SANLUX",
     "model": "AWD-1260KA",
     "name": "SANLUX AWD-1260KA",
-    "image": "https://img.yec.tw/zp/MerchandiseImages/AEFBFC8FF7-SP-20999855.jpg",
+    "image": "https://www.myfone.com.tw/website_twmf/uploads_product/website_1994/037/643/ECP0199403764341_1_21061033.jpg",
     "price": {
       "currency": "TWD",
-      "amount": 17970,
-      "converted": 17970,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 17,970，購前請先確認供貨與實際金額。",
+      "amount": 19900,
+      "converted": 19900,
+      "confidence": "2027-01-02 核對同型號單件報價、可購狀態及配送條件",
       "basis": "retailer_current",
-      "retained": true
+      "note": "尊爵灰單機網路價。頁面另列結帳優惠，未扣未核實的折扣或贈品價值。下單後 5 至 14 個工作天由專人通知配送安排。"
     },
     "channel": "tw",
-    "buyLabel": "momo（價格與供貨待確認）",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0007894/goodsDetail/TP00078940002480",
+    "buyLabel": "台灣大哥大 myfone（含基本安裝）",
+    "buyUrl": "https://www.myfone.com.tw/mfo/buy/prod/P0000203764451",
     "specs": [
       "洗烘衣機：SANLUX台灣三洋12公斤滾筒洗脫烘變頻洗衣機AWD-1260KA",
       "洗/乾容量：12kg / 6kg",
@@ -1882,7 +1881,7 @@
     "bestFor": "家中空間有限、希望少搬衣服並接受較長洗烘時間的人。",
     "recommendation": "習慣睡前洗衣，可考慮這款的夜間洗程。洗衣可放 12 公斤，冷凝乾衣上限僅 6 公斤。洗滿後至少要烘兩批，全程較久，購前也要比較冷凝系統的維修成本。",
     "voltage": "多數為 110V 台灣通路；需確認進排水、烘乾容量、門向、散熱與安裝空間",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝與搬運費依通路方案",
+    "warranty": "台灣公司貨全機保固 1 年，依原廠公告為準。",
     "score": 79,
     "budget": "value",
     "tags": [
@@ -1943,6 +1942,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含基本安裝及同址同時舊機回收，需先向廠商登記。限台灣本島，偏遠、跨區、樓層與額外施工可能加價。"
     }
   },
   {
@@ -3200,11 +3203,11 @@
     "name": "10/7kg i-DOS 智慧聯網洗脫烘",
     "price": {
       "currency": "TWD",
-      "amount": 50000,
-      "converted": 50000,
-      "confidence": "2027-01-01 核對主商品版本、單件售價與供貨條件",
+      "amount": 47000,
+      "converted": 47000,
+      "confidence": "2027-01-02 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "PChome 白色 WNC554A0TC 單台 NT$50,000，含標準安裝與 220V 拉電。廠商出貨、獨立結帳，未折抵 P 幣及個人回饋。"
+      "note": "PChome WNC554A0TC 品號公開折扣價 NT$47,000。購買前再確認 220V 拉電範圍及安裝加價。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://img.pchome.com.tw/cs/items/DPAID7A900IHEVX/000001_1790853869.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DPAID7-A900IHEVX",

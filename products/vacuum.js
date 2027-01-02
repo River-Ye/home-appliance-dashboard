@@ -1798,16 +1798,16 @@
     "releaseDate": "2025-07-17",
     "historicalLow": {
       "status": "found",
-      "amount": 12319,
+      "amount": 11999,
       "currency": "TWD",
-      "converted": 12319,
+      "converted": 11999,
       "sourceUrl": "https://price.shhwa.cc/product/pchome/DMAXB5-A900JCN6G",
-      "sourceTitle": "Lowcast 比價趨勢｜PChome Tineco S9 Artist Pro",
-      "evidenceSnippet": "PChome DMAXB5-A900JCN6G 的 Tineco S9 Artist Pro，Lowcast 共記錄 95 天，2026-12-13 的公開價為期間最低 NT$12,319。",
+      "sourceTitle": "Lowcast｜PChome Tineco 添可 AI 平躺洗地機 S9 Artist Pro",
+      "evidenceSnippet": "Lowcast 記錄 102 天，S9 Artist Pro 於 2027-01-01 的低點為 NT$11,999。同日 PChome DMAXB5-A900JCN6G 也報此價，庫存 2 件，無預購日期。",
       "sourceKind": "price_history",
       "confidence": "medium",
-      "checkedAt": "2026-12-26",
-      "note": "限 AI 全向助航 Pro 版，排除其他 S9 機型。僅採追蹤期間公開價，未扣個人券、點數及刷卡回饋。未回溯確認低價當日庫存。"
+      "checkedAt": "2027-01-02",
+      "note": "核對 22,000 Pa、AI 全向助航與五分鐘速乾的 Pro 版本，排除其他 S9。未扣個人券、點數或信用卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2977,16 +2977,15 @@
     "name": "米家無線洗地機 5 Pro",
     "price": {
       "currency": "TWD",
-      "amount": 10924,
-      "converted": 10924,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
+      "amount": 11499,
+      "converted": 11499,
       "basis": "retailer_current",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 10,924，購前請先確認供貨與實際金額。",
-      "retained": true
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件",
+      "note": "彩虹 3C 台灣公司貨，含 F302HW-JZ 清潔基座，單組 NT$11,499。可宅配或自取，未承諾出貨日。指定商品折扣未確認適用，未扣抵。"
     },
-    "image": "https://i4.momoshop.com.tw/1786613003/goodsimg/0015/540/464/15540464_R_m.webp",
-    "buyUrl": "https://www.momoshop.com.tw/product/15540464",
-    "buyLabel": "momo購物（小米官方旗艦館）（價格與供貨待確認）",
+    "image": "https://img.shoplineapp.com/media/image_clips/6aa22ebc8777af20363ee978/original.jpg?1789013691=&owner_id=620aff1212db5a001539c89a",
+    "buyUrl": "https://www.rainbow3c.com/products/xiaomi-5-pro",
+    "buyLabel": "彩虹 3C 購物網",
     "installation": {
       "status": "not_stated",
       "note": "官方與通路未列到府安裝；本品為手持洗地機，使用者需依原廠說明放置 F302HW-JZ 清潔基座、注水，並於每次使用後清理污水箱與固液分離件。"
@@ -3001,7 +3000,10 @@
       "主機 F302HW 額定功率 400W；清潔基座 F302HW-JZ 輸入 110–120V、50/60Hz，額定功率 1,000W"
     ],
     "description": "打翻飲料先用吸水模式清掉積水，遇到乾硬污漬再切換蒸氣模式。這款台灣版可平躺伸入家具底部，洗完地還能回座用熱水自清潔。",
-    "descriptionSources": ["https://www.mi.com/tw/buy/product/mijia-wireless-wet-dry-vacuum-5-pro", "https://www.momoshop.com.tw/product/15540464"],
+    "descriptionSources": [
+      "https://www.mi.com/tw/buy/product/mijia-wireless-wet-dry-vacuum-5-pro",
+      "https://www.momoshop.com.tw/product/15540464"
+    ],
     "pros": [
       "具備 26,000 Pa 吸力、蒸氣、100°C 熱水自清潔及快速烘乾",
       "1L 清水箱、最長 40 分鐘、雙側貼邊與防纏設計適合較大硬地板空間",
@@ -3017,7 +3019,7 @@
     "recommendation": "重視蒸氣洗地、熱水自清潔與快速烘乾時可考慮。機身重 6.1 kg、保固 1 年，長期使用評價仍有限。購前請先確認庫存和實際售價。",
     "score": 88,
     "voltage": "清潔基座 F302HW-JZ 輸入 110–120V、50/60Hz；台灣官方規格與公司貨通路均可核對",
-    "warranty": "Xiaomi 台灣保固：主機 F302HW／清潔基座 F302HW-JZ 1 年、電源線 6 個月；滾刷與濾網等耗材不保固",
+    "warranty": "台灣公司貨。小米無線洗地機政策列主機及清潔基座 1 年、電源線 6 個月，毛刷、濾芯等耗材不保。請保留購買憑證。",
     "tags": [
       "26,000Pa",
       "160°C 蒸氣",
@@ -3365,12 +3367,12 @@
     "name": "F25 Ultra Steam Gen2 臂蒸之帝蒸氣洗地機（預購）",
     "price": {
       "currency": "TWD",
-      "amount": 17111,
-      "converted": 17111,
+      "amount": 17388,
+      "converted": 17388,
       "basis": "retailer_current",
-      "confidence": "2026-12-23 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "12 月 23 日官網標示預購 NT$17,688，預計 1 月下旬依序出貨。保留先前參考價，現價及交期請向通路確認。",
-      "retained": true
+      "confidence": "2027-01-02 核對同款預購報價及交期",
+      "note": "Roborock 台灣官網預購單台 NT$17,388，預計 1 月下旬依訂單陸續出貨。未扣新會員首單及 LINE 折扣碼。",
+      "preorder": true
     },
     "image": "https://taiwan.roborock.com/cdn/shop/files/F25_Ultra_Steam_Gen_2_1_1200x1200.png?v=1790784065",
     "buyUrl": "https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2",
@@ -3391,7 +3393,9 @@
       "官方預購預計 1 月下旬起依訂單陸續出貨；原廠一年保固"
     ],
     "description": "廚房磁磚有油漬和乾掉的醬汁，可以依髒污選熱水或蒸氣洗地。往前推時刮臂會抬起，往回拉時再壓下，幫忙收走地面殘留的水痕。",
-    "descriptionSources": ["https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2"],
+    "descriptionSources": [
+      "https://taiwan.roborock.com/products/roborock-f25-ultra-steam-gen2"
+    ],
     "pros": [
       "高壓蒸氣與熱水雙模式，適合可承受高溫的硬地乾固油污",
       "速刮機械臂及三側貼邊改善回拉水痕與邊緣清潔",

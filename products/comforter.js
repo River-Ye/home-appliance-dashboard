@@ -2427,15 +2427,27 @@
   {
     const product = products.find(({ id }) => id === "comforter-hiyori-thin-deat3aa900bfnyl");
     Object.assign(product, {
+      "cons": [
+        "表布與填充未分列",
+        "填充重量查不到",
+        "保暖度不適合寒冬",
+        "主標與別名分列 1 公斤及 1.1 公斤，購前請確認出貨版本。"
+      ],
+      "pros": [
+        "雙人薄被，適合夏天使用",
+        "整件可水洗且好收納",
+        "雙人 180×210 cm"
+      ],
       "price": {
         "currency": "TWD",
         "amount": 750,
         "converted": 750,
         "basis": "retailer_current",
-        "confidence": "2026-12-13 核對原商品主區公開價與供貨條件",
-        "note": "2026-12-13 PChome 同DEAT3A-A900BFNYL公開價NT$750，未另扣個人券、點數與信用卡回饋。"
+        "confidence": "2027-01-02 同品號重量有差異，保留先前報價",
+        "note": "PChome 雙人 180 × 210 公分薄被的品名列 1 公斤，別名列 1.1 公斤。保留先前 NT$750 參考價，請先確認實際重量及交貨版本。",
+        "retained": true
       },
-      "buyLabel": "PChome"
+      "buyLabel": "PChome（重量版本待確認）"
     });
   }
 

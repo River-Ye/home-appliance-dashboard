@@ -1773,17 +1773,19 @@
       "Costco 評價 4.8 / 71 則"
     ],
     "description": "車庫地面放滿工具，這台 40 公分鼓風扇也能掛起來或固定在牆上。扇頭可在 360 度範圍內調整角度，配合 3 段風速把風送向工作區。",
-    "descriptionSources": ["https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/DeWALT-40-cm-Drum-Fan/p/9631000"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/DeWALT-40-cm-Drum-Fan/p/9631000"
+    ],
     "pros": [
-      "好市多正常新品頁",
-      "價格與評價具參考性"
+      "40 公分扇面適合工作間送風",
+      "扇頭可調角度，方便對準工作區"
     ],
     "cons": [
       "需依擺放空間選尺寸",
       "低價款功能較單純"
     ],
     "bestFor": "想在好市多買風扇並重視退貨保障的人",
-    "recommendation": "好市多補充推薦：40 公分鼓風扇 評價不錯，補進電風扇分類作為 Costco 候選比較。",
+    "recommendation": "車庫或工作間需要集中送風，可先量好 40 公分鼓風扇的擺放空間。好市多原連結已轉往風扇分類，供貨與報價待確認。",
     "score": 88,
     "voltage": "通路頁未標示；購買前確認台灣 110V/60Hz 適用性",
     "warranty": "依 Costco 好市多商品頁與品牌保固標示",

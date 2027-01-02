@@ -736,17 +736,17 @@
     "category": "refrigerator",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "found",
-      "amount": 21900,
+      "status": "not_found",
+      "amount": null,
       "currency": "TWD",
-      "converted": 21900,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1219213662&cgp=23100",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【HITACHI 日立】313L 一級能效變頻右開雙門冰箱(HRBN5366DF-XGRTW)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【HITACHI 日立】313L 一級能效變頻右開雙門冰箱(HRBN5366DF-XGRTW)」最低價為 NT$21,900，最低點日期 2025-11-18。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2027-01-02",
+      "note": "日立原廠區分 HRBN5366DF-GPWTW 琉璃白 與 XGRTW 漸層琉璃黑。舊價來自不同顏色。Lowcast 原通路品號查無記錄，另列的琉璃白為 330 L 新版或左開款，無法證實 313 L 右開琉璃白的歷史低價。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -961,16 +961,16 @@
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
-      "amount": 19053,
+      "amount": 20148,
       "currency": "TWD",
-      "converted": 19053,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1231989084&cgp=20148",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【HITACHI 日立】275L一級能效變頻雙門右開冰箱(HRBN5303MF-CNXTW)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【HITACHI 日立】275L一級能效變頻雙門右開冰箱(HRBN5303MF-CNXTW)」最低價為 NT$19,053，最低點日期 2025-05-10。",
+      "converted": 20148,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DPACEM-A900KL3BF",
+      "sourceTitle": "Lowcast 比價趨勢｜PChome 日立 HRBN5303MF-BBKTW 275 公升星燦灰雙門冰箱",
+      "evidenceSnippet": "PChome DPACEM-A900KL3BF 的 47 天價格記錄中，HRBN5303MF-BBKTW 於 2026-10-17 至 12-01 為 NT$20,148。momo 13261655 的 21 天記錄也列同價。2026-12-28 特力屋 016800064 與全聯 763437 均有同款右開新品可購，單台 NT$20,148。",
       "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "confidence": "medium",
+      "checkedAt": "2027-01-02",
+      "note": "只採 275 L 右開星燦灰 BBKTW，排除星燦金 CNXTW。採兩處價格歷史並比對同款通路的單台公開售價，不扣會員折價券、點數或刷卡回饋。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -1022,44 +1022,43 @@
     "brand": "Samsung",
     "model": "RT22M4015S8TW",
     "name": "Samsung RT22M4015S8TW",
-    "image": "https://img.yec.tw/zp/MerchandiseImages/246e037063-Gd-11647216.jpg",
+    "image": "https://image-cdn-flare.qdm.cloud/q616abea85c5e5/image/data/2024/01/09/5a4c06231d26b783fb09ad719e39fc00.png",
     "price": {
       "currency": "TWD",
-      "amount": 11900,
-      "converted": 11900,
-      "confidence": "2027-01-01 核對原刊登供貨條件，金額保留為先前參考價",
-      "note": "Yahoo 同款兩個刊登均已停售。尚未確認同款新品可購，保留先前參考價，實際售價與交期待確認。",
+      "amount": 12900,
+      "converted": 12900,
+      "confidence": "2027-01-02 核對 IMINSHOP 商品 1391 的版本、單台價格與現貨標示",
       "basis": "retailer_current",
-      "retained": true
+      "note": "IMINSHOP 時尚銀 RT22M4015S8/TW 單台 NT$12,900，賣場標示現貨。未載明出貨日，送貨與安裝費用須另詢。"
     },
     "channel": "tw",
-    "buyLabel": "Yahoo 購物中心（原刊登已停售）",
-    "buyUrl": "https://tw.buy.yahoo.com/gdsale/SAMSUNG%E4%B8%89%E6%98%9F-237%E5%85%AC%E5%8D%87-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1-RT22M4015S8-TW-11647216.html",
+    "buyLabel": "IMINSHOP 購物平台",
+    "buyUrl": "https://www.iminshop.com.tw/product/product%26product_id%3D1391",
     "specs": [
       "冰箱：SAMSUNG三星 237公升 1級變頻雙門電冰箱 RT22M4015S8/TW",
-      "容量：237L",
+      "容量：總容量 237 L，淨容量 234 L（冷藏 181 L、冷凍 53 L）",
       "尺寸：寬 55.5 x 深 63.7 x 高 154.5 cm",
       "門型：雙門",
-      "變頻：有標示",
-      "節能：一級能效有標示"
+      "變頻：數位變頻壓縮機、環繞式氣流",
+      "節能：一級能效，年耗電量 252 度"
     ],
-    "description": "一人住也會自己下廚，237 公升雙門冰箱可分開存放生鮮、便當與冷凍食品。機身寬 55.5 公分，環繞式冷流能把冷空氣送往不同層架。",
+    "description": "小廚房要分開放便當和冷凍食品，可先量好 55.5 公分機身寬度。雙門冰箱總容量 237 公升，淨容量 234 公升，門前仍須留出開啟空間。",
     "descriptionSources": [
       "https://www.samsung.com/tw/support/home-appliances/-minimalist-series-double-door-refrigerator-rt22m4015s8tw-product-specifications/"
     ],
     "pros": [
-      "237 公升雙門設計",
-      "一級能效變頻設計"
+      "雙門分區，冷藏室淨容量 181 公升、冷凍室 53 公升",
+      "一級能效、數位變頻壓縮機"
     ],
     "cons": [
-      "需確認配送樓層、門寬與舊機回收費",
-      "大容量與多門機型價格、耗電與占地都更高",
-      "部分特殊門型需要較大開門迴旋空間"
+      "賣場把總容量列為淨容量，規格以台灣三星資料為準",
+      "賣場與原廠所列壓縮機保固年限不同",
+      "門寬、樓層搬運與舊機回收費用須先確認"
     ],
-    "bestFor": "想依家中人口、料理頻率與廚房空間挑選電冰箱的人。",
-    "recommendation": "寬 55.5 公分，適合先比對小廚房的可用寬度。原刊登已停售，選購其他 237 公升機型時，還要另計門片開啟與散熱空間。",
+    "bestFor": "廚房寬度有限，平日要存放生鮮食材與冷凍餐點的小家庭。",
+    "recommendation": "冷藏、冷凍分開存放，淨容量 234 公升。含把手深 63.7 公分，量好廚房可用深度後，還要預留散熱與開門空間。",
     "voltage": "110V 台灣通路；大型家電需確認樓層、搬運動線、舊機回收與門寬",
-    "warranty": "依可信通路與品牌/供應商頁面標示；大型家電安裝、搬運與回收費依通路方案",
+    "warranty": "賣場列全機 1 年。台灣三星產品頁列壓縮機 10 年，與賣場標示不同，購買前請核對原廠保固卡與適用條件。",
     "score": 87,
     "budget": "value",
     "tags": [
@@ -1121,11 +1120,9 @@
         }
       ]
     },
-    "retailerRating": {
-      "sourceUrl": "https://tw.buy.yahoo.com/gdsale/SAMSUNG%E4%B8%89%E6%98%9F-237%E5%85%AC%E5%8D%87-1%E7%B4%9A%E8%AE%8A%E9%A0%BB%E9%9B%99%E9%96%80%E9%9B%BB%E5%86%B0%E7%AE%B1-RT22M4015S8-TW-11647216.html",
-      "value": 5,
-      "count": 4,
-      "checkedAt": "2026-12-26"
+    "installation": {
+      "status": "not_stated",
+      "note": "賣場未載明是否含安裝。先量好門寬及搬運動線，確認樓層費、拆箱定位與舊機回收。"
     }
   },
   {
@@ -1745,17 +1742,17 @@
     "category": "refrigerator",
     "releaseDate": "找不到",
     "historicalLow": {
-      "status": "found",
-      "amount": 23490,
+      "status": "not_found",
+      "amount": null,
       "currency": "TWD",
-      "converted": 23490,
-      "sourceUrl": "https://www.lbj.tw/BJ/getPriceHis.aspx?pid=1111721947&cgp=23490",
-      "sourceTitle": "LBJ 比價撿便宜 歷史價格：【HITACHI 日立】460L一級能效變頻雙門冰箱(RV469-PWH)",
-      "evidenceSnippet": "LBJ 比價撿便宜 歷史價格顯示「Momo富邦購物 / 【HITACHI 日立】460L一級能效變頻雙門冰箱(RV469-PWH)」最低價為 NT$23,490，最低點日期 2026-07-09。",
-      "sourceKind": "price_history",
-      "confidence": "high",
-      "checkedAt": "2026-07-09",
-      "note": "採用 LBJ 比價撿便宜 可公開查核的價格歷史；同型號/規格並排除會員券、點數、信用卡回饋、二手、福利品、展示、箱損、拆封與整新品。"
+      "converted": null,
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "sourceKind": "not_found",
+      "confidence": "not_found",
+      "checkedAt": "2027-01-02",
+      "note": "日立原廠區分 RV469-BSL 星燦銀 與 PWH 典雅白。舊價來自不同顏色。原通路品號查無歷史記錄，另以 RV469 和 R-V469 查詢也未取得 460 L 星燦銀的可核實價格歷史。"
     },
     "issueResearch": {
       "status": "no_common_issue",
@@ -2247,38 +2244,40 @@
     "name": "253公升 變頻雙門冰箱",
     "price": {
       "currency": "TWD",
-      "amount": 13999,
-      "converted": 13999,
-      "confidence": "2026-12-11 核對原商品主區公開價與供貨條件",
+      "amount": 11199,
+      "converted": 11199,
+      "confidence": "2027-01-02 核對好市多單台含運小計及供貨",
       "basis": "retailer_current",
-      "note": "2026-12-11 Costco好市多同SJ-H25Y-WH公開單品價NT$13,999（含運），需具好市多會員資格；未扣聯名卡好多金、黑鑽會員回饋或個人優惠。"
+      "note": "好市多 #137098 原價 NT$13,999，單台折 NT$2,800，含運 NT$11,199。需有會員資格，未另扣政府退稅、刷卡或黑鑽會員回饋。"
     },
     "image": "https://www.costco.com.tw/medias/sys_master/images/h3f/h56/115073136033822.jpg",
     "buyUrl": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/SHARP-253-L-Top-Mount-Inverter-Fridge-SJ-H25Y-WH/p/137098",
     "buyLabel": "Costco 好市多",
     "specs": [
       "253 公升",
-      "雙門上冷凍",
+      "雙門上冷凍、右開",
       "尺寸：寬 54.5 x 深 62.5 x 高 170 cm",
-      "變頻",
-      "節能補助/減稅標示",
-      "Costco 評價 4.7 / 411 則"
+      "變頻、能源效率一級",
+      "110V / 60Hz，年耗電量 264 度",
+      "Costco 評價 4.7 / 450 則（2027-01-02）"
     ],
     "description": "習慣一打開上門就拿到冰塊或冷凍早餐，這款白色雙門冰箱採上冷凍設計。寬 54.5 公分、總容量 253 公升，適合寬度受限的小家庭廚房。",
-    "descriptionSources": ["https://tw.sharp/products/sj-h25y-wh"],
+    "descriptionSources": [
+      "https://tw.sharp/products/sj-h25y-wh"
+    ],
     "pros": [
-      "411 則評論、4.7 分，評價基礎厚",
-      "容量與價格適合小家庭"
+      "冷藏 193 公升，冷凍 60 公升",
+      "機身寬 54.5 公分，適合小家庭"
     ],
     "cons": [
       "容量不適合大量囤貨家庭",
       "大型家電仍需確認門寬、搬運與舊機回收"
     ],
     "bestFor": "小家庭、租屋族或需要中小容量雙門冰箱的人。",
-    "recommendation": "好市多補充推薦：SJ-H25Y-WH 評論數非常高，是 Costco 冰箱清單中的低門檻代表。",
+    "recommendation": "適合冷藏空間需求較高、廚房較窄的小家庭。右側要留開門空間，訂購前先量門寬與樓梯轉角，並約好舊機回收。",
     "score": 87,
     "voltage": "110V 台灣通路；需確認搬運動線、門寬與舊機回收",
-    "warranty": "依 Costco 好市多商品頁、品牌保固與退貨政策",
+    "warranty": "好市多商品頁標示全機保固 1 年、壓縮機 3 年。",
     "tags": [
       "Costco",
       "253L",
@@ -2335,6 +2334,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "included_basic",
+      "note": "含配送、原箱配件安裝定位及試機。拆門、樓層及部分偏遠地區費用另計，舊機回收請先預約。"
     }
   },
   {
@@ -3093,43 +3096,46 @@
     "name": "HITACHI HRBN5366DF1 330L 雙門下冷凍琉璃變頻冰箱（漸層琉璃黑）",
     "price": {
       "currency": "TWD",
-      "amount": 27400,
-      "converted": 27400,
-      "basis": "official_suggested",
-      "confidence": "2026-12-13 核對原廠右開款建議售價，通路供貨待確認",
-      "note": "台灣日立標示右開款建議售價 27,400 元，左開款 28,400 元、琉璃鏡款 29,400 元。本卡採右開漸層琉璃黑，實際成交價與交期請洽經銷商。"
+      "amount": 26196,
+      "converted": 26196,
+      "basis": "retailer_current",
+      "confidence": "2027-01-02 核對特力屋右開漸層琉璃黑單機售價與配送。",
+      "note": "特力屋品號 026044030，單件優惠價 26,196 元。廠商另約配送時間。未另扣特定商品活動、點數、個人券、刷卡回饋或汰舊補助。"
     },
     "installation": {
-      "status": "not_stated",
-      "note": "原廠建議售價未說明包含安裝、搬運或回收；可信現貨購買通路未確認，請向原廠授權經銷確認實際成交、交期、基本安裝與樓層／偏遠／特殊搬運費。"
+      "status": "included_basic",
+      "note": "含基本運送、安裝及舊機回收。偏遠地區、登高或特殊搬運須另洽報價。"
     },
-    "image": "https://img.pchome.com.tw/cs/items/DPAC95A900KJNL1/000001_1792123597.jpg",
-    "buyUrl": "https://hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=HRBN5366DF1",
-    "buyLabel": "查看官方資料（建議售價）",
+    "image": "https://pcm2.trplus.com.tw/1000x1000/sys-master/productImages/h48/h20/12856516247582/000000000026044030-gallery-01-20261127130523224.jpg",
+    "buyUrl": "https://www.trplus.com.tw/p/026044030",
+    "buyLabel": "特力屋（右開漸層琉璃黑，含基本安裝）",
     "specs": [
       "容量：330L；冷藏215L／冷凍115L，上冷藏下冷凍雙門，右開漸層琉璃黑XGRTW",
       "尺寸：寬 59.5 x 深 65 x 高 190 cm",
       "重量：官方總重量71 kg（未明示淨重；非外包裝尺寸資料）",
       "保鮮：可切換溫度保鮮室、約90%保濕蔬果室、急速冷凍鋁盤",
-      "節能：2026年2級；官方註明2027年1級；能源因數17.9、每月23度；不當作目前一級或現行汰舊補助資格",
+      "節能：原廠列 2027 年能源效率第 1 級，先前為第 2 級。能源因數 17.9，每月耗電 23 度。",
       "便利：觸控面板、雙風扇冷卻、高效變頻壓縮機、可移動式旋轉製冰盒",
       "電壓／頻率：110V／60Hz；電動機額定消耗75W、除霜輸入130W",
-      "安裝：官方建議售價未明示含安裝；需預留左右各10mm、上方與後方各50mm散熱空間，實際搬運與施工另向授權經銷確認"
+      "安裝：含基本運送、安裝及舊機回收。機身左右各預留至少 1 公分，上方和後方各留至少 5 公分，另量開門空間。"
     ],
     "description": "需要下冷凍又常買大包裝食材，這款漸層琉璃黑雙門冰箱有 115 公升冷凍空間，附急速冷凍鋁盤。右開機身寬 59.5 公分、高 190 公分。",
-    "descriptionSources": ["https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=HRBN5366DF1", "https://hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=HRBN5366DF1"],
+    "descriptionSources": [
+      "https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=HRBN5366DF1",
+      "https://hitachi-homeappliances.com.tw/products/products_compare.php?gid=05&prod=HRBN5366DF1"
+    ],
     "pros": [
       "59.5cm窄身提供330L容量與115L下冷凍抽屜",
       "原廠台灣型號確認110V／60Hz，提供台灣官方產品與售後入口",
       "保鮮室模式切換、急凍鋁盤及觸控面板利於日常分區"
     ],
     "cons": [
-      "本卡列原廠建議售價，實際成交價、到貨時間與安裝費用請洽授權經銷商。",
-      "2026年現行能源2級，不當作現行一級補助機",
+      "大型家電由廠商約配，跨區、無電梯搬運或特殊施工可能加價。",
+      "舊版能效標示與 2027 年分級不同，汰舊補助資格須另查。",
       "機身高 190 公分、深 65 公分，另須預留開門與散熱空間。上市日及淨重未確認。"
     ],
-    "bestFor": "需要60cm內窄身、下冷凍分區與330L容量，並能接受現行能源2級的家庭。",
-    "recommendation": "與既有HRBN5366DF 313L並列比較容量、建議售價及現行能效；下單前透過HITACHI台灣官方經銷／服務入口確認現售交期、保證書與安裝邊界。27400元是建議售價，不作通路現價或歷史最低價。",
+    "bestFor": "冰箱位置寬度有限，需要右開門、下冷凍抽屜和 330 公升容量的家庭。",
+    "recommendation": "常備大包冷凍食材，這台右開冰箱有 115 公升下層冷凍抽屜。若右側緊靠牆面，宜先比對左開款 HRBN5366DFL1 的動線。預約前請量門寬、電梯與樓梯轉角，並確認同址舊機回收。",
     "releaseDate": "找不到",
     "historicalLow": {
       "status": "found",
@@ -3172,12 +3178,12 @@
     },
     "score": 87,
     "voltage": "110V／60Hz；原廠說明書第11頁exact型號欄明示，使用接地獨立插座並依原廠安裝條件。",
-    "warranty": "台灣官方型號，保固依HITACHI台灣原廠條款及實際授權經銷保證書；購買前向台灣官方售後確認，不採未確認授權賣家的保固承諾。",
+    "warranty": "特力屋列全機 1 年、壓縮機 5 年，實際保固條件依台灣原廠公告與保證書。",
     "tags": [
       "330L",
       "雙門下冷凍",
       "窄身59.5cm",
-      "2026能源2級",
+      "2027新1級",
       "台灣公司貨"
     ]
   },
@@ -6051,6 +6057,128 @@
     "自動製冰",
     "台灣保固"
   ]
+},
+{
+  "id": "refrigerator-hitachi-hrbn5366dfl1",
+  "category": "refrigerator",
+  "brand": "HITACHI",
+  "model": "HRBN5366DFL1",
+  "name": "330L 變頻雙門下冷凍冰箱（左開琉璃白 GPWTW）",
+  "rank": 59,
+  "topPick": false,
+  "budget": "mid",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 25000,
+    "converted": 25000,
+    "basis": "retailer_current",
+    "confidence": "2027-01-02 核對左開琉璃白主商品、單件折扣與供貨。",
+    "note": "PChome 品號 DPAC95-A900KJO0K，11/01 至 01/29 單件 28,400 元折 3,400 元。未扣刷卡、點數或登錄贈品。需另約配送時間，不適用 24 小時到貨。"
+  },
+  "image": "https://cs-a.ecimg.tw/items/DPAC95A900KJO0K/000007_1791356889.jpg",
+  "buyUrl": "https://24h.pchome.com.tw/prod/DPAC95-A900KJO0K",
+  "buyLabel": "PChome 24h購物（左開琉璃白，含拆箱定位）",
+  "installation": {
+    "status": "included_basic",
+    "note": "含基本運送、拆箱定位及舊機回收。偏遠地區、無電梯樓層、吊車及拆門窗費用另計。"
+  },
+  "specs": [
+    "容量：330L，雙門左開琉璃白 GPWTW，上冷藏 215L、下冷凍 115L。",
+    "尺寸：寬 59.5 x 深 65 x 高 190 cm",
+    "保鮮：雙風扇冷卻，保鮮室可依食材調溫，另有保濕蔬果室。",
+    "節能：高效變頻壓縮機，原廠列 2027 年能源效率第 1 級，能源因數 17.9，每月耗電 23 度。",
+    "配件：急速冷凍鋁盤、移動式旋轉製冰盒、瓶架和可調式層架。",
+    "電壓：110V／60Hz，電動機額定消耗功率 75W、除霜輸入功率 130W。",
+    "安裝：左右各留至少 1 公分，上方與背面各留至少 5 公分，另量左側開門及抽屜拉出空間。"
+  ],
+  "description": "廚房動線適合向左開門、常把魚肉分裝冷凍，可用這款琉璃白雙門冰箱的急凍鋁盤和 115 公升下層冷凍室。機身寬 59.5 公分，左側要留開門空間。",
+  "descriptionSources": [
+    "https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=HRBN5366DF1",
+    "https://hitachi-homeappliances.com.tw/image/hsct/service/download/manual/Instruction_Manual_HRBN5366DF1.pdf",
+    "https://24h.pchome.com.tw/prod/DPAC95-A900KJO0K"
+  ],
+  "pros": [
+    "左開門可配合廚房動線，機身寬 59.5 公分",
+    "冷凍室有 115 公升，適合分裝採買的肉品",
+    "可調溫保鮮室能分開收納近期要煮的食材"
+  ],
+  "cons": [
+    "機身高 190 公分，需先確認上方櫥櫃和搬運空間",
+    "左側若緊貼牆面，門片可能無法開到方便抽取冷凍盒的角度",
+    "須自行補水製冰，無電梯樓層可能另收搬運費"
+  ],
+  "bestFor": "常備冷凍食材、希望上層拿取冷藏品方便，且機位適合左開門的小家庭。",
+  "recommendation": "選購時先站在冰箱前比對門片動線。這台左開款和右開的 HRBN5366DF1 同為 330 公升，冷凍抽屜都在下層。靠左牆安裝須確認門片能完全展開，送貨前也要量好門寬、電梯和樓梯轉角，再約舊機回收。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "found",
+    "amount": 25000,
+    "currency": "TWD",
+    "converted": 25000,
+    "sourceUrl": "https://price.shhwa.cc/product/pchome/DPAC95-A900KJO0K",
+    "sourceTitle": "Lowcast 比價趨勢｜PChome 日立 HRBN5366DFL1 左開琉璃白 GPWTW 330 公升",
+    "evidenceSnippet": "PChome 品號 DPAC95-A900KJO0K 的 HRBN5366DFL1 左開琉璃白 GPWTW，Lowcast 已記錄 83 天，最高 28,400 元，最低 25,000 元，11 月 1 日起維持 25,000 元。網頁價格更新於 2027 年 1 月 1 日。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2027-01-02",
+    "note": "限同品號 83 天公開價格紀錄。未扣登錄贈品、回饋、個人券或汰舊補助，未回溯各日庫存。"
+  },
+  "score": 87,
+  "voltage": "110V／60Hz，使用接地插座，安裝前確認插座位置與散熱距離。",
+  "warranty": "PChome 列原廠全機保固 1 年、機板運轉組 3 年、馬達 5 年，實際零件範圍依台灣原廠保證書。",
+  "tags": [
+    "330L",
+    "左開門",
+    "下冷凍",
+    "雙門",
+    "2027新1級",
+    "琉璃白"
+  ],
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2027-01-02",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"HRBN5366DFL1\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HRBN5366DFL1%22"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"HRBN5366DFL1\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HRBN5366DFL1%22"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"HRBN5366DFL1\"",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22HRBN5366DFL1%22"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"HRBN5366DFL1\" 日立 (噪音 OR 故障 OR 不冷)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HRBN5366DFL1%22%20%E6%97%A5%E7%AB%8B%20(%E5%99%AA%E9%9F%B3%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E4%B8%8D%E5%86%B7)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"HRBN5366DFL1\" (維修 OR 災情 OR 噪音)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HRBN5366DFL1%22%20(%E7%B6%AD%E4%BF%AE%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%99%AA%E9%9F%B3)"
+      }
+    ]
+  },
+  "retailerRating": {
+    "sourceUrl": "https://24h.pchome.com.tw/prod/DPAC95-A900KJO0K",
+    "value": 5,
+    "count": 1,
+    "checkedAt": "2027-01-02"
+  }
 }
 ]);
 })();

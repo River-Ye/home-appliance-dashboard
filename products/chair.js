@@ -1272,27 +1272,28 @@
     "buyUrl": "https://24h.pchome.com.tw/prod/DQBJ4T-A900HIGB4",
     "buyLabel": "PChome（當日價格／供貨待確認）",
     "specs": [
-      "人體工學",
-      "透氣網布",
-      "入門價位",
-      "辦公椅"
+      "辦公用高背網布椅",
+      "3D 頭枕、可調式腰靠、固定扶手",
+      "通路規格列寬 50、深 50、高 96 公分，升降範圍 8 公分",
+      "承重：未標示，購前請向供應商確認"
     ],
     "description": "居家辦公想分別照顧頭部和腰部的支撐，可用 3D 頭枕搭配可調式腰靠。網布椅背讓靠著開會時仍有空氣流通。",
-    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/301959"],
+    "descriptionSources": [
+      "https://pxbox.es.pxmart.com.tw/product/301959"
+    ],
     "pros": [
-      "價格非常低",
-      "網布透氣",
-      "庫存充足"
+      "網布椅背有助通風",
+      "配有 3D 頭枕及可調腰靠"
     ],
     "cons": [
-      "支撐與耐用性不能和萬元椅相比",
-      "售後與材質需降低期待"
+      "固定扶手，須先確認能否推入桌下",
+      "需自行組裝，承重和台灣保固年限尚待確認"
     ],
     "bestFor": "短期使用、學生租屋或備用工作位。",
-    "recommendation": "低預算推薦：不是長期久坐首選，但 CP 值高、入門門檻低。",
+    "recommendation": "短時間在家辦公，可先確認腰靠能否調到合適位置，並量好桌下淨高。原刊登供貨未確認，購前請核對承重、台灣保固與組裝方式。",
     "score": 73,
-    "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "voltage": "手動調節，使用氣壓桿。",
+    "warranty": "尚未查到明確的台灣保固年限，購前請核對氣壓桿與椅架的保固範圍。",
     "tags": [
       "低價",
       "入門",
@@ -2215,17 +2216,19 @@
       "Costco 評價 4.8 / 13 則"
     ],
     "description": "偏好彈簧坐墊的支撐感，這款黑紅電競椅將獨立筒藏在座面內。頭枕與扶手可上下調整，椅背也能在後仰途中選定角度固定。",
-    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/True-Innovations-Insight-Gaming-Chair-Black-Red/p/1861987"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/True-Innovations-Insight-Gaming-Chair-Black-Red/p/1861987"
+    ],
     "pros": [
-      "價格比高階人體工學椅低",
-      "好市多正常新品頁"
+      "獨立筒坐墊提供支撐",
+      "頭枕與扶手可上下調整"
     ],
     "cons": [
       "電競椅坐感不一定適合長工時",
       "尺寸與身形相容性需確認"
     ],
     "bestFor": "偏好電競椅包覆感、預算有限的人",
-    "recommendation": "好市多補充推薦：Insight 電競椅 黑紅 評價不錯，補進電腦椅分類作為 Costco 候選比較。",
+    "recommendation": "偏好獨立筒坐感可先試坐，確認扶手高度與座深是否合身。好市多原連結已轉往桌椅分類，請先確認黑紅款供貨與報價。",
     "score": 83,
     "voltage": "不適用；需確認身高、坐深、扶手與腰靠是否合身",
     "warranty": "依 Costco 好市多商品頁與品牌保固標示",
@@ -2310,27 +2313,29 @@
     "buyUrl": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Anda-Seat-Fabric-Gaming-Chair-Gray/p/151433",
     "buyLabel": "Costco 好市多",
     "specs": [
-      "布面電競椅",
-      "高約 140 公分",
-      "重量：約31公斤",
-      "鋼 / PVC / PU 結構",
-      "Costco 評價 4.8 / 5 則"
+      "灰色布面電競椅，通路列材質為鋼、PVC、PU。",
+      "尺寸：約長 58 x 寬 72 x 高 140 cm。",
+      "重量：約 30 公斤。",
+      "承重：最大約 100 公斤。",
+      "椅背約 90 至 160 度可調，座高約 45.5 至 55.5 cm。扶手可升降、左右及前後調整，附磁吸頭枕與靠墊。"
     ],
     "description": "房間以灰色布沙發和木質書桌為主，可搭配這款灰色布面電競椅。整椅高約 140 公分，擺在窗邊時可先比對窗台與椅背高度。",
-    "descriptionSources": ["https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Anda-Seat-Fabric-Gaming-Chair-Gray/p/151433"],
+    "descriptionSources": [
+      "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Anda-Seat-Fabric-Gaming-Chair-Gray/p/151433"
+    ],
     "pros": [
-      "價格比高階人體工學椅低",
-      "好市多正常新品頁"
+      "背靠角度可調，附頭枕與靠墊。",
+      "扶手可調整高度及前後、左右位置。"
     ],
     "cons": [
-      "電競椅坐感不一定適合長工時",
-      "尺寸與身形相容性需確認"
+      "整椅約 30 公斤，配送未附組裝。",
+      "最低座高約 45.5 公分，先試坐確認腳掌能否平放。"
     ],
     "bestFor": "偏好電競椅包覆感、預算有限的人",
-    "recommendation": "好市多補充推薦：PHANTOM 3 PRO 布面電競椅 灰 評價不錯，補進電腦椅分類作為 Costco 候選比較。",
+    "recommendation": "先量桌下淨寬能否容納約 72 公分寬的椅子，並預留椅背後仰的空間。通路列最大承重約 100 公斤，接近上限時可比較承重更高的款式。",
     "score": 84,
-    "voltage": "不適用；需確認身高、坐深、扶手與腰靠是否合身",
-    "warranty": "依 Costco 好市多商品頁與品牌保固標示",
+    "voltage": "手動調整，無需供電。",
+    "warranty": "好市多台灣商品頁未明列保固期限，購買前請確認保固年限、零件及送修方式。",
     "tags": [
       "Costco",
       "好市多",
@@ -2389,6 +2394,10 @@
           "targetHost": "youtube.com"
         }
       ]
+    },
+    "installation": {
+      "status": "excluded",
+      "note": "好市多直送含配送，不含安裝或組裝，不送離島。樓層搬運限制及額外費用須先確認。"
     }
   },
   {
@@ -3329,6 +3338,258 @@
       "自行組裝",
       "台灣通路"
     ]
+  },
+{
+  "id": "chair-irocks-t27-neo",
+  "category": "chair",
+  "brand": "iRocks",
+  "model": "T27 NEO",
+  "name": "T27 NEO 雲岩網人體工學辦公椅（黑色無腳托款）",
+  "rank": 34,
+  "topPick": false,
+  "budget": "mid",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 15500,
+    "converted": 15500,
+    "basis": "retailer_current",
+    "confidence": "2027-01-02 瀏覽器核對 momo 15956505 黑色單椅與出貨資訊",
+    "note": "黑色無腳托款，廠商宅配。查核時頁面列庫存低於 5 組，訂單確認後預計 2027 年 1 月 4 日出貨，實際交期依賣場確認。未扣個人折價券或刷卡回饋。"
+  },
+  "image": "https://i3.momoshop.com.tw/1795684905/goodsimg/0015/956/505/15956505_R_m.webp",
+  "buyUrl": "https://www.momoshop.com.tw/product/15956505",
+  "buyLabel": "momo 購物網",
+  "installation": {
+    "status": "excluded",
+    "note": "需自行組裝，先確認包裝內零件齊全。配送到一樓或有電梯樓層，無電梯搬運及另請組裝的費用須先詢問。"
+  },
+  "specs": [
+    "黑色無腳托人體工學辦公椅，雲岩編織網椅背搭配高密度泡棉坐墊。",
+    "線控底盤可調座高、座深與後仰，五段後仰最大 28 度。",
+    "四段升降椅背含衣架，三段腰靠、4D 頭枕、雙軸後收扶手，鋁合金五星椅腳與 65 mm PU 椅輪。",
+    "尺寸：椅腳寬約 74 cm，整椅高約 103–141 cm。座寬約 56 cm，座深約 44–49 cm，座高約 44–53 cm，扶手離地約 67.5–87.5 cm。",
+    "承重：125 kg"
+  ],
+  "description": "在家辦公想讓椅背透氣、坐墊有厚度，可用座側線控調整座深與後仰。雙軸扶手能往後收，這款沒有腿托。",
+  "descriptionSources": [
+    "https://www.i-rocks.com.tw/web/about/news_in.jsp?lang=tw&np_no=NP1795775752993",
+    "https://img.yec.tw/zp/MerchandiseSpec/F1C8FAFE08-SP-23990176.jpg",
+    "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12377429"
+  ],
+  "pros": [
+    "網背搭配泡棉坐墊，背部透氣，坐面有緩衝。",
+    "座側集中調整高度、深度與後仰，換坐姿時容易操作。",
+    "扶手可往後收，靠近桌緣打字時能騰出空間。"
+  ],
+  "cons": [
+    "沒有 T27S NEO 的隱藏式腿托。",
+    "新版改用較大的後仰角度，習慣椅背前傾的人應先試坐。",
+    "椅腳寬約 74 公分，狹窄桌下要先量淨寬。"
+  ],
+  "bestFor": "在書桌前交替打字與後仰閱讀，偏好透氣網背和泡棉坐墊的人。",
+  "recommendation": "先試坐最低 44 公分的座高，確認雙腳能平放，調整座深後膝窩仍有空間。桌下有抽屜的話，再量扶手能否推進桌下。需要腿托可另看 T27S NEO。",
+  "score": 87,
+  "voltage": "無需供電，座椅採機械式線控調整。",
+  "warranty": "台灣製造，正常使用全椅保固 2 年。請保留購買憑證並依原廠條款申請。",
+  "tags": [
+    "人體工學",
+    "辦公椅",
+    "網背",
+    "泡棉坐墊",
+    "後收扶手",
+    "無腳托"
+  ],
+  "releaseDate": "2026-12",
+  "historicalLow": {
+    "status": "found",
+    "amount": 14725,
+    "currency": "TWD",
+    "converted": 14725,
+    "sourceUrl": "https://price.shhwa.cc/product/momo/15956505",
+    "sourceTitle": "i-Rocks T27 NEO 雲岩網 人體工學椅 最低價・價格走勢｜momo比價",
+    "evidenceSnippet": "Lowcast 的 momo 品號 15956505 為 i-Rocks T27 NEO 雲岩網坐墊款，兩筆歷史公開報價依序為 2026 年 11 月 30 日 14,800 元和 12 月 4 日 14,725 元。",
+    "sourceKind": "price_history",
+    "confidence": "medium",
+    "checkedAt": "2027-01-02",
+    "note": "採 2026 年 12 月 4 日同品號的歷史報價，僅有兩天紀錄。價格追蹤頁標示舊報價已過期，無法保證能再買到。未用售完賣場、個人折價券或刷卡回饋計價。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2027-01-02",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"T27 NEO\" iRocks",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22T27%20NEO%22%20iRocks"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"T27 NEO\" iRocks",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22T27%20NEO%22%20iRocks"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"T27 NEO\" iRocks",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22T27%20NEO%22%20iRocks"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"T27 NEO\" iRocks",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22T27%20NEO%22%20iRocks"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"T27 NEO\" (瑕疵 OR 問題 OR 故障 OR 異音 OR defect)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22T27%20NEO%22%20(%E7%91%95%E7%96%B5%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E9%9F%B3%20OR%20defect)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"T27 NEO\" (瑕疵 OR 問題 OR 故障 OR 異音 OR defect)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22T27%20NEO%22%20(%E7%91%95%E7%96%B5%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E9%9F%B3%20OR%20defect)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"T27 NEO\" (瑕疵 OR 問題 OR 故障 OR 異音 OR defect)",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22T27%20NEO%22%20(%E7%91%95%E7%96%B5%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E9%9F%B3%20OR%20defect)"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"T27 NEO\" (瑕疵 OR 問題 OR 故障 OR 異音 OR defect)",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22T27%20NEO%22%20(%E7%91%95%E7%96%B5%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E9%9F%B3%20OR%20defect)"
+      }
+    ]
   }
+},
+{
+  "id": "chair-irocks-t27s-neo",
+  "category": "chair",
+  "brand": "iRocks",
+  "model": "T27S NEO",
+  "name": "T27S NEO 黑色雲岩網人體工學辦公椅（含腿托）",
+  "rank": 35,
+  "topPick": false,
+  "budget": "premium",
+  "channel": "tw",
+  "installation": {
+    "status": "not_stated",
+    "note": "產品需自行組裝，通路未明示含安裝。無電梯搬運、樓層配送及組裝費用請先詢問。"
+  },
+  "specs": [
+    "黑色台灣製人體工學辦公椅，雲岩網布椅背搭配高密度泡棉坐墊，附伸縮式鋁合金腿托及椅背衣架。",
+    "線控底盤可調椅高、座深及椅背後仰。椅背四段升降、五段後仰鎖定，最大後仰 28 度。",
+    "三段可調腰靠、4D 頭枕、雙軸後收扶手、鋁合金五星椅腳及 65 mm PU 椅輪。",
+    "尺寸：整椅高約 103–141 cm，椅腳寬約 74 cm，座面離地約 44–53 cm，坐墊寬約 56 cm、深約 44–49 cm。",
+    "承重：全椅 125 kg，腿托上限 25 kg。"
+  ],
+  "description": "居家辦公午休時，可把扶手往後收，後仰椅背再拉出腿托。網布椅背搭配泡棉坐墊，腿托限重 25 公斤。",
+  "descriptionSources": [
+    "https://www.i-rocks.com.tw/web/about/news_in.jsp?lang=tw&np_no=NP1795775752993",
+    "https://www.pcparty.com.tw/zh-hant/products/i-rocks-t27s-neo",
+    "https://img.yec.tw/zp/MerchandiseSpec/E922F316A9-SP-23981024.jpg"
+  ],
+  "pros": [
+    "可分別調座深、腰靠及頭枕，便於找到打字和閱讀的支撐位置。",
+    "腿托藏在座墊下，工作時能收起來，午休再伸展小腿。",
+    "扶手能向後收折，靠近桌緣時較容易調整空間。"
+  ],
+  "cons": [
+    "坐墊用泡棉，喜歡全網座透氣感的人宜先試坐。",
+    "腿托只供承托小腿，展開時要預留前方空間，後仰時也要留意牆距。",
+    "椅腳約寬 74 公分，小桌下方須先量好兩側淨寬。"
+  ],
+  "bestFor": "在家辦公兼午休，想保留透氣椅背並偏好泡棉坐墊與收納式腿托的人。",
+  "recommendation": "需要午休腿托才選 T27S NEO。先試坐最低座高約 44 公分能否讓雙腳踩地，座深調短後也要確認膝後有空隙。腿托上限 25 公斤，不可當踏板。",
+  "releaseDate": "2026-12",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2027-01-02",
+    "note": "原價屋同頁分列 T27 NEO 及 T27S NEO，15,500 元為無腿托款。BigGo 與飛比未取得有日期、可核對單件條件的同款低價紀錄，現售價不作史低。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2027-01-02",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"T27S NEO\" iRocks (問題 OR 故障 OR 災情 OR 開箱)",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22T27S%20NEO%22%20iRocks%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E9%96%8B%E7%AE%B1)"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"T27S NEO\" iRocks (故障 OR 問題 OR 災情 OR 心得)",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22T27S%20NEO%22%20iRocks%20(%E6%95%85%E9%9A%9C%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"T27S NEO\" iRocks",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22T27S%20NEO%22%20iRocks"
+      },
+      {
+        "platform": "Reddit",
+        "targetHost": "reddit.com",
+        "query": "site:reddit.com \"T27S NEO\" iRocks chair",
+        "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22T27S%20NEO%22%20iRocks%20chair"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"T27S NEO\" after:2026-11-26",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22T27S%20NEO%22%20after%3A2026-11-26"
+      },
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"T27S NEO\" after:2026-11-26",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22T27S%20NEO%22%20after%3A2026-11-26"
+      }
+    ]
+  },
+  "score": 87,
+  "voltage": "手動調整，無需供電。",
+  "warranty": "台灣製造，正常使用全椅保固 2 年，購買後保留發票並向通路確認維修收送方式。",
+  "tags": [
+    "人體工學",
+    "辦公椅",
+    "可調座深",
+    "泡棉坐墊",
+    "隱藏式腿托",
+    "台灣製造"
+  ],
+  "buyUrl": "https://www.pcparty.com.tw/zh-hant/products/i-rocks-t27s-neo",
+  "buyLabel": "PC PARTY",
+  "image": "https://img.shoplineapp.com/media/image_clips/6b33871610809000138713f7/original.jpg?1798539029=&owner_id=58463ef36170691735790100",
+  "price": {
+    "amount": 16625,
+    "currency": "TWD",
+    "converted": 16625,
+    "basis": "retailer_current",
+    "confidence": "2027-01-02 PC PARTY 黑色單件售價與庫存核對",
+    "note": "黑色含腿托單椅，通路列宅配及門市取貨，未承諾確切出貨日。配送範圍及到貨時間請洽通路。"
+  }
+}
 ]);
 })();

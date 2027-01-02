@@ -3874,9 +3874,10 @@
     "尺寸：寬 36.5 x 高 62.5 x 深 30.5 cm",
     "重量：17 kg"
   ],
-  "description": "睡前想讓房間再除濕幾小時，可用手機操作並設定 1 至 12 小時後關機。這台每天可除濕 11 公升，有 HEPA 濾網和 PM2.5、異味感測燈。",
+  "description": "雨天在房內晾衣，可用快速乾衣模式或透過手機調整設定。這款每天可除濕 11 公升，搭配 HEPA 濾網和 PM2.5 指示燈，標配沒有活性碳濾網。",
   "descriptionSources": [
-    "https://pxbox.es.pxmart.com.tw/product/715877"
+    "https://online.skm.com.tw/product/2239170091602",
+    "https://blog.fuchia.tw/%E3%80%90%E9%96%8B%E7%AE%B1%E3%80%91%E6%97%A5%E7%AB%8B%E6%B8%85%E6%B7%A8%E9%99%A4%E6%BF%95%E6%A9%9F-rd-220hc/"
   ],
   "pros": [
     "兼具乾衣與 HEPA 集塵功能，可用手機調整濕度",
@@ -3889,7 +3890,7 @@
   "bestFor": "想在臥室或室內曬衣區控制濕度，也希望減少空氣中灰塵的家庭。",
   "recommendation": "可與同為 11 公升的 RD-22FC 比較價差及濾網費用。若主要困擾是異味，購前先確認相容的除臭濾網與供貨。",
   "voltage": "台灣單相 110V／60Hz，額定消耗功率 153W。",
-  "warranty": "全聯全電商標示 3 年保固，送修運費另計，範圍依保證書。",
+  "warranty": "新光三越未標明本款完整保固年限，請留存購買憑證，向通路確認原廠受理範圍及送修運費。",
   "tags": [
     "11L",
     "熱管除濕",
@@ -3905,15 +3906,15 @@
   "channel": "tw",
   "price": {
     "currency": "TWD",
-    "amount": 10991,
-    "converted": 10991,
+    "amount": 12350,
+    "converted": 12350,
     "basis": "retailer_current",
-    "confidence": "2027-01-01 核對全聯全電商同款商品及購買選項",
-    "note": "全聯全電商 RD-220HC 單件 NT$10,991。金韻綠款由廠商宅配，預計 3 個工作天出貨。未扣折價券、福利點或貨物稅退稅。"
+    "confidence": "2027-01-02 核對同版本單件報價與購買條件",
+    "note": "新光三越金韻綠 11 公升款單台 NT$12,350，宅配到府，實際交期請向通路確認。未扣貨物稅退稅、信用卡優惠或點數。"
   },
-  "image": "https://b2eimg.pxec.com.tw/00459636/20f7c0385f06403b98b9f1c7e0428128.jpg",
-  "buyUrl": "https://pxbox.es.pxmart.com.tw/product/715877",
-  "buyLabel": "全聯全電商",
+  "image": "https://img.skmonline.com.tw/App_Images/727/ERPItem/2026/0424/m_43ec81bc-53ad-494c-a909-664d8d15b882_8288693.webp",
+  "buyUrl": "https://online.skm.com.tw/product/2239170091602",
+  "buyLabel": "新光三越 skm online",
   "historicalLow": {
     "status": "found",
     "amount": 9891,
@@ -6271,6 +6272,110 @@
     "checkedAt": "2026-12-29",
     "note": "WDEV250ATW 已核對飛比、BigGo、老王與金亞。排除會員結帳優惠、預購及沒有日期的漲跌資訊，未找到同款新品可重現的歷史低價。"
   }
+},
+{
+  "id": "dehumidifier-panasonic-f-yv24qnh",
+  "category": "dehumidifier",
+  "brand": "Panasonic",
+  "model": "F-YV24QNH",
+  "name": "Smart Dry 12L 變頻高效型除濕機（淺霧灰）",
+  "rank": 58,
+  "topPick": false,
+  "budget": "mid",
+  "channel": "tw",
+  "price": {
+    "currency": "TWD",
+    "amount": 12240,
+    "converted": 12240,
+    "confidence": "2027-01-02 核對全聯全電商 999202，主商品可售且有現貨",
+    "basis": "retailer_current",
+    "note": "淺霧灰單台公開特價，預計 2 個工作天出貨。頁面另列滿額折抵，實際折數以結帳為準，未扣滿額優惠、折價券、點數或退稅。"
+  },
+  "image": "https://b2eimg.pxec.com.tw/00524810/619c7ae86dbc4f988fd30913d1b754ed.jpg",
+  "buyUrl": "https://pxbox.es.pxmart.com.tw/product/999202",
+  "buyLabel": "全聯全電商（淺霧灰單台）",
+  "installation": {
+    "status": "not_stated",
+    "note": "賣場列快配，未列到府安裝。機身側邊要留抽取水箱的空間，若要接水管排水，配管及施工費另詢。"
+  },
+  "specs": [
+    "額定除濕量：12 L／日（27°C、相對濕度 60%）。原廠建議約 15 坪，實際除濕量隨溫濕度改變。",
+    "變頻雙轉子壓縮機、ECONAVI 智慧節能與衣物乾燥模式，可切換出風角度。",
+    "能源效率一級，能源因數值 3.14 L/kWh，消耗電功率 159 W。能源標示按每年運轉 540 小時計算，約 86 度電。",
+    "可設定相對濕度 40% 至 70%，定時 1 至 12 小時，具防霉監控與關機防霉。",
+    "4 L 側拉水箱、萬向輪，可外接排水管。賣場未明示是否隨附排水管。",
+    "配有初效濾網及 nanoe X，HEPA 濾網 F-ZYL24W 需另購。",
+    "尺寸：寬 38 x 深 26 x 高 64 cm",
+    "重量：約 15 kg，台灣製，淺霧灰。"
+  ],
+  "description": "雨天在室內晾衣，可切換衣物乾燥模式，把出風口朝向衣架。額定每天除濕 12 公升，側拉水箱裝 4 公升，長時間使用可外接排水管。HEPA 濾網另購。",
+  "descriptionSources": [
+    "https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv24qnh.html",
+    "https://pxbox.es.pxmart.com.tw/product/999202",
+    "https://www.isunfar.com.tw/product/?prodseq=767081"
+  ],
+  "pros": [
+    "衣物乾燥模式可搭配不同出風角度，適合室內晾衣。",
+    "水箱可從側面抽出，也能接管排水，底部有萬向輪。"
+  ],
+  "cons": [
+    "放在牆角要留抽取水箱的空間，機身約 15 公斤，上下樓搬動較吃力。",
+    "若需要 HEPA 過濾，購機預算要另計濾網。"
+  ],
+  "bestFor": "希望在臥室與曬衣間輪流除濕，想把目標濕度和運轉時間分開設定的家庭。",
+  "recommendation": "常在室內晾衣，可比較每天 10、12 和 16 公升機型的適用面積與用電。這台採變頻雙轉子壓縮機，適合想兼顧除濕和乾衣的家庭。長時間運轉前，先確認能否接管排水，免得水箱滿了就得中斷倒水。",
+  "releaseDate": "找不到",
+  "historicalLow": {
+    "status": "not_found",
+    "amount": null,
+    "currency": "TWD",
+    "converted": null,
+    "sourceUrl": "",
+    "sourceTitle": "",
+    "evidenceSnippet": "",
+    "sourceKind": "not_found",
+    "confidence": "not_found",
+    "checkedAt": "2027-01-02",
+    "note": "全聯 999202 的現價可由飛比和 BigGo 對照，但未取得帶日期的同款歷史價格紀錄。順發的限量價及學生價條件不明，另排除耗材與個人賣場。"
+  },
+  "issueResearch": {
+    "status": "no_common_issue",
+    "checkedAt": "2027-01-02",
+    "summary": "截至查核日，查無達門檻的集中負評／災情",
+    "issues": [],
+    "checkedSources": [
+      {
+        "platform": "PTT",
+        "targetHost": "ptt.cc",
+        "query": "site:ptt.cc \"F-YV24QNH\" 除濕機",
+        "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-YV24QNH%22%20%E9%99%A4%E6%BF%95%E6%A9%9F"
+      },
+      {
+        "platform": "Mobile01",
+        "targetHost": "mobile01.com",
+        "query": "site:mobile01.com \"F-YV24QNH\" 除濕機",
+        "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-YV24QNH%22%20%E9%99%A4%E6%BF%95%E6%A9%9F"
+      },
+      {
+        "platform": "Dcard",
+        "targetHost": "dcard.tw",
+        "query": "site:dcard.tw \"F-YV24QNH\" 變頻除濕機",
+        "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-YV24QNH%22%20%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F"
+      }
+    ]
+  },
+  "score": 85,
+  "voltage": "台灣版 110V／60Hz，消耗電功率 159 W。",
+  "warranty": "全聯全電商標示原廠公司貨，全機保固 3 年，壓縮機保固 5 年。耗材與保固範圍以保證書為準。",
+  "tags": [
+    "12L",
+    "變頻",
+    "一級能效",
+    "室內乾衣",
+    "側拉水箱",
+    "nanoe X",
+    "台灣製"
+  ]
 }
 ]);
 })();

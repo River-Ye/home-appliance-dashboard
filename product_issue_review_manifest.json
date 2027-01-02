@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "methodVersion": 3,
   "policy": "每筆決策須保存 exact-model 跨站查詢與人工 attestation；每個搜尋候選須逐頁保存摘要、獨立作者數與具體排除理由，研究工具不得自行生成拒絕結論。",
   "results": [
@@ -74047,353 +74047,6 @@
       "reviewBatch": "keyboard"
     },
     {
-      "id": "keyboard-wooting-80he-l60-v2",
-      "category": "keyboard",
-      "brand": "Wooting",
-      "model": "80HE",
-      "name": "80HE ANSI US 黑色 PCR ABS／Lekker L60 v2／預裝黑色 PBT 完整鍵盤",
-      "status": "completed",
-      "reviewedAt": "2026-09-01",
-      "decision": "no_common_issue",
-      "checkedPlatforms": [
-        "PTT",
-        "Reddit",
-        "Wooting 官方"
-      ],
-      "queries": [
-        {
-          "platform": "PTT",
-          "query": "site:ptt.cc \"80HE\" \"問題\"",
-          "targetHost": "ptt.cc",
-          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%2280HE%22%20%22%E5%95%8F%E9%A1%8C%22"
-        },
-        {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"80HE\" \"L60\" problem",
-          "targetHost": "reddit.com",
-          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%2280HE%22%20%22L60%22%20problem"
-        },
-        {
-          "platform": "Reddit",
-          "query": "site:reddit.com \"Wooting 80HE\" problem",
-          "targetHost": "reddit.com",
-          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22Wooting%2080HE%22%20problem"
-        }
-      ],
-      "candidateDisposition": "已人工覆核80HE的PTT／Reddit本批原始候選與Wooting官方排查指南共19頁，逐一區分L60 v2 Black PCR ABS ANSI預裝成品、Zinc／套件／改軸／二手、未明配置，以及黏鍵、USB斷線、誤觸、主機8K負荷等不同症狀。原文有多位未核配置的真實回報，但不能把這些混為同一版本同一問題。重複帳號及官方／其他人建議不計新增受災人數；PTT本批沒有相同出廠版本故障。另有一個被轉引的舊版Reddit原文需登入，未讀也不採人數，未以轉述補數。截至查核日未達至少六位同版、跨兩原始網站門檻。",
-      "representativeSources": [
-        {
-          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1748618148.A.60E.html",
-          "title": "[閒聊] 磁玉軸Pro打感、聲音不一",
-          "platform": "PTT"
-        },
-        {
-          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1711634979.A.C17.html",
-          "title": "[鍵盤] Wooting Two HE 開箱",
-          "platform": "PTT"
-        },
-        {
-          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1728971175.A.88B.html",
-          "title": "[鍵盤] Wooting 80HE",
-          "platform": "PTT"
-        },
-        {
-          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1718177577.A.85F.html",
-          "title": "[選購] 6k可捏 75%左右 Coding WOW",
-          "platform": "PTT"
-        },
-        {
-          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1748647824.A.CBD.html",
-          "title": "[閒聊] Berry 鍵帽安裝於 G915X, Deathstalker",
-          "platform": "PTT"
-        },
-        {
-          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1721740278.A.C71.html",
-          "title": "[閒聊] 雷蛇新鍵盤機制在國外引起爭議",
-          "platform": "PTT"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1ug1i2z/wooting_80he_random_analog_input_on_w_3_and_4/",
-          "title": "Wooting 80HE - Random analog input on W, 3, and 4 keys. Need advice.",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1u1g82p/wooting_80he_disconnectsreconnects_when_applying/",
-          "title": "Wooting 80HE disconnects/reconnects when applying slight pressure to the keyboard",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1qt8dff/wooting_80he_ghost_inputs/",
-          "title": "Wooting 80he Ghost Inputs",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1rver90/wooting_80he_disconneting_problems/",
-          "title": "Wooting 80HE disconneting problems",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1q3cirt/help_me_find_out_whats_wrong_with_my_wooting_80he/",
-          "title": "Help me find out whats wrong with my Wooting 80HE",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1qbw6vs/wooting_80he_one_key_randomly_actuates_on_its_own/",
-          "title": "Wooting 80HE – one key randomly actuates on its own (Hall sensor issue?)",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1gw421r",
-          "title": "Are there problems with the 80HE?",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1uz6hu8/what_is_wrong_with_my_wooting_80he/",
-          "title": "What is wrong with my Wooting 80HE?",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1t76t4q/problem/",
-          "title": "Problem...",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1h5qvdf",
-          "title": "80he Problem play valorant",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1nobc5r",
-          "title": "Brand new Wooting 80HE won't turn on",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1fp0k69",
-          "title": "Sending in a support case to Wooting",
-          "platform": "Reddit"
-        },
-        {
-          "url": "https://help.wooting.io/article/333-my-80he-flashes-or-disconnects-when-i-type",
-          "title": "My 80HE flashes or disconnects when I type",
-          "platform": "Wooting 官方"
-        }
-      ],
-      "reviewerNote": "已人工覆核80HE的PTT／Reddit本批原始候選與Wooting官方排查指南共19頁，逐一區分L60 v2 Black PCR ABS ANSI預裝成品、Zinc／套件／改軸／二手、未明配置，以及黏鍵、USB斷線、誤觸、主機8K負荷等不同症狀。原文有多位未核配置的真實回報，但不能把這些混為同一版本同一問題。重複帳號及官方／其他人建議不計新增受災人數；PTT本批沒有相同出廠版本故障。另有一個被轉引的舊版Reddit原文需登入，未讀也不採人數，未以轉述補數。截至查核日未達至少六位同版、跨兩原始網站門檻。",
-      "attestation": "manual_original_pages_reviewed",
-      "candidateReviews": [
-        {
-          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1748618148.A.60E.html",
-          "title": "[閒聊] 磁玉軸Pro打感、聲音不一",
-          "platform": "PTT",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "JIElite買80HE後另買萬磁王、磁玉Pro及Lekker V2 45，原文問題是磁玉Pro潤滑不一，並稱另兩種軸未遇到。",
-          "specificReason": "明示改装的磁玉Pro軸體問題，不是本次預裝Lekker L60 v2；不能將他牌軸潤滑手感算在原廠成品。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1711634979.A.C17.html",
-          "title": "[鍵盤] Wooting Two HE 開箱",
-          "platform": "PTT",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "zenice本文使用Two HE且為近新品接手；原A75死區及桌面布局敘述與80HE無關，80HE只出現在選購比較和到貨期待。",
-          "specificReason": "原文使用商品是Two HE及醉鹿A75，沒有本次80HE預装L60 v2的第一人稱負評。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1728971175.A.88B.html",
-          "title": "[鍵盤] Wooting 80HE",
-          "platform": "PTT",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "tiger2598明示買套件、裸鋅金屬殼、另買Lekker V2及荒坂鍵帽；組裝後空白鍵鋼絲聲大，未辨別是鋼絲或鍵帽。",
-          "specificReason": "這是裸鋅套件加自購鍵帽／未明確L60的軸體，不是Black PCR ABS／原廠PBT／L60 v2預裝成品；作者的組裝聲音問題不可跨版移用。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1718177577.A.85F.html",
-          "title": "[選購] 6k可捏 75%左右 Coding WOW",
-          "platform": "PTT",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "ec2242因Link65缺少F列尋求75%鍵盤，80HE是候選；Rainy75 VIA功能限制也在留言討論。",
-          "specificReason": "正在使用與抱怨的是Link65層切換配置，不是已購80HE，不能把選購清單當故障使用者。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1748647824.A.CBD.html",
-          "title": "[閒聊] Berry 鍵帽安裝於 G915X, Deathstalker",
-          "platform": "PTT",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "JIElite測試Berry鍵帽裝於G915X與DeathStalker TKL的相容性，80HE僅在結尾給正面感想；waroz談Air75鍵帽。",
-          "specificReason": "卡鍵與鋼絲噪音屬其他品牌鍵盤更換Berry鍵帽後的現象，沒有80HE L60 v2原廠成品負評。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.ptt.cc/bbs/PC_Shopping/M.1721740278.A.C71.html",
-          "title": "[閒聊] 雷蛇新鍵盤機制在國外引起爭議",
-          "platform": "PTT",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "RONC貼Razer觸發模式影片，Forfun99、BFer以80HE作效能與售價比較；全文留言主題是SOCD／競賽公平，非80HE機件失效。",
-          "specificReason": "按鍵優先機制的規則辯論與第三方影片轉述，不是相同配置鍵盤的第一人稱故障證據。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1ug1i2z/wooting_80he_random_analog_input_on_w_3_and_4/",
-          "title": "Wooting 80HE - Random analog input on W, 3, and 4 keys. Need advice.",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "Immediate_Film7668購買韓國代購來源二手80HE，W/3/4會自動輸入，換多種軸及清PCB未解；沒有原始訂單，shafie69僅提供檢查建議。",
-          "specificReason": "是二手且已更換不明軸體，未核對PCR／L60 v2出廠配置與初始狀態；保留問題但不作此新品版本的確證。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1u1g82p/wooting_80he_disconnectsreconnects_when_applying/",
-          "title": "Wooting 80HE disconnects/reconnects when applying slight pressure to the keyboard",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "Basic_Shame8243按壓80HE局部時USB斷線重連，換線、換孔與重置未解；shafie69建議檢查JST，作者只說將嘗試。",
-          "specificReason": "原頁有第一人稱斷線描述，但未載明機殼、L60 v2或是否預裝／改裝；不能將未核定版本直接算入選定成品，回覆建議者不是另一名受災者。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1qt8dff/wooting_80he_ghost_inputs/",
-          "title": "Wooting 80he Ghost Inputs",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "Acceptable_Test3473說F與右方向鍵誤觸，接Razer手把後復發，降低RGB變少；Socio77與DaddySanctus提出交換軸、供電及改裝問題，未獲配置确认。",
-          "specificReason": "記錄USB供電情境下的個案，但來源未確認軸體／PCR成品配置，留言診斷不能證明感測器故障或當成獨立使用者。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1rver90/wooting_80he_disconneting_problems/",
-          "title": "Wooting 80HE disconneting problems",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "Fit-Professional3809報斷線、LED閃爍，經shafie69指向JST文章後重接線恢復；asphalt_prince說自己一次類似現象重置修復。",
-          "specificReason": "兩位未交代L60 v2／PCR原廠配置；且修復途徑不同，不將泛稱相同問題當作已證實同一成因、同一實體版本的群聚。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1q3cirt/help_me_find_out_whats_wrong_with_my_wooting_80he/",
-          "title": "Help me find out whats wrong with my Wooting 80HE",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "Rorrek使用約半年，開機會自動按鍵使Firefox與BIOS跳動，重插線有效、刷韌體無效；Wanderer6969說80HE也遇過但無配置細節。",
-          "specificReason": "兩個帳號的症狀可保留，但均未明示原廠L60 v2／PCR版本；一個重插修復的開機現象不能自動併入其他軸體感測器故障。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1qbw6vs/wooting_80he_one_key_randomly_actuates_on_its_own/",
-          "title": "Wooting 80HE – one key randomly actuates on its own (Hall sensor issue?)",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "SimplePrevious440單鍵誤觸且換備軸無效；manujk_x、FlamboyantTrex、Mysterious-Rip-6212稱換PCB修復，FlamboyantTrex明示重貼自己另一串。International-Gur-10／Live-Giraffe1054靠重插線、SamuelLPugsley刷韌體、Xakta明示H60、BradFromTinder明示60HE。",
-          "specificReason": "逐人症狀與解法不同且未確認L60 v2／PCR成品；H60／60HE、磁桌干擾、父親轉述和跨串同人不混算。沒有足夠已核定同版同原因的人數。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1gw421r",
-          "title": "Are there problems with the 80HE?",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "原作者variab1e_J尚未收貨。p1rate88／xxInsanex談黏空白，ThatOneguyFrom999談8K不回應，Raging_Rooster兩台凍結仍算一人，gothaggis換電腦正常，r_Aero明示Zinc；CrazyPitesh换備軸、Steelvan降1K改善，Automatic_Button2967與ZeXaLGames談燈條異物／衛星軸。",
-          "specificReason": "已逐一區分黏鍵、凍結、燈條、個別軸及主機負荷；來源未核對每人的L60 v2／PCR預裝配置，Zinc及改裝軸排除。文中另引old.reddit原串登入牆未讀，沒有把轉述或影片人數補入。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1uz6hu8/what_is_wrong_with_my_wooting_80he/",
-          "title": "What is wrong with my Wooting 80HE?",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "caspix用約一年後斷線、LED閃爍與重複s，FW2.13.0，重新連線／裝置管理員暫恢復；shafie69與InvestigatorBitter98只建議JST／客服。",
-          "specificReason": "一位80HE真實描述保留，但未明示PCR成品及L60 v2，其他兩位為建議而非受災回報；不能用品牌支援文章補滿型號或作者證據。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1t76t4q/problem/",
-          "title": "Problem...",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "TheRealFlyHon玩Geometry Dash漏輸入，後續oo2rfha回覆已改買K70；Then-Lie-6169說高CPS短暫卡鍵、改USB孔有效，KacenPlays只說同樣。",
-          "specificReason": "原頁及作者後續permalink都已Chrome核對；三人未記PCR／L60 v2且原因未確診，不把不同USB情境及泛稱相同當成確證的同一故障。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1h5qvdf",
-          "title": "80he Problem play valorant",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "Heavy-Election3227在0.1mm、SOCD開關皆自動左移；AzeodQc降RGB改善，beez-vs重插線改善，fo420tweny談黏鍵／衛星軸後退貨改60HE。StickyIcky313、DaddySanctus、BluberryBeefPatty提出設定建議。",
-          "specificReason": "各回覆的電力、校正、觸發門檻與衛星軸機械症狀不可合併；沒有人明示同一L60 v2／PCR出廠配置，建議者不算負評人數。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1nobc5r",
-          "title": "Brand new Wooting 80HE won't turn on",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "Scary-Ad8936新80HE完全不被辨識、換線無效；照dendrocalamidicus建議檢查後確認內部連接未接好並修復。",
-          "specificReason": "保留一位新品初始連接問題，但未寫機殼或L60 v2版本，dendrocalamidicus為診斷建議，不算第二位同款回報。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://www.reddit.com/r/WootingKB/comments/1fp0k69",
-          "title": "Sending in a support case to Wooting",
-          "platform": "Reddit",
-          "exactModel": false,
-          "independentAuthors": 0,
-          "sourceExcerpt": "TJ-the_man新80HE更新後無法初始化，接另一電腦後恢復；qazserNOS說客服表單字數過長及附件問題，erik_cacao回覆處理表單。",
-          "specificReason": "鍵盤異常只有一位且缺L60 v2／PCR配置；另一人所指相同問題是客服表单，不是另一把鍵盤失效，不把服務流程與硬體症狀合併。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        },
-        {
-          "url": "https://help.wooting.io/article/333-my-80he-flashes-or-disconnects-when-i-type",
-          "title": "My 80HE flashes or disconnects when I type",
-          "platform": "Wooting 官方",
-          "exactModel": true,
-          "independentAuthors": 0,
-          "sourceExcerpt": "官方說外接USB線不穩或內部JST因運輸／震動鬆動會導致按鍵附近按壓時斷線，並分PCR與Zinc維修流程，指南更新2026/06/18。",
-          "specificReason": "這是官方排查方法，不是獨立使用者統計；可列購買後檢查注意，但不因此推定六名同一版本跨站集中故障。",
-          "outcome": "excluded",
-          "reviewedAt": "2026-09-01"
-        }
-      ],
-      "reviewBatch": "keyboard"
-    },
-    {
       "id": "keyboard-keychron-k3-max",
       "category": "keyboard",
       "brand": "Keychron",
@@ -118116,6 +117769,1563 @@
       ],
       "reviewerNote": "UDP-G25 只有一名能核實同款的使用者提到僅能切換風量，其他品牌耗材成本與轉售價格無法併入。未見同一問題達兩個網站、六名獨立使用者的門檻。",
       "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "tv-panasonic-tv-65z95bgt",
+      "category": "tv",
+      "brand": "Panasonic",
+      "model": "TV-65Z95BGT",
+      "name": "65 吋 Z95B 4K 串聯式 OLED 智慧顯示器（無視訊盒）",
+      "reviewBatch": "tv",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-02",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"TV-65Z95BGT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22TV-65Z95BGT%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"TV-65Z95BGT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22TV-65Z95BGT%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"TV-65Z95BGT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22TV-65Z95BGT%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"TV-65Z95BGT\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22TV-65Z95BGT%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"TV-65Z95BGT\" Panasonic (災情 OR 故障 OR 異常 OR 烙印)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22TV-65Z95BGT%22%20Panasonic%20(%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E5%B8%B8%20OR%20%E7%83%99%E5%8D%B0)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"TV-65Z95BGT\" Panasonic (災情 OR 故障 OR 異常 OR 烙印)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22TV-65Z95BGT%22%20Panasonic%20(%E7%81%BD%E6%83%85%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E5%B8%B8%20OR%20%E7%83%99%E5%8D%B0)"
+        }
+      ],
+      "candidateDisposition": "TV-65Z95BGT 在 Mobile01 找到兩個討論串，逐一開啟五個不同網址，排除轉述、機種體驗與活動回文。PTT、Dcard、Reddit 未列台灣完整型號候選。",
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&t=7166019",
+          "title": "台灣PANASONIC官網終於上架美國網友公認的年度真機王Z95B系列"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&t=7175795",
+          "title": "Panasonic Z95B 系列 4K HDR OLED 智慧顯示器｜全面進化再造劇院級居家娛樂中心"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&p=7&t=7175795",
+          "title": "Panasonic Z95B 系列 4K HDR OLED 智慧顯示器｜全面進化再造劇院級居家娛樂中心 (第7頁)"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&p=6&t=7175795",
+          "title": "Panasonic Z95B 系列 4K HDR OLED 智慧顯示器｜全面進化再造劇院級居家娛樂中心 (第6頁)"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&p=10&t=7175795",
+          "title": "Panasonic Z95B 系列 4K HDR OLED 智慧顯示器｜全面進化再造劇院級居家娛樂中心 (第10頁)"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&t=7166019",
+          "title": "台灣PANASONIC官網終於上架美國網友公認的年度真機王Z95B系列",
+          "locator": "主題 7166019 第 1 樓型號連結和 YouTube 討論",
+          "reviewedAuthors": [
+            "春生"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "樓主連結台灣官網的 TV-65Z95BGT 和其餘五款型號，整理海外影片留言對畫質的評價。",
+          "specificReason": "貼文是在比較國外評測與網友意見，未描述本人購買台灣 65 吋型號後發生的故障。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&t=7175795",
+          "title": "Panasonic Z95B 系列 4K HDR OLED 智慧顯示器｜全面進化再造劇院級居家娛樂中心",
+          "locator": "主題 7175795 編輯實測、文末活動辦法和第 3、7 樓",
+          "reviewedAuthors": [
+            "Bryan.S",
+            "o7982004",
+            "Propecia"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "實測主機為 TV-65Z95BGT，介紹面板、連接埠及遊戲功能，文末請讀者提出最吸引自己的功能。",
+          "specificReason": "實測與回文的重點是功能及畫質。未見作者回報自用機相同故障，抽獎留言也不作獨立用戶故障統計。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&p=7&t=7175795",
+          "title": "Panasonic Z95B 系列 4K HDR OLED 智慧顯示器｜全面進化再造劇院級居家娛樂中心 (第7頁)",
+          "locator": "主題 7175795 第 61、66、67、69 樓",
+          "reviewedAuthors": [
+            "stevenlee",
+            "Ericjan168",
+            "Lian168168",
+            "zeke1203"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "第 61 樓談內建音響能節省空間，另幾位讀者分別談影像晶片、陣列音響和選單便利性。",
+          "specificReason": "這些 TV-65Z95BGT 回文是對產品特色的評語，沒有具體相同故障或送修經過。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&p=6&t=7175795",
+          "title": "Panasonic Z95B 系列 4K HDR OLED 智慧顯示器｜全面進化再造劇院級居家娛樂中心 (第6頁)",
+          "locator": "主題 7175795 第 51、60 樓",
+          "reviewedAuthors": [
+            "dfzxc768"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "第 51 樓認為許多電視需再買音響，因而偏好這款的揚聲器設計。第 60 樓也對設計感興趣。",
+          "specificReason": "負面描述針對一般電視的音效，並非手上這台 TV-65Z95BGT 的喇叭故障，沒有合格個案。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&p=10&t=7175795",
+          "title": "Panasonic Z95B 系列 4K HDR OLED 智慧顯示器｜全面進化再造劇院級居家娛樂中心 (第10頁)",
+          "locator": "主題 7175795 第 91、93 樓",
+          "reviewedAuthors": [
+            "xxgoxxgo"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "第 91 樓期待用新機看電影，第 93 樓引用 TV-65Z95BGT 的提問，說明自己使用 65Z85A 並希望有中文語音。",
+          "specificReason": "兩則都提到目標型號，但前者是觀感，後者自述家中用的是另一機型，不能視為該款故障回報。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        }
+      ],
+      "reviewerNote": "TV-65Z95BGT 的稿件、網友觀感及使用其他型號的回覆不能計入故障個案。未找到同一問題有跨站六人獨立回報，未涵蓋私人社團或未收錄內容。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "smartlock-hitachi-fp30t",
+      "category": "smartlock",
+      "brand": "HITACHI",
+      "model": "HIT-FP30-T",
+      "name": "誠系列全自動推拉式指紋電子鎖（紅古銅）",
+      "reviewBatch": "smartlock",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-02",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"HIT-FP30-T\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HIT-FP30-T%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"HIT-FP30-T\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HIT-FP30-T%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"HIT-FP30-T\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22HIT-FP30-T%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"HIT-FP30-T\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22HIT-FP30-T%22"
+        }
+      ],
+      "candidateDisposition": "Mobile01、PTT、Dcard、Reddit 分別查詢完整型號 HIT-FP30-T，四站未找到可核對的同款文章。另查耗電、故障及卡鎖，通路規格解說和安裝提醒無法當作消費者回報。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "HIT-FP30-T 為誠系列推拉式指紋鎖。其他系列的人臉或掌靜脈辨識經驗無法併計。四站公開索引未提供此款可核實的第一手回報，無足夠證據確認同一問題有跨站六人反映。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "pillow-ikea-storspirea-80639717",
+      "category": "pillow",
+      "brand": "IKEA",
+      "model": "806.397.17",
+      "name": "IKEA STORSPIREA 側睡仰睡涼感乳膠枕 40×60 cm 806.397.17",
+      "reviewBatch": "pillow",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-02",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"806.397.17\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22806.397.17%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"806.397.17\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22806.397.17%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"806.397.17\" STORSPIREA pillow review",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22806.397.17%22%20STORSPIREA%20pillow%20review"
+        }
+      ],
+      "candidateDisposition": "查閱 PTT 與 Mobile01 的完整貨號 806.397.17，以及 Reddit 同貨號和 STORSPIREA 枕頭的查詢，三站均未出現可核對的使用者原文。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "以 806.397.17 辨識 IKEA 這款 13 公分乳膠枕。另以系列名及氣味、塌陷等用語搜尋台灣論壇，未找到能核實的發文者。新品的公開使用紀錄有限，不能據此推論長期支撐度。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "pillow-ikea-dvarglonn-10643567",
+      "category": "pillow",
+      "brand": "IKEA",
+      "model": "106.435.67",
+      "name": "IKEA DVÄRGLÖNN 側睡仰睡記憶泡棉枕 39×69 cm 106.435.67",
+      "reviewBatch": "pillow",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-02",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"106.435.67\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22106.435.67%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"106.435.67\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22106.435.67%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"106.435.67\" DVÄRGLÖNN pillow",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22106.435.67%22%20DV%C3%84RGL%C3%96NN%20pillow"
+        }
+      ],
+      "candidateDisposition": "PTT 及 Mobile01 以完整貨號 106.435.67 查詢，另在 Reddit 核對同貨號的 DVÄRGLÖNN 睡枕，均未找到可回查的同款使用文章。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "106.435.67 是台灣款 39×69 公分的記憶泡棉枕。官網說明泡棉會因氧化而變黃，沒有使用者原文可據此認定災情。不同貨號、門市星數都未列為獨立使用者。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
+    },
+    {
+      "id": "waterdispenser-joyoung-wf70",
+      "category": "waterdispenser",
+      "brand": "JOYOUNG",
+      "model": "WF70",
+      "name": "瞬熱 RO 廚下抗菌淨水器",
+      "reviewBatch": "waterdispenser",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-02",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Dcard",
+        "Reddit",
+        "信誠廚具",
+        "3C鴨嘴獸表哥",
+        "嘖嘖",
+        "Threads"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"WF70\" 九陽",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22WF70%22%20%E4%B9%9D%E9%99%BD"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"WF70\" 九陽",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22WF70%22%20%E4%B9%9D%E9%99%BD"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"WF70\" 九陽",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22WF70%22%20%E4%B9%9D%E9%99%BD"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"WF70\" JOYOUNG water purifier",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22WF70%22%20JOYOUNG%20water%20purifier"
+        }
+      ],
+      "candidateDisposition": "WF70 在 PTT、Mobile01、Dcard、Reddit 的完整型號查詢未見同款討論。另查經銷商實裝、個人開箱與九陽募資原頁共三頁，逐一排除規格限制、正面心得及提案風險說明。",
+      "representativeSources": [
+        {
+          "platform": "信誠廚具",
+          "url": "https://www.xchome.com.tw/product-joyoung-wf70.html",
+          "title": "九陽WF70評價｜110V瞬熱RO廚下淨飲機實裝心得、規格、濾芯價格｜信誠廚具"
+        },
+        {
+          "platform": "3C鴨嘴獸表哥",
+          "url": "https://platypus.tw/joyoung-ro-wf70/",
+          "title": "九陽瞬熱RO廚下抗菌淨水器 WF70 開箱。瞬熱大出水、濾芯最長4年更換 – 3C鴨嘴獸表哥"
+        },
+        {
+          "platform": "嘖嘖",
+          "url": "https://www.zeczec.com/projects/joyoung_wf70",
+          "title": "嘖嘖 | 最後延長 🎉 再送果汁機｜九陽〖瞬熱RO廚下抗菌淨水器〗超長效 4 年濾心Ｘ 7 重過濾！"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "信誠廚具",
+          "url": "https://www.xchome.com.tw/product-joyoung-wf70.html",
+          "title": "九陽WF70評價｜110V瞬熱RO廚下淨飲機實裝心得、規格、濾芯價格｜信誠廚具",
+          "locator": "來自第一線安裝心得、信誠安裝流程第 4 步與 WF70 流量表",
+          "reviewedAuthors": [
+            "信誠廚具"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "WF70 在 90℃ 以上出水約每分鐘 0.24 公升，常溫流量約每分鐘 2.5 公升。安裝流程要求試水檢查滲漏。",
+          "specificReason": "經銷商比較兩種水溫的正常出水速度，並說明安裝時的檢查步驟。未描述消費者遇到流量異常或漏水的案例。",
+          "reviewedAt": "2027-01-02",
+          "inspectedAt": "2027-01-01T23:37:48.000Z",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "3C鴨嘴獸表哥",
+          "url": "https://platypus.tw/joyoung-ro-wf70/",
+          "title": "九陽瞬熱RO廚下抗菌淨水器 WF70 開箱。瞬熱大出水、濾芯最長4年更換 – 3C鴨嘴獸表哥",
+          "locator": "水質口感實際體驗分享、使用心得總結",
+          "reviewedAuthors": [
+            "3C鴨嘴獸表哥"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者實際試飲 WF70 出水後喜歡口感，文章提到異味時在介紹濾芯的吸附作用。",
+          "specificReason": "作者對出水口感持正面看法，沒有反映使用這台淨水器後出現異味或故障。",
+          "reviewedAt": "2027-01-02",
+          "inspectedAt": "2027-01-01T23:37:57.000Z",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "嘖嘖",
+          "url": "https://www.zeczec.com/projects/joyoung_wf70",
+          "title": "嘖嘖 | 最後延長 🎉 再送果汁機｜九陽〖瞬熱RO廚下抗菌淨水器〗超長效 4 年濾心Ｘ 7 重過濾！",
+          "locator": "九陽提案內容的 Joyoung WF70 廚下機介紹、風險與退換貨說明",
+          "reviewedAuthors": [
+            "九陽"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "提案頁說明 WF70 的加熱與過濾功能，並列出交貨延誤、瑕疵與零件缺少時的處理方式。",
+          "specificReason": "九陽列出可能發生的出貨風險及售後程序，沒有提供可辨識的使用者親身回報。贊助人數不能列為故障人數。",
+          "reviewedAt": "2027-01-02",
+          "inspectedAt": "2027-01-01T23:37:57.000Z",
+          "outcome": "excluded"
+        }
+      ],
+      "reviewerNote": "WF70 的高溫水流速與常溫水不同，公開實裝文章引用標示流量，未指稱機器異常。開箱作者對口感的描述偏正面，提案頁也沒有可列入的第一人稱事故。Facebook 查詢受限，嘖嘖未讀取到另頁留言，無法據此推論所有購買者的經驗。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "monitor-benq-rd280ug",
+      "category": "monitor",
+      "brand": "BenQ",
+      "model": "RD280UG",
+      "name": "BenQ RD280UG 28.2 吋 4K+ 120Hz 程式設計護眼螢幕",
+      "reviewBatch": "monitor",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-02",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Dcard",
+        "Reddit",
+        "Level1Techs",
+        "iXBT",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD280UG\" BenQ",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD280UG%22%20BenQ"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD280UG\" BenQ",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD280UG%22%20BenQ"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD280UG\" BenQ",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD280UG%22%20BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD280UG\" BenQ (problem OR defect OR flicker)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD280UG%22%20BenQ%20(problem%20OR%20defect%20OR%20flicker)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD280UG\" scanline 120Hz inversion grid pattern",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD280UG%22%20scanline%20120Hz%20inversion%20grid%20pattern"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD280UG\" \"KVM\" wake sleep issue",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD280UG%22%20%22KVM%22%20wake%20sleep%20issue"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD280UG\" \"scanlines\" OR \"pixel inversion\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD280UG%22%20%22scanlines%22%20OR%20%22pixel%20inversion%22"
+        }
+      ],
+      "candidateDisposition": "RD280UG 的 120Hz 格紋有多名回報，分別核對 salaa771、Euphoric-Two1931、Tauboss、kernelpanic2023、navion、t4k。最後兩個帳號跨站獨立性待確認。另核對 KVM、iPad HDR 亮度及 Mac 縮放，排除 RD280U 和重複轉引。",
+      "representativeSources": [
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/LCD/M.1778135557.A.F86.html",
+          "title": "[選購] U2725QE vs U3225QE 價差2K該直上嗎？ - 看板 LCD - 批踢踢實業坊"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7256867",
+          "title": "辦公螢幕4k vs 5k選擇（內有選手） - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=116&t=7300330",
+          "title": "BenQ Ergo Arm BSL01 螢幕支架體驗 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=563&t=7260625",
+          "title": "Benq 螢幕的亮度設定 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&p=2&t=7087402",
+          "title": "無下巴（戽斗）螢幕：BenQ為何不做？ (第2頁) - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7326585",
+          "title": "哪台32吋的OLED螢幕看網頁眼睛不累的程度可以跟BENQ RD320U差不多的？ - Mobile01"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1xk65t5/rd280ug_visible_grid_pattern_at_120_hz_gone_at/",
+          "title": "RD280UG: visible grid pattern at 120 Hz, gone at 60/100 Hz (DP and HDMI, RX 9070 XT) : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1tggxoj/disappointed_with_the_benq_rd280ug/",
+          "title": "Disappointed with the BenQ RD280UG : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1tggxoj/comment/omtvfcs/",
+          "title": "Disappointed with the BenQ RD280UG : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1tggxoj/comment/p6sxb3y/",
+          "title": "Disappointed with the BenQ RD280UG : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1rkkw8t/benq_rd280ug_review/",
+          "title": "BenQ RD280UG review : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1wf89l6",
+          "title": "Benq RD280UG - scratch on the screen - should I return it? : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1wzzkvc/rd280ug_review_after_4_months/",
+          "title": "RD280UG review after 4 months : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1s5r01w/macos_text_rendering_subpixel_fringing_on_benq/",
+          "title": "macOS Text Rendering & Subpixel Fringing on BenQ RD280UG 28\" 4K 3:2 programmers monitor. : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1g5qmki/benq_rd280u_review/",
+          "title": "BenQ RD280U review : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1t96xz8",
+          "title": "Benq rd280u how is gaming? : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1wdek6a/benq_rd280ug_arriving_today_what_should_i_check/",
+          "title": "Benq RD280UG - arriving today - what should I check? : r/Monitors"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/cade/comments/1whrs6b/if_youre_looking_for_a_flat_screen_monitor_for_an/",
+          "title": "If you're looking for a flat screen monitor for an arcade cabinet, look into the BenQ RD280UG : r/cade"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1tqo7z3",
+          "title": "rd280UG sold out everywhere? : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1soactd/my_impressions_benq_rd280ug_programming_monitor/",
+          "title": "My impressions: BenQ RD280UG programming monitor : r/BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1v1elq3/discussbenq_rd280ug_owners_megathread_share_your/",
+          "title": "〖Discuss〗BenQ RD280UG Owners Megathread 👀 Share Your Setup, Real User Experiences & Wishlist!❤️ : r/BenQ"
+        },
+        {
+          "platform": "Level1Techs",
+          "url": "https://forum.level1techs.com/t/benq-rd280ug-programming-monitor-review/248439",
+          "title": "BenQ RD280UG \"Programming Monitor\" Review - L1 Articles & Video-related - Level1Techs Forums"
+        },
+        {
+          "platform": "iXBT",
+          "url": "https://forum.ixbt.com/topic.cgi?id=28%3A31328",
+          "title": "BenQ RD280U 28\" 3840x2560 - Конференция iXBT.com"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DSABSO-A900JMY85",
+          "title": "BenQ 明基 RD280UG 4K 120Hz 程式設計護眼螢幕 (28型/HDMI 2.1/USB-C(90W)/KVM/菊鏈串接) - PChome 24h購物"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/LCD/M.1778135557.A.F86.html",
+          "title": "[選購] U2725QE vs U3225QE 價差2K該直上嗎？ - 看板 LCD - 批踢踢實業坊",
+          "checkedAt": "2027-01-01T23:36:42Z",
+          "locator": "LCD 板 M.1778135557.A.F86，05/17 20:13 推文",
+          "reviewedAuthors": [
+            "teamox9"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "teamox9 正考慮再買一台 RD280UG 或改選 32 吋，並詢問後者價格。",
+          "specificReason": "正文比較兩台 Dell，留言僅提及再次購買 RD280UG 的選擇，沒有敘述使用時發生任何問題。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7256867",
+          "title": "辦公螢幕4k vs 5k選擇（內有選手） - Mobile01",
+          "checkedAt": "2027-01-01T23:36:34Z",
+          "locator": "第 6 樓，文章編號 93121943",
+          "reviewedAuthors": [
+            "Neverwinterleon"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "發文者收到 RD280UG 後須調緊螢幕臂，覺得後置連接埠不好插、喇叭單薄，幾天後逐漸適應選單。",
+          "specificReason": "機重、接孔位置、操作習慣及音質屬不同項目，單一作者的幾點評價不併為多人故障。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=116&t=7300330",
+          "title": "BenQ Ergo Arm BSL01 螢幕支架體驗 - Mobile01",
+          "checkedAt": "2027-01-01T23:36:38Z",
+          "locator": "第 1 樓，文章編號 93563147，前言",
+          "reviewedAuthors": [
+            "H.T.Demon"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者參與 BSL01 體驗，描述兩台 RD280UG 能使用原廠底座或配合 BSH01 懸臂。",
+          "specificReason": "主題是支架調整和桌面空間，螢幕用作安裝範例，未見同款故障的第一人稱經歷。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=563&t=7260625",
+          "title": "Benq 螢幕的亮度設定 - Mobile01",
+          "checkedAt": "2027-01-01T23:36:41Z",
+          "locator": "第 1 樓 93136195 與 2026-05-20 08:54 樓主補充",
+          "reviewedAuthors": [
+            "liangcase"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "iPad Pro M4 用 Type-C 外接 RD280UG 時進入 HDR 無法選亮度，樓主後來改成 SDR 又能調整。",
+          "specificReason": "特定訊號設定造成的調整限制，作者改用 SDR 後解決。沒有證據可與 120Hz 格紋或 KVM 切換合併。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&p=2&t=7087402",
+          "title": "無下巴（戽斗）螢幕：BenQ為何不做？ (第2頁) - Mobile01",
+          "checkedAt": "2027-01-01T23:36:43Z",
+          "locator": "第 2 頁 12 樓，文章編號 93043305",
+          "reviewedAuthors": [
+            "kevin2001"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "樓主提到 RD280UG 已符合自己對螢幕下緣外型的期待。",
+          "specificReason": "留言僅列舉螢幕設計改變，沒有個人故障現象、使用條件或負評。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=350&t=7326585",
+          "title": "哪台32吋的OLED螢幕看網頁眼睛不累的程度可以跟BENQ RD320U差不多的？ - Mobile01",
+          "checkedAt": "2027-01-01T23:36:44Z",
+          "locator": "第 1 樓，文章編號 93850741，補充段落",
+          "reviewedAuthors": [
+            "isaactzeng01"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "借用同事的 RD280UG 一天，作者反映顯卡 1050 在原解析度僅達 50Hz，並提及邊緣較暗及油膜感。",
+          "specificReason": "已確認借用型號，但輸出只有 50Hz，不能計作 120Hz 橫紋。邊緣均勻度和對塗層的感受另列，未達人數。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1xk65t5/rd280ug_visible_grid_pattern_at_120_hz_gone_at/",
+          "title": "RD280UG: visible grid pattern at 120 Hz, gone at 60/100 Hz (DP and HDMI, RX 9070 XT) : r/BenQ",
+          "checkedAt": "2027-01-01T23:36:47Z",
+          "locator": "r/BenQ 1xk65t5，原文 Setup 與兩次更新",
+          "reviewedAuthors": [
+            "salaa771"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "RD280UG 配 RX 9070 XT，DP 和 HDMI 在 120Hz 淺藍底有細格紋，60Hz 消失。另提電感聲和售後經驗。",
+          "specificReason": "同一作者測試多個輸入只算一人。另兩項不合併為顯示格紋，跨站核對後仍無法確認六個獨立個案。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1tggxoj/disappointed_with_the_benq_rd280ug/",
+          "title": "Disappointed with the BenQ RD280UG : r/BenQ",
+          "checkedAt": "2027-01-01T23:36:49Z",
+          "locator": "r/BenQ 1tggxoj，原文、Grolubao 更正型號及 natewlew 留言。格紋回覆另依固定連結紀錄。",
+          "reviewedAuthors": [
+            "Grolubao",
+            "natewlew"
+          ],
+          "exactModel": true,
+          "independentAuthors": 2,
+          "sourceExcerpt": "原作者確認新購 RD280UG，主觀認為不夠亮且機身重。另一位使用者表示 Mac 縮放至 2560 × 1707 時略糊。",
+          "specificReason": "亮度、機身重量及 Mac 非整數縮放分開。此處不另計 Euphoric-Two1931、Tauboss 的格紋留言，兩則均有獨立連結。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1tggxoj/comment/omtvfcs/",
+          "title": "Disappointed with the BenQ RD280UG : r/BenQ",
+          "checkedAt": "2027-01-01T23:38:09Z",
+          "locator": "r/BenQ 1tggxoj，留言 omtvfcs 及同一帳號後續回覆",
+          "reviewedAuthors": [
+            "Euphoric-Two1931"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "在 RD280UG 討論串中，作者回報升至 V16 後注意到 120Hz 像素分隔線，改 60Hz 消失。換 DP、HDMI、USB-C 仍可重現。",
+          "specificReason": "原留言在 Level1Techs 的 navion 文章中亦被引用作圖片說明，僅計原作者一次。版本與顯示現象的因果關係不明。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1tggxoj/comment/p6sxb3y/",
+          "title": "Disappointed with the BenQ RD280UG : r/BenQ",
+          "checkedAt": "2027-01-01T23:39:45Z",
+          "locator": "r/BenQ 1tggxoj，留言 p6sxb3y，回覆 omtvfcs",
+          "reviewedAuthors": [
+            "Tauboss"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "同一 RD280UG 討論串的回覆者親測特定藍黃色塊僅在 120Hz 貼近時能見紋路，100Hz 或更低未見。",
+          "specificReason": "以親測內容列入同款疑似案例。回覆未獨立重述料號，即使納入仍未確認六個彼此獨立的相同問題。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1rkkw8t/benq_rd280ug_review/",
+          "title": "BenQ RD280UG review : r/BenQ",
+          "checkedAt": "2027-01-01T23:36:52Z",
+          "locator": "r/BenQ 1rkkw8t，2026-03-10 更新及 CeruleanVibe 回覆",
+          "reviewedAuthors": [
+            "greenpr",
+            "CeruleanVibe"
+          ],
+          "exactModel": true,
+          "independentAuthors": 2,
+          "sourceExcerpt": "greenpr 反映 RD280UG 切到睡眠中的電腦時鍵鼠仍連原主機。CeruleanVibe 另提自動切換與筆電睡眠時反覆重連。",
+          "specificReason": "未喚醒、反覆重連與自動切換的條件有別。另站 ffemac 提及無影像時鍵鼠不跟隨，合計亦不足六人。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1wf89l6",
+          "title": "Benq RD280UG - scratch on the screen - should I return it? : r/BenQ",
+          "checkedAt": "2027-01-01T23:36:56Z",
+          "locator": "r/BenQ 1wf89l6，主文照片 05–07 及 faceb_120hz、faceb_60hz 比較",
+          "reviewedAuthors": [
+            "kernelpanic2023"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "RD280UG 到貨有一道刮痕，120Hz 看見掃描紋、100Hz 較輕。60Hz 特定畫面另有微弱電感聲。",
+          "specificReason": "將掃描紋列為一名作者，另篇到貨檢查清單屬同帳號。刮痕與電感聲是不同現象，不能增加橫紋人數。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1wzzkvc/rd280ug_review_after_4_months/",
+          "title": "RD280UG review after 4 months : r/BenQ",
+          "checkedAt": "2027-01-01T23:36:59Z",
+          "locator": "r/BenQ 1wzzkvc，Bad points 段",
+          "reviewedAuthors": [
+            "msephton"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "RD280UG 直放使用約四個月，作者提及子母畫面選單未同步旋轉、缺背景及喇叭普通。",
+          "specificReason": "屬直向操作與音質心得，未見同一操作問題的六位獨立回報，作者另在討論串分享同篇僅計一次。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1s5r01w/macos_text_rendering_subpixel_fringing_on_benq/",
+          "title": "macOS Text Rendering & Subpixel Fringing on BenQ RD280UG 28\" 4K 3:2 programmers monitor. : r/BenQ",
+          "checkedAt": "2027-01-01T23:37:01Z",
+          "locator": "r/BenQ 1s5r01w，原文及 grav1993 回覆",
+          "reviewedAuthors": [
+            "grav1993",
+            "_imfing"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "Mac 外接 RD280UG 深底白字邊緣出現紅藍影，改 1920 × 1280 後消失。另一名同款使用者未遇到。",
+          "specificReason": "受縮放影響的文字彩邊和純色畫面 120Hz 的橫紋有別，未遇到的回覆不能計作同樣負評。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1g5qmki/benq_rd280u_review/",
+          "title": "BenQ RD280U review : r/BenQ",
+          "checkedAt": "2027-01-01T23:37:03Z",
+          "locator": "r/BenQ 1g5qmki，原文與 Due-Violinist-1486 提問",
+          "reviewedAuthors": [
+            "greenpr",
+            "Due-Violinist-1486"
+          ],
+          "exactModel": false,
+          "independentAuthors": 0,
+          "sourceExcerpt": "原評測用的是舊款 RD280U。有人問 RD280UG 版本時，作者稱有意購買後再寫。",
+          "specificReason": "舊款 RD280U 的感應或韌體問題不適用 RD280UG，作者後來的實測已另依新款專文處理。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1t96xz8",
+          "title": "Benq rd280u how is gaming? : r/BenQ",
+          "checkedAt": "2027-01-01T23:37:07Z",
+          "locator": "r/BenQ 1t96xz8，原文第三與第四段",
+          "reviewedAuthors": [
+            "Gilloege"
+          ],
+          "exactModel": false,
+          "independentAuthors": 0,
+          "sourceExcerpt": "提問者看中 RD280UG 的 120Hz，但因預算考慮二手 60Hz RD280U。",
+          "specificReason": "實際詢問的產品是二手舊型號，沒有用過新款的故障經歷，不能跨型號採計。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Monitors/comments/1wdek6a/benq_rd280ug_arriving_today_what_should_i_check/",
+          "title": "Benq RD280UG - arriving today - what should I check? : r/Monitors",
+          "checkedAt": "2027-01-01T23:38:02Z",
+          "locator": "r/Monitors 1wdek6a，內文檢查清單",
+          "reviewedAuthors": [
+            "kernelpanic2023"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者在收到 RD280UG 前列出壞點、漏光、電感聲及 100–120Hz 條紋等檢查項目。",
+          "specificReason": "這是計畫測試的清單，不能作為實測結果。作者實際收到的商品已在 1wf89l6 紀錄。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/cade/comments/1whrs6b/if_youre_looking_for_a_flat_screen_monitor_for_an/",
+          "title": "If you're looking for a flat screen monitor for an arcade cabinet, look into the BenQ RD280UG : r/cade",
+          "checkedAt": "2027-01-01T23:38:06Z",
+          "locator": "r/cade 1whrs6b，開頭遊戲機台用途段",
+          "reviewedAuthors": [
+            "Slight-Bluebird-8921"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者購買 RD280UG 作為復古街機顯示器，認為 3:2 比例適合舊遊戲。",
+          "specificReason": "留言中的掃描線功能屬另一款 Arcooda 螢幕的遊戲效果，未回報 BenQ 120Hz 畫面異常。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1tqo7z3",
+          "title": "rd280UG sold out everywhere? : r/BenQ",
+          "checkedAt": "2027-01-01T23:38:23Z",
+          "locator": "r/BenQ 1tqo7z3，extrafungi 與 B_support 回覆",
+          "reviewedAuthors": [
+            "Equivalent_Head_4803",
+            "extrafungi",
+            "B_support"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "RD280UG 美國缺貨詢問下有人連回 1rkkw8t。品牌回覆提及休眠後鍵鼠喚醒的限制，並建議直連電腦。",
+          "specificReason": "原文是問到貨時間，轉貼其他討論與品牌回應均沒有新增可計入的個人故障案例。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1soactd/my_impressions_benq_rd280ug_programming_monitor/",
+          "title": "My impressions: BenQ RD280UG programming monitor : r/BenQ",
+          "checkedAt": "2027-01-01T23:38:28Z",
+          "locator": "r/BenQ 1soactd，Things I don’t like 段",
+          "reviewedAuthors": [
+            "gvmelbrty"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "使用 RD280UG 幾週後，作者希望升級成 5K，同時肯定現有 4K 文字清晰度。",
+          "specificReason": "對未來解析度的期待與使用者故障有別，作者亦未表示喇叭故障或畫面出現格紋。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/BenQ/comments/1v1elq3/discussbenq_rd280ug_owners_megathread_share_your/",
+          "title": "〖Discuss〗BenQ RD280UG Owners Megathread 👀 Share Your Setup, Real User Experiences & Wishlist!❤️ : r/BenQ",
+          "checkedAt": "2027-01-01T23:38:33Z",
+          "locator": "r/BenQ 1v1elq3，n17605369 回覆與 msephton 的分享連結",
+          "reviewedAuthors": [
+            "n17605369",
+            "msephton"
+          ],
+          "exactModel": true,
+          "independentAuthors": 1,
+          "sourceExcerpt": "使用者回報 RD280UG 關閉畫面後又短暫顯示無訊號。msephton 分享自己的評測。",
+          "specificReason": "顯示無訊號後仍可關閉的行為與鍵鼠無法喚醒主機有別，已核對過的評測作者不重複計數。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Level1Techs",
+          "url": "https://forum.level1techs.com/t/benq-rd280ug-programming-monitor-review/248439",
+          "title": "BenQ RD280UG \"Programming Monitor\" Review - L1 Articles & Video-related - Level1Techs Forums",
+          "checkedAt": "2027-01-01T23:37:39Z",
+          "locator": "248439 討論串第 5、8、9、10、12、14 則",
+          "reviewedAuthors": [
+            "ffemac",
+            "navion"
+          ],
+          "exactModel": true,
+          "independentAuthors": 2,
+          "sourceExcerpt": "ffemac 實測 RD280UG 切至無影像輸出的電腦時鍵鼠仍留在原主機。navion 另測出 120Hz 藍橙區有橫紋，60Hz 沒有，並稱已退貨。",
+          "specificReason": "兩人各一種不同主訴。navion 引用的 Reddit 圖片不另計人，保留其自身測試。iXBT 的測試情境、時間及退貨描述高度相近，獨立性仍待核實。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "iXBT",
+          "url": "https://forum.ixbt.com/topic.cgi?id=28%3A31328",
+          "title": "BenQ RD280U 28\" 3840x2560 - Конференция iXBT.com",
+          "checkedAt": "2027-01-01T23:39:16Z",
+          "locator": "討論 28:31328，2026-07-21 13:05 與 08-10 00:37、09:16 補充",
+          "reviewedAuthors": [
+            "t4k",
+            "manowar_gub"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "標題為舊款，t4k 兩次寫明購入 RD280UG，描述 120Hz 水平線與色深或輸入無關，改用 60Hz，後續提及申請退貨。",
+          "specificReason": "t4k 與 navion 都在七月提及整合顯示輸出、介面及色深測試、亮角與八月退貨，且此文提到 Level1Techs。無法確認兩人獨立，保留原文待核，不先算第六位。manowar_gub 所用為 GW2790。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DSABSO-A900JMY85",
+          "title": "BenQ 明基 RD280UG 4K 120Hz 程式設計護眼螢幕 (28型/HDMI 2.1/USB-C(90W)/KVM/菊鏈串接) - PChome 24h購物",
+          "checkedAt": "2027-01-01T23:36:58Z",
+          "locator": "DSABSO-A900JMY85 商品評價，預設第 1 頁，共 28 則中的 3 則",
+          "reviewedAuthors": [
+            "陳**",
+            "劉**",
+            "李**"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "RD280UG 購買評價分別肯定分割畫面、抗反射與開箱亮點檢查。",
+          "specificReason": "首三筆無同款故障回報，帳號亦經遮蔽。其餘 25 筆未能在原頁同時讀取，不把總星等或其他評價推作肯定或否定證據。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        }
+      ],
+      "reviewerNote": "RD280UG 兩個論壇與一個社群共找到六個提及 120Hz 格紋的帳號，僅能保守區分至多五例。部分回覆依原帖辨認機種，兩站案例可能重疊。KVM 睡眠切換另列，與螢幕不喚醒、重連及輸入切換選項分開。未確認任何相同問題有至少六位獨立使用者跨兩個網站。保留候選，後續優先查格紋。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "mousepad-zowie-h-sr-se-orange",
+      "category": "mousepad",
+      "brand": "ZOWIE",
+      "model": "H-SR-SE Orange",
+      "name": "H-SR-SE Orange 電競滑鼠墊（橘色 XL，500 × 500 mm）",
+      "reviewBatch": "mousepad",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-02",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Reddit",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"H-SR-SE Orange\" ZOWIE 滑鼠墊",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22H-SR-SE%20Orange%22%20ZOWIE%20%E6%BB%91%E9%BC%A0%E5%A2%8A"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"H-SR-SE Orange\" ZOWIE 滑鼠墊",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22H-SR-SE%20Orange%22%20ZOWIE%20%E6%BB%91%E9%BC%A0%E5%A2%8A"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"H-SR-SE Orange\" ZOWIE",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22H-SR-SE%20Orange%22%20ZOWIE"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"H-SR-SE Orange\" ZOWIE",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22H-SR-SE%20Orange%22%20ZOWIE"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"H-SR-SE Orange\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22H-SR-SE%20Orange%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"H-SR-SE Orange\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22H-SR-SE%20Orange%22"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"H-SR-SE Orange\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22H-SR-SE%20Orange%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"H-SR-SE Orange\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22H-SR-SE%20Orange%22"
+        }
+      ],
+      "candidateDisposition": "H-SR-SE Orange 在四站以完整型號搜尋後，另以系列及配色分開補查。檢視 Reddit 四篇涉及橘色 XL 的討論和 PTT 一篇同尺寸他款開箱，排除新品資訊、包裝與配色建議及不同型號的使用意見。",
+      "representativeSources": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1tnb80u/introducing_gsrse_orangel_hsrse_orangexl_mousepads/",
+          "title": "Introducing G-SR-SE Orange(L) / H-SR-SE Orange(XL) Mousepads"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MousepadReview/comments/1xgolc0/flat_packed_zowie_pads/",
+          "title": "Flat Packed Zowie Pads?"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MousepadReview/comments/1xe65od/what_are_some_pads_with_similar_glidefeel_to_the/",
+          "title": "What are some pads with similar glide/feel to the Zowie G-SR-SE"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MousepadReview/comments/1vzgj9t/what_are_the_differences_in_the_new_zowie_g_sr_se/",
+          "title": "What are the differences in the new Zowie G SR SE mousepads?"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1744200787.A.371.html",
+          "title": "[Pad ] ZOWIE H-TR 滑鼠墊開箱"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/Zowie/comments/1tnb80u/introducing_gsrse_orangel_hsrse_orangexl_mousepads/",
+          "title": "Introducing G-SR-SE Orange(L) / H-SR-SE Orange(XL) Mousepads",
+          "locator": "r/Zowie 1tnb80u 主文 500 × 500 mm 連結及 PriorDistribution290 的袖套提問",
+          "reviewedAuthors": [
+            "ZOWIESupport",
+            "PriorDistribution290"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "原文分列橘色 L 與 XL 的尺寸與產品連結。讀者詢問搭配電競袖套的相容性。",
+          "specificReason": "發表資訊沒有反映瑕疵，袖套問題也未交代使用哪個尺寸或實際遭遇的狀況。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MousepadReview/comments/1xgolc0/flat_packed_zowie_pads/",
+          "title": "Flat Packed Zowie Pads?",
+          "locator": "r/MousepadReview 1xgolc0，Cyfa 回覆 Nagonn 的包裝問題",
+          "reviewedAuthors": [
+            "Cyfa",
+            "Nagonn"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "Cyfa 表示橘色 G-SR-SE 和 H-SR-SE 都採平放包裝。Nagonn 反映捲曲的款式是 GSR III。",
+          "specificReason": "原作者沒有註明折痕出在哪一型號，後續說明橘色包裝方式的留言沒有回報同款折痕。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MousepadReview/comments/1xe65od/what_are_some_pads_with_similar_glidefeel_to_the/",
+          "title": "What are some pads with similar glide/feel to the Zowie G-SR-SE",
+          "locator": "r/MousepadReview 1xe65od，Cyfa 建議 H-SR-SE Orange 與 PriorDistribution290 的收貨留言",
+          "reviewedAuthors": [
+            "Cyfa",
+            "PriorDistribution290"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "Cyfa 提議可讓大張鼠墊略伸出桌緣。另一人提到剛收到 HSR-Se，肯定制動表現並詢問保養。",
+          "specificReason": "擺放建議未涉及產品故障，保養提問缺完整配色，不能當作橘色 XL 的耐久性負評。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Reddit",
+          "url": "https://www.reddit.com/r/MousepadReview/comments/1vzgj9t/what_are_the_differences_in_the_new_zowie_g_sr_se/",
+          "title": "What are the differences in the new Zowie G SR SE mousepads?",
+          "locator": "r/MousepadReview 1vzgj9t，Cyfa 說明從 H-SR-SE Rouge 換色的原因",
+          "reviewedAuthors": [
+            "Cyfa"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "留言人比較多個配色，提到為了換色而改用 Orange H-SR-SE，使用六個月的是 Rouge。",
+          "specificReason": "六個月使用經驗屬於 Rouge，沒有提到橘色款出現滑感衰退。與另外兩篇的 Cyfa 視為同一人。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "PTT",
+          "url": "https://www.ptt.cc/bbs/Key_Mou_Pad/M.1744200787.A.371.html",
+          "title": "[Pad ] ZOWIE H-TR 滑鼠墊開箱",
+          "locator": "Key_Mou_Pad 板 2025/04/09 開箱文第一段與鼠墊標籤說明",
+          "reviewedAuthors": [
+            "zenice"
+          ],
+          "exactModel": false,
+          "independentAuthors": 0,
+          "sourceExcerpt": "作者提及 H-SR-SE 同為 50 公分見方，實際開箱款為 H-TR，覺得標籤佔去一部分可用面積。",
+          "specificReason": "對標籤的意見明確指向 H-TR。尺寸相同不能證明 H-SR-SE 橘色 XL 也有相同問題。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        }
+      ],
+      "reviewerNote": "H-SR-SE Orange 限 500 × 500 mm 的 XL 版。捲曲回報屬 GSR III 或型號不明，標籤問題出自 H-TR，Cyfa 和 PriorDistribution290 跨篇各只視為一名作者。可核對的公開頁面沒有同一問題達六位使用者、兩個獨立網站的紀錄。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "dehumidifier-panasonic-f-yv24qnh",
+      "category": "dehumidifier",
+      "brand": "Panasonic",
+      "model": "F-YV24QNH",
+      "name": "Smart Dry 12L 變頻高效型除濕機（淺霧灰）",
+      "reviewBatch": "dehumidifier",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-02",
+      "checkedPlatforms": [
+        "PTT",
+        "Mobile01",
+        "Dcard"
+      ],
+      "queries": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"F-YV24QNH\" 除濕機",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22F-YV24QNH%22%20%E9%99%A4%E6%BF%95%E6%A9%9F"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"F-YV24QNH\" 除濕機",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22F-YV24QNH%22%20%E9%99%A4%E6%BF%95%E6%A9%9F"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"F-YV24QNH\" 變頻除濕機",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22F-YV24QNH%22%20%E8%AE%8A%E9%A0%BB%E9%99%A4%E6%BF%95%E6%A9%9F"
+        }
+      ],
+      "candidateDisposition": "F-YV24QNH 逐一閱讀 Mobile01 開箱及第二頁、Dcard 討論串與 B4 原留言。兩篇討論四個網址均未見同款使用者的故障敘述，PTT 未找到符合料號的候選。",
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7309694",
+          "title": "「開箱」Panasonic F-YV24QNH 變頻除濕機 - Mobile01"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7309694",
+          "title": "「開箱」Panasonic F-YV24QNH 變頻除濕機 (第2頁) - Mobile01"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/262574834",
+          "title": "#發問 除濕機選擇 - 居家生活板 | Dcard"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/262574834/b/4",
+          "title": "#發問 除濕機選擇 - B4 留言 | Dcard"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&t=7309694",
+          "title": "「開箱」Panasonic F-YV24QNH 變頻除濕機 - Mobile01",
+          "locator": "主題 7309694 第 1 頁，樓主文章 93666603、回覆 2 至 10 樓",
+          "reviewedAuthors": [
+            "芋泥啵啵吻",
+            "亞痞風格"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "樓主使用 F-YV24QNH 約兩週，肯定側拉水箱與輪子。留言有人質疑文章的廣告性質，另有網友用的是 20QBH。",
+          "specificReason": "開箱者未回報故障。對發文動機的質疑沒有提及實際使用問題，第 8 樓的運轉聲心得也屬另一型號。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=731&p=2&t=7309694",
+          "title": "「開箱」Panasonic F-YV24QNH 變頻除濕機 (第2頁) - Mobile01",
+          "locator": "主題 7309694 第 2 頁，第 11 至 13 樓，文章 93681047、93681253、93681675",
+          "reviewedAuthors": [
+            "Bobleaci",
+            "鶴逐巫山",
+            "關鍵我有胸器"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "同一篇 F-YV24QNH 開箱的後續留言詢問機身顏色和連線功能，另有人提到去年買的 YV24NN。",
+          "specificReason": "詢問顏色與 Wi-Fi 功能不構成故障，泛談品牌耐用度及另一台 YV24NN 的經驗不能算成這款的負評。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/262574834",
+          "title": "#發問 除濕機選擇 - 居家生活板 | Dcard",
+          "locator": "居家生活板 262574834 主文與 B1 至 B4",
+          "reviewedAuthors": [
+            "慈濟科技大學 護理系",
+            "佛光大學"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "發文者比較 F-Y22PN 與 F-YV20QBH，只有 B4 把 F-YV24QNH 列為另一個選擇。",
+          "specificReason": "發文者列的兩款都不是查核機型，唯一提到本機的留言是在建議選購，未提本人遇到故障。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/house/p/262574834/b/4",
+          "title": "#發問 除濕機選擇 - B4 留言 | Dcard",
+          "locator": "居家生活板 262574834 的 B4 固定連結，2026 年 12 月 14 日",
+          "reviewedAuthors": [
+            "佛光大學"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "B4 基於 nanoe 功能、變頻效率與聲量推薦 F-YV24QNH。",
+          "specificReason": "這是同一討論串 B4 的直接連結，內容僅為購買建議，無相符的負評且不能重複計人。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded"
+        }
+      ],
+      "reviewerNote": "F-YV24QNH 的開箱肯定水箱與移動便利性，Dcard 僅列購買建議。另款 20QBH 與 YV24NN 分開處理，未見同一問題跨兩站且有六位獨立使用者回報。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "refrigerator-hitachi-hrbn5366dfl1",
+      "category": "refrigerator",
+      "brand": "HITACHI",
+      "model": "HRBN5366DFL1",
+      "name": "330L 變頻雙門下冷凍冰箱（左開琉璃白 GPWTW）",
+      "reviewBatch": "refrigerator",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-02",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "PChome"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"HRBN5366DFL1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HRBN5366DFL1%22"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"HRBN5366DFL1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HRBN5366DFL1%22"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"HRBN5366DFL1\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22HRBN5366DFL1%22"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"HRBN5366DFL1\" 日立 (噪音 OR 故障 OR 不冷)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22HRBN5366DFL1%22%20%E6%97%A5%E7%AB%8B%20(%E5%99%AA%E9%9F%B3%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E4%B8%8D%E5%86%B7)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"HRBN5366DFL1\" (維修 OR 災情 OR 噪音)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22HRBN5366DFL1%22%20(%E7%B6%AD%E4%BF%AE%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%99%AA%E9%9F%B3)"
+        }
+      ],
+      "candidateDisposition": "HRBN5366DFL1 在 Mobile01、PTT 與 Dcard 未見同型號回報。另讀 PChome 左開琉璃白唯一一則評價，內容為正向使用心得。漸層琉璃黑為不同版本，未混計。",
+      "representativeSources": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DPAC95-A900KJO0K",
+          "title": "HITACHI 日立 330公升變頻兩門冰箱HRBN5366DFL1(左開)琉璃白GPWTW(HRBN5366DFL1GPWTW) - PChome 24h購物"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DPAC95-A900KJO10",
+          "title": "HITACHI 日立 330公升變頻兩門冰箱HRBN5366DFL1(左開)漸層琉璃黑XGRTW(HRBN5366DFL1XGRTW) - PChome 24h購物"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DPAC95-A900KJO0K",
+          "title": "HITACHI 日立 330公升變頻兩門冰箱HRBN5366DFL1(左開)琉璃白GPWTW(HRBN5366DFL1GPWTW) - PChome 24h購物",
+          "outcome": "excluded",
+          "exactModel": true,
+          "reviewedAt": "2027-01-02",
+          "sourceExcerpt": "品號 DPAC95-A900KJO0K 商品評價，張** 於 2026/11/22 評價保鮮與安靜程度，另肯定外觀。頁面一則評價。",
+          "independentAuthors": 1,
+          "specificReason": "唯一一位評價者肯定保鮮、安靜及外觀，未報告故障或其他負面經驗。這則星等不計為集中問題回報。"
+        },
+        {
+          "platform": "PChome",
+          "url": "https://24h.pchome.com.tw/prod/DPAC95-A900KJO10",
+          "title": "HITACHI 日立 330公升變頻兩門冰箱HRBN5366DFL1(左開)漸層琉璃黑XGRTW(HRBN5366DFL1XGRTW) - PChome 24h購物",
+          "outcome": "excluded",
+          "exactModel": false,
+          "reviewedAt": "2027-01-02",
+          "sourceExcerpt": "品號 DPAC95-A900KJO10 主商品為 HRBN5366DFL1 漸層琉璃黑 XGRTW，頁面未找到商品評價段落。",
+          "independentAuthors": 0,
+          "specificReason": "同門向的漸層琉璃黑 XGRTW 與本次琉璃白 GPWTW 不同，未將黑色款資訊或評價轉計至白色款。"
+        }
+      ],
+      "reviewerNote": "HRBN5366DFL1 要區分 330 公升左開琉璃白 GPWTW、左開黑和右開 HRBN5366DF1，也排除 313 公升前款。三站搜尋與賣場原文均未找到同項問題達六人跨兩個網站的回報。單一賣場樣本很少，無法評估長期可靠度。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "chair-irocks-t27-neo",
+      "category": "chair",
+      "brand": "iRocks",
+      "model": "T27 NEO",
+      "name": "T27 NEO 雲岩網人體工學辦公椅（黑色無腳托款）",
+      "reviewBatch": "chair",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-02",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"T27 NEO\" iRocks",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22T27%20NEO%22%20iRocks"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"T27 NEO\" iRocks",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22T27%20NEO%22%20iRocks"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"T27 NEO\" iRocks",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22T27%20NEO%22%20iRocks"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"T27 NEO\" iRocks",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22T27%20NEO%22%20iRocks"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"T27 NEO\" (瑕疵 OR 問題 OR 故障 OR 異音 OR defect)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22T27%20NEO%22%20(%E7%91%95%E7%96%B5%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E9%9F%B3%20OR%20defect)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"T27 NEO\" (瑕疵 OR 問題 OR 故障 OR 異音 OR defect)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22T27%20NEO%22%20(%E7%91%95%E7%96%B5%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E9%9F%B3%20OR%20defect)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"T27 NEO\" (瑕疵 OR 問題 OR 故障 OR 異音 OR defect)",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22T27%20NEO%22%20(%E7%91%95%E7%96%B5%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E9%9F%B3%20OR%20defect)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"T27 NEO\" (瑕疵 OR 問題 OR 故障 OR 異音 OR defect)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22T27%20NEO%22%20(%E7%91%95%E7%96%B5%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%95%B0%E9%9F%B3%20OR%20defect)"
+        }
+      ],
+      "candidateDisposition": "T27 NEO 搜得 Mobile01 和 Dcard 兩篇相同作者的展場展示。已核對兩篇原文，均無使用故障。排除 T07 Plus、舊 T27 與 T27S NEO。",
+      "representativeSources": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=514&t=7269037",
+          "title": "【COMPUTEX 2026】i-Rocks 不只白上吹雪聯名香爆全場！同步亮相 K112R 三模鍵盤與旗艦商務鼠"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/3c/p/261637067",
+          "title": "【COMPUTEX 2026】i-Rocks 不只白上吹雪聯名香爆全場！同步亮相 K112R 三模鍵盤與旗艦商務鼠"
+        }
+      ],
+      "candidateReviews": [
+        {
+          "platform": "Mobile01",
+          "url": "https://www.mobile01.com/topicdetail.php?f=514&t=7269037",
+          "title": "【COMPUTEX 2026】i-Rocks 不只白上吹雪聯名香爆全場！同步亮相 K112R 三模鍵盤與旗艦商務鼠",
+          "locator": "DuFu 樓主文 93238243，人體工學椅展區介紹及 T27 NEO 灑水測試段落",
+          "reviewedAuthors": [
+            "DuFu"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "DuFu 試看 T27 NEO 坐墊的水珠滑落，另記錄椅座側邊的滑座調節方式。",
+          "specificReason": "展場測試介紹防潑水及滑座操作，文內自述平日使用的是 T07 PLUS，未報告購入 T27 NEO 後發生任何故障。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded",
+          "crossPostKey": "dufu-computex-2026-irocks"
+        },
+        {
+          "platform": "Dcard",
+          "url": "https://www.dcard.tw/f/3c/p/261637067",
+          "title": "【COMPUTEX 2026】i-Rocks 不只白上吹雪聯名香爆全場！同步亮相 K112R 三模鍵盤與旗艦商務鼠",
+          "locator": "3C 板文章 261637067，人體工學椅圖片說明、總結和作者落款",
+          "reviewedAuthors": [
+            "杜甫 DUFU"
+          ],
+          "exactModel": true,
+          "independentAuthors": 0,
+          "sourceExcerpt": "杜甫在 COMPUTEX 介紹 T27 NEO 介面整合與坐墊防潑水展示，文末亦以杜甫署名。",
+          "specificReason": "與 Mobile01 上 DuFu 的展場文為同一作者與展示過程，沒有獨立故障經驗，跨站只視為一篇體驗。",
+          "reviewedAt": "2027-01-02",
+          "outcome": "excluded",
+          "crossPostKey": "dufu-computex-2026-irocks"
+        }
+      ],
+      "reviewerNote": "T27 NEO 以台灣黑色無腳托為本輪規格。DuFu 的同場文章另發於小老婆汽機車資訊網、滄者極限及 XFastest，均為同樣的展場測試，未見可計入的第一人稱故障回報。四站正式檢索無法確認同一問題有六位獨立使用者跨兩站回報。",
+      "attestation": "manual_original_pages_reviewed"
+    },
+    {
+      "id": "chair-irocks-t27s-neo",
+      "category": "chair",
+      "brand": "iRocks",
+      "model": "T27S NEO",
+      "name": "T27S NEO 黑色雲岩網人體工學辦公椅（含腿托）",
+      "reviewBatch": "chair",
+      "decision": "no_common_issue",
+      "reviewedAt": "2027-01-02",
+      "checkedPlatforms": [
+        "Mobile01",
+        "PTT",
+        "Dcard",
+        "Reddit"
+      ],
+      "queries": [
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"T27S NEO\" iRocks (問題 OR 故障 OR 災情 OR 開箱)",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22T27S%20NEO%22%20iRocks%20(%E5%95%8F%E9%A1%8C%20OR%20%E6%95%85%E9%9A%9C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E9%96%8B%E7%AE%B1)"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"T27S NEO\" iRocks (故障 OR 問題 OR 災情 OR 心得)",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22T27S%20NEO%22%20iRocks%20(%E6%95%85%E9%9A%9C%20OR%20%E5%95%8F%E9%A1%8C%20OR%20%E7%81%BD%E6%83%85%20OR%20%E5%BF%83%E5%BE%97)"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"T27S NEO\" iRocks",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22T27S%20NEO%22%20iRocks"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"T27S NEO\" iRocks chair",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22T27S%20NEO%22%20iRocks%20chair"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"T27S NEO\" after:2026-11-26",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22T27S%20NEO%22%20after%3A2026-11-26"
+        },
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"T27S NEO\" after:2026-11-26",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22T27S%20NEO%22%20after%3A2026-11-26"
+        }
+      ],
+      "candidateDisposition": "T27S NEO 的跨站搜尋沒有完整型號候選。逐頁讀取可能誤中的討論後，排除 2024 年 T27S、T27 網座及另款 T07 NEO，未把不同型號的試坐或供應問題算進來。",
+      "representativeSources": [],
+      "candidateReviews": [],
+      "reviewerNote": "T27S NEO 是含金屬腿托的泡棉坐墊版。Mobile01、PTT、Dcard 的舊款試坐討論未對應這個版本，Reddit 查無同款。產品剛上市，公開回報有限，未達同一問題跨兩個原始網站六位獨立使用者的門檻。",
+      "attestation": "manual_cross_site_search_reviewed_no_candidate"
     }
   ]
 }

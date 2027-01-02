@@ -1743,11 +1743,11 @@
     "name": "超高速全營養調理機",
     "price": {
       "currency": "TWD",
-      "amount": 11740,
-      "converted": 11740,
-      "confidence": "2026-12-09 核對原商品主區公開價與供貨條件",
+      "amount": 12900,
+      "converted": 12900,
+      "confidence": "2027-01-02 核對 PChome 品號、供貨和公開報價",
       "basis": "retailer_current",
-      "note": "2026-12-09 PChome 同MMBH6P6BTW公開價NT$11,740，未另扣個人券、點數與信用卡回饋。"
+      "note": "PChome MMBH6P6BTW 品號公開價 NT$12,900。未另扣個人券、點數或刷卡回饋。"
     },
     "image": "https://cs-a.ecimg.tw/items/DMAYDLA900IH6GZ/000001_1782875037.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DMAYDL-A900IH6GZ",
@@ -1759,7 +1759,10 @@
       "歐系品牌"
     ],
     "description": "把芹菜、葉菜和水果一起打成綠拿鐵，這台高速調理機用 1400W 馬達帶動六枚不鏽鋼刀片，適合常處理帶纖維食材的家庭。",
-    "descriptionSources": ["https://www.bosch-home.com.tw/zh/mkt-product/MMBH6P6BTW", "https://24h.pchome.com.tw/prod/DMAYDL-A900IH6GZ"],
+    "descriptionSources": [
+      "https://www.bosch-home.com.tw/zh/mkt-product/MMBH6P6BTW",
+      "https://24h.pchome.com.tw/prod/DMAYDL-A900IH6GZ"
+    ],
     "pros": [
       "品牌與做工穩",
       "適合果昔與濃湯"

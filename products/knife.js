@@ -1701,16 +1701,15 @@
     "name": "日本製水果刀附刀套",
     "price": {
       "currency": "TWD",
-      "amount": 599,
-      "converted": 599,
-      "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-      "note": "2026-12-15 momo 商品頁回應 403，未能確認售價與供貨。 保留先前參考價 TWD 599，購前請先確認供貨與實際金額。",
+      "amount": 626,
+      "converted": 626,
       "basis": "retailer_current",
-      "retained": true
+      "confidence": "2027-01-02 核對同款主商品售價及購買條件",
+      "note": "全聯商品 00299838，單件 95 折 NT$626，適用至 2027 年 1 月 31 日。廠商宅配免運，預計 1 個工作天出貨，未計入登記回饋。"
     },
-    "image": "https://cs-a.ecimg.tw/items/DEAG16A900IJI66/000001_1744270563.jpg",
-    "buyUrl": "https://www.momoshop.com.tw/TP/TP0000709/goodsDetail/TP00007090001024",
-    "buyLabel": "momo購物（價格與供貨待確認）",
+    "image": "https://b2eimg.pxec.com.tw/00299838/ebc59ccfa73749929eddebebb381a9e6.jpg",
+    "buyUrl": "https://pxbox.es.pxmart.com.tw/product/327398",
+    "buyLabel": "全聯全電商",
     "specs": [
       "12cm",
       "水果刀",
@@ -1718,7 +1717,9 @@
       "日本製"
     ],
     "description": "野餐想現切水果，這把日本製關孫六水果刀的刀刃長 12 公分。用完洗淨擦乾後可套上隨附的刀殼，再放回野餐袋。",
-    "descriptionSources": ["https://pxbox.es.pxmart.com.tw/product/327398"],
+    "descriptionSources": [
+      "https://pxbox.es.pxmart.com.tw/product/327398"
+    ],
     "pros": [
       "好收納",
       "日常水果與小物備料方便"
@@ -1731,7 +1732,7 @@
     "recommendation": "補充推薦：日本製水果刀附刀套 的優勢在好收納，但仍建議把用途較窄納入取捨。",
     "score": 84,
     "voltage": "無需用電",
-    "warranty": "依台灣通路/品牌保固",
+    "warranty": "全聯商品頁未列保固期限。到貨如有破損，通路要求在 24 小時內反映。",
     "tags": [
       "水果刀",
       "日本製",

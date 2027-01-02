@@ -1,12 +1,12 @@
 const EXPECTED_CATEGORY_COUNT = 37;
-const EXPECTED_PRODUCT_COUNT = 1388;
+const EXPECTED_PRODUCT_COUNT = 1398;
 const MIN_PRODUCTS_PER_CATEGORY = 20;
 const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
-  ["tv", 49],
+  ["tv", 50],
   ["soundbar", 39],
   ["fan", 23],
   ["circulator", 25],
-  ["dehumidifier", 56],
+  ["dehumidifier", 57],
   ["purifier", 46],
   ["aircon", 30],
   ["robot", 59],
@@ -17,33 +17,33 @@ const EXPECTED_CATEGORY_PRODUCT_COUNTS = new Map([
   ["garmentcare", 20],
   ["bedsheet", 30],
   ["comforter", 32],
-  ["pillow", 33],
-  ["refrigerator", 58],
+  ["pillow", 35],
+  ["refrigerator", 59],
   ["cookware", 29],
   ["knife", 23],
   ["blender", 26],
   ["coffee", 26],
   ["oven", 29],
-  ["waterdispenser", 48],
+  ["waterdispenser", 49],
   ["dishwasher", 41],
   ["waterheater", 49],
   ["bidet", 24],
-  ["smartlock", 57],
+  ["smartlock", 58],
   ["wifi", 67],
   ["network-switch", 20],
   ["standingdesk", 28],
-  ["chair", 32],
-  ["monitor", 82],
+  ["chair", 34],
+  ["monitor", 83],
   ["monitor-light", 20],
   ["monitorarm", 27],
   ["mouse", 47],
-  ["keyboard", 39],
-  ["mousepad", 34],
+  ["keyboard", 38],
+  ["mousepad", 35],
 ]);
 const DATE_PATTERN = /^(找不到|\d{4}(?:[-/.]\d{1,2}(?:[-/.]\d{1,2})?)?)$/;
 const WASHER_DRYER_CAPACITY_PATTERN = /^洗\/乾容量：\d+(?:\.\d+)?kg \/ \d+(?:\.\d+)?kg$/;
 const DIMENSION_CATEGORY_COUNTS = new Map([
-  ["tv", 49],
+  ["tv", 50],
   ["soundbar", 39],
   ["washer", 29],
   ["dryer", 29],
@@ -51,8 +51,8 @@ const DIMENSION_CATEGORY_COUNTS = new Map([
   ["garmentcare", 20],
   ["bedsheet", 30],
   ["comforter", 32],
-  ["pillow", 33],
-  ["refrigerator", 58],
+  ["pillow", 35],
+  ["refrigerator", 59],
   ["coffee", 26],
   ["oven", 29],
   ["dishwasher", 41],
@@ -62,8 +62,8 @@ const DIMENSION_CATEGORY_COUNTS = new Map([
   ["network-switch", 20],
   ["monitor-light", 20],
   ["mouse", 47],
-  ["keyboard", 39],
-  ["mousepad", 34],
+  ["keyboard", 38],
+  ["mousepad", 35],
 ]);
 const DIMENSION_CATEGORIES = new Set(DIMENSION_CATEGORY_COUNTS.keys());
 const EXPECTED_DIMENSION_PRODUCT_COUNT = [...DIMENSION_CATEGORY_COUNTS.values()]
@@ -76,7 +76,7 @@ const FORBIDDEN_MEASUREMENT_LABEL_PATTERN = "(?!.*(?:包裝|外箱|紙箱|毛重
 const DIMENSION_PATTERN = new RegExp(`^尺寸：${FORBIDDEN_MEASUREMENT_LABEL_PATTERN}(未標示|查不到|${DIMENSION_SEGMENT_PATTERN}(?:；${DIMENSION_SEGMENT_PATTERN})*)$`, "i");
 const DIMENSION_CONFIDENCE_VALUES = new Set(["high", "medium", "low", "not_found"]);
 const WEIGHT_CATEGORY_COUNTS = new Map([
-  ["tv", 49],
+  ["tv", 50],
   ["soundbar", 39],
   ["coffee", 26],
   ["oven", 29],
@@ -84,11 +84,11 @@ const WEIGHT_CATEGORY_COUNTS = new Map([
   ["waterheater", 49],
   ["monitor-light", 20],
   ["mouse", 47],
-  ["keyboard", 39],
-  ["mousepad", 34],
+  ["keyboard", 38],
+  ["mousepad", 35],
   ["bedsheet", 30],
   ["comforter", 32],
-  ["pillow", 33],
+  ["pillow", 35],
 ]);
 const WEIGHT_CATEGORIES = new Set(WEIGHT_CATEGORY_COUNTS.keys());
 const EXPECTED_WEIGHT_PRODUCT_COUNT = [...WEIGHT_CATEGORY_COUNTS.values()]
@@ -103,8 +103,8 @@ const PERIPHERAL_TYPES = {
 };
 const PERIPHERAL_BUDGET_COUNTS = {
   mouse: new Map([["value", 6], ["mid", 17], ["premium", 24]]),
-  keyboard: new Map([["value", 6], ["mid", 14], ["premium", 19]]),
-  mousepad: new Map([["value", 6], ["mid", 12], ["premium", 16]]),
+  keyboard: new Map([["value", 6], ["mid", 14], ["premium", 18]]),
+  mousepad: new Map([["value", 6], ["mid", 12], ["premium", 17]]),
 };
 const PERIPHERAL_SPEC_PREFIXES = {
   mouse: ["類型：", "握型／慣用手：", "連線：", "感測器／解析度：", "回報率：", "按鍵／滾輪：", "供電／續航：", "系統／軟體：", "尺寸：", "重量：", "隨附配件："],
@@ -129,7 +129,7 @@ const BEDDING_TYPES = {
 const BEDDING_BUDGET_COUNTS = {
   bedsheet: new Map([["value", 6], ["mid", 12], ["premium", 12]]),
   comforter: new Map([["value", 6], ["mid", 12], ["premium", 14]]),
-  pillow: new Map([["value", 6], ["mid", 12], ["premium", 15]]),
+  pillow: new Map([["value", 6], ["mid", 14], ["premium", 15]]),
 };
 const BEDDING_SPEC_PREFIXES = {
   bedsheet: ["類型：", "組合內容：", "材質：", "織法／支數：", "適用床墊：", "尺寸：", "可包覆高度：", "認證／產地：", "清潔保養：", "重量："],

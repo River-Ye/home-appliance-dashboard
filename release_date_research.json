@@ -1,21 +1,21 @@
 {
   "summary": {
-    "checkedAt": "2027-01-01T01:26:32.696Z",
-    "total": 1388,
-    "researchedThisRun": 5,
-    "found": 404,
-    "missing": 984,
+    "checkedAt": "2027-01-02T07:49:16.590+08:00",
+    "total": 1398,
+    "researchedThisRun": 11,
+    "found": 409,
+    "missing": 989,
     "byConfidence": {
-      "official": 196,
-      "not_found": 981,
+      "official": 199,
+      "not_found": 986,
       "retailer_explicit": 28,
-      "credible_article": 58,
+      "credible_article": 59,
       "high": 92,
-      "medium": 30,
+      "medium": 31,
       "unknown": 3
     },
     "sourcePolicy": "只採明示該型號上市或發表時間的來源，日期精度依據原文。既有逐筆日期與來源維持不變。",
-    "scopeNote": "本批查核 EFR82224、NR-E509XT-W1、OKD08-M22、PV2750U、UDP-G25 的上市日期。既有商品保留原始證據日期。"
+    "scopeNote": "本批查核 TV-65Z95BGT、HIT-FP30-T、806.397.17、106.435.67、WF70、RD280UG、H-SR-SE Orange、F-YV24QNH、HRBN5366DFL1、T27 NEO、T27S NEO 的上市日期。既有商品保留原始證據日期。"
   },
   "results": [
     {
@@ -30042,46 +30042,6 @@
       ]
     },
     {
-      "id": "keyboard-wooting-80he-l60-v2",
-      "category": "keyboard",
-      "brand": "Wooting",
-      "model": "80HE",
-      "name": "80HE ANSI US 黑色 PCR ABS／Lekker L60 v2／預裝黑色 PBT 完整鍵盤",
-      "previousReleaseDate": "找不到",
-      "releaseDate": "找不到",
-      "sourceUrl": "",
-      "sourceTitle": "",
-      "evidenceSnippet": "",
-      "confidence": "not_found",
-      "sourceKind": "not_found",
-      "reason": "官方2024回顧區分2023年底發表、Founders預購與量產，稱9月團隊聚會後首批準備運送，但未明示此Black PCR ABS／ANSI US／L60 v2預裝版的實際發售日期。韌體更新、首批ready-to-ship及評論到貨日期不充作正式上市日。",
-      "query": "site:wooting.io \"80HE\" \"September\" \"2024\" launch",
-      "auditQueries": [
-        "site:wooting.io \"80HE\" \"released\" \"2024\"",
-        "site:wooting.io \"80HE\" \"September\" \"2024\" launch",
-        "\"Wooting 80HE\" \"release date\" site:wooting.io"
-      ],
-      "checkedAt": "2026-09-01",
-      "auditDisposition": "not_found_after_review",
-      "checkedSources": [
-        {
-          "url": "https://wooting.io/ja/post/2024-recap",
-          "title": "Wooting官方2024 Recap",
-          "outcome": "官方2024回顧區分2023年底發表、Founders預購與量產，稱9月團隊聚會後首批準備運送，但未明示此Black PCR ABS／ANSI US／L60 v2預裝版的實際發售日期。韌體更新、首批ready-to-ship及評論到貨日期不充作正式上市日。"
-        },
-        {
-          "url": "https://wooting.io/wooting-80he",
-          "title": "80HE官方產品页",
-          "outcome": "現售產品可確認L60 v2成品配置，沒有該配置明確上市日。"
-        },
-        {
-          "url": "https://wooting.io/quickstart/keyboard/wooting-80he/prebuilt",
-          "title": "80HE Prebuilt官方快速指南",
-          "outcome": "2026/07/28為指南更新時間，不是鍵盤發售日期。"
-        }
-      ]
-    },
-    {
       "id": "keyboard-keychron-k3-max",
       "category": "keyboard",
       "brand": "Keychron",
@@ -43326,6 +43286,330 @@
         "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=10536210",
         "https://www.ye888.com.tw/product/udpg25",
         "https://www.myfone.com.tw/mbuy/main.php?action=product_notice&key=detail&pid=3606177"
+      ]
+    },
+    {
+      "id": "tv-panasonic-tv-65z95bgt",
+      "category": "tv",
+      "brand": "Panasonic",
+      "model": "TV-65Z95BGT",
+      "name": "65 吋 Z95B 4K 串聯式 OLED 智慧顯示器（無視訊盒）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2025-09",
+      "sourceUrl": "https://www.audionet.com.tw/thread-18407-1-1.html",
+      "sourceTitle": "Z95B採用全新OLED面板、W95B具有更精細的分區控光！Panasonic全新智慧顯示器上市-普洛影音網 - 普洛影音網",
+      "evidenceSnippet": "普洛影音網的台灣上市報導說明在 2025 年 9 月的秋季家電發表會推出 Z95B。Mobile01 同次新品實測列出 77、65 和 55 吋，並明載實測機是 TV-65Z95BGT。",
+      "confidence": "credible_article",
+      "sourceKind": "media_launch_report",
+      "checkedAt": "2027-01-02",
+      "reason": "依台灣當地發表推出的明示月份，並以同次在台發表會的 65 吋實測核對型號。未將新聞刊登日或日本同系列發售日當台版開賣日。",
+      "auditQueries": [
+        "\"TV-65Z95BGT\" 上市 松下 台灣 在台 開賣 售價",
+        "\"Z95B\" \"台灣\" Panasonic 電視 Z95B 2025 夏季 發表 上市 OLED 新品 台灣 65 吋",
+        "\"Z95B\" \"上市\" 松下 台灣 Panasonic 秋季 愛你的美好生活 OLED 即日起 電視 發表會 9月 台灣松下 2025",
+        "site:panasonic.com/tw/ 2025 「Z95B」 愛你的美好生活 9月 記者會 新品 發表會 台灣 松下 65吋",
+        "site:panasonic.com.tw \"Z95B\" \"上市\" 2025年9月 台灣松下 電視 65 吋 新聞稿"
+      ],
+      "checkedSources": [
+        {
+          "title": "Z95B採用全新OLED面板、W95B具有更精細的分區控光！Panasonic全新智慧顯示器上市-普洛影音網 - 普洛影音網",
+          "url": "https://www.audionet.com.tw/thread-18407-1-1.html"
+        },
+        {
+          "title": "Panasonic Z95B 系列 4K HDR OLED 智慧顯示器｜全面進化再造劇院級居家娛樂中心",
+          "url": "https://www.mobile01.com/topicdetail.php?f=347&t=7175795"
+        },
+        {
+          "title": "AI智慧科技驅動美好生活　Panasonic秋季家電新品登場",
+          "url": "https://www.panasonic.com/tw/consumer/news/202509-news-5.html"
+        }
+      ]
+    },
+    {
+      "id": "smartlock-hitachi-fp30t",
+      "category": "smartlock",
+      "brand": "HITACHI",
+      "model": "HIT-FP30-T",
+      "name": "誠系列全自動推拉式指紋電子鎖（紅古銅）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026",
+      "checkedAt": "2027-01-02",
+      "query": "\"HIT-FP30-T\" \"上市\" 台灣 日立 \"2026\" 新品 發表 2 月 快譯通",
+      "sourceUrl": "https://www.watchmedia01.com/archives/579145",
+      "sourceTitle": "日立 Hitachi 電子鎖 2027 雙新品建材展搶先看！快譯通展現智慧門鎖新趨勢 - 觀傳媒",
+      "evidenceSnippet": "快譯通產品經理回顧台灣產品發展時，將誠系列 HIT-FP30-T 明列為 2026 年升級機款。富山霖也在同型號頁明示 2026 年新品上市。",
+      "confidence": "medium",
+      "sourceKind": "trusted_media",
+      "auditDisposition": "newly_researched",
+      "reason": "兩個來源一致支持台灣推出年份。先前預告的二月與通路所列下半年有差異，避免採用無法確認的月日。",
+      "checkedSources": [
+        {
+          "url": "https://www.watchmedia01.com/archives/579145",
+          "title": "日立 Hitachi 電子鎖 2027 雙新品建材展搶先看！快譯通展現智慧門鎖新趨勢 - 觀傳媒",
+          "outcome": "產品經理將誠系列 HIT-FP30-T 升級時間列在 2026 年。"
+        },
+        {
+          "url": "https://www.grandfuture-smartlife.com/hitachi-hit-fp30-t/",
+          "title": "日立電子鎖推薦｜日立誠 HIT-FP30-T 全自動指紋電子鎖｜富山霖",
+          "outcome": "同型號頁明示 2026 下半年新上市。"
+        },
+        {
+          "url": "https://www.newspie.com.tw/hitachi-hit-fv10-t-hit-fp30-t-20251212/",
+          "title": "日立電子鎖 2026 旗艦「逸」系列 2 月登場！首搭 2K 電子貓眼並支援 Matter 智慧家庭，入門「誠」系列同步升級 - News Pie",
+          "outcome": "2026 年 2 月是預告時間，沒有採作實際開賣月。"
+        },
+        {
+          "url": "https://www.instant.com.tw/products/a2ebed92-9cf2-4b12-9c85-f26f3623acc6",
+          "title": "HITACHI 日立誠系列全自動推拉式指紋電子鎖 HIT-FP30-T",
+          "outcome": "總代理產品頁有確切型號與定價，沒有明示實際上市月日。"
+        }
+      ]
+    },
+    {
+      "id": "pillow-ikea-storspirea-80639717",
+      "category": "pillow",
+      "brand": "IKEA",
+      "model": "806.397.17",
+      "name": "IKEA STORSPIREA 側睡仰睡涼感乳膠枕 40×60 cm 806.397.17",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/storspirea-art-80639717",
+      "sourceTitle": "STORSPIREA - 人體工學枕 側睡/仰睡，40x60 公分 | IKEA 線上購物",
+      "evidenceSnippet": "IKEA 台灣在 806.397.17 標示新品，未見明確發售日期。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "checkedAt": "2027-01-02",
+      "reason": "台灣中英文商品頁與該貨號上市查詢未提供發售年月。新品標記不能推定上市日。",
+      "query": "IKEA STORSPIREA 806.397.17 台灣 乳膠枕 新上市 發售 launch release",
+      "checkedSources": [
+        "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/storspirea-art-80639717",
+        "https://www.ikea.com.tw/en/products/duvets-pillows-and-protectors/pillows/storspirea-art-80639717",
+        "https://www.google.com/search?q=IKEA%20STORSPIREA%20806.397.17%20%E5%8F%B0%E7%81%A3%20%E4%B9%B3%E8%86%A0%E6%9E%95%20%E6%96%B0%E4%B8%8A%E5%B8%82%20%E7%99%BC%E5%94%AE%20launch%20release"
+      ]
+    },
+    {
+      "id": "pillow-ikea-dvarglonn-10643567",
+      "category": "pillow",
+      "brand": "IKEA",
+      "model": "106.435.67",
+      "name": "IKEA DVÄRGLÖNN 側睡仰睡記憶泡棉枕 39×69 cm 106.435.67",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/dvarglonn-art-10643567",
+      "sourceTitle": "DVÄRGLÖNN - 人體工學枕 側睡/仰睡，39x69 公分 | IKEA 線上購物",
+      "evidenceSnippet": "台灣官網將 DVÄRGLÖNN 106.435.67 標為新品，未列首次發售時間。",
+      "confidence": "not_found",
+      "sourceKind": "not_found",
+      "checkedAt": "2027-01-02",
+      "reason": "台灣商品原頁未提供上市日期，不以新品標記或美國版 906.504.84、日本版 306.435.71 的資訊推算。",
+      "query": "IKEA DVÄRGLÖNN 106.435.67 台灣 上市 發售 日期",
+      "checkedSources": [
+        "https://www.ikea.com.tw/zh/products/duvets-pillows-and-protectors/pillows/dvarglonn-art-10643567",
+        "https://www.ikea.com.tw/en/products/duvets-pillows-and-protectors/pillows/dvarglonn-art-10643567",
+        "https://www.google.com/search?q=IKEA%20DV%C3%84RGL%C3%96NN%20106.435.67%20%E5%8F%B0%E7%81%A3%20%E4%B8%8A%E5%B8%82%20%E7%99%BC%E5%94%AE%20%E6%97%A5%E6%9C%9F"
+      ]
+    },
+    {
+      "id": "waterdispenser-joyoung-wf70",
+      "category": "waterdispenser",
+      "brand": "JOYOUNG",
+      "model": "WF70",
+      "name": "瞬熱 RO 廚下抗菌淨水器",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.xchome.com.tw/product-joyoung-wf70.html",
+      "sourceTitle": "九陽 WF70 瞬熱 RO 廚下淨飲機實裝心得與規格｜信誠廚具",
+      "evidenceSnippet": "同款原頁交代台灣募資與安裝經驗，未提供明確的正式發售日。",
+      "confidence": "not_found",
+      "checkedAt": "2027-01-02",
+      "reason": "九陽的嘖嘖頁面為預購式專案，募資與預計出貨時間不採作上市日。momo 品名頁標示新品但無可核實的上市時間。",
+      "query": "\"WF70\" \"九陽\" 台灣 上市 首賣 日期 正式開賣",
+      "checkedSources": [
+        "https://www.xchome.com.tw/product-joyoung-wf70.html",
+        "https://www.zeczec.com/projects/joyoung_wf70",
+        "https://www.zeczec.com/projects/joyoung_wf70/faqs",
+        "https://www.momoshop.com.tw/product/15226163",
+        "https://www.kaimu.tw/product/joyoung-ro-wf70"
+      ]
+    },
+    {
+      "id": "monitor-benq-rd280ug",
+      "category": "monitor",
+      "brand": "BenQ",
+      "model": "RD280UG",
+      "name": "BenQ RD280UG 28.2 吋 4K+ 120Hz 程式設計護眼螢幕",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026",
+      "sourceUrl": "https://www.benq.eu/de-at/news/products/benq-rd280ug-neuer-4k-programming-monitor-mit-120hz-nano-matte-panel-und-high-pixel-contrast1.html",
+      "sourceTitle": "BenQ RD280UG: Neuer 4K+ Programming Monitor mit 120Hz,  Nano Matte Panel und High Pixel Contrast | BenQ Österreich",
+      "evidenceSnippet": "原廠 2026 年 4 月的奧地利公告明列 BenQ RD280UG 於當地 4 月底發售。美國 1 月公開預購，中國市場 1 月已有上市報導。各市場日期不同，僅列海外發售年份。",
+      "confidence": "official",
+      "sourceKind": "official_availability_announcement",
+      "checkedAt": "2027-01-02",
+      "reason": "台灣原廠同型號規格及登錄活動未明示台灣開賣日。只列可核實的海外發售年份，未以預購日、刊文日、促銷登錄期或評價日期填入月日。",
+      "auditQueries": [
+        "\"RD280UG\" \"上市\" BenQ 在台 2026 1 月 台灣 正式",
+        "site:benq.com/zh-tw/news \"RD280UG\" 上市 啟售 預購",
+        "site:benq.com/ja-jp/news \"RD280UG\" \"発売\" 2026年"
+      ],
+      "checkedSources": [
+        {
+          "title": "BenQ RD280UG: Neuer 4K+ Programming Monitor mit 120Hz,  Nano Matte Panel und High Pixel Contrast | BenQ Österreich",
+          "url": "https://www.benq.eu/de-at/news/products/benq-rd280ug-neuer-4k-programming-monitor-mit-120hz-nano-matte-panel-und-high-pixel-contrast1.html"
+        },
+        {
+          "title": "BenQ Launches the RD280UG Flagship Programming Monitor | BenQ US",
+          "url": "https://www.benq.com/en-us/news/monitor/best-coding-monitor-for-programmers.html"
+        },
+        {
+          "title": "RD280UG｜28 吋 4K 120Hz 程式設計護眼螢幕 (含背光燈)｜BenQ 台灣",
+          "url": "https://www.benq.com/zh-tw/monitor/programming/rd280ug.html"
+        },
+        {
+          "title": "明基 3:2 编程显示器 RD280UG 上市：3840×2560 120Hz，5699 元 - IT之家",
+          "url": "https://www.ithome.com/0/915/112.htm"
+        },
+        {
+          "title": "MAKE IT READY！一馬當先，效率加倍！BenQ 螢幕指定型號登錄送好禮｜BenQ 台灣",
+          "url": "https://www.benq.com/zh-tw/news/monitor/monitor-20260101-ma-rd-sp.html"
+        }
+      ]
+    },
+    {
+      "id": "mousepad-zowie-h-sr-se-orange",
+      "category": "mousepad",
+      "brand": "ZOWIE",
+      "model": "H-SR-SE Orange",
+      "name": "H-SR-SE Orange 電競滑鼠墊（橘色 XL，500 × 500 mm）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://zowie.benq.com/zh-tw/mouse-pad/h-sr-se-orange-ii.html",
+      "sourceTitle": "H-SR-SE Orange 電競滑鼠墊 - ZOWIE | ZOWIE 台灣",
+      "evidenceSnippet": "ZOWIE 台灣標示 H-SR-SE Orange (XL) 為新品，產品頁未載明台灣發售日。",
+      "confidence": "not_found",
+      "checkedAt": "2027-01-02",
+      "reason": "原廠商品頁與台灣通路均未明示台灣上市日期，不採社群貼文日、賣場開始日或比價站首次紀錄。",
+      "query": "\"ZOWIE\" \"H-SR-SE Orange\" 發售 上市 日期 2026 台灣",
+      "checkedSources": [
+        "https://zowie.benq.com/zh-tw/mouse-pad/h-sr-se-orange-ii.html",
+        "https://zowie.benq.com/ja-jp/mouse-pad/h-sr-se-orange.html",
+        "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12127752",
+        "https://zowie.benq.eu/en-me/mouse-pad/h-sr-se-orange.html"
+      ]
+    },
+    {
+      "id": "dehumidifier-panasonic-f-yv24qnh",
+      "category": "dehumidifier",
+      "brand": "Panasonic",
+      "model": "F-YV24QNH",
+      "name": "Smart Dry 12L 變頻高效型除濕機（淺霧灰）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv24qnh.html",
+      "sourceTitle": "除濕機 [指定通路銷售]變頻高效型 F-YV24QNH - Panasonic 台灣",
+      "evidenceSnippet": "原廠列 F-YV24QNH 的規格與功能，未標示發售日期。",
+      "confidence": "not_found",
+      "checkedAt": "2027-01-02",
+      "reason": "台灣松下未明示上市日期。經濟部 MIT 標章的 2026-09-15 為首次通過日期，另有全聯上架與 Mobile01 開箱日期，均不能證實上市日。",
+      "query": "Panasonic \"F-YV24QNH\" 台灣 \"上市\" 新推出 發表會 2026 秋 除濕機",
+      "checkedSources": [
+        "https://www.panasonic.com/tw/consumer/air-conditioner/dehumidifier/f-yv24qnh.html",
+        "https://pstw.panasonic.com.tw/Shop/product/detail/6BL033VDD4CMRL3AFE35/F-YV24QNH",
+        "https://keid.nat.gov.tw/mittw/products/prod_more?id=289539",
+        "https://pxbox.es.pxmart.com.tw/product/999202",
+        "https://www.isunfar.com.tw/product/?prodseq=767081"
+      ]
+    },
+    {
+      "id": "refrigerator-hitachi-hrbn5366dfl1",
+      "category": "refrigerator",
+      "brand": "HITACHI",
+      "model": "HRBN5366DFL1",
+      "name": "330L 變頻雙門下冷凍冰箱（左開琉璃白 GPWTW）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "找不到",
+      "sourceUrl": "",
+      "sourceTitle": "",
+      "evidenceSnippet": "",
+      "confidence": "not_found",
+      "checkedAt": "2027-01-02",
+      "reason": "台灣日立功能表、型錄和 PChome 確認左開型號，未查到明示該款上市或發售日期的公告。原廠 NEW 標籤、通路標示的新款年份、促銷與型錄日期均未採用。",
+      "query": "\"HRBN5366DFL1\" 上市 發售 新品 台灣 日立",
+      "checkedSources": [
+        {
+          "url": "https://hitachi-homeappliances.com.tw/products/products_feature.php?pid=HRBN5366DF1",
+          "title": "日立家電台灣｜兩門琉璃 HRBN5366DF1 與 HRBN5366DFL1 功能表",
+          "outcome": "列左開 HRBN5366DFL1，未列上市日。"
+        },
+        {
+          "url": "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026_fridge_1203.pdf#page=16",
+          "title": "日立台灣電冰箱型錄｜兩門上冷藏下冷凍系列",
+          "outcome": "型錄日期無法視為發售日期。"
+        },
+        {
+          "url": "https://24h.pchome.com.tw/prod/DPAC95-A900KJO0K",
+          "title": "PChome 24h購物｜HITACHI 日立 HRBN5366DFL1 左開琉璃白 GPWTW 330 公升變頻兩門冰箱",
+          "outcome": "2026 新款升級和贈品申請期間非上市時間。"
+        }
+      ]
+    },
+    {
+      "id": "chair-irocks-t27-neo",
+      "category": "chair",
+      "brand": "iRocks",
+      "model": "T27 NEO",
+      "name": "T27 NEO 雲岩網人體工學辦公椅（黑色無腳托款）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-12",
+      "sourceUrl": "https://www.i-rocks.com.tw/web/about/news_in.jsp?lang=tw&np_no=NP1795775752993",
+      "sourceTitle": "iRocks T27 NEO & T27S NEO｜源自台灣設計，進化日常舒適，透過坐椅，看見台灣設計",
+      "evidenceSnippet": "iRocks 台灣新品公告末段明示「2026 年 12 月 壓軸登場」，下方分列 T27 NEO 和 T27S NEO。",
+      "confidence": "official",
+      "sourceKind": "official_launch_announcement",
+      "checkedAt": "2027-01-02",
+      "reason": "以原廠直接預告的登場月份為準，未採 11 月 27 日公告日、6 月展會展示日、價格追蹤初始日期或通路預計出貨日。",
+      "auditQueries": [
+        "iRocks \"T27 NEO\" 台灣 發售 上市 時間"
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.i-rocks.com.tw/web/about/news_in.jsp?lang=tw&np_no=NP1795775752993",
+          "title": "iRocks T27 NEO & T27S NEO｜源自台灣設計，進化日常舒適，透過坐椅，看見台灣設計"
+        },
+        {
+          "url": "https://www.coolpc.com.tw/tw/portfolio-items/irocks%E8%89%BE%E8%8A%AE%E5%85%8B-t27%EF%BC%8Ft27s%E6%9C%89%E8%85%B3%E8%B9%AC%E7%89%88-neo%E4%BA%BA%E9%AB%94%E5%B7%A5%E5%AD%B8%E9%9B%BB%E7%AB%B6%E6%A4%85/",
+          "title": "Irocks艾芮克 T27／T27S有腳蹬版 NEO人體工學電競椅 – 原價屋Coolpc"
+        }
+      ]
+    },
+    {
+      "id": "chair-irocks-t27s-neo",
+      "category": "chair",
+      "brand": "iRocks",
+      "model": "T27S NEO",
+      "name": "T27S NEO 黑色雲岩網人體工學辦公椅（含腿托）",
+      "previousReleaseDate": "找不到",
+      "releaseDate": "2026-12",
+      "sourceUrl": "https://www.i-rocks.com.tw/web/about/news_in.jsp?lang=tw&np_no=NP1795775752993",
+      "sourceTitle": "iRocks T27 NEO & T27S NEO｜源自台灣設計，進化日常舒適，透過坐椅，看見台灣設計",
+      "evidenceSnippet": "iRocks 在台灣新品公告末段寫明「2026 年 12 月 壓軸登場」，並分列 T27 NEO 和附隱藏式鋁合金腿托的 T27S NEO。",
+      "confidence": "official",
+      "sourceKind": "official_launch_announcement",
+      "checkedAt": "2027-01-02",
+      "reason": "原廠明列兩款登場月份，沒有明確的發售日。未採 11 月 27 日刊文日或通路上架日期。",
+      "auditQueries": [
+        "iRocks T27S NEO 台灣 椅子 價格 保固 規格 上市",
+        "\"T27S NEO\" 上市 發售 irocks 12 月 台灣"
+      ],
+      "checkedSources": [
+        {
+          "title": "iRocks T27 NEO & T27S NEO｜源自台灣設計，進化日常舒適，透過坐椅，看見台灣設計",
+          "url": "https://www.i-rocks.com.tw/web/about/news_in.jsp?lang=tw&np_no=NP1795775752993"
+        },
+        {
+          "title": "Irocks艾芮克 T27／T27S有腳蹬版 NEO人體工學電競椅 – 原價屋Coolpc",
+          "url": "https://www.coolpc.com.tw/tw/portfolio-items/irocks%E8%89%BE%E8%8A%AE%E5%85%8B-t27%EF%BC%8Ft27s%E6%9C%89%E8%85%B3%E8%B9%AC%E7%89%88-neo%E4%BA%BA%E9%AB%94%E5%B7%A5%E5%AD%B8%E9%9B%BB%E7%AB%B6%E6%A4%85/"
+        }
       ]
     }
   ]

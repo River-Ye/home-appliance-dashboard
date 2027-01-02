@@ -643,40 +643,40 @@
     "name": "27 型 QHD 260Hz IPS 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 4688,
-      "converted": 4688,
-      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
-      "note": "PChome Q27G42ZE 品號公開報價 NT$4,688。未另扣個人券、點數或刷卡回饋。",
+      "amount": 4453,
+      "converted": 4453,
+      "confidence": "2027-01-02 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Q27G42ZE 品號公開折扣價 NT$4,453。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQRA900JJPCW/000001_1765505711.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABQR-A900JJPCW",
     "buyLabel": "PChome",
     "specs": [
-      "27 吋",
-      "2K/QHD",
-      "260Hz",
-      "IPS",
-      "0.3ms",
-      "重量：未標示（通路頁未明確列出）"
+      "27 吋 Fast IPS，2560 × 1440（QHD）",
+      "DisplayPort 1.4 最高 260Hz（超頻），HDMI 2.0 最高 144Hz",
+      "反應時間 0.3ms MPRT、1ms GtG",
+      "Adaptive Sync，支援 HDR10",
+      "VESA 100 × 100 mm",
+      "重量：不含底座 3.45 kg，含底座 3.84 kg"
     ],
-    "description": "配備能跑高幀率的電腦，又想保留 2K 畫質，這台 27 吋 Fast IPS 可達 260Hz，搭配 Adaptive Sync 讓更新率跟著遊戲幀率變化。",
+    "description": "用桌機打射擊遊戲，這台 27 吋 QHD Fast IPS 可搭配 Adaptive Sync。透過 DisplayPort 1.4 超頻可達 260Hz，接 HDMI 2.0 則以 144Hz 為限。",
     "descriptionSources": [
-      "https://www.aoc.com/tw/gaming/monitors/q27g42ze_96"
+      "https://www.aoc.com/tw/gaming/monitors/q27g42ze_96",
+      "https://mmd-aoc2.oss-cn-hongkong.aliyuncs.com/Products/Monitors/G%20Line/G42/Q27G42ZE/Q27G42ZE_leaflet_for_TW.pdf"
     ],
     "pros": [
-      "刷新率很高",
-      "2K 價格低",
-      "適合電競比較"
+      "QHD 下用 DisplayPort 可超頻至 260Hz",
+      "支援 Adaptive Sync，提供兩組 HDMI 和一組 DisplayPort"
     ],
     "cons": [
-      "品牌售後需和 ASUS/BenQ 比較",
-      "色彩與支架需看實測"
+      "QHD 透過 HDMI 最高 144Hz",
+      "原廠底座僅列俯仰角度調整"
     ],
     "bestFor": "重視高刷新規格、預算有限的玩家。",
-    "recommendation": "主玩競技遊戲時，先看顯卡在 QHD 下的實際幀率，再決定是否需要 260Hz。購前請量桌深，打算換支架時另查不含底座重量能否落在承重範圍內。",
+    "recommendation": "先看顯卡能否在 QHD 下穩定輸出高幀率，再決定是否需要 260Hz。含底座深約 19.8 公分，量桌深時要留出走線空間。換懸臂時請確認支架承重範圍涵蓋 3.45 公斤。",
     "score": 86,
-    "voltage": "110V 台灣通路",
+    "voltage": "100–240V／50–60Hz，典型功耗 35W。",
     "warranty": "依 PChome/供應商頁面",
     "tags": [
       "2K",
@@ -753,10 +753,10 @@
     "name": "27 型 2K 144Hz IPS 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 3788,
-      "converted": 3788,
-      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
-      "note": "PChome 27M2N2500NF 品號公開報價 NT$3,788。未另扣個人券、點數或刷卡回饋。",
+      "amount": 3598,
+      "converted": 3598,
+      "confidence": "2027-01-02 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome 27M2N2500NF 品號公開折扣價 NT$3,598。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABQQA900K2OE1/000001_1780474188.jpg",
@@ -2530,24 +2530,22 @@
     "model": "VG2719U-4K",
     "name": "27 型 4K IPS USB-C 人體工學螢幕",
     "price": {
+      "amount": 7988,
+      "converted": 7988,
       "currency": "TWD",
-      "amount": 7799,
-      "converted": 7799,
-      "confidence": "2027-01-01 供貨或版本未確認，保留原報價",
-      "note": "主標 VG2719U-4K，別名 VG2708U-2K，無法確認出貨版本。保留先前 NT$7,799 參考價，購前請確認型號、供貨與售價。",
       "basis": "retailer_current",
-      "retained": true
+      "confidence": "2027-01-02 核對 Yahoo 主商品、完整型號與供貨",
+      "note": "Yahoo 自營 VG2719U-4K 單台 NT$7,988，標示快速宅配，實際到貨日依收件地區確認。未計入登記回饋或點數。"
     },
     "image": "https://www.viewsonic.com/vsAssetFile/tw/img/slides/_lcd_display_%28new%29/VG2719U-4K/26-MON-VG2719U-4K-Product%20Photo_F01_pc.png",
-    "buyUrl": "https://24h.pchome.com.tw/prod/DSABEZ-A900K0W5Y",
-    "buyLabel": "PChome（版本與供貨待確認）",
+    "buyUrl": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=12301961",
+    "buyLabel": "Yahoo 購物中心",
     "specs": [
-      "27 吋",
-      "4K/UHD",
-      "IPS",
-      "USB-C",
-      "人體工學支架",
-      "重量：不含底座 4.2 kg，淨重 6.2 kg"
+      "27 吋 IPS，3840 × 2160（4K UHD）",
+      "60Hz，原廠標示 4ms GtG",
+      "USB-C 影像輸入需支援 DisplayPort Alt Mode，供電最高 96W",
+      "底座高度可調 15 公分，VESA 100 × 100 mm",
+      "重量：不含底座 4.2 kg，含底座 6.2 kg"
     ],
     "description": "在家工作想少接幾條線，這台 27 吋 4K IPS 可透過 USB-C 傳輸影像並提供最高 96W 電力，還有可調整的支架與內建雙喇叭。",
     "descriptionSources": [
@@ -2559,14 +2557,14 @@
       "支架功能較完整"
     ],
     "cons": [
-      "刷新率非電競",
-      "品牌調校需看實測"
+      "更新率 60Hz，適合文書用途",
+      "賣場規格列 1ms 和 8.4 公斤，原廠列 4ms，8.4 公斤為毛重"
     ],
     "bestFor": "文書、程式、多視窗與筆電外接。",
     "recommendation": "文書工作重視細字清晰度，請核對完整型號 VG2719U-4K 及顯卡的 4K 輸出能力。量桌深時留意底座空間，另購支架以不含底座 4.2 公斤核對承重。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "ViewSonic 台灣液晶螢幕全機保固 3 年，VG 系列另有 1 年無亮點保固，判定依原廠條款，請保留購買憑證。",
+    "warranty": "Yahoo 自營賣場列原廠保固 3 年，範圍為產品故障。請保留購買憑證並另核對亮點保固條件。",
     "tags": [
       "4K",
       "USB-C",
@@ -2860,40 +2858,40 @@
     "name": "27 型 2K 180Hz Mini LED 電競螢幕",
     "price": {
       "currency": "TWD",
-      "amount": 7999,
-      "converted": 7999,
-      "confidence": "2027-01-01 核對 PChome 品號、供貨和公開報價",
-      "note": "PChome Q27G40XMN 品號公開報價 NT$7,999。未另扣個人券、點數或刷卡回饋。",
+      "amount": 7599,
+      "converted": 7599,
+      "confidence": "2027-01-02 核對 PChome 品號、供貨和公開報價",
+      "note": "PChome Q27G40XMN 品號公開折扣價 NT$7,599。折扣期限及適用條件請在結帳時確認。未另扣個人券、點數或刷卡回饋。",
       "basis": "retailer_current"
     },
     "image": "https://cs-a.ecimg.tw/items/DSABTAA900JBMD6/000001_1759809326.jpg",
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABTA-A900JBMD6",
     "buyLabel": "PChome",
     "specs": [
-      "27 吋",
-      "2K/QHD",
-      "Mini LED",
-      "180Hz",
-      "1ms",
-      "重量：未標示（通路頁未明確列出）"
+      "27 吋 Fast VA，2560 × 1440（QHD）",
+      "QD-Mini LED，1,152 區背光，DisplayHDR 1000",
+      "DisplayPort 1.4 最高 180Hz，HDMI 2.0 最高 144Hz",
+      "反應時間 1ms GtG",
+      "VESA 100 × 100 mm",
+      "重量：不含底座 5.38 kg，含底座 6.35 kg"
     ],
     "description": "喜歡暗處有火光或陽光穿透樹林的遊戲場景，這台 27 吋 Mini LED 有 1,152 區背光和 180Hz 更新率，通過 DisplayHDR 1000 認證。",
     "descriptionSources": [
-      "https://www.aoc.com/tw/gaming/monitors/q27g40xmn_96"
+      "https://www.aoc.com/tw/gaming/monitors/q27g40xmn_96",
+      "https://mmd-aoc2.oss-cn-hongkong.aliyuncs.com/Products/Monitors/G%20Line/G40/Q27G40XMN/Q27G40XMN_leaflet_for_TW.pdf"
     ],
     "pros": [
-      "Mini LED 價格低",
-      "2K 180Hz",
-      "HDR 潛力較好"
+      "1,152 區 Mini LED 背光，通過 DisplayHDR 1000 認證",
+      "QHD 搭配 DisplayPort 可達 180Hz"
     ],
     "cons": [
-      "實際分區效果需看評測",
-      "不是 OLED 黑位"
+      "QHD 經 HDMI 最高 144Hz",
+      "部分使用者回報幀率波動時畫面會閃爍"
     ],
     "bestFor": "想要亮度與 HDR，但不想買 OLED 的玩家。",
-    "recommendation": "在意暗場表現，可先看 Mini LED 分區控光的實測。再確認顯卡能輸出 QHD 180Hz、桌深足夠，若用懸臂請先查不含底座重量及支架承重。",
+    "recommendation": "常玩明暗反差大的遊戲，可先看分區控光實測，並確認顯卡能從 DisplayPort 輸出 QHD 180Hz。含底座深約 19.4 公分，量桌深時要留出走線空間。換懸臂時請確認支架承重範圍涵蓋 5.38 公斤。",
     "score": 83,
-    "voltage": "110V 台灣通路",
+    "voltage": "100–240V／50–60Hz，典型功耗 37W。",
     "warranty": "依 PChome/供應商頁面",
     "tags": [
       "Mini LED",
@@ -3581,26 +3579,26 @@
     "buyUrl": "https://24h.pchome.com.tw/prod/DSABTE-A900JSV4E",
     "buyLabel": "PChome",
     "specs": [
-      "34 吋",
-      "UWQHD",
-      "200Hz",
+      "34 吋 21:9 VA 曲面螢幕，曲率 1500R。",
+      "UWQHD 3440 × 1440，DisplayPort 1.4 最高 200Hz，HDMI 最高 100Hz。",
       "1ms",
-      "曲面 VA",
       "重量：未標示（通路頁未明確列出）"
     ],
     "description": "想在 34 吋曲面螢幕上玩高速賽車，這台 VA 面板採 1500R 曲率。用 DisplayPort 接相容顯示卡，最高可跑 3440 × 1440、200Hz。",
-    "descriptionSources": ["https://www.acer.com/tw-zh/monitors/gaming/nitro-ed0/pdp/MM.VA7TT.002"],
+    "descriptionSources": [
+      "https://store.acer.com/zh-tw/ed340cur-x0"
+    ],
     "pros": [
       "200Hz 規格亮眼",
       "價格仍低",
       "34 吋 UWQHD 視野好"
     ],
     "cons": [
-      "VA 面板動態表現需實際感受",
-      "支架與 USB-C 等生產力功能較少"
+      "隨附 HDMI 線在原生解析度最高 100Hz，跑 200Hz 須另備相容 DisplayPort 1.4 線。",
+      "部分遊戲不支援 21:9 畫面，購買前先確認。"
     ],
     "bestFor": "想在七千元上下買到 34 吋高刷新寬螢幕的人。",
-    "recommendation": "高刷平價候選：如果比起品牌調校更重視刷新率，這台比 120Hz 款更有吸引力。",
+    "recommendation": "想以 3440 × 1440 跑 200Hz，先確認顯卡有相容的 DisplayPort 輸出及足夠效能。34 吋曲面螢幕要預留桌深和觀看距離，另裝懸臂前須確認不含底座的實重與曲面支架承重。",
     "score": 88,
     "voltage": "110V 台灣通路",
     "warranty": "依 PChome/供應商頁面",
@@ -4227,24 +4225,26 @@
       "OLED",
       "240Hz",
       "800R",
-      "重量：未標示（通路頁未明確列出）"
+      "重量：不含底座 11.35 kg，含底座 13.35 kg"
     ],
     "description": "想讓賽車遊戲的畫面延伸到視野兩側，這台 45 吋 OLED 採彎度較大的 800R 曲面，搭配最高 240Hz 更新率，適合寬敞的遊戲桌。",
-    "descriptionSources": ["https://www.aoc.com/tw/gaming/monitors/ag456uczd"],
+    "descriptionSources": [
+      "https://www.aoc.com/tw/gaming/monitors/ag456uczd"
+    ],
     "pros": [
       "45 吋 21:9 沉浸感強",
       "OLED 240Hz",
       "800R 曲率適合包覆視野"
     ],
     "cons": [
-      "桌深、坐距與支架承重都要仔細確認",
+      "先量桌深與坐距，懸臂需能支撐 11.35 kg 面板，並確認相容 800R 曲面螢幕。",
       "文字細緻度不一定適合所有文書工作"
     ],
     "bestFor": "以遊戲、影音和沉浸感為主，桌面空間充足的人。",
-    "recommendation": "45 吋 OLED 候選：遊戲爽度很高，但如果主要寫字或程式，建議先比較 34/49 吋解析度密度。",
+    "recommendation": "45 吋 OLED 適合賽車遊戲。先確認顯卡能否在 3440 × 1440 下發揮高更新率，並預留桌深和足夠的支架承重。以文書為主時，可比較其他尺寸的像素密度。",
     "score": 86,
     "voltage": "110V 台灣通路",
-    "warranty": "依 PChome/供應商頁面",
+    "warranty": "請向實際賣場及台灣原廠確認保固範圍和送修方式。",
     "tags": [
       "寬螢幕",
       "45吋",
@@ -7025,9 +7025,9 @@
     "amount": 8990,
     "converted": 8990,
     "basis": "retailer_current",
-    "confidence": "2026-12-15 同版本購買條件待確認，保留先前參考價",
-    "note": "2026-12-15 三星台灣官網 32 吋型號仍為預購，預購價 8,990 元，預計 2027 年 1 月 15 日起陸續出貨。 保留先前參考價 TWD 8,990，購前請先確認供貨與實際金額。",
-    "retained": true
+    "confidence": "2027-01-02 核對同款預購報價及交期",
+    "note": "三星台灣官網黑色 32 吋預購價 NT$8,990，預計 2027 年 1 月 22 日起陸續出貨。未折算會員點數。",
+    "preorder": true
   },
   "installation": {
     "status": "not_stated",
@@ -7047,17 +7047,19 @@
     "重量：不含底座4.0kg；含底座4.9kg；不用包裝重量7.3kg",
     "電源：外接變壓器AC100–240V、50／60Hz；最高耗電59W",
     "隨附：電源線1.5m、HDMI線、DP線；實際依台灣出貨清單",
-    "供貨：官方預購，2027/01/15起陸續出貨，非上市日期證明"
+    "供貨：三星台灣官網預購，預計 2027/01/22 起陸續出貨，出貨日與上市日分開確認"
   ],
   "description": "辦公室要同時看筆電和桌機的資料，這台 32 吋 4K 平面螢幕支援子母畫面和左右分割。可用 HDMI 與 DisplayPort 各接一台電腦。",
-  "descriptionSources": ["https://www.samsung.com/tw/monitors/high-resolution/viewfinity-s7-s70h-32-inch-4k-uhd-hdr10-ls32h704eacxzw/"],
+  "descriptionSources": [
+    "https://www.samsung.com/tw/monitors/high-resolution/viewfinity-s7-s70h-32-inch-4k-uhd-hdr10-ls32h704eacxzw/"
+  ],
   "pros": [
     "32吋4K搭配VA3000:1對比，適合文書與多視窗",
     "HDMI／DP雙輸入並支援PIP／PBP",
     "台灣官方可預購，電力與面板掛載重量可核"
   ],
   "cons": [
-    "官方預購需等候，標示 2027/01/15 起陸續出貨",
+    "官方預購需等候，預計 2027/01/22 起陸續出貨",
     "60Hz及300cd/m²不適合追求高速遊戲或高亮HDR，沒有USB-C供電且底座不升降",
     "PChome同基型號有劉**一位面板故障及維修等待個案；未達跨站集中問題門檻，到貨宜檢查亮暗點與顯示穩定"
   ],
@@ -7149,11 +7151,12 @@
     "供電：AC100–240V／1.5A／50–60Hz，典型耗電39W"
   ],
   "description": "白天並排工作視窗，晚上玩超寬畫面遊戲，這台 34 吋曲面 Fast VA 支援分割畫面和最高 200Hz，底座還有 13 公分升降空間。",
-  "descriptionSources": ["https://www.aoc.com/tw/gaming/monitors/cu34g4h_96"],
+  "descriptionSources": [
+    "https://www.aoc.com/tw/gaming/monitors/cu34g4h_96"
+  ],
   "pros": [
     "34吋WQHD搭200Hz，提供1500R曲面與升降底座",
-    "4000:1原生對比，支援PIP／PBP與FreeSync Premium",
-    "台灣可信新品通路可購，官方電力及VESA掛載重量明確"
+    "4000:1原生對比，支援PIP／PBP與FreeSync Premium"
   ],
   "cons": [
     "300cd/m²與HDR10相容不能當作高亮HDR表現保證；無USB-C影像供電或喇叭",
@@ -7161,7 +7164,7 @@
     "海外同基型號有單一HDMI僅120Hz及安裝時墊片掉入個案，後者為使用者意外；未確認同台灣/96版本，未達集中問題門檻"
   ],
   "bestFor": "想用34吋WQHD兼顧非競技遊戲與雙訊源多工，桌面能放寬曲面螢幕的人。",
-  "recommendation": "200Hz寬螢幕參考：以6888元單台新品比較既有CU34G4與其他34吋機型；需200Hz時優先核對官方手冊、顯卡及DP訊源，不把面板最高刷新率當所有HDMI配置保證。支架按不含底座6.33kg、VESA100×100mm及曲面力矩選擇。",
+  "recommendation": "桌面要能容納寬約 81 公分的曲面螢幕，量桌深時也要留出走線空間。需要 200Hz 時，先核對顯卡和 DisplayPort 輸出。懸臂須能承受不含底座 6.33 公斤的重量與曲面力矩。購前請確認台灣 /96 版本、價格及交期。",
   "releaseDate": "找不到",
   "voltage": "AC100–240V／1.5A／50–60Hz，台灣110V／60Hz在支援範圍；典型39W。",
   "warranty": "台灣AOC正常授權經銷新品，自購買日起三年整機保固及到府收送；附配件、外力及異物入侵等排除，需保留購買證明。",
@@ -8694,6 +8697,142 @@
       "KVM",
       "遮光罩"
     ]
+  },
+  {
+    "id": "monitor-benq-rd280ug",
+    "category": "monitor",
+    "brand": "BenQ",
+    "model": "RD280UG",
+    "name": "BenQ RD280UG 28.2 吋 4K+ 120Hz 程式設計護眼螢幕",
+    "rank": 88,
+    "topPick": false,
+    "budget": "premium",
+    "channel": "tw",
+    "price": {
+      "currency": "TWD",
+      "amount": 19888,
+      "converted": 19888,
+      "confidence": "2027-01-02 PChome 主商品與同品號 API 核對單台公開價及供貨",
+      "basis": "retailer_current",
+      "note": "PChome 倉庫出貨，大材積宅配的到貨日依地址確認。價格未扣個人折價券、P 幣或銀行回饋。"
+    },
+    "image": "https://cs-a.ecimg.tw/items/DSABSOA900JMY85/000001_1768275249.jpg",
+    "buyUrl": "https://24h.pchome.com.tw/prod/DSABSO-A900JMY85",
+    "buyLabel": "PChome 24h購物",
+    "retailerRating": {
+      "sourceUrl": "https://24h.pchome.com.tw/prod/DSABSO-A900JMY85",
+      "value": 4.8,
+      "count": 28,
+      "checkedAt": "2027-01-02"
+    },
+    "installation": {
+      "status": "not_stated",
+      "note": "賣場提供宅配，未列到府安裝。懸臂及施工費用另詢。"
+    },
+    "specs": [
+      "28.2 吋 3:2 IPS 面板，3840 × 2560、120Hz，反應時間 5 ms。",
+      "原生對比 2000:1，典型亮度 350 尼特，95% P3，支援 HDR10、DisplayHDR 400 與 FreeSync Premium。",
+      "Nano Matte 霧面處理、深色／淺色／彩紙編碼模式、MoonHalo 背光、夜間守護模式。",
+      "HDMI 2.1、DisplayPort 1.4、USB-C 影像輸入各一，USB-C 支援 90W 供電及 MST 串接。USB-B 上行僅傳資料。",
+      "支援 KVM 多電腦切換、PIP／PBP 子母與並排畫面，內建 3W 雙喇叭。",
+      "尺寸：含座寬 61.04 x 深 23.33 x 高 46.52–61.52 cm，不含底座寬 61.04 x 深 9.15 x 高 43.28 cm",
+      "重量：不含底座 7.8 kg，含底座 10.1 kg",
+      "支架可升降 15 cm，支援直向旋轉，VESA 100 × 100 mm。",
+      "配件含快速指南、保固卡與安全說明，原廠列 HDMI 2.1、USB 3.2、USB-C 線，實際線材依地區而異。"
+    ],
+    "description": "寫程式或讀長文件時，3:2 畫面能多顯示幾行，120Hz 捲動更流暢。KVM 可讓兩台電腦共用鍵鼠，Mac 要另查多螢幕串接限制。",
+    "descriptionSources": [
+      "https://www.benq.com/zh-tw/monitor/programming/rd280ug/spec.html",
+      "https://www.benq.com/zh-tw/monitor/programming/rd280ug.html"
+    ],
+    "pros": [
+      "同樣 3840 像素寬，比 16:9 的 4K 螢幕多 400 列垂直像素，方便對照長段程式碼。",
+      "可搭配深色或淺色編輯器調整顯示模式，夜間可開啟機背照明。",
+      "相容筆電可用一條 USB-C 線傳送影像、資料及最高 90W 電力。"
+    ],
+    "cons": [
+      "Mac 使用者不能直接依賴一般 USB-C 的 MST 串接來延伸雙螢幕，須核對電腦與連接方式。",
+      "全幅播放 16:9 影片時，上下會留黑邊。",
+      "面板去座仍有 7.8 公斤，接近部分輕型懸臂的承重上限。"
+    ],
+    "bestFor": "常在筆電與桌機間切換，需要長時間閱讀程式碼、技術文件或多列表格的使用者。",
+    "recommendation": "想在有限桌寬增加縱向內容時可考慮這款。先確認顯卡、輸出埠與線材支援 3840 × 2560 的 120Hz 訊號。底座深 23.33 公分，桌深要另留觀看與走線空間。改用懸臂時，按去座 7.8 公斤再加上配件核對支架承重。收貨後可以藍色和橙色區塊交替測試 60Hz 與 120Hz，查看是否出現細橫紋，再測試兩台電腦休眠後切換鍵鼠。",
+    "releaseDate": "2026",
+    "historicalLow": {
+      "status": "found",
+      "amount": 19888,
+      "currency": "TWD",
+      "converted": 19888,
+      "sourceUrl": "https://price.shhwa.cc/product/pchome/DSABSO-A900JMY85",
+      "sourceTitle": "BenQ 明基 RD280UG 4K 120Hz 最低價・價格走勢｜PChome比價",
+      "evidenceSnippet": "Lowcast 追蹤 BenQ RD280UG 28 型 4K 120Hz 單台，PChome 品號 DSABSO-A900JMY85，截至 2026 年 12 月 31 日的 103 天紀錄中，12 月 2 日起由 23,888 降至最低 19,888 元。",
+      "sourceKind": "price_history",
+      "confidence": "medium",
+      "checkedAt": "2027-01-02",
+      "note": "原價屋 2026 年 12 月同型號限量單台促銷也有 19,888 元，該活動已結束。未計入 P 幣、信用卡回饋、登錄贈品及個人折價券。"
+    },
+    "score": 88,
+    "voltage": "內建電源，額定 100–240V，台灣規格頁未列輸入頻率。標準耗電 30W，最大 250W。",
+    "warranty": "台灣合法通路的 IPS 面板與機身保固 3 年，符合保固條件者在台灣本島可到府收送。原廠備機條款列 SW、PD 系列，RD 系列需另詢。",
+    "tags": [
+      "28.2吋",
+      "4K+ 120Hz",
+      "3:2",
+      "程式設計",
+      "USB-C 90W",
+      "KVM",
+      "背光燈"
+    ],
+    "issueResearch": {
+      "status": "no_common_issue",
+      "checkedAt": "2027-01-02",
+      "summary": "截至查核日，查無達門檻的集中負評／災情",
+      "issues": [],
+      "checkedSources": [
+        {
+          "platform": "PTT",
+          "targetHost": "ptt.cc",
+          "query": "site:ptt.cc \"RD280UG\" BenQ",
+          "queryUrl": "https://www.google.com/search?q=site%3Aptt.cc%20%22RD280UG%22%20BenQ"
+        },
+        {
+          "platform": "Mobile01",
+          "targetHost": "mobile01.com",
+          "query": "site:mobile01.com \"RD280UG\" BenQ",
+          "queryUrl": "https://www.google.com/search?q=site%3Amobile01.com%20%22RD280UG%22%20BenQ"
+        },
+        {
+          "platform": "Dcard",
+          "targetHost": "dcard.tw",
+          "query": "site:dcard.tw \"RD280UG\" BenQ",
+          "queryUrl": "https://www.google.com/search?q=site%3Adcard.tw%20%22RD280UG%22%20BenQ"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD280UG\" BenQ (problem OR defect OR flicker)",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD280UG%22%20BenQ%20(problem%20OR%20defect%20OR%20flicker)"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD280UG\" scanline 120Hz inversion grid pattern",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD280UG%22%20scanline%20120Hz%20inversion%20grid%20pattern"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD280UG\" \"KVM\" wake sleep issue",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD280UG%22%20%22KVM%22%20wake%20sleep%20issue"
+        },
+        {
+          "platform": "Reddit",
+          "targetHost": "reddit.com",
+          "query": "site:reddit.com \"RD280UG\" \"scanlines\" OR \"pixel inversion\"",
+          "queryUrl": "https://www.google.com/search?q=site%3Areddit.com%20%22RD280UG%22%20%22scanlines%22%20OR%20%22pixel%20inversion%22"
+        }
+      ]
+    }
   }
 ]);
 })();
